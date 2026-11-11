@@ -3,7 +3,11 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "rewrites": [
+    { "source": "/studio", "destination": "/index.html" },
+    { "source": "/studio/", "destination": "/index.html" },
     { "source": "/api/catalog", "destination": "https://eidova-mcp.vercel.app/api/catalog" },
+    { "source": "/api/resources/:path*", "destination": "https://eidova-mcp.vercel.app/api/resources/:path*" },
+    { "source": "/api/design-systems/:id/design.md", "destination": "https://eidova-mcp.vercel.app/api/design-systems/:id/design.md" },
     { "source": "/registry/:path*", "destination": "https://eidova-mcp.vercel.app/registry/:path*" }
   ],
   "headers": [

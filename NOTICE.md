@@ -15,3 +15,5 @@ Font files are supplied by Fontsource under SIL Open Font License 1.1. The origi
 - [Doto](licenses/doto-OFL.txt)
 
 The same notices are served under `/licenses/`. The source-sync script copies them from the registry and installed font packages. Private captured assets/guidance are not included.
+
+Resource discovery metadata in `src/resource-catalog.json` is derived from nexu-io/open-design, commit b4ec310921f49ae512de1f0a1f3a4e7ce3d05f2f. Copyright 2026 Open Design contributors. Apache-2.0; the complete license is in `licenses/resources-Apache-2.0.txt`. Original resources and package license overrides are distributed by the companion MCP repository.
