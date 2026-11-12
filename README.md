@@ -2,6 +2,12 @@
 
 The public family catalog and connection guide for Eidova MCP. **0.2.0 is a release candidate.** Deploy the matching API with core support before deploying this website, and verify the hosted versions separately from the local review.
 
+The matching API and website were promoted to their existing public Vercel URLs
+on 12 November 2026, and both Vercel projects are connected to their Eidova GitHub
+repositories. The [production review](docs/production-review.json) records the
+installation/theme checks and their limits. Persistent Studio hosting and full
+product acceptance remain separate.
+
 `/studio` adds a team file workspace using Eidova's own persistent backend: projects, literal text editing, exact downloads, revision history/restore, expiring share links, recent presence, feedback, invitations, member revocation and one-use key recovery/rotation. It is a separate file collaboration surface; full native OpenDesign runtime integration remains incomplete. Follow the MCP [Studio setup guide](../eidova-mcp/docs/STUDIO.md). Production needs `VITE_STUDIO_API_URL` and a backend allowing the site's exact origin; otherwise the page shows a setup state. Workspace keys stay in this tab's session storage and must never be put in build settings. [Local review evidence](docs/studio-review.json) records the tested scope.
 
 Eidova uses the coordinated GitHub/Vercel names. Appearance preferences use `eidova-theme` and read saved legacy preferences when no new preference is saved.
