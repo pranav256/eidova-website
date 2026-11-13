@@ -6,7 +6,8 @@
     { "source": "/studio", "destination": "/index.html" },
     { "source": "/studio/", "destination": "/index.html" },
     { "source": "/api/catalog", "destination": "https://eidova-mcp.vercel.app/api/catalog" },
-    { "source": "/api/resources/:path*", "destination": "https://eidova-mcp.vercel.app/api/resources/:path*" },
+    { "source": "/api/resources/:resourceRoute*", "destination": "https://eidova-mcp.vercel.app/api/resources/:resourceRoute*" },
+    { "source": "/api/resource-previews/:previewRoute*", "destination": "https://eidova-mcp.vercel.app/api/resource-previews/:previewRoute*" },
     { "source": "/api/design-systems/:id/design.md", "destination": "https://eidova-mcp.vercel.app/api/design-systems/:id/design.md" },
     { "source": "/registry/:path*", "destination": "https://eidova-mcp.vercel.app/registry/:path*" }
   ],
