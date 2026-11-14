@@ -20,4 +20,6 @@ The showcase's icon SVGs are supplied through Eidova's Lucide tools. Their expor
 
 The logo in `public/logo.svg` uses the approved Eidova identity and is licensed under Apache-2.0. The complete license remains in `licenses/resources-Apache-2.0.txt` and is served under `/licenses/`.
 
+The homepage artwork in `public/art/hero.webp` is the optimized derivative used by the Form & Field reference, from OpenDesign's `design-templates/open-design-landing/assets/hero.png`, imported revision `b4ec310921f49ae512de1f0a1f3a4e7ce3d05f2f`. Apache-2.0; the complete license above applies. It is illustrative generated collage artwork, not a photograph of a client project. The original bytes and provenance remain in the companion MCP library.
+
 Resource discovery metadata in `src/resource-catalog.json` is derived from nexu-io/open-design, commit b4ec310921f49ae512de1f0a1f3a4e7ce3d05f2f. Copyright 2026 Open Design contributors. Apache-2.0; the complete license is in `licenses/resources-Apache-2.0.txt`. Original resources and package license overrides are distributed by the companion MCP repository.
