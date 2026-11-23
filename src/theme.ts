@@ -6,7 +6,6 @@ type Palette = { adapted: boolean; tokens: Record<string, string>; siteOverrides
 export type CatalogTheme = { title: string; scheme: ThemeMode; modes: Record<ThemeMode, Palette> };
 export const catalogThemes = catalog as Record<string, CatalogTheme>;
 const modeKey = 'eidova-theme';
-const legacyModeKey = ['open', 'design', 'theme'].join('-');
 const pageThemeKey = 'eidova-page-theme';
 const landingPage = (window.location.pathname.replace(/\/$/, '') || '/') === '/' && !new URLSearchParams(window.location.search).has('specimen');
 const paletteProperties = [...new Set(Object.values(catalogThemes).flatMap(item => Object.values(item.modes).flatMap(palette => Object.keys({ ...palette.tokens, ...palette.siteOverrides }))))];
@@ -25,7 +24,7 @@ export function readTheme(): ThemeMode {
   const mode = new URLSearchParams(window.location.search).get('mode');
   if (mode === 'dark' || mode === 'light') return mode;
   try {
-    for (const key of [modeKey, legacyModeKey]) {
+    for (const key of [modeKey]) {
       const saved = localStorage.getItem(key);
       if (saved === 'dark' || saved === 'light') return saved;
     }
@@ -70,7 +69,7 @@ export function useAppearance() {
     const preference = window.matchMedia('(prefers-color-scheme: dark)');
     preference.addEventListener('change', restore);
     const syncStorage = (event: StorageEvent) => {
-      if (event.key === null || event.key === modeKey || event.key === legacyModeKey || event.key === pageThemeKey) restore();
+      if (event.key === null || event.key === modeKey || event.key === pageThemeKey) restore();
     };
     window.addEventListener('storage', syncStorage);
     return () => {
