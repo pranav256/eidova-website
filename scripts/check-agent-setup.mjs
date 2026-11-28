@@ -8,12 +8,12 @@ const endpoint = 'https://eidova-mcp.vercel.app/mcp';
 const config = await resolveConfig({}, 'serve');
 const proxyFor = pathname => Object.keys(config.server.proxy).find(key => key.startsWith('^') ? new RegExp(key).test(pathname) : pathname.startsWith(key));
 assert.ok(proxyFor('/mcp'));
-assert.equal(proxyFor('/mcp/full'), proxyFor('/mcp'));
+assert.equal(proxyFor('/mcp/full'), undefined, 'Removed profile URLs are not MCP endpoints.');
 assert.equal(proxyFor('/mcp-config/codex.toml'), undefined, 'Client examples must be served as files, not proxied to MCP.');
 const { rewrites } = JSON.parse(await text('vercel.json'));
 assert.ok(!rewrites.some(rule => rule.source.startsWith('/studio')));
 await assert.rejects(access('dist/studio'), { code: 'ENOENT' });
-for (const route of ['/mcp', '/mcp/full', '/server.json']) {
+for (const route of ['/mcp', '/server.json']) {
   assert.equal(rewrites.find(rule => rule.source === route)?.destination,
     'https://eidova-mcp.vercel.app' + route);
 }
@@ -33,7 +33,7 @@ const index = await text('dist/llms.txt');
 for (const match of index.matchAll(/\]\(https:\/\/eidova\.vercel\.app([^)]*)\)/g)) {
   const { pathname: route } = new URL('https://eidova.vercel.app' + match[1]);
   if (rewrites.some(rule => rule.source === route)) continue;
-  await text('dist' + route);
+  await text('dist' + (route === '/' ? '/index.html' : route));
 }
 for (const route of ['', '/docs', '/resources', '/showcase']) {
   const page = await text('dist' + route + '/index.html');

@@ -6,10 +6,29 @@ import AxeBuilder from '@axe-core/playwright';
 
 const origin = process.env.REVIEW_URL || 'http://127.0.0.1:5512';
 const { entries } = JSON.parse(await readFile('src/resource-catalog.json', 'utf8'));
+const themes = JSON.parse(await readFile('src/catalog-themes.json', 'utf8'));
 const upstream = JSON.parse(await readFile(mcpFile('content/eidova/index.json'), 'utf8'));
 const ids = list => list.map(entry => entry.kind + '/' + entry.id).sort();
+const distinct = list => {
+  const seen = new Set();
+  return list.filter(entry => {
+    const key = entry.previewFingerprint || entry.kind + '/' + entry.id;
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+};
+const browseEntries = distinct(entries);
+const countText = (shown, list) => {
+  const unique = distinct(list).length;
+  return `Showing ${Math.min(shown, unique)} of ${unique} resources${unique < list.length ? ` \u00b7 ${list.length} source packages` : ''}`;
+};
 assert.deepEqual(ids(entries), ids(upstream.entries));
 assert.equal(new Set(ids(entries)).size, 784);
+assert.equal(browseEntries.length, 719, 'Only exact preview and companion asset copies share a browse row');
+const designSystems = entries.filter(entry => entry.kind === 'design-systems');
+assert.equal(designSystems.length, 152);
+assert.ok(designSystems.every(entry => themes[entry.id]), 'Every Library design system has a page palette');
 const metadata = await readFile('dist/resources/index.html', 'utf8');
 assert.ok(metadata.includes('rel="canonical" href="https://eidova.vercel.app/resources"'));
 assert.equal((metadata.match(/<li><a href="\/api\/resources\//g) || []).length, entries.length);
@@ -24,10 +43,24 @@ try {
     page.on('pageerror', error => errors.push(error.message));
     await page.goto(origin + '/resources?mode=light', { waitUntil: 'networkidle' });
     await page.evaluate(() => document.fonts.ready);
-    assert.deepEqual(await page.locator('.resource-list h2').allTextContents(), entries.map(entry => entry.name));
-    assert.equal(await page.locator('.result-count').textContent(), 'Showing 784 of 784 resources');
+    assert.deepEqual(await page.locator('.resource-list h2').allTextContents(), browseEntries.slice(0, 16).map(entry => entry.name));
+    assert.equal(await page.locator('.result-count').textContent(), countText(16, entries));
+    await page.getByRole('button', { name: 'Show more resources', exact: true }).click();
+    assert.deepEqual(await page.locator('.resource-list h2').allTextContents(), browseEntries.slice(0, 32).map(entry => entry.name));
+    assert.equal(await page.locator('.result-count').textContent(), countText(32, entries));
+    await page.getByRole('button', { name: 'Show all resources', exact: true }).click();
+    assert.deepEqual(await page.locator('.resource-list h2').allTextContents(), browseEntries.map(entry => entry.name));
+    assert.equal(await page.locator('.resource-list .resource-uri code').count(), entries.length, 'Every source package remains accessible in its row or source options');
+    if (width === 390) for (const entry of designSystems) {
+      const index = browseEntries.indexOf(entry);
+      const apply = page.locator('.resource-list > li').nth(index).getByRole('link', { name: 'Apply page palette', exact: true });
+      const target = new URL(await apply.getAttribute('href'), origin);
+      assert.equal(target.searchParams.get('page-theme'), entry.id);
+      assert.equal(target.searchParams.get('mode'), 'light');
+    }
+    assert.equal(await page.locator('.result-count').textContent(), countText(browseEntries.length, entries));
     assert.equal(await page.getByRole('button', { name: 'Show more resources', exact: true }).count(), 0);
-    assert.equal(await page.locator('.site-header a[href="/resources"]').first().getAttribute('aria-current'), 'page');
+    assert.equal(await page.locator('.site-header a[href^="/resources"]').first().getAttribute('aria-current'), 'page');
     const snapshot = async name => {
       await page.screenshot({ path: `${output}/${width}-${name}.png` });
     };
@@ -35,19 +68,42 @@ try {
     const search = page.getByRole('searchbox', { name: 'Search resources' });
     for (const kind of ['design-systems', 'templates', 'plugins', 'skills', 'catalogs']) {
       await page.getByLabel('Resource type', { exact: true }).selectOption(kind);
-      const expected = entries.filter(entry => kind === 'templates' ? ['design-templates', 'templates'].includes(entry.kind) : entry.kind === kind);
+      const packages = entries.filter(entry => kind === 'templates' ? ['design-templates', 'templates'].includes(entry.kind) : entry.kind === kind);
+      const expected = distinct(packages);
+      assert.deepEqual(await page.locator('.resource-list h2').allTextContents(), expected.slice(0, 16).map(entry => entry.name));
+      assert.equal(await page.locator('.result-count').textContent(), countText(16, packages));
+      if (expected.length > 16) await page.getByRole('button', { name: 'Show all resources', exact: true }).click();
       assert.deepEqual(await page.locator('.resource-list h2').allTextContents(), expected.map(entry => entry.name));
     }
     await page.getByLabel('Resource type', { exact: true }).selectOption('all');
+    await search.fill('blog-post');
+    const blog = page.locator('.resource-list > li').filter({ has: page.getByRole('heading', { name: 'blog-post', exact: true }) });
+    assert.equal(await blog.count(), 1);
+    assert.equal(await page.locator('.resource-list').getByRole('heading', { name: 'Blog Post', exact: true }).count(), 0, 'The shared plugin preview is under the template row');
+    await blog.locator('summary').click();
+    const alternate = page.getByRole('button', { name: 'Read plugin design files', exact: true });
+    await alternate.click();
+    await page.locator('.resource-file-content').waitFor();
+    assert.match(await page.locator('.resource-reader-heading p').textContent(), /Plugin design.*MIT/);
+    const alternateDownload = await page.getByRole('link', { name: 'Download file', exact: true }).getAttribute('href');
+    assert.equal(alternateDownload, '/api/resources/plugins/examples-blog-post/file?path=open-design.json');
+    assert.equal((await page.request.get(origin + alternateDownload)).status(), 200);
+    await page.getByRole('button', { name: 'Close reader', exact: true }).click();
+    assert.ok(await alternate.evaluate(node => node === document.activeElement));
+    await page.getByLabel('Resource type', { exact: true }).selectOption('plugins');
+    assert.equal(await page.locator('.resource-list').getByRole('heading', { name: 'Blog Post', exact: true }).count(), 1);
+    await page.getByLabel('Resource type', { exact: true }).selectOption('all');
+    await search.fill('clinical-case-report');
+    assert.equal(await page.locator('.resource-list > li').count(), 2, 'Packages with unique companion examples stay separate');
     await search.fill('agentic');
-    const matching = entries.filter(entry => `${entry.id} ${entry.name} ${entry.category} ${entry.description}`.toLowerCase().includes('agentic'));
-    assert.equal(await page.locator('.resource-list > li').count(), matching.length);
+    const matching = distinct(entries.filter(entry => `${entry.id} ${entry.name} ${entry.category} ${entry.description}`.toLowerCase().includes('agentic')));
+    assert.equal(await page.locator('.resource-list > li').count(), Math.min(16, matching.length));
     await search.fill('no-such-resource-zzzzzzzz');
     await page.getByRole('heading', { name: 'No matching resources.' }).waitFor();
     assert.deepEqual((await new AxeBuilder({ page }).analyze()).violations, []);
     await page.getByRole('button', { name: 'Clear resource filters' }).click();
     assert.ok(await search.evaluate(node => node === document.activeElement));
-    assert.equal(await page.locator('.resource-list > li').count(), entries.length);
+    assert.equal(await page.locator('.resource-list > li').count(), 16);
     await search.fill('agentic');
     const first = page.locator('.resource-list > li').first();
     const endpoint = `/api/resources/${entries[0].kind}/${entries[0].id}`;
@@ -77,6 +133,25 @@ try {
     assert.equal(await search.inputValue(), 'agentic');
     await context.close();
   }
+  const linked = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+  await linked.goto(origin + '/resources?kind=design-systems&resource=bmw&mode=dark', { waitUntil: 'networkidle' });
+  await linked.getByRole('dialog', { name: 'BMW files', exact: true }).waitFor();
+  assert.equal(await linked.locator('.resource-list > li').count(), 16, 'A deep-linked reader opens without expanding the resource list');
+  const applyTarget = new URL(await linked.getByRole('link', { name: 'Apply BMW palette to page', exact: true }).getAttribute('href'), origin);
+  assert.equal(applyTarget.searchParams.get('page-theme'), 'bmw');
+  assert.equal(applyTarget.searchParams.get('mode'), 'dark');
+  await linked.getByRole('link', { name: 'Apply BMW palette to page', exact: true }).click();
+  await linked.waitForURL(url => url.searchParams.get('page-theme') === 'bmw');
+  assert.equal(await linked.locator('html').getAttribute('data-page-theme'), 'bmw');
+  await linked.getByRole('searchbox', { name: 'Search themes', exact: true }).fill('bmw');
+  await linked.getByRole('button', { name: 'Preview & HTML: BMW', exact: true }).click();
+  await linked.getByRole('button', { name: 'Use theme', exact: true }).click();
+  await linked.getByRole('link', { name: 'Read source files', exact: true }).click();
+  await linked.getByRole('dialog', { name: 'BMW files', exact: true }).waitFor();
+  await linked.getByRole('button', { name: 'Close reader', exact: true }).click();
+  assert.equal(new URL(linked.url()).searchParams.has('resource'), false);
+  assert.ok(await linked.getByRole('searchbox', { name: 'Search resources', exact: true }).evaluate(node => node === document.activeElement));
+  await linked.close();
   assert.deepEqual(errors, []);
-  console.log(JSON.stringify({ resources: entries.length, widths: [390, 1440, 1728], sourceEquality: 'pass', metadataAndNoScript: 'pass', allFilters: 'pass', searchReset: 'pass', readerRetryAndDownload: 'pass', isolatedPreview: 'pass', focusReturn: 'pass', errors }));
+  console.log(JSON.stringify({ resources: entries.length, browseRows: browseEntries.length, duplicateGrouping: 'pass', alternatePackages: 'pass', widths: [390, 1440, 1728], sourceEquality: 'pass', metadataAndNoScript: 'pass', progressiveDisclosure: 'pass', allFilters: 'pass', searchReset: 'pass', readerRetryAndDownload: 'pass', isolatedPreview: 'pass', focusReturn: 'pass', errors }));
 } finally { await browser.close(); }

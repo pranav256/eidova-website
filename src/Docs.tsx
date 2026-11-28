@@ -1,10 +1,11 @@
 import { SiteHeader, SiteFooter } from './App';
-import { useAppearance } from './theme';
+import { catalogThemes, useAppearance } from './theme';
+import toolData from './showcase-data.json';
 import { CopyButton } from './components/CopyButton';
 import './docs.css';
 
 const source = (import.meta.env.VITE_MCP_REPOSITORY_URL || 'https://github.com/pranav256/eidova-mcp') + '/blob/main/docs/';
-const endpoint = (import.meta.env.VITE_MCP_URL || 'https://eidova-mcp.vercel.app/mcp').replace(/\/full\/?$/, '').replace(/\/$/, '');
+const endpoint = (import.meta.env.VITE_MCP_URL || 'https://eidova-mcp.vercel.app/mcp').replace(/\/$/, '');
 const localCommands = [
   ['review-browser', 'Capture a local preview at 390, 1440 and 1728px in light and dark mode. Save screenshots, geometry findings, automated accessibility results and a ready-to-submit spacing-input.json.', 'http://127.0.0.1:5173'],
   ['preview-install', 'Use a project file inventory to see which files and dependencies a kit would add and which existing files may need merging.', 'minimal-light project-inventory.json button input'],
@@ -14,13 +15,13 @@ const references = [
   ['AGENT-SETUP.md', 'Agent instructions', 'AGENTS.md starter, llms.txt index and downloadable client configurations.'],
   ['CLIENTS.md', 'Client setup', 'Configuration formats for Codex, Claude, Cursor and VS Code.'],
   ['API.md', 'API reference', 'Tool parameters, transports and runtime behavior.'],
-  ['DESIGN-FAMILIES.md', 'Design families', 'The 31 themes, their uses and tradeoffs.'],
+  ['DESIGN-FAMILIES.md', 'Design families', `${Object.keys(catalogThemes).length} themes, their uses and tradeoffs.`],
   ['BUNDLED-RESOURCES.md', 'Resource library', 'Original files, previews, downloads and licenses.'],
   ['CONTENT-LIBRARY.md', 'Guidance library', 'Read, edit and import principles and review rules.'],
   ['DTCG.md', 'Design tokens', 'Export tokens in a portable format.'],
   ['DEPLOYMENT.md', 'Run and deploy', 'Self-hosting, storage and configuration.'],
   ['RUNTIME-BOUNDARIES.md', 'Capabilities and limits', 'What runs locally, what is hosted and what is unavailable.'],
-  ['REVIEW-QUALITY.md', 'Review quality gate', 'Negative and clean fixtures, profile coverage, incomplete evidence and known limits.'],
+  ['REVIEW-QUALITY.md', 'Review quality gate', 'Negative and clean fixtures, tool coverage, incomplete evidence and known limits.'],
 ];
 
 export function Docs() {
@@ -29,7 +30,7 @@ export function Docs() {
     <main id="main" className="docs-main">
       <header className="docs-heading"><h1>Documentation</h1><p>Connect your agent, build with the toolkit, and find the reference you need.</p></header>
       <nav className="docs-navigation" aria-label="Documentation sections"><a href="#quick-start">Quick start</a><a href="#workflow">Build workflow</a><a href="#review-evidence">Review evidence</a><a href="#local-commands">Browser capture</a><a href="#reference">Reference</a><a href="/showcase#tool-directory">All tools</a></nav>
-      <section id="quick-start" className="docs-start" aria-labelledby="quick-start-title"><div><h2 id="quick-start-title">Connect in one step</h2><p>Use /mcp for 13 essential tools. For all 41 public tools, connect to /mcp/full.</p><a href="/#connect">Choose a client or tool profile</a></div><div className="docs-command"><p>Codex</p><pre><code>{'codex mcp add eidova --url ' + endpoint}</code></pre><CopyButton value={'codex mcp add eidova --url ' + endpoint}>Copy Codex command</CopyButton></div></section>
+      <section id="quick-start" className="docs-start" aria-labelledby="quick-start-title"><div><h2 id="quick-start-title">Connect in one step</h2><p>One /mcp connection includes all {toolData.publicTools} public tools.</p><a href="/#connect">Choose your client</a></div><div className="docs-command"><p>Codex</p><pre><code>{'codex mcp add eidova --url ' + endpoint}</code></pre><CopyButton value={'codex mcp add eidova --url ' + endpoint}>Copy Codex command</CopyButton></div></section>
       <section id="workflow" className="docs-workflow" aria-labelledby="workflow-title"><h2 id="workflow-title">Build workflow</h2><ol><li><h3>Choose the foundation</h3><p>Keep your brand. Use <code>find-design-system</code> and <code>get-design-system-kit</code> to retrieve the real components you need.</p></li><li><h3>Read the guidance</h3><p>Load <code>get-ui-principle</code> before styling and <code>get-ux-principle</code> before changing behavior.</p></li><li><h3>Build and review</h3><p>Review source with <code>review-ui-code</code>, copy with <code>check-comprehension</code>, and rendered DOM with <code>inspect-spacing</code>. Fix critical and serious findings.</p></li></ol></section>
       <section id="review-evidence" className="docs-workflow" aria-labelledby="review-evidence-title">
         <h2 id="review-evidence-title">Know what was checked</h2>
@@ -39,7 +40,7 @@ export function Docs() {
           <li><h3>Human review</h3><p>Inspect screenshots for hierarchy and appearance. Use a keyboard and complete the task, including failure and recovery. Check dynamic labels, computed contrast and interactive states.</p><p>Keep source findings, geometry measurements and these human checks separate in your handoff.</p></li>
         </ol>
         <p><a href={source + 'REVIEW-QUALITY.md'}>Read the fixture results and review limits</a></p>
-        <details><summary>Kit handoff and icon tools</summary><p>HTML kits lead with required setup. CSS, examples and policies remain in machine-readable fields; use <code>detail: "full"</code> for complete guidance.</p><p><code>find-icons</code> and <code>get-icon-files</code> belong to Full at <code>/mcp/full</code>. Reconnect after switching. In Core, keep embedded kit icons, use text labels and omit extra decorative icons. Call only tools returned by your connection.</p></details>
+        <details><summary>Kit handoff and icon tools</summary><p>HTML kits lead with required setup. CSS, examples and policies remain in machine-readable fields; use <code>detail: "full"</code> for complete guidance.</p><p><code>find-icons</code> and <code>get-icon-files</code> are included at <code>/mcp</code>. Use them to keep a consistent icon library. Call only tools returned by your connection.</p></details>
       </section>
       <section id="local-commands" className="docs-local" aria-labelledby="local-commands-title">
         <h2 id="local-commands-title">Local commands</h2>

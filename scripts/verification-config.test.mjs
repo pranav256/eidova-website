@@ -13,6 +13,14 @@ test('browser defaults preserve Windows Edge and platform Chromium behavior', ()
   assert.deepEqual(browserLaunchOptions({}, 'linux'), { channel: undefined, headless: true });
 });
 
+test('explicit browser channels are preserved unless an executable is supplied', () => {
+  const executable = resolve('scripts/fixtures/verification root/browser.exe');
+  for (const platform of ['win32', 'linux']) {
+    assert.deepEqual(browserLaunchOptions({ PLAYWRIGHT_CHANNEL: 'chrome' }, platform), { channel: 'chrome', headless: true });
+    assert.deepEqual(browserLaunchOptions({ PLAYWRIGHT_CHANNEL: 'chrome', BROWSER_EXECUTABLE: executable }, platform), { executablePath: executable, headless: true });
+  }
+});
+
 test('browser executable accepts native paths with spaces and replaces the channel', () => {
   const executable = resolve('scripts/fixtures/verification root/browser.exe');
   for (const platform of ['win32', 'linux']) {

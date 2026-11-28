@@ -79,5 +79,9 @@
   }
   body {
     @apply bg-background text-foreground antialiased;
+    background-image:
+      radial-gradient(ellipse 27rem 24rem at 12% 14%, oklch(0.35 0.08 250 / 0.5), transparent 100%),
+      radial-gradient(ellipse 26rem 23rem at 88% 84%, oklch(0.32 0.07 190 / 0.38), transparent 100%);
+    background-attachment: fixed;
   }
 }

@@ -3,18 +3,20 @@ import { Button } from './components/ui/button';
 import { Input } from './components/ui/input';
 import { Textarea } from './components/ui/textarea';
 import { CopyButton } from './components/CopyButton';
-import library from './resource-catalog.json';
+import { designSystems, resolveDesignSystemId, resourceLibrary as library, type ResourceEntry } from './design-catalog';
+import { appearanceHref } from './theme';
 
-type ResourceEntry = typeof library.entries[number];
 type ResourceFile = {path:string;bytes:number;binary:boolean;mimeType?:string};
 const kindLabels:Record<string,string> = {'design-systems':'Design system','design-templates':'Design template',plugins:'Plugin design',templates:'Template framework',catalogs:'Source notes',skills:'Skill'};
 const safePath = (value:unknown):value is string => typeof value==='string' && value.length>0 && value.length<=1000 && !/[\\\x00-\x1f]/.test(value) && !value.split('/').some(part=>!part||part==='.'||part==='..');
 
-function ResourcePreview({url,type,name,onClose}:{url:string;type:string;name:string;onClose:()=>void}) {
+export function ResourcePreview({url,type,name,onClose}:{url:string;type:string;name:string;onClose?:()=>void}) {
   const iframe=useRef<HTMLIFrameElement>(null);
   const [state,setState]=useState<'loading'|'ready'|'error'>('loading');
+  const [frameLoaded,setFrameLoaded]=useState(false);
   const [retry,setRetry]=useState(0);
   useEffect(()=>{
+    if(!onClose)return;
     const escape=(event:MessageEvent)=>{if(event.source===iframe.current?.contentWindow&&event.data?.type==='eidova-preview-escape')onClose();};
     window.addEventListener('message',escape);
     return ()=>window.removeEventListener('message',escape);
@@ -22,7 +24,7 @@ function ResourcePreview({url,type,name,onClose}:{url:string;type:string;name:st
   useEffect(()=>{
     const controller=new AbortController();let disposed=false;
     const timer=window.setTimeout(()=>controller.abort(),15000);
-    setState('loading');
+    setState('loading');setFrameLoaded(false);
     if(type!=='html'){setState('ready');window.clearTimeout(timer);return ()=>controller.abort();}
     fetch(url,{method:'HEAD',signal:controller.signal}).then(response=>{
       const policy=response.headers.get('content-security-policy')||'';
@@ -33,7 +35,7 @@ function ResourcePreview({url,type,name,onClose}:{url:string;type:string;name:st
   },[url,type,retry]);
   if(state==='loading')return <p role="status">Loading preview…</p>;
   if(state==='error')return <div role="alert"><p>This preview could not load. You can still read or download the original files.</p><Button variant="outline" onClick={()=>setRetry(value=>value+1)}>Retry preview</Button></div>;
-  if(type==='html')return <iframe ref={iframe} key={retry} className="resource-file-preview" title={name+' preview'} src={url} sandbox="allow-scripts" referrerPolicy="no-referrer" onError={()=>setState('error')} />;
+  if(type==='html')return <>{!frameLoaded&&<p role="status">Loading preview…</p>}<iframe ref={iframe} key={retry} className="resource-file-preview" title={name+' preview'} src={url} sandbox="allow-scripts" referrerPolicy="no-referrer" data-preview-loaded={frameLoaded||undefined} onLoad={()=>setFrameLoaded(true)} onError={()=>setState('error')} /></>;
   if(type==='video')return <video key={retry} className="resource-file-media" aria-label={name+' preview'} src={url} controls playsInline preload="metadata" onError={()=>setState('error')} />;
   return <img key={retry} className="resource-file-image" src={url} alt={name+' preview'} referrerPolicy="no-referrer" onError={()=>setState('error')} />;
 }
@@ -47,6 +49,7 @@ function ResourceReader({entry,onClose,initialPreview=false}:{entry:ResourceEntr
   const [retry,setRetry]=useState(0);
   const resourceUri=`design://eidova/${entry.kind}/${entry.id}`;
   const endpoint=`/api/resources/${entry.kind}/${entry.id}`;
+  const paletteId = entry.kind === 'design-systems' ? resolveDesignSystemId(entry.id) : null;
   const file=manifest.state==='ready'?manifest.files.find(file=>file.path===filePath):undefined;
   const previewPath=file?.mimeType==='text/html'?file.path:entry.preview?.type==='html'?entry.preview.path:undefined;
   const previewUrl=previewPath?endpoint+'/preview?path='+encodeURIComponent(previewPath):entry.preview&&'url' in entry.preview?entry.preview.url:undefined;
@@ -78,7 +81,7 @@ function ResourceReader({entry,onClose,initialPreview=false}:{entry:ResourceEntr
   },[endpoint,file,retry,preview]);
   const displayed=content.path===filePath?content:{state:'loading'};
   return <dialog ref={dialog} className="resource-reader" aria-labelledby="resource-reader-title" onCancel={event=>{event.preventDefault();onClose();}}>
-    <div className="resource-reader-heading"><div><h2 id="resource-reader-title" tabIndex={-1}>{entry.name} files</h2><p>{kindLabels[entry.kind]} · {entry.license}</p></div><Button variant="outline" onClick={onClose}>Close reader</Button></div>
+    <div className="resource-reader-heading"><div><h2 id="resource-reader-title" tabIndex={-1}>{entry.name} files</h2><p>{kindLabels[entry.kind]} · {entry.license}</p></div><div className="resource-links">{paletteId&&<a className="text-link" href={appearanceHref('/?page-theme='+encodeURIComponent(paletteId))}>Apply {designSystems[paletteId].title} palette to page</a>}<Button variant="outline" onClick={onClose}>Close reader</Button></div></div>
     <div className="resource-reader-actions"><CopyButton value={prompt}>Copy agent prompt</CopyButton><details><summary>Agent instructions</summary><Textarea aria-label="Resource agent prompt" value={prompt} rows={5} readOnly onFocus={event=>event.target.select()} /></details></div>
     {manifest.state==='loading'&&<p role="status">Loading resource files…</p>}
     {manifest.state==='error'&&<div role="alert"><p>Resource files could not load.</p><Button variant="outline" onClick={()=>setRetry(value=>value+1)}>Retry loading files</Button></div>}
@@ -101,33 +104,54 @@ function ResourceReader({entry,onClose,initialPreview=false}:{entry:ResourceEntr
 }
 
 export function ResourceLibrary({ all = false }: { all?: boolean }) {
-  const initialLimit = all ? library.entries.length : 16;
+  const availableEntries = all ? library.entries : library.entries.filter(entry => entry.kind !== 'design-systems');
+  const initialLimit = 16;
   const ResourceHeading = all ? 'h2' : 'h3';
-  const [query, setQuery] = useState('');
-  const [kind, setKind] = useState('all');
+  const initialParams = new URLSearchParams(window.location.search);
+  const initialKind = initialParams.get('kind');
+  const initialResource = library.entries.find(entry => entry.id === initialParams.get('resource') && (!initialKind || initialKind === 'all' || entry.kind === initialKind || initialKind === 'templates' && entry.kind === 'design-templates')) ?? null;
+  const [query, setQuery] = useState(initialParams.get('q') || '');
+  const [kind, setKind] = useState((all || initialKind !== 'design-systems') && ['design-systems', 'templates', 'plugins', 'skills', 'catalogs'].includes(initialKind || '') ? initialKind! : 'all');
   const [limit, setLimit] = useState(initialLimit);
-  const [selected,setSelected]=useState<ResourceEntry|null>(null);
+  const [selected,setSelected]=useState<ResourceEntry|null>(initialResource);
   const [openPreview,setOpenPreview]=useState(false);
   const opener=useRef<HTMLButtonElement|null>(null);
   useEffect(()=>{if(!selected)opener.current?.focus();},[selected]);
+  function closeSelected() {
+    setSelected(null);
+    if (!opener.current) requestAnimationFrame(() => search.current?.focus());
+    if (initialResource) {
+      const url = new URL(window.location.href);
+      url.searchParams.delete('resource');
+      window.history.replaceState(null, '', url);
+    }
+  }
   const search = useRef<HTMLInputElement>(null);
   const terms = query.toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? [];
-  const entries = library.entries.filter(entry => (kind === 'all' || (kind==='templates'?['design-templates','templates'].includes(entry.kind):entry.kind===kind)) && terms.every(term => `${entry.id} ${entry.name} ${entry.category} ${entry.description}`.toLowerCase().includes(term)));
+  const matchingEntries = availableEntries.filter(entry => (kind === 'all' || (kind==='templates'?['design-templates','templates'].includes(entry.kind):entry.kind===kind)) && terms.every(term => `${entry.id} ${entry.name} ${entry.category} ${entry.description}`.toLowerCase().includes(term)));
+  const groupedEntries = new Map<string, ResourceEntry[]>();
+  for (const entry of matchingEntries) {
+    const key = entry.previewFingerprint || `${entry.kind}/${entry.id}`;
+    const packages = groupedEntries.get(key);
+    if (packages) packages.push(entry);
+    else groupedEntries.set(key, [entry]);
+  }
+  const entries = [...groupedEntries.values()];
   function open(entry:ResourceEntry,button:HTMLButtonElement,preview=false) {opener.current=button;setOpenPreview(preview);setSelected(entry);}
   function reset() {setQuery('');setKind('all');setLimit(initialLimit);search.current?.focus();}
   return <section className="resource-library section" id="resources" aria-labelledby="resources-title">
-    <div className="section-heading"><div><p className="site-eyebrow">Library / Source you can use</p>{all ? <h1 id="resources-title">Resources</h1> : <h2 id="resources-title">Pick a starting point</h2>}<p>{all && `${library.entries.length} resources. `}Preview a design. Read its source. Bring it into your project.</p></div>{!all && <a className="text-link" href="/resources">Browse all {library.entries.length} resources</a>}</div>
+    <div className="section-heading"><div><p className="site-eyebrow">Library / Source you can use</p>{all ? <h1 id="resources-title">Resources</h1> : <h2 id="resources-title">More for your project</h2>}<p>{all && `${library.entries.length} resources. `}Apply a design-system palette, inspect its source, or explore templates and guides.</p></div>{!all && <a className="text-link" href={appearanceHref('/resources')}>Browse all {library.entries.length} resources</a>}</div>
     <div className="catalog-toolbar">
       <Input ref={search} type="search" aria-label="Search resources" placeholder="Search resources…" value={query} onChange={event=>{setQuery(event.target.value);setLimit(initialLimit);}} />
-      <div className="resource-file-field"><label htmlFor="resource-type">Resource type</label><select id="resource-type" value={kind} onChange={event=>{setKind(event.target.value);setLimit(initialLimit);}}>{[['all','All resources'],['design-systems','Design systems'],['templates','Templates'],['plugins','Plugin designs'],['skills','Skills'],['catalogs','Catalog notes']].map(([value,label])=><option key={value} value={value}>{label}</option>)}</select></div>
+      <div className="resource-file-field"><label htmlFor="resource-type">Resource type</label><select id="resource-type" value={kind} onChange={event=>{setKind(event.target.value);setLimit(initialLimit);}}>{[['all','All resources'],['design-systems','Design systems'],['templates','Templates'],['plugins','Plugin designs'],['skills','Skills'],['catalogs','Catalog notes']].filter(([value])=>all||value!=='design-systems').map(([value,label])=><option key={value} value={value}>{label}</option>)}</select></div>
     </div>
-    <p className="result-count" role="status">Showing {Math.min(limit,entries.length)} of {entries.length} resources</p>
-    {entries.length===0 ? <div className="catalog-message"><ResourceHeading>No matching resources.</ResourceHeading><p>Try another name or clear the filters.</p><Button variant="outline" onClick={reset}>Clear resource filters</Button></div> : <ul className="resource-list">{entries.slice(0,limit).map(entry=><li key={entry.kind+'/'+entry.id}>
-      <div><ResourceHeading>{entry.name}</ResourceHeading><p>{kindLabels[entry.kind]} · {entry.license} · {entry.fileCount} files</p><details><summary>Details</summary><p>Start with <code>{entry.entrypoint}</code></p><p className="resource-uri">MCP resource: <code>design://eidova/{entry.kind}/{entry.id}</code></p><a href={'/api/resources/'+entry.kind+'/'+entry.id+'/file?path='+encodeURIComponent(entry.entrypoint)} download={entry.entrypoint}>Download {entry.entrypoint}</a></details></div>
-      <div className="resource-links">{entry.preview&&<Button variant="secondary" aria-haspopup="dialog" onClick={event=>open(entry,event.currentTarget,true)}>Preview design</Button>}<Button variant="outline" aria-haspopup="dialog" onClick={event=>open(entry,event.currentTarget)}>Read files</Button></div>
-    </li>)}</ul>}
+    <p className="result-count" role="status">Showing {Math.min(limit,entries.length)} of {entries.length} resources{matchingEntries.length>entries.length&&` · ${matchingEntries.length} source packages`}</p>
+    {entries.length===0 ? <div className="catalog-message"><ResourceHeading>No matching resources.</ResourceHeading><p>Try another name or clear the filters.</p><Button variant="outline" onClick={reset}>Clear resource filters</Button></div> : <ul className="resource-list">{entries.slice(0,limit).map(packages=>{const entry=packages[0];const paletteId=entry.kind==='design-systems'?resolveDesignSystemId(entry.id):null;return <li key={entry.kind+'/'+entry.id}>
+      <div><ResourceHeading>{entry.name}</ResourceHeading><p>{kindLabels[entry.kind]} · {entry.license} · {entry.fileCount} files</p><details><summary>Details</summary><p>Start with <code>{entry.entrypoint}</code></p><p className="resource-uri">MCP resource: <code>design://eidova/{entry.kind}/{entry.id}</code></p><a href={'/api/resources/'+entry.kind+'/'+entry.id+'/file?path='+encodeURIComponent(entry.entrypoint)} download={entry.entrypoint}>Download {entry.entrypoint}</a>{packages.length>1&&<div className="resource-source-options"><p>This preview is shared by {packages.length} source packages. Each keeps its original instructions and license.</p>{packages.slice(1).map(alternate=><div key={alternate.kind+'/'+alternate.id}><p>{alternate.name} · {kindLabels[alternate.kind]} · {alternate.license} · {alternate.fileCount} files</p><p className="resource-uri">MCP resource: <code>design://eidova/{alternate.kind}/{alternate.id}</code></p><div className="resource-links"><Button variant="ghost" aria-haspopup="dialog" onClick={event=>open(alternate,event.currentTarget)}>Read {kindLabels[alternate.kind].toLowerCase()} files</Button><a className="text-link" href={'/api/resources/'+alternate.kind+'/'+alternate.id+'/file?path='+encodeURIComponent(alternate.entrypoint)} download={alternate.entrypoint}>Download {alternate.entrypoint}</a></div></div>)}</div>}</details></div>
+      <div className="resource-links">{paletteId&&<a className="text-link" href={appearanceHref('/?page-theme='+encodeURIComponent(paletteId))}>{paletteId===entry.id?'Apply page palette':'Apply '+designSystems[paletteId].title+' palette'}</a>}{entry.preview&&<Button variant="secondary" aria-haspopup="dialog" onClick={event=>open(entry,event.currentTarget,true)}>Preview design</Button>}<Button variant="outline" aria-haspopup="dialog" onClick={event=>open(entry,event.currentTarget)}>Read files</Button></div>
+    </li>;})}</ul>}
     {entries.length>limit && <div className="catalog-more"><Button variant="outline" onClick={()=>setLimit(value=>value+16)}>Show more resources</Button><Button variant="ghost" onClick={()=>setLimit(entries.length)}>Show all resources</Button></div>}
     <details className="resource-about"><summary>Use with your agent</summary><p>Use <code>search-resources</code> to find a design, then <code>read-resource</code> to load its files. Each reader includes an agent prompt and downloads. Keep the included licenses with your project.</p></details>
-    {selected&&<ResourceReader key={selected.kind+'/'+selected.id} entry={selected} initialPreview={openPreview} onClose={()=>setSelected(null)} />}
+    {selected&&<ResourceReader key={selected.kind+'/'+selected.id} entry={selected} initialPreview={openPreview} onClose={closeSelected} />}
   </section>;
 }
