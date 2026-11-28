@@ -22,7 +22,7 @@ export function browserLaunchOptions(env = process.env, platform = process.platf
   if (env.BROWSER_EXECUTABLE !== undefined) {
     return { executablePath: localPath(env.BROWSER_EXECUTABLE, 'BROWSER_EXECUTABLE'), headless: true };
   }
-  return { channel: platform === 'win32' ? 'msedge' : undefined, headless: true };
+  return { channel: env.PLAYWRIGHT_CHANNEL || (platform === 'win32' ? 'msedge' : undefined), headless: true };
 }
 
 export function mcpFile(relative, env = process.env) {

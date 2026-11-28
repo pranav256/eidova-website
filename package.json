@@ -10,15 +10,17 @@
   },
   "scripts": {
     "dev": "vite --host 127.0.0.1",
-    "build": "tsc --noEmit && vite build && node scripts/build-metadata.mjs",
+    "build": "npm run check && vite build && node scripts/build-metadata.mjs",
     "preview": "vite preview --host 127.0.0.1",
-    "check": "tsc --noEmit",
+    "check": "node scripts/check-design-catalog.mjs && tsc --noEmit",
     "test:metadata": "node --test scripts/check-metadata.test.mjs",
     "test:verification": "node --test scripts/verification-config.test.mjs",
     "test:agent-setup": "node scripts/check-agent-setup.mjs",
     "test:redesign": "node scripts/review-redesign.mjs",
     "test:resources": "node scripts/review-resources.mjs",
-    "test:page-themes": "node scripts/review-page-themes.mjs"
+    "test:page-themes": "node scripts/review-page-themes.mjs",
+    "test:catalog": "node scripts/check-design-catalog.mjs",
+    "themes:consolidate": "node scripts/consolidate-themes.mjs"
   },
   "dependencies": {
     "@fontsource-variable/jetbrains-mono": "^5.3.0",

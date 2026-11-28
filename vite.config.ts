@@ -18,6 +18,6 @@ export default defineConfig(({ mode }) => {
       },
     },tailwindcss()],
     build: { outDir: 'dist', emptyOutDir: true },
-    server: { proxy: { '^/mcp(?:/|$)': { target: service, changeOrigin: true }, '/server.json': { target: service, changeOrigin: true }, '/api/showcase/mcp': { target: service, changeOrigin: true, rewrite: () => '/mcp' }, '/api': { target: service, changeOrigin: true }, '/registry': { target: service, changeOrigin: true } } },
+    server: { proxy: { '^/mcp/?$': { target: service, changeOrigin: true }, '/server.json': { target: service, changeOrigin: true }, '/api/showcase/mcp': { target: service, changeOrigin: true, rewrite: () => '/mcp' }, '/api': { target: service, changeOrigin: true }, '/registry': { target: service, changeOrigin: true } } },
   };
 });

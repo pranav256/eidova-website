@@ -1,35 +1,46 @@
 import { useEffect, useState } from 'react';
-import catalog from './catalog-themes.json';
+import { designSystems, resolveDesignSystemId, type DesignSystem, type ThemeMode } from './design-catalog';
 
-export type ThemeMode = 'dark' | 'light';
-type Palette = { adapted: boolean; tokens: Record<string, string>; siteOverrides: Record<string, string> };
-export type CatalogTheme = { title: string; scheme: ThemeMode; modes: Record<ThemeMode, Palette> };
-export const catalogThemes = catalog as Record<string, CatalogTheme>;
+export type { ThemeMode } from './design-catalog';
+export type CatalogTheme = DesignSystem;
+export const catalogThemes = designSystems;
+export const pageThemeOwners = Object.fromEntries(Object.entries(catalogThemes).map(([id], index, entries) => [
+  id,
+  entries.slice(0, index).find(([other]) => JSON.stringify(catalogThemes[other].modes) === JSON.stringify(catalogThemes[id].modes))?.[0] ?? id,
+])) as Record<string, string>;
 const modeKey = 'eidova-theme';
 const pageThemeKey = 'eidova-page-theme';
-const landingPage = (window.location.pathname.replace(/\/$/, '') || '/') === '/' && !new URLSearchParams(window.location.search).has('specimen');
+const appearanceEvent = 'eidova-appearance-change';
+const sitePage = !new URLSearchParams(window.location.search).has('specimen');
 const paletteProperties = [...new Set(Object.values(catalogThemes).flatMap(item => Object.values(item.modes).flatMap(palette => Object.keys({ ...palette.tokens, ...palette.siteOverrides }))))];
 
 export function readPageTheme(): string | null {
-  if (!landingPage) return null;
+  if (!sitePage) return null;
   let id = new URLSearchParams(window.location.search).get('page-theme');
   if (id === null) {
     try { id = localStorage.getItem(pageThemeKey); }
     catch { /* Shared links still work without storage. */ }
   }
-  return id && Object.hasOwn(catalogThemes, id) ? id : null;
+  return resolveDesignSystemId(id);
 }
 
 export function readTheme(): ThemeMode {
   const mode = new URLSearchParams(window.location.search).get('mode');
   if (mode === 'dark' || mode === 'light') return mode;
   try {
-    for (const key of [modeKey]) {
-      const saved = localStorage.getItem(key);
-      if (saved === 'dark' || saved === 'light') return saved;
-    }
+    const saved = localStorage.getItem(modeKey);
+    if (saved === 'dark' || saved === 'light') return saved;
   } catch { /* URL appearance and system preferences work when storage is disabled. */ }
   return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+}
+
+export function appearanceHref(href: string): string {
+  if (href.startsWith('#')) return href;
+  const url = new URL(href, window.location.href);
+  if (url.origin !== window.location.origin) return href;
+  if (!url.searchParams.has('page-theme')) url.searchParams.set('page-theme', readPageTheme() ?? 'eidova-default');
+  if (!url.searchParams.has('mode')) url.searchParams.set('mode', readTheme());
+  return url.pathname + url.search + url.hash;
 }
 
 export function applyTheme(mode: ThemeMode, save = false): void {
@@ -66,6 +77,7 @@ export function useAppearance() {
       setPageTheme(readPageTheme());
     };
     window.addEventListener('popstate', restore);
+    window.addEventListener(appearanceEvent, restore);
     const preference = window.matchMedia('(prefers-color-scheme: dark)');
     preference.addEventListener('change', restore);
     const syncStorage = (event: StorageEvent) => {
@@ -74,6 +86,7 @@ export function useAppearance() {
     window.addEventListener('storage', syncStorage);
     return () => {
       window.removeEventListener('popstate', restore);
+      window.removeEventListener(appearanceEvent, restore);
       preference.removeEventListener('change', restore);
       window.removeEventListener('storage', syncStorage);
     };
@@ -85,22 +98,24 @@ export function useAppearance() {
     url.searchParams.set('mode', mode);
     window.history.replaceState(null, '', url);
     setTheme(mode);
+    window.dispatchEvent(new Event(appearanceEvent));
   }
   function selectPageTheme(id: string | null) {
-    if (!landingPage || (id !== null && !Object.hasOwn(catalogThemes, id))) return;
+    if (!sitePage || (id !== null && !Object.hasOwn(catalogThemes, id))) return;
     if (id === readPageTheme()) return;
     const url = new URL(window.location.href);
     if (!url.searchParams.has('page-theme')) {
-      url.searchParams.set('page-theme', readPageTheme() ?? 'default');
+      url.searchParams.set('page-theme', readPageTheme() ?? 'eidova-default');
       window.history.replaceState(null, '', url);
     }
     // An explicit default survives shared links and Back even with a saved theme.
-    url.searchParams.set('page-theme', id ?? 'default');
+    url.searchParams.set('page-theme', id ?? 'eidova-default');
     window.history.pushState(null, '', url);
     try { if (id) localStorage.setItem(pageThemeKey, id); else localStorage.removeItem(pageThemeKey); }
     catch { /* The current page and its URL still retain the selection. */ }
     applyTheme(readTheme());
     setPageTheme(id);
+    window.dispatchEvent(new Event(appearanceEvent));
   }
   return { theme, toggleTheme, pageTheme, selectPageTheme };
 }
