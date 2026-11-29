@@ -3,12 +3,13 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 
 const html = await readFile('dist/index.html', 'utf8');
 const library = JSON.parse(await readFile('src/resource-catalog.json', 'utf8'));
+const themeCount = Object.keys(JSON.parse(await readFile('src/catalog-themes.json', 'utf8'))).length;
 const escapeHtml = value => String(value).replace(/[&<>"']/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]);
 const resourceLinks = library.entries.map(entry => `<li><a href="${escapeHtml(`/api/resources/${entry.kind}/${entry.id}/file?path=${encodeURIComponent(entry.entrypoint)}`)}" download>${escapeHtml(entry.name)}</a> — ${escapeHtml(entry.license)}</li>`).join('');
 for (const [route, title, description] of [
+  ['playground', 'Eidova Playground — Try components and themes', `Try eight interactive components, compare ${themeCount} approved themes and fonts. Connect your coding agent to 41 MCP tools.`],
   ['resources', 'Eidova Resources — The complete design library', `Browse all ${library.entries.length} design resources: systems, templates, plugin designs, skills and source notes. Preview designs, read original files and download source.`],
   ['docs', 'Eidova Documentation — Setup, tools and reference', 'Connect your agent to Eidova MCP. Find quick start instructions, the design workflow, all tools and project documentation.'],
-  ['showcase', 'Eidova Showcase — Try the design toolkit', 'Try real React components, explore design tokens and review UI copy with Eidova MCP.'],
 ]) {
   const url = `https://eidova.vercel.app/${route}`;
   let page = html.replace(/<title>.*?<\/title>/, `<title>${title}</title>`)

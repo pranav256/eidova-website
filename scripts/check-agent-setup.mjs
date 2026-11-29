@@ -35,10 +35,16 @@ for (const match of index.matchAll(/\]\(https:\/\/eidova\.vercel\.app([^)]*)\)/g
   if (rewrites.some(rule => rule.source === route)) continue;
   await text('dist' + (route === '/' ? '/index.html' : route));
 }
-for (const route of ['', '/docs', '/resources', '/showcase']) {
+for (const route of ['', '/playground', '/docs', '/resources']) {
   const page = await text('dist' + route + '/index.html');
   assert.ok(page.includes(`rel="canonical" href="https://eidova.vercel.app${route || '/'}"`));
   assert.ok(!page.includes('https://open-design-website.vercel.app'));
 }
 assert.ok(!(await text('dist/sitemap.xml')).includes('open-design-website'));
+assert.ok(!index.includes('/showcase'), 'Discovery points to the current playground and reference pages');
+assert.ok(!(await text('dist/sitemap.xml')).includes('/showcase'));
+assert.ok((await text('dist/sitemap.xml')).includes('https://eidova.vercel.app/playground'));
+for (const route of ['/playground', '/playground/']) assert.equal(rewrites.find(rule => rule.source === route)?.destination, '/playground/index.html');
+assert.ok(!rewrites.some(rule => rule.source.startsWith('/showcase')), 'The removed showcase has no compatibility routes');
+assert.ok(!Object.hasOwn(config.server.proxy, '/api/showcase/mcp'), 'The removed showcase has no dedicated MCP proxy');
 console.log('Agent instructions, client configs, discovery routing and canonical metadata passed.');

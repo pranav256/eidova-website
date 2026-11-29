@@ -21,8 +21,8 @@ for (const [id, theme] of Object.entries(catalogThemes)) {
 const themeIds: (string | null)[] = [null, ...groups.flatMap(group => group.themes).filter(id => pageThemeOwners[id] === id)];
 
 function Swatches({ id, mode }: { id: string | null; mode: ThemeMode }) {
-  const tokens = id ? catalogThemes[id].modes[mode].tokens : null;
-  return <span className="theme-swatches" aria-hidden="true">{['--background', '--primary', '--foreground'].map(token => <i key={token} style={{ background: tokens?.[token] ?? `var(${token})` }} />)}</span>;
+  const tokens = catalogThemes[id ?? 'supabase'].modes[mode].tokens;
+  return <span className="theme-swatches" aria-hidden="true">{['--background', '--primary', '--foreground'].map(token => <i key={token} style={{ background: tokens[token] }} />)}</span>;
 }
 
 export function PageThemePicker({ mode, value, onChange }: { mode: ThemeMode; value: string | null; onChange: (id: string | null) => void }) {
@@ -33,32 +33,30 @@ export function PageThemePicker({ mode, value, onChange }: { mode: ThemeMode; va
   const search = useRef<HTMLInputElement>(null);
   const paletteId = value ? pageThemeOwners[value] : null;
   const title = value ? pageThemeOwners[value] === value ? catalogThemes[value].title : `${catalogThemes[value].title} · Same palette as ${catalogThemes[pageThemeOwners[value]].title}` : 'Eidova default';
-  const visible = groups.map(group => ({ ...group, themes: group.themes.filter(id => `${catalogThemes[id].title} ${group.title}`.toLowerCase().includes(query.trim().toLowerCase())) })).filter(group => group.themes.length);
+  const term = query.trim().toLowerCase();
+  const visible = open ? groups.map(group => ({ ...group, themes: group.themes.filter(id => `${catalogThemes[id].title} ${group.title}`.toLowerCase().includes(term)) })).filter(group => group.themes.length) : [];
 
   useLayoutEffect(() => {
-    if (open) search.current?.focus({ preventScroll: true });
-    const header = document.querySelector<HTMLElement>('.site-header');
+    if (!open) return;
+    search.current?.focus({ preventScroll: true });
     const fit = () => {
-      if (header) document.documentElement.style.scrollPaddingTop = header.getBoundingClientRect().height + 16 + 'px';
       const panel = container.current?.querySelector<HTMLElement>('.page-theme-menu');
       if (panel) panel.style.maxHeight = Math.max(0, innerHeight - panel.getBoundingClientRect().top - parseFloat(getComputedStyle(panel).paddingBottom)) + 'px';
     };
     fit();
     const resize = new ResizeObserver(fit);
     if (container.current) resize.observe(container.current);
-    if (header) resize.observe(header);
     window.addEventListener('resize', fit);
-    if (open) window.addEventListener('scroll', fit, { passive: true });
+    window.addEventListener('scroll', fit, { passive: true });
     const dismiss = (event: PointerEvent) => {
       if (!container.current?.contains(event.target as Node)) setOpen(false);
     };
-    if (open) window.addEventListener('pointerdown', dismiss);
+    window.addEventListener('pointerdown', dismiss);
     return () => {
       window.removeEventListener('pointerdown', dismiss);
       window.removeEventListener('resize', fit);
       window.removeEventListener('scroll', fit);
       resize.disconnect();
-      document.documentElement.style.removeProperty('scroll-padding-top');
     };
   }, [open]);
 
@@ -72,11 +70,12 @@ export function PageThemePicker({ mode, value, onChange }: { mode: ThemeMode; va
     onChange(themeIds[(index + direction + themeIds.length) % themeIds.length]);
   }
 
-  return <div ref={container} className="page-theme-picker" data-mode={mode} onBlur={event => { if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget as Node)) setOpen(false); }} onKeyDown={event => { if (event.key === 'Escape' && open) { event.preventDefault(); close(); } }}>
+  return <div ref={container} className="page-theme-picker playground-theme-picker" data-mode={mode} onBlur={event => { if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget as Node)) setOpen(false); }} onKeyDown={event => { if (event.key === 'Escape' && open) { event.preventDefault(); close(); } }}>
+    <div className="theme-picker-topline"><span className="theme-picker-label">THEME PLAYGROUND</span><span className="theme-picker-count">{themeIds.length - 1} palettes</span></div>
     <div className="page-theme-picker-inner">
       <div className="theme-picker-controls">
-        <div className="theme-slider-heading"><span>Theme</span><Button ref={trigger} variant="ghost" className="theme-picker-trigger" aria-label={'Choose page theme: ' + title} aria-haspopup="dialog" aria-expanded={open} aria-controls="page-theme-menu" onClick={() => { setQuery(''); setOpen(current => !current); }}>
-          <span>{title}</span><ChevronDown aria-hidden="true" />
+        <div className="theme-slider-heading"><Button ref={trigger} variant="ghost" className="theme-picker-trigger" aria-haspopup="dialog" aria-expanded={open} aria-controls="page-theme-menu" onClick={() => { setQuery(''); setOpen(current => !current); }}>
+          <Swatches id={paletteId} mode={mode} /><span>{title}</span><span>Browse</span><ChevronDown aria-hidden="true" />
         </Button></div>
         <div className="theme-slider-controls" role="group" aria-label="Compare page themes">
           <Button variant="ghost" aria-label="Previous page theme" onClick={() => step(-1)}><ChevronLeft aria-hidden="true" /></Button>
