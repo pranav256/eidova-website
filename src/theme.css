@@ -1,10 +1,7 @@
 @import "tailwindcss" source(".");
 @import "tw-animate-css";
+@import "./theme-fonts.css";
 @custom-variant dark (&:is([data-theme="dark"] *));
-@font-face { font-family: Inter; font-style: normal; font-display: swap; font-weight: 400; src: url("@fontsource/inter/files/inter-latin-400-normal.woff2") format("woff2"); }
-@font-face { font-family: Inter; font-style: normal; font-display: swap; font-weight: 500; src: url("@fontsource/inter/files/inter-latin-500-normal.woff2") format("woff2"); }
-@font-face { font-family: Inter; font-style: normal; font-display: swap; font-weight: 600; src: url("@fontsource/inter/files/inter-latin-600-normal.woff2") format("woff2"); }
-@font-face { font-family: "JetBrains Mono Variable"; font-style: normal; font-display: swap; font-weight: 100 800; src: url("@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2") format("woff2"); }
 :root {
   --background: #fffaeb;
   --foreground: #1f1f1f;
@@ -89,6 +86,8 @@
 
 /* The selected palette must outrank either appearance regardless of CSS load order. */
 html:root[data-design-system] {
+  --font-geist-sans: 'Geist'; --font-geist: 'Geist'; --font-geist-mono: 'Space Mono'; --font-inter-var: 'Inter';
+  --font-inter: 'Inter'; --font-newsreader: 'Newsreader Variable'; --font-jetbrains: 'JetBrains Mono Variable';
   --font-serif: var(--font-sans);
   --popover: var(--card); --popover-foreground: var(--card-foreground);
   --field: var(--input); --control: var(--muted-foreground); --control-border: var(--muted-foreground);

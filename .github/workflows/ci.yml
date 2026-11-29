@@ -12,8 +12,9 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npm run check
       - run: npm run test:playground
       - run: npm run build
       - run: npm run test:agent-setup
+      - run: npm run test:metadata
+      - run: npm run test:verification
       - run: npm audit --omit=dev

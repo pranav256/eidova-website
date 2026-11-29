@@ -52,7 +52,7 @@ export function applyTheme(mode: ThemeMode, save = false): void {
   const effectiveId = id ?? defaultDesignSystemId;
   const palette = catalogThemes[effectiveId].modes[mode];
   for (const [property, value] of Object.entries({ ...palette.tokens, ...palette.siteOverrides })) {
-    if (!property.startsWith('--font-')) root.style.setProperty(property, value);
+    root.style.setProperty(property, value);
   }
   root.dataset.designSystem = effectiveId;
   root.dataset.brand = id ? 'eidova-catalog' : 'eidova-mistral-ai';
