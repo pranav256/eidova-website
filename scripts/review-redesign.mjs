@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { chromium, expect } from '@playwright/test';
 import { browserLaunchOptions } from './verification-config.mjs';
 import AxeBuilder from '@axe-core/playwright';
@@ -7,6 +7,8 @@ import AxeBuilder from '@axe-core/playwright';
 const origin = process.env.REVIEW_URL || 'http://127.0.0.1:5512';
 const output = '.work/redesign';
 const routes = ['/', '/playground', '/resources', '/docs'];
+const catalogThemes = JSON.parse(await readFile('src/catalog-themes.json', 'utf8'));
+const normalizeFont = value => value.replace(/["']/g, '').replace(/\s+/g, ' ').trim();
 await mkdir(output, { recursive: true });
 const browser = await chromium.launch(browserLaunchOptions());
 const errors = [], views = [];
@@ -23,12 +25,17 @@ try {
     assert.equal(await page.locator('html').getAttribute('data-design-system'), 'mistral-ai');
     assert.equal(await page.locator('.page-theme-picker').count(), route === '/playground' ? 1 : 0);
     assert.equal(await page.locator('a[href*="/showcase"], a[href="/studio"]').count(), 0);
-    assert.match(await page.locator('body').evaluate(node => getComputedStyle(node).fontFamily), /Inter/);
+    const defaultPalette = catalogThemes['mistral-ai'].modes[mode];
+    const defaultFonts = { ...defaultPalette.tokens, ...defaultPalette.siteOverrides };
+    assert.equal(await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--font-sans').trim()), defaultFonts['--font-sans']);
+    assert.equal(await page.locator('h1').first().evaluate(node => getComputedStyle(node).fontFamily), defaultFonts['--font-display']);
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), route + ': reflow at ' + width);
     if (route === '/') {
-      await page.getByRole('heading', { name: 'Good design. Built right in.', exact: true }).waitFor();
+      await page.getByRole('heading', { name: 'Your agent’s design toolkit.', exact: true }).waitFor();
       await page.locator('#connect').getByRole('group', { name: 'Client', exact: true }).waitFor();
-      await page.locator('main').getByRole('link', { name: 'Open playground', exact: true }).waitFor();
+      await page.locator('main').getByRole('link', { name: 'Connect your agent', exact: true }).waitFor();
+      assert.equal(await page.locator('.home-path').count(), 3, 'Keep the playground, original library and documentation paths on the homepage');
+      assert.deepEqual(await page.locator('.home-path').evaluateAll(links => links.map(link => new URL(link.href).pathname)), ['/playground', '/resources', '/docs']);
     } else if (route === '/playground') {
       await page.locator('#playground').waitFor();
       await page.getByRole('heading', { name: 'Try the components.', exact: true }).waitFor();
@@ -121,10 +128,21 @@ try {
   const mobileFrame = await page.locator('iframe[title="Interactive component preview"]').boundingBox();
   assert.ok(mobileFrame && mobileFrame.width <= 375);
   await page.getByRole('button', { name: 'Desktop', exact: true }).click();
-  await page.getByText('Fonts', { exact: true }).click();
-  await page.getByRole('combobox', { name: 'Body font', exact: true }).selectOption('space-grotesk');
-  await expect(preview.locator('body')).toHaveCSS('font-family', /Eidova Space Grotesk/);
-  await expect(preview.locator('h2').first()).toHaveCSS('font-family', /Eidova Inter/);
+  assert.equal(await page.locator('.pg-appearance, #pg-body-font, #pg-heading-font').count(), 0);
+  await page.goto(origin + '/playground?mode=light&page-theme=arc', { waitUntil: 'networkidle' });
+  await page.locator('#playground').waitFor();
+  const arcFonts = { ...catalogThemes.arc.modes.light.tokens, ...catalogThemes.arc.modes.light.siteOverrides };
+  assert.equal(await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--font-sans').trim()), arcFonts['--font-sans']);
+  assert.equal(normalizeFont(await page.locator('.pg-intro h1').evaluate(node => getComputedStyle(node).fontFamily)), normalizeFont(arcFonts['--font-display']));
+  await expect(preview.locator('.block')).toHaveCount(8);
+  assert.equal(normalizeFont(await preview.locator('body').evaluate(node => getComputedStyle(node).fontFamily)), normalizeFont(arcFonts['--font-sans']));
+  assert.equal(normalizeFont(await preview.locator('.block h2').first().evaluate(node => getComputedStyle(node).fontFamily)), normalizeFont(arcFonts['--font-display']));
+  await preview.locator('body').evaluate(node => node.ownerDocument.fonts.ready);
+  assert.ok(await preview.locator('body').evaluate(node => [...node.ownerDocument.fonts].some(font => font.family === 'Inter' && font.status === 'loaded')));
+  await page.goto(origin + '/playground?mode=light&page-theme=glassmorphic-dark', { waitUntil: 'networkidle' });
+  await expect(preview.locator('.block')).toHaveCount(8);
+  await preview.locator('body').evaluate(node => node.ownerDocument.fonts.ready);
+  assert.ok(await preview.locator('body').evaluate(node => [...node.ownerDocument.fonts].some(font => font.family === 'Geist' && font.status === 'loaded')));
 
   await page.goto(origin + '/docs?mode=light&page-theme=eidova-default', { waitUntil: 'networkidle' });
   await checkClientSetup();
@@ -154,7 +172,7 @@ try {
   await systemPage.emulateMedia({ colorScheme: 'light' });
   await systemPage.waitForFunction(() => document.documentElement.dataset.theme === 'light');
   await systemContext.close();
-  await writeFile(output + '/accessibility.json', JSON.stringify({ origin, views, errors, homeAndSetup: true, allEightComponents: true, fontTryouts: true, previewInteractions: true, noBuilderOrExport: true, docsAndSetup: true, reflow: true, textZoom: true }, null, 2));
+  await writeFile(output + '/accessibility.json', JSON.stringify({ origin, views, errors, homeAndSetup: true, allEightComponents: true, themeTypography: true, previewInteractions: true, noBuilderOrExport: true, docsAndSetup: true, reflow: true, textZoom: true }, null, 2));
   console.log(JSON.stringify({ views: views.length, violations: views.flatMap(view => view.violations.map(rule => ({ route: view.route, width: view.width, mode: view.mode, id: rule.id, impact: rule.impact, targets: rule.nodes.map(node => node.target) }))), errors }));
   assert.deepEqual(errors, []);
   assert.ok(views.every(view => view.violations.length === 0));
