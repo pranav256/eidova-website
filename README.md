@@ -6,7 +6,7 @@ The website uses one complete **41-tool** MCP connection at https://eidova-mcp.v
 
 ## Playground
 
-All eight interactive modules are present from the start. Try themes, fonts and desktop/mobile widths; your coding agent handles project implementation through Eidova MCP. Theme controls apply the **62 approved themes** across the playground, Docs and Resources. The default uses Supabase's neutral surfaces and green actions, with fixed Inter typography and JetBrains Mono code. Fonts are independent from palette choices and optional playground fonts load only when selected. [DESIGN.md](DESIGN.md) records the product's design conventions.
+All eight interactive modules are present from the start. Try themes, fonts and desktop/mobile widths; your coding agent handles project implementation through Eidova MCP. Theme controls apply the **62 approved themes** across the playground, Docs and Resources. The default uses Mistral AI's warm surfaces and orange actions, with fixed Inter typography and JetBrains Mono code. Fonts are independent from palette choices and optional playground fonts load only when selected. [DESIGN.md](DESIGN.md) records the product's design conventions.
 
 Appearance follows the system unless a saved or shared choice overrides it. The URL uses ?page-theme=<id> and ?mode=light|dark; saved choices use eidova-page-theme and eidova-theme. An explicit ?page-theme=eidova-default restores the base appearance. The source package with ID default is a separate selectable palette. Navigation carries appearance choices even when storage is unavailable. Retired theme IDs are no longer redirected.
 
@@ -48,8 +48,6 @@ node scripts/sync-website-themes.mjs ../eidova-website
 ```
 
 Specimens come from original registry files; src/previews/manifest.json records hashes. A Vite adapter loads the licensed local Doto font for Industrial while retaining the source copy. Theme consolidation preserves original packages and licenses. npm run themes:consolidate previews automatic palette consolidation; -- --apply removes qualifying identical-token/same-component duplicates from the approved selection and refreshes palettes and live families. Similarity alone is a review signal.
-
-The existing native gallery images can be regenerated with the MCP repository's scripts/sync-website-gallery.mjs against a local production preview. The generator settles fonts and records source hashes in src/family-preview-manifest.json. Rebuild after changing specimen sources or captured images.
 
 Use Vercel's Vite preset, npm run build and output dist. Coordinate the API endpoint, registry/resource rewrites and EIDOVA_WEBSITE_URL. Deploy the matching MCP before the website. A Git push can trigger deployment; verify CI, live health, 41-tool discovery and source downloads before declaring the site released.
 

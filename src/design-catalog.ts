@@ -1,5 +1,6 @@
 import palettes from './catalog-themes.json' with { type: 'json' };
 
+export const defaultDesignSystemId = 'mistral-ai';
 export type ThemeMode = 'dark' | 'light';
 type Palette = { adapted: boolean; tokens: Record<string, string>; siteOverrides: Record<string, string> };
 export type DesignSystem = {

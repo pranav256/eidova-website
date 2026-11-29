@@ -4,8 +4,6 @@ Eidova Website is licensed under the MIT License. Copyright (c) 2026 Eidova cont
 
 The website theme/components and three representative specimen kits derive from the MIT-licensed component registry, Copyright (c) 2026 Marvin Kaunda. The full notice is retained in [licenses/registry-MIT.txt](licenses/registry-MIT.txt).
 
-`public/family-previews/*.png` are screenshots generated from those public native kits using sample workspace data and the licensed fonts below. `src/family-preview-manifest.json` records their source and image hashes.
-
 Some Dialog close icons embed the Tabler X SVG, copyright 2020–2026 Paweł Kuna, under MIT. Its complete notice is in the standalone source files and [licenses/tabler-MIT.txt](licenses/tabler-MIT.txt). Existing Lucide components retain their package's ISC notice.
 
 Font files are supplied by Fontsource under SIL Open Font License 1.1. The original notices identify their respective authors and reserved font names:

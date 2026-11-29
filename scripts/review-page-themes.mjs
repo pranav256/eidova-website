@@ -4,6 +4,7 @@ import { chromium } from '@playwright/test';
 import { browserLaunchOptions } from './verification-config.mjs';
 import AxeBuilder from '@axe-core/playwright';
 import { themeHtml } from '../src/theme-html.ts';
+import { defaultDesignSystemId } from '../src/design-catalog.ts';
 
 const origin = process.env.REVIEW_URL || 'http://127.0.0.1:5512';
 const previewOnly = process.argv.includes('--preview-only');
@@ -23,7 +24,8 @@ const errors = [];
 async function expectPalette(page, id, mode) {
   await page.locator('main').waitFor();
   await page.waitForFunction(({ id, mode }) => (document.documentElement.dataset.pageTheme ?? null) === id && document.documentElement.dataset.theme === mode, { id, mode });
-  const expected = id ? Object.fromEntries(Object.entries({ ...themes[id].modes[mode].tokens, ...themes[id].modes[mode].siteOverrides }).filter(([name]) => !name.startsWith('--font-'))) : {};
+  const palette = themes[id ?? defaultDesignSystemId].modes[mode];
+  const expected = Object.fromEntries(Object.entries({ ...palette.tokens, ...palette.siteOverrides }).filter(([name]) => !name.startsWith('--font-')));
   const actual = await page.locator('html').evaluate((node, names) => Object.fromEntries(names.map(name => [name, node.style.getPropertyValue(name)])), Object.keys(expected));
   assert.deepEqual(actual, expected, (id ?? 'Eidova default') + ': exact effective tokens in ' + mode);
   const pickerCount = await page.locator('.page-theme-picker').count();

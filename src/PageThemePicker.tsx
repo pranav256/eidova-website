@@ -3,6 +3,7 @@ import { ChevronDown, ChevronLeft, ChevronRight } from 'lucide-react';
 import { Button } from './components/ui/button';
 import { Input } from './components/ui/input';
 import { catalogThemes, pageThemeOwners, type ThemeMode } from './theme';
+import { defaultDesignSystemId } from './design-catalog';
 import families from './design-families.json';
 import './page-theme-picker.css';
 
@@ -21,7 +22,7 @@ for (const [id, theme] of Object.entries(catalogThemes)) {
 const themeIds: (string | null)[] = [null, ...groups.flatMap(group => group.themes).filter(id => pageThemeOwners[id] === id)];
 
 function Swatches({ id, mode }: { id: string | null; mode: ThemeMode }) {
-  const tokens = catalogThemes[id ?? 'supabase'].modes[mode].tokens;
+  const tokens = catalogThemes[id ?? defaultDesignSystemId].modes[mode].tokens;
   return <span className="theme-swatches" aria-hidden="true">{['--background', '--primary', '--foreground'].map(token => <i key={token} style={{ background: tokens[token] }} />)}</span>;
 }
 
