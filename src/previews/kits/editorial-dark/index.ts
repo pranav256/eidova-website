@@ -1,11 +1,11 @@
 import '@fontsource/inter/latin-400.css';
 import '@fontsource/inter/latin-500.css';
-export * from './components/ui/button';
-export * from './components/ui/input';
-export * from './components/ui/card';
-export * from './components/ui/dialog';
-export * from './components/ui/table';
-export * from './components/ui/sidebar';
+export { Button } from './components/ui/button';
+export { Input } from './components/ui/input';
+export { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from './components/ui/card';
+export { Dialog, DialogTrigger, DialogContent, DialogHeader, DialogTitle, DialogDescription } from './components/ui/dialog';
+export { Table, TableHeader, TableBody, TableRow, TableHead, TableCell } from './components/ui/table';
+export { Sidebar, SidebarHeader, SidebarContent, SidebarGroup, SidebarItem, SidebarFooter } from './components/ui/sidebar';
 import css from './globals.css?inline';
 export { css };
 export const headingFont="Georgia, \"Times New Roman\", serif";

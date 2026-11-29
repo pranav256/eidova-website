@@ -19,10 +19,6 @@ export const playgroundFonts = [
 
 export type PlaygroundFontId = typeof playgroundFonts[number]['id'];
 
-export function isPlaygroundFontId(value: unknown): value is PlaygroundFontId {
-  return playgroundFonts.some(font => font.id === value);
-}
-
 type EmbeddedFont = { family: string; faces: [string, string][]; license: string };
 type WebFontId = Exclude<PlaygroundFontId, 'system'>;
 type FontSource = { family: string; faces: [string, URL][]; license: string };
