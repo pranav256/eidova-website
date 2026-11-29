@@ -35,6 +35,6 @@ export function SiteHeader({ theme, onToggleTheme }: { theme: ThemeMode; onToggl
 }
 
 export function SiteFooter() {
-  return <footer className="site-footer"><p>Eidova <span>v{version}</span><span className="footer-divider">/</span>Open source design tools.</p><nav aria-label="Footer navigation"><a href={sourceUrl}>Source code <ArrowUpRight aria-hidden="true" /></a><a href={sourceUrl + '/blob/main/LICENSE'}>MIT License</a></nav></footer>;
+  return <footer className="site-footer"><p>Eidova <span>v{version}</span><span className="footer-divider">/</span>Open source design tools by <a href="https://pranav256.vercel.app" target="_blank" rel="noopener noreferrer">Pranav PK</a>.</p><nav aria-label="Footer navigation"><a href={sourceUrl}>Source code <ArrowUpRight aria-hidden="true" /></a><a href={sourceUrl + '/blob/main/LICENSE'}>MIT License</a></nav></footer>;
 }
 

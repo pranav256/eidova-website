@@ -54,3 +54,7 @@ Use Vercel's Vite preset, npm run build and output dist. Coordinate the API endp
 ## License
 
 MIT. [NOTICE.md](NOTICE.md) lists component, icon and font notices. Served notices live under public/licenses. Original resource licenses and external build or generation requirements remain with their source files.
+
+## Author
+
+Built by **Pranav PK** (`@pranav256`) — [Portfolio](https://pranav256.vercel.app) · [GitHub](https://github.com/pranav256)
