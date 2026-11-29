@@ -1,4 +1,4 @@
-import type { ThemeMode } from './design-catalog';
+import { defaultDesignSystemId, type ThemeMode } from './design-catalog';
 import palettes from './catalog-themes.json' with { type: 'json' };
 import { playgroundFontKey, playgroundFonts, type LoadedPlaygroundFonts, type PlaygroundFontId } from './playground-fonts';
 
@@ -37,8 +37,8 @@ const moduleExamples: PlaygroundBlock[] = playgroundModules.map(({ kind }) => {
 const escapeHtml = (value: string) => value.replace(/[&<>"']/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]!);
 
 const defaults: Record<ThemeMode, Record<string, string>> = {
-  light: { ...palettes.supabase.modes.light.tokens, ...palettes.supabase.modes.light.siteOverrides },
-  dark: { ...palettes.supabase.modes.dark.tokens, ...palettes.supabase.modes.dark.siteOverrides },
+  light: { ...palettes[defaultDesignSystemId].modes.light.tokens, ...palettes[defaultDesignSystemId].modes.light.siteOverrides },
+  dark: { ...palettes[defaultDesignSystemId].modes.dark.tokens, ...palettes[defaultDesignSystemId].modes.dark.siteOverrides },
 };
 
 function renderBlock(block: PlaygroundBlock, index: number): string {
@@ -110,7 +110,7 @@ ${options.fonts.css}
 @media(hover:hover){.button:not(:disabled):hover{filter:brightness(.94)}summary:hover{text-decoration:underline}}
 @media(prefers-reduced-motion:no-preference){.button{transition:filter .15s ease}.block{animation:module-in .32s ease both;animation-delay:calc(var(--module-order)*25ms)}@keyframes module-in{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}}
 html{scrollbar-width:thin;scrollbar-color:var(--muted-foreground) var(--background)}::-webkit-scrollbar{width:7px;height:7px}::-webkit-scrollbar-track{background:var(--background)}::-webkit-scrollbar-thumb{border:2px solid var(--background);border-radius:8px;background:var(--muted-foreground)}
-</style></head><body><main class="page"><h1 class="sr-only">Interactive components</h1><div class="composition">${moduleExamples.map(renderBlock).join('\n')}</div><footer class="preview-note muted">${escapeHtml(options.themeName)} · ${escapeHtml(options.license ?? palettes.supabase.license)} · Sample interactions stay in your browser.</footer></main>
+</style></head><body><main class="page"><h1 class="sr-only">Interactive components</h1><div class="composition">${moduleExamples.map(renderBlock).join('\n')}</div><footer class="preview-note muted">${escapeHtml(options.themeName)} · ${escapeHtml(options.license ?? palettes[defaultDesignSystemId].license)} · Sample interactions stay in your browser.</footer></main>
 <script>
 const reportHeight=()=>parent.postMessage({type:'eidova-preview-height',height:Math.ceil(document.body.getBoundingClientRect().height)},'*');
 if(typeof ResizeObserver==='function')new ResizeObserver(reportHeight).observe(document.body);

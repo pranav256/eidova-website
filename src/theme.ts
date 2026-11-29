@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { designSystems, resolveDesignSystemId, type DesignSystem, type ThemeMode } from './design-catalog';
+import { defaultDesignSystemId, designSystems, resolveDesignSystemId, type DesignSystem, type ThemeMode } from './design-catalog';
 
 export type { ThemeMode } from './design-catalog';
 export type CatalogTheme = DesignSystem;
@@ -48,19 +48,17 @@ export function appearanceHref(href: string): string {
 export function applyTheme(mode: ThemeMode, save = false): void {
   const root = document.documentElement;
   root.dataset.theme = mode;
-  root.dataset.designSystem = 'supabase';
-  root.dataset.brand = 'eidova-supabase';
   for (const property of paletteProperties) root.style.removeProperty(property);
   const id = readPageTheme();
-  if (id) {
-    const palette = catalogThemes[id].modes[mode];
-    for (const [property, value] of Object.entries({ ...palette.tokens, ...palette.siteOverrides })) {
-      if (!property.startsWith('--font-')) root.style.setProperty(property, value);
-    }
-    root.dataset.pageTheme = id;
-    root.dataset.designSystem = id;
-    root.dataset.brand = 'eidova-catalog';
-  } else delete root.dataset.pageTheme;
+  const effectiveId = id ?? defaultDesignSystemId;
+  const palette = catalogThemes[effectiveId].modes[mode];
+  for (const [property, value] of Object.entries({ ...palette.tokens, ...palette.siteOverrides })) {
+    if (!property.startsWith('--font-')) root.style.setProperty(property, value);
+  }
+  root.dataset.designSystem = effectiveId;
+  root.dataset.brand = id ? 'eidova-catalog' : 'eidova-mistral-ai';
+  if (id) root.dataset.pageTheme = id;
+  else delete root.dataset.pageTheme;
   root.style.colorScheme = mode;
   const background = getComputedStyle(root).getPropertyValue('--background').trim();
   if (background) document.querySelector('meta[name="theme-color"]')?.setAttribute('content', background);

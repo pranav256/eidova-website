@@ -19,7 +19,8 @@ try {
     await page.goto(origin + route + '?mode=' + mode + '&page-theme=eidova-default', { waitUntil: 'networkidle' });
     await page.evaluate(() => document.fonts.ready);
     assert.equal(await page.locator('html').getAttribute('data-theme'), mode);
-    assert.equal(await page.locator('html').getAttribute('data-brand'), 'eidova-supabase');
+    assert.equal(await page.locator('html').getAttribute('data-brand'), 'eidova-mistral-ai');
+    assert.equal(await page.locator('html').getAttribute('data-design-system'), 'mistral-ai');
     assert.equal(await page.locator('.page-theme-picker').count(), route === '/playground' ? 1 : 0);
     assert.equal(await page.locator('a[href*="/showcase"], a[href="/studio"]').count(), 0);
     assert.match(await page.locator('body').evaluate(node => getComputedStyle(node).fontFamily), /Inter/);

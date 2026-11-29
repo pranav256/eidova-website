@@ -6,29 +6,53 @@
 @font-face { font-family: Inter; font-style: normal; font-display: swap; font-weight: 600; src: url("@fontsource/inter/files/inter-latin-600-normal.woff2") format("woff2"); }
 @font-face { font-family: "JetBrains Mono Variable"; font-style: normal; font-display: swap; font-weight: 100 800; src: url("@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2") format("woff2"); }
 :root {
-  --background: #fafafa; --foreground: #171717; --card: #fff; --card-foreground: #171717;
-  --popover: #fff; --popover-foreground: #171717;
-  --primary: #3ecf8e; --primary-foreground: #13281d; --secondary: #f0f0f0; --secondary-foreground: #262626;
-  --muted: #f0f0f0; --muted-foreground: #606060; --accent: #ebebeb; --accent-foreground: #171717;
-  --border: #e2e2e2; --input: #fff; --ring: #217a52; --control-border: #888;
+  --background: #fffaeb;
+  --foreground: #1f1f1f;
+  --card: #fff0c2;
+  --card-foreground: #1f1f1f;
+  --primary: #fa520f;
+  --primary-foreground: #1f1f1f;
+  --secondary: #fff0c2;
+  --secondary-foreground: #1f1f1f;
+  --muted: #fff0c2;
+  --muted-foreground: #3d3d3d;
+  --accent: #fff0c2;
+  --accent-foreground: #1f1f1f;
+  --border: #f0e8c8;
+  --input: #fff0c2;
+  --ring: #1f1f1f;
+  --radius: .125rem;
+  --action: #fa520f;
+  --action-foreground: #1f1f1f;
   --destructive: #b83632; --destructive-foreground: #fff;
-  --success-text: #217a52; --warning-text: #885519; --destructive-text: #b83632;
   --font-inter: Inter; --font-jetbrains: "JetBrains Mono Variable";
   --font-sans: Inter, ui-sans-serif, system-ui, sans-serif; --font-serif: var(--font-sans); --font-display: var(--font-sans);
   --font-mono: "JetBrains Mono Variable", monospace;
-  --radius: .5rem; --radius-sm: .25rem; --radius-md: .375rem; --radius-lg: .5rem; --radius-xl: .75rem;
   --site-header-height: 4.5rem; --control-height: 2.75rem;
   --ease-out: cubic-bezier(.22, 1, .36, 1); --overlay: rgb(0 0 0 / .5);
-  --shadow-menu: 0 0.5rem 2rem #00000014; --shadow-lg: var(--shadow-menu); --shadow-xl: var(--shadow-menu);
+  --shadow-menu: none; --shadow-lg: var(--shadow-menu); --shadow-xl: var(--shadow-menu);
   color-scheme: light;
 }
 :root[data-theme="dark"] {
-  --background: #1c1c1c; --foreground: #f4f4f4; --card: #232323; --card-foreground: #f4f4f4;
-  --popover: #282828; --popover-foreground: #f4f4f4;
-  --secondary: #28282a; --secondary-foreground: #fafafa; --muted: #303030; --muted-foreground: #b3b3bc;
-  --accent: #2a2625; --accent-foreground: #fafafa; --border: #383838; --input: #242424; --ring: #3ecf8e; --control-border: #777;
-  --success-text: #3ecf8e; --warning-text: #e3bf83; --destructive: #e39b93; --destructive-foreground: #251614; --destructive-text: #e9a69f;
-  --shadow-menu: 0 0.5rem 2rem #00000040;
+  --background: oklch(0.17 0.0120 91.58);
+  --foreground: oklch(0.96 0.0120 91.58);
+  --card: oklch(0.22 0.0120 91.58);
+  --card-foreground: oklch(0.96 0.0120 91.58);
+  --primary: #fa520f;
+  --primary-foreground: oklch(0.17 0.0120 91.58);
+  --secondary: oklch(0.28 0.0120 91.58);
+  --secondary-foreground: oklch(0.93 0.0120 91.58);
+  --muted: oklch(0.24 0.0120 91.58);
+  --muted-foreground: oklch(0.74 0.0120 91.58);
+  --accent: oklch(0.31 0.0120 91.58);
+  --accent-foreground: oklch(0.96 0.0120 91.58);
+  --border: oklch(0.43 0.0120 91.58);
+  --input: oklch(0.2 0.0120 91.58);
+  --ring: oklch(0.96 0.0120 91.58);
+  --radius: .125rem;
+  --action: #fa520f;
+  --action-foreground: oklch(0.17 0.0120 91.58);
+  --destructive: #e39b93; --destructive-foreground: #251614;
   color-scheme: dark;
 }
 :root {
@@ -68,7 +92,7 @@
 }
 
 /* The selected palette must outrank either appearance regardless of CSS load order. */
-html:root[data-page-theme] {
+html:root[data-design-system] {
   --font-geist-sans: 'Geist'; --font-geist: 'Geist'; --font-geist-mono: 'Space Mono'; --font-inter-var: 'Inter';
   --font-serif: var(--font-sans);
   --popover: var(--card); --popover-foreground: var(--card-foreground);

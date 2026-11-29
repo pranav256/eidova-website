@@ -38,6 +38,7 @@ const output = '.work/resources';
 await mkdir(output, { recursive: true });
 const browser = await chromium.launch(browserLaunchOptions());
 const errors = [];
+let sharedResourceLink;
 try {
   for (const width of [390, 1440, 1728]) {
     const context = await browser.newContext({ viewport: { width, height: 1000 }, reducedMotion: 'reduce' });
@@ -64,6 +65,7 @@ try {
     };
     await snapshot('directory');
     const search = page.getByRole('searchbox', { name: 'Search resources' });
+    const historyLength = await page.evaluate(() => history.length);
     for (const kind of ['design-systems', 'templates', 'plugins', 'skills', 'catalogs']) {
       await page.getByLabel('Resource type', { exact: true }).selectOption(kind);
       const packages = entries.filter(entry => kind === 'templates' ? ['design-templates', 'templates'].includes(entry.kind) : entry.kind === kind);
@@ -75,6 +77,13 @@ try {
     }
     await page.getByLabel('Resource type', { exact: true }).selectOption('all');
     await search.fill('blog-post');
+    assert.equal(new URL(page.url()).searchParams.get('q'), 'blog-post');
+    assert.equal(new URL(page.url()).searchParams.has('kind'), false);
+    assert.equal(await page.evaluate(() => history.length), historyLength, 'Filtering does not add a history entry for each change');
+    if (width === 1440) {
+      await page.reload({ waitUntil: 'networkidle' });
+      assert.equal(await search.inputValue(), 'blog-post', 'A search survives refresh');
+    }
     const blog = page.locator('.resource-list > li').filter({ has: page.getByRole('heading', { name: 'blog-post', exact: true }) });
     assert.equal(await blog.count(), 1);
     assert.equal(await page.locator('.resource-list').getByRole('heading', { name: 'Blog Post', exact: true }).count(), 0, 'The shared plugin preview is under the template row');
@@ -86,6 +95,14 @@ try {
     const alternateDownload = await page.getByRole('link', { name: 'Download file', exact: true }).getAttribute('href');
     assert.equal(alternateDownload, '/api/resources/plugins/examples-blog-post/file?path=open-design.json');
     assert.equal((await page.request.get(origin + alternateDownload)).status(), 200);
+    sharedResourceLink = await page.getByRole('link', { name: 'Open resource link', exact: true }).getAttribute('href');
+    const resourceUrl = new URL(sharedResourceLink);
+    assert.equal(resourceUrl.searchParams.get('q'), 'blog-post');
+    assert.equal(resourceUrl.searchParams.get('resource-kind'), 'plugins');
+    assert.equal(resourceUrl.searchParams.get('resource'), 'examples-blog-post');
+    await page.evaluate(() => Object.defineProperty(navigator, 'clipboard', { configurable: true, value: { writeText: async value => { window.copiedResourceLink = value; } } }));
+    await page.getByRole('button', { name: 'Copy resource link', exact: true }).click();
+    assert.equal(await page.evaluate(() => window.copiedResourceLink), sharedResourceLink);
     await page.getByRole('button', { name: 'Close reader', exact: true }).click();
     assert.ok(await alternate.evaluate(node => node === document.activeElement));
     await page.getByLabel('Resource type', { exact: true }).selectOption('plugins');
@@ -105,6 +122,9 @@ try {
     await page.getByRole('button', { name: 'Clear resource filters' }).click();
     assert.ok(await search.evaluate(node => node === document.activeElement));
     assert.equal(await page.locator('.resource-list > li').count(), 16);
+    assert.equal(new URL(page.url()).searchParams.has('q'), false);
+    assert.equal(new URL(page.url()).searchParams.has('kind'), false);
+    assert.equal(new URL(page.url()).searchParams.get('mode'), 'light');
     await search.fill('agentic');
     const first = page.locator('.resource-list > li').first();
     const endpoint = `/api/resources/${entries[0].kind}/${entries[0].id}`;
@@ -135,6 +155,12 @@ try {
     await context.close();
   }
   const linked = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+  await linked.goto(sharedResourceLink, { waitUntil: 'networkidle' });
+  await linked.getByRole('dialog', { name: 'Blog Post files', exact: true }).waitFor();
+  assert.equal(await linked.getByRole('searchbox', { name: 'Search resources', exact: true }).inputValue(), 'blog-post');
+  await linked.getByRole('button', { name: 'Close reader', exact: true }).click();
+  assert.equal(new URL(linked.url()).searchParams.has('resource-kind'), false);
+  assert.equal(new URL(linked.url()).searchParams.get('q'), 'blog-post');
   await linked.goto(origin + '/resources?kind=design-systems&resource=bmw&mode=dark', { waitUntil: 'networkidle' });
   await linked.getByRole('dialog', { name: 'BMW files', exact: true }).waitFor();
   assert.equal(await linked.locator('.resource-list > li').count(), 16, 'A deep-linked reader opens without expanding the resource list');

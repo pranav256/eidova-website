@@ -8,7 +8,7 @@ const assetReads = [];
 // Match Vite's raw licenses while exercising actual font files in Node.
 registerHooks({
   resolve(specifier, context, nextResolve) {
-    if (specifier === './playground-fonts') return nextResolve('./playground-fonts.ts', context);
+    if (specifier === './playground-fonts' || specifier === './design-catalog') return nextResolve(specifier + '.ts', context);
     if (specifier.endsWith('?raw')) {
       const resolved = nextResolve(specifier.slice(0, -4), context);
       return { ...resolved, url: resolved.url + '?raw' };
