@@ -1,28 +1,47 @@
 @import "tailwindcss" source(".");
 @import "tw-animate-css";
 @custom-variant dark (&:is([data-theme="dark"] *));
-@font-face { font-family: "Newsreader Variable"; font-style: normal; font-display: swap; font-weight: 200 800; src: url("@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2") format("woff2"); }
-@font-face { font-family: "Newsreader Variable"; font-style: italic; font-display: swap; font-weight: 200 800; src: url("@fontsource-variable/newsreader/files/newsreader-latin-wght-italic.woff2") format("woff2"); }
+@font-face { font-family: Inter; font-style: normal; font-display: swap; font-weight: 400; src: url("@fontsource/inter/files/inter-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: Inter; font-style: normal; font-display: swap; font-weight: 500; src: url("@fontsource/inter/files/inter-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: Inter; font-style: normal; font-display: swap; font-weight: 600; src: url("@fontsource/inter/files/inter-latin-600-normal.woff2") format("woff2"); }
 @font-face { font-family: "JetBrains Mono Variable"; font-style: normal; font-display: swap; font-weight: 100 800; src: url("@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2") format("woff2"); }
-@font-face { font-family: "Geist"; font-style: normal; font-display: swap; font-weight: 400; src: url("@fontsource/geist/files/geist-latin-400-normal.woff2") format("woff2"); }
-@font-face { font-family: "Geist"; font-style: normal; font-display: swap; font-weight: 500; src: url("@fontsource/geist/files/geist-latin-500-normal.woff2") format("woff2"); }
-@font-face { font-family: "Space Grotesk"; font-style: normal; font-display: swap; font-weight: 400; src: url("@fontsource/space-grotesk/files/space-grotesk-latin-400-normal.woff2") format("woff2"); }
-@font-face { font-family: "Space Grotesk"; font-style: normal; font-display: swap; font-weight: 500; src: url("@fontsource/space-grotesk/files/space-grotesk-latin-500-normal.woff2") format("woff2"); }
-@font-face { font-family: "Space Mono"; font-style: normal; font-display: swap; font-weight: 400; src: url("@fontsource/space-mono/files/space-mono-latin-400-normal.woff2") format("woff2"); }
-@font-face { font-family: "Doto"; font-style: normal; font-display: swap; font-weight: 400; src: url("@fontsource/doto/files/doto-latin-400-normal.woff2") format("woff2"); }
-/* User-selected reference tokens; controls use the installed light kit. */
-:root{--background:#f7f4ee;--foreground:#262923;--card:#efede5;--card-foreground:#262923;--popover:#fdfbf7;--popover-foreground:#262923;--primary:#a34e32;--primary-foreground:#fff9f1;--primary-hover:#8e4029;--primary-active:#773722;--primary-text:#98462e;--primary-wash:#a34e320d;--primary-line:#a34e3233;--secondary:#eae6dc;--secondary-foreground:#262923;--muted:#e6e3d9;--muted-foreground:#606457;--accent:#eae6dc;--accent-foreground:#262923;--foreground-secondary:#55594f;--foreground-disabled:#898b81;--border:#26292317;--line-strong:#26292329;--ring:#a34e3266;--success-text:#305b3f;--warning-text:#885519;--destructive:#ad413d;--destructive-foreground:#fff9f1;--destructive-text:#a1322f;--code:#262a25;--code-foreground:#e5e7db;--code-muted:#a1a89b;--code-header:#2e332c;--font-sans:var(--font-inter), Inter, sans-serif;--font-serif:var(--font-newsreader), Newsreader, Georgia, serif;--font-mono:var(--font-jetbrains), "JetBrains Mono", monospace;--radius-sm:.25rem;--radius-md:.5rem;--radius-lg:.75rem;--radius-xl:1rem;--ease-out:cubic-bezier(.22, 1, .36, 1);--shadow-menu:0 .125rem .25rem #26292304, 0 .5rem 1.5rem #26292308, 0 1.5rem 3rem #26292305;--header-background:#f7f4ee;--site-header-height:5.25rem;--lightningcss-light:initial;--lightningcss-dark: ;color-scheme:light;--control:#b0aea5;--field:#fdfdfa}
-:root[data-theme="dark"]{--background:#1b1e1b;--foreground:#ebe9df;--card:#232722;--card-foreground:#ebe9df;--popover:#2a2e28;--popover-foreground:#ebe9df;--primary:#d99070;--primary-foreground:#221a15;--primary-hover:#e4a084;--primary-active:#efb397;--primary-text:#e0a083;--primary-wash:#d9907012;--primary-line:#d9907040;--secondary:#2e332c;--secondary-foreground:#ebe9df;--muted:#34392f;--muted-foreground:#abb1a3;--accent:#2e332c;--accent-foreground:#ebe9df;--foreground-secondary:#c0c5b8;--foreground-disabled:#929789;--border:#ebe9df18;--line-strong:#ebe9df30;--ring:#d9907070;--success-text:#a7c8ad;--warning-text:#e3bf83;--destructive:#e39b93;--destructive-foreground:#251614;--destructive-text:#e9a69f;--code:#141713;--code-header:#20241e;--header-background:#1b1e1b;--shadow-menu:0 .125rem .25rem #0000000d, 0 .5rem 1.5rem #00000017, 0 1.5rem 3rem #0000000d;--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark;--control:#73726c;--field:#1a1918}
 :root {
-  --font-inter: "Inter"; --font-newsreader: "Newsreader Variable"; --font-jetbrains: "JetBrains Mono Variable";
-  --font-display: var(--font-serif); --radius: .75rem; --input: var(--field); --control-border: #898b81; --control-height: 2.75rem;
-  --overlay: rgb(0 0 0 / .5); --shadow-lg: var(--shadow-menu); --shadow-xl: var(--shadow-menu);
-  --space-1: .25rem; --space-2: .5rem; --space-3: .75rem; --space-4: 1rem;
-  --space-5: 1.25rem; --space-6: 1.5rem; --space-7: 1.75rem; --space-8: 2rem;
-  --space-10: 2.5rem; --space-12: 3rem; --space-14: 3.5rem; --space-16: 4rem; --space-20: 5rem; --space-24: 6rem;
+  --background: #fafafa; --foreground: #171717; --card: #fff; --card-foreground: #171717;
+  --popover: #fff; --popover-foreground: #171717;
+  --primary: #3ecf8e; --primary-foreground: #13281d; --secondary: #f0f0f0; --secondary-foreground: #262626;
+  --muted: #f0f0f0; --muted-foreground: #606060; --accent: #ebebeb; --accent-foreground: #171717;
+  --border: #e2e2e2; --input: #fff; --ring: #217a52; --control-border: #888;
+  --destructive: #b83632; --destructive-foreground: #fff;
+  --success-text: #217a52; --warning-text: #885519; --destructive-text: #b83632;
+  --font-inter: Inter; --font-jetbrains: "JetBrains Mono Variable";
+  --font-sans: Inter, ui-sans-serif, system-ui, sans-serif; --font-serif: var(--font-sans); --font-display: var(--font-sans);
+  --font-mono: "JetBrains Mono Variable", monospace;
+  --radius: .5rem; --radius-sm: .25rem; --radius-md: .375rem; --radius-lg: .5rem; --radius-xl: .75rem;
+  --site-header-height: 4.5rem; --control-height: 2.75rem;
+  --ease-out: cubic-bezier(.22, 1, .36, 1); --overlay: rgb(0 0 0 / .5);
+  --shadow-menu: 0 0.5rem 2rem #00000014; --shadow-lg: var(--shadow-menu); --shadow-xl: var(--shadow-menu);
+  color-scheme: light;
 }
-:root[data-theme="dark"] { --control-border: var(--control); }
-:root[data-page-theme] { --code: var(--card); --code-foreground: var(--card-foreground); --code-muted: var(--muted-foreground); --code-header: var(--secondary); }
+:root[data-theme="dark"] {
+  --background: #1c1c1c; --foreground: #f4f4f4; --card: #232323; --card-foreground: #f4f4f4;
+  --popover: #282828; --popover-foreground: #f4f4f4;
+  --secondary: #28282a; --secondary-foreground: #fafafa; --muted: #303030; --muted-foreground: #b3b3bc;
+  --accent: #2a2625; --accent-foreground: #fafafa; --border: #383838; --input: #242424; --ring: #3ecf8e; --control-border: #777;
+  --success-text: #3ecf8e; --warning-text: #e3bf83; --destructive: #e39b93; --destructive-foreground: #251614; --destructive-text: #e9a69f;
+  --shadow-menu: 0 0.5rem 2rem #00000040;
+  color-scheme: dark;
+}
+:root {
+  --action: var(--primary); --action-foreground: var(--primary-foreground);
+  --primary-hover: color-mix(in srgb, var(--action) 88%, var(--foreground));
+  --primary-active: color-mix(in srgb, var(--action) 80%, var(--foreground));
+  --primary-text: var(--foreground); --primary-wash: color-mix(in srgb, var(--action) 10%, transparent);
+  --primary-line: color-mix(in srgb, var(--action) 36%, transparent);
+  --field: var(--input); --control: var(--control-border); --line-strong: var(--border);
+  --foreground-secondary: var(--muted-foreground); --foreground-disabled: var(--muted-foreground);
+  --header-background: var(--background); --code: var(--card); --code-foreground: var(--foreground);
+  --code-muted: var(--muted-foreground); --code-header: var(--secondary);
+}
 @theme static {
   --text-xs: .75rem; --text-sm: .875rem; --text-base: 1rem; --text-lg: 1.25rem; --text-xl: 1.5rem;
   --leading-normal: 1.5; --leading-relaxed: 1.75;
@@ -38,7 +57,7 @@
   --color-destructive: var(--destructive); --color-destructive-foreground: var(--destructive-foreground);
   --color-border: var(--border); --color-input: var(--input); --color-ring: var(--ring); --color-control-border: var(--control-border);
   --font-sans: var(--font-inter), Inter, sans-serif;
-  --font-serif: var(--font-newsreader), Newsreader, Georgia, serif;
+  --font-serif: var(--font-sans);
   --font-mono: var(--font-jetbrains), "JetBrains Mono", monospace;
   --radius-sm: .25rem; --radius-md: .5rem; --radius-lg: .75rem; --radius-xl: 1rem;
 }
@@ -46,4 +65,20 @@
   * { @apply border-border; }
   html { font-family: var(--font-sans); line-height: var(--leading-normal); }
   body { @apply bg-background text-foreground antialiased; }
+}
+
+/* The selected palette must outrank either appearance regardless of CSS load order. */
+html:root[data-page-theme] {
+  --font-geist-sans: 'Geist'; --font-geist: 'Geist'; --font-geist-mono: 'Space Mono'; --font-inter-var: 'Inter';
+  --font-serif: var(--font-sans);
+  --popover: var(--card); --popover-foreground: var(--card-foreground);
+  --field: var(--input); --control: var(--muted-foreground); --control-border: var(--muted-foreground);
+  --header-background: var(--background); --line-strong: var(--border);
+  --foreground-secondary: var(--muted-foreground); --foreground-disabled: color-mix(in srgb, var(--foreground) 48%, var(--background));
+  --primary-text: var(--foreground); --primary-hover: color-mix(in srgb, var(--action) 88%, var(--action-foreground));
+  --primary-active: color-mix(in srgb, var(--action) 80%, var(--action-foreground));
+  --primary-wash: color-mix(in srgb, var(--action) 10%, transparent); --primary-line: color-mix(in srgb, var(--action) 36%, transparent);
+  --success-text: var(--foreground); --warning-text: var(--foreground); --destructive-text: var(--foreground);
+  --code: var(--card); --code-foreground: var(--card-foreground); --code-muted: var(--muted-foreground); --code-header: var(--secondary);
+  --shadow-menu: none;
 }

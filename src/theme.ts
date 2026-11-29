@@ -4,10 +4,12 @@ import { designSystems, resolveDesignSystemId, type DesignSystem, type ThemeMode
 export type { ThemeMode } from './design-catalog';
 export type CatalogTheme = DesignSystem;
 export const catalogThemes = designSystems;
-export const pageThemeOwners = Object.fromEntries(Object.entries(catalogThemes).map(([id], index, entries) => [
-  id,
-  entries.slice(0, index).find(([other]) => JSON.stringify(catalogThemes[other].modes) === JSON.stringify(catalogThemes[id].modes))?.[0] ?? id,
-])) as Record<string, string>;
+const paletteOwners = new Map<string, string>();
+export const pageThemeOwners = Object.fromEntries(Object.entries(catalogThemes).map(([id, theme]) => {
+  const key = JSON.stringify(theme.modes);
+  if (!paletteOwners.has(key)) paletteOwners.set(key, id);
+  return [id, paletteOwners.get(key)!];
+}));
 const modeKey = 'eidova-theme';
 const pageThemeKey = 'eidova-page-theme';
 const appearanceEvent = 'eidova-appearance-change';
@@ -46,13 +48,15 @@ export function appearanceHref(href: string): string {
 export function applyTheme(mode: ThemeMode, save = false): void {
   const root = document.documentElement;
   root.dataset.theme = mode;
-  root.dataset.designSystem = 'minimal-light';
-  root.dataset.brand = 'eidova-paper';
+  root.dataset.designSystem = 'supabase';
+  root.dataset.brand = 'eidova-supabase';
   for (const property of paletteProperties) root.style.removeProperty(property);
   const id = readPageTheme();
   if (id) {
     const palette = catalogThemes[id].modes[mode];
-    for (const [property, value] of Object.entries({ ...palette.tokens, ...palette.siteOverrides })) root.style.setProperty(property, value);
+    for (const [property, value] of Object.entries({ ...palette.tokens, ...palette.siteOverrides })) {
+      if (!property.startsWith('--font-')) root.style.setProperty(property, value);
+    }
     root.dataset.pageTheme = id;
     root.dataset.designSystem = id;
     root.dataset.brand = 'eidova-catalog';

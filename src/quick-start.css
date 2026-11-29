@@ -1,0 +1,17 @@
+.docs-command { min-width: 0; padding: 1.25rem; background: var(--card); border: .0625rem solid var(--border); border-radius: .75rem; }
+.docs-command pre { margin-block: 1rem; padding: 1rem; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; border: .0625rem solid var(--border); border-radius: .5rem; background: var(--background); font-size: .8125rem; line-height: 1.7; }
+.docs-command pre code { font-size: inherit; }
+.docs-command > p { margin-bottom: .75rem; }
+.docs-field { display: flex; flex-direction: column; gap: .5rem; min-width: 0; color: var(--foreground); font: 500 .8125rem/1.5 var(--font-sans); }
+.docs-field select { width: 100%; min-height: 2.75rem; padding: .5rem .75rem; border: .0625rem solid var(--control-border, var(--border)); border-radius: .5rem; background: var(--input, var(--background)); color: var(--foreground); font: inherit; }
+.quick-start { display: grid; gap: 1rem; }
+.quick-start-clients { min-width: 0; margin: 0; padding: 0; border: 0; }
+.quick-start-clients legend { margin-bottom: .625rem; padding: 0; color: var(--foreground); font-size: .8125rem; font-weight: 500; }
+.quick-start-options { display: flex; flex-wrap: wrap; gap: .5rem; }
+.quick-start-option { position: relative; cursor: pointer; }
+.quick-start-option span { display: flex; align-items: center; justify-content: center; min-height: 2.75rem; padding: .5rem .75rem; border: .0625rem solid var(--border); border-radius: .5rem; background: var(--background); color: var(--muted-foreground); font-size: .8125rem; line-height: 1.5; }
+.quick-start-option input:checked + span { border-color: var(--primary); background: var(--secondary); color: var(--foreground); }
+.quick-start-option input:focus-visible + span { outline: .125rem solid var(--ring, var(--primary)); outline-offset: .1875rem; }
+.quick-start .quick-start-instructions, .quick-start pre { margin: 0; }
+@media (hover: hover) { .quick-start-option:hover span { border-color: var(--primary); color: var(--foreground); } }
+@media (max-width: 36rem) { .docs-command { padding: 1rem; } }

@@ -1,6 +1,5 @@
 import { useEffect, useState, type FormEvent } from 'react';
-import families from '../design-families.json';
-import { catalogThemes } from '../theme';
+import sources from './source-catalog.json';
 import './specimen.css';
 
 type Kit = typeof import('./kits/monochrome-industrial');
@@ -14,9 +13,9 @@ export function SpecimenPage({ id, compact=false }: { id:string; compact?:boolea
   const [invite,setInvite]=useState(false);
   const [email,setEmail]=useState('');
   const [members,setMembers]=useState([{name:'Alex Morgan',role:'Owner'},{name:'Sam Chen',role:'Editor'}]);
-  const family=families.find(item=>item.representative===id);
-  useEffect(()=>{let disposed=false;const load=loaders[`./kits/${id}/index.ts`];if(!load||!catalogThemes[id]){setFailed(true);return;}const mode=catalogThemes[id].scheme;document.documentElement.dataset.theme=mode;document.documentElement.classList.toggle('dark',mode==='dark');load().then(value=>{if(!disposed)setKit(value);}).catch(()=>{if(!disposed)setFailed(true);});return()=>{disposed=true;};},[id]);
-  if(failed||!family||!catalogThemes[id]) return <main className="specimen-error"><h1>Preview unavailable</h1><p>Return to the catalog and choose another family.</p><a href="/">Open theme catalog</a></main>;
+  const source=sources.find(item=>item.id===id);
+  useEffect(()=>{let disposed=false;const load=loaders[`./kits/${id}/index.ts`];if(!load||!source){setFailed(true);return;}const mode=source.scheme;document.documentElement.dataset.theme=mode;document.documentElement.classList.toggle('dark',mode==='dark');load().then(value=>{if(!disposed)setKit(value);}).catch(()=>{if(!disposed)setFailed(true);});return()=>{disposed=true;};},[id]);
+  if(failed||!source) return <main className="specimen-error"><h1>Preview unavailable</h1><p>Return to the catalog and choose another family.</p><a href="/">Open theme catalog</a></main>;
   if(!kit) return <p className="specimen-error" role="status">Loading component preview…</p>;
   const {Button,Input,Card,CardHeader,CardTitle,CardDescription,CardContent,CardFooter,Dialog,DialogTrigger,DialogContent,DialogHeader,DialogTitle,DialogDescription,Table,TableHeader,TableBody,TableRow,TableHead,TableCell,Sidebar,SidebarHeader,SidebarContent,SidebarGroup,SidebarItem,SidebarFooter}=kit;
   function save(event:FormEvent) {event.preventDefault();setSaved(true);}
@@ -29,7 +28,7 @@ export function SpecimenPage({ id, compact=false }: { id:string; compact?:boolea
   return <>
     <style>{kit.css}</style>
     {compact?<main className="specimen-demo"><h1 style={{fontFamily:kit.headingFont}}>Workspace settings</h1><p>Acme Studio · Sample workspace</p>{details}</main>:<div className="specimen-page">
-      <header className="specimen-meta"><a href="/" target="_top">Theme catalog</a><span>{family.title} · {catalogThemes[id].title} · Sample workspace</span></header>
+      <header className="specimen-meta"><a href="/" target="_top">Theme catalog</a><span>{source.familyTitle} · {source.title} · Sample workspace</span></header>
       <div className="specimen-shell">
         <Sidebar className="specimen-nav" aria-label="Sample workspace navigation">
           <SidebarHeader>Acme Studio</SidebarHeader>

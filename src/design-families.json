@@ -2,7 +2,7 @@
   {
     "id": "precision",
     "title": "Precision",
-    "representative": "linear",
+    "representative": "linear-quality",
     "description": "Compact controls, fine dividers and restrained type for working tools.",
     "axes": [
       "compact spacing",
@@ -15,19 +15,14 @@
     ],
     "tradeoff": "Compact controls need careful touch spacing.",
     "variants": [
-      "linear-quality",
-      "precision-light",
-      "figma",
       "vercel",
-      "supabase",
-      "stripe",
-      "corporate-fintech"
+      "supabase"
     ]
   },
   {
     "id": "editorial",
     "title": "Editorial",
-    "representative": "editorial-dark",
+    "representative": "notion",
     "description": "Serif headlines, generous reading space and quiet controls.",
     "axes": [
       "serif headings",
@@ -39,14 +34,12 @@
       "Content interfaces"
     ],
     "tradeoff": "Serif headings are less suited to dense numeric controls.",
-    "variants": [
-      "notion"
-    ]
+    "variants": []
   },
   {
     "id": "marketplace",
     "title": "Marketplace",
-    "representative": "light-marketplace",
+    "representative": "airbnb",
     "description": "Roomy controls, open cards and welcoming rounded shapes.",
     "axes": [
       "roomy controls",
@@ -59,14 +52,13 @@
     ],
     "tradeoff": "Roomy controls show fewer records at once.",
     "variants": [
-      "airbnb",
       "apple"
     ]
   },
   {
     "id": "tactile",
     "title": "Tactile",
-    "representative": "tactile-minimal",
+    "representative": "inset-dark",
     "description": "Inset edges, layered shadows and controls with physical depth.",
     "axes": [
       "inset borders",
@@ -79,15 +71,13 @@
     ],
     "tradeoff": "Shadows need consistent surface contrast. Optional audio may be unavailable.",
     "variants": [
-      "pillow-light",
-      "inset-dark",
       "beam-custom"
     ]
   },
   {
     "id": "industrial",
     "title": "Industrial",
-    "representative": "monochrome-industrial",
+    "representative": "tv-style",
     "description": "Square geometry, strong rules and geometric typography.",
     "axes": [
       "square corners",
@@ -99,9 +89,7 @@
       "Instrument interfaces"
     ],
     "tradeoff": "Keep decorative Doto type in titles, with the existing body fonts for reading.",
-    "variants": [
-      "tv-style"
-    ]
+    "variants": []
   },
   {
     "id": "glass",
@@ -119,48 +107,355 @@
     ],
     "tradeoff": "Contrast depends on the backdrop; blur adds rendering cost.",
     "variants": [
-      "midnight-glass",
-      "cinematic-dark",
       "lumen-dark"
     ]
   },
   {
-    "id": "neutral",
-    "title": "Neutral",
-    "representative": "minimal-light",
-    "description": "Quiet surfaces, balanced spacing and unobtrusive controls.",
+    "id": "bundled-professional-corporate",
+    "title": "Professional & Corporate",
+    "representative": "ant",
+    "description": "Professional & Corporate themes adapted from bundled source palettes, typography and corner geometry.",
     "axes": [
-      "balanced spacing",
-      "subtle elevation",
-      "medium corners"
+      "source palette",
+      "source typography",
+      "source corner geometry"
     ],
     "useCases": [
-      "Existing brands",
-      "Unobtrusive settings and forms"
+      "Professional & Corporate interfaces"
     ],
-    "tradeoff": "Quiet surfaces provide less visual emphasis by default.",
+    "tradeoff": "React uses the shared Minimal Light scaffold with source tokens. Read the original source preview and DESIGN.md for distinctive composition, materials and font licensing.",
+    "variants": []
+  },
+  {
+    "id": "bundled-productivity-saas",
+    "title": "Productivity & SaaS",
+    "representative": "arc",
+    "description": "Productivity & SaaS themes adapted from bundled source palettes, typography and corner geometry.",
+    "axes": [
+      "source palette",
+      "source typography",
+      "source corner geometry"
+    ],
+    "useCases": [
+      "Productivity & SaaS interfaces"
+    ],
+    "tradeoff": "React uses the shared Minimal Light scaffold with source tokens. Read the original source preview and DESIGN.md for distinctive composition, materials and font licensing.",
     "variants": [
-      "neutral-monochrome"
+      "discord",
+      "duolingo",
+      "resend"
     ]
   },
   {
-    "id": "expressive",
-    "title": "Expressive",
-    "representative": "vibrant-dark",
-    "description": "Emphatic controls, layered surfaces and a stronger visual rhythm.",
+    "id": "bundled-creative-artistic",
+    "title": "Creative & Artistic",
+    "representative": "artistic",
+    "description": "Creative & Artistic themes adapted from bundled source palettes, typography and corner geometry.",
     "axes": [
-      "emphatic control weight",
-      "layered surfaces",
-      "pronounced elevation"
+      "source palette",
+      "source typography",
+      "source corner geometry"
     ],
     "useCases": [
-      "Prominent primary actions",
-      "Expressive interfaces"
+      "Creative & Artistic interfaces"
     ],
-    "tradeoff": "Keep status colors distinct from the primary action color.",
+    "tradeoff": "React uses the shared Minimal Light scaffold with source tokens. Read the original source preview and DESIGN.md for distinctive composition, materials and font licensing.",
     "variants": [
-      "dark-orange",
-      "metal-fx-chromatic"
+      "cosmic",
+      "doodle"
     ]
+  },
+  {
+    "id": "bundled-fintech-crypto",
+    "title": "Fintech & Crypto",
+    "representative": "binance",
+    "description": "Fintech & Crypto themes adapted from bundled source palettes, typography and corner geometry.",
+    "axes": [
+      "source palette",
+      "source typography",
+      "source corner geometry"
+    ],
+    "useCases": [
+      "Fintech & Crypto interfaces"
+    ],
+    "tradeoff": "React uses the shared Minimal Light scaffold with source tokens. Read the original source preview and DESIGN.md for distinctive composition, materials and font licensing.",
+    "variants": [
+      "kraken"
+    ]
+  },
+  {
+    "id": "bundled-bold-expressive",
+    "title": "Bold & Expressive",
+    "representative": "brutalism",
+    "description": "Bold & Expressive themes adapted from bundled source palettes, typography and corner geometry.",
+    "axes": [
+      "source palette",
+      "source typography",
+      "source corner geometry"
+    ],
+    "useCases": [
+      "Bold & Expressive interfaces"
+    ],
+    "tradeoff": "React uses the shared Minimal Light scaffold with source tokens. Read the original source preview and DESIGN.md for distinctive composition, materials and font licensing.",
+    "variants": [
+      "dramatic",
+      "expressive"
+    ]
+  },
+  {
+    "id": "bundled-ai-llm",
+    "title": "AI & LLM",
+    "representative": "claude",
+    "description": "AI & LLM themes adapted from bundled source palettes, typography and corner geometry.",
+    "axes": [
+      "source palette",
+      "source typography",
+      "source corner geometry"
+    ],
+    "useCases": [
+      "AI & LLM interfaces"
+    ],
+    "tradeoff": "React uses the shared Minimal Light scaffold with source tokens. Read the original source preview and DESIGN.md for distinctive composition, materials and font licensing.",
+    "variants": [
+      "huggingface",
+      "mistral-ai",
+      "openai",
+      "replicate"
+    ]
+  },
+  {
+    "id": "bundled-design-creative",
+    "title": "Design & Creative",
+    "representative": "clay",
+    "description": "Design & Creative themes adapted from bundled source palettes, typography and corner geometry.",
+    "axes": [
+      "source palette",
+      "source typography",
+      "source corner geometry"
+    ],
+    "useCases": [
+      "Design & Creative interfaces"
+    ],
+    "tradeoff": "React uses the shared Minimal Light scaffold with source tokens. Read the original source preview and DESIGN.md for distinctive composition, materials and font licensing.",
+    "variants": [
+      "framer",
+      "miro"
+    ]
+  },
+  {
+    "id": "bundled-backend-data",
+    "title": "Backend & Data",
+    "representative": "clickhouse",
+    "description": "Backend & Data themes adapted from bundled source palettes, typography and corner geometry.",
+    "axes": [
+      "source palette",
+      "source typography",
+      "source corner geometry"
+    ],
+    "useCases": [
+      "Backend & Data interfaces"
+    ],
+    "tradeoff": "React uses the shared Minimal Light scaffold with source tokens. Read the original source preview and DESIGN.md for distinctive composition, materials and font licensing.",
+    "variants": [
+      "hashicorp",
+      "mongodb",
+      "sentry"
+    ]
+  },
+  {
+    "id": "bundled-developer-tools",
+    "title": "Developer Tools",
+    "representative": "cursor",
+    "description": "Developer Tools themes adapted from bundled source palettes, typography and corner geometry.",
+    "axes": [
+      "source palette",
+      "source typography",
+      "source corner geometry"
+    ],
+    "useCases": [
+      "Developer Tools interfaces"
+    ],
+    "tradeoff": "React uses the shared Minimal Light scaffold with source tokens. Read the original source preview and DESIGN.md for distinctive composition, materials and font licensing.",
+    "variants": [
+      "raycast"
+    ]
+  },
+  {
+    "id": "bundled-retro-nostalgic",
+    "title": "Retro & Nostalgic",
+    "representative": "dithered",
+    "description": "Retro & Nostalgic themes adapted from bundled source palettes, typography and corner geometry.",
+    "axes": [
+      "source palette",
+      "source typography",
+      "source corner geometry"
+    ],
+    "useCases": [
+      "Retro & Nostalgic interfaces"
+    ],
+    "tradeoff": "React uses the shared Minimal Light scaffold with source tokens. Read the original source preview and DESIGN.md for distinctive composition, materials and font licensing.",
+    "variants": []
+  },
+  {
+    "id": "bundled-automotive",
+    "title": "Automotive",
+    "representative": "ferrari",
+    "description": "Automotive themes adapted from bundled source palettes, typography and corner geometry.",
+    "axes": [
+      "source palette",
+      "source typography",
+      "source corner geometry"
+    ],
+    "useCases": [
+      "Automotive interfaces"
+    ],
+    "tradeoff": "React uses the shared Minimal Light scaffold with source tokens. Read the original source preview and DESIGN.md for distinctive composition, materials and font licensing.",
+    "variants": []
+  },
+  {
+    "id": "bundled-morphism-effects",
+    "title": "Morphism & Effects",
+    "representative": "glassmorphism",
+    "description": "Morphism & Effects themes adapted from bundled source palettes, typography and corner geometry.",
+    "axes": [
+      "source palette",
+      "source typography",
+      "source corner geometry"
+    ],
+    "useCases": [
+      "Morphism & Effects interfaces"
+    ],
+    "tradeoff": "React uses the shared Minimal Light scaffold with source tokens. Read the original source preview and DESIGN.md for distinctive composition, materials and font licensing.",
+    "variants": []
+  },
+  {
+    "id": "bundled-editorial-print",
+    "title": "Editorial & Print",
+    "representative": "kami",
+    "description": "Editorial & Print themes adapted from bundled source palettes, typography and corner geometry.",
+    "axes": [
+      "source palette",
+      "source typography",
+      "source corner geometry"
+    ],
+    "useCases": [
+      "Editorial & Print interfaces"
+    ],
+    "tradeoff": "React uses the shared Minimal Light scaffold with source tokens. Read the original source preview and DESIGN.md for distinctive composition, materials and font licensing.",
+    "variants": []
+  },
+  {
+    "id": "bundled-layout-structure",
+    "title": "Layout & Structure",
+    "representative": "levels",
+    "description": "Layout & Structure themes adapted from bundled source palettes, typography and corner geometry.",
+    "axes": [
+      "source palette",
+      "source typography",
+      "source corner geometry"
+    ],
+    "useCases": [
+      "Layout & Structure interfaces"
+    ],
+    "tradeoff": "React uses the shared Minimal Light scaffold with source tokens. Read the original source preview and DESIGN.md for distinctive composition, materials and font licensing.",
+    "variants": []
+  },
+  {
+    "id": "bundled-media-consumer",
+    "title": "Media & Consumer",
+    "representative": "nvidia",
+    "description": "Media & Consumer themes adapted from bundled source palettes, typography and corner geometry.",
+    "axes": [
+      "source palette",
+      "source typography",
+      "source corner geometry"
+    ],
+    "useCases": [
+      "Media & Consumer interfaces"
+    ],
+    "tradeoff": "React uses the shared Minimal Light scaffold with source tokens. Read the original source preview and DESIGN.md for distinctive composition, materials and font licensing.",
+    "variants": [
+      "playstation",
+      "spotify"
+    ]
+  },
+  {
+    "id": "bundled-themed-unique",
+    "title": "Themed & Unique",
+    "representative": "pacman",
+    "description": "Themed & Unique themes adapted from bundled source palettes, typography and corner geometry.",
+    "axes": [
+      "source palette",
+      "source typography",
+      "source corner geometry"
+    ],
+    "useCases": [
+      "Themed & Unique interfaces"
+    ],
+    "tradeoff": "React uses the shared Minimal Light scaffold with source tokens. Read the original source preview and DESIGN.md for distinctive composition, materials and font licensing.",
+    "variants": [
+      "tetris"
+    ]
+  },
+  {
+    "id": "bundled-e-commerce-retail",
+    "title": "E-Commerce & Retail",
+    "representative": "shopify",
+    "description": "E-Commerce & Retail themes adapted from bundled source palettes, typography and corner geometry.",
+    "axes": [
+      "source palette",
+      "source typography",
+      "source corner geometry"
+    ],
+    "useCases": [
+      "E-Commerce & Retail interfaces"
+    ],
+    "tradeoff": "React uses the shared Minimal Light scaffold with source tokens. Read the original source preview and DESIGN.md for distinctive composition, materials and font licensing.",
+    "variants": [
+      "starbucks"
+    ]
+  },
+  {
+    "id": "bundled-design-templates",
+    "title": "Design templates",
+    "representative": "template-html-ppt-aurora",
+    "description": "Design templates themes adapted from bundled source palettes, typography and corner geometry.",
+    "axes": [
+      "source palette",
+      "source typography",
+      "source corner geometry"
+    ],
+    "useCases": [
+      "Design templates interfaces"
+    ],
+    "tradeoff": "React uses the shared Minimal Light scaffold with source tokens. Read the original source preview and DESIGN.md for distinctive composition, materials and font licensing.",
+    "variants": [
+      "template-html-ppt-blueprint",
+      "template-html-ppt-catppuccin-mocha",
+      "template-html-ppt-editorial-serif",
+      "template-html-ppt-gruvbox-dark",
+      "template-html-ppt-midcentury",
+      "template-html-ppt-rose-pine",
+      "template-html-ppt-soft-pastel",
+      "template-html-ppt-solarized-light",
+      "template-html-ppt-terminal-green",
+      "template-html-ppt-vaporwave"
+    ]
+  },
+  {
+    "id": "bundled-examples",
+    "title": "examples",
+    "representative": "plugin-examples-html-ppt-hermes-cyber-terminal",
+    "description": "examples themes adapted from bundled source palettes, typography and corner geometry.",
+    "axes": [
+      "source palette",
+      "source typography",
+      "source corner geometry"
+    ],
+    "useCases": [
+      "examples interfaces"
+    ],
+    "tradeoff": "React uses the shared Minimal Light scaffold with source tokens. Read the original source preview and DESIGN.md for distinctive composition, materials and font licensing.",
+    "variants": []
   }
 ]

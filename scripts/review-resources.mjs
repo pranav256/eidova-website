@@ -5,8 +5,8 @@ import { browserLaunchOptions, mcpFile } from './verification-config.mjs';
 import AxeBuilder from '@axe-core/playwright';
 
 const origin = process.env.REVIEW_URL || 'http://127.0.0.1:5512';
-const { entries } = JSON.parse(await readFile('src/resource-catalog.json', 'utf8'));
 const themes = JSON.parse(await readFile('src/catalog-themes.json', 'utf8'));
+const { entries } = JSON.parse(await readFile('src/resource-catalog.json', 'utf8'));
 const upstream = JSON.parse(await readFile(mcpFile('content/eidova/index.json'), 'utf8'));
 const ids = list => list.map(entry => entry.kind + '/' + entry.id).sort();
 const distinct = list => {
@@ -24,11 +24,13 @@ const countText = (shown, list) => {
   return `Showing ${Math.min(shown, unique)} of ${unique} resources${unique < list.length ? ` \u00b7 ${list.length} source packages` : ''}`;
 };
 assert.deepEqual(ids(entries), ids(upstream.entries));
-assert.equal(new Set(ids(entries)).size, 784);
-assert.equal(browseEntries.length, 719, 'Only exact preview and companion asset copies share a browse row');
+assert.equal(new Set(ids(entries)).size, 783);
+assert.equal(browseEntries.length, 718, 'Only exact preview and companion asset copies share a browse row');
+assert.ok(entries.every(entry => typeof entry.purpose === 'string' && entry.purpose.trim() && !/^Bundled\b/.test(entry.purpose)), 'Every resource explains its purpose instead of package provenance');
+assert.deepEqual(entries.map(entry => entry.description), upstream.entries.map(entry => entry.description), 'Original package descriptions remain intact');
 const designSystems = entries.filter(entry => entry.kind === 'design-systems');
 assert.equal(designSystems.length, 152);
-assert.ok(designSystems.every(entry => themes[entry.id]), 'Every Library design system has a page palette');
+assert.equal(Object.keys(themes).length, 62, 'Only approved themes are selectable; original source packages remain available');
 const metadata = await readFile('dist/resources/index.html', 'utf8');
 assert.ok(metadata.includes('rel="canonical" href="https://eidova.vercel.app/resources"'));
 assert.equal((metadata.match(/<li><a href="\/api\/resources\//g) || []).length, entries.length);
@@ -50,14 +52,10 @@ try {
     assert.equal(await page.locator('.result-count').textContent(), countText(32, entries));
     await page.getByRole('button', { name: 'Show all resources', exact: true }).click();
     assert.deepEqual(await page.locator('.resource-list h2').allTextContents(), browseEntries.map(entry => entry.name));
+    assert.deepEqual(await page.locator('.resource-list .resource-description').allTextContents(), browseEntries.map(entry => entry.purpose));
+    assert.equal(await page.locator('.resource-list .resource-original-description').count(), entries.length, 'Full original descriptions remain in Details for every source package');
     assert.equal(await page.locator('.resource-list .resource-uri code').count(), entries.length, 'Every source package remains accessible in its row or source options');
-    if (width === 390) for (const entry of designSystems) {
-      const index = browseEntries.indexOf(entry);
-      const apply = page.locator('.resource-list > li').nth(index).getByRole('link', { name: 'Apply page palette', exact: true });
-      const target = new URL(await apply.getAttribute('href'), origin);
-      assert.equal(target.searchParams.get('page-theme'), entry.id);
-      assert.equal(target.searchParams.get('mode'), 'light');
-    }
+    assert.equal(await page.locator('.resource-list .resource-links a[href*="page-theme="]').count(), 0, 'Palette changes are kept in Playground');
     assert.equal(await page.locator('.result-count').textContent(), countText(browseEntries.length, entries));
     assert.equal(await page.getByRole('button', { name: 'Show more resources', exact: true }).count(), 0);
     assert.equal(await page.locator('.site-header a[href^="/resources"]').first().getAttribute('aria-current'), 'page');
@@ -96,8 +94,11 @@ try {
     await search.fill('clinical-case-report');
     assert.equal(await page.locator('.resource-list > li').count(), 2, 'Packages with unique companion examples stay separate');
     await search.fill('agentic');
-    const matching = distinct(entries.filter(entry => `${entry.id} ${entry.name} ${entry.category} ${entry.description}`.toLowerCase().includes('agentic')));
+    const matching = distinct(entries.filter(entry => `${entry.id} ${entry.name} ${entry.category} ${entry.purpose} ${entry.description}`.toLowerCase().includes('agentic')));
     assert.equal(await page.locator('.resource-list > li').count(), Math.min(16, matching.length));
+    await search.fill('parchment');
+    const purposeMatches = distinct(entries.filter(entry => `${entry.id} ${entry.name} ${entry.category} ${entry.purpose} ${entry.description}`.toLowerCase().includes('parchment')));
+    assert.deepEqual(await page.locator('.resource-list h2').allTextContents(), purposeMatches.slice(0, 16).map(entry => entry.name), 'Purpose descriptions are searchable');
     await search.fill('no-such-resource-zzzzzzzz');
     await page.getByRole('heading', { name: 'No matching resources.' }).waitFor();
     assert.deepEqual((await new AxeBuilder({ page }).analyze()).violations, []);
@@ -137,20 +138,14 @@ try {
   await linked.goto(origin + '/resources?kind=design-systems&resource=bmw&mode=dark', { waitUntil: 'networkidle' });
   await linked.getByRole('dialog', { name: 'BMW files', exact: true }).waitFor();
   assert.equal(await linked.locator('.resource-list > li').count(), 16, 'A deep-linked reader opens without expanding the resource list');
-  const applyTarget = new URL(await linked.getByRole('link', { name: 'Apply BMW palette to page', exact: true }).getAttribute('href'), origin);
-  assert.equal(applyTarget.searchParams.get('page-theme'), 'bmw');
-  assert.equal(applyTarget.searchParams.get('mode'), 'dark');
-  await linked.getByRole('link', { name: 'Apply BMW palette to page', exact: true }).click();
-  await linked.waitForURL(url => url.searchParams.get('page-theme') === 'bmw');
-  assert.equal(await linked.locator('html').getAttribute('data-page-theme'), 'bmw');
-  await linked.getByRole('searchbox', { name: 'Search themes', exact: true }).fill('bmw');
-  await linked.getByRole('button', { name: 'Preview & HTML: BMW', exact: true }).click();
-  await linked.getByRole('button', { name: 'Use theme', exact: true }).click();
-  await linked.getByRole('link', { name: 'Read source files', exact: true }).click();
-  await linked.getByRole('dialog', { name: 'BMW files', exact: true }).waitFor();
+  assert.equal(await linked.getByRole('dialog').getByRole('link', { name: /palette to page/i }).count(), 0, 'Palette changes are kept in Playground');
+  assert.equal(await linked.locator('.resource-list').getByRole('link', { name: /palette/i }).count(), 0, 'Resource rows do not offer a second palette chooser');
   await linked.getByRole('button', { name: 'Close reader', exact: true }).click();
   assert.equal(new URL(linked.url()).searchParams.has('resource'), false);
   assert.ok(await linked.getByRole('searchbox', { name: 'Search resources', exact: true }).evaluate(node => node === document.activeElement));
+  await linked.goto(origin + '/resources?kind=design-systems&resource=apple&mode=dark', { waitUntil: 'networkidle' });
+  await linked.getByRole('dialog', { name: 'Apple files', exact: true }).waitFor();
+  assert.equal(await linked.getByRole('dialog').getByRole('link', { name: /palette to page/i }).count(), 0);
   await linked.close();
   assert.deepEqual(errors, []);
   console.log(JSON.stringify({ resources: entries.length, browseRows: browseEntries.length, duplicateGrouping: 'pass', alternatePackages: 'pass', widths: [390, 1440, 1728], sourceEquality: 'pass', metadataAndNoScript: 'pass', progressiveDisclosure: 'pass', allFilters: 'pass', searchReset: 'pass', readerRetryAndDownload: 'pass', isolatedPreview: 'pass', focusReturn: 'pass', errors }));
