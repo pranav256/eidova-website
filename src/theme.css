@@ -28,9 +28,9 @@
   --font-inter: Inter; --font-jetbrains: "JetBrains Mono Variable";
   --font-sans: Inter, ui-sans-serif, system-ui, sans-serif; --font-serif: var(--font-sans); --font-display: var(--font-sans);
   --font-mono: "JetBrains Mono Variable", monospace;
-  --site-header-height: 4.5rem; --control-height: 2.75rem;
+  --site-header-height: 4.5rem;
   --ease-out: cubic-bezier(.22, 1, .36, 1); --overlay: rgb(0 0 0 / .5);
-  --shadow-menu: none; --shadow-lg: var(--shadow-menu); --shadow-xl: var(--shadow-menu);
+  --shadow-menu: none;
   color-scheme: light;
 }
 :root[data-theme="dark"] {
@@ -58,13 +58,9 @@
 :root {
   --action: var(--primary); --action-foreground: var(--primary-foreground);
   --primary-hover: color-mix(in srgb, var(--action) 88%, var(--foreground));
-  --primary-active: color-mix(in srgb, var(--action) 80%, var(--foreground));
-  --primary-text: var(--foreground); --primary-wash: color-mix(in srgb, var(--action) 10%, transparent);
-  --primary-line: color-mix(in srgb, var(--action) 36%, transparent);
+  --primary-text: var(--foreground);
   --field: var(--input); --control: var(--control-border); --line-strong: var(--border);
-  --foreground-secondary: var(--muted-foreground); --foreground-disabled: var(--muted-foreground);
-  --header-background: var(--background); --code: var(--card); --code-foreground: var(--foreground);
-  --code-muted: var(--muted-foreground); --code-header: var(--secondary);
+  --header-background: var(--background);
 }
 @theme static {
   --text-xs: .75rem; --text-sm: .875rem; --text-base: 1rem; --text-lg: 1.25rem; --text-xl: 1.5rem;
@@ -93,16 +89,10 @@
 
 /* The selected palette must outrank either appearance regardless of CSS load order. */
 html:root[data-design-system] {
-  --font-geist-sans: 'Geist'; --font-geist: 'Geist'; --font-geist-mono: 'Space Mono'; --font-inter-var: 'Inter';
   --font-serif: var(--font-sans);
   --popover: var(--card); --popover-foreground: var(--card-foreground);
   --field: var(--input); --control: var(--muted-foreground); --control-border: var(--muted-foreground);
   --header-background: var(--background); --line-strong: var(--border);
-  --foreground-secondary: var(--muted-foreground); --foreground-disabled: color-mix(in srgb, var(--foreground) 48%, var(--background));
   --primary-text: var(--foreground); --primary-hover: color-mix(in srgb, var(--action) 88%, var(--action-foreground));
-  --primary-active: color-mix(in srgb, var(--action) 80%, var(--action-foreground));
-  --primary-wash: color-mix(in srgb, var(--action) 10%, transparent); --primary-line: color-mix(in srgb, var(--action) 36%, transparent);
-  --success-text: var(--foreground); --warning-text: var(--foreground); --destructive-text: var(--foreground);
-  --code: var(--card); --code-foreground: var(--card-foreground); --code-muted: var(--muted-foreground); --code-header: var(--secondary);
   --shadow-menu: none;
 }

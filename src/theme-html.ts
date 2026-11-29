@@ -35,12 +35,3 @@ document.querySelector('input').addEventListener('input',()=>{feedbackAnimation?
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&parent!==window)parent.postMessage({type:'eidova-theme-preview-escape'},'*')});
 </script></body></html>`;
 }
-
-export function downloadText(filename: string, content: string, type: string): void {
-  const url = URL.createObjectURL(new Blob([content], { type }));
-  const link = document.createElement('a');
-  link.href = url;
-  link.download = filename;
-  link.click();
-  window.setTimeout(() => URL.revokeObjectURL(url), 1000);
-}

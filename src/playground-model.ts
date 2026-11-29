@@ -3,36 +3,19 @@ import palettes from './catalog-themes.json' with { type: 'json' };
 import { playgroundFontKey, playgroundFonts, type LoadedPlaygroundFonts, type PlaygroundFontId } from './playground-fonts';
 
 export const playgroundModules = [
-  { kind: 'buttons', name: 'Buttons' },
-  { kind: 'card', name: 'Card' },
-  { kind: 'form', name: 'Form' },
-  { kind: 'table', name: 'Table' },
-  { kind: 'tabs', name: 'Tabs' },
-  { kind: 'accordion', name: 'Accordion' },
-  { kind: 'dialog', name: 'Dialog' },
-  { kind: 'metrics', name: 'Metrics' },
+  { kind: 'buttons', name: 'Buttons', title: 'A good next step', description: 'Give every action the right amount of emphasis.', action: 'Continue' },
+  { kind: 'card', name: 'Card', title: 'Room for your next idea', description: 'A small space to make something useful. Start with a thought, then make it your own.', action: 'Start a project' },
+  { kind: 'form', name: 'Form', title: 'Make yourself at home', description: 'Give your workspace a name. You can change it later.', action: 'Save workspace' },
+  { kind: 'table', name: 'Table', title: 'Recent projects', description: 'A clear view of what is moving forward.', action: 'Add a project' },
+  { kind: 'tabs', name: 'Tabs', title: 'One place, two perspectives', description: 'Keep related information within easy reach.', action: 'View details' },
+  { kind: 'accordion', name: 'Accordion', title: 'A few useful answers', description: 'The details, without all the clutter.', action: 'Read more' },
+  { kind: 'dialog', name: 'Dialog', title: 'A moment to focus', description: 'Open a dialog to try a focused, keyboard-friendly interaction.', action: 'Open dialog' },
+  { kind: 'metrics', name: 'Metrics', title: 'The week at a glance', description: 'Small steps add up.', action: 'View activity' },
 ] as const;
 
-type ModuleKind = typeof playgroundModules[number]['kind'];
-type PlaygroundBlock = { id: string; kind: ModuleKind; title: string; description: string; action: string };
+type PlaygroundBlock = typeof playgroundModules[number];
 export type PlaygroundAppearance = { bodyFont: PlaygroundFontId; headingFont: PlaygroundFontId };
 export const defaultPlaygroundAppearance: PlaygroundAppearance = { bodyFont: 'inter', headingFont: 'inter' };
-
-const blockDefaults: Record<ModuleKind, [string, string, string]> = {
-  buttons: ['A good next step', 'Give every action the right amount of emphasis.', 'Continue'],
-  card: ['Room for your next idea', 'A small space to make something useful. Start with a thought, then make it your own.', 'Start a project'],
-  form: ['Make yourself at home', 'Give your workspace a name. You can change it later.', 'Save workspace'],
-  table: ['Recent projects', 'A clear view of what is moving forward.', 'Add a project'],
-  tabs: ['One place, two perspectives', 'Keep related information within easy reach.', 'View details'],
-  accordion: ['A few useful answers', 'The details, without all the clutter.', 'Read more'],
-  dialog: ['A moment to focus', 'Open a dialog to try a focused, keyboard-friendly interaction.', 'Open dialog'],
-  metrics: ['The week at a glance', 'Small steps add up.', 'View activity'],
-};
-
-const moduleExamples: PlaygroundBlock[] = playgroundModules.map(({ kind }) => {
-  const [title, description, action] = blockDefaults[kind];
-  return { id: 'block-' + kind, kind, title, description, action };
-});
 
 const escapeHtml = (value: string) => value.replace(/[&<>"']/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]!);
 
@@ -44,10 +27,9 @@ const defaults: Record<ThemeMode, Record<string, string>> = {
 function renderBlock(block: PlaygroundBlock, index: number): string {
   const title = escapeHtml(block.title);
   const description = escapeHtml(block.description);
-  const action = escapeHtml(block.action || 'Continue');
-  const id = block.id;
-  const moduleName = playgroundModules.find(module => module.kind === block.kind)!.name;
-  const intro = `<header class="block-heading"><p class="eyebrow muted">${moduleName}</p><h2 id="${id}-title">${title || moduleName}</h2><p class="muted">${description}</p></header>`;
+  const action = escapeHtml(block.action);
+  const id = 'block-' + block.kind;
+  const intro = `<header class="block-heading"><p class="eyebrow muted">${block.name}</p><h2 id="${id}-title">${title}</h2><p class="muted">${description}</p></header>`;
   const button = `<button class="button" type="button" data-feedback="Your project is ready to take shape.">${action}</button>`;
   let content = '';
   switch (block.kind) {
@@ -64,13 +46,13 @@ function renderBlock(block: PlaygroundBlock, index: number): string {
       content = `<div class="table-scroll"><table><caption class="sr-only">Project status and last update</caption><thead><tr><th scope="col">Project</th><th scope="col">Status</th><th scope="col">Updated</th></tr></thead><tbody><tr><th scope="row">New beginnings</th><td><span class="badge">In progress</span></td><td>Today</td></tr><tr><th scope="row">The small details</th><td><span class="badge secondary">In review</span></td><td>Yesterday</td></tr><tr><th scope="row">A fresh perspective</th><td><span class="badge secondary">Planned</span></td><td>Mon</td></tr></tbody></table></div>${button}`;
       break;
     case 'tabs':
-      content = `<div class="tabs" role="tablist" aria-label="${title || 'Project views'}"><button type="button" role="tab" id="${id}-overview-tab" aria-controls="${id}-overview" aria-selected="true">Overview</button><button type="button" role="tab" id="${id}-activity-tab" aria-controls="${id}-activity" aria-selected="false" tabindex="-1">Activity</button></div><div class="tab-panel" role="tabpanel" id="${id}-overview" aria-labelledby="${id}-overview-tab" tabindex="0"><h3>Everything has a starting point.</h3><p class="muted">Bring your notes, your plans, and your best unfinished ideas.</p>${button}</div><div class="tab-panel" role="tabpanel" id="${id}-activity" aria-labelledby="${id}-activity-tab" tabindex="0" hidden><h3>A little progress, every day.</h3><p class="muted">Your workspace was created today. Add a project to start your activity.</p></div>`;
+      content = `<div class="tabs" role="tablist" aria-label="${title}"><button type="button" role="tab" id="${id}-overview-tab" aria-controls="${id}-overview" aria-selected="true">Overview</button><button type="button" role="tab" id="${id}-activity-tab" aria-controls="${id}-activity" aria-selected="false" tabindex="-1">Activity</button></div><div class="tab-panel" role="tabpanel" id="${id}-overview" aria-labelledby="${id}-overview-tab" tabindex="0"><h3>Everything has a starting point.</h3><p class="muted">Bring your notes, your plans, and your best unfinished ideas.</p>${button}</div><div class="tab-panel" role="tabpanel" id="${id}-activity" aria-labelledby="${id}-activity-tab" tabindex="0" hidden><h3>A little progress, every day.</h3><p class="muted">Your workspace was created today. Add a project to start your activity.</p></div>`;
       break;
     case 'accordion':
       content = `<div class="questions"><details open><summary>Can I use these in my project?</summary><p class="muted">Yes. Ask your coding agent to use Eidova. It can choose components and adapt them to your project.</p></details><details><summary>Do these controls work?</summary><p class="muted">Yes. Try the form, switch the tabs, or open the dialog. These examples run in your browser.</p></details><details><summary>What happens to the sample data?</summary><p class="muted">The form validates locally. Your entries stay in this preview and are not sent anywhere.</p></details></div>`;
       break;
     case 'dialog':
-      content = `<button class="button" type="button" data-open="${id}-dialog">${action}</button><dialog id="${id}-dialog" aria-labelledby="${id}-dialog-title" aria-describedby="${id}-dialog-description"><h2 id="${id}-dialog-title">${title || 'A moment to focus'}</h2><p id="${id}-dialog-description" class="muted">${description}</p><p>Everything in this demo stays in your browser.</p><div class="actions"><button class="button secondary" type="button" data-close>Cancel</button><button class="button" type="button" data-confirm>Looks good</button></div></dialog><p class="muted small">Try Escape to close it, or Tab to move between actions.</p>`;
+      content = `<button class="button" type="button" data-open="${id}-dialog">${action}</button><dialog id="${id}-dialog" aria-labelledby="${id}-dialog-title" aria-describedby="${id}-dialog-description"><h2 id="${id}-dialog-title">${title}</h2><p id="${id}-dialog-description" class="muted">${description}</p><p>Everything in this demo stays in your browser.</p><div class="actions"><button class="button secondary" type="button" data-close>Cancel</button><button class="button" type="button" data-confirm>Looks good</button></div></dialog><p class="muted small">Try Escape to close it, or Tab to move between actions.</p>`;
       break;
     case 'metrics':
       content = `<dl class="metrics"><div><dt>Projects in motion</dt><dd>12<span class="muted">+2 this week</span></dd></div><div><dt>Tasks completed</dt><dd>48<span class="muted">A little closer</span></dd></div><div><dt>Time to create</dt><dd>8.5<span class="muted">hours this week</span></dd></div></dl>`;
@@ -110,7 +92,7 @@ ${options.fonts.css}
 @media(hover:hover){.button:not(:disabled):hover{filter:brightness(.94)}summary:hover{text-decoration:underline}}
 @media(prefers-reduced-motion:no-preference){.button{transition:filter .15s ease}.block{animation:module-in .32s ease both;animation-delay:calc(var(--module-order)*25ms)}@keyframes module-in{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}}
 html{scrollbar-width:thin;scrollbar-color:var(--muted-foreground) var(--background)}::-webkit-scrollbar{width:7px;height:7px}::-webkit-scrollbar-track{background:var(--background)}::-webkit-scrollbar-thumb{border:2px solid var(--background);border-radius:8px;background:var(--muted-foreground)}
-</style></head><body><main class="page"><h1 class="sr-only">Interactive components</h1><div class="composition">${moduleExamples.map(renderBlock).join('\n')}</div><footer class="preview-note muted">${escapeHtml(options.themeName)} · ${escapeHtml(options.license ?? palettes[defaultDesignSystemId].license)} · Sample interactions stay in your browser.</footer></main>
+</style></head><body><main class="page"><h1 class="sr-only">Interactive components</h1><div class="composition">${playgroundModules.map(renderBlock).join('\n')}</div><footer class="preview-note muted">${escapeHtml(options.themeName)} · ${escapeHtml(options.license ?? palettes[defaultDesignSystemId].license)} · Sample interactions stay in your browser.</footer></main>
 <script>
 const reportHeight=()=>parent.postMessage({type:'eidova-preview-height',height:Math.ceil(document.body.getBoundingClientRect().height)},'*');
 if(typeof ResizeObserver==='function')new ResizeObserver(reportHeight).observe(document.body);

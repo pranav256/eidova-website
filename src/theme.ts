@@ -1,8 +1,7 @@
 import { useEffect, useState } from 'react';
-import { defaultDesignSystemId, designSystems, resolveDesignSystemId, type DesignSystem, type ThemeMode } from './design-catalog';
+import { defaultDesignSystemId, designSystems, resolveDesignSystemId, type ThemeMode } from './design-catalog';
 
 export type { ThemeMode } from './design-catalog';
-export type CatalogTheme = DesignSystem;
 export const catalogThemes = designSystems;
 const paletteOwners = new Map<string, string>();
 export const pageThemeOwners = Object.fromEntries(Object.entries(catalogThemes).map(([id, theme]) => {

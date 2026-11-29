@@ -34,18 +34,9 @@ const buttonVariants = cva(
         ghost:
           "bg-transparent text-muted-foreground " +
           "hover:bg-secondary hover:text-foreground",
-
-        destructive:
-          "bg-destructive text-destructive-foreground " +
-          "border border-destructive/50 " +
-          "hover:bg-destructive/90",
-
-        link: "text-primary underline-offset-4 hover:underline",
       },
       size: {
-        sm:      "h-8 px-3 text-xs rounded-md",
         default: "h-9 px-4",
-        lg:      "h-10 px-6",
         icon:    "h-9 w-9",
       },
     },
@@ -56,7 +47,7 @@ const buttonVariants = cva(
   }
 );
 
-export interface ButtonProps
+interface ButtonProps
   extends React.ButtonHTMLAttributes<HTMLButtonElement>,
     VariantProps<typeof buttonVariants> {
   asChild?: boolean;
@@ -77,4 +68,4 @@ const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
 );
 Button.displayName = "Button";
 
-export { Button, buttonVariants };
+export { Button };
