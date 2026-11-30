@@ -170,7 +170,7 @@ export function ResourceLibrary() {
   }
   function reset() {updateFilters('', 'all');search.current?.focus();}
   return <section className="resource-library" id="resources" aria-labelledby="resources-title">
-    <div className="resource-library-heading"><div><p className="resource-eyebrow">Source library</p><h1 id="resources-title">Resources</h1><p>Browse components, layouts and guides. Preview a design or read the original files.</p></div><a className="text-link" href={appearanceHref('/docs#tool-directory')}>Use the MCP tools</a></div>
+    <div className="resource-library-heading"><div><p className="resource-eyebrow">Inspiration library</p><h1 id="resources-title">Resources</h1><p>Browse visual references, components, layouts and guides. Preview a design or read the original files.</p></div><a className="text-link" href={appearanceHref('/docs#tool-directory')}>Use the MCP tools</a></div>
     <div className="resource-toolbar">
       <div className="resource-file-field"><label htmlFor="resource-search">Search resources</label><Input ref={search} id="resource-search" type="search" placeholder="Search resources…" value={query} onChange={event=>updateFilters(event.target.value, kind)} /></div>
       <div className="resource-file-field"><label htmlFor="resource-type">Resource type</label><select id="resource-type" value={kind} onChange={event=>updateFilters(query, event.target.value)}>{resourceTypes.map(([value,label])=><option key={value} value={value}>{label}</option>)}</select></div>

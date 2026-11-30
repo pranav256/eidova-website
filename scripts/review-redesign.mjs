@@ -8,6 +8,7 @@ const origin = process.env.REVIEW_URL || 'http://127.0.0.1:5512';
 const output = '.work/redesign';
 const routes = ['/', '/playground', '/resources', '/docs'];
 const catalogThemes = JSON.parse(await readFile('src/catalog-themes.json', 'utf8'));
+const { tools } = JSON.parse(await readFile('src/showcase-data.json', 'utf8'));
 const normalizeFont = value => value.replace(/["']/g, '').replace(/\s+/g, ' ').trim();
 await mkdir(output, { recursive: true });
 const browser = await chromium.launch(browserLaunchOptions());
@@ -31,7 +32,7 @@ try {
     assert.equal(await page.locator('h1').first().evaluate(node => getComputedStyle(node).fontFamily), defaultFonts['--font-display']);
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), route + ': reflow at ' + width);
     if (route === '/') {
-      await page.getByRole('heading', { name: 'Your agent’s design toolkit.', exact: true }).waitFor();
+      await page.getByRole('heading', { name: 'Build websites worth looking at.', exact: true }).waitFor();
       await page.locator('#connect').getByRole('group', { name: 'Client', exact: true }).waitFor();
       await page.locator('main').getByRole('link', { name: 'Connect your agent', exact: true }).waitFor();
       assert.equal(await page.locator('.home-path').count(), 3, 'Keep the playground, original library and documentation paths on the homepage');
@@ -44,7 +45,7 @@ try {
     } else if (route === '/docs') {
       await page.getByRole('heading', { name: 'Documentation', exact: true }).waitFor();
       assert.equal(await page.locator('.docs-tool-list > li').count(), 0);
-      await expect(page.locator('details').filter({ has: page.getByText('Browse all 41 tools', { exact: true }) })).toHaveJSProperty('open', false);
+      await expect(page.locator('details').filter({ has: page.getByText(`Browse all ${tools.length} tools`, { exact: true }) })).toHaveJSProperty('open', false);
     } else {
       await page.getByRole('heading', { name: 'Resources', exact: true }).waitFor();
       assert.equal(await page.locator('.resource-list > li').count(), 16);
@@ -83,7 +84,7 @@ try {
   };
   await page.goto(origin + '/?mode=light&page-theme=eidova-default', { waitUntil: 'networkidle' });
   await checkClientSetup();
-  await page.locator('main').getByRole('link', { name: 'Open playground', exact: true }).click();
+  await page.locator('.home-path').filter({ has: page.getByRole('heading', { name: 'Playground', exact: true }) }).click();
   assert.equal(new URL(page.url()).pathname, '/playground');
   assert.equal(new URL(page.url()).searchParams.get('page-theme'), 'eidova-default');
   assert.equal(new URL(page.url()).searchParams.get('mode'), 'light');
@@ -146,16 +147,18 @@ try {
 
   await page.goto(origin + '/docs?mode=light&page-theme=eidova-default', { waitUntil: 'networkidle' });
   await checkClientSetup();
-  for (const name of ['1. Connect Eidova', '2. Choose a theme (optional)', '3. Describe what you want', 'Motion, 3D, and everyday interfaces']) {
+  for (const name of ['1. Connect Eidova', '2. Plan the website', '3. Build and review', 'A complete visual direction']) {
     await expect(page.getByRole('heading', { name, exact: true })).toBeVisible();
   }
   await expect(page.locator('pre[aria-label="Starter prompt"]')).toContainText(/choose (?:a )?suitable theme/i);
+  await expect(page.locator('pre[aria-label="Starter prompt"]')).toContainText('get-website-blueprint');
+  await expect(page.locator('pre[aria-label="Starter prompt"]')).toContainText('research-web-reference');
   await page.goto(origin + '/docs?mode=light&page-theme=vercel', { waitUntil: 'networkidle' });
   await expect(page.locator('pre[aria-label="Starter prompt"]')).toContainText('vercel');
-  const toolDirectory = page.locator('details').filter({ has: page.getByText('Browse all 41 tools', { exact: true }) });
+  const toolDirectory = page.locator('details').filter({ has: page.getByText(`Browse all ${tools.length} tools`, { exact: true }) });
   await expect(toolDirectory).toHaveJSProperty('open', false);
   await toolDirectory.locator(':scope > summary').click();
-  await expect(page.locator('.docs-tool-list > li')).toHaveCount(41);
+  await expect(page.locator('.docs-tool-list > li')).toHaveCount(tools.length);
   const toolSearch = page.getByRole('searchbox', { name: 'Search tools', exact: true });
   await toolSearch.fill('inspect-spacing');
   assert.equal(await page.locator('.docs-tool-list > li').count(), 1);

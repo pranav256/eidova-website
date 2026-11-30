@@ -6,11 +6,11 @@ import { SiteHeader, SiteFooter } from './SiteLayout';
 import { appearanceHref, useAppearance } from './theme';
 import './home.css';
 
-const firstTask = 'Improve this screen. Keep my brand.';
+const firstTask = 'Use Eidova to build an original website for my product. Start with a website blueprint for composition, typography, imagery and motion. Implement it, then review desktop and mobile. Keep my brand.';
 const paths = [
-  { href: '/playground', title: 'Playground', description: 'Try components and compare themes.' },
-  { href: '/resources', title: 'Resources', description: 'Browse original source and licenses.' },
-  { href: '/docs', title: 'Docs', description: 'Connect a client, build, and review.' },
+  { href: '/playground', title: 'Playground', description: 'Try components and each theme’s typography.' },
+  { href: '/resources', title: 'Resources', description: 'Browse layouts, motion examples, original source and licenses.' },
+  { href: '/docs', title: 'Docs', description: 'Connect your agent and build from a website blueprint.' },
 ];
 
 export function App() {
@@ -21,13 +21,14 @@ export function App() {
     <main id="main" className="home-main" tabIndex={-1}>
       <section className="home-hero" aria-labelledby="home-title">
         <div className="home-hero-copy">
-          <h1 id="home-title">Your agent’s<br /><em>design toolkit.</em></h1>
-          <p className="home-lead">Components, guidance, and review for coding agents.</p>
-          <div className="home-actions"><Button asChild><a href="#connect">Connect your agent</a></Button><Button asChild variant="outline"><a href={appearanceHref('/playground')}>Open playground <ArrowUpRight aria-hidden="true" /></a></Button></div>
+          <p className="site-eyebrow">WEBSITE CRAFT FOR CODING AGENTS</p>
+          <h1 id="home-title">Build websites<br /><em>worth looking at.</em></h1>
+          <p className="home-lead">Eidova plans composition, typography, imagery and motion. Your coding agent builds, renders and reviews it.</p>
+          <div className="home-actions"><Button asChild><a href="#connect">Connect your agent</a></Button><Button asChild variant="outline"><a href={appearanceHref('/docs#workflow')}>See the workflow <ArrowUpRight aria-hidden="true" /></a></Button></div>
         </div>
         <aside className="home-first-task" aria-labelledby="first-task-title">
           <p className="home-panel-label"><span aria-hidden="true" className="connection-dot" /> FIRST TASK</p>
-          <h2 id="first-task-title">Start here.</h2>
+          <h2 id="first-task-title">Bring your brief.</h2>
           <pre tabIndex={0} aria-label="First task prompt"><code>{firstTask}</code></pre>
           <CopyButton value={firstTask} variant="outline">Copy prompt</CopyButton>
         </aside>
