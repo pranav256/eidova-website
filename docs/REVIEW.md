@@ -1,6 +1,6 @@
 # Website verification
 
-The website provides an interactive component playground, MCP setup, original resources and documentation. Its setup contract is one connection with all 41 public tools at `/mcp`. The catalog contains 62 approved themes and three native specimens, opened with `?specimen=<id>`. The default Mistral AI theme keeps typography independent from palettes. Retired showcase and preview-query redirects have been removed.
+The website provides an interactive component playground, MCP setup, original resources and documentation. Its setup contract is one connection with all 43 public tools at `/mcp`. The catalog contains 62 approved themes and three native specimens, opened with `?specimen=<id>`. The default Mistral AI theme keeps typography independent from palettes. Retired showcase and preview-query redirects have been removed.
 
 ## Local checks
 
@@ -12,4 +12,6 @@ From the MCP repository, `npm run review:website` reviews the current site sourc
 
 ## Release boundary
 
-A local pass does not establish a hosted deployment, a named client-app walkthrough, real-user research or accessibility certification. Deploy the matching API before the website, then verify live health, 41-tool discovery at `/mcp`, registry downloads and setup assets. Never describe unmeasured client timings or context usage as measured.
+A local pass does not establish a hosted deployment, a named client-app walkthrough, real-user research or accessibility certification. Deploy the matching API before the website, then verify live health, 43-tool discovery at `/mcp`, registry downloads and setup assets. Never describe unmeasured client timings or context usage as measured.
+
+\n

@@ -24,8 +24,9 @@ const countText = (shown, list) => {
   return `Showing ${Math.min(shown, unique)} of ${unique} resources${unique < list.length ? ` \u00b7 ${list.length} source packages` : ''}`;
 };
 assert.deepEqual(ids(entries), ids(upstream.entries));
-assert.equal(new Set(ids(entries)).size, 783);
-assert.equal(browseEntries.length, 718, 'Only exact preview and companion asset copies share a browse row');
+assert.equal(new Set(ids(entries)).size, 943);
+assert.equal(browseEntries.length, 878, 'Only exact preview and companion asset copies share a browse row');
+assert.equal(entries.filter(entry => entry.id.startsWith('recent-')).length, 160);
 assert.ok(entries.every(entry => typeof entry.purpose === 'string' && entry.purpose.trim() && !/^Bundled\b/.test(entry.purpose)), 'Every resource explains its purpose instead of package provenance');
 assert.deepEqual(entries.map(entry => entry.description), upstream.entries.map(entry => entry.description), 'Original package descriptions remain intact');
 const designSystems = entries.filter(entry => entry.kind === 'design-systems');
@@ -127,7 +128,10 @@ try {
     assert.equal(new URL(page.url()).searchParams.get('mode'), 'light');
     await search.fill('agentic');
     const first = page.locator('.resource-list > li').first();
-    const endpoint = `/api/resources/${entries[0].kind}/${entries[0].id}`;
+    const firstName = await first.getByRole('heading', { level: 2 }).textContent();
+    const firstEntry = entries.find(entry => entry.name === firstName);
+    assert.ok(firstEntry, `The displayed ${firstName} resource has a catalog entry.`);
+    const endpoint = `/api/resources/${firstEntry.kind}/${firstEntry.id}`;
     let failManifest = true;
     await page.route('**' + endpoint, route => failManifest ? route.fulfill({ status: 503, body: 'Unavailable' }) : route.continue());
     const read = first.getByRole('button', { name: 'Read files', exact: true });
@@ -137,7 +141,7 @@ try {
     await page.getByRole('button', { name: 'Retry loading files' }).click();
     await page.locator('.resource-file-content').waitFor();
     assert.match(await page.locator('.resource-file-content').textContent(), /Agentic/i);
-    const download = await page.request.get(origin + endpoint + '/file?path=DESIGN.md');
+    const download = await page.request.get(origin + endpoint + '/file?path=' + encodeURIComponent(firstEntry.entrypoint));
     assert.equal(download.status(), 200);
     assert.ok(download.headers()['content-type'].startsWith('application/octet-stream'));
     await snapshot('reader');
@@ -176,3 +180,5 @@ try {
   assert.deepEqual(errors, []);
   console.log(JSON.stringify({ resources: entries.length, browseRows: browseEntries.length, duplicateGrouping: 'pass', alternatePackages: 'pass', widths: [390, 1440, 1728], sourceEquality: 'pass', metadataAndNoScript: 'pass', progressiveDisclosure: 'pass', allFilters: 'pass', searchReset: 'pass', readerRetryAndDownload: 'pass', isolatedPreview: 'pass', focusReturn: 'pass', errors }));
 } finally { await browser.close(); }
+
+\n

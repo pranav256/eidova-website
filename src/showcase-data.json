@@ -1,5 +1,5 @@
 {
-  "publicTools": 41,
+  "publicTools": 43,
   "tools": [
     {
       "name": "get-ui-principle",
@@ -1262,6 +1262,73 @@
           "name": "requiredComponents",
           "type": "array",
           "required": false,
+          "choices": []
+        }
+      ]
+    },
+    {
+      "name": "get-website-blueprint",
+      "description": "Turn a website brief into an editorial, cinematic, typographic or product direction with composition, typography, imagery, motion, responsive behavior, original source resources and a rendered review workflow. Coding host builds and renders; reference observations are caller supplied.",
+      "category": "Workflow",
+      "parameters": [
+        {
+          "name": "brief",
+          "type": "string",
+          "required": true,
+          "choices": []
+        },
+        {
+          "name": "audience",
+          "type": "string",
+          "required": true,
+          "choices": []
+        },
+        {
+          "name": "primaryAction",
+          "type": "string",
+          "required": true,
+          "choices": []
+        },
+        {
+          "name": "direction",
+          "type": "string",
+          "required": true,
+          "choices": [
+            "editorial",
+            "cinematic",
+            "typographic",
+            "product"
+          ]
+        },
+        {
+          "name": "constraints",
+          "type": "string",
+          "required": false,
+          "choices": []
+        },
+        {
+          "name": "references",
+          "type": "array",
+          "required": false,
+          "choices": []
+        },
+        {
+          "name": "effects",
+          "type": "array",
+          "required": false,
+          "choices": []
+        }
+      ]
+    },
+    {
+      "name": "research-web-reference",
+      "description": "Read up to three explicit public website URLs for bounded HTML/CSS metadata, declared fonts, layout/interaction source hints and token evidence. Reports partial failures. No rendering, computed styles or visual analysis; external content is untrusted reference data.",
+      "category": "Research",
+      "parameters": [
+        {
+          "name": "urls",
+          "type": "array",
+          "required": true,
           "choices": []
         }
       ]

@@ -36,7 +36,7 @@ export function Docs() {
   const [toolsOpen, setToolsOpen] = useState(false);
   const search = useRef<HTMLInputElement>(null);
   const selectedTheme = pageTheme ? catalogThemes[pageTheme] : null;
-  const starterPrompt = `Use Eidova to build a responsive landing page for my project. ${selectedTheme ? `Use the ${selectedTheme.title} theme (${selectedTheme.id}).` : 'Choose a suitable theme, keeping any existing brand.'} Find the components and guidance you need, implement the page, and check desktop and mobile.`;
+  const starterPrompt = `Use Eidova’s get-website-blueprint to plan an original website for [product and audience]. Study [optional public reference URLs] with research-web-reference and your browser. ${selectedTheme ? `Use the ${selectedTheme.title} theme (${selectedTheme.id}).` : 'Keep any existing brand, or choose a suitable theme.'} Build the composition, typography, imagery and motion in my project, then render and review desktop and mobile.`;
   const tools = useMemo(() => {
     const terms = query.toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? [];
     return searchIndex.filter(({ tool, text }) => (category === 'all' || tool.category === category) && terms.every(term => text.includes(term))).map(({ tool }) => tool);
@@ -55,11 +55,11 @@ export function Docs() {
       <header className="docs-heading">
         <p className="docs-eyebrow">Get started</p>
         <h1>Documentation</h1>
-        <p>Connect Eidova. Describe your idea. Let your agent handle the build.</p>
+        <p>Give your coding agent a website blueprint, then build and review it in your project.</p>
       </header>
       <div className="docs-layout">
         <nav className="docs-navigation" aria-label="Documentation sections">
-          <a href="#quick-start">Connect</a><a href="#workflow">Choose a theme</a><a href="#first-request">Ask your agent</a><a href="#capabilities">What you can build</a><a href="#tool-directory">Tools and API</a><a href="#review-evidence">Review checks</a><a href="#local-commands">Local commands</a><a href="#reference">Reference</a>
+          <a href="#quick-start">Connect</a><a href="#workflow">Plan the website</a><a href="#first-request">Build and review</a><a href="#capabilities">What you can build</a><a href="#tool-directory">Tools and API</a><a href="#review-evidence">Review checks</a><a href="#local-commands">Local commands</a><a href="#reference">Reference</a>
         </nav>
         <div className="docs-content">
           <section id="quick-start" className="docs-section docs-start" aria-labelledby="quick-start-title">
@@ -67,20 +67,23 @@ export function Docs() {
             <QuickStart />
           </section>
           <section id="workflow" className="docs-section" aria-labelledby="workflow-title">
-            <h2 id="workflow-title">2. Choose a theme (optional)</h2>
-            <p>Try themes in the playground, or let your agent choose. For an existing project, ask it to keep your brand.</p>
+            <h2 id="workflow-title">2. Plan the website</h2>
+            <p>Describe your product, audience and main action. Add one to three public website references if you have them. Eidova’s <code>get-website-blueprint</code> provides a plan for composition, typography, imagery and motion, with source examples your agent can build from.</p>
+            <p>Your agent studies the references in its browser and supplies observations. <code>research-web-reference</code> adds evidence from public page source and design tokens. The blueprint helps adapt those ideas into an original website for your product.</p>
             <a href={appearanceHref('/playground')}>Try themes in the playground</a>
           </section>
           <section id="first-request" className="docs-section" aria-labelledby="first-request-title">
-            <h2 id="first-request-title">3. Describe what you want</h2>
-            <p>Tell your agent what to build, who it is for, and any interactions you want. It finds the components and guidance, writes the code, and checks the result in your project.</p>
+            <h2 id="first-request-title">3. Build and review</h2>
+            <p>Your coding agent writes the site in your project, renders it in a browser and refines the result. Ask it to check desktop and mobile layouts, keyboard access and reduced motion alongside the visual direction.</p>
             <div className="docs-command"><h3>Try this, then change the goal</h3><pre tabIndex={0} aria-label="Starter prompt"><code>{starterPrompt}</code></pre><CopyButton value={starterPrompt}>Copy starter prompt</CopyButton></div>
             <p>{selectedTheme ? `This prompt includes your selected theme: ${selectedTheme.title}.` : 'No theme selected. This prompt lets your agent choose.'} You do not need to choose individual tools.</p>
           </section>
           <section id="capabilities" className="docs-section" aria-labelledby="capabilities-title">
-            <h2 id="capabilities-title">Motion, 3D, and everyday interfaces</h2>
+            <h2 id="capabilities-title">A complete visual direction</h2>
             <p>Ask for the result you want. Your agent can find the relevant guidance and source examples through the same connection.</p>
             <ul className="docs-supported">
+              <li><h3>Website blueprints</h3><p>Page composition, section sequence, typography, imagery and motion decisions tailored to your product and references.</p></li>
+              <li><h3>Reference research</h3><p>Public source and token evidence combined with your agent’s browser observations of layout, motion and interactions.</p></li>
               <li><h3>Interfaces</h3><p>Responsive pages, dashboards, forms, component systems, and interactive widgets.</p></li>
               <li><h3>Animation and scrolling</h3><p>Transitions, hover effects, scroll reveals, parallax, and animated layouts using the relevant source examples and motion guidance.</p></li>
               <li><h3>3D and graphics</h3><p>Three.js and React Three Fiber guidance, shaders, scene performance, and WebGPU / TSL references.</p></li>

@@ -1,6 +1,28 @@
 {
   "entries": [
     {
+      "kind": "catalogs",
+      "id": "plugin-previews",
+      "name": "Plugin preview index",
+      "description": "Bundled plugin-previews reference.",
+      "purpose": "Look up preview videos, poster images and timings used by the plugin catalog.",
+      "category": "Source documentation",
+      "license": "Apache-2.0",
+      "entrypoint": "manifest.json",
+      "fileCount": 1
+    },
+    {
+      "kind": "catalogs",
+      "id": "video-attributions",
+      "name": "Hyperframes attributions",
+      "description": "Bundled video-attributions reference.",
+      "purpose": "Find sources, licenses and attribution notices for the bundled HyperFrames video templates.",
+      "category": "Source documentation",
+      "license": "Apache-2.0",
+      "entrypoint": "HYPERFRAMES-ATTRIBUTIONS.md",
+      "fileCount": 1
+    },
+    {
       "kind": "design-systems",
       "id": "agentic",
       "name": "Agentic",
@@ -178,22 +200,6 @@
     },
     {
       "kind": "design-systems",
-      "id": "bmw-m",
-      "name": "BMW M",
-      "description": "Bundled reference package for BMW M, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
-      "purpose": "Motorsport performance sub-brand. Near-black cockpit surfaces, BMW M tricolor accents, sharp engineering geometry.",
-      "category": "Automotive",
-      "license": "Apache-2.0",
-      "entrypoint": "DESIGN.md",
-      "preview": {
-        "type": "html",
-        "path": "components.html"
-      },
-      "previewFingerprint": "9af661ec8d3a8326dc8f45a0b73e81277f29e72c9d70b29054da993018f957b5",
-      "fileCount": 24
-    },
-    {
-      "kind": "design-systems",
       "id": "bmw",
       "name": "BMW",
       "description": "Bundled reference package for BMW, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
@@ -206,6 +212,22 @@
         "path": "components.html"
       },
       "previewFingerprint": "27fd6abc8c0f32b5559b6e51b7e4803b2153c940929494fc07a2d22a687a3ca1",
+      "fileCount": 24
+    },
+    {
+      "kind": "design-systems",
+      "id": "bmw-m",
+      "name": "BMW M",
+      "description": "Bundled reference package for BMW M, derived from curated DESIGN.md, tokens.css, and components.html fixtures.",
+      "purpose": "Motorsport performance sub-brand. Near-black cockpit surfaces, BMW M tricolor accents, sharp engineering geometry.",
+      "category": "Automotive",
+      "license": "Apache-2.0",
+      "entrypoint": "DESIGN.md",
+      "preview": {
+        "type": "html",
+        "path": "components.html"
+      },
+      "previewFingerprint": "9af661ec8d3a8326dc8f45a0b73e81277f29e72c9d70b29054da993018f957b5",
       "fileCount": 24
     },
     {
@@ -2733,6 +2755,22 @@
     },
     {
       "kind": "design-templates",
+      "id": "html-ppt",
+      "name": "Brief AI in Your Industry like a Tier-1 Consulting AI Vertical Lead",
+      "description": "For consulting delivery work: turn diagnosis, frameworks, and project work into a client-adoptable action plan. Built around the core query \"consulting-final-deck\", with engagement manager judgment, buyer-ready proof, and this outcome: accept the recommendation and commit owners to the roadmap.",
+      "purpose": "For consulting delivery work: turn diagnosis, frameworks, and project work into a client-adoptable action plan.",
+      "category": "Design templates",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "docs/readme/_theme-cell.html"
+      },
+      "previewFingerprint": "a8e262120f8026f2f33338c3894374196d3df649c4ff9945b71087951011d8b7",
+      "fileCount": 225
+    },
+    {
+      "kind": "design-templates",
       "id": "html-ppt-course-module",
       "name": "Build a New-Hire Onboarding Module like a Top Enablement Lead",
       "description": "A first-30-days onboarding module for new hospitality hires — the behaviors, the practice, the checks, and the manager follow-up. Built as a decision-grade professional training deck for new hires, managers.",
@@ -3485,22 +3523,6 @@
     },
     {
       "kind": "design-templates",
-      "id": "html-ppt",
-      "name": "Brief AI in Your Industry like a Tier-1 Consulting AI Vertical Lead",
-      "description": "For consulting delivery work: turn diagnosis, frameworks, and project work into a client-adoptable action plan. Built around the core query \"consulting-final-deck\", with engagement manager judgment, buyer-ready proof, and this outcome: accept the recommendation and commit owners to the roadmap.",
-      "purpose": "For consulting delivery work: turn diagnosis, frameworks, and project work into a client-adoptable action plan.",
-      "category": "Design templates",
-      "license": "MIT",
-      "entrypoint": "SKILL.md",
-      "preview": {
-        "type": "html",
-        "path": "docs/readme/_theme-cell.html"
-      },
-      "previewFingerprint": "a8e262120f8026f2f33338c3894374196d3df649c4ff9945b71087951011d8b7",
-      "fileCount": 225
-    },
-    {
-      "kind": "design-templates",
       "id": "hyperframes",
       "name": "hyperframes",
       "description": "Create video compositions, animations, title cards, overlays, captions, voiceovers, audio-reactive visuals, and scene transitions in HyperFrames HTML. Use when asked to build any HTML-based video content, add captions or subtitles synced to audio, generate text-to-speech narration, create audio-reactive animation (beat sync, glow, pulse driven by music), add animated text highlighting (marker sweeps, hand-drawn circles, burst lines, scribble, sketchout), or add transitions between scenes (crossfades, wipes, reveals, shader transitions). Covers composition authoring, timing, media, and the full video production workflow. For CLI commands (init, lint, preview, render, transcribe, tts) see the hyperframes-cli skill.",
@@ -3731,22 +3753,6 @@
     },
     {
       "kind": "design-templates",
-      "id": "open-design-landing-deck",
-      "name": "Write a Brand-Story Deck like a Founder Storyteller",
-      "description": "OpenDesign's brand-story deck for partners and press: why it exists, what it believes, and where design is going. Built as a decision-grade marketing & GTM deck for partners, press, community.",
-      "purpose": "OpenDesign's brand-story deck for partners and press: why it exists, what it believes, and where design is going.",
-      "category": "Design templates",
-      "license": "Apache-2.0",
-      "entrypoint": "SKILL.md",
-      "preview": {
-        "type": "html",
-        "path": "example.html"
-      },
-      "previewFingerprint": "51f3b48e622867e9c29223d6172d65d840dab2f90c84457a772243fa7319bfda",
-      "fileCount": 6
-    },
-    {
-      "kind": "design-templates",
       "id": "open-design-landing",
       "name": "open-design-landing",
       "description": "Produce a world-class single-page editorial landing site in the Atelier Zero visual language (Monocle / Apartamento / Études editorial collage) — the same aesthetic OpenDesign uses for its own marketing surface. The agent fills a typed `inputs.json` from a brand brief, optionally generates 16 collage assets via gpt-image-2, then runs a pure-function composer that emits a self-contained HTML file. Drop-in scroll-reveal motion and a Headroom-style sticky nav are wired automatically.",
@@ -3760,6 +3766,22 @@
       },
       "previewFingerprint": "f4260e0d90998ca296e06d916c326f933db0ded6ff17f25b8020770704acc881",
       "fileCount": 37
+    },
+    {
+      "kind": "design-templates",
+      "id": "open-design-landing-deck",
+      "name": "Write a Brand-Story Deck like a Founder Storyteller",
+      "description": "OpenDesign's brand-story deck for partners and press: why it exists, what it believes, and where design is going. Built as a decision-grade marketing & GTM deck for partners, press, community.",
+      "purpose": "OpenDesign's brand-story deck for partners and press: why it exists, what it believes, and where design is going.",
+      "category": "Design templates",
+      "license": "Apache-2.0",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "example.html"
+      },
+      "previewFingerprint": "51f3b48e622867e9c29223d6172d65d840dab2f90c84457a772243fa7319bfda",
+      "fileCount": 6
     },
     {
       "kind": "design-templates",
@@ -3872,6 +3894,2566 @@
       },
       "previewFingerprint": "abcba542dff09ded5948e321069755a1bd692215cb6c3d4606ed027556b357d1",
       "fileCount": 2
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-01nuhob",
+      "name": "Prefer Taste Quiz reconstruction",
+      "description": "A quiet floating-object welcome screen that leads into a paired visual choice quiz and personal preference profile.",
+      "purpose": "A quiet floating-object welcome screen that leads into a paired visual choice quiz and personal preference profile.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "25e9bd9e3c812e3f0c123c3082615d0da0c98ec666c5c8e432f1c7e43aa7e674",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-0303xu7",
+      "name": "Soundré Website Loader reconstruction",
+      "description": "Full studio site with staged image-card intro, skip/replay loader controls, immersive blue hero, selected work list, and studio story.",
+      "purpose": "Full studio site with staged image-card intro, skip/replay loader controls, immersive blue hero, selected work list, and studio story.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "75ebf789bde4b0bac471c6f682da0801a50a2943170b1f9ee2f3b8d3e5ec4e13",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-086yx2y",
+      "name": "About Page Design reconstruction",
+      "description": "Vintage desktop-style about page with olive paper, blackletter-like hierarchy, and stippled central artwork.",
+      "purpose": "Vintage desktop-style about page with olive paper, blackletter-like hierarchy, and stippled central artwork.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "e302ce090c7929c8089811cd4abe682c7a4f96886f5a7ed12b043d100e4c1327",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-0czighg",
+      "name": "Stripe Press Shelf reconstruction",
+      "description": "Editorial bookstore with an oversized moving 3D book cover above a moody painterly landscape, headline ticker and in-page reading spread.",
+      "purpose": "Editorial bookstore with an oversized moving 3D book cover above a moody painterly landscape, headline ticker and in-page reading spread.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "cce67bf8269030ab1276f670a2ab9460bcbf3c82af2ee765b6680bc681427165",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-0ewrq4e",
+      "name": "Krea Agent reconstruction",
+      "description": "Responsive dark creative-agent landing page with star field, CSS gravity vortex, responsive prompt composer, model controls, prompt suggestions, local result state, and editorial sections.",
+      "purpose": "Responsive dark creative-agent landing page with star field, CSS gravity vortex, responsive prompt composer, model controls, prompt suggestions, local result state, and editorial sections.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "69957f9ad3c0fd6528e66593b3b43864a602f582289cba56f07f06647b023505",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-0l89gp5",
+      "name": "Shopify Expo Mode reconstruction",
+      "description": "Responsive CSS first-person runway for a long-form changelog, with selectable release panels and a linear release-notes continuation.",
+      "purpose": "Responsive CSS first-person runway for a long-form changelog, with selectable release panels and a linear release-notes continuation.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "e981343a8288a95f828617fb095b14951c3600c88db8c2ebbb989e77c81f80a7",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-0zcxn9i",
+      "name": "Glass Website reconstruction",
+      "description": "Multi-section material studio landing page with interactive glass panel showcase, dispersion/transmission sliders, tint selection, material cards and pricing CTA.",
+      "purpose": "Multi-section material studio landing page with interactive glass panel showcase, dispersion/transmission sliders, tint selection, material cards and pricing CTA.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "bb5acb7fece17ae34a0f1d36ec3cd2c9c4bade303241aa420012de9df786ae5d",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-1j70kr3",
+      "name": "S26 Framer Template Suite reconstruction",
+      "description": "Editorial portfolio template suite with orbital page previews, template detail dialog, product features and suite CTA.",
+      "purpose": "Editorial portfolio template suite with orbital page previews, template detail dialog, product features and suite CTA.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "2adacfedcf1081bb04d6aeb6db2af97173536abc5683a082b4301ae06da6c8e0",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-2elj01x",
+      "name": "Ticket Reveal reconstruction",
+      "description": "Iskra retro ticket with a genuinely scratchable metallic coating.",
+      "purpose": "Iskra retro ticket with a genuinely scratchable metallic coating.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "a79133c4493dba2c2a90f72d42764a4f22c4c14921e448a03bc739705778f4df",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-2qggxml",
+      "name": "Ray-Traced WebGL Shader reconstruction",
+      "description": "Full responsive Ray-Traced WebGL Shader theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "purpose": "Full responsive Ray-Traced WebGL Shader theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "612fb4621cb721597b20ae5e29718b4ad4c89911ea0e3933c4c1fd752f2b2a1d",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-2ssskgs",
+      "name": "Softie Interactive Toy reconstruction",
+      "description": "Full responsive Softie theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "purpose": "Full responsive Softie theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "7065ab7b520a21c0fdbd52862c1a15e7057144922443b7bccb5d5d40a8722d6f",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-33m0b2z",
+      "name": "Aave Cards reconstruction",
+      "description": "Pastel careers value cards with soft gradient surfaces and ghost-like mascots.",
+      "purpose": "Pastel careers value cards with soft gradient surfaces and ghost-like mascots.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "d951cb2d03a9908715443d2b55e184b174cbdb786bee3afd36b2f8ab7623e107",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-361zrzn",
+      "name": "Corporate ID Features reconstruction",
+      "description": "Responsive dark digital-identity landing page with three credential categories, a profile card carousel, four product feature blocks, and rollout call to action.",
+      "purpose": "Responsive dark digital-identity landing page with three credential categories, a profile card carousel, four product feature blocks, and rollout call to action.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "3e99073811fc4ceb90149f9a3f7fe4bff14e265eda424168ba676f35cd65c8ca",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-3lhe3e6",
+      "name": "Fallengrey Studio reconstruction",
+      "description": "Design studio portfolio site with two browsing modes: a rotating halo of orbiting project cards and a flat gallery carousel, each revealing past client work.",
+      "purpose": "Design studio portfolio site with two browsing modes: a rotating halo of orbiting project cards and a flat gallery carousel, each revealing past client work.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "6af5a08cbd15215fa40daa909bb945d781011098f7e669290b0eee743098b4b6",
+      "fileCount": 59
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-3pa6ojq",
+      "name": "sasasa reconstruction",
+      "description": "Full responsive sasasa theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "purpose": "Full responsive sasasa theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "0cbd99e38d2e2155f5908e4e55c3df0ad3462aef8968a17e5df3b5ce2c97a096",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-3yut57l",
+      "name": "Design Agency Website reconstruction",
+      "description": "Complete light studio website with three project showcases, services, expandable three-step process, partnership pricing and inquiry dialog.",
+      "purpose": "Complete light studio website with three project showcases, services, expandable three-step process, partnership pricing and inquiry dialog.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "f9339ee5ba1c4e0a890c13e6bee8428900020f8aaa2a34d2c81a632d992a5559",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-40ga8dy",
+      "name": "Allo Font Iteration reconstruction",
+      "description": "The Allo font family website iterates through multiple UI layouts, featuring a character subset customizer with a slider that lets users build a minimal font from 11 KB.",
+      "purpose": "The Allo font family website iterates through multiple interface layouts, featuring a character subset customizer with a slider that lets users build a minimal font from 11 KB.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "808c69e74f3c86e7eaa6293793cbda66748e3e6a4516bc20cf70c32e09a5e813",
+      "fileCount": 10
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-476ip78",
+      "name": "Mike Barton portfolio boarding pass intro reconstruction",
+      "description": "A delightful travel-themed intro for Mike Barton's portfolio where visitors swipe a custom boarding pass through a card reader to gain access before landing on his work history.",
+      "purpose": "A delightful travel-themed intro for Mike Barton's portfolio where visitors swipe a custom boarding pass through a card reader to gain access before landing on his work history.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "c1fdba879db91efd2d7e49e6f5165c20b4d3ffa0ef8a4753efda086327522eff",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-4cbs9fj",
+      "name": "DesignCode 5 Website reconstruction",
+      "description": "A dark, Three.js-powered website for DesignCode 5 featuring a Codex masterclass, membership passes, course outlines, and a global workshop presence map.",
+      "purpose": "A dark, Three.js-powered website for DesignCode 5 featuring a Codex masterclass, membership passes, course outlines, and a global workshop presence map.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "5e803fdad5779b0416f4509739eafc8eb9608b3b49f7ad24c0dc9595e4afe97d",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-4qrfoic",
+      "name": "Window Theme Toggle reconstruction",
+      "description": "A minimal portfolio site for a software designer and creative technologist featuring an airplane window motif, shown transitioning smoothly between light and dark modes.",
+      "purpose": "A minimal portfolio site for a software designer and creative technologist featuring an airplane window motif, shown transitioning smoothly between light and dark modes.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "815090c2d01264e6065fdb68ca9b081404e3870379d241ad471349f75385ad98",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-4rhoxut",
+      "name": "Autumn Homepage reconstruction",
+      "description": "Full responsive Autumn theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "purpose": "Full responsive Autumn theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "91c0f2848109b85cb52448a76a992441a87ee8c173af93adb266b26c3dbdaa68",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-59f09u6",
+      "name": "Daryl Patigas Portfolio reconstruction",
+      "description": "Blueprint-like cobalt wireframe loader with viewport measurements and guide grid, transforming into a quiet white editorial portfolio.",
+      "purpose": "Blueprint-like cobalt wireframe loader with viewport measurements and guide grid, transforming into a quiet white editorial portfolio.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "25d34da76ee2d1738efda4817523b822fe58f0ea8989c1779a2421ad5fcfc8b1",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-5zugeyb",
+      "name": "WebGL Mobile Gallery reconstruction",
+      "description": "Mobile-first portfolio preview with paired phone compositions, CSS-orb gallery, project details, navigation and contact.",
+      "purpose": "Mobile-first portfolio preview with paired phone compositions, CSS-orb gallery, project details, navigation and contact.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "179a7c2828e7680b00336e24acc596caeb177e51ded2c95ad5f5a505f647a2a9",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-68a8v4h",
+      "name": "WebGL Portfolio reconstruction",
+      "description": "An interactive WebGL portfolio experiment built with Three.js where each Sony cassette tape in a dark 3D scene acts as a navigable project card with colorful thumbnail previews and HUD overlays.",
+      "purpose": "An interactive WebGL portfolio experiment built with Three.js where each Sony cassette tape in a dark 3D scene acts as a navigable project card with colorful thumbnail previews and HUD overlays.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "4a1a22e667f189fdbafd8bcbc2816de4a1f8309ed4b753ea1d82448f28750d73",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-6h05y5p",
+      "name": "The Design Office reconstruction",
+      "description": "Portfolio website for a brand and software design studio, scrolling through client projects spanning identity, web, and app work with a restrained white layout.",
+      "purpose": "Portfolio website for a brand and software design studio, scrolling through client projects spanning identity, web, and app work with a restrained white layout.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "673070a557b997395a2e073a00344c799747697def35b494f9c6d0d1e5bfe62f",
+      "fileCount": 19
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-6op94z1",
+      "name": "Juliette K Portfolio Site reconstruction",
+      "description": "Dark collage portfolio with floating personal artifacts, playful notes, and a light/dark transition.",
+      "purpose": "Dark collage portfolio with floating personal artifacts, playful notes, and a light/dark transition.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "01201efe65d85a2034a290d875dc3662f35729dc50af86e997f9ec6fb50e4e9f",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-75d9sps",
+      "name": "N233 Agency Hero reconstruction",
+      "description": "Full minimal agency homepage with orbital composition, portfolio, process, services and contact form.",
+      "purpose": "Full minimal agency homepage with orbital composition, portfolio, process, services and contact form.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "77dea929ea08dead04029923027eac47892e8e878366548af92f9f24bc42b1b4",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-75uqgzu",
+      "name": "Portfolio Homepage Layout reconstruction",
+      "description": "Dark, rotating mosaic of desaturated photographic-style studies with orbit/scatter layout change and simple studio profile overlay.",
+      "purpose": "Dark, rotating mosaic of desaturated photographic-style studies with orbit/scatter layout change and simple studio profile overlay.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "65dd60b2ea34c54cb4fc5ae51cc035b24b85f32c6e1e3a8fb4da16ad688d7683",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-77bdpts",
+      "name": "Black Hole reconstruction",
+      "description": "The full text-field black hole experiment.",
+      "purpose": "The full text-field black hole experiment.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "6c8536263865e425e5324d79662e5c0c9f2b14aef80fc833e28ea6bcda6eda4b",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-792e5r8",
+      "name": "The Blue Hour Newspaper reconstruction",
+      "description": "Responsive editorial front page with blue-hour moon diagram, four-column story grid and an issue navigation menu.",
+      "purpose": "Responsive editorial front page with blue-hour moon diagram, four-column story grid and an issue navigation menu.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "8eb9f176cd20197683c6b2b37a1475172f7a64aa463a4d8308c7a4c62e961012",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-7acnr3e",
+      "name": "Morphing 404 Page reconstruction",
+      "description": "An isolated 404 page with the reference's point-editable line drawing.",
+      "purpose": "An isolated 404 page with the reference's point-editable line drawing.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "1b4c897936ca5a544d7fc1772b8ad65bd949c09c28b275dc0ef8b6824d5f5d90",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-7ajurjv",
+      "name": "Personal Site Photo Gallery reconstruction",
+      "description": "Full responsive Halifax / selected places theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "purpose": "Full responsive Halifax / selected places theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "5023627484a1a19ca441903c2de10d6b78608feadb553d0828512359ce73ff05",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-7eq5d9w",
+      "name": "Koi Fish Hero reconstruction",
+      "description": "Full designer portfolio website with blue-water animated hero, original koi illustration, portfolio, services, journal and contact dialog.",
+      "purpose": "Full designer portfolio website with blue-water animated hero, original koi illustration, portfolio, services, journal and contact dialog.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "a1b19fdfc238db30ebe5f404566e9d920f7dde939027669befe8fac78314dcfe",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-7qttbd1",
+      "name": "AccessGrid Nav Dropdown reconstruction",
+      "description": "AccessGrid homepage hero and compact floating navigation with a two-column illustrated developer dropdown.",
+      "purpose": "AccessGrid homepage hero and compact floating navigation with a two-column illustrated developer dropdown.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "64f5a58c008a6b700ad1f1c3ddf0f3078b3f4ea8988c888326cf133c67d36593",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-80xzowo",
+      "name": "Pegassi Ascension EP reconstruction",
+      "description": "Dark textured music-release page with typographic artist title, floating vinyl, track list, and separate 16-step sequencer view.",
+      "purpose": "Dark textured music-release page with typographic artist title, floating vinyl, track list, and separate 16-step sequencer view.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "a254c45c37ab51dc4f8e490d9d19d5675ce4069884b443c2d34e0764e795bada",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-84iaorg",
+      "name": "Ring Mac App reconstruction",
+      "description": "Dark Mac-app presentation with feature rail, sample camera window, local view controls, and supporting benefits.",
+      "purpose": "Dark Mac-app presentation with feature rail, sample camera window, local view controls, and supporting benefits.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "7b52a4d5da54ed58940eb2da82bfe76e734a8c91e172a9cbb59c23554f4904b1",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-8nhplkc",
+      "name": "Pixellated Section reconstruction",
+      "description": "The four-stage Explore, Generate, Refine and Scale process section.",
+      "purpose": "The four-stage Explore, Generate, Refine and Scale process section.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "42d83d5fa1565310260d8b8e72b6af34534fe1c23f00e77f63651d3de15b3537",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-8s35cu1",
+      "name": "Aster Botanics reconstruction",
+      "description": "Organic warmth with editorial precision, carried across packaging, digital and space.",
+      "purpose": "Organic warmth with editorial precision, carried across packaging, digital and space.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "bc23fd7e5528de605fd0fc97af2f7b1a3781f24c50038954f8a411df20465879",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-8sy6r7f",
+      "name": "ASMR Portfolio Interactions reconstruction",
+      "description": "Full responsive visual-design portfolio with centered orbital object studies, project index, and studio introduction.",
+      "purpose": "Full responsive visual-design portfolio with centered orbital object studies, project index, and studio introduction.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "a37fdf5c62b0a6ec1b41b34871d728033857941acd645a2900e5dbb43a6ece06",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-94h2ciu",
+      "name": "Crumple Changelog reconstruction",
+      "description": "Six-poster changelog with scrubbing and paper-fragment transition",
+      "purpose": "Six-poster changelog with scrubbing and paper-fragment transition",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "032cf6299a4f6a44e32371b84e3a01c4ec6ac98d464734941fc1fd5a38a9df88",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-94slfma",
+      "name": "Claimed Waitlist Landing Page reconstruction",
+      "description": "Waitlist landing page for Claimed, a travel memory app, showing user pins traversing a 3D rendered city map as a camera slowly pans across the scene.",
+      "purpose": "Waitlist landing page for Claimed, a travel memory app, showing user pins traversing a 3D rendered city map as a camera slowly pans across the scene.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "14e75ce4942e32606e19f9a3eaff0b5babd9998840add6360c2b084950d9a750",
+      "fileCount": 14
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-96clvkf",
+      "name": "Animated Footer Logo reconstruction",
+      "description": "The Ascend product footer and interactive oversized wordmark.",
+      "purpose": "The Ascend product footer and interactive oversized wordmark.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "389d891a7b5994cf7ba403d99bdfcef012980d731b1bcf63fe04195b4bf1313c",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-9fk9qlc",
+      "name": "Portfolio with Drag Moodboard reconstruction",
+      "description": "Dark portfolio resume with a freeform moodboard of original photo-like cards, notes, books, filters and constrained drag interactions.",
+      "purpose": "Dark portfolio resume with a freeform moodboard of original photo-like cards, notes, books, filters and constrained drag interactions.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "f28517ab77b8b27044adcbd7d5f5d036de0e77e15b201ea753d74c0917f2c1f1",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-a75z6ja",
+      "name": "Gaussian Splat Portal Jumping reconstruction",
+      "description": "Full responsive spatial-exploration landing page with four CSS-rendered destinations, glowing portal scene, scene reset, and three editorial chapters.",
+      "purpose": "Full responsive spatial-exploration landing page with four CSS-rendered destinations, glowing portal scene, scene reset, and three editorial chapters.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "8fa4d68fd84ffb2c80361d1a83710d80111295d804906c244ebf1060b7162e5a",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-a85mqyr",
+      "name": "Cartridge Timeline reconstruction",
+      "description": "Mobile-first portfolio with CSS-drawn game cartridges, keyboard-accessible timeline selection and career chapter details.",
+      "purpose": "Mobile-first portfolio with CSS-drawn game cartridges, keyboard-accessible timeline selection and career chapter details.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "7986636b6ac061a63a29702f7f60bd7e6d9c592ed0499f2abb80cebd27c60f54",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-b2j86jc",
+      "name": "Iridescent Foil Effect reconstruction",
+      "description": "Dynamo's foil demonstration page, including its material card, mode toggle and code panel.",
+      "purpose": "Dynamo's foil demonstration page, including its material card, mode toggle and code panel.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "6575a53f9baa41e18ad29613e90ec626333a64d2fdad63cce0ca3266548d558f",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-br22r7m",
+      "name": "Mason Personal Site reconstruction",
+      "description": "Browser-framed personal portfolio with now/next/past lists, landscape gallery, selectable thumbnails and online/offline theme switch.",
+      "purpose": "Browser-framed personal portfolio with now/next/past lists, landscape gallery, selectable thumbnails and online/offline theme switch.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "afc8e661f014aef1c6ca77c13fec18a5e88ef45c8c7732c9d9c0abccd56d3d6a",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-c6deg41",
+      "name": "Liquid Glass Hero reconstruction",
+      "description": "Responsive cinematic liquid-glass material study with original CSS art, pointer response, adjustable refraction and editorial notes.",
+      "purpose": "Responsive cinematic liquid-glass material study with original CSS art, pointer response, adjustable refraction and editorial notes.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "f0b72bc71a854160b5e978d34d0d1e07c7defe6b4e4ec69f1ca19710880d9a56",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-cv7a3zm",
+      "name": "Prekesh Chavda Portfolio reconstruction",
+      "description": "A portfolio showreel presenting past work through animated 3D CRT monitors and floating icons, paired with a kinetic title sequence cycling through the creator's many design roles.",
+      "purpose": "A portfolio showreel presenting past work through animated 3D CRT monitors and floating icons, paired with a kinetic title sequence cycling through the creator's many design roles.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "41dd2ceb18c3a5abf436e38f1dbab2ba3486412aa86c01fb903fd370f22c76d2",
+      "fileCount": 36
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-czscro6",
+      "name": "Sam's Portfolio reconstruction",
+      "description": "A personal portfolio website with a distinctive Venetian blinds reveal animation, warm cream tones, monospaced type, and a tilted photo embedded in the minimal layout.",
+      "purpose": "A personal portfolio website with a distinctive Venetian blinds reveal animation, warm cream tones, monospaced type, and a tilted photo embedded in the minimal layout.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "ae2c0cb52f8876e40d8e950fde9e6e632f854f5dbe953c0f31f150f448f276f8",
+      "fileCount": 8
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-d1hsofz",
+      "name": "Henry Labs reconstruction",
+      "description": "A focused operating layer for teams making complex work feel simple.",
+      "purpose": "A focused operating layer for teams making complex work feel simple.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "4fdfc453247b3eea8bdf59943df58520d7eb44de4e9f9bcbf21841e29d2ece2d",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-dh4rv78",
+      "name": "Radius Browser reconstruction",
+      "description": "A dark, minimal product landing page for Radius, a YC-backed browser IDE for running coding agents in parallel with PRs, docs, terminals, and local servers.",
+      "purpose": "A dark, minimal product landing page for Radius, a YC-backed browser IDE for running coding agents in parallel with PRs, docs, terminals, and local servers.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "769a9dccb31b7ad6f593abecb3e86451a55386311772f2590fb2d325cbdf4014",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-dr1cn19",
+      "name": "Offline Website Footer reconstruction",
+      "description": "Full brand site centered on the dusk/night footer scene, retro computer illustration, navigational columns and manifesto sections.",
+      "purpose": "Full brand site centered on the dusk/night footer scene, retro computer illustration, navigational columns and manifesto sections.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "8e4395465399a8c86f372f16c0bb37e2c98545f4718f1950a8b73e229774cd56",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-dtnuyvc",
+      "name": "Casino Hero reconstruction",
+      "description": "Dark retro casino concept with original roulette illustration, local-only wheel demo, game guide and responsible-play section.",
+      "purpose": "Dark retro casino concept with original roulette illustration, local-only wheel demo, game guide and responsible-play section.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "dc4df6e73a18dd5155c3564fca5cbbb2ecb90ec3f6411e908cb5e682787bd769",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-e6q54iq",
+      "name": "Libraries.dev reconstruction",
+      "description": "A dark-themed website showcasing a collection of free UI effect libraries including Border Beam, Thinking Orbs, Gooey, and Liquid Metal animated components.",
+      "purpose": "A dark-themed website showcasing a collection of free interface effect libraries including Border Beam, Thinking Orbs, Gooey, and Liquid Metal animated components.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "62090e2f53cfe9487dad747880dcb34e2cd7d604c98abe914552465fa1ae5105",
+      "fileCount": 11
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-ebs7osa",
+      "name": "Wireframe Studio About Page reconstruction",
+      "description": "Full responsive studio about page with fixed micro-navigation, studio story, CSS artwork collage, theme switch and project-detail dialogs.",
+      "purpose": "Full responsive studio about page with fixed micro-navigation, studio story, CSS artwork collage, theme switch and project-detail dialogs.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "864e0dadd5df0ed8c3c3eb540d134f7f418c49643605776a2ea77616acc1aaaf",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-el0qw5a",
+      "name": "Opacity Waitlist Reveal reconstruction",
+      "description": "Centered waitlist card inside a softly textured atmospheric panel with light/dark color variants.",
+      "purpose": "Centered waitlist card inside a softly textured atmospheric panel with light/dark color variants.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "46c7fb91786d5ed1e76cbe0651e75045119df5a227590834a6e9496de56e9053",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-f2t9vki",
+      "name": "String Physics Watch Face reconstruction",
+      "description": "Clo Watch live clock with string hands and preference controls.",
+      "purpose": "Clo Watch live clock with string hands and preference controls.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "b813b0614ef52d21eff9cd5622cc54eec768cb73cdc5cd254fc4c4ea244746fb",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-f42pag0",
+      "name": "Personal Portfolio Website reconstruction",
+      "description": "A personal website featuring an interactive gallery where saved screenshots and images reorganize into shapes like spheres, hearts, stars, and smiley faces in different view modes.",
+      "purpose": "A personal website featuring an interactive gallery where saved screenshots and images reorganize into shapes like spheres, hearts, stars, and smiley faces in different view modes.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "76274e5671765a1312089b653c6d1771b3e79f522d1d2ba349ac63949650e2ce",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-fquutvp",
+      "name": "Plans Hero reconstruction",
+      "description": "Dark neon hero, plan comparison and local enrollment dialog",
+      "purpose": "Dark neon hero, plan comparison and local enrollment dialog",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "b664821198b13f80697ac576239815de91266510791769034d67ffc38811fa0c",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-fyvqnng",
+      "name": "Text Selection Flowers reconstruction",
+      "description": "The full botanical text-selection experiment.",
+      "purpose": "The full botanical text-selection experiment.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "9588b6a6287876f1362846e7a5d00f8f53bff66ef248193bdbd7bc434398dd77",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-g53lpt4",
+      "name": "Audio Stem Section reconstruction",
+      "description": "Dark audio catalog section with four colorful stem cards, visual waveform, player controls, carousel, and local file selector.",
+      "purpose": "Dark audio catalog section with four colorful stem cards, visual waveform, player controls, carousel, and local file selector.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "652656152acdc27394b90c78db7178b78a96c782ae119d7ce59ea0aeb1d9b7e3",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-g5olomu",
+      "name": "QED Website Footer reconstruction",
+      "description": "Full enterprise-AI concept page with deterministic system diagram, principles, newsletter, four-column footer and hand-drawn alpine panorama.",
+      "purpose": "Full enterprise-AI concept page with deterministic system diagram, principles, newsletter, four-column footer and hand-drawn alpine panorama.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "ef02bf2ebdadbb9b888b128d34ba37b9b96fb3de613ca35a75aefd1e30eb86d2",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-gdt102o",
+      "name": "Inkwell Ink Drop Footer reconstruction",
+      "description": "Inkwell's quiet product-story page and interactive ink footer.",
+      "purpose": "Inkwell's quiet product-story page and interactive ink footer.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "4111467765c53d6249d80b1252badbcf803f943703706e38b160559d4f4d0db3",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-ghuhuwu",
+      "name": "Factory Automation Interface reconstruction",
+      "description": "Complete industrial software landing page with three selectable workflow states, original factory line illustration, platform explanation, metrics and demo request form.",
+      "purpose": "Complete industrial software landing page with three selectable workflow states, original factory line illustration, platform explanation, metrics and demo request form.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "04b03f07d5d7ffdbf648c6685f841f254ca43d78ad3dfa8c38a8a512937f8085",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-gnxw7rg",
+      "name": "Antimetal Product Pages reconstruction",
+      "description": "Bright engineering observability product story with answer prompt, diagnose diagram, integrations, prevention and fix sections.",
+      "purpose": "Bright engineering observability product story with answer prompt, diagnose diagram, integrations, prevention and fix sections.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "df8ab264551555dcd43cdacbcbb1aaa24888e67f8bfc872be55dd85fcf64c846",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-h4q8s9i",
+      "name": "Igochi Studio Website reconstruction",
+      "description": "Full editorial studio site with drawn logotype, forest frame, selectable artifact collection, field-note dialog and studio introduction.",
+      "purpose": "Full editorial studio site with drawn logotype, forest frame, selectable artifact collection, field-note dialog and studio introduction.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "78da4ba5252091bae16c2b2a8e3bdd7d01c07a6502784a120b07a7e98ccd46e0",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-hdhkn18",
+      "name": "Portfolio with Walking Avatar reconstruction",
+      "description": "Minimal white designer folio, thin project rail, metadata blocks and walking human avatar placed over the portfolio strip.",
+      "purpose": "Minimal white designer folio, thin project rail, metadata blocks and walking human avatar placed over the portfolio strip.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "e2cc6e096c5d4e9d43ac3a726b0a6bb3c8e2103e65a297f48784383bad2e31b7",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-hdnfjhp",
+      "name": "CSS Coin Hover Effects reconstruction",
+      "description": "The GHO coin material demo and its two CSS hover treatments.",
+      "purpose": "The GHO coin material demo and its two CSS hover treatments.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "d173569db790ed90eb936f0217cf38860971cd7a58830b77c0ef46e6aa2bfd32",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-hdsvc27",
+      "name": "Interactive Image Explorer reconstruction",
+      "description": "Select a tile to bring one image and one thought into focus.",
+      "purpose": "Select a tile to bring one image and one thought into focus.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "6f5d50bac773c4b4cd7d7553201355f8c7dcd70a0c536a4215860892eeafceec",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-hga0qdw",
+      "name": "Jason Yuan reconstruction",
+      "description": "Full responsive dark editorial portfolio with profile biography, six project studies using CSS-built product imagery, category filters, project-detail dialogs, and contact close.",
+      "purpose": "Full responsive dark editorial portfolio with profile biography, six project studies using CSS-built product imagery, category filters, project-detail dialogs, and contact close.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "6771b4cb5924b3a96e3c973f954124e0a363a2fd8edf1f44c5b9dd5fd0ff2096",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-hkdxzbf",
+      "name": "Guillaume Portfolio reconstruction",
+      "description": "Brand identities, visual systems and polished objects for digital spaces.",
+      "purpose": "Brand identities, visual systems and polished objects for digital spaces.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "c245e29d98490da73df609461a1204edb1f1f00e18af4928dacfac296601e210",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-hl5zmuz",
+      "name": "Personal Site Hero reconstruction",
+      "description": "Full responsive Matthew Yu theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "purpose": "Full responsive Matthew Yu theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "dcff1bfcc50d22647fdb2e7b51e2607ef3efca2fa3afd2b83b0fb32552cfce82",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-hrny21x",
+      "name": "Meta x Kylie Jenner Glasses Campaign Concepts reconstruction",
+      "description": "Responsive editorial eyewear campaign study with oversized campaign type, abstract glasses artwork, and product detail section.",
+      "purpose": "Responsive editorial eyewear campaign study with oversized campaign type, abstract glasses artwork, and product detail section.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "dd1f63fc2a96a4c97eb8ae40ec62c7c7de373b616d5c98cc56ef97509a5780ae",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-hu2ua6e",
+      "name": "Portfolio in Flow State reconstruction",
+      "description": "A quiet floating portfolio canvas with draggable project cards and focus/grid modes.",
+      "purpose": "A quiet floating portfolio canvas with draggable project cards and focus/grid modes.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "6e9ef864b6607debcaef9f66a70b7a62fff54fa10fbff3a99d2ec1ced5bb6a8e",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-hwutqbh",
+      "name": "404 Laser Beams reconstruction",
+      "description": "Minimal black error screen with a chrome creature and pointer-steered red laser lines.",
+      "purpose": "Minimal black error screen with a chrome creature and pointer-steered red laser lines.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "b746372e7453cbbd46751703e82cf8cdd9518854840e2780c8ddc0bb8e0be390",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-i2qnivc",
+      "name": "Folio Site Layouts reconstruction",
+      "description": "Projects presented with room to breathe and enough detail to stay useful.",
+      "purpose": "Projects presented with room to breathe and enough detail to stay useful.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "027cbd3139673136be9fe7736121eb53be370edead2ce12725f33d8e3ce62d0f",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-i50sj5g",
+      "name": "Deimos Designer Encyclopedia reconstruction",
+      "description": "Deimos is an AI-researched website profiling iconic designers, with editorial articles, sourced image plates, and a scrollable year-by-year lifeline for each subject.",
+      "purpose": "Deimos is an AI-researched website profiling iconic designers, with editorial articles, sourced image plates, and a scrollable year-by-year lifeline for each subject.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "da937825839416311d4038af773e9400c5a18f2f535379cfa967f880a3dc5e93",
+      "fileCount": 27
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-ibsfv7y",
+      "name": "Project Tracker Carousel reconstruction",
+      "description": "An interactive dry-cleaning rack of nine pastel project order cards.",
+      "purpose": "An interactive dry-cleaning rack of nine pastel project order cards.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "8f1402028178b51307b6c69eab6e55f474a996c03c17a9755a1073dff37d5396",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-ivwtfzo",
+      "name": "Tiny Computer Co. reconstruction",
+      "description": "Clean, minimal website for Tiny Computer Co. showcasing their indie app Boardwalk, a visual library for MacOS, iPad and iPhone, with a typewriter reveal effect and a changelog-style log of studio you",
+      "purpose": "Clean, minimal website for Tiny Computer Co. showcasing their indie app Boardwalk, a visual library for MacOS, iPad and iPhone, with a typewriter reveal effect and a changelog-style log of studio you",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "287ed11f51635a0bfc43e6196140a77f2bc40ce4a96a53d45c0a1f5d5474294b",
+      "fileCount": 9
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-iw18rhk",
+      "name": "Doze Feature Section reconstruction",
+      "description": "The six-feature Doze savings section with color-matched micro UIs.",
+      "purpose": "The six-feature Doze savings section with color-matched micro UIs.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "bebde0a6f2b35d183cfd0916bd3c33debf3499468373684b86b9b816c1e059a8",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-j5yd5l1",
+      "name": "Access Grid Homepage reconstruction",
+      "description": "Scrolling homepage for Access Grid showing how businesses can issue and manage NFC mobile wallet credentials for Apple and Google Wallet via API.",
+      "purpose": "Scrolling homepage for Access Grid showing how businesses can issue and manage NFC mobile wallet credentials for Apple and Google Wallet via API.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "f7cb57dbfaf9607e09020a18dec90c0d600c3e8801e5a2494eb9aa23842bf51f",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-j7dwx4h",
+      "name": "Spanish Learning App Website reconstruction",
+      "description": "Playful language-learning landing page with parrot illustration, bilingual rotating headline, learning steps, and a local translation quiz.",
+      "purpose": "Playful language-learning landing page with parrot illustration, bilingual rotating headline, learning steps, and a local translation quiz.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "32e9c8491bc2a72ae7d189d58d82d0669db7ed3556ccde18c793b3bf14c3d05e",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-jwc04f4",
+      "name": "Linear Animation Principle reconstruction",
+      "description": "Full responsive product-page study with a dark restrained navigation, hand-and-cursor motion scene, written motion principle, adjustable response speed, pause control, and interaction section.",
+      "purpose": "Full responsive product-page study with a dark restrained navigation, hand-and-cursor motion scene, written motion principle, adjustable response speed, pause control, and interaction section.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "9abe5bba0f75f5105afa29c4cb9c6e2febfd4794944e61434a1c7afd585b2b77",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-k5vrivq",
+      "name": "Ghost AI Core Website reconstruction",
+      "description": "Dark hardware launch hero with a widely tracked CORE wordmark, glossy white computer device, technical callouts and bottom purchase bar.",
+      "purpose": "Dark hardware launch hero with a widely tracked CORE wordmark, glossy white computer device, technical callouts and bottom purchase bar.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "f1318c4a072163ff070e87c4137731a7c44f694c3ec31c794c6fe3b8dc5411b6",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-kasvcjn",
+      "name": "SOIS 2026 reconstruction",
+      "description": "Generative art project case study with live CSS color canvas, palette selection, motion tempo and companion-device specimen.",
+      "purpose": "Generative art project case study with live CSS color canvas, palette selection, motion tempo and companion-device specimen.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "240a2b8cddd562b3dddb7b98363a751e660768f89ea1fba12e9d709752badfd6",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-kcb8hlp",
+      "name": "Sphere Idle Animation reconstruction",
+      "description": "Full responsive Sphere / idle study theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "purpose": "Full responsive Sphere / idle study theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "e97e836cf84888e26fd7474c3de42100ba949c604079f9bb71e3b19e719ff649",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-kgpcnbr",
+      "name": "STAP.CC Mobile Website Concept reconstruction",
+      "description": "A production company for the brave, working across Berlin, New York, Tokyo and Sydney.",
+      "purpose": "A production company for the brave, working across Berlin, New York, Tokyo and Sydney.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "d832e62ccbf713e22e046cd5fbfb6d51bbff917d762a35344e291678a77939cc",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-kkq4tkf",
+      "name": "WebGPU HTML Text Renderer reconstruction",
+      "description": "A scrollable demo site for DOMGL, a WebGPU skill that renders HTML text directly from font curves per pixel, with DOM and GPU split-screen comparison overlays.",
+      "purpose": "A scrollable demo site for DOMGL, a WebGPU skill that renders HTML text directly from font curves per pixel, with DOM and GPU split-screen comparison overlays.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "d7276faea8b5ddc2e204bb92502995ccd0bb22a5fbb88330ce300e9ddb2cd3da",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-kydn5g1",
+      "name": ".solutions Website Portfolio reconstruction",
+      "description": "A fashion e-commerce site shown inside a portfolio, featuring a circular grid catalog of streetwear items with smooth scroll and zoom transitions between views.",
+      "purpose": "A fashion e-commerce site shown inside a portfolio, featuring a circular grid catalog of streetwear items with smooth scroll and zoom transitions between views.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "baf9ea3d216e4951a0f43ce590dbc946873c655979cceb3d0114dcc196580006",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-l9294qq",
+      "name": "Earth Timeline reconstruction",
+      "description": "An interactive deep-time globe with nine historical eras.",
+      "purpose": "An interactive deep-time globe with nine historical eras.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "8a70a08eb62550a61f45ad23dd2eca5e21b26f651293a48f9ddf73a30e22c550",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-ld870xq",
+      "name": "Ice Fracture Hero reconstruction",
+      "description": "Complete Frostbreak studio landing page with a monochrome fracture-inspired hero, manifesto, three project cards and contact form.",
+      "purpose": "Complete Frostbreak studio landing page with a monochrome fracture-inspired hero, manifesto, three project cards and contact form.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "f350d58951920e51130538276a2a04c87d8743a037571c488be8ad2da57f0256",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-lhubydv",
+      "name": "404 Tracing Paper reconstruction",
+      "description": "A quiet 404 experience with tracing paper and a botanical illustration.",
+      "purpose": "A quiet 404 experience with tracing paper and a botanical illustration.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "421f746296e683cd8a97ab255f787aa7c8fbc600f32e29af58c97372bb389aab",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-ltdfyfe",
+      "name": "Alim Joldaspayev reconstruction",
+      "description": "Clean minimal designer portfolio intro with oversized name, availability badge and floating 3D project gallery.",
+      "purpose": "Clean minimal designer portfolio intro with oversized name, availability badge and floating 3D project gallery.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "73e72be4b0a3484b2731c9675e2ba65e7840061e4221516c9a1fed2b94526bfa",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-lzxaebw",
+      "name": "Agent-first Billing reconstruction",
+      "description": "Polar's landing page for its agent-first metering and billing engine, featuring an animated geometric logo assembling on a dark background above a ten-feature grid.",
+      "purpose": "Polar's landing page for its agent-first metering and billing engine, featuring an animated geometric logo assembling on a dark background above a ten-feature grid.",
+      "category": "Website reconstructions",
+      "license": "Apache-2.0",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "de0b294c7af04ce4eb14b310f9a79f21c7f5f574090e237b29ae30136fa910be",
+      "fileCount": 10
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-mddgs1k",
+      "name": "Aave Ghost Pass Page reconstruction",
+      "description": "Responsive waitlist pass landing page with original ghost illustration, copyable code, process steps and FAQ.",
+      "purpose": "Responsive waitlist pass landing page with original ghost illustration, copyable code, process steps and FAQ.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "82147c746dbc4ce2cac79117bdc3538f8f4f700796a155e7cc1a3cfa4e7245a0",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-mi01tni",
+      "name": "Paper Mono Font Site reconstruction",
+      "description": "The Paper Mono microsite showcases a free open-source monospace font family with an interactive glyph inspector, bezier curve hero, pangram samples, and printed specimen photography.",
+      "purpose": "The Paper Mono microsite showcases a free open-source monospace font family with an interactive glyph inspector, bezier curve hero, pangram samples, and printed specimen photography.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "74c1ccb6ef3a575e9639dd5c6bf0c66bc547425b456d4f7e0ab86609b27074a8",
+      "fileCount": 16
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-mjy0sgn",
+      "name": "Dreamvision Hero reconstruction",
+      "description": "Full responsive writing-product landing page with centered serif hero, CSS typewriter illustration, editable live typing demo, product story, three process steps, and demo-request dialog.",
+      "purpose": "Full responsive writing-product landing page with centered serif hero, CSS typewriter illustration, editable live typing demo, product story, three process steps, and demo-request dialog.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "69332cc79ed1c081bf96374db715b3e564768da83e3f527aedb99fa0fcae0ea9",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-mk1ovg5",
+      "name": "Vercel Open Source Page reconstruction",
+      "description": "Responsive open-source showcase page with dark hero, moving project-name rail, scrollable project shelf, project detail dialogs and editorial close.",
+      "purpose": "Responsive open-source showcase page with dark hero, moving project-name rail, scrollable project shelf, project detail dialogs and editorial close.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "7c43675ce56a246686761c460119f33f9da90dcaa47c4535438c303b1fffe61e",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-mot0bqr",
+      "name": "Enter the Spectrum reconstruction",
+      "description": "An interactive WebGL experiment where a fluid gradient field cycles through named colour states, responding to cursor movement and clicks with real-time disruption and sound.",
+      "purpose": "An interactive WebGL experiment where a fluid gradient field cycles through named colour states, responding to cursor movement and clicks with real-time disruption and sound.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "de6f9e6d29820dd9aa202145bcbae10a8eb9476de9ce840f0eafa40a6cf91615",
+      "fileCount": 8
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-myd098z",
+      "name": "Octolane Footer reconstruction",
+      "description": "Octolane footer with a live refracted spectrum wave.",
+      "purpose": "Octolane footer with a live refracted spectrum wave.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "3c69549021518fb84e07ad4ff639a03d1d3f81650b62a803e0576d904702bf99",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-n1a91x3",
+      "name": "NEWYORKOVER reconstruction",
+      "description": "Full responsive NEWYORKOVER theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "purpose": "Full responsive NEWYORKOVER theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "cd71b5b50adaad528bd02148b9b9ec64d730e5d90b82440fca3d58ac1904c37a",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-npgxz8v",
+      "name": "Studio Seven Agency Archive reconstruction",
+      "description": "A compact archive of identities, launches and campaigns.",
+      "purpose": "A compact archive of identities, launches and campaigns.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "63e8d3eefd73ed71a93fc8c5e6598284b179121ace868f072b88454798ba0f7c",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-o0xdpho",
+      "name": "Patch reconstruction",
+      "description": "A brand and product system built to make invisible blockers visible.",
+      "purpose": "A brand and product system built to make invisible blockers visible.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "e9b869119f7438546d7c5defe22284d7ebc3ca12f5f4df6c291c43edf4e54c91",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-o5w1k5q",
+      "name": "Physical Texture Web reconstruction",
+      "description": "Editorial material study with pointer lens and switchable surfaces",
+      "purpose": "Editorial material study with pointer lens and switchable surfaces",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "3cf6ba3ff50e3bd8c9ad60026752520f1a70f579beee51b20589ab210c52413a",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-ogl6wug",
+      "name": "KEI Design Studio reconstruction",
+      "description": "Bilingual editorial design studio landing page with project case studies, source statement, studio contact, and original CSS artwork.",
+      "purpose": "Bilingual editorial design studio landing page with project case studies, source statement, studio contact, and original CSS artwork.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "1f3b3b2f64b8cdce17d10ff1188d2eba8ac1c12b5bba6fad54acf09761a9abb3",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-okkc3w9",
+      "name": "Digital Stamp Site reconstruction",
+      "description": "Paper archive introduction beside graph-paper stamp board with original scalloped CSS stamp artwork, style variants, drag, shuffle, organize, magnifier and detail drawer.",
+      "purpose": "Paper archive introduction beside graph-paper stamp board with original scalloped CSS stamp artwork, style variants, drag, shuffle, organize, magnifier and detail drawer.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "a9de516ce0b4e927cb1d9ee9ed109bd620e424fc34eb16b3d4a66f4f7a8e7fb8",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-olso2y8",
+      "name": "Quartr Posters Web reconstruction",
+      "description": "Immersive, company-specific editorial poster with dramatic central portrait silhouette, glowy blue halo, date line, bespoke headline and pager.",
+      "purpose": "Immersive, company-specific editorial poster with dramatic central portrait silhouette, glowy blue halo, date line, bespoke headline and pager.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "e17ed376a22202c77790a3a2299acf23b679874995cf6d255cfe715383e6cae5",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-onnpyli",
+      "name": "Portfolio Website WIP reconstruction",
+      "description": "Sparse experimental portfolio with image collage, CSS wireframe panels, rotating intro statements, navigation index, and project detail dialog.",
+      "purpose": "Sparse experimental portfolio with image collage, CSS wireframe panels, rotating intro statements, navigation index, and project detail dialog.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "a0783cd085f0b3571339dbd79617de0c8f5ef39a9a3ead6b298ebce140dc67f2",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-oobmd44",
+      "name": "Glimm Documentation Site reconstruction",
+      "description": "A tiny toolkit for shader-driven transitions, easing and custom palettes.",
+      "purpose": "A tiny toolkit for shader-driven transitions, easing and custom palettes.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "8e324bf0ff16a184d2ba255677f1d1648b18f5f5e6490d0281cb3990aa6cade9",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-ovghzcw",
+      "name": "Cursor Compile 26 reconstruction",
+      "description": "A one-day invitation-only gathering for engineers, researchers and builders.",
+      "purpose": "A one-day invitation-only gathering for engineers, researchers and builders.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "985b224351bfaadb376efca4758a089d9aa2189eb94f6ceaab27d66b642f48ea",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-oyqwazd",
+      "name": "Vercel Store Shader Effect reconstruction",
+      "description": "Black Vercel × Shopify storefront hero with a racing jacket silhouette dissolving into a pulsing right-side dot field.",
+      "purpose": "Black Vercel × Shopify storefront hero with a racing jacket silhouette dissolving into a pulsing right-side dot field.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "9c2659fefd1d6d7434e3c49cf3be3d9273f6e9e84ec8880fafec22d954bfa2e0",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-p7jwe4i",
+      "name": "Mobile Wallet reconstruction",
+      "description": "A clean, minimal landing page for a mobile wallet credentials platform showing an NFC card mockup and animated customer logo grid for social proof.",
+      "purpose": "A clean, minimal landing page for a mobile wallet credentials platform showing an NFC card mockup and animated customer logo grid for social proof.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "9effaf33706e1fa3d8e3f01a8a5d805affacb0afd63d538247822e66a2237aa4",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-p9fy1ib",
+      "name": "Animated 404 Page reconstruction",
+      "description": "The full-screen Superlogical gradient 404 illustration.",
+      "purpose": "The full-screen Superlogical gradient 404 illustration.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "0f26f7aa829dcb6808ba9b081da4143aa83ceb3c78b9c451afb0764cb6db184b",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-py91cpk",
+      "name": "Rauno Freiberg Portfolio reconstruction",
+      "description": "A personal portfolio site for interaction designer Rauno Freiberg featuring oversized bold typography, a neon yellow blob cursor, and minimal white layouts linking to projects and field notes.",
+      "purpose": "A personal portfolio site for interaction designer Rauno Freiberg featuring oversized bold typography, a neon yellow blob cursor, and minimal white layouts linking to projects and field notes.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "e9969062537aa5fcad383a334bccbdf904b6f23a6fb36d9f45163c692a6c6d3e",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-q1jsa1k",
+      "name": "Cloudflare Customer Story Cards reconstruction",
+      "description": "Dark customer-story cards with animated vertical-bar waves, selection, draggable positioning and corner resize handles in a design surface.",
+      "purpose": "Dark customer-story cards with animated vertical-bar waves, selection, draggable positioning and corner resize handles in a design surface.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "b54e0dcace1a73ae3b2bc0f30ad3319d822507f310e1c0559adab2aa9f791c6d",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-q4fzfg0",
+      "name": "Profound Website reconstruction",
+      "description": "Responsive AI marketing platform landing page with product workspace, visibility chart, signal workflow and research index.",
+      "purpose": "Responsive AI marketing platform landing page with product workspace, visibility chart, signal workflow and research index.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "db7c2543eed258a95d20d1cf56c815db3dec0efd3135f6e20496cb7ef2affd44",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-qbx3yl2",
+      "name": "Freedrw Waitlist Page reconstruction",
+      "description": "Full responsive freedrw theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "purpose": "Full responsive freedrw theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "ddacb1d498b6e3ba043752ff68700749f82e1fbcb398ef121ce4f5c2dbf96f85",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-qnarorr",
+      "name": "TurboClaim reconstruction",
+      "description": "Clean light claims landing page with benefit rail and interactive sample claims workflow.",
+      "purpose": "Clean light claims landing page with benefit rail and interactive sample claims workflow.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "bb48afd6bf70472fc52848f746923a3b50ac6f6c4b02a23b25b6776d87a63aee",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-qq65w0x",
+      "name": "Paper Airplanes Footer reconstruction",
+      "description": "Responsive Sedrus-style footer with interactive paper desk",
+      "purpose": "Responsive Sedrus-style footer with interactive paper desk",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "d3041026e6490ecf47faa647afc0ef47e28613033c24f73b3eb14859ca1814da",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-quzz0mb",
+      "name": "Katamari Internet Game reconstruction",
+      "description": "A playful browser game where you roll a Katamari ball across archived 90s web pages, collecting hyperlinks to grow larger as you explore the old internet.",
+      "purpose": "A playful browser game where you roll a Katamari ball across archived 90s web pages, collecting hyperlinks to grow larger as you explore the old internet.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "75270e089fb8666040316054cec122f268012157609a9de0e2c23e84e51bab83",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-qyj74f8",
+      "name": "Personal Site Easter Egg reconstruction",
+      "description": "The centered on-Earth-since-1993 personal-site detail.",
+      "purpose": "The centered on-Earth-since-1993 personal-site detail.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "34686aa77778d6e27f306f698dacbb2ba775730fc9a93fb73b34aa009072368e",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-r02vgi2",
+      "name": "IML300 Student Roster Site reconstruction",
+      "description": "Full responsive IML300 theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "purpose": "Full responsive IML300 theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "8d25d1f70ce0a3a66d26f6135599b19fe214689cdde7583a85ffe8d98adf3b7c",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-ri5f5wg",
+      "name": "Matcha Brand Pitch reconstruction",
+      "description": "A bespoke pitch website with a rotating 3D photo-sphere globe of lifestyle images, scrolling into e-commerce case studies for Body by Raven Tracy and Nothing.",
+      "purpose": "A bespoke pitch website with a rotating 3D photo-sphere globe of lifestyle images, scrolling into e-commerce case studies for Body by Raven Tracy and Nothing.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "2af9967bf717ed4299f71b573fbb72c8f8dc1955e86adb57b1772f0bb16732a6",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-rim3z7j",
+      "name": "Impasto Shader Stamp reconstruction",
+      "description": "Full responsive New Craft Society theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "purpose": "Full responsive New Craft Society theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "069abec3d6da2c491bd027f539c827e2677be2032a437eefdafa808c5013e506",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-rpngpoy",
+      "name": "Creative Reference Library reconstruction",
+      "description": "A considered archive for images, objects and ideas worth returning to.",
+      "purpose": "A considered archive for images, objects and ideas worth returning to.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "8dc19a5bf7773b206e3af464de1b8c3cd028c75e360c883aa628774e68027a8b",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-s5paozt",
+      "name": "Designer Portfolio Website reconstruction",
+      "description": "Chapter-based editorial portfolio with serif type and a metallic abstract orb.",
+      "purpose": "Chapter-based editorial portfolio with serif type and a metallic abstract orb.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "3da74bb3a6fa8ffa5e32634ce41f5057a83e3fdeda579c68e45f9024f75078dc",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-s9khfmu",
+      "name": "Calendly Pinned Scroll reconstruction",
+      "description": "A pinned scroll section on Calendly’s website where a central feature panel stays fixed as Scheduling, Callie, Notetaker, and Payments states swap over shifting pastel gradients.",
+      "purpose": "A pinned scroll section on Calendly’s website where a central feature panel stays fixed as Scheduling, Callie, Notetaker, and Payments states swap over shifting pastel gradients.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "47bacc509e4fb93e1b2b0a422fd07b6619246dd06eab9b8d61269539455c45b3",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-sibo8nl",
+      "name": "Portfolio Work Transition reconstruction",
+      "description": "Dark designer portfolio with a concise about page, selected project list and a staggered pixel dissolve between views.",
+      "purpose": "Dark designer portfolio with a concise about page, selected project list and a staggered pixel dissolve between views.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "54383a73399101abb7a7b231cb23c2b2fb1c8443f42ba28b3660d29a38fde2e9",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-sthlbzr",
+      "name": "Frozen Card Concept reconstruction",
+      "description": "Responsive premium fintech feature concept with glowing violet card artwork, feature carousel, and freeze toggle.",
+      "purpose": "Responsive premium fintech feature concept with glowing violet card artwork, feature carousel, and freeze toggle.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "c19810fa2d9f184eded2723eef9a1dc132d370e9ddd0e598495314fb2e6d6743",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-sueneo0",
+      "name": "Infinite Rolling Paper Strip reconstruction",
+      "description": "Interactive portfolio object with a draggable CSS perspective paper ribbon, rotating tape-roll illustration, keyboard movement, speed controls, and work details.",
+      "purpose": "Interactive portfolio object with a draggable CSS perspective paper ribbon, rotating tape-roll illustration, keyboard movement, speed controls, and work details.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "c227d5574e5ee065f589a233a27e0dccf9f6d152226f8778b51263d4972fb506",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-t0cseav",
+      "name": "Aave Layered Security reconstruction",
+      "description": "Full responsive Aave theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "purpose": "Full responsive Aave theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "5bb64af39a296a313b12ff48823a028cf9f93adc0508793530b69e9cdecf0b87",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-t3hk5ld",
+      "name": "Scroll Text Disintegration Effect reconstruction",
+      "description": "A complete dark editorial page demonstrating scroll-triggered word disintegration.",
+      "purpose": "A complete dark editorial page demonstrating scroll-triggered word disintegration.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "cef0a943f34e591edbfa3973a663ff0b96266764273bbe47369ca0465a8a86b5",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-t41jbsu",
+      "name": "Cloudflare Workers Animation reconstruction",
+      "description": "Cloudflare Workers compute section with an animated Worker/API network.",
+      "purpose": "Cloudflare Workers compute section with an animated Worker/API network.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "0b60775c1d3cd8a977309afa3f5facef38053d6424659bcf595030a41c77ce68",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-t865vsj",
+      "name": "Krea Agent Onboarding reconstruction",
+      "description": "Krea Agent's onboarding modal walks through connecting tools like Notion and Slack, uploading brand assets, and prompting the AI to plan and execute creative work end to end.",
+      "purpose": "Krea Agent's onboarding modal walks through connecting tools like Notion and Slack, uploading brand assets, and prompting the AI to plan and execute creative work end to end.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "9d3ff4fe870a72cf56c2e9927f4e2ba5b29d94e10650335927c006964ff800ff",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-ts8hc17",
+      "name": "Testimonials Puzzle reconstruction",
+      "description": "The complete six-piece pastel testimonials puzzle section.",
+      "purpose": "The complete six-piece pastel testimonials puzzle section.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "f7afbcf0535c615797d505e86c821266731c0372868a4ae14f2e0a9714fdfac1",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-txipaeb",
+      "name": "Silicon Mania Website reconstruction",
+      "description": "Full responsive media-production studio site with editorial hero, concept reel, partner categories, format filters, project details and studio contact.",
+      "purpose": "Full responsive media-production studio site with editorial hero, concept reel, partner categories, format filters, project details and studio contact.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "9d0ee04d9e73f9df61c9a49ea21b66270e64550e4ec954ebf70b5056c1e81b0f",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-u1z1d7p",
+      "name": "Interfere Website Explorations reconstruction",
+      "description": "A collection of landing page design directions for Interfere, a bug-detection SaaS, exploring light, dark, editorial, and gradient visual styles.",
+      "purpose": "A collection of landing page design directions for Interfere, a bug-detection SaaS, exploring light, dark, editorial, and gradient visual styles.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "c130279ac3bd40ba52ac0dad6f72cb8330dfd4c29d0999f02394baa2bc91420d",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-unmc43o",
+      "name": "Skale Website Footer reconstruction",
+      "description": "Full responsive moving-image studio site with oversize Skale wordmark, pixel/halftone hero, three project stories, editorial studio section, and conversion-focused footer.",
+      "purpose": "Full responsive moving-image studio site with oversize Skale wordmark, pixel/halftone hero, three project stories, editorial studio section, and conversion-focused footer.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "035d13c31b7f80a7492b697185de4b60e34b8f041231638b3ab86e044838f2fc",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-urgr6kv",
+      "name": "Crumpled Paper Unfold reconstruction",
+      "description": "Minimal cream animation with loose crumpled paper balls unfolding into a creased printed sheet.",
+      "purpose": "Minimal cream animation with loose crumpled paper balls unfolding into a creased printed sheet.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "07eb89ae73450abfa15be25411cc887dfb26699876ecd7fc128935c997d083a2",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-uugl3yv",
+      "name": "Sam Cheng Personal Site reconstruction",
+      "description": "Full responsive editorial portfolio with corner biography notes, oversized name marquee, draggable profile badge, project list, and contact section.",
+      "purpose": "Full responsive editorial portfolio with corner biography notes, oversized name marquee, draggable profile badge, project list, and contact section.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "aee4fad0d61e907f72932c4f68f627622a0f4379446319060ad5f3e0d258e826",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-v4ggrgh",
+      "name": "Wild Craft Site reconstruction",
+      "description": "Editorial agency page with oversized typography and animated pixel landscape.",
+      "purpose": "Editorial agency page with oversized typography and animated pixel landscape.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "f3e0b77209aabbb797157e35e4e646439d597b311e991495d01b39e5d10f08bf",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-vfgog12",
+      "name": "Magnetic UI reconstruction",
+      "description": "Dark Libraries.dev mobile article layout showing how a sensed magnetic field drives nearby navigation tags.",
+      "purpose": "Dark Libraries.dev mobile article layout showing how a sensed magnetic field drives nearby navigation tags.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "f60748463b4fd1ee55b4b5f22f164041a613ae8f9c3b1667ccd605a751effdcf",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-w9nr5j4",
+      "name": "BynarIO Website reconstruction",
+      "description": "Full responsive BynarIO theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "purpose": "Full responsive BynarIO theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "65a819617bdee915d353d7180e7bc7c8eebcbcd7ee8e73d3f69e06a95cf85a5b",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-wnq20jp",
+      "name": "Crestora Footer Design reconstruction",
+      "description": "Responsive automotive footer with a star field, CSS-rendered Porsche-inspired coupe and rainbow light trails.",
+      "purpose": "Responsive automotive footer with a star field, CSS-rendered Porsche-inspired coupe and rainbow light trails.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "025db9a0c5e4e6d3507d3f130d733a11108066f9224cd6aac2bb1c1b4bb87ed1",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-wo4czh8",
+      "name": "Mobile Wallet Landing Page reconstruction",
+      "description": "A clean SaaS landing page for a mobile wallet credentials platform featuring a bold hero headline, a subtle animated geometric graphic, and a rotating customer logo grid.",
+      "purpose": "A clean SaaS landing page for a mobile wallet credentials platform featuring a bold hero headline, a subtle animated geometric graphic, and a rotating customer logo grid.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "49cfa115a60d105c615dbeed7085e3ee42fd8bf7dd6eaed16babc181ed5a7e0e",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-wu4fp5s",
+      "name": "Tensorlake Brand & Website reconstruction",
+      "description": "Dark technical API product landing page with interactive document pipeline, feature accordions, responsive navigation and data-ingestion sections.",
+      "purpose": "Dark technical API product landing page with interactive document pipeline, feature accordions, responsive navigation and data-ingestion sections.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "19fe6f34c9bc8afecfab8098b5afbf047cede11e69472401266911a28c55bed2",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-xb5b2cn",
+      "name": "Homemade Birthday Invite reconstruction",
+      "description": "Wednesday, June 17 · 8 PM until late · The Penny Farthing.",
+      "purpose": "Wednesday, June 17 · 8 PM until late · The Penny Farthing.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "adb195e2cca7438e937ad5092383436c391537714a808f3867e61331013180e0",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-xdwftai",
+      "name": "Vercel Open Source Hero reconstruction",
+      "description": "Generic open-source ecosystem landing page with animated technology badges, project category filters and community calls to action.",
+      "purpose": "Generic open-source ecosystem landing page with animated technology badges, project category filters and community calls to action.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "5b2f36e45617f3ca8c57e3323c4fa1743a9bbefcb0507a65b970f03c839d2127",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-xm2fobf",
+      "name": "Haoqi Wen reconstruction",
+      "description": "A bold portfolio website with oversized type, glossy 3D visuals, and animated sections presented in a bright, playful layout.",
+      "purpose": "A bold portfolio website with oversized type, glossy 3D visuals, and animated sections presented in a bright, playful layout.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "1ee006c4ba14a374a5b420c076c82f2f7ceb103e4ee485b28e853cda119262c3",
+      "fileCount": 18
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-xzzxlfl",
+      "name": "Morphic 404 Page reconstruction",
+      "description": "The Morphic dark 404 page.",
+      "purpose": "The Morphic dark 404 page.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "35f715c795e91e1d95991e84f8cc2a779c0cce2a428da5486e0825562c1e42ce",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-y6ryhvw",
+      "name": "vgpu reconstruction",
+      "description": "vgpu is an open-source WebGPU shader library with a dark documentation site showcasing interactive demos including light refraction, radiance cascades, fractals, glass materials, and procedural.",
+      "purpose": "vgpu is an open-source WebGPU shader library with a dark documentation site showcasing interactive demos including light refraction, radiance cascades, fractals, glass materials, and procedural.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "c38dadb1fe3a34c146b25097c8c4ae67d37dc7169e743b188d1c6081a0fa83b3",
+      "fileCount": 10
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-ymo5lai",
+      "name": "Lightspark Website reconstruction",
+      "description": "Full responsive Lightspark theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "purpose": "Full responsive Lightspark theme with editorial hero, interactive visual, three reusable cards, detail dialog and contact close.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "18b1e17e00ade205f8d7abf0fa9bef6a52e4f34f2c7a8e33242a0682861b2a3c",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-yq2q9mt",
+      "name": "Animated Train Footer reconstruction",
+      "description": "Heritage rail travel landing page with route selector, editorial journal, newsletter form and original animated engraved train/viaduct SVG footer.",
+      "purpose": "Heritage rail travel landing page with route selector, editorial journal, newsletter form and original animated engraved train/viaduct SVG footer.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "df60d01627b5b700b65e65a29bbffde14a667447d50813788b97f67530c406d7",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-yr4qskh",
+      "name": "Jesper Landberg Portfolio reconstruction",
+      "description": "Dark portfolio site with perspective project-card carousel, project detail dialogs, profile panel and index list.",
+      "purpose": "Dark portfolio site with perspective project-card carousel, project detail dialogs, profile panel and index list.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "1f1deabeb21be68f1d7c222ce4c770eef184d61d5e09eeb249c742b32dd9d64c",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-ytpofdc",
+      "name": "Obsidian Stamp Shader reconstruction",
+      "description": "Editorial portfolio composition with original CSS postage-stamp artwork, tactile project selection, work list and profile section.",
+      "purpose": "Editorial portfolio composition with original CSS postage-stamp artwork, tactile project selection, work list and profile section.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "dd050c6e0fec1cff8ef84283f179433e9e8434b3b615fe33c84c8158646957ec",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-z0eie9v",
+      "name": "Trestle Inc. reconstruction",
+      "description": "Quiet full-screen serif wordmark page with restrained footer links, warm paper field, and small abstract marks.",
+      "purpose": "Quiet full-screen serif wordmark page with restrained footer links, warm paper field, and small abstract marks.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "94b9008ec48bf94530e056c5b33c7ee21ebdc254947ad6e14daebc96f51d6a38",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-z8hjzvs",
+      "name": "Personal Portfolio Site reconstruction",
+      "description": "A personal site built around a navigable isometric outline-art mancave with themed rooms including F1, arcade games, and gym, plus a portfolio of UI work.",
+      "purpose": "A personal site built around a navigable isometric outline-art mancave with themed rooms including F1, arcade games, and gym, plus a portfolio of interface work.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "4f82dde880207edfbfe91428a9e2a1947bd76f87dee1eca33aa91c8b13ddb87a",
+      "fileCount": 22
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-zek7cpj",
+      "name": "Means & Methods reconstruction",
+      "description": "A field guide to masks, gradients, alignment and the tiny details that change a surface.",
+      "purpose": "A field guide to masks, gradients, alignment and the tiny details that change a surface.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "e9407c2ec83127a855868755b11d9b860f04a9693aa69372ee17b6344faa2c83",
+      "fileCount": 7
+    },
+    {
+      "kind": "design-templates",
+      "id": "recent-zpouyfj",
+      "name": "James Clements Personal Site reconstruction",
+      "description": "Personal site with a scallop-edged stamp avatar cycling through hand-drawn illustrations, long-form writing, and a name-to-domain collapse animation on a minimal light layout.",
+      "purpose": "Personal site with a scallop-edged stamp avatar cycling through hand-drawn illustrations, long-form writing, and a name-to-domain collapse animation on a minimal light layout.",
+      "category": "Website reconstructions",
+      "license": "MIT",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "index.html"
+      },
+      "previewFingerprint": "c70716df9c85a3fffe8ab9ec95b79532d214ab029b1b3fa6e1f81bf7341f4d56",
+      "fileCount": 12
     },
     {
       "kind": "design-templates",
@@ -4067,6 +6649,22 @@
     },
     {
       "kind": "design-templates",
+      "id": "web-prototype",
+      "name": "web-prototype",
+      "description": "General-purpose desktop web prototype. Single self-contained HTML file built by copying the seed `assets/template.html` and pasting section layouts from `references/layouts.md`. Default for any landing / marketing / docs / SaaS page when no more specific skill matches.",
+      "purpose": "General-purpose desktop web prototype.",
+      "category": "Design templates",
+      "license": "Apache-2.0",
+      "entrypoint": "SKILL.md",
+      "preview": {
+        "type": "html",
+        "path": "example.html"
+      },
+      "previewFingerprint": "8928b52885c0ae5cf5643b9e213d16b15844e26dc3aeebcf596cbde9cf4f85d4",
+      "fileCount": 5
+    },
+    {
+      "kind": "design-templates",
       "id": "web-prototype-taste-brutalist",
       "name": "web-prototype-taste-brutalist",
       "description": "Swiss industrial-print web prototype. Newsprint canvas, monolithic black grotesque, viewport-bleeding numerals, hairline grid dividers, hazard-red accent, ASCII syntax decoration. Distilled from Leonxlnx/taste-skill `brutalist-skill` (Swiss Industrial Print mode).",
@@ -4112,22 +6710,6 @@
       },
       "previewFingerprint": "9a290dee29caa29c447f975e8f9239b63b937b0380d6ebfd60009ec80c24f8cd",
       "fileCount": 2
-    },
-    {
-      "kind": "design-templates",
-      "id": "web-prototype",
-      "name": "web-prototype",
-      "description": "General-purpose desktop web prototype. Single self-contained HTML file built by copying the seed `assets/template.html` and pasting section layouts from `references/layouts.md`. Default for any landing / marketing / docs / SaaS page when no more specific skill matches.",
-      "purpose": "General-purpose desktop web prototype.",
-      "category": "Design templates",
-      "license": "Apache-2.0",
-      "entrypoint": "SKILL.md",
-      "preview": {
-        "type": "html",
-        "path": "example.html"
-      },
-      "previewFingerprint": "8928b52885c0ae5cf5643b9e213d16b15844e26dc3aeebcf596cbde9cf4f85d4",
-      "fileCount": 5
     },
     {
       "kind": "design-templates",
@@ -5211,6 +7793,17 @@
     },
     {
       "kind": "plugins",
+      "id": "examples-html-ppt",
+      "name": "Brief AI in Your Industry like a Tier-1 Consulting AI Vertical Lead",
+      "description": "For consulting delivery work: turn diagnosis, frameworks, and project work into a client-adoptable action plan. Built around the core query \"consulting-final-deck\", with engagement manager judgment, buyer-ready proof, and this outcome: accept the recommendation and commit owners to the roadmap.",
+      "purpose": "For consulting delivery work: turn diagnosis, frameworks, and project work into a client-adoptable action plan.",
+      "category": "examples",
+      "license": "MIT",
+      "entrypoint": "open-design.json",
+      "fileCount": 11
+    },
+    {
+      "kind": "plugins",
       "id": "examples-html-ppt-course-module",
       "name": "Build a New-Hire Onboarding Module like a Top Enablement Lead",
       "description": "A first-30-days onboarding module for new hospitality hires — the behaviors, the practice, the checks, and the manager follow-up. Built as a decision-grade professional training deck for new hires, managers.",
@@ -5963,17 +8556,6 @@
     },
     {
       "kind": "plugins",
-      "id": "examples-html-ppt",
-      "name": "Brief AI in Your Industry like a Tier-1 Consulting AI Vertical Lead",
-      "description": "For consulting delivery work: turn diagnosis, frameworks, and project work into a client-adoptable action plan. Built around the core query \"consulting-final-deck\", with engagement manager judgment, buyer-ready proof, and this outcome: accept the recommendation and commit owners to the roadmap.",
-      "purpose": "For consulting delivery work: turn diagnosis, frameworks, and project work into a client-adoptable action plan.",
-      "category": "examples",
-      "license": "MIT",
-      "entrypoint": "open-design.json",
-      "fileCount": 11
-    },
-    {
-      "kind": "plugins",
       "id": "examples-huashu-annual-letter",
       "name": "Write an Annual Founder's Letter like a Mission-Driven CEO",
       "description": "OpenDesign's annual letter to its community: the year's story, what it learned, and where it's going next. Built as a decision-grade corporate strategy deck for community, contributors, investors.",
@@ -6685,22 +9267,6 @@
     },
     {
       "kind": "plugins",
-      "id": "examples-open-design-landing-deck",
-      "name": "Write a Brand-Story Deck like a Founder Storyteller",
-      "description": "OpenDesign's brand-story deck for partners and press: why it exists, what it believes, and where design is going. Built as a decision-grade marketing & GTM deck for partners, press, community.",
-      "purpose": "OpenDesign's brand-story deck for partners and press: why it exists, what it believes, and where design is going.",
-      "category": "examples",
-      "license": "MIT",
-      "entrypoint": "open-design.json",
-      "preview": {
-        "type": "html",
-        "path": "example.html"
-      },
-      "previewFingerprint": "db848ff4952205385a7761c7a44f1d2d4581e2436f22a5dac2bebee429490a21",
-      "fileCount": 3
-    },
-    {
-      "kind": "plugins",
       "id": "examples-open-design-landing",
       "name": "OpenDesign Landing",
       "description": "Produce a world-class single-page editorial landing site in the Atelier Zero visual language (Monocle / Apartamento / Études editorial collage) — the same aesthetic OpenDesign uses for its own marketing surface. The agent fills a typed `inputs.json` from a brand brief, optionally generates 16 collage assets via gpt-image-2, then runs a pure-function composer that emits a self-contained HTML file. Drop-in scroll-reveal motion and a Headroom-style sticky nav are wired automatically.",
@@ -6714,6 +9280,22 @@
       },
       "previewFingerprint": "129149b14cefa53f7d754220cbcfa23633dbb5921f8bcc8f688ebff0a0033de7",
       "fileCount": 21
+    },
+    {
+      "kind": "plugins",
+      "id": "examples-open-design-landing-deck",
+      "name": "Write a Brand-Story Deck like a Founder Storyteller",
+      "description": "OpenDesign's brand-story deck for partners and press: why it exists, what it believes, and where design is going. Built as a decision-grade marketing & GTM deck for partners, press, community.",
+      "purpose": "OpenDesign's brand-story deck for partners and press: why it exists, what it believes, and where design is going.",
+      "category": "examples",
+      "license": "MIT",
+      "entrypoint": "open-design.json",
+      "preview": {
+        "type": "html",
+        "path": "example.html"
+      },
+      "previewFingerprint": "db848ff4952205385a7761c7a44f1d2d4581e2436f22a5dac2bebee429490a21",
+      "fileCount": 3
     },
     {
       "kind": "plugins",
@@ -7224,6 +9806,22 @@
     },
     {
       "kind": "plugins",
+      "id": "examples-web-prototype",
+      "name": "Web Prototype",
+      "description": "General-purpose desktop web prototype. Single self-contained HTML file built by copying the seed `assets/template.html` and pasting section layouts from `references/layouts.md`. Default for any landing / marketing / docs / SaaS page when no more specific skill matches.",
+      "purpose": "General-purpose desktop web prototype.",
+      "category": "examples",
+      "license": "MIT",
+      "entrypoint": "open-design.json",
+      "preview": {
+        "type": "html",
+        "path": "example.html"
+      },
+      "previewFingerprint": "8928b52885c0ae5cf5643b9e213d16b15844e26dc3aeebcf596cbde9cf4f85d4",
+      "fileCount": 6
+    },
+    {
+      "kind": "plugins",
       "id": "examples-web-prototype-taste-brutalist",
       "name": "Web Prototype Taste Brutalist",
       "description": "Swiss industrial-print web prototype. Newsprint canvas, monolithic black grotesque, viewport-bleeding numerals, hairline grid dividers, hazard-red accent, ASCII syntax decoration. Distilled from Leonxlnx/taste-skill `brutalist-skill` (Swiss Industrial Print mode).",
@@ -7269,22 +9867,6 @@
       },
       "previewFingerprint": "9a290dee29caa29c447f975e8f9239b63b937b0380d6ebfd60009ec80c24f8cd",
       "fileCount": 3
-    },
-    {
-      "kind": "plugins",
-      "id": "examples-web-prototype",
-      "name": "Web Prototype",
-      "description": "General-purpose desktop web prototype. Single self-contained HTML file built by copying the seed `assets/template.html` and pasting section layouts from `references/layouts.md`. Default for any landing / marketing / docs / SaaS page when no more specific skill matches.",
-      "purpose": "General-purpose desktop web prototype.",
-      "category": "examples",
-      "license": "MIT",
-      "entrypoint": "open-design.json",
-      "preview": {
-        "type": "html",
-        "path": "example.html"
-      },
-      "previewFingerprint": "8928b52885c0ae5cf5643b9e213d16b15844e26dc3aeebcf596cbde9cf4f85d4",
-      "fileCount": 6
     },
     {
       "kind": "plugins",
@@ -9089,22 +11671,6 @@
     },
     {
       "kind": "plugins",
-      "id": "video-templates-frame-product-promo-30s",
-      "name": "Product Promo · 30s",
-      "description": "Multi-scene 30-second product promo: problem-type intro, brand reveal, benefits flowchart, product surfaces, value pillars, foundation, CTA outro. Forked from Nate Herk's hyperframes-student-kit (linear-promo-30s); brand-specific copy + assets replaced with generic placeholders.",
-      "purpose": "Multi-scene 30-second product promo: problem-type intro, brand reveal, benefits flowchart, product surfaces, value pillars, foundation, CTA outro.",
-      "category": "video templates",
-      "license": "MIT",
-      "entrypoint": "open-design.json",
-      "preview": {
-        "type": "html",
-        "path": "source/compositions/01-problem-type.html"
-      },
-      "previewFingerprint": "ba9509bfdf3fe341d0f7db83311fb2b1a5b1d553aae956a7774aba65a40c49a9",
-      "fileCount": 40
-    },
-    {
-      "kind": "plugins",
       "id": "video-templates-frame-product-promo",
       "name": "Product Promo",
       "description": "Multi-scene product showcase with SVG assets",
@@ -9118,6 +11684,22 @@
       },
       "previewFingerprint": "0365df88caa4d1edf9f35c0f032640181b43637da096d81c2706e5cc759b1194",
       "fileCount": 15
+    },
+    {
+      "kind": "plugins",
+      "id": "video-templates-frame-product-promo-30s",
+      "name": "Product Promo · 30s",
+      "description": "Multi-scene 30-second product promo: problem-type intro, brand reveal, benefits flowchart, product surfaces, value pillars, foundation, CTA outro. Forked from Nate Herk's hyperframes-student-kit (linear-promo-30s); brand-specific copy + assets replaced with generic placeholders.",
+      "purpose": "Multi-scene 30-second product promo: problem-type intro, brand reveal, benefits flowchart, product surfaces, value pillars, foundation, CTA outro.",
+      "category": "video templates",
+      "license": "MIT",
+      "entrypoint": "open-design.json",
+      "preview": {
+        "type": "html",
+        "path": "source/compositions/01-problem-type.html"
+      },
+      "previewFingerprint": "ba9509bfdf3fe341d0f7db83311fb2b1a5b1d553aae956a7774aba65a40c49a9",
+      "fileCount": 40
     },
     {
       "kind": "plugins",
@@ -9940,6 +12522,17 @@
     },
     {
       "kind": "skills",
+      "id": "doc",
+      "name": "doc",
+      "description": "Read, create, and edit .docx documents with formatting and layout fidelity via OpenAI's document skill.",
+      "purpose": "Read, create, and edit .docx documents with formatting and layout fidelity via OpenAI's document skill.",
+      "category": "Skills",
+      "license": "Apache-2.0",
+      "entrypoint": "SKILL.md",
+      "fileCount": 1
+    },
+    {
+      "kind": "skills",
       "id": "doc-kami-parchment",
       "name": "Kami Parchment Document",
       "description": "Warm parchment canvas (#f5f4ed), monochrome ink-blue accent (#1B365D), one serif family, and editorial-grade typography.",
@@ -9953,17 +12546,6 @@
       },
       "previewFingerprint": "c4fc31916cdd626ef54df191f1ec0d88f14cbdf0b69ac819f938a50b07f43f09",
       "fileCount": 3
-    },
-    {
-      "kind": "skills",
-      "id": "doc",
-      "name": "doc",
-      "description": "Read, create, and edit .docx documents with formatting and layout fidelity via OpenAI's document skill.",
-      "purpose": "Read, create, and edit .docx documents with formatting and layout fidelity via OpenAI's document skill.",
-      "category": "Skills",
-      "license": "Apache-2.0",
-      "entrypoint": "SKILL.md",
-      "fileCount": 1
     },
     {
       "kind": "skills",
@@ -10665,6 +13247,17 @@
     },
     {
       "kind": "skills",
+      "id": "imagegen",
+      "name": "imagegen",
+      "description": "Generate and edit images using OpenAI's Image API for project assets — UI mockups, icons, illustrations, social cards, and visual references.",
+      "purpose": "Generate and edit images using OpenAI's Image API for project assets — interface mockups, icons, illustrations, social cards, and visual references.",
+      "category": "Skills",
+      "license": "Apache-2.0",
+      "entrypoint": "SKILL.md",
+      "fileCount": 1
+    },
+    {
+      "kind": "skills",
       "id": "imagegen-frontend-mobile",
       "name": "imagegen-frontend-mobile",
       "description": "Elite mobile app image-generation skill for creating premium, app-native screen concepts and flows. Designed for iOS, Android, and cross-platform mobile products. Prioritizes clean hierarchy, comfortably readable text, strong multi-screen consistency, controlled color palettes, non-generic creative direction, textured surfaces, image-led composition, tasteful custom iconography, and clean phone mockup framing. By default, screens should be shown inside a subtle premium iPhone or similar phone mockup with a visible frame, while the main focus stays on the app content itself. This skill generates images only. It does not write code.",
@@ -10684,17 +13277,6 @@
       "license": "MIT",
       "entrypoint": "SKILL.md",
       "fileCount": 2
-    },
-    {
-      "kind": "skills",
-      "id": "imagegen",
-      "name": "imagegen",
-      "description": "Generate and edit images using OpenAI's Image API for project assets — UI mockups, icons, illustrations, social cards, and visual references.",
-      "purpose": "Generate and edit images using OpenAI's Image API for project assets — interface mockups, icons, illustrations, social cards, and visual references.",
-      "category": "Skills",
-      "license": "Apache-2.0",
-      "entrypoint": "SKILL.md",
-      "fileCount": 1
     },
     {
       "kind": "skills",
@@ -10965,6 +13547,17 @@
     },
     {
       "kind": "skills",
+      "id": "pptx",
+      "name": "pptx",
+      "description": "Read, generate, and adjust PowerPoint slides, layouts, and templates. Useful for executive decks, training material, and product reviews.",
+      "purpose": "Read, generate, and adjust PowerPoint slides, layouts, and templates. Useful for executive decks, training material, and product reviews.",
+      "category": "Skills",
+      "license": "Apache-2.0",
+      "entrypoint": "SKILL.md",
+      "fileCount": 1
+    },
+    {
+      "kind": "skills",
       "id": "pptx-generator",
       "name": "pptx-generator",
       "description": "Create and edit PowerPoint presentations from scratch with PptxGenJS — MiniMax's production-tested deck pipeline.",
@@ -10984,17 +13577,6 @@
       "license": "Apache-2.0",
       "entrypoint": "SKILL.md",
       "fileCount": 6
-    },
-    {
-      "kind": "skills",
-      "id": "pptx",
-      "name": "pptx",
-      "description": "Read, generate, and adjust PowerPoint slides, layouts, and templates. Useful for executive decks, training material, and product reviews.",
-      "purpose": "Read, generate, and adjust PowerPoint slides, layouts, and templates. Useful for executive decks, training material, and product reviews.",
-      "category": "Skills",
-      "license": "Apache-2.0",
-      "entrypoint": "SKILL.md",
-      "fileCount": 1
     },
     {
       "kind": "skills",
@@ -11329,10 +13911,10 @@
     },
     {
       "kind": "skills",
-      "id": "taste-skill-v1",
-      "name": "design-taste-frontend-v1",
-      "description": "The original v1 taste-skill, preserved for projects depending on its exact behavior. The current default is `design-taste-frontend` (v2 experimental), which is a substantial rewrite. Use this v1 install name only if you need exact backward compatibility.",
-      "purpose": "The original v1 taste-skill, preserved for projects depending on its exact behavior. The current default is design-taste-frontend (v2 experimental), which is a substantial rewrite.",
+      "id": "taste-skill",
+      "name": "design-taste-frontend",
+      "description": "Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right design direction, and ships interfaces that do not look templated. Real design systems when applicable, audit-first on redesigns, strict pre-flight check.",
+      "purpose": "Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right design direction, and ships interfaces that do not look templated.",
       "category": "Skills",
       "license": "MIT",
       "entrypoint": "SKILL.md",
@@ -11340,10 +13922,10 @@
     },
     {
       "kind": "skills",
-      "id": "taste-skill",
-      "name": "design-taste-frontend",
-      "description": "Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right design direction, and ships interfaces that do not look templated. Real design systems when applicable, audit-first on redesigns, strict pre-flight check.",
-      "purpose": "Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right design direction, and ships interfaces that do not look templated.",
+      "id": "taste-skill-v1",
+      "name": "design-taste-frontend-v1",
+      "description": "The original v1 taste-skill, preserved for projects depending on its exact behavior. The current default is `design-taste-frontend` (v2 experimental), which is a substantial rewrite. Use this v1 install name only if you need exact backward compatibility.",
+      "purpose": "The original v1 taste-skill, preserved for projects depending on its exact behavior. The current default is design-taste-frontend (v2 experimental), which is a substantial rewrite.",
       "category": "Skills",
       "license": "MIT",
       "entrypoint": "SKILL.md",
@@ -11620,28 +14202,6 @@
       },
       "previewFingerprint": "918b63a255108fa59cea41306d433a59194745b403abfe4c0e8398d2da8590f1",
       "fileCount": 8
-    },
-    {
-      "kind": "catalogs",
-      "id": "plugin-previews",
-      "name": "Plugin preview index",
-      "description": "Bundled plugin-previews reference.",
-      "purpose": "Look up preview videos, poster images and timings used by the plugin catalog.",
-      "category": "Source documentation",
-      "license": "Apache-2.0",
-      "entrypoint": "manifest.json",
-      "fileCount": 1
-    },
-    {
-      "kind": "catalogs",
-      "id": "video-attributions",
-      "name": "Hyperframes attributions",
-      "description": "Bundled video-attributions reference.",
-      "purpose": "Find sources, licenses and attribution notices for the bundled HyperFrames video templates.",
-      "category": "Source documentation",
-      "license": "Apache-2.0",
-      "entrypoint": "HYPERFRAMES-ATTRIBUTIONS.md",
-      "fileCount": 1
     }
   ]
 }

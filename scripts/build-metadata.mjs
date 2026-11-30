@@ -7,9 +7,9 @@ const themeCount = Object.keys(JSON.parse(await readFile('src/catalog-themes.jso
 const escapeHtml = value => String(value).replace(/[&<>"']/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]);
 const resourceLinks = library.entries.map(entry => `<li><a href="${escapeHtml(`/api/resources/${entry.kind}/${entry.id}/file?path=${encodeURIComponent(entry.entrypoint)}`)}" download>${escapeHtml(entry.name)}</a> — ${escapeHtml(entry.license)}</li>`).join('');
 for (const [route, title, description] of [
-  ['playground', 'Eidova Playground — Try components and themes', `Try eight interactive components, compare ${themeCount} approved themes and fonts. Connect your coding agent to 41 MCP tools.`],
+  ['playground', 'Eidova Playground — Try components and themes', `Try eight interactive components and compare ${themeCount} approved themes with their own typography. Build with your coding agent through Eidova MCP.`],
   ['resources', 'Eidova Resources — The complete design library', `Browse all ${library.entries.length} design resources: systems, templates, plugin designs, skills and source notes. Preview designs, read original files and download source.`],
-  ['docs', 'Eidova Documentation — Setup, tools and reference', 'Connect your agent to Eidova MCP. Find quick start instructions, the design workflow, all tools and project documentation.'],
+  ['docs', 'Eidova Documentation — Setup, tools and reference', 'Connect your coding agent to Eidova MCP. Plan an original website with a blueprint, research public references, then build and review in your project.'],
 ]) {
   const url = `https://eidova.vercel.app/${route}`;
   let page = html.replace(/<title>.*?<\/title>/, `<title>${title}</title>`)

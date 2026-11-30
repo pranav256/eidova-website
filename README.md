@@ -1,12 +1,12 @@
 # Eidova website
 
-Eidova gives coding agents design systems, components and review tools. The homepage explains how to use the toolkit and connect a client; /playground lets people try interactive components, themes and fonts before asking their agent to build. /docs contains setup and tool reference, and /resources contains the original design library.
+Eidova gives coding agents website blueprints, reference research, design resources and review tools. The agent implements and renders the website in the user's project. The homepage explains the workflow and connects a client; /playground provides interactive components and themes, /docs contains setup and tool reference, and /resources contains the original design library.
 
-The website uses one complete **41-tool** MCP connection at https://eidova-mcp.vercel.app/mcp. Public setup assets are [AGENTS.md](public/AGENTS.md), [llms.txt](public/llms.txt) and client examples in [mcp-config](public/mcp-config). Merge project instructions and configs into existing files. The sibling [MCP deployment guide](../eidova-mcp/docs/DEPLOYMENT.md) describes environment overrides and rollout order.
+The website uses one complete MCP connection at https://eidova-mcp.vercel.app/mcp. Public setup assets are [AGENTS.md](public/AGENTS.md), [llms.txt](public/llms.txt) and client examples in [mcp-config](public/mcp-config). Merge project instructions and configs into existing files. The sibling [MCP deployment guide](../eidova-mcp/docs/DEPLOYMENT.md) describes environment overrides and rollout order.
 
 ## Playground
 
-All eight interactive modules are present from the start. Try themes, fonts and desktop/mobile widths; your coding agent handles project implementation through Eidova MCP. Theme controls apply the **62 approved themes** across the playground, Docs and Resources. The default uses Mistral AI's warm surfaces and orange actions, with fixed Inter typography and JetBrains Mono code. Fonts are independent from palette choices and optional playground fonts load only when selected. [DESIGN.md](DESIGN.md) records the product's design conventions.
+All eight interactive modules are present from the start. Try themes and desktop/mobile widths; your coding agent handles project implementation through Eidova MCP. Theme controls apply the **62 approved themes** across the playground, Docs and Resources. The default uses Mistral AI's warm surfaces and orange actions. Each theme owns its typography, and only the active theme's required font files load. [DESIGN.md](DESIGN.md) records the product's design conventions.
 
 Appearance follows the system unless a saved or shared choice overrides it. The URL uses ?page-theme=<id> and ?mode=light|dark; saved choices use eidova-page-theme and eidova-theme. An explicit ?page-theme=eidova-default restores the base appearance. The source package with ID default is a separate selectable palette. Navigation carries appearance choices even when storage is unavailable. Retired theme IDs are no longer redirected.
 
@@ -14,7 +14,7 @@ Original component specimens retain their own fonts, tokens and isolated styles.
 
 ## Original resources
 
-The resource library retains **783 source packages** in **718 compact browse rows**: 152 design systems, 115 design templates, 343 plugin designs, 168 skills, three framework/live-artifact templates and two source catalogs. Exact preview and companion-file duplicates share a row; source instructions and licenses remain available under Details. Systems may use their approved canonical page palette without removing their original source.
+The resource library retains **943 source packages** in **878 compact browse rows**: 152 design systems, 275 design templates, 343 plugin designs, 168 skills, three framework/live-artifact templates and two source catalogs. This includes 160 eligible Recent website reconstructions; five designs with unresolved redistribution rights remain in the local review collection. Exact preview and companion-file duplicates share a row; source instructions and licenses remain available under Details. Systems may use their approved canonical page palette without removing their original source.
 
 /resources starts with 16 entries. Search and type filters reset the limit; Show more adds 16, and Show all is explicit. Readers support literal source, companion files, sandboxed HTML and media previews, byte-exact downloads, retry and keyboard focus return. ?resource=<id> opens a source reader directly. All source downloads are also available without JavaScript.
 
@@ -49,7 +49,7 @@ node scripts/sync-website-themes.mjs ../eidova-website
 
 Specimens come from original registry files; src/previews/manifest.json records hashes. A Vite adapter loads the licensed local Doto font for Industrial while retaining the source copy. Theme consolidation preserves original packages and licenses. npm run themes:consolidate previews automatic palette consolidation; -- --apply removes qualifying identical-token/same-component duplicates from the approved selection and refreshes palettes and live families. Similarity alone is a review signal.
 
-Use Vercel's Vite preset, npm run build and output dist. Coordinate the API endpoint, registry/resource rewrites and EIDOVA_WEBSITE_URL. Deploy the matching MCP before the website. A Git push can trigger deployment; verify CI, live health, 41-tool discovery and source downloads before declaring the site released.
+Use Vercel's Vite preset, npm run build and output dist. Coordinate the API endpoint, registry/resource rewrites and EIDOVA_WEBSITE_URL. Deploy the matching MCP before the website. A Git push can trigger deployment; verify CI, live health, complete tool discovery and source downloads before declaring the site released.
 
 ## License
 
@@ -58,3 +58,5 @@ MIT. [NOTICE.md](NOTICE.md) lists component, icon and font notices. Served notic
 ## Author
 
 Built by **Pranav PK** (`@pranav256`) — [Portfolio](https://pranav256.vercel.app) · [GitHub](https://github.com/pranav256)
+
+\n
