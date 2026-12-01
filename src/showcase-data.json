@@ -1,5 +1,5 @@
 {
-  "publicTools": 43,
+  "publicTools": 45,
   "tools": [
     {
       "name": "get-ui-principle",
@@ -1243,7 +1243,7 @@
     },
     {
       "name": "find-design-system",
-      "description": "Match distinct design families to a brief, with matched terms, suggested uses and tradeoffs. Optional requiredComponents filters out unsuitable kits. Keep an existing product design; fetch selected components with get-design-system-kit.",
+      "description": "Match distinct component design families to a brief, with matched terms, suggested uses and tradeoffs. Optional requiredComponents filters out unsuitable kits. For complete reusable website compositions, use find-website-theme and get-website-theme.",
       "category": "Design systems",
       "parameters": [
         {
@@ -1260,6 +1260,50 @@
         },
         {
           "name": "requiredComponents",
+          "type": "array",
+          "required": false,
+          "choices": []
+        }
+      ]
+    },
+    {
+      "name": "find-website-theme",
+      "description": "Search or browse the complete collection of standalone website themes. Results include exact IDs, license, preview, source manifest and the next retrieval call; use this for full-page composition rather than component-only kits.",
+      "category": "Tools",
+      "parameters": [
+        {
+          "name": "query",
+          "type": "string",
+          "required": false,
+          "choices": []
+        },
+        {
+          "name": "limit",
+          "type": "integer",
+          "required": false,
+          "choices": []
+        },
+        {
+          "name": "offset",
+          "type": "integer",
+          "required": false,
+          "choices": []
+        }
+      ]
+    },
+    {
+      "name": "get-website-theme",
+      "description": "Retrieve a selected website theme with its runnable HTML, CSS, JavaScript, adaptation notes, license, preview and source-file URIs. Small text files are included inline; read-resource retrieves larger files in pages and binary assets by URI. No code is executed or installed.",
+      "category": "Tools",
+      "parameters": [
+        {
+          "name": "themeId",
+          "type": "string",
+          "required": true,
+          "choices": []
+        },
+        {
+          "name": "paths",
           "type": "array",
           "required": false,
           "choices": []
