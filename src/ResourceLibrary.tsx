@@ -10,8 +10,10 @@ import './resources.css';
 type ResourceFile = {path:string;bytes:number;binary:boolean;mimeType?:string};
 type ResourceEntry = typeof library.entries[number];
 const kindLabels:Record<string,string> = {'design-systems':'Design system','design-templates':'Design template',plugins:'Plugin design',templates:'Template framework',catalogs:'Source notes',skills:'Skill'};
-const resourceTypes = [['all','All resources'],['design-systems','Design systems'],['templates','Templates'],['plugins','Plugin designs'],['skills','Skills'],['catalogs','Catalog notes']];
+const resourceTypes = [['all','All resources'],['website-themes','Website themes'],['design-systems','Design systems'],['templates','Templates'],['plugins','Plugin designs'],['skills','Skills'],['catalogs','Catalog notes']];
 const searchIndex = library.entries.map(entry => ({ entry, text: `${entry.id} ${entry.name} ${entry.category} ${entry.purpose} ${entry.description}`.toLowerCase() }));
+const websiteTheme = (entry:ResourceEntry) => entry.category === 'Website themes';
+const matchesKind = (entry:ResourceEntry, kind:string) => kind === 'all' || (kind === 'website-themes' ? websiteTheme(entry) : kind === 'templates' ? entry.kind === 'design-templates' || entry.kind === 'templates' : entry.kind === kind);
 const safePath = (value:unknown):value is string => typeof value==='string' && value.length>0 && value.length<=1000 && !/[\\\x00-\x1f]/.test(value) && !value.split('/').some(part=>!part||part==='.'||part==='..');
 
 function readFilters() {
@@ -119,13 +121,13 @@ export function ResourceLibrary() {
   const [initialResource] = useState(() => {
     const params = new URLSearchParams(window.location.search);
     const kind = params.get('resource-kind') || params.get('kind');
-    return library.entries.find(entry => entry.id === params.get('resource') && (!kind || kind === 'all' || entry.kind === kind || kind === 'templates' && entry.kind === 'design-templates')) ?? null;
+    return library.entries.find(entry => entry.id === params.get('resource') && (!kind || matchesKind(entry, kind))) ?? null;
   });
   const [filters, setFilters] = useState(readFilters);
   const { query, kind } = filters;
   const [limit, setLimit] = useState(initialLimit);
   const [selected,setSelected]=useState<ResourceEntry|null>(initialResource);
-  const [openPreview,setOpenPreview]=useState(false);
+  const [openPreview,setOpenPreview]=useState(()=>Boolean(initialResource?.preview)&&new URLSearchParams(window.location.search).get('view')==='preview');
   const opener=useRef<HTMLButtonElement|null>(null);
   useEffect(() => {
     const restore = () => { setFilters(readFilters()); setLimit(initialLimit); };
@@ -140,6 +142,7 @@ export function ResourceLibrary() {
       const url = new URL(window.location.href);
       url.searchParams.delete('resource');
       url.searchParams.delete('resource-kind');
+      url.searchParams.delete('view');
       window.history.replaceState(null, '', url);
     }
   }
@@ -149,7 +152,7 @@ export function ResourceLibrary() {
     const groups = new Map<string, ResourceEntry[]>();
     let matchingCount = 0;
     for (const { entry, text } of searchIndex) {
-      if (kind !== 'all' && !(kind === 'templates' ? entry.kind === 'design-templates' || entry.kind === 'templates' : entry.kind === kind)) continue;
+      if (!matchesKind(entry, kind)) continue;
       if (!terms.every(term => text.includes(term))) continue;
       matchingCount++;
       const key = entry.previewFingerprint || `${entry.kind}/${entry.id}`;
@@ -178,7 +181,7 @@ export function ResourceLibrary() {
     {(query || kind !== 'all') && <Button className="resource-reset" variant="ghost" onClick={reset}>Clear resource filters</Button>}
     <p className="result-count" role="status">Showing {Math.min(limit,entries.length)} of {entries.length} resources{matchingCount>entries.length&&` · ${matchingCount} source packages`}</p>
     {entries.length===0 ? <div className="catalog-message"><h2>No matching resources.</h2><p>Try another name or clear the filters.</p></div> : <ul className="resource-list">{entries.slice(0,limit).map(packages=>{const entry=packages[0];return <li key={entry.kind+'/'+entry.id}>
-      <div><h2>{entry.name}</h2><p className="resource-description">{entry.purpose}</p><p className="resource-meta">{kindLabels[entry.kind]} · {entry.license} · {entry.fileCount} files</p><details><summary>Details</summary><p className="resource-original-description">{entry.description}</p><p>Start with <code>{entry.entrypoint}</code></p><p className="resource-uri">MCP resource: <code>design://eidova/{entry.kind}/{entry.id}</code></p><a href={'/api/resources/'+entry.kind+'/'+entry.id+'/file?path='+encodeURIComponent(entry.entrypoint)} download={entry.entrypoint}>Download {entry.entrypoint}</a>{packages.length>1&&<div className="resource-source-options"><p>This preview is shared by {packages.length} source packages. Each keeps its original instructions and license.</p>{packages.slice(1).map(alternate=><div key={alternate.kind+'/'+alternate.id}><p>{alternate.name} · {kindLabels[alternate.kind]} · {alternate.license} · {alternate.fileCount} files</p><p className="resource-original-description">{alternate.description}</p><p className="resource-uri">MCP resource: <code>design://eidova/{alternate.kind}/{alternate.id}</code></p><div className="resource-links"><Button variant="ghost" aria-haspopup="dialog" onClick={event=>open(alternate,event.currentTarget)}>Read {kindLabels[alternate.kind].toLowerCase()} files</Button><a className="text-link" href={'/api/resources/'+alternate.kind+'/'+alternate.id+'/file?path='+encodeURIComponent(alternate.entrypoint)} download={alternate.entrypoint}>Download {alternate.entrypoint}</a></div></div>)}</div>}</details></div>
+      <div><h2>{entry.name}</h2><p className="resource-description">{entry.purpose}</p><p className="resource-meta">{websiteTheme(entry) ? 'Website theme' : kindLabels[entry.kind]} · {entry.license} · {entry.fileCount} files</p><details><summary>Details</summary><p className="resource-original-description">{entry.description}</p><p>Start with <code>{entry.entrypoint}</code></p><p className="resource-uri">MCP resource: <code>design://eidova/{entry.kind}/{entry.id}</code></p><a href={'/api/resources/'+entry.kind+'/'+entry.id+'/file?path='+encodeURIComponent(entry.entrypoint)} download={entry.entrypoint}>Download {entry.entrypoint}</a>{packages.length>1&&<div className="resource-source-options"><p>This preview is shared by {packages.length} source packages. Each keeps its original instructions and license.</p>{packages.slice(1).map(alternate=><div key={alternate.kind+'/'+alternate.id}><p>{alternate.name} · {kindLabels[alternate.kind]} · {alternate.license} · {alternate.fileCount} files</p><p className="resource-original-description">{alternate.description}</p><p className="resource-uri">MCP resource: <code>design://eidova/{alternate.kind}/{alternate.id}</code></p><div className="resource-links"><Button variant="ghost" aria-haspopup="dialog" onClick={event=>open(alternate,event.currentTarget)}>Read {kindLabels[alternate.kind].toLowerCase()} files</Button><a className="text-link" href={'/api/resources/'+alternate.kind+'/'+alternate.id+'/file?path='+encodeURIComponent(alternate.entrypoint)} download={alternate.entrypoint}>Download {alternate.entrypoint}</a></div></div>)}</div>}</details></div>
       <div className="resource-links">{entry.preview&&<Button variant="secondary" aria-haspopup="dialog" onClick={event=>open(entry,event.currentTarget,true)}>Preview design</Button>}<Button variant="outline" aria-haspopup="dialog" onClick={event=>open(entry,event.currentTarget)}>Read files</Button></div>
     </li>;})}</ul>}
     {entries.length>limit && <div className="catalog-more"><Button variant="outline" onClick={()=>setLimit(value=>value+16)}>Show more resources</Button><Button variant="ghost" onClick={()=>setLimit(entries.length)}>Show all resources</Button></div>}

@@ -1,8 +1,8 @@
 .playground, .playground * { box-sizing: border-box; }
-.playground { width: 100%; max-width: 100rem; margin: 0 auto; padding: 1.75rem 1.5rem 2.5rem; color: var(--foreground); }
+.playground { width: min(100% - 3rem, 87.5rem); margin: 0 auto; padding: clamp(2.5rem, 5vw, 4.5rem) 0 2.5rem; color: var(--foreground); }
 .pg-intro { margin-bottom: 1.5rem; }
-.pg-intro h1 { margin: 0 0 0.5rem; font: 450 clamp(1.875rem, 3vw, 2.625rem)/1.12 var(--font-display, var(--font-sans)); letter-spacing: -.035em; }
-.pg-intro p { margin: 0; color: var(--muted-foreground); font-size: 0.875rem; line-height: 1.6; }
+.pg-intro h1 { margin: 0 0 1rem; font: 700 clamp(2.75rem, 6.5vw, 5.5rem)/.95 var(--font-display, var(--font-sans)); letter-spacing: -.055em; }
+.pg-intro p { margin: 0; color: var(--muted-foreground); font-size: 1.0625rem; line-height: 1.65; }
 .pg-toolbar { display: flex; align-items: flex-end; justify-content: flex-start; gap: 1rem; margin-bottom: 0.75rem; }
 .pg-preview-label { margin: 0 0 .75rem; color: var(--muted-foreground); font-size: 0.75rem; line-height: 1.5; }
 .pg-tools { display: flex; align-items: center; flex: 0 0 auto; gap: 0.625rem; }
@@ -15,7 +15,7 @@
 .pg-preview-mobile .pg-preview { width: min(23.4375rem, 100%); flex: 0 1 23.4375rem; border: 0.0625rem solid var(--border); border-radius: 0.625rem; }
 .playground :is(button, select, summary):focus-visible { outline: 0.125rem solid var(--ring, var(--primary)); outline-offset: 0.1875rem; }
 @media (max-width: 60rem) {
-  .playground { padding: 1.5rem 0.875rem 2rem; }
+  .playground { width: calc(100% - 2rem); padding: 2rem 0; }
   .pg-intro { margin-bottom: 1.25rem; }
   .pg-toolbar { align-items: flex-start; flex-direction: column; gap: 0.75rem; }
   .pg-tools { width: 100%; justify-content: space-between; }

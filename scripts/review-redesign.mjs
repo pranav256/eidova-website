@@ -35,8 +35,15 @@ try {
       await page.getByRole('heading', { name: 'Build websites worth looking at.', exact: true }).waitFor();
       await page.locator('#connect').getByRole('group', { name: 'Client', exact: true }).waitFor();
       await page.locator('main').getByRole('link', { name: 'Connect your agent', exact: true }).waitFor();
-      assert.equal(await page.locator('.home-path').count(), 3, 'Keep the playground, original library and documentation paths on the homepage');
-      assert.deepEqual(await page.locator('.home-path').evaluateAll(links => links.map(link => new URL(link.href).pathname)), ['/playground', '/resources', '/docs']);
+      assert.equal(await page.locator('.theme-card:not(.theme-card-all) a').count(), 11, 'Feature the reviewed website themes with live previews');
+      for (const href of await page.locator('.theme-card:not(.theme-card-all) a').evaluateAll(links => links.map(link => link.href))) {
+        const url = new URL(href);
+        assert.equal(url.pathname, '/resources');
+        assert.match(url.searchParams.get('resource'), /^recent-/);
+        assert.equal(url.searchParams.get('view'), 'preview');
+      }
+      assert.equal(new URL(await page.locator('.theme-card-all a').getAttribute('href'), origin).searchParams.get('kind'), 'website-themes');
+      assert.equal(await page.locator('.palette-spectrum a').count(), Object.keys(catalogThemes).length, 'Every approved palette links to the playground');
     } else if (route === '/playground') {
       await page.locator('#playground').waitFor();
       await page.getByRole('heading', { name: 'Try the components.', exact: true }).waitFor();
@@ -50,6 +57,8 @@ try {
       await page.getByRole('heading', { name: 'Resources', exact: true }).waitFor();
       assert.equal(await page.locator('.resource-list > li').count(), 16);
     }
+    // Lazy images off screen never start loading, so decode() would wait forever.
+    await page.evaluate(() => document.querySelectorAll('img[loading="lazy"]').forEach(node => { node.loading = 'eager'; }));
     for (const image of await page.locator('img').all()) if (await image.isVisible()) await image.evaluate(node => node.decode());
     const violations = (await new AxeBuilder({ page }).exclude('iframe').analyze()).violations;
     views.push({ route, width, mode, violations });
@@ -84,7 +93,7 @@ try {
   };
   await page.goto(origin + '/?mode=light&page-theme=eidova-default', { waitUntil: 'networkidle' });
   await checkClientSetup();
-  await page.locator('.home-path').filter({ has: page.getByRole('heading', { name: 'Playground', exact: true }) }).click();
+  await page.locator('.desktop-navigation').getByRole('link', { name: 'Playground', exact: true }).click();
   assert.equal(new URL(page.url()).pathname, '/playground');
   assert.equal(new URL(page.url()).searchParams.get('page-theme'), 'eidova-default');
   assert.equal(new URL(page.url()).searchParams.get('mode'), 'light');
