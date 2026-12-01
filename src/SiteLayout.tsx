@@ -5,6 +5,7 @@ import { appearanceHref, type ThemeMode } from './theme';
 import { version } from '../package.json';
 
 const sourceUrl = import.meta.env.VITE_REPOSITORY_URL || 'https://github.com/pranav256/eidova-website';
+const mcpSourceUrl = import.meta.env.VITE_MCP_REPOSITORY_URL || 'https://github.com/pranav256/eidova-mcp';
 const links = [['/', 'Home'], ['/playground', 'Playground'], ['/resources', 'Resources'], ['/docs', 'Docs']];
 
 function BrandMark() {
@@ -34,6 +35,18 @@ export function SiteHeader({ theme, onToggleTheme }: { theme: ThemeMode; onToggl
 }
 
 export function SiteFooter() {
-  return <footer className="site-footer"><p>Eidova <span>v{version}</span><span className="footer-divider">/</span>Open source design tools by <a href="https://pranav256.vercel.app" target="_blank" rel="noopener noreferrer">Pranav PK</a>.</p><nav aria-label="Footer navigation"><a href={sourceUrl}>Source code <ArrowUpRight aria-hidden="true" /></a><a href={sourceUrl + '/blob/main/LICENSE'}>MIT License</a></nav></footer>;
+  const columns: [string, [string, string, boolean?][]][] = [
+    ['Explore', [['/playground', 'Playground'], ['/resources', 'Resources'], ['/docs', 'Docs']]],
+    ['For agents', [['/docs#quick-start', 'Connect a client'], ['/AGENTS.md', 'AGENTS.md starter', true], ['/llms.txt', 'llms.txt', true]]],
+    ['Source', [[sourceUrl, 'Website code', true], [mcpSourceUrl, 'MCP server code', true], [sourceUrl + '/blob/main/LICENSE', 'MIT License', true]]],
+  ];
+  return <footer className="site-footer">
+    <div className="footer-top">
+      <p className="footer-statement">Design tools for coding agents. Open source, one MCP connection.</p>
+      {columns.map(([title, items]) => <nav key={title} aria-label={title}><h2>{title}</h2><ul>{items.map(([href, label, external]) => <li key={label}><a href={external ? href : appearanceHref(href)}>{label}{external && href.startsWith('http') && <ArrowUpRight aria-hidden="true" />}</a></li>)}</ul></nav>)}
+    </div>
+    <svg className="footer-wordmark" viewBox="0 0 1000 232" aria-hidden="true" focusable="false"><text x="0" y="226" textLength="1000" lengthAdjust="spacingAndGlyphs">Eidova</text></svg>
+    <p className="footer-meta"><span>v{version}</span>Built by <a href="https://pranav256.vercel.app" target="_blank" rel="noopener noreferrer">Pranav PK</a></p>
+  </footer>;
 }
 

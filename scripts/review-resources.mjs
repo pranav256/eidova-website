@@ -67,9 +67,9 @@ try {
     await snapshot('directory');
     const search = page.getByRole('searchbox', { name: 'Search resources' });
     const historyLength = await page.evaluate(() => history.length);
-    for (const kind of ['design-systems', 'templates', 'plugins', 'skills', 'catalogs']) {
+    for (const kind of ['website-themes', 'design-systems', 'templates', 'plugins', 'skills', 'catalogs']) {
       await page.getByLabel('Resource type', { exact: true }).selectOption(kind);
-      const packages = entries.filter(entry => kind === 'templates' ? ['design-templates', 'templates'].includes(entry.kind) : entry.kind === kind);
+      const packages = entries.filter(entry => kind === 'website-themes' ? entry.category === 'Website themes' : kind === 'templates' ? ['design-templates', 'templates'].includes(entry.kind) : entry.kind === kind);
       const expected = distinct(packages);
       assert.deepEqual(await page.locator('.resource-list h2').allTextContents(), expected.slice(0, 16).map(entry => entry.name));
       assert.equal(await page.locator('.result-count').textContent(), countText(16, packages));

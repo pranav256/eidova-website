@@ -1,9 +1,9 @@
-.resources-main { width: min(100% - 3rem, 82rem); margin-inline: auto; padding-block: 2.5rem 4rem; }
+.resources-main { width: min(100% - 3rem, 87.5rem); margin-inline: auto; padding-block: clamp(2.5rem, 5vw, 4.5rem) 4rem; }
 .resource-library { min-width: 0; scroll-margin-top: calc(var(--site-header-height, 4.5rem) + 1rem); }
 .resource-library-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 1.5rem; padding-bottom: 1.5rem; border-bottom: .0625rem solid var(--border); }
-.resource-eyebrow { margin-bottom: .5rem; color: var(--muted-foreground); font-size: .75rem; font-weight: 500; }
-.resource-library-heading h1 { margin: 0; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1; }
-.resource-library-heading div > p:last-child { max-width: 60ch; margin-top: .75rem; font-size: .875rem; line-height: 1.7; color: var(--muted-foreground); }
+.resource-eyebrow { margin-bottom: 1rem; color: var(--muted-foreground); font: 400 .75rem/1.5 var(--font-mono); }
+.resource-library-heading h1 { margin: 0; font: 700 clamp(2.75rem, 6.5vw, 5.5rem)/.95 var(--font-display, var(--font-sans)); letter-spacing: -.055em; }
+.resource-library-heading div > p:last-child { max-width: 52ch; margin-top: 1.25rem; font-size: 1.0625rem; line-height: 1.65; color: var(--muted-foreground); }
 .resource-library-heading > a { flex-shrink: 0; }
 .resource-toolbar { display: grid; grid-template-columns: minmax(0, 1fr) minmax(12rem, .35fr); gap: 1rem; padding-top: 1.5rem; }
 .resource-toolbar input { display: block; width: 100%; min-height: 2.75rem; margin-top: .5rem; }
