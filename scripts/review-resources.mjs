@@ -24,9 +24,9 @@ const countText = (shown, list) => {
   return `Showing ${Math.min(shown, unique)} of ${unique} resources${unique < list.length ? ` \u00b7 ${list.length} source packages` : ''}`;
 };
 assert.deepEqual(ids(entries), ids(upstream.entries));
-assert.equal(new Set(ids(entries)).size, 943);
-assert.equal(browseEntries.length, 878, 'Only exact preview and companion asset copies share a browse row');
-assert.equal(entries.filter(entry => entry.id.startsWith('recent-')).length, 160);
+assert.equal(new Set(ids(entries)).size, 948);
+assert.equal(browseEntries.length, 883, 'Only exact preview and companion asset copies share a browse row');
+assert.equal(entries.filter(entry => entry.id.startsWith('recent-')).length, 165);
 assert.ok(entries.every(entry => typeof entry.purpose === 'string' && entry.purpose.trim() && !/^Bundled\b/.test(entry.purpose)), 'Every resource explains its purpose instead of package provenance');
 assert.deepEqual(entries.map(entry => entry.description), upstream.entries.map(entry => entry.description), 'Original package descriptions remain intact');
 const designSystems = entries.filter(entry => entry.kind === 'design-systems');
@@ -180,5 +180,3 @@ try {
   assert.deepEqual(errors, []);
   console.log(JSON.stringify({ resources: entries.length, browseRows: browseEntries.length, duplicateGrouping: 'pass', alternatePackages: 'pass', widths: [390, 1440, 1728], sourceEquality: 'pass', metadataAndNoScript: 'pass', progressiveDisclosure: 'pass', allFilters: 'pass', searchReset: 'pass', readerRetryAndDownload: 'pass', isolatedPreview: 'pass', focusReturn: 'pass', errors }));
 } finally { await browser.close(); }
-
-\n
