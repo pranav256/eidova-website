@@ -53,6 +53,28 @@ try {
   const context = await browser.newContext({ viewport: { width: 1440, height: 1000 }, colorScheme: 'light', reducedMotion: 'reduce' });
   const page = await context.newPage();
   page.on('pageerror', error => errors.push(error.message));
+  if (!previewOnly) {
+    await page.goto(origin + '/', { waitUntil: 'networkidle' });
+    await expectPalette(page, null, 'light');
+    await page.locator('.desktop-navigation').getByRole('link', { name: 'Docs', exact: true }).click();
+    await expectPalette(page, null, 'light');
+    assert.equal(new URL(page.url()).searchParams.has('mode'), false, 'Navigation keeps the implicit system appearance');
+    await page.emulateMedia({ colorScheme: 'dark' });
+    await expectPalette(page, null, 'dark');
+    await page.evaluate(() => localStorage.setItem('eidova-theme', 'light'));
+    await page.goto(origin + '/', { waitUntil: 'networkidle' });
+    await expectPalette(page, null, 'light');
+    await page.locator('.desktop-navigation').getByRole('link', { name: 'Docs', exact: true }).click();
+    await expectPalette(page, null, 'light');
+    assert.equal(new URL(page.url()).searchParams.get('mode'), 'light', 'Navigation carries a saved explicit appearance');
+    await page.goto(origin + '/?mode=dark', { waitUntil: 'networkidle' });
+    await expectPalette(page, null, 'dark');
+    await page.locator('.desktop-navigation').getByRole('link', { name: 'Docs', exact: true }).click();
+    await expectPalette(page, null, 'dark');
+    assert.equal(new URL(page.url()).searchParams.get('mode'), 'dark', 'The explicit URL appearance overrides a saved choice');
+    await page.evaluate(() => localStorage.clear());
+    await page.emulateMedia({ colorScheme: 'light' });
+  }
   await page.goto(origin + '/playground?page-theme=eidova-default&mode=light', { waitUntil: 'networkidle' });
   if (!previewOnly) {
     assert.equal(await page.locator('#playground .page-theme-picker').count(), 1, 'Theme selection lives in Playground');
