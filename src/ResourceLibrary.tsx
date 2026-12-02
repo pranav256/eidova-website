@@ -28,10 +28,19 @@ function ResourcePreview({url,type,name,onClose}:{url:string;type:string;name:st
   const [frameLoaded,setFrameLoaded]=useState(false);
   const [retry,setRetry]=useState(0);
   useEffect(()=>{
-    const escape=(event:MessageEvent)=>{if(event.source===iframe.current?.contentWindow&&event.data?.type==='eidova-preview-escape')onClose();};
-    window.addEventListener('message',escape);
-    return ()=>window.removeEventListener('message',escape);
+    const receive=(event:MessageEvent)=>{
+      if(event.source!==iframe.current?.contentWindow)return;
+      if(event.data?.type==='eidova-preview-ready')setFrameLoaded(true);
+      else if(event.data?.type==='eidova-preview-escape')onClose();
+    };
+    window.addEventListener('message',receive);
+    return ()=>window.removeEventListener('message',receive);
   },[onClose]);
+  useEffect(()=>{
+    if(type!=='html'||state!=='ready'||frameLoaded)return;
+    const timer=window.setTimeout(()=>setState('error'),15000);
+    return ()=>window.clearTimeout(timer);
+  },[type,state,frameLoaded,retry]);
   useEffect(()=>{
     const controller=new AbortController();let disposed=false;
     const timer=window.setTimeout(()=>controller.abort(),15000);
@@ -46,7 +55,7 @@ function ResourcePreview({url,type,name,onClose}:{url:string;type:string;name:st
   },[url,type,retry]);
   if(state==='loading')return <p role="status">Loading preview…</p>;
   if(state==='error')return <div role="alert"><p>This preview could not load. You can still read or download the original files.</p><Button variant="outline" onClick={()=>setRetry(value=>value+1)}>Retry preview</Button></div>;
-  if(type==='html')return <>{!frameLoaded&&<p role="status">Loading preview…</p>}<iframe ref={iframe} key={retry} className="resource-file-preview" title={name+' preview'} src={url} sandbox="allow-scripts" referrerPolicy="no-referrer" data-preview-loaded={frameLoaded||undefined} onLoad={()=>setFrameLoaded(true)} onError={()=>setState('error')} /></>;
+  if(type==='html')return <>{!frameLoaded&&<p role="status">Loading preview…</p>}<iframe ref={iframe} key={retry} className="resource-file-preview" title={name+' preview'} src={url} sandbox="allow-scripts" referrerPolicy="no-referrer" data-preview-loaded={frameLoaded||undefined} onError={()=>setState('error')} /></>;
   if(type==='video')return <video key={retry} className="resource-file-media" aria-label={name+' preview'} src={url} controls playsInline preload="metadata" onError={()=>setState('error')} />;
   return <img key={retry} className="resource-file-image" src={url} alt={name+' preview'} referrerPolicy="no-referrer" onError={()=>setState('error')} />;
 }

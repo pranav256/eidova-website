@@ -149,6 +149,7 @@ try {
     const frame = page.locator('.resource-file-preview');
     await frame.waitFor();
     await page.frameLocator('.resource-file-preview').locator('body').waitFor();
+    await page.locator('.resource-file-preview[data-preview-loaded="true"]').waitFor();
     assert.equal(await frame.getAttribute('sandbox'), 'allow-scripts');
     await snapshot('preview');
     assert.deepEqual((await new AxeBuilder({ page }).exclude('iframe').analyze()).violations, []);
@@ -158,6 +159,46 @@ try {
     assert.equal(await search.inputValue(), 'agentic');
     await context.close();
   }
+  const recovery = await browser.newPage({ viewport: { width: 1280, height: 900 }, reducedMotion: 'reduce' });
+  recovery.on('pageerror', error => errors.push(error.message));
+  await recovery.clock.install();
+  const previewEntry = entries.find(entry => entry.preview?.type === 'html');
+  const previewManifest = upstream.entries.find(entry => entry.kind === previewEntry.kind && entry.id === previewEntry.id);
+  const previewEndpoint = `/api/resources/${previewEntry.kind}/${previewEntry.id}`;
+  let previewResponse = 'http-error';
+  await recovery.route('**' + previewEndpoint, route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(previewManifest) }));
+  await recovery.route('**' + previewEndpoint + '/preview?*', route => {
+    const head = route.request().method() === 'HEAD';
+    return route.fulfill({
+      status: head || previewResponse !== 'http-error' ? 200 : 503,
+      headers: { 'content-type': 'text/html', 'content-security-policy': 'sandbox allow-scripts' },
+      body: head ? '' : '<!doctype html><html><body><p>Preview response</p>' + (previewResponse === 'ready' ? '<script>addEventListener("DOMContentLoaded",()=>parent.postMessage({type:"eidova-preview-ready"},"*"));</script>' : '') + '</body></html>',
+    });
+  });
+  const failedPreview = recovery.waitForResponse(response => response.url().includes(previewEndpoint + '/preview?') && response.request().method() === 'GET');
+  await recovery.goto(origin + `/resources?resource=${previewEntry.id}&resource-kind=${previewEntry.kind}&view=preview`, { waitUntil: 'networkidle' });
+  assert.equal((await failedPreview).status(), 503, 'A successful HEAD does not hide a failed preview GET');
+  await recovery.frameLocator('.resource-file-preview').locator('body').waitFor();
+  await recovery.evaluate(() => window.postMessage({ type: 'eidova-preview-ready' }, '*'));
+  await recovery.clock.runFor(1);
+  assert.equal(await recovery.locator('.resource-file-preview').getAttribute('data-preview-loaded'), null, 'Messages from another source cannot mark the preview ready');
+  for (const failure of ['http-error', 'silent']) {
+    if (failure === 'silent') {
+      previewResponse = 'silent';
+      await recovery.getByRole('button', { name: 'Retry preview', exact: true }).click();
+      await recovery.frameLocator('.resource-file-preview').locator('body').waitFor();
+    }
+    await recovery.clock.fastForward(15001);
+    await recovery.getByText('This preview could not load. You can still read or download the original files.', { exact: true }).waitFor();
+    assert.equal(await recovery.locator('.resource-file-preview').count(), 0, failure + ': an unacknowledged preview enters the existing retry state');
+  }
+  previewResponse = 'ready';
+  await recovery.getByRole('button', { name: 'Retry preview', exact: true }).click();
+  await recovery.locator('.resource-file-preview[data-preview-loaded="true"]').waitFor();
+  assert.equal(await recovery.getByText('Loading preview…', { exact: true }).count(), 0, 'The matching preview acknowledgement completes loading');
+  await recovery.clock.fastForward(15001);
+  assert.equal(await recovery.getByRole('button', { name: 'Retry preview', exact: true }).count(), 0, 'A successful acknowledgement clears the ready timeout');
+  await recovery.close();
   const linked = await browser.newPage({ viewport: { width: 1280, height: 900 } });
   await linked.goto(sharedResourceLink, { waitUntil: 'networkidle' });
   await linked.getByRole('dialog', { name: 'Blog Post files', exact: true }).waitFor();
@@ -178,5 +219,5 @@ try {
   assert.equal(await linked.getByRole('dialog').getByRole('link', { name: /palette to page/i }).count(), 0);
   await linked.close();
   assert.deepEqual(errors, []);
-  console.log(JSON.stringify({ resources: entries.length, browseRows: browseEntries.length, duplicateGrouping: 'pass', alternatePackages: 'pass', widths: [390, 1440, 1728], sourceEquality: 'pass', metadataAndNoScript: 'pass', progressiveDisclosure: 'pass', allFilters: 'pass', searchReset: 'pass', readerRetryAndDownload: 'pass', isolatedPreview: 'pass', focusReturn: 'pass', errors }));
+  console.log(JSON.stringify({ resources: entries.length, browseRows: browseEntries.length, duplicateGrouping: 'pass', alternatePackages: 'pass', widths: [390, 1440, 1728], sourceEquality: 'pass', metadataAndNoScript: 'pass', progressiveDisclosure: 'pass', allFilters: 'pass', searchReset: 'pass', readerRetryAndDownload: 'pass', isolatedPreview: 'pass', previewFailureRecovery: 'pass', focusReturn: 'pass', errors }));
 } finally { await browser.close(); }

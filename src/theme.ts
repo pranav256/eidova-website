@@ -25,14 +25,18 @@ export function readPageTheme(): string | null {
   return resolveDesignSystemId(id);
 }
 
-export function readTheme(): ThemeMode {
+function readThemeChoice(): ThemeMode | null {
   const mode = new URLSearchParams(window.location.search).get('mode');
   if (mode === 'dark' || mode === 'light') return mode;
   try {
     const saved = localStorage.getItem(modeKey);
     if (saved === 'dark' || saved === 'light') return saved;
   } catch { /* URL appearance and system preferences work when storage is disabled. */ }
-  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  return null;
+}
+
+export function readTheme(): ThemeMode {
+  return readThemeChoice() ?? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
 }
 
 export function appearanceHref(href: string): string {
@@ -40,7 +44,8 @@ export function appearanceHref(href: string): string {
   const url = new URL(href, window.location.href);
   if (url.origin !== window.location.origin) return href;
   if (!url.searchParams.has('page-theme')) url.searchParams.set('page-theme', readPageTheme() ?? 'eidova-default');
-  if (!url.searchParams.has('mode')) url.searchParams.set('mode', readTheme());
+  const mode = readThemeChoice();
+  if (!url.searchParams.has('mode') && mode) url.searchParams.set('mode', mode);
   return url.pathname + url.search + url.hash;
 }
 
