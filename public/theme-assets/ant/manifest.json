@@ -1,0 +1,126 @@
+{
+  "id": "ant",
+  "title": "Ant",
+  "classification": "system",
+  "status": "implemented",
+  "revision": "59d024b1cd476866093dbc0301a4bc62a3df5f038cfcfbd6e543042bb0878729",
+  "concept": {
+    "name": "Spindle Street Makerspace",
+    "audience": "Volunteers who lend shared equipment and reconcile returns at a community workshop",
+    "purpose": "Practice a desk shift with six kits, member tags and a shelf for incomplete returns.",
+    "primaryAction": "Check each piece and lend a kit, then reconcile the parts when it comes back."
+  },
+  "design": {
+    "summary": "A compact lending desk pairs a searchable equipment rack with a six-bay cabinet diagram. The return checklist directs incomplete kits to a hold shelf and records missing pieces in the shift log.",
+    "composition": [
+      "Each rack row aligns the storage address, kit name and availability. A matching bay lights up beside the handover form.",
+      "The same form handles lending, returns and release from hold. Selecting another kit preserves unfinished checks.",
+      "The newest event sits at the top of a full-width shift log. On phones the selected kit receives focus beneath the rack.",
+      "On Eidova a navigation rail sits beside a workspace of horizontal catalog records. The Playground chooser stacks above narrow previews."
+    ],
+    "typography": {
+      "body": "Ant Sans, Alibaba PuHuiTi, Inter, Arial, sans-serif at 1rem with 1.52 line height",
+      "display": "The body family in bold at 2rem for the desk and 1.375rem for the selected kit",
+      "mono": "SF Mono, ui-monospace, Menlo, monospace for Eidova source references"
+    },
+    "palette": {
+      "paper": "#ffffff",
+      "work surface": "#f7f8fa",
+      "selection": "#fff1f0",
+      "ink": "#1f1f1f",
+      "instructions": "#4b5563",
+      "rule": "#d9dce3",
+      "action": "#d32029"
+    },
+    "materials": [
+      "Thin dividers align shelf records without enclosing each in a card.",
+      "An original SVG cabinet locator uses labeled compartments and six line drawings.",
+      "The dark appearance keeps the red action on neutral work surfaces."
+    ],
+    "useCases": [
+      "School media equipment libraries",
+      "Makerspace loan and return counters",
+      "Community repair shops tracking parts across shifts"
+    ]
+  },
+  "provenance": {
+    "author": "Eidova contributors",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "desk.css",
+      "desk.js",
+      "cabinet.svg",
+      "eidova.css",
+      "SETUP.md",
+      "DESIGN.md",
+      "LICENSE",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Ant palette and typography from the Open Design curated fixture at design://eidova/design-systems/ant",
+        "url": "https://github.com/nexu-io/open-design/tree/b4ec310921f49ae512de1f0a1f3a4e7ce3d05f2f/design-systems/ant",
+        "license": "Apache-2.0",
+        "files": [],
+        "notices": [
+          "UPSTREAM-LICENSE",
+          "NOTICE.txt"
+        ],
+        "note": "The desk uses the retained Ant palette, spacing and local font choices. The fictional venue, equipment, illustrations, layout and interactions are original."
+      }
+    ],
+    "assets": [
+      {
+        "path": "cabinet.svg",
+        "author": "Eidova contributors",
+        "license": "MIT",
+        "source": "Original six-bay equipment diagram with one addressable group per kit",
+        "notice": "LICENSE"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "NOTICE.txt",
+      "UPSTREAM-LICENSE"
+    ],
+    "redistributionNotes": "Keep the MIT license for the new desk, the attribution notice and the complete Open Design license together. The site uses local font fallbacks and includes no third-party font files."
+  },
+  "inherited": {
+    "kind": "design-systems",
+    "sourcePath": "content/eidova/design-systems/ant",
+    "sourceUri": "design://eidova/design-systems/ant",
+    "sourceTokenUri": "design://eidova/design-systems/ant/files/tokens.css",
+    "origin": "bundled",
+    "revision": null,
+    "fileCount": 24,
+    "bytes": 137087,
+    "license": "Apache-2.0",
+    "licensePaths": [
+      "LICENSE"
+    ],
+    "componentSource": "minimal-light",
+    "sourcePalettePath": "../eidova-website/src/catalog-themes.json#/ant",
+    "baselineDraftId": "draft-baseline-ant"
+  },
+  "manifestPath": "content/website-artifacts/59d024b1cd476866093dbc0301a4bc62a3df5f038cfcfbd6e543042bb0878729/manifest.json",
+  "manifestUrl": "/theme-assets/ant/59d024b1cd476866093dbc0301a4bc62a3df5f038cfcfbd6e543042bb0878729/manifest.json",
+  "previewUrl": "/theme-assets/ant/59d024b1cd476866093dbc0301a4bc62a3df5f038cfcfbd6e543042bb0878729/source/index.html",
+  "downloadUrl": "/theme-assets/ant/59d024b1cd476866093dbc0301a4bc62a3df5f038cfcfbd6e543042bb0878729/source.tar.gz",
+  "siteTheme": {
+    "id": "ant",
+    "title": "Ant",
+    "revision": "59d024b1cd476866093dbc0301a4bc62a3df5f038cfcfbd6e543042bb0878729",
+    "layout": "studio",
+    "css": "/theme-assets/ant/59d024b1cd476866093dbc0301a4bc62a3df5f038cfcfbd6e543042bb0878729/source/eidova.css",
+    "fonts": [],
+    "status": "original"
+  },
+  "screenshots": [],
+  "verification": {
+    "integrity": "passed",
+    "standalone": "unreviewed",
+    "eidova": "unreviewed",
+    "humanApproved": false
+  }
+}

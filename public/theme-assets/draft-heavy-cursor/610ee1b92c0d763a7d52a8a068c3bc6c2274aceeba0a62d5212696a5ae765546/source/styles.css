@@ -1,0 +1,89 @@
+html {
+  --font-sans: Inter, system-ui, sans-serif;
+  --serif: Georgia, 'Times New Roman', serif;
+  --mono: ui-monospace, 'Courier New', monospace;
+  --stock: #f8f7ef;
+  --block: #20211f;
+  --rust: #a4463e;
+  --line: .0625rem solid var(--hc-line);
+  --space: clamp(1.3rem, 4vw, 4rem);
+  --target: 3.2rem;
+}
+body { margin: auto; max-width: 88rem; padding-inline: clamp(1.1rem, 5vw, 5.2rem); font-size: 1rem; overflow-wrap: anywhere }
+header, nav, footer, .name, .actions, figcaption, #adjust label { display: flex; align-items: center; gap: .65rem; flex-wrap: wrap }
+header, footer, figcaption, #adjust label { justify-content: space-between }
+header { padding-block: 1.1rem; border-bottom: .125rem solid var(--hc-ink) }
+nav { gap: .2rem clamp(1rem, 3vw, 3.3rem) }
+a { display: inline-flex; align-items: center; min-height: var(--target); text-underline-offset: .27em; text-decoration-thickness: .0625rem }
+.name { font-size: 1.4rem; font-weight: 600; letter-spacing: -.06em; text-decoration: none }
+.skip { position: absolute; top: -8rem; background: var(--hc-paper); padding: .75rem }
+.skip:focus { top: .5rem }
+nav a { text-decoration: none; font-weight: 500 }
+nav a:hover, footer a:hover { text-decoration: underline; text-decoration-color: var(--hc-red); text-decoration-thickness: .14rem }
+.title, #bench, #notes { display: grid; grid-template-columns: minmax(0, 2.2fr) minmax(16rem, 1fr); gap: var(--space) }
+.title { padding-block: clamp(1.7rem, 3vw, 3rem); align-items: end }
+h1, h2 { font-family: var(--serif); font-weight: 400; letter-spacing: -.056em; line-height: 1.03 }
+h1 { font-size: clamp(3.7rem, 9.7vw, 9.8rem); line-height: .95 }
+h1 span, .controls h2, #adjust label span { color: var(--hc-red) }
+h2 { font-size: clamp(2.4rem, 3.7vw, 3.8rem); text-wrap: balance }
+.title p { font-size: clamp(1.1rem, 1.45vw, 1.35rem); max-width: 31ch; line-height: 1.4; padding-bottom: .25rem }
+#bench { border-block: var(--line); padding-block: var(--space); align-items: center }
+figure { margin: 0; min-width: 0 }
+.bed {
+  padding: clamp(.8rem, 2.5vw, 2.6rem);
+  background-color: var(--secondary);
+  background-image: linear-gradient(var(--hc-line) .0625rem, transparent .0625rem), linear-gradient(90deg, var(--hc-line) .0625rem, transparent .0625rem);
+  background-size: 1.4rem 1.4rem;
+  background-position: center;
+}
+figure svg { display: block; width: 100%; height: auto; background: var(--stock) }
+#sheet { box-shadow: .3rem .45rem .8rem #20211f22; cursor: auto }
+#bench:has(#inspect:checked) #sheet { cursor: crosshair }
+#loupe { pointer-events: none }
+figcaption { padding-top: .9rem; color: var(--hc-ink-soft); font: .925rem/1.4 var(--mono) }
+.controls { min-width: 0 }
+.controls h2 { padding-bottom: 1.5rem; border-bottom: .125rem solid var(--hc-ink) }
+#adjust label { margin-top: 1.2rem; font-weight: 500 }
+#adjust label span { font: 1rem/1.5 var(--mono) }
+input { cursor: pointer; accent-color: var(--hc-red); margin: 0 }
+input[type='range'] { display: block; width: 100%; min-height: var(--target) }
+input:focus-visible, summary:focus-visible { outline: .1875rem solid var(--hc-red); outline-offset: .25rem }
+#result { padding-top: 1.2rem; margin: .75rem 0; border-top: var(--line); color: var(--hc-ink-soft) }
+button {
+  padding: .85rem 1rem;
+  border: .0875rem solid var(--hc-ink);
+  background: var(--hc-paper);
+  color: var(--hc-ink);
+  min-height: var(--target);
+}
+#align { flex: 1; background: var(--hc-ink); color: var(--hc-paper) }
+#align:hover, #reset:hover { background: var(--hc-red); color: var(--hc-paper); border-color: var(--hc-red) }
+#adjust .lens-switch { justify-content: start; min-height: var(--target); cursor: pointer }
+#inspect { width: 1.3rem; height: 1.3rem }
+#help { color: var(--hc-ink-soft) }
+#comparison { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: var(--space); align-items: center; padding-block: var(--space) }
+#comparison p, details p { margin-top: 1rem; max-width: 40ch }
+#comparison svg { border: var(--line) }
+#notes { grid-template-columns: 1fr 2fr; border-block: .125rem solid var(--hc-ink); padding-block: var(--space) }
+details { border-bottom: var(--line); padding-block: .6rem }
+summary { font-weight: 600; font-size: 1.15rem; min-height: var(--target); padding-block: .5rem; cursor: pointer }
+summary::marker { color: var(--hc-red) }
+details p { margin: .8rem 0 1.2rem; max-width: 60ch; color: var(--hc-ink-soft) }
+footer { padding-block: 1.35rem; font-size: .94rem }
+@media (max-width: 54rem) {
+  .title, #bench, #notes { grid-template-columns: minmax(0, 1fr); gap: 1.35rem }
+  .title p { max-width: 43ch }
+  #comparison { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem }
+  #comparison>div { grid-column: 1 / -1 }
+  .controls h2 { padding-bottom: .75rem }
+  #adjust label { margin-top: .8rem }
+}
+@media (max-width: 40rem) {
+  header { gap: .25rem; padding-block: .7rem }
+  nav { width: 100%; justify-content: space-between; font-size: .9rem; gap: .2rem .65rem }
+  figcaption { font-size: .82rem }
+  h1 { font-size: clamp(3rem, 15vw, 5.7rem) }
+}
+@media (prefers-reduced-motion: no-preference) {
+  button { transition: background-color .16s var(--hc-ease), color .16s var(--hc-ease) }
+}

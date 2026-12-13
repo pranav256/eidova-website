@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-7acnr3e",
+  "title": "Lost Shape · Once Across",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Once Across",
+    "audience": "Puzzle solvers learning about paths through graphs",
+    "purpose": "Trace every edge of a line drawing exactly once without lifting the pencil.",
+    "primaryAction": "Choose connected points and undo a step if the trail reaches a dead end."
+  },
+  "design": {
+    "summary": "A black and white drawing occupies the middle of the page. A solid disc marks the chosen point. Dotted construction lines turn into heavy strokes as the path grows.",
+    "composition": [
+      "Point diagram",
+      "Text trail",
+      "Path controls",
+      "Circular host views"
+    ],
+    "typography": {
+      "body": "Arial,Helvetica,sans-serif",
+      "display": "Arial,Helvetica,sans-serif",
+      "mono": "Consolas, Courier New and monospace"
+    },
+    "palette": {
+      "background": "#ffffff",
+      "foreground": "#111111",
+      "card": "#f0eeec",
+      "primary": "#111111",
+      "primary-foreground": "#ffffff",
+      "muted-foreground": "#555555",
+      "border": "#888888"
+    },
+    "materials": [
+      "White paper",
+      "Black ink",
+      "Dotted construction lines"
+    ],
+    "useCases": [
+      "Graph theory",
+      "One-stroke puzzles",
+      "Classroom challenges"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Once Across | One-stroke paths"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 654,
+      "sha256": "2fc7c74c78875b18f0050c17fa6ab42a5b6e1d558e83a5aea3d549dfce738386",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 528,
+      "sha256": "6eeca98dad13e7806fa5f440fec8268d8bfa25e47e347e5f377ae35a06bfa8e0",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 532,
+      "sha256": "0ebf302ab92bba0ff71309bf16b5564fefc773a33d3bdbc318e3f5595dc0f783",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "app.js",
+      "bytes": 3162,
+      "sha256": "6dcd009a10e1c5673c59fe0958abbdd32bceb6b042da4efb8b5ad4420cc23b31",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 4271,
+      "sha256": "c038a679caa4918fe50c677d571a9a8ff9fe2465b6b6b22874ad1b9f5b29be9c",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 1781,
+      "sha256": "bc930a3f2d7a501f7052ef790f7cb1647bf6a4a0b5db2a9ee04cbc26f895dd87",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2629,
+      "sha256": "15e3e8058c6466585890571228e41663fe67a4228dae8f5a3a1f7562fbd8a8d6",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "style.css",
+      "bytes": 3319,
+      "sha256": "dd257b6201d7238571936d3dfd89f8e4a57b6e576bb7cc961c3849b80a7210f8",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "README.md",
+      "app.js",
+      "eidova.css",
+      "index.html",
+      "style.css"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-templates/recent-7acnr3e",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "LICENSE.txt",
+          "NOTICE.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Retain the MIT text for the Eidova package and the historical attribution in NOTICE.txt. The original external reference was for visual research only."
+  },
+  "revision": "d76a25549cb90bc046fca156eaeffde9dd191bd484259ad22b9ff9f54d7435fe",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 6697,
+    "sha256": "827d4e5cc4c9523ca44effa68d96e43bf49d32955a672881b0fe2cd09478df23",
+    "mimeType": "application/gzip"
+  }
+}

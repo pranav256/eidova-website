@@ -1,0 +1,29 @@
+.theme-kit[data-design="heavy-cursor"]{--hc-ink:#20211f;--hc-ink-soft:#555650;--hc-paper:#f2f1ec;--hc-line:#d5d3cd;--hc-accent:#6c745e;--hc-red:#a4463e;--hc-ease:cubic-bezier(.2,.75,.25,1);color:var(--hc-ink);background:var(--hc-paper);font-family:var(--font-sans,ui-sans-serif,system-ui,sans-serif);font-size:0.875rem;line-height:1.55;--background:var(--hc-paper);--foreground:var(--hc-ink);--card:#f8f7f2;--card-foreground:var(--hc-ink);--primary:var(--hc-ink);--primary-foreground:#f8f7f2;--secondary:#e5e4dc;--secondary-foreground:var(--hc-ink);--muted:#eae9e3;--muted-foreground:#555650;--accent:#e5e4dc;--accent-foreground:var(--hc-ink);--border:var(--hc-line);--input:#f8f7f2;--ring:var(--hc-accent);--radius:0.25rem;color-scheme:light}
+.theme-kit[data-design="heavy-cursor"][data-mode="dark"]{--hc-ink:#eeede7;--hc-ink-soft:#c0beb4;--hc-paper:#171816;--hc-line:#3f403b;--hc-accent:#bdc5a9;--hc-red:#e59b8d;--background:var(--hc-paper);--foreground:var(--hc-ink);--card:#1e201d;--card-foreground:var(--hc-ink);--primary:var(--hc-ink);--primary-foreground:#171816;--secondary:#30322d;--secondary-foreground:var(--hc-ink);--muted:#252723;--muted-foreground:#c0beb4;--accent:#30322d;--accent-foreground:var(--hc-ink);--border:var(--hc-line);--input:#20221f;--ring:#d5e0b9;color-scheme:dark}
+.theme-kit[data-design="heavy-cursor"] *,.theme-kit[data-design="heavy-cursor"] *::before,.theme-kit[data-design="heavy-cursor"] *::after{box-sizing:border-box}
+.theme-kit[data-design="heavy-cursor"] :where(h1,h2,h3,p){margin:0}
+.theme-kit[data-design="heavy-cursor"] :where(button,a,[tabindex]):focus-visible{outline:0.1875rem solid var(--ring);outline-offset:0.25rem}
+.theme-kit[data-design="heavy-cursor"] button,.theme-kit[data-design="heavy-cursor"] input{font:inherit}
+.theme-kit[data-design="heavy-cursor"] button{cursor:pointer}
+.theme-kit[data-design="heavy-cursor"] button:disabled{cursor:not-allowed}
+.theme-kit[data-design="heavy-cursor"] a{color:inherit}
+.theme-kit[data-design="heavy-cursor"] .tk-button{border-radius:0.25rem}
+.theme-kit[data-design="heavy-cursor"] .tk-button[data-variant="quiet"]{border-color:var(--border)}
+.theme-kit[data-design="heavy-cursor"] .tk-button[data-variant="secondary"]{border-radius:0.25rem}
+.theme-kit[data-design="heavy-cursor"] .tk-button:hover:not(:disabled){filter:none;box-shadow:none;border-color:var(--hc-ink)}
+.theme-kit[data-design="heavy-cursor"] .tk-button[data-variant="quiet"]:hover:not(:disabled){background:var(--muted);color:var(--foreground)}
+.theme-kit[data-design="heavy-cursor"] .tk-input,.theme-kit[data-design="heavy-cursor"] .tk-select,.theme-kit[data-design="heavy-cursor"] .tk-textarea{border-radius:0.25rem}
+.theme-kit[data-design="heavy-cursor"] .tk-card{border-radius:0.25rem;box-shadow:none}
+.theme-kit[data-design="heavy-cursor"] .tk-card-header{padding:1.125rem 1.25rem 0}
+.theme-kit[data-design="heavy-cursor"] .tk-card-content{padding:1.25rem}
+.theme-kit[data-design="heavy-cursor"] .tk-badge{border-radius:0.1875rem;letter-spacing:.02em;text-transform:none}
+.theme-kit[data-design="heavy-cursor"] .tk-sidebar nav button{border-radius:0.1875rem}
+.theme-kit[data-design="heavy-cursor"] .tk-sidebar nav button[aria-current="page"]{background:var(--muted);color:var(--foreground)}
+.theme-kit[data-design="heavy-cursor"] .tk-tabs{border-color:var(--border)}
+.theme-kit[data-design="heavy-cursor"] .tk-tabs>[role="tab"]{border-radius:0.1875rem}
+.theme-kit[data-design="heavy-cursor"] .tk-tabs>[role="tab"][aria-selected="true"]{background:var(--primary);color:var(--primary-foreground)}
+.theme-kit[data-design="heavy-cursor"] .tk-table th{background:var(--muted);color:var(--muted-foreground)}
+.theme-kit[data-design="heavy-cursor"] .tk-alert{border-radius:0.1875rem}
+.theme-kit[data-design="heavy-cursor"] .tk-dialog{border-radius:0.25rem}
+@media(max-width:47.5rem){.theme-kit[data-design="heavy-cursor"] .sp-sidebar>nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.theme-kit[data-design="heavy-cursor"] .sp-sidebar nav button{min-width:0;font-size:.75rem;white-space:normal}.theme-kit[data-design="heavy-cursor"] .sp-sidebar nav button>span{min-width:0;overflow-wrap:anywhere}}
+@media(prefers-reduced-motion:reduce){.theme-kit[data-design="heavy-cursor"] *,.theme-kit[data-design="heavy-cursor"] *::before,.theme-kit[data-design="heavy-cursor"] *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}

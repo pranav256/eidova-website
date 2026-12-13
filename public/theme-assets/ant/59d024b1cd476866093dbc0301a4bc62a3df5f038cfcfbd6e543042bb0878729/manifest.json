@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "id": "ant",
+  "title": "Ant",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Spindle Street Makerspace",
+    "audience": "Volunteers who lend shared equipment and reconcile returns at a community workshop",
+    "purpose": "Practice a desk shift with six kits, member tags and a shelf for incomplete returns.",
+    "primaryAction": "Check each piece and lend a kit, then reconcile the parts when it comes back."
+  },
+  "design": {
+    "summary": "A compact lending desk pairs a searchable equipment rack with a six-bay cabinet diagram. The return checklist directs incomplete kits to a hold shelf and records missing pieces in the shift log.",
+    "composition": [
+      "Each rack row aligns the storage address, kit name and availability. A matching bay lights up beside the handover form.",
+      "The same form handles lending, returns and release from hold. Selecting another kit preserves unfinished checks.",
+      "The newest event sits at the top of a full-width shift log. On phones the selected kit receives focus beneath the rack.",
+      "On Eidova a navigation rail sits beside a workspace of horizontal catalog records. The Playground chooser stacks above narrow previews."
+    ],
+    "typography": {
+      "body": "Ant Sans, Alibaba PuHuiTi, Inter, Arial, sans-serif at 1rem with 1.52 line height",
+      "display": "The body family in bold at 2rem for the desk and 1.375rem for the selected kit",
+      "mono": "SF Mono, ui-monospace, Menlo, monospace for Eidova source references"
+    },
+    "palette": {
+      "paper": "#ffffff",
+      "work surface": "#f7f8fa",
+      "selection": "#fff1f0",
+      "ink": "#1f1f1f",
+      "instructions": "#4b5563",
+      "rule": "#d9dce3",
+      "action": "#d32029"
+    },
+    "materials": [
+      "Thin dividers align shelf records without enclosing each in a card.",
+      "An original SVG cabinet locator uses labeled compartments and six line drawings.",
+      "The dark appearance keeps the red action on neutral work surfaces."
+    ],
+    "useCases": [
+      "School media equipment libraries",
+      "Makerspace loan and return counters",
+      "Community repair shops tracking parts across shifts"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Loan desk | Spindle Street Makerspace"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 2879,
+      "sha256": "78f2bfbe17ab7aff3cb78df8e711fd8336808c312682b448fb72e58f7872ffb7",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 987,
+      "sha256": "0c42c8fa2333793b6aeff4537c1926b4de6e65163b71c4033c69e301baa6955a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "SETUP.md",
+      "bytes": 1388,
+      "sha256": "85ab2ea04e69a86e5556ce093afe3b23ecc119364ceef0fae8fcf28847f8d178",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "UPSTREAM-LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "application/octet-stream",
+      "binary": true
+    },
+    {
+      "path": "cabinet.svg",
+      "bytes": 1836,
+      "sha256": "4d594bd572edf3685570d8e17bb6a42dd3a6cf5092dbcf0b9e6ec4b26597882b",
+      "mimeType": "image/svg+xml",
+      "binary": false
+    },
+    {
+      "path": "desk.css",
+      "bytes": 4918,
+      "sha256": "918a1521dd383b162531c2b2b7c69097e3e92a84a4d33923da2916ad069b0873",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "desk.js",
+      "bytes": 4654,
+      "sha256": "982602082de2e1771fccc3605f0452ff82969456f0b345697f4b0940e9287132",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 10720,
+      "sha256": "6d0f176f9a7747fb98240dd8b5996990b03d23bfbe5751ed34ba8891a305353e",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 2872,
+      "sha256": "50eb6135ad15d3a02fe86d6e5de9aa4b3667645ae04e8bb98a2f226fca3871ba",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3791,
+      "sha256": "27012ca1823e17b8e5dac5127461df5158f3501c162666be544f23aae521d2cb",
+      "mimeType": "application/json",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "desk.css",
+      "desk.js",
+      "cabinet.svg",
+      "eidova.css",
+      "SETUP.md",
+      "DESIGN.md",
+      "LICENSE",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Ant palette and typography from the Open Design curated fixture at design://eidova/design-systems/ant",
+        "url": "https://github.com/nexu-io/open-design/tree/b4ec310921f49ae512de1f0a1f3a4e7ce3d05f2f/design-systems/ant",
+        "license": "Apache-2.0",
+        "files": [],
+        "notices": [
+          "UPSTREAM-LICENSE",
+          "NOTICE.txt"
+        ],
+        "note": "The desk uses the retained Ant palette, spacing and local font choices. The fictional venue, equipment, illustrations, layout and interactions are original."
+      }
+    ],
+    "assets": [
+      {
+        "path": "cabinet.svg",
+        "author": "Eidova contributors",
+        "license": "MIT",
+        "source": "Original six-bay equipment diagram with one addressable group per kit",
+        "notice": "LICENSE"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "NOTICE.txt",
+      "UPSTREAM-LICENSE"
+    ],
+    "redistributionNotes": "Keep the MIT license for the new desk, the attribution notice and the complete Open Design license together. The site uses local font fallbacks and includes no third-party font files."
+  },
+  "revision": "59d024b1cd476866093dbc0301a4bc62a3df5f038cfcfbd6e543042bb0878729",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 15766,
+    "sha256": "b17e16e2d2171ebe309e0a969c1f8d15b46ad5dc4e13ce4d8987730a2f7ad824",
+    "mimeType": "application/gzip"
+  }
+}

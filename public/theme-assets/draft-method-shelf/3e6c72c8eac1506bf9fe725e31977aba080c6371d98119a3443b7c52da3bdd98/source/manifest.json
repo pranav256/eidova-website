@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-method-shelf",
+  "title": "Eidova Method Shelf",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Treadle School",
+    "audience": "Beginning handweavers and textile teachers",
+    "purpose": "Teach loom setup diagnosis by tracing a fixed cloth defect to a misthreaded warp end.",
+    "primaryAction": "Compare a faulty twill with a reference and test one shaft-threading correction."
+  },
+  "design": {
+    "summary": "A deep-green loom clinic pairs offset yellow reference and faulty cloth plates with a mint diagnosis form. Numbered warp ends link the cloth to a fixed threading record.",
+    "composition": ["An open masthead and two-line workshop case title", "A case-note rail, paired cloth plates and a mint correction bench", "A fixed twelve-end threading record, lift sequence and loom glossary", "A vertical navigation rail and stepped catalog records on Eidova"],
+    "typography": {"body": "Inter with system sans fallbacks", "display": "Inter Medium with compact tracking and tabular lift numbers"},
+    "palette": {"background": "#073b25", "surface": "#144b30", "foreground": "#a4efb7", "secondaryText": "#d3f7c7", "accent": "#dae84f", "accentText": "#2e3b13", "border": "#5a9d6a", "weft": "#ffe3b8", "cyan": "#49bcb6"},
+    "materials": ["Mint diagnosis card", "Deep green warp and cream weft", "Offset yellow comparison plates", "Numbered technical cloth diagrams"],
+    "useCases": ["Craft diagnosis lessons", "Technical learning exhibits", "Interactive museum exhibits", "Textile workshops"]
+  },
+  "entrypoint": "index.html",
+  "pages": [{"path": "index.html", "title": "Treadle School | Find the threading fault"}],
+  "files": [
+    "index.html", "loom.css", "weave.js", "original/tokens.css", "fonts.css", "eidova.css", "README.md", "DESIGN.md", "NOTICE.txt", "LICENSE.txt",
+    "THIRD_PARTY_NOTICES.txt", "licenses/Template-MIT.txt", "licenses/original/LICENSE", "licenses/Inter-LICENSE.txt", "licenses/lucide-react-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/react-dom-LICENSE.txt",
+    "assets/inter-latin-400-normal.woff2", "assets/inter-latin-500-normal.woff2", "assets/inter-latin-600-normal.woff2"
+  ],
+  "siteTheme": {"layout": "studio", "css": "eidova.css", "fonts": ["assets/inter-latin-400-normal.woff2", "assets/inter-latin-500-normal.woff2", "assets/inter-latin-600-normal.woff2"]},
+  "documentation": {"setup": "README.md", "design": "DESIGN.md"},
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)", "license": "MIT",
+    "authored": ["index.html", "loom.css", "weave.js", "eidova.css", "README.md", "DESIGN.md", "NOTICE.txt", "LICENSE.txt"],
+    "upstream": [
+      {"source": "Pranav, Method Shelf. The prior design study references Means & Methods by joshpuckett.", "url": "https://recent.design/i/zek7cpj", "license": "MIT for the independently authored template", "files": ["original/tokens.css", "fonts.css"], "notices": ["licenses/Template-MIT.txt", "THIRD_PARTY_NOTICES.txt", "NOTICE.txt"]},
+      {"source": "Open Design catalog", "license": "Supplied Apache-2.0 terms with modified sections 6 and 9", "files": [], "notices": ["licenses/original/LICENSE"]}
+    ],
+    "assets": [
+      {"path": "assets/inter-latin-400-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "notice": "licenses/Inter-LICENSE.txt", "source": "https://github.com/rsms/inter"},
+      {"path": "assets/inter-latin-500-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "notice": "licenses/Inter-LICENSE.txt", "source": "https://github.com/rsms/inter"},
+      {"path": "assets/inter-latin-600-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "notice": "licenses/Inter-LICENSE.txt", "source": "https://github.com/rsms/inter"}
+    ],
+    "retainedNotices": ["LICENSE.txt", "NOTICE.txt", "THIRD_PARTY_NOTICES.txt", "licenses/Template-MIT.txt", "licenses/original/LICENSE", "licenses/Inter-LICENSE.txt", "licenses/lucide-react-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/react-dom-LICENSE.txt"],
+    "redistributionNotes": "Keep the template terms, supplied catalog license, original kit and Inter notices with the independently authored MIT loom diagnosis lesson."
+  }
+}

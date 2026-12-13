@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-template-html-ppt-terminal-green",
+  "title": "Eidova Terminal Green",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Reedbank",
+    "audience": "Teachers and learners comparing rhythm and pitch by ear",
+    "purpose": "Distinguish three invented pond calls and plan a short listening exercise",
+    "primaryAction": "Play a call and add it to a timed cue sheet"
+  },
+  "design": {
+    "summary": "A green phosphor display plots the rhythm of synthetic frog calls on a two-second scale. The listener can compare rising whistles, low croaks and short clicks.",
+    "composition": [
+      "A channel selector sits beside an illuminated score. On narrow screens the selector becomes a row above the plot.",
+      "The cue sheet lists elapsed times below the instrument. A listening lesson follows the editable sequence.",
+      "Eidova uses a narrow command strip, a split Home introduction, a full-width catalog register and a segmented footer. Docs keep their own reading and navigation columns."
+    ],
+    "typography": {
+      "body": "Local JetBrains Mono variable Latin with a monospace fallback",
+      "display": "Heavy JetBrains Mono with closely spaced titles and fixed-width timings"
+    },
+    "palette": {
+      "Blackwater": "#030a04",
+      "Surface": "#0a1b10",
+      "Signal": "#00ff88",
+      "Phosphor": "#8cff9a",
+      "Marker": "#ffe066",
+      "Text": "#4bd17a"
+    },
+    "materials": [
+      "A thin grid lies beneath the green envelope strokes.",
+      "Gold marks show the attack of each note without relying on motion."
+    ],
+    "useCases": [
+      "Acoustic education",
+      "Listening exercises",
+      "Sound design lessons"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Reedbank | Pond call laboratory"
+    }
+  ],
+  "files": [
+    "index.html",
+    "eidova.css",
+    "DESIGN.md",
+    "SETUP.md",
+    "LICENSE.txt",
+    "mono.woff2",
+    "REFERENCE.txt",
+    "APACHE.txt",
+    "SLIDES.txt",
+    "FONT.txt"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": [
+      "mono.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original website, artwork and adapter",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "eidova.css",
+      "DESIGN.md",
+      "SETUP.md",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/draft-baseline-template-html-ppt-terminal-green",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "REFERENCE.txt"
+        ],
+        "note": "Palette and type direction from the Eidova reference. The new page and illustration are original."
+      },
+      {
+        "source": "content/eidova/design-templates/draft-baseline-template-html-ppt-terminal-green/licenses/original/LICENSE",
+        "license": "Apache-2.0",
+        "files": [
+          "APACHE.txt"
+        ],
+        "notices": [
+          "APACHE.txt"
+        ]
+      },
+      {
+        "source": "content/eidova/design-templates/draft-baseline-template-html-ppt-terminal-green/licenses/original/design-templates/html-ppt/LICENSE",
+        "license": "MIT",
+        "files": [
+          "SLIDES.txt"
+        ],
+        "notices": [
+          "SLIDES.txt"
+        ]
+      },
+      {
+        "source": "content/eidova/design-templates/draft-baseline-template-html-ppt-terminal-green/licenses/fontsource-variable-jetbrains-mono-LICENSE.txt",
+        "license": "OFL-1.1",
+        "files": [
+          "mono.woff2"
+        ],
+        "notices": [
+          "FONT.txt"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "mono.woff2",
+        "author": "JetBrains Mono project authors",
+        "license": "OFL-1.1",
+        "source": "Latin variable subset embedded in draft-baseline-template-html-ppt-terminal-green/preview.html",
+        "notice": "FONT.txt"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "REFERENCE.txt",
+      "APACHE.txt",
+      "SLIDES.txt",
+      "FONT.txt"
+    ],
+    "redistributionNotes": "Preserve LICENSE.txt, REFERENCE.txt, APACHE.txt, SLIDES.txt, FONT.txt with the site. The MIT license covers the original work. Retained material keeps its own terms."
+  }
+}

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find a misthreaded warp end. Compare two twill swatches, try a shaft correction, and learn to read a loom setup fault.">
+  <title>Treadle School | Find the threading fault</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="loom.css">
+  <script src="weave.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#exercise">Skip to diagnosis</a>
+  <header>
+    <a class="wordmark" href="#top"><svg viewBox="0 0 42 42" width="38" height="38" aria-hidden="true"><path d="M8 0V42M21 0V42M34 0V42" stroke="currentColor" stroke-width="7"/><path d="M0 9H42M0 22H42M0 35H42" stroke="var(--plate)" stroke-width="7"/><path d="M8 5V13M21 18V26M34 31V39" stroke="currentColor" stroke-width="7"/></svg>Treadle School</a>
+    <nav aria-label="Lesson"><a href="#exercise">Diagnosis bench</a><a href="#setup">Read the setup</a><a href="#key">Terms</a></nav>
+  </header>
+  <main>
+    <div class="opening"><div><p class="eyebrow">Loom clinic / Case 01</p><h1>Find the<br>threading fault.</h1></div><p>One warp end is on the wrong shaft. Follow the broken diagonal, then try a single threading correction.</p></div>
+    <section id="exercise" class="workshop" aria-labelledby="bench-title">
+      <aside class="case-note"><p class="eyebrow">The brief</p><h2 id="bench-title">A line out<br>of step.</h2><p>This four-shaft loom should make a regular 2/2 twill. The lift sequence is correct. One thread was put through the wrong shaft.</p><ol class="steps"><li>Compare the two cloths.</li><li>Trace the fault to a numbered end.</li><li>Choose its intended shaft.</li></ol><a href="#setup">See the threading record ↓</a></aside>
+      <div class="samples">
+        <figure><div class="sample-heading"><span class="badge">A</span><h3>Reference cloth</h3><span>2/2 twill</span></div><svg id="reference" viewBox="0 0 480 330" role="img" aria-label="Reference twill: twelve warp ends with an unbroken diagonal, read left to right."></svg><figcaption>Desired cloth <span>12 ends × 8 picks</span></figcaption></figure>
+        <figure class="working"><div class="sample-heading"><span class="badge">B</span><h3 id="sample-heading">On the loom</h3><span id="sample-state">Faulty setup</span></div><svg id="sample" viewBox="0 0 480 330" role="img" aria-labelledby="sample-heading sample-description"></svg><figcaption id="sample-description">One column breaks the diagonal. <span>Numbers identify warp ends.</span></figcaption></figure>
+      </div>
+      <form id="diagnosis" class="repair" aria-describedby="trial-note"><p class="eyebrow">Your diagnosis</p><h2>Rethread one end.</h2><label for="end">Warp end</label><select id="end" name="end"><option value="1">End 1</option><option value="2">End 2</option><option value="3">End 3</option><option value="4">End 4</option><option value="5">End 5</option><option value="6">End 6</option><option value="7">End 7</option><option value="8">End 8</option><option value="9">End 9</option><option value="10">End 10</option><option value="11">End 11</option><option value="12">End 12</option></select><label for="shaft">Move to shaft</label><select id="shaft" name="shaft"><option value="1">Shaft 1</option><option value="2">Shaft 2</option><option value="3">Shaft 3</option><option value="4">Shaft 4</option></select><button type="submit">Test correction ↗</button><p id="trial-note">Each trial starts from the faulty setup and changes only your selected end.</p><p id="result" role="status">No correction tested yet.</p><button type="button" id="reset" class="secondary">Reset case</button><details><summary>Need a clue?</summary><p>Trace a single vertical column. A threading fault follows a warp end through several picks; a wrong lift would affect a whole row. Read the repeating shaft order below.</p></details></form>
+      <noscript>This lesson needs JavaScript to draw the two cloths and test a threading correction. The setup record and weaving terms remain available below.</noscript>
+    </section>
+    <section id="setup" class="setup" aria-labelledby="setup-title"><div><p class="eyebrow">Workshop record</p><h2 id="setup-title">Read the setup.</h2><p>Ends are numbered left to right as seen in the cloth. The intended threading repeats shafts 1 → 2 → 3 → 4. Compare that order with the recorded setup.</p></div><div><table><caption>Threading as found · shaft holding each warp end</caption><thead><tr><th scope="col">End</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th><th scope="col">5</th><th scope="col">6</th><th scope="col">7</th><th scope="col">8</th><th scope="col">9</th><th scope="col">10</th><th scope="col">11</th><th scope="col">12</th></tr></thead><tbody><tr><th scope="row">Shaft</th><td>1</td><td>2</td><td>3</td><td>4</td><td>1</td><td>2</td><td>2</td><td>4</td><td>1</td><td>2</td><td>3</td><td>4</td></tr></tbody></table><p class="lift-label">Fixed lift sequence · repeat twice for this sample</p><ol class="lift-plan"><li>Pick 1<strong>1 + 2</strong></li><li>Pick 2<strong>2 + 3</strong></li><li>Pick 3<strong>3 + 4</strong></li><li>Pick 4<strong>4 + 1</strong></li></ol><p class="small">The cloth shows the upper face: a lifted shaft places its green warp over the cream weft. This simplified exercise assumes an unchanged tie-up and even tension; it is not a machine setup instruction.</p></div></section>
+    <section id="key" aria-labelledby="terms"><h2 id="terms">Know the loom.</h2><dl><div><dt>Warp end</dt><dd>One lengthwise thread. The green columns are numbered so you can follow one end through the cloth.</dd></div><div><dt>Shaft</dt><dd>A frame carrying thread guides. Ends assigned to the same shaft rise together when that shaft is lifted.</dd></div><div><dt>Pick</dt><dd>One pass of the cream weft across the warp. The sample reads pick 1 at the top and pick 8 at the bottom.</dd></div></dl></section>
+  </main>
+  <footer><span>Treadle School · Learn by tracing the fault.</span><a href="#top">Back to the bench ↑</a></footer>
+</body>
+</html>

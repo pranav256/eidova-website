@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="asmr-portfolio">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Thumb Piano | Eight steps of music</title>
+  <meta name="description" content="Arrange a pocket melody on eight metal keys, play the loop and keep a copy of your score.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#instrument">Skip to instrument</a>
+  <header><strong>Thumb Piano</strong><nav aria-label="Sections"><a href="#instrument">Play</a><a href="#scores">Scores</a><a href="#technique">Technique</a></nav></header>
+  <main>
+    <section id="instrument" aria-labelledby="title">
+      <div class="intro"><h1 id="title">A pocket of sound.</h1><p>Set a note on each key, then play your loop.</p></div>
+      <div class="deck">
+        <div class="transport">
+          <button type="button" id="play" disabled>Play loop</button>
+          <label>Tempo <input id="tempo" type="range" min="50" max="160" value="96" step="1" disabled> <output for="tempo">96 bpm</output></label>
+          <button type="button" id="reset" disabled>Reset score</button>
+        </div>
+        <div class="keys" aria-label="Eight steps, left to right" role="group"></div>
+        <div class="readout"><p id="status" role="status">Enable JavaScript to play. The scores below work on a piano.</p><a id="save" hidden download="thumb-piano.txt">Save score</a></div>
+      </div>
+    </section>
+    <section id="scores" aria-labelledby="scores-title">
+      <h2 id="scores-title">Pocket scores</h2>
+      <p>Load a starting phrase. Each dash is a rest.</p>
+      <ol>
+        <li><h3>Milk glass</h3><span>C E G – A G E –</span><button disabled>Load Milk glass</button></li>
+        <li><h3>Rain chain</h3><span>A – G E D – E D</span><button disabled>Load Rain chain</button></li>
+        <li><h3>Night bus</h3><span>C – C D – G D E</span><button disabled>Load Night bus</button></li>
+      </ol>
+    </section>
+    <section id="technique" aria-labelledby="technique-title">
+      <h2 id="technique-title">Playing by ear</h2>
+      <details open><summary>Where do I start?</summary><p>Start with low volume. Each press advances a key through C, D, E, G, A and silence. Press Play loop to hear the eight beats repeat. Stop ends the loop and lets the last note decay.</p></details>
+      <details><summary>How do I make space?</summary><p>Leave steps four and eight silent. Put a low C on the first step and answer it with a high A on the fifth. Move that answer one beat earlier to change the swing.</p></details>
+      <details><summary>What gets saved?</summary><p>Save score offers a text file with the eight notes and tempo. Notes begin at middle C. Changes stay in this tab until you reload, reset or load another phrase. No recording or microphone is involved.</p></details>
+    </section>
+  </main>
+  <footer><a href="#top">Back to the keys</a><a href="NOTICE.txt">Credits and rights</a></footer>
+</body>
+</html>

@@ -1,0 +1,33 @@
+.theme-kit[data-design="method-shelf"]{--background:#eef6df;--foreground:#144c32;--card:#e1edcd;--card-foreground:#144c32;--popover:#f3f8e8;--popover-foreground:#144c32;--primary:#124a2c;--primary-foreground:#f0f8e4;--secondary:#d2e7bb;--secondary-foreground:#144c32;--muted:#dbe8c8;--muted-foreground:#48654b;--accent:#b9d89d;--accent-foreground:#123f28;--border:#769773;--input:#f4f9e9;--ring:#215b37;--destructive:#a83648;--ms-edge:#6a8e5c;--ms-hole:#eef6df;--ms-plate:#e6ed62;--ms-demo-ink:#334218;--ms-demo-red:#ad3522;--ms-demo-cream:#ffdfb6;--ms-demo-cyan:#56c6bf;--ms-demo-blue:#17669a;--radius:.25rem;font-family:Inter,ui-sans-serif,system-ui,sans-serif}
+.theme-kit[data-design="method-shelf"][data-mode="dark"]{--background:#073b25;--foreground:#a4efb7;--card:#144b30;--card-foreground:#d3f7c7;--popover:#1a5438;--popover-foreground:#d3f7c7;--primary:#a4efb7;--primary-foreground:#073a23;--secondary:#24613d;--secondary-foreground:#ccf7bc;--muted:#1c5033;--muted-foreground:#a2caaa;--accent:#357646;--accent-foreground:#d5ffcd;--border:#5a9d6a;--input:#0c4028;--ring:#e5ef71;--destructive:#ffb2bb;--ms-edge:#031f15;--ms-hole:#073b25;--ms-plate:#dae84f;--ms-demo-ink:#2e3b13;--ms-demo-red:#ad3522;--ms-demo-cream:#ffe3b8;--ms-demo-cyan:#49bcb6;--ms-demo-blue:#155d8c}
+.theme-kit[data-design="method-shelf"] .tk-button{min-height:2.75rem;min-width:2.75rem;max-width:100%;border:.125rem solid var(--foreground);border-radius:.25rem;padding:.75rem 1rem;font-weight:500;white-space:normal;line-height:1.4;box-shadow:.1875rem .1875rem 0 var(--ms-edge);transform:none;text-decoration:none;color:var(--primary-foreground)}
+.theme-kit[data-design="method-shelf"] .tk-button:is([data-variant="secondary"],[data-variant="quiet"]){background:var(--secondary);color:var(--secondary-foreground);border-color:var(--border)}
+.theme-kit[data-design="method-shelf"] .tk-button[data-variant="quiet"]{background:transparent;box-shadow:none;border-color:transparent}
+.theme-kit[data-design="method-shelf"] .tk-button:hover:not(:disabled){filter:none;box-shadow:inset 0 0 0 .125rem var(--background),.1875rem .1875rem 0 var(--ms-edge)}
+.theme-kit[data-design="method-shelf"] .tk-button:active:not(:disabled){transform:none;box-shadow:inset 0 0 0 .125rem var(--border)}
+.theme-kit[data-design="method-shelf"] .tk-button[aria-pressed="true"]{background:var(--primary);color:var(--primary-foreground);border-color:var(--primary);text-decoration:underline;text-underline-offset:.25em}
+.theme-kit[data-design="method-shelf"] .tk-button:disabled{opacity:1;background:var(--muted);color:var(--muted-foreground);border:.125rem dashed var(--border);box-shadow:none}
+.theme-kit[data-design="method-shelf"] :is(.tk-card,.tk-dialog){border:.125rem solid var(--border);border-radius:.25rem 2rem .25rem .25rem;background:var(--card);box-shadow:.375rem .375rem 0 var(--ms-edge)}
+.theme-kit[data-design="method-shelf"] .tk-card[data-tone]{background:var(--card)}
+.theme-kit[data-design="method-shelf"] .tk-card-header{position:relative;background:transparent;border:0;border-radius:0;padding-top:1.75rem}
+.theme-kit[data-design="method-shelf"] .tk-card-header::before{content:"";position:absolute;top:.5rem;left:1.5rem;width:.375rem;height:.375rem;border-radius:50%;background:var(--ms-hole);box-shadow:.875rem 0 0 var(--ms-hole),1.75rem 0 0 var(--ms-hole);pointer-events:none}
+.theme-kit[data-design="method-shelf"] .tk-card-footer{border-top:.125rem solid var(--border);border-radius:0;background:var(--muted)}
+.theme-kit[data-design="method-shelf"] :is(.tk-input,.tk-select,.tk-textarea){border:.125rem solid var(--border);border-radius:0;padding:.75rem;min-height:2.75rem;background:var(--input);box-shadow:inset .1875rem .1875rem 0 var(--muted)}
+.theme-kit[data-design="method-shelf"] .sp-search>.tk-input{padding-left:2.125rem}
+.theme-kit[data-design="method-shelf"] :is(.tk-input,.tk-select,.tk-textarea):focus{border-color:var(--ring);box-shadow:inset .1875rem .1875rem 0 var(--muted)}
+.theme-kit[data-design="method-shelf"] :is(.tk-input,.tk-select,.tk-textarea)[aria-invalid="true"]{border:.125rem dashed var(--destructive);box-shadow:none}
+.theme-kit[data-design="method-shelf"] .tk-tabs{padding:0;gap:.5rem;border-bottom:.125rem solid var(--border)}
+.theme-kit[data-design="method-shelf"] .tk-tabs>[role="tab"]{min-height:2.75rem;border-radius:.25rem 1.25rem 0 0;border:.125rem solid transparent;font-weight:500}
+.theme-kit[data-design="method-shelf"] .tk-tabs>[role="tab"][aria-selected="true"]{background:var(--secondary);color:var(--foreground);border-color:var(--border);text-decoration:underline;text-underline-offset:.25em}
+.theme-kit[data-design="method-shelf"] .tk-sidebar{border-right:.125rem solid var(--border)}
+.theme-kit[data-design="method-shelf"] .tk-sidebar nav button{min-height:2.75rem;border-radius:.25rem 1.5rem 1.5rem .25rem;border:.125rem solid transparent}
+.theme-kit[data-design="method-shelf"] .tk-sidebar nav button[aria-current="page"]{background:var(--primary);color:var(--primary-foreground);border-color:var(--border);text-decoration:underline;text-underline-offset:.25em}
+.theme-kit[data-design="method-shelf"] :is(.tk-badge,.tk-alert){border-radius:0;border:.125rem solid var(--border);box-shadow:none}
+.theme-kit[data-design="method-shelf"] .tk-alert[data-status="error"]{border-style:dashed;border-color:var(--destructive)}
+.theme-kit[data-design="method-shelf"] .tk-dialog::backdrop{background:color-mix(in srgb,var(--background) 50%,transparent);backdrop-filter:none}
+.theme-kit[data-design="method-shelf"] :is(.tk-check,.tk-switch,.sp-details summary){min-height:2.75rem}
+.theme-kit[data-design="method-shelf"] .sp-stat-strip strong{white-space:normal;flex-wrap:wrap;overflow-wrap:normal;word-break:normal}
+.theme-kit[data-design="method-shelf"] .sp-stat-note{white-space:normal}
+.theme-kit[data-design="method-shelf"] .sp-avatar{background:var(--secondary);color:var(--foreground)}
+@media(max-width:48rem){.theme-kit[data-design="method-shelf"] .sp-stat-note{flex-basis:100%}}
+@media(prefers-reduced-motion:reduce){.theme-kit[data-design="method-shelf"] *,.theme-kit[data-design="method-shelf"] *::before,.theme-kit[data-design="method-shelf"] *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
