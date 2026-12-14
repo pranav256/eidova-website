@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Offcut Press | Two-ink workshop</title>
+<style>
+:root{color-scheme:dark;--bg:#171817;--paper:#efeee8;--muted:#a9aaa3;--line:#343632;--accent:#e8b9ff;--board:#232522;--red:#fa674a;--blue:#2d397e}
+*{box-sizing:border-box}body{margin:auto;max-width:92rem;background:var(--bg);color:var(--paper);font:1rem/1.5 Arial,sans-serif;padding:0 clamp(1rem,4vw,4rem);overflow-wrap:anywhere}
+header,footer,nav,.row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem 1.5rem}header,footer{padding-block:.9rem;border-bottom:0.0625rem solid var(--line)}strong{font-size:1.45rem;letter-spacing:-.06em}strong::before{content:'✳';color:var(--accent);margin-right:.5rem}a{color:inherit;text-underline-offset:.3em;padding:.65rem 0}a:hover{color:var(--accent)}:focus-visible{outline:0.1875rem solid var(--accent);outline-offset:0.25rem}
+.desk{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(17rem,1fr);gap:clamp(1rem,5vw,6rem);padding:2rem 0 3.5rem;align-items:center}figure{margin:0;background:radial-gradient(var(--line) 0.0625rem,transparent 0.09375rem) 0 0/1.125rem 1.125rem,var(--board);padding:clamp(1.6rem,5vw,4.5rem) 1rem 1.3rem;display:grid;justify-items:center;gap:2.4rem}
+svg{display:block;width:74%;max-width:29rem;transform:rotate(-4deg);box-shadow:0 1rem 1.5rem #0006,1rem .6rem var(--muted);background:var(--paper)}figcaption{color:var(--paper);font-size:.9rem;background:var(--bg);padding:.35rem .8rem}h1,h2{letter-spacing:-.075em;margin:0;line-height:.95;font-size:clamp(3rem,6vw,6.5rem)}h2{font-size:clamp(2rem,3vw,3rem)}p{max-width:45ch;color:var(--muted)}small{display:block;color:var(--accent);font-size:1rem;margin-bottom:1rem}
+fieldset{border:0;padding:0;margin:1.5rem 0;min-width:0}legend{margin-bottom:.6rem;padding:0}label{display:flex;align-items:center;gap:.45rem;min-height:2.9rem;cursor:pointer}input{accent-color:var(--accent);width:2.75rem;height:2.75rem;margin:0}input[type=range]{width:100%;height:2.75rem}output{color:var(--accent);font-variant-numeric:tabular-nums}button{padding:.8rem 1rem;border:0.0625rem solid var(--accent);background:transparent;color:var(--accent);font:inherit;cursor:pointer}button:hover,#pin{background:var(--accent);color:var(--bg)}#pin:hover{background:var(--paper)}#message{color:var(--paper);margin-bottom:0}section{border-top:0.0625rem solid var(--line);padding:2rem 0}#pins{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1.5rem}#pins button{margin-top:1rem;display:grid;justify-items:center;gap:1.5rem;padding:1.7rem 1rem 1rem}#pins svg{max-width:9rem;transform:rotate(3deg)}#method{display:grid;grid-template-columns:1fr 2fr;gap:2rem}#method p{margin:0 0 1rem;max-width:62ch}
+@media(max-width:46rem){.desk,#method{grid-template-columns:1fr}.desk{padding:1.1rem 0 2rem}figure{gap:1.6rem}svg{max-width:15rem}fieldset{margin:.8rem 0}.row{gap:.3rem .9rem}}
+</style></head>
+<body id="top"><header><strong>Offcut Press</strong><nav><a href="#proofs">Pinned proofs</a><a href="#method">Process</a></nav></header>
+<main><div class="desk" id="press">
+<figure><svg viewBox="0 0 400 486" role="img" aria-label="A sun over a harbour, with two cranes and a striped reflection">
+<path fill="var(--paper)" d="M0 0H400V486H0Z"/>
+<g fill="var(--blue)"><path d="M34 272h40v-66h18v35h39v-45l42-33v80h26v-22h35v51h134v14H34Z"/>
+<path fill-rule="evenodd" d="M231 275V120l-24 6V99l40-9 99 25v8l-101-9v161ZM115 275V124l-64 4v-8l76-25 46 19v7l-44 1v153Z"/>
+<path d="M75 126v54m-6-5q6 14 13 0m237-56v79m-7-7q7 16 13 0M34 302h332M34 318h332M34 334h332M34 350h332M34 366h332M34 382h332M34 398h332" fill="none" stroke="var(--blue)" stroke-width="6"/>
+<text x="32" y="452" font-size="32" letter-spacing="-2" font-weight="bold">Last ferry</text><text x="361" y="449" text-anchor="end" font-size="14">OP  /  07</text></g>
+<g class="plate" fill="var(--red)" style="mix-blend-mode:multiply" transform="translate(6 0)"><circle cx="211" cy="196" r="118"/><path d="M84 300h231v11H84zm48 16h159v11H132zm-4 16h140v11H128zm28 16h124v11H156zm-33 16h101v11H123zm32 16h68v11h-68zm20 16h36v11h-36z"/></g>
+<path d="M18 28h20M28 18v20m334-10h20m-10-10v20" stroke="var(--bg)" stroke-width="2"/></svg>
+<figcaption>Last ferry &nbsp; / &nbsp; 2 plates &nbsp; / &nbsp; 24 × 30 cm. Offcut Press (OP), print 07.</figcaption></figure>
+<div><small>Open studio &nbsp; 07</small><h1>Shift the sun.</h1><p>The harbour stays put. Move the second ink across the page and see where the colours meet.</p>
+<fieldset><legend>Second ink</legend><div class="row"><label><input type="radio" name="ink" value="Vermilion" checked>Vermilion</label><label><input type="radio" name="ink" value="Lilac">Lilac</label><label><input type="radio" name="ink" value="Ochre">Ochre</label></div></fieldset>
+<div class="row"><label for="shift">Plate offset</label><output id="value" for="shift">+6 mm</output></div><input id="shift" type="range" min="-24" max="24" value="6">
+<div class="row"><button id="pin">Pin this proof</button><button id="align">Align plates</button></div><p id="message" role="status">Keep up to three proofs on this page.</p></div></div>
+<section id="proofs"><div class="row"><h2>Pinned proofs</h2><button id="clear" hidden>Clear board</button></div><p>Pick a pinned print to return to those settings. Reloading clears the board.</p><div id="pins"></div></section>
+<section id="method"><h2>At the press</h2><div><p>Our first pass lays down the blue harbour. The second adds the sun and its broken reflection. Where the inks overlap, the cranes go almost black.</p><p>Try aligning the plates, then nudge the slider with the arrow keys. Follow the edge of the sun across the crane on the right. This screen proof approximates translucent ink on warm stock.</p></div></section></main>
+<footer>Offcut Press / Harbour studies<a href="#top">Back to the press</a></footer>
+<script>
+const byId=id=>document.getElementById(id);
+const slide=byId('shift'),pins=byId('pins'),message=byId('message'),plate=document.querySelector('.plate');
+const inks={Vermilion:'var(--red)',Lilac:'var(--accent)',Ochre:'#dca628'};
+function update(){
+ const ink=document.querySelector('input:checked').value,offset=Number(slide.value);
+ byId('value').textContent=`${offset>0?'+':''}${offset} mm`;
+ plate.setAttribute('fill',inks[ink]);plate.setAttribute('transform',`translate(${offset*400/240} 0)`);
+ document.querySelector('figure svg').setAttribute('aria-label',`Blue harbour with a ${ink.toLowerCase()} sun, offset ${offset} millimetres`);
+ return {ink,offset,label:`${ink} / ${byId('value').textContent}`};
+}
+document.querySelectorAll('input').forEach(input=>input.oninput=()=>{update();message.textContent='Pin a proof to compare it below.'});
+byId('align').onclick=()=>{slide.value=0;update();message.textContent='Plates aligned.'};
+byId('pin').onclick=()=>{
+ const {ink,offset,label}=update();
+ if([...pins.children].some(b=>b.dataset.label===label)){message.textContent='This proof is already pinned.';return}
+ if(pins.children.length===3){message.textContent='Board full. Clear the board to start another set.';return}
+ const button=document.createElement('button'),art=document.querySelector('figure svg').cloneNode(true);
+ art.setAttribute('aria-hidden','true');button.dataset.label=label;button.append(art,label);
+ button.onclick=()=>{document.querySelector(`input[value="${ink}"]`).checked=true;slide.value=offset;update();slide.focus();message.textContent='Restored '+label};
+ pins.append(button);byId('clear').hidden=false;message.textContent=`Pinned ${pins.children.length} of 3. See Pinned proofs.`;
+};
+byId('clear').onclick=()=>{pins.replaceChildren();byId('clear').hidden=true;byId('pin').focus();message.textContent='Board cleared.'};update();
+</script></body></html>

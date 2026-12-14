@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reedbook | Birds of the salt marsh</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="walk.js" defer></script>
+</head>
+<body id="top">
+  <header>
+    <a href="#top" class="wordmark"><svg viewBox="0 0 36 30" width="36" height="30" aria-hidden="true"><path d="M1 5Q11 2 18 14Q25 2 35 5Q25 7 18 24Q11 7 1 5Z" fill="currentColor"/></svg>Reedbook</a>
+    <nav aria-label="Field guide"><a href="#guide">Bird guide</a><a href="#log">My walk (<span id="count">0</span>)</a></nav>
+  </header>
+  <main>
+    <div class="intro"><h1>Birds of the<br> salt marsh</h1><p>Meet four birds of the British coast. Compare their bills and markings, then tick the ones you spot.</p></div>
+    <svg class="landscape" viewBox="0 0 1280 355" role="img" aria-label="A little egret stands among reeds beside winding tidal creeks at sunrise" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#c7dfdc"/><stop offset="1" stop-color="#f3efda"/></linearGradient>
+        <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#c6dbcc"/><stop offset="1" stop-color="#529087"/></linearGradient>
+        <g id="reed" stroke="#253f39" fill="none" stroke-width="2.8"><path d="M0 0Q1-62-24-134M-1 0Q15-75 1-112M0 0Q14-49 39-68M-9 0Q-16-63-56-91M-6 0Q-24-51-62-54"/><path d="m-24-132-7-19m32 40-2-21" stroke-linecap="round" stroke-width="7"/></g>
+        <g id="egret">
+          <path d="M105 116 94 184M128 120 145 152 134 186" fill="none" stroke="#192723" stroke-width="4"/>
+          <path d="m95 184-19 4m58-2-19 3" stroke="#f4c245" stroke-width="4"/>
+          <path d="M183 96Q164 91 142 85C124 77 115 77 103 81C126 46 105 8 74 20C39 26 52 48 69 42Q99 31 79 66Q39 113 99 129Q144 137 172 110L195 115Z" fill="#fffdf3"/>
+          <path d="M95 100Q115 76 177 102L191 111Q147 109 123 123Z" fill="#e0e9e4"/>
+          <path d="M64 31 4 41 62 39Z" fill="#172323"/><circle cx="75" cy="31" r="4" fill="#eac544"/><circle cx="75" cy="31" r="2" fill="#172323"/>
+        </g>
+        <g id="avocet">
+          <path d="M113 123 106 181 92 185M134 124 149 156 144 183 128 186" stroke="#526d74" stroke-width="4" fill="none"/>
+          <path d="M66 58Q91 26 106 68L112 86Q156 79 196 99L165 118Q113 151 83 111Q76 101 81 82Q62 80 66 58" fill="#fffdf3"/>
+          <path d="M66 63Q69 39 92 49Q111 52 112 86L100 87Q97 57 66 63M117 93Q151 76 196 99L160 110Q140 85 117 93M99 98Q118 91 141 114L129 125Z" fill="#132321"/>
+          <path d="M71 63Q21 82 3 56Q17 84 72 69" fill="#132321"/><circle cx="78" cy="58" r="2" fill="#fff"/>
+        </g>
+        <g id="duck">
+          <path d="M24 92 60 76 64 91 42 99 21 99Z" fill="#b54435"/>
+          <path d="M51 79Q58 46 87 56Q111 63 98 99L138 97 196 117 168 147 69 148Q35 115 67 97Z" fill="#fffdf3"/>
+          <path d="M51 79Q58 46 87 56Q111 63 97 97L67 103Z" fill="#103e37"/>
+          <path d="M61 108 113 95 126 143 90 148Z" fill="#aa573a"/><path d="M109 121Q134 95 188 123L161 140Z" fill="#192723"/><circle cx="69" cy="73" r="3" fill="#fff"/>
+          <path d="M11 149H207M46 159H182M98 171H167" stroke="#427b75" stroke-width="3"/>
+        </g>
+        <g id="oyster">
+          <path d="m109 129-6 51-19 5m51-52 12 47-19 4" stroke="#b4665d" stroke-width="5" fill="none"/>
+          <path d="M55 89 0 99 1 104 63 100Z" fill="#e56632"/>
+          <path d="M51 88Q68 60 97 82Q134 78 171 107L196 112Q173 153 100 147Q57 138 51 88Z" fill="#fff"/>
+          <path d="M51 88Q68 60 97 82Q134 78 171 107L202 119 145 123Q109 92 79 122Q56 119 51 88" fill="#172323"/><circle cx="68" cy="90" r="5" fill="#ec7a35"/><circle cx="68" cy="90" r="2" fill="#182623"/>
+        </g>
+      </defs>
+      <rect width="1280" height="203" fill="url(#sky)"/><circle cx="465" cy="127" r="72" fill="#fdf8e1"/>
+      <path d="M0 164Q138 106 302 169T598 151Q776 102 899 152T1280 125V212H0Z" fill="#95b5a5"/>
+      <rect y="181" width="1280" height="174" fill="url(#sea)"/>
+      <path d="M0 182H600Q345 189 444 201T201 219L33 258H0M1280 174 687 181Q945 185 853 193T1280 218" fill="#668b6b"/>
+      <path d="M1280 217Q891 191 585 216Q397 230 681 235T924 269Q818 280 776 300L1280 337Z" fill="#4e806b"/>
+      <path d="M0 222Q428 204 351 241T601 275Q790 301 491 316L0 347Z" fill="#346958"/>
+      <path d="M0 304Q207 254 462 324T904 301Q1070 257 1280 271V355H0Z" fill="#203f38"/>
+      <g fill="none" stroke="#294a41" stroke-width="3"><path d="M547 67q20-3 28 12q11-19 30-17M647 87q13-4 23 8q6-12 23-11M704 44q12-3 18 8q7-12 21-10"/></g>
+      <use href="#egret" transform="translate(681 49) scale(1.25)"/>
+      <g><use href="#reed" transform="translate(78 326) scale(1.3)"/><use href="#reed" transform="translate(184 320) scale(.77)"/><use href="#reed" transform="translate(232 313) scale(1.05)"/><use href="#reed" transform="translate(1058 299) scale(.9)"/><use href="#reed" transform="translate(1167 300) scale(1.42)"/><use href="#reed" transform="translate(1252 317)"/></g>
+    </svg>
+    <section id="guide" aria-labelledby="birds">
+      <div class="tools"><h2 id="birds">Field guide</h2><label for="habitat">Where are you looking?</label><select id="habitat"><option value="all">All habitats</option><option value="pool">Tidal pools</option><option value="shore">Mudflats</option></select></div>
+      <div class="records">
+        <article data-area="pool"><svg viewBox="0 0 214 200" role="img" aria-label="White egret with black bill and yellow feet"><use href="#egret"/></svg><div><h3>Little egret</h3><i>Egretta garzetta</i><p>Look for a slim black bill and bright yellow feet. Watch it stir the shallows with a foot to flush out small fish.</p><label><input type="checkbox">Seen on my walk</label></div></article>
+        <article data-area="shore"><svg viewBox="0 0 214 200" role="img" aria-label="Black and white avocet with a curved bill"><use href="#avocet"/></svg><div><h3>Pied avocet</h3><i>Recurvirostra avosetta</i><p>A fine upturned bill sweeps from side to side through soft mud. The black cap continues down the neck.</p><label><input type="checkbox">Seen on my walk</label></div></article>
+        <article data-area="shore"><svg viewBox="0 0 214 200" role="img" aria-label="Oystercatcher with an orange bill and pink legs"><use href="#oyster"/></svg><div><h3>Oystercatcher</h3><i>Haematopus ostralegus</i><p>Listen for a shrill piping call. Follow the straight orange bill as the bird works its way along a shell bank.</p><label><input type="checkbox">Seen on my walk</label></div></article>
+        <article data-area="pool"><svg viewBox="0 0 214 200" role="img" aria-label="Shelduck with a dark green head and chestnut breast band"><use href="#duck"/></svg><div><h3>Common shelduck</h3><i>Tadorna tadorna</i><p>A broad chestnut band crosses the white breast. The dark green head and red bill stand out even at a distance.</p><label><input type="checkbox">Seen on my walk</label></div></article>
+      </div>
+    </section>
+    <section id="log" aria-labelledby="walk"><h2 id="walk">My walk</h2><div><p id="summary" role="status">Tick a bird in the guide to start your list.</p><ul></ul><p>These sightings stay on this page until you reload it.</p></div><a href="#guide">Return to guide ↑</a></section>
+  </main>
+  <footer>Reedbook · British estuaries<a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

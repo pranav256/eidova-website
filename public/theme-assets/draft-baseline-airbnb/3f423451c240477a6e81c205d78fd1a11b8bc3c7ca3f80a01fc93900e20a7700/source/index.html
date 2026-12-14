@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Turnpiece Studio · Clay size planner</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#planner">Skip to size planner</a>
+  <header>
+    <a href="#top" class="brand"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><path fill="currentColor" d="M2 7h32c-1 10-5 15-12 17v3h5v3H9v-3h5v-3C7 22 3 17 2 7Z"/><ellipse cx="18" cy="7" rx="16" ry="4" fill="var(--coral)"/></svg>Turnpiece Studio</a>
+    <nav aria-label="Studio"><a href="#forms">Choose a form</a><a href="#planner">Size planner</a><a href="#guide">Clay notes</a></nav>
+  </header>
+  <main>
+    <section id="forms" aria-labelledby="title">
+      <div class="intro"><div><h1 id="title">Make room for shrinkage.</h1><p>Plan the wet-clay size of a piece you want to keep. Start with a fired size, then work backwards.</p></div><span>Turnpiece / Making desk</span></div>
+      <div class="forms">
+        <article><img src="assets/cups.svg" alt="Speckled cups with cobalt handles" width="600" height="420"><h2>A breakfast cup</h2><p>Check the body diameter and height. Add a handle after shaping; this plan measures the body only.</p><button type="button" data-form="cup" disabled aria-pressed="true">Plan a cup</button></article>
+        <article><img src="assets/vases.svg" alt="A coiled vase and ochre bottle" width="600" height="420"><h2>A single-stem vase</h2><p>Allow for the height and widest part of the body. Shape the opening separately around your stem.</p><button type="button" data-form="vase" disabled aria-pressed="false">Plan a vase</button></article>
+        <article><img src="assets/dishes.svg" alt="Shallow serving dishes with leaf and band patterns" width="600" height="420"><h2>A small serving dish</h2><p>Measure the outside diameter and rim height. A flat slab needs even drying as well as enough clay.</p><button type="button" data-form="dish" disabled aria-pressed="false">Plan a dish</button></article>
+      </div>
+    </section>
+    <section id="planner" aria-labelledby="planner-title">
+      <div class="section-heading"><p>01 / Measure, then make</p><h2 id="planner-title">Your clay-size plan</h2></div>
+      <noscript><p>The notes and form descriptions remain available without JavaScript. For each dimension, divide the desired fired size by (1 − shrinkage ÷ 100). Enable JavaScript for a calculated making card.</p></noscript>
+      <div class="workbench">
+        <form id="size-form" novalidate>
+          <h3 id="selected-form">Breakfast cup</h3>
+          <fieldset><legend>Desired size after firing</legend><div class="fields"><label>Outside diameter (mm)<input id="diameter" type="number" min="20" max="500" step="0.1" value="80" required></label><label>Height (mm)<input id="height" type="number" min="10" max="500" step="0.1" value="90" required></label></div></fieldset>
+          <fieldset><legend>Measure your test bar</legend><p>Use a bar from the same clay, measured wet and again after the intended firing. Sample measurements are a starting example, not a clay specification.</p><div class="fields"><label>Wet mark length (mm)<input id="wet" type="number" min="10" max="500" step="0.1" value="100" required></label><label>Fired mark length (mm)<input id="fired" type="number" min="1" max="500" step="0.1" value="88" required></label></div></fieldset>
+          <p id="error" role="alert" hidden></p>
+          <button type="submit" class="primary" id="calculate" disabled>Calculate wet dimensions</button>
+          <button type="button" id="reset" disabled>Reset this draft</button>
+        </form>
+        <aside class="making-card" aria-labelledby="card-title">
+          <p>02 / Keep beside the wheel</p><h3 id="card-title">No making card yet</h3>
+          <p id="card-intro">Calculate a plan to see the wet dimensions. Round up to the next whole millimetre when marking your guide.</p>
+          <dl id="measurements" hidden><div><dt>Wet outside diameter</dt><dd id="wet-diameter"></dd></div><div><dt>Wet height</dt><dd id="wet-height"></dd></div><div><dt>Measured shrinkage</dt><dd id="shrinkage"></dd></div></dl>
+          <p id="status" role="status">Your draft stays in this page until reload.</p>
+          <label for="card-text">Making card text</label><textarea id="card-text" rows="8" readonly placeholder="Your calculated card will appear here."></textarea>
+          <p class="card-note">Select this text to keep a copy. Nothing is sent to the studio. Editing inputs keeps the previous card until you calculate again.</p>
+        </aside>
+      </div>
+    </section>
+    <section id="guide" aria-labelledby="guide-title"><h2 id="guide-title">Before the clay meets the kiln</h2>
+      <details open><summary>Why measure a test bar?</summary><p>Clay bodies and firing schedules shrink differently. Mark two points on a wet test bar, fire it with your intended schedule and measure between the same points. Shrinkage is (wet − fired) ÷ wet. This planner accepts a positive loss up to 25%; a bar that grows or loses more needs checking with your studio.</p></details>
+      <details><summary>Why not just add twelve percent?</summary><p>A 100 mm wet bar that fires to 88 mm retains 88% of its length. To finish at 80 mm, start at 80 ÷ 0.88 = 90.91 mm. Adding 12% gives only 89.6 mm and finishes too small.</p></details>
+      <details><summary>What does the card leave out?</summary><p>It estimates linear dimensions, not clay weight, capacity, wall thickness or food safety. Handles, rims and uneven drying can distort a form. Verify the result with your own test firing and follow your studio's clay and glaze instructions.</p></details>
+    </section>
+  </main>
+  <footer><span>Turnpiece is a fictional studio. Your measurements and making card stay on this page.</span><a href="#top">Back to top</a></footer>
+</body>
+</html>
