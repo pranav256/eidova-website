@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-tape-archive",
+  "title": "Eidova Playback · Tape Archive",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "The Quiet Cut",
+    "audience": "Readers who enjoy short logic mysteries",
+    "purpose": "Deduce which sound was cut from an imaginary radio broadcast",
+    "primaryAction": "Read the three tape cues and identify the missing sound"
+  },
+  "design": {
+    "summary": "A radio play survives as a typed transcript with one missing cue. Moving the counter on a reel deck reveals fragments of the scene, with an answer slip below.",
+    "composition": [
+      "A broad newspaper headline introduces the mystery.",
+      "A dark reel deck shares a spread with a cream transcript. An answer slip runs across the lower edge.",
+      "Eidova becomes an editorial archive. A dark full-width navigation strip precedes a large centered heading and a shallow preview shelf. Catalog entries run as numbered records. Docs keeps a narrow left index and the Playground uses a broad chooser."
+    ],
+    "typography": {
+      "body": "Inter,Arial,sans-serif",
+      "display": "Georgia,serif",
+      "mono": "Courier New,monospace"
+    },
+    "palette": {
+      "paper": "#e8e7e0",
+      "ink": "#242723",
+      "panel": "#f5f3e9",
+      "sub": "#565c53",
+      "rule": "#9a9f92",
+      "action": "#303c17",
+      "on": "#f2f8df"
+    },
+    "materials": [
+      "Cream transcript stock",
+      "Graphite machine enamel",
+      "Green counters"
+    ],
+    "useCases": [
+      "Reading clubs",
+      "Radio fiction",
+      "Logic puzzles"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "The Quiet Cut | A radio mystery"
+    }
+  ],
+  "files": [
+    "index.html",
+    "styles.css",
+    "script.js",
+    "eidova.css",
+    "README.md",
+    "DESIGN.md",
+    "NOTICE.txt",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.txt",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "theme-lab/kit/tape-archive.css",
+    "fonts.css"
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original The Quiet Cut site and artwork",
+    "license": "MIT for new work and kit, OFL-1.1 for Inter, retained catalog terms in licenses/original/LICENSE",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/draft-tape-archive",
+        "license": "MIT for the supplied theme kit and font declarations with original catalog terms retained",
+        "files": [
+          "theme-lab/kit/tape-archive.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/original/LICENSE",
+          "NOTICE.txt"
+        ],
+        "note": "The retained theme-lab/kit/tape-archive.css, fonts.css, Inter Latin font files, LICENSE, THIRD_PARTY_NOTICES.txt and licenses directory come from content/eidova/design-templates/draft-tape-archive. Keep the original catalog terms including sections 6 and 9 of licenses/original/LICENSE and the OFL in licenses/Inter-LICENSE.txt. Historical runtime notices describe the source preview."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Preserve the bundled notices. The two tape reels, studio cues and story is original to The Quiet Cut."
+  }
+}

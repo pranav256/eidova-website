@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-contour-index",
+  "classification": "website",
+  "status": "implemented",
+  "title": "Eidova Contour Index",
+  "concept": {
+    "name": "Basin Six",
+    "audience": "Geography students reading a topographic map",
+    "purpose": "Read six elevation contours on a fictional valley and compare water depth with stored volume.",
+    "primaryAction": "Adjust the water level and compare the new shore with the old one."
+  },
+  "design": {
+    "summary": "Hairline contours and tiny survey crosses frame the broad reservoir shape. Change the water level, read the volume in millions of litres and compare the new shoreline with the four-metre outline.",
+    "composition": [
+      "A vertical gauge sits at the east edge of the map with an elevation table below.",
+      "Eidova separates the navigation rail from a map-like opening split. A single catalog column pairs preview and description, followed by a tightly ruled footer."
+    ],
+    "typography": {
+      "body": "Inter,ui-sans-serif,system-ui,sans-serif",
+      "display": "Inter,ui-sans-serif,system-ui,sans-serif"
+    },
+    "palette": {
+      "background": "#f4f3ed",
+      "ink": "#292a27",
+      "surface": "#e4e3db",
+      "muted": "#5e6057",
+      "rule": "#86897b",
+      "action": "#30312c",
+      "action-ink": "#faf9f3"
+    },
+    "materials": [
+      "Survey crosshairs",
+      "Pale teal wash",
+      "Contour lines"
+    ],
+    "useCases": [
+      "Geography fieldwork",
+      "Terrain studies"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Basin Six · A contour model"
+    }
+  ],
+  "files": [
+    "index.html",
+    "styles.css",
+    "script.js",
+    "eidova.css",
+    "README.md",
+    "DESIGN.md",
+    "NOTICE.txt",
+    "fonts.css",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "licenses/react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "theme-lab/kit/contour-index.css"
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted original work)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/draft-contour-index",
+        "license": "MIT",
+        "files": [
+          "fonts.css",
+          "theme-lab/kit/contour-index.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "NOTICE.txt",
+          "THIRD_PARTY_NOTICES.txt"
+        ]
+      },
+      {
+        "source": "Original Open Design catalog notice",
+        "license": "Apache-2.0 label with supplied wording",
+        "files": [],
+        "notices": [
+          "licenses/original/LICENSE"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "https://github.com/rsms/inter",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "https://github.com/rsms/inter",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "https://github.com/rsms/inter",
+        "notice": "licenses/Inter-LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "NOTICE.txt",
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "licenses/original/LICENSE"
+    ],
+    "redistributionNotes": "Keep the supplied notices and licenses with the source. Inter is distributed under the SIL Open Font License."
+  }
+}

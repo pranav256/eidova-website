@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="magnet-room" data-mode="light">
+<head>
+  <title>Double Back | A domino table</title>
+  <meta name="description" content="Play two small domino puzzles on a magnetic board. Choose an open end, match the dots and build a complete train.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><strong>Double Back</strong><a href="#rules">How to play</a><button id="mode" aria-pressed="false">Dark board</button></header>
+  <main>
+    <section id="table">
+      <div class="top"><h1>Join the dots</h1><label>Deal <select><option>Full circle</option><option>Blank ends</option></select></label></div>
+      <p class="intro">Choose an end, then play a matching domino.</p>
+      <div class="board">
+        <div class="ends"><button data-action="Left end" aria-pressed="false">Left 2</button><button data-action="Right end" aria-pressed="true">Right 4</button></div>
+        <ol aria-label="Domino train"></ol>
+        <p role="status"></p>
+      </div>
+      <div class="tray"><h2>Your hand</h2><div id="hand"></div><button id="undo">Undo</button><button id="deal">Deal again</button></div>
+    </section>
+    <section id="rules"><h2>How to play</h2><p>Match either half of a domino to the number on the chosen end. The tile turns to fit. A blank counts as zero. Empty your hand to finish the train.</p><a href="#table">Back to the table</a></section>
+  </main>
+</body>
+</html>

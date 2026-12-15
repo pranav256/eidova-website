@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-dreamvision-paper",
+  "title": "Eidova Dreamvision · Paper Signal",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Reed & Coil",
+    "audience": "School groups visiting an ancient history collection",
+    "purpose": "Learn three signs used to write numbers in ancient Egypt by adding strokes, heel bones and rope coils.",
+    "primaryAction": "Write a prompted number with the three signs and check the total."
+  },
+  "design": {
+    "summary": "Brass line drawings of three ancient number signs form a museum teaching sheet. Arrange the signs to write a number and check its value.",
+    "composition": [
+      "A large serif question sits beside an inscription space. A numbered key with individual sign controls runs below it. Reading notes explain how repeated signs add together.",
+      "The host has a two-level masthead and a broad text column with narrow marginal notes. Catalog entries pair a numbered gutter with a single large print. Guides put the contents below the introduction and above a narrow reading measure."
+    ],
+    "typography": {
+      "body": "Inter gives the key a compact, even rhythm.",
+      "display": "Georgia sets the museum titles, prompts and totals."
+    },
+    "palette": {
+      "background": "#f5f4f1",
+      "surface": "#ffffff",
+      "ink": "#242421",
+      "muted": "#5c5b55",
+      "rule": "#847f72",
+      "action": "#705a35",
+      "action-ink": "#ffffff"
+    },
+    "materials": [
+      "Ivory sheet",
+      "Brass engraving",
+      "Fine rules"
+    ],
+    "useCases": [
+      "Museum learning",
+      "Ancient history",
+      "Arithmetic lessons"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Reed & Coil | Egyptian numbers"
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original Reed & Coil graphics, interaction, writing and website adapter",
+    "license": "MIT for the new work. Bundled fonts use OFL-1.1.",
+    "authored": [
+      "index.html",
+      "app.js",
+      "styles.css",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/draft-dreamvision-paper",
+        "license": "MIT adaptation. Apache-2.0 catalog notice retained.",
+        "files": [
+          "original/tokens.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "licenses/original/LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Reference declarations from theme-lab/kit/dreamvision-paper.css preserved separately. The active sheet names the retained colours and accessible companion values."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-dreamvision-paper/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-dreamvision-paper/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-dreamvision-paper/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep the included license and notices. All illustrations are original and embedded locally."
+  },
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 1093,
+      "sha256": "7742f946debb641c0c4f1432a5ed31728fe06f98e75bebc16b9ee9ea077cbfa4",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 514,
+      "sha256": "e0331e5835a3f2e629c2b5c95615bbb20461b9f58bbacb1d80bd45950934de16",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 568,
+      "sha256": "5eb205d7fca0488e31dd0707f4f8d7425057fb90d4bada6c4dc4a44d07a5b0d5",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "app.js",
+      "bytes": 1733,
+      "sha256": "1b7566b506a27f3160cc49ddc2d386a100cd99e366708566ddfadaa9f4ecbb4b",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "assets/inter-latin-400-normal.woff2",
+      "bytes": 23664,
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-500-normal.woff2",
+      "bytes": 24272,
+      "sha256": "f3779f1efccc4bdcdf9c0a02ab95bf6bd092ed09c48c08cedc725889edd1d19f",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-600-normal.woff2",
+      "bytes": 24452,
+      "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 4752,
+      "sha256": "8afc45735cda9aea290b56040c30396e0039425f63130e199347e372a714bd5a",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "fonts.css",
+      "bytes": 578,
+      "sha256": "2291d6113784959a00f858197dd0ee1b8de147e7396f8507f59385c746576a18",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 1874,
+      "sha256": "5e755685b31687a7aef60235d57fbdb44f6723706b2b0e51521b3caeaa8471dc",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/Inter-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/lucide-react-LICENSE.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-dom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 4806,
+      "sha256": "07a00a7f6e5912c8bfba85a122ee2bf3aef9d47592ec7cf438f79e98df1a803b",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 1847,
+      "sha256": "b7640eea7674c0ffa9ada341cbdb94460e1ebe05f1f60d6c7a3e3ef28d5389c4",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 3813,
+      "sha256": "92dfeaa6241f4bde59c8080b43f6c5affbad8ca8eaf3d1502ed0b2a2b7566488",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "revision": "f63624966490d2b3e0411744e662849d7137c17649d84cb3db624a2d5b4f6e82",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 89708,
+    "sha256": "2cf8a3426ab384d9c74c3ef165a5d99c1bf297c2fe6b70074e4c4ba96e1c2ca9",
+    "mimeType": "application/gzip"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-frame-notes",
+  "title": "Frame Notes - A Review Desk · Sight Pair",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Sight Pair",
+    "audience": "Students learning to read a survey drawing",
+    "purpose": "Locate a marker on a flat field from two sightings taken a hundred metres apart.",
+    "primaryAction": "Turn two survey sights until their intersection reaches each marked position."
+  },
+  "design": {
+    "summary": "A cobalt survey sheet fills the left column. Small crosses mark the two fixed stations, a dashed ring marks the destination and a solid dot follows the intersection of the sight lines.",
+    "composition": [
+      "Survey drawing",
+      "Sight angles",
+      "Coordinate readings",
+      "Host drawing spread"
+    ],
+    "typography": {
+      "body": "Inter,Arial,sans-serif",
+      "display": "Inter,Arial,sans-serif",
+      "mono": "Consolas, Courier New and monospace"
+    },
+    "palette": {
+      "background": "#f3f3ed",
+      "foreground": "#282d30",
+      "card": "#fbfcf6",
+      "primary": "#214fc4",
+      "primary-foreground": "#fff",
+      "muted-foreground": "#596367",
+      "border": "#8b979d"
+    },
+    "materials": [
+      "Cobalt drawing sheet",
+      "Ivory grid lines",
+      "Pencil rules"
+    ],
+    "useCases": [
+      "Land surveying",
+      "Plane geometry",
+      "Trigonometry practice"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Sight Pair | Survey triangulation"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "LICENSE.txt",
+    "NOTICE.txt",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "app.js",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "eidova.css",
+    "index.html",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "licenses/retained-MIT.txt",
+    "style.css",
+    "tokens.css"
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "README.md",
+      "app.js",
+      "eidova.css",
+      "index.html",
+      "style.css"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-templates/draft-frame-notes",
+        "license": "MIT",
+        "files": [
+          "tokens.css"
+        ],
+        "notices": [
+          "licenses/retained-MIT.txt",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt",
+          "licenses/lucide-react-LICENSE.txt"
+        ]
+      },
+      {
+        "source": "Retained original catalog notice for Frame Notes - A Review Desk · Sight Pair",
+        "license": "Apache-2.0-labelled supplied terms with modified sections 6 and 9",
+        "files": [],
+        "notices": [
+          "licenses/original/LICENSE"
+        ]
+      },
+      {
+        "source": "Inter Latin from @fontsource/inter 5.3.0",
+        "license": "OFL-1.1",
+        "files": [
+          "assets/inter-latin-400-normal.woff2",
+          "assets/inter-latin-600-normal.woff2"
+        ],
+        "notices": [
+          "licenses/Inter-LICENSE.txt"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-frame-notes/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-frame-notes/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/retained-MIT.txt"
+    ],
+    "redistributionNotes": "Keep the supplied MIT and third-party notices together with the Inter OFL and original license. The earlier example’s runtime notices describe its supplied dependencies."
+  }
+}

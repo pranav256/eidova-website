@@ -1,0 +1,11 @@
+<!doctype html><html lang="en" class="theme-kit" data-design="bloom-collective"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Floret | Seed head geometry</title><link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="styles.css"><script defer src="script.js"></script></head>
+<body><header>Floret <a href="#pattern">Why spirals form</a></header>
+<main><section class="intro"><h1>A turn between seeds</h1><p>Place one seed, turn a little, then place the next. Change that turn and see how the gaps move.</p></section>
+<section class="garden" aria-label="Spiral drawing">
+ <div class="buttons"><h2>Choose a turn</h2><button data-step="90">Quarter turn<span>90°</span></button><button data-step="120">Third turn<span>120°</span></button><button data-step="137.5">Golden angle<span>137.5°</span></button><button data-step="144">Five spokes<span>144°</span></button></div>
+ <figure><svg viewBox="-240 -240 480 480" role="img" aria-label="Seed head with changing radial arrangement"><g id="petals"></g><circle r="173" fill="var(--bc-yellow)"/><g id="seeds"></g></svg><figcaption>The contrasting seed is the latest addition.</figcaption></figure>
+ <div class="control"><label for="angle">Turn <output id="degrees"></output></label><input id="angle" type="range" min="80" max="170" value="137.5" step="0.5">
+ <label for="amount">Seeds <output id="count"></output></label><input id="amount" type="range" min="10" max="300" value="180" step="1">
+ <button id="add">Add one seed</button><p id="observation" role="status"></p></div>
+</section>
+<article id="pattern"><h2>How the pattern grows</h2><p>At 120 degrees the fourth seed lands above the first. After three equal turns it has made a full circle. The same three spokes keep filling up.</p><p>The golden angle is about 137.5 degrees. A turn that size avoids those early repeats. Watch the curved rows appear as you add seeds. The drawing uses a rounded angle and a simple spacing rule.</p></article></main><footer>Botanical drawing club / Study one</footer></body></html>

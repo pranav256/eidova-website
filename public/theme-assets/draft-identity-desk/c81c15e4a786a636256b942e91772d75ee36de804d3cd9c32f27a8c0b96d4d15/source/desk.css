@@ -1,0 +1,73 @@
+/* Hallmark · Identity Desk · a stage wardrobe with illustrated tags */
+/* The paper label carries the costume identity in either appearance. */
+:root { --tag:#f5ecd6; --print:#39332b; --punch:#b2936b; --thread:#9c7347; --shade:#23211930; --seam:.0625rem solid var(--id-line); --space:clamp(1rem,2.6vw,2.4rem) }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:auto; padding:0 clamp(1rem,5vw,5rem); max-width:96rem; font:400 1.15rem/1.55 var(--font-sans) }
+a,button { color:inherit; cursor:pointer; text-underline-offset:.24rem; min-height:3.2rem }
+a { display:inline-flex; gap:.55rem; align-items:center }
+a:hover { color:var(--id-copper) }
+header,footer,.title { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap }
+header,footer { padding:1.35rem 0; font-size:1.1rem }
+header { border-bottom:var(--seam) }
+.brand { text-decoration:none; font-size:1.6rem; font-weight:600; letter-spacing:-.045em }
+.brand svg { color:var(--id-copper) }
+.title { padding:clamp(2rem,4vw,4rem) 0; align-items:baseline }
+h1,h2,p,figure { margin:0; min-width:0; overflow-wrap:break-word }
+h1,h2 { line-height:1.08; font-weight:500; letter-spacing:-.055em }
+h1 { font-size:clamp(2.65rem,5.5vw,5.85rem) }
+h2 { font-size:clamp(1.7rem,2.15vw,2.5rem) }
+p { color:var(--id-soft) }
+.desk,#kit { display:grid; gap:var(--space); align-items:stretch; min-width:0 }
+.desk { grid-template-columns:minmax(13rem,1fr) minmax(0,3.1fr); border-block:var(--seam); padding-block:var(--space) }
+#kit { grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) }
+.rail { padding-right:var(--space); border-right:var(--seam) }
+.rail h2 { margin:1.4rem 0 2rem }
+button { font:inherit; border:0; border-radius:var(--radius) }
+.rail button { display:grid; grid-template-columns:2.3rem minmax(0,1fr); padding:1.2rem .8rem; text-align:left; width:100%; background:none; align-items:baseline; gap:.12rem .5rem; margin-bottom:.3rem }
+.rail span,.rail small { color:var(--id-soft); font-size:1rem }
+.rail small { grid-column:2 }
+.rail b { font-weight:500; overflow-wrap:anywhere }
+.rail button:hover { background:var(--card) }
+.rail button[aria-pressed=true] { box-shadow:inset .25rem 0 var(--id-copper); background:var(--card) }
+.rail button[aria-pressed=true] span { color:var(--id-copper) }
+.tray { display:grid; place-items:center; background:var(--id-panel); box-shadow:inset 0 .22rem .45rem var(--shade); border:var(--seam); border-radius:.65rem; padding:3rem 1.2rem; overflow:clip }
+figure { background:var(--tag); color:var(--print); width:min(82%,22rem); transform:rotate(-4deg); border-radius:.45rem; box-shadow:0 1.2rem 1.9rem -.65rem var(--shade),0 .2rem .3rem var(--shade); position:relative; padding:1.8rem 1.25rem 1rem }
+figure::before { content:''; position:absolute; top:.8rem; left:calc(50% - .75rem); width:1rem; height:1rem; border:.25rem solid var(--punch); border-radius:50%; background:var(--id-panel) }
+figure::after { content:''; position:absolute; width:.4rem; height:7rem; border-inline:.2rem solid var(--thread); left:calc(50% - .4rem); bottom:calc(100% - 1.55rem); transform:rotate(8deg); transform-origin:bottom }
+.drawing { width:100%; display:block }
+.drawing [hidden] { display:none }
+figcaption { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:.5rem; padding-top:.8rem; border-top:.12rem dashed var(--punch); font-size:1rem }
+figcaption strong { font-size:1.4rem; letter-spacing:-.04em; font-weight:600 }
+form { align-self:center }
+fieldset { margin:1.6rem 0; padding:0; border:0; min-width:0 }
+label { display:flex; gap:.9rem; align-items:center; padding:1.1rem .4rem; border-top:var(--seam); cursor:pointer }
+label:last-child { border-bottom:var(--seam) }
+input { margin:0; width:1.45rem; height:1.45rem; accent-color:var(--id-success); cursor:pointer }
+label:hover { background:var(--card) }
+input:checked + span { color:var(--id-success) }
+#progress { margin-bottom:1.2rem; font-size:1.06rem }
+form button { width:100%; padding:1rem; color:var(--id-copper-ink); background:var(--id-copper); font-weight:500 }
+form button:hover { background:var(--primary); color:var(--primary-foreground) }
+:focus-visible { outline:.2rem solid var(--ring); outline-offset:.25rem }
+#notes { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.45fr) minmax(0,1fr); gap:var(--space); padding:clamp(2rem,4vw,4rem) 0; border-bottom:var(--seam) }
+@media(max-width:67rem) {
+  .desk { grid-template-columns:minmax(0,1fr) }
+  .rail { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border:none; padding:0; gap:.5rem }
+  .rail h2 { grid-column:1/-1; margin:.25rem 0 .5rem }
+  .rail button { grid-template-columns:minmax(0,1fr); gap:.2rem; padding:.8rem }
+  .rail small { grid-column:1 }
+  .rail button[aria-pressed=true] { box-shadow:inset 0 .25rem var(--id-copper) }
+}
+@media(max-width:44rem) {
+  #kit,#notes { grid-template-columns:minmax(0,1fr); gap:1.6rem }
+  .brand { font-size:1.3rem; gap:.35rem }
+  .brand svg { width:2rem }
+  header,footer { font-size:1rem; padding:.7rem 0 }
+  .rail button { font-size:1rem; padding:.7rem .35rem }
+  .rail small,.rail span { font-size:.94rem }
+  .tray { padding:1.9rem 1rem }
+  figure { width:min(75%,16rem) }
+  figcaption strong { font-size:1.18rem }
+  .title { gap:.7rem }
+}

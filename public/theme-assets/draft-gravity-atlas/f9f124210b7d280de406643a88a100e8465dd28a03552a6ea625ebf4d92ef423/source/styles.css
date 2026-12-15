@@ -1,0 +1,29 @@
+/* Hallmark | Drop Gallery | Three worlds, one fall */
+/* A triptych takes the upper half of the page, followed by a common time rail. */
+:root {
+  color-scheme:light; --paper:#eeeef1; --ink:#161724; --panel:#e1e3e9; --sub:#575c6c; --rule:#777e92; --action:#31559d; --on:#ffffff;
+  --type:Inter,Arial,sans-serif; --display:var(--type); --mono:ui-monospace,monospace;
+  --sky:#d3dcf1;--stone:#182b56;--ball:#315fe8;--white:#fff;
+}
+@media(prefers-color-scheme:dark) { :root { color-scheme:dark; --paper:#10121a; --ink:#f0eee8; --panel:#191d27; --sub:#b6b9c5; --rule:#67728b; --action:#9dbaff; --on:#07101e; } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0 auto; background:var(--paper); color:var(--ink); font:1rem/1.55 var(--type); overflow-wrap:anywhere }
+[hidden] { display:none !important }
+svg { display:block; max-width:100% }
+h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset { margin:0 }
+h1,h2,h3 { font-family:var(--display); font-weight:500; line-height:1.09; text-wrap:balance; min-width:0; overflow-wrap:break-word }
+fieldset { padding:0; border:0; min-width:0 }
+legend { padding:0 }
+button,input,select,textarea { color:inherit; font:inherit; max-width:100%; min-width:0; accent-color:var(--action) }
+a,button,input,select,summary { min-height:2.8rem; cursor:pointer }
+a { display:inline-flex; align-items:center; color:inherit; text-underline-offset:.24em }
+button,select { background:var(--panel); border:.075rem solid var(--sub); padding:.55rem .95rem }
+button:enabled:hover,select:hover { outline:.08rem solid var(--ink); outline-offset:.1rem }
+button:enabled:active { transform:translateY(.06rem) }
+button:disabled { cursor:default; color:var(--sub); background:var(--paper); border-style:dashed }
+:focus-visible { outline:.18rem solid var(--ink); outline-offset:.23rem }
+body {max-width:88rem;padding:0 4%}header,.heading,.clock,label {display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}header,footer {padding:1rem 0;border-bottom:.07rem solid var(--rule)}header strong {font-size:1.3rem;letter-spacing:-.045em}.heading {margin:2.4rem 0}h1 {font-size:clamp(2.35rem,5vw,5rem);letter-spacing:-.065em}.heading p {color:var(--sub);margin-top:.65rem}label {width:min(100%,18rem);gap:.5rem}output {font-weight:600;color:var(--action)}input {margin:0;width:100%}
+#lab {border:.08rem solid var(--rule);font-variant-numeric:tabular-nums}#worlds,#landings {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.08rem;background:var(--rule)}figure {background:var(--panel);text-align:center}figure strong,figcaption {display:block;padding:.85rem .25rem}figure strong {font-size:1.25rem;letter-spacing:-.045em}svg {width:100%;background:var(--sky)}figcaption {font-family:var(--mono)}.clock {padding:.9rem 1.2rem;border-block:.08rem solid var(--rule)}.clock label {flex:1;display:grid;grid-template-columns:auto 5rem minmax(0,1fr)}button {border:0;border-radius:0;background:var(--panel);padding:.85rem .35rem}#landings button {background:var(--action);color:var(--on)}#landings button:focus-visible {outline-offset:-.35rem;outline-color:currentColor}#zero {border:.08rem solid var(--sub);padding:.6rem 1.15rem}
+article {display:grid;grid-template-columns:1.2fr 1.5fr 1fr;gap:2rem;padding:2.5rem 0}h2 {font-size:1.7rem;letter-spacing:-.04em}summary {font-weight:600}
+@media(max-width:44rem){.heading {margin:1.5rem 0}article {grid-template-columns:1fr;gap:1rem}label {width:100%}.clock {padding:.7rem;gap:.6rem}.clock label {grid-template-columns:auto auto}.clock input {grid-column:1/-1}figure strong {font-size:1rem}figcaption,button {font-size:.92rem}#zero {padding:.6rem}#worlds svg {min-height:11rem}#landings {grid-template-columns:1fr}}

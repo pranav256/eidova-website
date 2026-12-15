@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-antimetal-pages",
+  "title": "Eidova Signalway · Dial Tone",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Dial Tone",
+    "audience": "Visitors to a telephone museum",
+    "purpose": "See how a rotary telephone represented each digit with a series of pulses.",
+    "primaryAction": "Choose a digit on the dial to record its pulse pattern."
+  },
+  "design": {
+    "summary": "A cobalt finger wheel faces a register of stepped signals on pale blue paper. Choose a digit to see its pulse pattern and count.",
+    "composition": [
+      "A curved receiver sits over a circular dial. The most recent signal fills the top line of a four-row recording strip. Visitors can remove a digit or clear the display.",
+      "Eidova uses a split navigation bar and a centred title above a wide preview. The main catalog sits beside a slim notes column. A broad item starts each two-column group. A horizontal contents bar leads into narrow text on guide pages."
+    ],
+    "typography": {
+      "body": "Inter identifies each position on the wheel.",
+      "display": "Closely spaced headings echo the lettering on the handset."
+    },
+    "palette": {
+      "background": "#f5f6fb",
+      "surface": "#ffffff",
+      "ink": "#202236",
+      "muted": "#56617b",
+      "rule": "#7b849e",
+      "action": "#4158bd",
+      "action-ink": "#ffffff"
+    },
+    "materials": [
+      "Cobalt enamel",
+      "White dial cutouts",
+      "Lavender recording paper"
+    ],
+    "useCases": [
+      "Telephone collections",
+      "Signal demonstrations",
+      "Museum interactives"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Dial Tone | Telephone gallery"
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original Dial Tone graphics, interaction, writing and website adapter",
+    "license": "MIT for the new work. Bundled fonts use OFL-1.1.",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "app.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/draft-antimetal-pages",
+        "license": "MIT adaptation with retained Apache-2.0 catalog notice.",
+        "files": [
+          "original/tokens.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "licenses/original/LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Reference declarations from theme-lab/kit/antimetal-pages.css preserved separately. The active sheet names accessible companion colours."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-antimetal-pages/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-antimetal-pages/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-antimetal-pages/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep all licenses, font notices and attribution. The original drawings are embedded locally."
+  },
+  "files": [
+    "original/tokens.css",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "LICENSE",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-dom-LICENSE.txt",
+    "licenses/react-LICENSE.txt",
+    "THIRD_PARTY_NOTICES.txt",
+    "fonts.css",
+    "index.html",
+    "styles.css",
+    "app.js",
+    "eidova.css",
+    "README.md",
+    "DESIGN.md"
+  ]
+}

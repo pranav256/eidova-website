@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="unfold-room" data-mode="light">
+<head>
+  <title>Reed Theatre | Heron shadow workshop</title>
+  <meta name="description" content="Pose an articulated paper heron against a moonlit backdrop. Adjust its neck, wing and beak, then save and rehearse three shadow cues.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><strong>Reed Theatre</strong><a href="#cues">Cue sheet</a><a href="#script">Stage directions</a><button id="dark" aria-pressed="false">Dim room</button></header>
+  <main>
+    <div class="stage">
+      <figure>
+        <svg viewBox="0 0 760 495" role="img" aria-labelledby="pose">
+          <title id="pose">A paper heron on the riverbank</title>
+          <path d="M0 0H760V495H0Z" fill="var(--uf-stage)"/>
+          <circle cx="374" cy="244" r="217" fill="var(--moon)"/>
+          <g fill="var(--mist)"><path d="M15 345L117 273L248 357L430 311L610 333L760 239V495H0Z"/><path d="M0 365L124 325L293 396L633 318L760 340V495H0Z" fill="var(--grass)"/></g>
+          <g fill="var(--shadow)">
+            <path d="M0 441L138 405L221 429L363 409L507 431L663 408L760 431V495H0Z"/>
+            <path d="M323 288L340 345L336 416L371 422L326 425L328 347L304 286ZM375 298L404 353L418 421L455 427L408 428L391 357L357 301Z"/>
+            <path d="M155 292L261 237L370 215L439 236L420 274L371 311L308 301L250 271Z"/>
+            <g id="neck">
+              <path d="M383 252L451 180L426 128L454 128L477 182L430 259Z"/>
+              <g id="head"><path d="M410 124L444 105L478 119L596 136L478 142L440 151Z"/><circle cx="459" cy="126" r="4" fill="var(--moon)"/></g>
+              <circle cx="440" cy="134" r="5" fill="var(--hinge)"/>
+            </g>
+            <g id="wing"><path d="M365 270L306 192L173 145L182 174L126 164L151 196L105 196L200 253L301 270Z"/>
+              <path d="M181 172L304 246L150 196L313 258Z" fill="var(--grass)"/></g>
+            <circle cx="355" cy="255" r="6" fill="var(--hinge)"/><circle cx="413" cy="244" r="6" fill="var(--hinge)"/>
+          </g>
+          <g fill="none" stroke="var(--shadow)" stroke-width="5"><path d="M61 467L86 278M104 446L135 312M674 448L646 254M708 457L731 301"/>
+            <path stroke-width="15" d="M86 278L93 228M135 312L144 268M646 254L639 200M731 301L738 257"/></g>
+        </svg>
+        <figcaption>Scene one &nbsp; / &nbsp; The reed bed</figcaption>
+      </figure>
+      <section id="rig">
+        <h1>Pose the heron</h1><p class="intro">Move the three paper joints and save a pose for each cue.</p>
+        <label for="neck-angle">Neck <span aria-hidden="true"></span><input id="neck-angle" type="range" min="-22" max="44" value="14"></label>
+        <label for="wing-angle">Wing <span aria-hidden="true"></span><input id="wing-angle" type="range" min="-25" max="22" value="-6"></label>
+        <label for="beak-angle">Beak <span aria-hidden="true"></span><input id="beak-angle" type="range" min="-30" max="30" value="-12"></label>
+        <div><button class="primary" data-action id="save">Save pose</button><button id="rest">Rest pose</button></div>
+        <p id="message" role="status">Three spaces on the cue sheet.</p>
+      </section>
+    </div>
+    <section id="cues"><h2>Cue sheet</h2><p id="empty">Saved poses appear here. Choose a cue to put the bird back in position.</p><ol></ol></section>
+    <section id="script"><h2>Stage directions</h2><p>At moonrise the heron waits with its head tucked in. A ripple crosses the water. The beak dips, the wing lifts, and the reeds fall still. Try building this scene in three poses.</p><a href="#rig">Return to the controls</a></section>
+  </main>
+</body>
+</html>

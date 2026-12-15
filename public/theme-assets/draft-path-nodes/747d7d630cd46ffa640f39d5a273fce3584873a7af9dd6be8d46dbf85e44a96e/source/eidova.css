@@ -1,0 +1,26 @@
+@font-face{font-family:'Rosa Inter';font-weight:400;font-display:swap;src:url('./assets/inter-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Rosa Inter';font-weight:500;font-display:swap;src:url('./assets/inter-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Rosa Inter';font-weight:600;font-display:swap;src:url('./assets/inter-latin-600-normal.woff2') format('woff2')}
+.site-theme-frame[data-site-theme='draft-path-nodes']{--site-background:#f5eee2;--site-surface:#fffaf1;--site-ink:#35263b;--site-muted:#6b596e;--site-rule:#9b829a;--site-action:#bd1d67;--site-action-ink:#fff8fc;--site-font:'Rosa Inter',sans-serif;--site-display:var(--site-font);--site-gutter:clamp(1rem,5vw,5rem);--pencil:#3f55c9;overflow-wrap:anywhere;color-scheme:light}
+.site-theme-frame[data-site-theme='draft-path-nodes'][data-appearance=dark]{--site-background:#261f29;--site-surface:#332a37;--site-ink:#f8eae0;--site-muted:#cbb6cc;--site-rule:#a68ca8;--site-action:#ff9ecb;--site-action-ink:#3e1530;--pencil:#b9cbff;color-scheme:dark}
+@media(prefers-color-scheme:dark){.site-theme-frame[data-site-theme='draft-path-nodes'][data-appearance=system]{--site-background:#261f29;--site-surface:#332a37;--site-ink:#f8eae0;--site-muted:#cbb6cc;--site-rule:#a68ca8;--site-action:#ff9ecb;--site-action-ink:#3e1530;--pencil:#b9cbff;color-scheme:dark}}
+.site-theme-frame[data-site-theme='draft-path-nodes'] :is(.site-theme-header,.home-hero,.docs-layout,.footer-top,.migration-playground){display:grid;grid-template-columns:minmax(0,1fr);gap:1.4rem;align-items:start}
+.site-theme-frame[data-site-theme='draft-path-nodes'] .site-theme-header{border-bottom:.12rem solid var(--site-ink);align-items:center;padding-block:1rem}
+.site-theme-frame[data-site-theme='draft-path-nodes'] :is(.header-inner,.site-theme-controls,.home-stats){display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;width:100%}
+.site-theme-frame[data-site-theme='draft-path-nodes'] :is(button,select,.connect-link,.migration-link){min-height:2.75rem;height:auto;white-space:normal;max-width:100%;border-radius:.25rem}
+.site-theme-frame[data-site-theme='draft-path-nodes'] .home-hero{min-height:auto;align-items:center;padding-block:2.5rem}
+.site-theme-frame[data-site-theme='draft-path-nodes'] .home-hero h1{font:500 clamp(2.7rem,5vw,5.7rem)/1.04 var(--site-display);letter-spacing:-.065em}
+.site-theme-frame[data-site-theme='draft-path-nodes'] .theme-wall{position:relative;width:100%;height:clamp(18rem,40vw,34rem);overflow:hidden}
+.site-theme-frame[data-site-theme='draft-path-nodes'] :is(.theme-wall,[aria-labelledby='theme-preview-heading'] figure,.resource-list>li){border:.1rem solid var(--site-ink);outline:.1rem dashed var(--pencil);outline-offset:.3rem;background:var(--site-surface);box-sizing:border-box}
+.site-theme-frame[data-site-theme='draft-path-nodes'] [aria-label='Theme catalog']>ul{display:grid;grid-template-columns:1fr;gap:2rem}
+.site-theme-frame[data-site-theme='draft-path-nodes'] [aria-label='Theme catalog']>ul>li{border:.1rem solid var(--site-ink);padding:1.2rem;background:var(--site-surface);box-shadow:.32rem .32rem var(--site-action);border-radius:0;min-width:0}
+.site-theme-frame[data-site-theme='draft-path-nodes'] :is(.migration-setup,.docs-navigation){position:static;padding:1.3rem;background:var(--site-surface);border-left:.25rem dotted var(--site-action)}
+.site-theme-frame[data-site-theme='draft-path-nodes'] .site-theme-footer{border-top:.1rem solid var(--site-ink);padding-block:2.5rem}
+@media(min-width:65rem){
+  .site-theme-frame[data-site-theme='draft-path-nodes'] .site-theme-header{grid-template-columns:minmax(0,1fr)}
+  .site-theme-frame[data-site-theme='draft-path-nodes'] .home-hero{grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:3rem}
+  .site-theme-frame[data-site-theme='draft-path-nodes'] [aria-label='Theme catalog']>ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .site-theme-frame[data-site-theme='draft-path-nodes'] [aria-label='Theme catalog']>ul>li:nth-child(even){margin-top:2rem;margin-bottom:-1rem}
+  .site-theme-frame[data-site-theme='draft-path-nodes'] .docs-layout{grid-template-columns:minmax(14rem,27%) minmax(0,1fr)}
+  .site-theme-frame[data-site-theme='draft-path-nodes'] :is(.footer-top,.migration-playground){grid-template-columns:minmax(0,3fr) minmax(0,5fr)}
+}

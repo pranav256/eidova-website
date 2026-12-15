@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Wild Imprint | Animal tracks</title><meta name="description" content="Build fox, duck and hare trackways one impression at a time, with field notes about each animal's gait.">
+  <link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head><body id="top">
+<header><strong>Wild Imprint</strong><a href="#field">Field notes</a></header><main>
+<h1>Whose tracks?</h1><p>Pick an animal and extend its trail.</p>
+<fieldset class="shelf"><legend>Animal</legend><label><input type="radio" name="animal" checked><svg viewBox="-32 -32 64 72" aria-hidden="true"><g id="print0" fill="currentColor"><path d="M-12 7Q0-14 12 7Q17 23 0 17Q-17 23-12 7Z"/><ellipse rx="4" ry="7" cx="-13" cy="-3"/><ellipse rx="4" ry="7" cx="13" cy="-3"/><ellipse rx="4" ry="7" cx="-5" cy="-12"/><ellipse rx="4" ry="7" cx="5" cy="-12"/></g></svg>Fox</label><label><input type="radio" name="animal" ><svg viewBox="-32 -32 64 72" aria-hidden="true"><g id="print1" fill="currentColor"><path d="M0 18 -22-10 -5-4 0-26 6-4 22-10Z"/></g></svg>Duck</label><label><input type="radio" name="animal" ><svg viewBox="-32 -32 64 72" aria-hidden="true"><g id="print2" fill="currentColor"><ellipse cx="-13" cy="-10" rx="7" ry="17"/><ellipse cx="13" cy="-10" rx="7" ry="17"/><ellipse cx="-4" cy="18" rx="5" ry="8"/><ellipse cx="4" cy="30" rx="5" ry="8"/></g></svg>Hare</label></fieldset>
+<figure><svg viewBox="0 0 850 220" role="img" aria-label="A fox trail"><defs><pattern id="speck" width="63" height="41" patternUnits="userSpaceOnUse"><path d="M8 6l3 2m22 9 1-1M48 3l2 3M12 33l4-3" stroke="currentColor" stroke-width="2" opacity=".23"/></pattern></defs><rect width="850" height="220" fill="url(#speck)"/><g id="trail" fill="currentColor"></g></svg>
+<figcaption><button id="more">Add a step</button><span id="progress" role="status"></span><button id="undo">Undo</button></figcaption></figure>
+<section id="field"><h2>Field notes</h2><p id="note"></p><p>These simplified prints show typical patterns. Speed and soft ground can change the trail.</p></section></main>
+<noscript>Enable JavaScript for the interactive animal tracks.</noscript>
+<footer><a href="#top">Back to top</a><a href="NOTICE.txt">Credits</a></footer>
+</body></html>

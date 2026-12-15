@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Gate Notes | Truth table decoder</title>
+  <link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head><body id="top">
+<header><strong><span aria-hidden="true"></span>Gate Notes</strong><a href="#reading">Reading the table</a></header><main><h1>Which logic gate?</h1><p>Change the output bits to identify the operation.</p>
+<div class="study"><section><h2>Truth table</h2><table><thead><tr><th>A</th><th>B</th><th>Output</th></tr></thead><tbody><tr><td>0</td><td>0</td><td><label><input type="checkbox" aria-label="Output for A 0 and B 0" ><span aria-hidden="true"></span></label></td></tr><tr><td>0</td><td>1</td><td><label><input type="checkbox" aria-label="Output for A 0 and B 1" ><span aria-hidden="true"></span></label></td></tr><tr><td>1</td><td>0</td><td><label><input type="checkbox" aria-label="Output for A 1 and B 0" ><span aria-hidden="true"></span></label></td></tr><tr><td>1</td><td>1</td><td><label><input type="checkbox" aria-label="Output for A 1 and B 1" checked><span aria-hidden="true"></span></label></td></tr></tbody></table><div class="buttons"><button id="invert">Invert outputs</button><button id="reset">Reset</button></div></section>
+<figure><figcaption>Function block</figcaption><svg viewBox="0 0 410 185" role="img" aria-label="Two inputs and one output"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M40 54H135M40 131H135M275 92H370"/><rect x="135" y="18" width="140" height="149"/></g><circle cx="40" cy="54" r="21" fill="var(--sn-green)"/><circle cx="40" cy="131" r="21" fill="var(--sn-gold)"/><circle cx="370" cy="92" r="21" fill="var(--sn-blue)"/><g text-anchor="middle" font-size="22" fill="var(--sn-color-ink)"><text x="40" y="62">A</text><text x="40" y="139">B</text><text x="370" y="100">Q</text><text id="symbol" x="205" y="100" fill="currentColor"></text></g></svg>
+<div role="status"><h2 id="name"></h2><p id="formula"></p><p id="rule"></p></div></figure></div>
+<article id="reading"><h2>Reading the table</h2><p>Each row represents a pair of inputs. The last column says whether the output Q is off (0) or on (1). With two inputs there are four rows and sixteen possible output patterns.</p><p>In the formula, ∧ means AND, ∨ means OR and ¬ means NOT. The symbol ⊕ means exactly one input is on. Try setting only the middle two outputs to 1.</p></article></main>
+<noscript>Enable JavaScript to use Gate Notes.</noscript>
+<footer><a href="#top">Back to top</a><a href="NOTICE.txt">Credits</a></footer>
+</body></html>

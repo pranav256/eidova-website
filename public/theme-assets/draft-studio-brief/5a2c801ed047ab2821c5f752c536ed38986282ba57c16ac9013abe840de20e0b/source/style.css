@@ -1,0 +1,24 @@
+:root { --paper:#f3f4f3; --ink:#172128; --panel:#e9eff3; --edge:#a3b2bd; --action:#183f60; --cast:#173f5d1a; --glass:#d8e7f2; --seam:#fff }
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#0d151d;--ink:#edf2f5;--panel:#152330;--edge:#647d90;--action:#b2d5ee;--cast:#0005;--glass:#294b64;--seam:#647d90}}
+* { box-sizing:border-box }
+body { margin:auto; max-width:105rem; padding-inline:5vw; font:400 1rem/1.6 Inter,sans-serif; background:var(--paper); color:var(--ink) }
+header,footer,nav,figcaption,fieldset { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap }
+header,footer { padding-block:1.5rem; border-bottom:.0625rem solid var(--edge) }
+strong,legend { font-weight:600 }
+a { color:var(--action); text-underline-offset:.25rem; padding-block:.65rem }
+:focus-visible { outline:.2rem solid var(--action); outline-offset:.25rem }
+.bench { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,3fr); gap:1rem 5vw; align-items:center; padding-block:4vw }
+h1 { font-size:clamp(3rem,7vw,8rem); letter-spacing:-.07em; margin:.25em 0; font-weight:500; line-height:.98; max-width:8ch }
+figure { grid-row:1/3; grid-column:2; margin:0; background:linear-gradient(145deg,var(--panel),var(--glass)); border:.0625rem solid var(--seam); box-shadow:0 1rem 2rem var(--cast) }
+svg { display:block; width:100% }
+figcaption { border-top:.0625rem solid var(--seam); padding:1.25rem; gap:.5rem }
+fieldset { padding:.5rem 0; margin:0; border:0; min-width:0; justify-content:start }
+label { display:flex; align-items:center; min-height:2.8rem; gap:.4rem; cursor:pointer }
+input { margin:0; accent-color:var(--action) }
+input[type=range] { width:100%; min-height:2rem }
+output { margin-left:auto; font-variant-numeric:tabular-nums }
+.notes { display:grid; grid-template-columns:1fr 2fr 2fr; gap:2rem; border-block:.0625rem solid var(--edge); padding-block:2rem; align-items:start }
+.notes strong { display:block; margin-bottom:.75rem }
+.notes a { grid-column:2/-1 }
+.notes>* { margin:0 }
+@media(max-width:52rem){.bench,.notes{grid-template-columns:minmax(0,1fr); gap:1rem}figure,.notes a{grid-area:auto}h1{max-width:none}header{gap:.25rem;padding-block:.75rem}figcaption{padding:.875rem}}

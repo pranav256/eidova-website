@@ -1,0 +1,73 @@
+@font-face { font-family:'Between Greys Inter'; font-weight:400; font-display:swap; src:url('assets/inter-latin-400-normal.woff2') format('woff2') }
+@font-face { font-family:'Between Greys Inter'; font-weight:500; font-display:swap; src:url('assets/inter-latin-500-normal.woff2') format('woff2') }
+@font-face { font-family:'Between Greys Inter'; font-weight:600; font-display:swap; src:url('assets/inter-latin-600-normal.woff2') format('woff2') }
+.site-theme-frame[data-site-theme='draft-tracing-room'] {
+  --site-background:#eeeee5; --site-surface:#faf9f0; --site-ink:#303a31; --site-muted:#54604e; --site-action:#365842; --site-action-ink:#ffffff; --site-rule:#899386; color-scheme:light;
+  --site-font:'Between Greys Inter',Arial, sans-serif; --site-display:var(--site-font); --site-gutter:clamp(1.25rem,4.8vw,6rem); --site-section-gap:clamp(2.5rem,6vw,6rem);
+  background:var(--site-background); color:var(--site-ink);
+}
+.site-theme-frame[data-site-theme='draft-tracing-room'] :is(p,li,label,summary,.home-lead,.site-header,.site-footer,.docs-content,.docs-navigation) { color:var(--site-ink) }
+.site-theme-frame[data-site-theme='draft-tracing-room'] :is(.site-header,.header-inner,.site-theme-main) { background:transparent }
+.site-theme-frame[data-site-theme='draft-tracing-room'][data-appearance=dark] { --site-background:#19221c; --site-surface:#27352a; --site-ink:#faf9f0; --site-muted:#c7d8c9; --site-action:#c0dbbc; --site-action-ink:#19221c; --site-rule:#88998a; color-scheme:dark }
+@media(prefers-color-scheme:dark) {
+  .site-theme-frame[data-site-theme='draft-tracing-room'][data-appearance=system] { --site-background:#19221c; --site-surface:#27352a; --site-ink:#faf9f0; --site-muted:#c7d8c9; --site-action:#c0dbbc; --site-action-ink:#19221c; --site-rule:#88998a; color-scheme:dark }
+}
+.site-theme-frame[data-site-theme='draft-tracing-room'] .site-theme-header { display:block; padding-block:0; border-bottom:.25rem solid var(--site-ink) }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .site-theme-header > header { display:block; padding-block:0; min-height:0 }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .header-inner { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.75rem 2rem; padding-block:1rem; min-height:5rem }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .site-theme-header nav { width:auto; margin:0; padding:0; border:0; gap:1.25rem }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .site-theme-controls { border-top:0.0625rem solid var(--site-rule); padding-block:.75rem }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .site-theme-current { font-variant-numeric:tabular-nums }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .site-theme-main { display:grid; grid-template-columns:minmax(0,1fr); gap:3rem; padding-top:2.5rem }
+.site-theme-frame[data-site-theme='draft-tracing-room'] :is(.site-theme-hero,.site-theme-primary,.site-theme-secondary) { grid-column:1; border:0; padding:0 }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .home-hero { display:flex; flex-direction:column; gap:0; min-height:0; overflow:visible; border:0.0625rem solid var(--site-rule) }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .home-hero-copy { padding:clamp(1.25rem,4vw,4rem); background:var(--site-surface); max-width:none }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .home-hero h1 { max-width:15ch; font-size:clamp(2.75rem,7.2vw,7rem); line-height:1; letter-spacing:-.06em; margin-bottom:2rem }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .home-hero-copy > p { max-width:45rem }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .home-actions { display:flex; flex-wrap:wrap; gap:.75rem; margin-top:1.75rem }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .theme-wall { position:relative; width:100%; height:17rem; min-height:0; padding:1rem; background:var(--site-action); overflow:hidden; border-top:.5rem solid var(--site-background) }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .theme-wall-mask { height:100%; mask-image:none; -webkit-mask-image:none }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .theme-wall-stage { transform:none; height:100%; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .theme-wall-track { animation:none; transform:none; display:grid; gap:1rem }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .theme-wall-column { min-width:0; transform:none }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .theme-wall img { width:100%; object-fit:cover; border:0.0625rem solid var(--site-rule); border-radius:0; box-shadow:none }
+.site-theme-frame[data-site-theme='draft-tracing-room'] [aria-label='Theme catalog'] > ul { display:grid; grid-template-columns:minmax(0,1fr); gap:0; padding:0; border-top:0.0625rem solid var(--site-rule); border-left:0.0625rem solid var(--site-rule) }
+.site-theme-frame[data-site-theme='draft-tracing-room'] [aria-label='Theme catalog'] > ul > li { min-width:0; display:block; grid-column:auto; padding:1rem; border:0; border-right:0.0625rem solid var(--site-rule); border-bottom:0.0625rem solid var(--site-rule); background:var(--site-surface) }
+.site-theme-frame[data-site-theme='draft-tracing-room'] [aria-label='Theme catalog'] > ul > li:nth-child(even) { background:var(--site-background) }
+.site-theme-frame[data-site-theme='draft-tracing-room'] [aria-label='Theme catalog'] img { border-radius:0; box-shadow:none; aspect-ratio:8/5; object-fit:cover }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .docs-layout { display:block }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .docs-navigation { position:static; display:flex; flex-wrap:wrap; gap:.5rem 1.25rem; padding:1rem 0; margin-bottom:2rem; border-block:0.0625rem solid var(--site-rule) }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .docs-navigation > p { width:100%; margin:0 }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .docs-navigation a { padding:.4rem 0; min-height:2.75rem }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .docs-content { counter-reset:tr-section; min-width:0 }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .docs-section { counter-increment:tr-section; position:relative; padding:2rem 1.25rem; margin:0; border-top:0.0625rem solid var(--site-rule); background:var(--site-surface) }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .docs-section:nth-child(even) { background:var(--site-background) }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .docs-section::before { content:counter(tr-section,decimal-leading-zero); display:block; color:var(--site-muted); font-size:2rem; font-variant-numeric:tabular-nums; margin-bottom:1rem }
+.site-theme-frame[data-site-theme='draft-tracing-room'] :is(.connect-link,.migration-link-primary,.site-theme-button[aria-pressed='true']) { color:var(--site-action-ink); background:var(--site-action); border-color:var(--site-action) }
+.site-theme-frame[data-site-theme='draft-tracing-room'] :is(.connect-link,.migration-link-primary):is(:hover,:focus-visible) { color:var(--site-action-ink); background:var(--site-action); text-decoration:underline }
+.site-theme-frame[data-site-theme='draft-tracing-room'] :is(button,input,select,.migration-link,.site-theme-button) { border-radius:0 }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .site-theme-footer { padding-block:0; border-top:.25rem solid var(--site-ink); background:var(--site-surface) }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .footer-top { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0; padding:0 }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .footer-statement { grid-column:1/-1; max-width:none; padding:2rem 0; margin:0; font-size:clamp(1.4rem,3vw,2.4rem); border-bottom:0.0625rem solid var(--site-rule) }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .footer-top > nav { display:block; padding:1.5rem 1rem 1.5rem 0; min-width:0 }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .footer-top > nav + nav { border-left:0.0625rem solid var(--site-rule); padding-left:1rem }
+.site-theme-frame[data-site-theme='draft-tracing-room'] .footer-top nav ul { display:grid; gap:.5rem }
+@media(min-width:68rem){
+  .site-theme-frame[data-site-theme='draft-tracing-room'] .home-hero-copy { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,1fr); gap:1rem 3rem; align-items:end }
+  .site-theme-frame[data-site-theme='draft-tracing-room'] .home-hero-copy > :is(.site-eyebrow,h1) { grid-column:1; margin:0 }
+  .site-theme-frame[data-site-theme='draft-tracing-room'] .home-hero-copy > p:not(.site-eyebrow) { grid-column:2; grid-row:2; margin:0 }
+  .site-theme-frame[data-site-theme='draft-tracing-room'] .home-actions { grid-column:1/-1; border-top:0.0625rem solid var(--site-rule); padding-top:1.5rem }
+  .site-theme-frame[data-site-theme='draft-tracing-room'] [aria-label='Theme catalog'] > ul { grid-template-columns:repeat(3,minmax(0,1fr)) }
+  .site-theme-frame[data-site-theme='draft-tracing-room'] .docs-section { padding:2.5rem 3rem 2.5rem 9rem }
+  .site-theme-frame[data-site-theme='draft-tracing-room'] .docs-section::before { position:absolute; left:2rem; top:2.5rem }
+  .site-theme-frame[data-site-theme='draft-tracing-room'][data-page=detail] .site-theme-main { grid-template-columns:minmax(0,3fr) minmax(18rem,2fr); gap:2rem }
+  .site-theme-frame[data-site-theme='draft-tracing-room'][data-page=detail] .site-theme-hero { grid-column:1; grid-row:1; padding:2rem; border:0.0625rem solid var(--site-rule); background:var(--site-surface) }
+  .site-theme-frame[data-site-theme='draft-tracing-room'][data-page=detail] .site-theme-primary { grid-column:2; grid-row:1; padding:2rem; border-top:.5rem solid var(--site-action) }
+  .site-theme-frame[data-site-theme='draft-tracing-room'][data-page=detail] .site-theme-secondary { grid-column:1/-1; padding-top:2rem; border-top:0.0625rem solid var(--site-rule) }
+}
+@media(max-width:48rem){
+  .site-theme-frame[data-site-theme='draft-tracing-room'] .home-hero-copy { padding:1.25rem }
+  .site-theme-frame[data-site-theme='draft-tracing-room'] .theme-wall { height:11rem; padding:.5rem }
+  .site-theme-frame[data-site-theme='draft-tracing-room'] .theme-wall-stage { gap:.5rem }
+  .site-theme-frame[data-site-theme='draft-tracing-room'] .site-theme-main { gap:2rem }
+}

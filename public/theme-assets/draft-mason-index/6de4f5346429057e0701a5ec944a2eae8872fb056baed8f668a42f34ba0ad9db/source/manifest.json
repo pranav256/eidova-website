@@ -1,0 +1,28 @@
+{
+  "schemaVersion":1,"id":"draft-mason-index","title":"Mason Index","classification":"website","status":"implemented",
+  "concept":{"name":"Hazel Fold · Garden watch","audience":"Beginning birdwatchers in British gardens","purpose":"Recognise five garden birds during a ten-minute watch.","primaryAction":"Tick a species and filter the sheet to birds still unseen."},
+  "design":{
+    "summary":"A robin perches beside a field sheet for five familiar birds. Each ruled row joins a name, a visible field mark and a place to look. A live count reports how many species the observer has seen.",
+    "composition":["A short introduction sits below the robin on the left.","The unseen filter stays beside the total while the rows change.","On narrow screens the bird sits beside the heading. Eidova borrows the sheet edge for its navigation rail."],
+    "typography":{"body":"Inter 400 for field notes","display":"Inter 500 for species and 600 for the header","mono":"System monospace for Eidova code examples"},
+    "palette":{"sheet":"#f6f6f0","ink":"#242b25","green":"#356143","surround":"#dedfd3","rule":"#b8c0b1"},
+    "materials":["Soft green paper surrounds the field sheet.","An original robin drawing pairs a flat woodland wash with a bright breast."],
+    "useCases":["Garden bird surveys","School nature clubs","Short observation checklists"]
+  },
+  "entrypoint":"index.html","pages":[{"path":"index.html","title":"Garden watch | Hazel Fold"}],
+  "files":["index.html","garden.css","eidova.css","DESIGN.md","SETUP.md","NOTICE.txt","LICENSE","THIRD_PARTY_NOTICES.txt","fonts.css","assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2","licenses/original/LICENSE","licenses/Inter-LICENSE.txt","licenses/lucide-react-LICENSE.txt","licenses/react-LICENSE.txt","licenses/react-dom-LICENSE.txt"],
+  "siteTheme":{"layout":"studio","css":"eidova.css","fonts":["assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2"]},
+  "documentation":{"setup":"SETUP.md","design":"DESIGN.md"},
+  "provenance":{
+    "author":"Eidova contributors, AI-assisted original illustration and checklist","license":"MIT",
+    "authored":["index.html","garden.css","eidova.css","DESIGN.md","SETUP.md","NOTICE.txt"],
+    "upstream":[{"source":"content/eidova/design-templates/draft-mason-index","license":"MIT kit with original Apache-2.0 catalog notice","files":["fonts.css"],"notices":["LICENSE","THIRD_PARTY_NOTICES.txt","licenses/original/LICENSE"],"note":"Mason Index palette, spacing and type inform the sheet and controls."}],
+    "assets":[
+      {"path":"assets/inter-latin-400-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt", "source": "draft-mason-index/assets/inter-latin-400-normal.woff2"},
+      {"path":"assets/inter-latin-500-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt", "source": "draft-mason-index/assets/inter-latin-500-normal.woff2"},
+      {"path":"assets/inter-latin-600-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt", "source": "draft-mason-index/assets/inter-latin-600-normal.woff2"}
+    ],
+    "retainedNotices":["NOTICE.txt","LICENSE","THIRD_PARTY_NOTICES.txt","licenses/original/LICENSE","licenses/Inter-LICENSE.txt","licenses/lucide-react-LICENSE.txt","licenses/react-LICENSE.txt","licenses/react-dom-LICENSE.txt"],
+    "redistributionNotes":"Retain the Inter license, MIT license and all supplied notices with copies of the field sheet."
+  }
+}

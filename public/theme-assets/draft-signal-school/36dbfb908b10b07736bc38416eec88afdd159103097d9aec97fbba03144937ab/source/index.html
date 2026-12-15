@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Six Pins | Braille alphabet</title>
+  <link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head><body id="top">
+<header><strong><svg viewBox="0 0 24 32" aria-hidden="true"><g fill="currentColor"><circle cx="5" cy="5" r="4"/><circle cx="18" cy="5" r="4"/><circle cx="5" cy="16" r="4"/><circle cx="18" cy="16" r="4"/><circle cx="5" cy="27" r="4"/><circle cx="18" cy="27" r="4"/></g></svg>Six Pins</strong><a href="#reference">Alphabet chart</a></header>
+<main><div class="desk"><section class="intro"><h1>Build a Braille letter</h1><p>Raise the dots for the letter on the display.</p><label for="letter">Practice letter</label><select id="letter"></select><div class="tools"><button id="hint">Show pattern</button><button id="advance">Next letter</button></div></section>
+<div class="machine"><div class="screen"><div id="target"></div><div><span>Raised dots</span><output id="raised"></output></div></div>
+<fieldset><legend>Toggle dots</legend><label><input type="checkbox" value="1" aria-label="Dot 1"><span>1</span></label><label><input type="checkbox" value="2" aria-label="Dot 2"><span>2</span></label><label><input type="checkbox" value="3" aria-label="Dot 3"><span>3</span></label><label><input type="checkbox" value="4" aria-label="Dot 4"><span>4</span></label><label><input type="checkbox" value="5" aria-label="Dot 5"><span>5</span></label><label><input type="checkbox" value="6" aria-label="Dot 6"><span>6</span></label></fieldset>
+<button id="check">Check letter</button><p id="message" role="status">The cell is empty.</p></div></div>
+<section id="reference"><h2>Alphabet chart</h2><p>Read the left column from 1 to 3, then the right from 4 to 6. These are single lowercase letters in uncontracted English Braille.</p><ul></ul></section></main>
+<noscript>Enable JavaScript for the interactive braille alphabet.</noscript>
+<footer><a href="#top">Back to top</a><a href="NOTICE.txt">Credits</a></footer>
+</body></html>

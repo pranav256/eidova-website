@@ -1,0 +1,30 @@
+/* Hallmark | One Tenth | Vernier practice */
+/* An instrument stretches across the page above ten numbered keys. */
+:root {
+  color-scheme:light; --paper:#ececf0; --ink:#24242e; --panel:#f7f7fa; --sub:#5b586b; --rule:#9792a4; --action:#483c6f; --on:#ffffff;
+  --type:Inter,Arial,sans-serif; --display:var(--type); --mono:ui-monospace,monospace;
+  --metal:#dfdee7;--dark:#24242e;--match:#583098;--gap:#fbfbfc;
+}
+@media(prefers-color-scheme:dark) { :root { color-scheme:dark; --paper:#0d0e10; --ink:#f2f1f6; --panel:#1c1d22; --sub:#b4b1c0; --rule:#716e7e; --action:#ded6f4; --on:#272035; } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0 auto; background:var(--paper); color:var(--ink); font:1rem/1.55 var(--type); overflow-wrap:anywhere }
+[hidden] { display:none !important }
+svg { display:block; max-width:100% }
+h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset { margin:0 }
+h1,h2,h3 { font-family:var(--display); font-weight:500; line-height:1.09; text-wrap:balance; min-width:0; overflow-wrap:break-word }
+fieldset { padding:0; border:0; min-width:0 }
+legend { padding:0 }
+button,input,select,textarea { color:inherit; font:inherit; max-width:100%; min-width:0; accent-color:var(--action) }
+a,button,input,select,summary { min-height:2.8rem; cursor:pointer }
+a { display:inline-flex; align-items:center; color:inherit; text-underline-offset:.24em }
+button,select { background:var(--panel); border:.075rem solid var(--sub); padding:.55rem .95rem }
+button:enabled:hover,select:hover { outline:.08rem solid var(--ink); outline-offset:.1rem }
+button:enabled:active { transform:translateY(.06rem) }
+button:disabled { cursor:default; color:var(--sub); background:var(--paper); border-style:dashed }
+:focus-visible { outline:.18rem solid var(--ink); outline-offset:.23rem }
+body {max-width:76rem;padding:0 4%}header,.lead,.item,.readout {display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}header {padding:1.1rem 0;border-bottom:.08rem solid var(--rule)}header strong {font-size:1.45rem;letter-spacing:-.055em}.lead {margin:2.2rem 0}h1 {font-size:clamp(2.6rem,5vw,5rem);letter-spacing:-.065em}.lead p {margin-top:.6rem}label {display:flex;align-items:center;gap:1rem;flex-wrap:wrap}button,select {border-radius:.6rem}
+#gauge {background:var(--panel);border:.08rem solid var(--rule);border-radius:1.3rem;padding:1.25rem;box-shadow:0 .6rem 1.5rem color-mix(in srgb,var(--ink) 9%,transparent)}.item svg {width:7.5rem}.item {justify-content:start;margin-bottom:1rem}.item span {font-family:var(--mono)}#ruler {width:100%;background:var(--metal);border-radius:.6rem;border:.09rem solid var(--rule);font:1.55rem var(--mono);text-anchor:middle}
+#keys {margin:1.25rem 0;display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:.6rem}#keys button {padding:.7rem 0;font-weight:600;font-variant-numeric:tabular-nums}button[aria-pressed=true] {color:var(--on);background:var(--action)}.readout {border-top:.08rem solid var(--rule);padding-top:1rem}#result {color:var(--action);font-size:1.15rem}
+article {display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:2rem;padding:2.5rem 0}h2 {font-size:1.85rem;letter-spacing:-.045em}footer {border-top:.07rem solid var(--rule);padding:1rem 0}
+@media(max-width:43rem){.lead {margin:1.35rem 0}#gauge {padding:.75rem}#keys {grid-template-columns:repeat(5,minmax(0,1fr));gap:.5rem}.item {gap:.6rem}.item svg {width:5rem}.item span {font-size:.91rem}article {grid-template-columns:1fr;gap:.8rem}#ruler {font-size:1.85rem}}

@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-magnet-room",
+  "title": "Eidova Pranav · Magnet Room",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Double Back",
+    "audience": "Domino players looking for a short solo puzzle",
+    "purpose": "Join a complete hand of dominoes into a train from either end.",
+    "primaryAction": "Select the end to extend and play a matching domino."
+  },
+  "design": {
+    "summary": "A sage magnetic table separates horizontal gold and ceramic dominoes from an upright hand. The two end switches show which numbers are open.",
+    "composition": [
+      "A title and deal selector sit above the playing surface.",
+      "The hand stays in place while the train grows.",
+      "Eidova uses a rail of outlined links, a wide recessed preview and paired listings separated by every fifth entry."
+    ],
+    "typography": {
+      "body": "Local Inter, regular and medium",
+      "display": "Medium Inter with compact headings"
+    },
+    "palette": {
+      "ground": "#eaece6",
+      "surface": "#f4f6ef",
+      "ink": "#1c2821",
+      "muted": "#4d5f51",
+      "rule": "#849783",
+      "action": "#294e3e",
+      "actionInk": "#fffef2"
+    },
+    "materials": [
+      "Sage felt",
+      "Inset dots",
+      "Gold and ceramic pieces"
+    ],
+    "useCases": [
+      "Table games",
+      "Number matching",
+      "Solo puzzles"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Double Back | A domino table"
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "app.js",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "eidova.css",
+    "fonts.css",
+    "index.html",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "style.css",
+    "tokens.css"
+  ],
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted original site, artwork and structural adapter)",
+    "license": "MIT for original work. Retained files use MIT and OFL-1.1.",
+    "authored": [
+      "DESIGN.md",
+      "README.md",
+      "app.js",
+      "eidova.css",
+      "index.html",
+      "style.css"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-templates/draft-magnet-room",
+        "license": "MIT and OFL-1.1",
+        "files": [
+          "assets/inter-latin-400-normal.woff2",
+          "assets/inter-latin-500-normal.woff2",
+          "assets/inter-latin-600-normal.woff2",
+          "fonts.css",
+          "tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/original/LICENSE",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt"
+        ],
+        "note": "The two original palette rules from theme-lab/kit/magnet-room.css are retained in tokens.css along with the local Inter files and supplied notices."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "@fontsource/inter 5.3.0",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "@fontsource/inter 5.3.0",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "@fontsource/inter 5.3.0",
+        "notice": "licenses/Inter-LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt"
+    ],
+    "redistributionNotes": "Keep all supplied license files and notices. Artwork is original. The two original palette rules from theme-lab/kit/magnet-room.css are retained in tokens.css along with the local Inter files and supplied notices."
+  }
+}

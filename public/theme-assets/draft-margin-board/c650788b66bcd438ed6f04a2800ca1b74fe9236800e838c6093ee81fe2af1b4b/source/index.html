@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="margin-board" data-mode="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pinrail | Costume running order</title>
+  <meta name="description" content="Arrange the costume changes for The Night Ferry. Match each costume to a rack, add dressing notes and save a cue sheet for the crew.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="wardrobe.css">
+  <script defer src="wardrobe.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#rail">Skip to costume rail</a>
+  <header>
+    <a class="brand" href="#top"><svg viewBox="0 0 50 36" aria-hidden="true"><path d="M19 9a6 6 0 1 1 9 5l-3 2v2L3 30v3h44v-3L25 18M12 25v8m26-8v8"/></svg>Pinrail</a>
+    <nav aria-label="Wardrobe"><a href="#edit">Dressing notes</a><a href="#sheet">Cue sheet</a></nav>
+    <button id="paper" aria-pressed="false">Light paper</button>
+  </header>
+  <main>
+    <section aria-labelledby="title">
+      <div class="opening">
+        <h1 id="title">Costume running order</h1>
+        <p>Drag costumes into show order or use the arrow keys.</p>
+      </div>
+      <div class="rail-head"><h2>The Night Ferry</h2><button id="reset">Restore opening order</button></div>
+      <ol id="rail" aria-label="Costume rail" aria-describedby="how">
+        <li><button class="look" aria-pressed="true" data-note="Lay the belt through the back loops. Leave the front buckle open.">
+          <span class="number">1</span><img draggable="false" src="assets/pilot.svg" alt="" width="288" height="312">
+          <strong>Pilot coat</strong><span class="rack">Port rail</span></button></li>
+        <li><button class="look" aria-pressed="false" data-note="Turn back both cuffs once. Keep the gloves inside the patch pocket.">
+          <span class="number">2</span><img draggable="false" src="assets/engineer.svg" alt="" width="288" height="312">
+          <strong>Engine suit</strong><span class="rack">Dock basket</span></button></li>
+        <li><button class="look" aria-pressed="false" data-note="Bring the side ties to the front and fan out the pleats.">
+          <span class="number">3</span><img draggable="false" src="assets/signal.svg" alt="" width="288" height="312">
+          <strong>Signal dress</strong><span class="rack">Starboard rail</span></button></li>
+        <li><button class="look" aria-pressed="false" data-note="Check that the silver clasp opens cleanly and the collar lies flat.">
+          <span class="number">4</span><img draggable="false" src="assets/fog.svg" alt="" width="288" height="312">
+          <strong>Fog cape</strong><span class="rack">Port rail</span></button></li>
+      </ol>
+      <div class="tools">
+        <p id="how">Select a costume to edit it. Move it one place at a time or drag it onto another costume to swap.</p>
+        <div><button id="earlier" disabled>Move earlier</button><button id="later">Move later</button></div>
+      </div>
+      <noscript>Enable JavaScript to move costumes and edit the cue sheet.</noscript>
+    </section>
+    <section id="edit" aria-labelledby="editor">
+      <div>
+        <h2 id="editor">Dressing notes</h2>
+        <p id="active" role="status">1 of 4, Pilot coat</p>
+      </div>
+      <label>Preset location
+        <select id="location"><option>Port rail</option><option>Starboard rail</option><option>Dock basket</option><option>Quick-change tent</option></select>
+      </label>
+      <label>What should the dresser prepare?
+        <textarea id="note" maxlength="240" rows="3"></textarea>
+      </label>
+    </section>
+    <section id="sheet" aria-labelledby="sheet-title">
+      <div>
+        <h2 id="sheet-title">Crew cue sheet</h2>
+        <p>Save the order and notes in this tab. Download a copy before reloading.</p>
+      </div>
+      <div class="exports"><button id="save">Save cue sheet</button><a id="file" download="night-ferry.txt" hidden>Download saved sheet</a>
+        <p role="status" id="state">No saved sheet yet.</p>
+      </div>
+      <details id="preview" hidden><summary>Read saved order</summary><pre></pre></details>
+    </section>
+  </main>
+  <footer><span>Pinrail wardrobe desk</span><a href="#rail">Back to costumes</a></footer>
+</body>
+</html>

@@ -1,0 +1,28 @@
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+body { margin:0; overflow-wrap:anywhere }
+h1,h2,h3,p,figure,dl,dd { margin:0 }
+button,a,input,select,summary { font:inherit; color:inherit; min-height:2.75rem; cursor:pointer; text-underline-offset:.24em }
+a { display:inline-flex; align-items:center }
+button:disabled { cursor:default }
+input,select { min-width:0; max-width:100% }
+:focus-visible { outline:.18rem solid currentColor; outline-offset:.18rem }
+svg { display:block; max-width:100% }
+body { background:radial-gradient(ellipse at 50% 20%,var(--df-wall-glow),var(--background) 64%); color:var(--foreground); font:1.05rem/1.75 Inter,system-ui,sans-serif }
+header,section { width:min(92%,82rem); margin:auto; display:grid; align-items:center; gap:2rem }
+header { grid-template-columns:1fr auto; padding:1rem 0; border-bottom:0.0625rem solid var(--border) }
+b { letter-spacing:-.045em; font-weight:500 }
+section { grid-template-columns:1fr 1.6fr 1fr; padding:clamp(2rem,5vw,5.5rem) 0 }
+h1 { font-size:clamp(2.75rem,4.7vw,5rem); line-height:1.02; font-weight:400; letter-spacing:-.075em; margin-bottom:1.5rem }
+h2 { font-size:1.45rem; letter-spacing:-.05em; font-weight:500; line-height:1.25 }
+figure { background:var(--df-sky); border:1.1rem solid var(--df-bezel); border-bottom-width:1.6rem; border-radius:.85rem; box-shadow:0 .22rem var(--df-bezel-shade),0 1.45rem 2rem var(--df-shadow),inset .5rem .5rem 1rem var(--df-shadow); outline:0.125rem solid var(--df-highlight) }
+svg { width:100% }
+#reading { font-size:1.3rem; padding:.8rem 0; margin:.65rem 0; border-block:0.0625rem solid var(--border); font-variant-numeric:tabular-nums }
+#saved { color:var(--muted-foreground) }
+[role=status] { font-weight:500; margin:.6rem 0 1.25rem }
+.controls { display:flex; flex-wrap:wrap; gap:.8rem }
+button { background:var(--card); color:var(--foreground); padding:.62rem 1rem; border:0.0625rem solid var(--border); border-bottom-width:0.1875rem; border-radius:var(--radius); box-shadow:inset 0 0.125rem var(--df-highlight) }
+button+button { background:var(--primary); color:var(--primary-foreground); box-shadow:none }
+button:disabled { background:var(--muted); color:var(--muted-foreground); box-shadow:none }
+article { max-width:64ch; width:90%; margin:2rem auto 4rem; line-height:1.9 } article p { margin:1rem 0 }
+@media(max-width:62rem){ section { grid-template-columns:minmax(0,1fr); max-width:33rem; gap:1.5rem } figure { width:min(100%,21rem); margin:auto } h1 { margin-bottom:.6rem } header { gap:.45rem; font-size:.95rem } h2 { font-size:1.22rem } .controls { gap:.5rem } button { padding:.6rem .75rem } }

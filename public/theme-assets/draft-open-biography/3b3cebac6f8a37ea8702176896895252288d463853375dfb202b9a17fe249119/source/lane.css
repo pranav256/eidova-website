@@ -1,0 +1,29 @@
+/* Hallmark · theme: Open Biography · shape: illustrated memoir · nav: reading links · footer: colophon · signature: changing elevation */
+/* Critique: keep the chapter and the evidence in one measure, letting the drawing extend past both. */
+:root{--ink:#303f34;--pane:#59695c;--wall:#f1e3c0;--loaf:#f4ba6b;--measure:37rem;--clear:transparent}
+:root[data-mode=dark]{--pane:#ffd389;--wall:#c5b390;--ink:#18201e}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+html.theme-kit{background:linear-gradient(100deg,var(--ob-sky),var(--ob-river))}
+body{margin:auto;max-width:56rem;background:var(--ob-paper);color:var(--foreground);padding:0 clamp(1rem,4vw,3rem);font:400 1rem/1.68 var(--font-sans)}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:.5rem 1.3rem;flex-wrap:wrap}
+header,footer{font-size:.95rem;padding:1rem 0;border-bottom:.0625rem solid var(--border)}
+footer{color:var(--muted-foreground);border-top:.0625rem solid var(--border)}
+a,button,summary,select{color:inherit;cursor:pointer;text-underline-offset:.25rem}
+a,button,select{display:inline-flex;align-items:center;min-height:2.8rem}
+header>a{font-weight:600;text-decoration:none}
+select,button{font:500 1rem var(--font-sans);background:var(--card);max-width:100%;border:.0625rem solid var(--muted-foreground);border-radius:.45rem;padding:.6rem .85rem}
+button[aria-pressed=true],button:hover{background:var(--primary);color:var(--primary-foreground)}
+button:active{box-shadow:inset 0 0 0 .16rem var(--ring)}
+:focus-visible{outline:.19rem solid var(--ring);outline-offset:.22rem}
+main{max-width:var(--measure);margin:clamp(2.4rem,5vw,4.5rem) auto}
+h1,h2,p,figure{margin:0;min-width:0;overflow-wrap:break-word}
+h1,h2{font-weight:500;letter-spacing:-.055em;line-height:1.09}
+h1{font-size:clamp(2.6rem,5.4vw,3.95rem)}h2{font-size:clamp(1.9rem,3vw,2.5rem)}
+p{margin-top:1rem}.intro,#trace,figcaption{color:var(--muted-foreground)}
+label{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;margin-top:1.4rem}
+figure{margin:1.65rem min(0px,max(-6rem,calc((var(--measure) - 88vw)/2))) 2rem}
+svg{display:block;width:100%;border-radius:.35rem}figcaption{margin-top:.45rem;text-align:right;font-size:.9rem}
+#elevation:not([data-year="1908"]) #hatch,[data-year="1908"] #loft,:is([data-year="1908"],[data-year="1942"]) #shed,#elevation:not([data-year="2025"]) #table{display:none}
+#next{margin:1rem 0 3rem;font-weight:600;color:var(--ob-route)}
+summary{padding:.95rem 0;font-weight:500}details{border-bottom:.0625rem solid var(--border)}details p{margin:0 0 1.4rem}#objects h2{margin-bottom:.7rem}

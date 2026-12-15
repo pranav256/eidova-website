@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-tiny-practice",
+  "title": "Eidova Tiny Practice",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Understory",
+    "audience": "Beginning sketchers on a short woodland walk",
+    "purpose": "Practise observing the edges, veins and shadows of a single fallen leaf",
+    "primaryAction": "Record one observation per drawing and export a text notebook"
+  },
+  "design": {
+    "summary": "A folded field notebook pairs an illustrated leaf with three timed drawing prompts. Each study keeps its own draft while the walker switches between them.",
+    "composition": [
+      "A field index sits beside a cream drawing sheet. Different layers of the ink study gain emphasis as the selected exercise changes.",
+      "The ruled writing area records a single revision per exercise. A notebook below gathers the observations for download.",
+      "Eidova places Home and catalog introductions in a wide margin beside a printed sheet. Dashed rules and an open footer organise the reading order."
+    ],
+    "typography": {
+      "body": "Local Inter Latin at regular weight with generous leading",
+      "display": "Inter semibold set close in the narrow left margin"
+    },
+    "palette": {
+      "Paper": "#f7f5ef",
+      "Ink": "#282e27",
+      "Forest": "#344f40",
+      "Sheet": "#fffdf7",
+      "Leaf": "#e4ebd8"
+    },
+    "materials": [
+      "A double rule edges the notebook and dashed lines mark detachable sections.",
+      "The uncoated paper palette has a deep evergreen host appearance."
+    ],
+    "useCases": [
+      "Field sketchbooks",
+      "Museum education",
+      "Short independent drawing classes"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Understory | A drawing walk"
+    }
+  ],
+  "files": [
+    {
+      "path": "APACHE.txt",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "DESIGN.md",
+      "bytes": 1379,
+      "sha256": "3147ad0815c1b7051c1e0cdea06dfb66624f2f5e4dcfedecfb9fce578cdba482",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "FONT.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "REFERENCE.txt",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "SETUP.md",
+      "bytes": 664,
+      "sha256": "031b75461d863f0e43dbddb7fe9b2d1109b0a836a91aaae737aa2b5a1539c415",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 6113,
+      "sha256": "1bcf2ec3f9dde8e64c29aeab7a33b14fd23432164744b76c2cdfefb0a6abc170",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 7345,
+      "sha256": "14d9212814816ef128475af5967f541d928ae2f82dc5b6b8ce3abe41dd5dd210",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "inter-400.woff2",
+      "bytes": 23664,
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "inter-600.woff2",
+      "bytes": 24452,
+      "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 4303,
+      "sha256": "473467e0d526aa20e5c459408f71d2df7bff1483107fe1a591824be21349af0c",
+      "mimeType": "application/json",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": [
+      "inter-400.woff2",
+      "inter-600.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted field studies, illustration and adapter",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "eidova.css",
+      "SETUP.md",
+      "DESIGN.md",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/draft-tiny-practice/licenses/original/LICENSE",
+        "license": "Apache-2.0",
+        "files": [
+          "APACHE.txt"
+        ],
+        "notices": [
+          "APACHE.txt"
+        ],
+        "note": "Reference license retained separately. No original component implementation is shipped."
+      },
+      {
+        "source": "design://eidova/design-templates/draft-tiny-practice",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "REFERENCE.txt"
+        ],
+        "note": "Tiny Practice warm paper, forest ink and Inter typography. Only design characteristics inform this original site. The catalog identifies the reference as MIT."
+      },
+      {
+        "source": "Inter",
+        "license": "OFL-1.1",
+        "files": [
+          "inter-400.woff2",
+          "inter-600.woff2"
+        ],
+        "notices": [
+          "FONT.txt"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "inter-400.woff2",
+        "author": "Inter project authors",
+        "license": "OFL-1.1",
+        "source": "Bundled Inter Latin subset from draft-tiny-practice",
+        "notice": "FONT.txt"
+      },
+      {
+        "path": "inter-600.woff2",
+        "author": "Inter project authors",
+        "license": "OFL-1.1",
+        "source": "Bundled Inter Latin subset from draft-tiny-practice",
+        "notice": "FONT.txt"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "REFERENCE.txt",
+      "APACHE.txt",
+      "FONT.txt"
+    ],
+    "redistributionNotes": "Original Understory website and Eidova presentation released under MIT. Preserve LICENSE.txt, REFERENCE.txt, APACHE.txt, FONT.txt when redistributing. No upstream demo code or imagery is included."
+  },
+  "revision": "347b2a1bfd0c549f85672fa97227cfb0cf66d54ccd1ddeff52535f89f1af8117",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 62971,
+    "sha256": "cc1cbcd879fa141e4e7b2525d1a854161264e5356f5a85b9db6e42ad2acee579",
+    "mimeType": "application/gzip"
+  }
+}

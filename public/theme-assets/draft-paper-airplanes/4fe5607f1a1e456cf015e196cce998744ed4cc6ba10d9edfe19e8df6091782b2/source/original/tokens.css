@@ -1,0 +1,500 @@
+/* Authored folded-document materials. Import components.css first; fonts belong to the host. */
+.theme-kit[data-design="paper-airplanes"] {
+  color-scheme: light;
+  --background: #e3dace;
+  --foreground: #332b25;
+  --card: #faf7ed;
+  --card-foreground: #332b25;
+  --popover: #faf7ed;
+  --popover-foreground: #332b25;
+  --primary: #56362d;
+  --primary-foreground: #fff8eb;
+  --secondary: #eee7da;
+  --secondary-foreground: #493b31;
+  --muted: #ded5c7;
+  --muted-foreground: #695e53;
+  --accent: #e9e0d0;
+  --accent-foreground: #332b25;
+  --border: #a99c8d;
+  --input: #fffdf5;
+  --ring: #904431;
+  --destructive: #a63232;
+  --destructive-foreground: #fff9ed;
+  --radius: .125rem;
+  --pa-sheet-edge: #c9bcaa;
+  --pa-fold: #dfd3bf;
+  --pa-fold-light: #fffdf5;
+  --pa-score: #998874;
+  --pa-shadow: #4e382535;
+  --pa-soft-shadow: #4e382519;
+  --pa-highlight: #fffaf099;
+  --pa-desk-shade: #9f856a24;
+  --pa-spine: #3b2924;
+  --pa-spine-ink: #fff0dc;
+  --pa-spine-muted: #d0beaa;
+  --pa-spine-line: #7e6758;
+  --pa-active: #385646;
+  --pa-review: #833c3b;
+  --pa-hold: #6a5745;
+  background-color: var(--background);
+  background-image: radial-gradient(ellipse at 48% 0, var(--pa-highlight), transparent 64%), linear-gradient(105deg, transparent 70%, var(--pa-desk-shade));
+  color: var(--foreground);
+}
+
+.theme-kit[data-design="paper-airplanes"][data-mode="dark"] {
+  color-scheme: dark;
+  --background: #211c19;
+  --foreground: #f0e5d3;
+  --card: #342c26;
+  --card-foreground: #f0e5d3;
+  --popover: #342c26;
+  --popover-foreground: #f0e5d3;
+  --primary: #eddbc0;
+  --primary-foreground: #35251d;
+  --secondary: #46392e;
+  --secondary-foreground: #f0e5d3;
+  --muted: #44392f;
+  --muted-foreground: #c4b6a3;
+  --accent: #4d3d30;
+  --accent-foreground: #f0e5d3;
+  --border: #887969;
+  --input: #2a241f;
+  --ring: #e6b78d;
+  --destructive: #ffb1a3;
+  --destructive-foreground: #40231e;
+  --pa-sheet-edge: #675746;
+  --pa-fold: #514233;
+  --pa-fold-light: #71614d;
+  --pa-score: #9e886e;
+  --pa-shadow: #0000008c;
+  --pa-soft-shadow: #00000050;
+  --pa-highlight: #a78a6b10;
+  --pa-desk-shade: #0000002b;
+  --pa-spine: #191310;
+  --pa-spine-ink: #f1dfc6;
+  --pa-spine-muted: #c9b69c;
+  --pa-spine-line: #72604d;
+  --pa-active: #b7d1b8;
+  --pa-review: #edb8a9;
+  --pa-hold: #d6c298;
+}
+
+.theme-kit[data-design="paper-airplanes"] .tk-card {
+  position: relative;
+  isolation: isolate;
+  border: 1px solid var(--pa-sheet-edge);
+  border-radius: .125rem;
+  background: linear-gradient(118deg, transparent 73%, var(--pa-soft-shadow) 140%), var(--card);
+  box-shadow: 0 .0625rem .125rem var(--pa-soft-shadow), .25rem .5rem .75rem -.375rem var(--pa-shadow);
+}
+.theme-kit[data-design="paper-airplanes"] .tk-card-header {
+  padding-top: 1.5rem;
+}
+.theme-kit[data-design="paper-airplanes"] .tk-card-footer {
+  position: relative;
+  border-top: 1px solid var(--pa-sheet-edge);
+  background: linear-gradient(154deg, transparent calc(50% - .04rem), var(--pa-sheet-edge) 50%, transparent calc(50% + .04rem)) left bottom / 50% 100% no-repeat, linear-gradient(206deg, transparent calc(50% - .04rem), var(--pa-sheet-edge) 50%, transparent calc(50% + .04rem)) right bottom / 50% 100% no-repeat;
+}
+.theme-kit[data-design="paper-airplanes"] .sp-project-card {
+  border-bottom-right-radius: 1.875rem;
+  background: linear-gradient(135deg, var(--card) 0 72%, color-mix(in srgb, var(--card) 94%, var(--pa-fold)) 100%);
+}
+.theme-kit[data-design="paper-airplanes"] .sp-project-card::after {
+  content: "";
+  position: absolute;
+  right: -.0625rem;
+  bottom: -.0625rem;
+  width: 1.875rem;
+  height: 1.875rem;
+  background: linear-gradient(135deg, var(--pa-fold-light) 0 46%, var(--pa-score) 49%, var(--background) 53%);
+  border-top-left-radius: .25rem;
+  border-bottom-right-radius: 1.75rem;
+  box-shadow: -.1875rem -.1875rem .375rem -.1875rem var(--pa-shadow);
+  transform-origin: bottom right;
+  transition: transform .24s ease, box-shadow .24s ease;
+  pointer-events: none;
+}
+.theme-kit[data-design="paper-airplanes"] .sp-project-card:is(:hover, :focus-within)::after {
+  transform: perspective(6rem) rotateX(-20deg) rotateY(15deg);
+  box-shadow: -.3125rem -.3125rem .5rem -.125rem var(--pa-shadow);
+}
+.theme-kit[data-design="paper-airplanes"] .sp-project-card .tk-card-header {
+  padding-top: 1.25rem;
+  border-bottom: 1px solid var(--pa-sheet-edge);
+  padding-bottom: .75rem;
+}
+.theme-kit[data-design="paper-airplanes"] .sp-project-number {
+  color: var(--pa-review);
+  letter-spacing: .04em;
+}
+.theme-kit[data-design="paper-airplanes"] .sp-project-card .tk-card-footer {
+  padding-right: 2.25rem;
+}
+.theme-kit[data-design="paper-airplanes"] .sp-project-card .tk-stamp {
+  border: 0;
+  border-bottom: 1px solid var(--pa-score);
+  padding: .125rem 0;
+  color: var(--muted-foreground);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.theme-kit[data-design="paper-airplanes"] .tk-button {
+  position: relative;
+  border: 1px solid color-mix(in srgb, var(--primary) 82%, var(--foreground));
+  border-radius: 2.5rem;
+  background: linear-gradient(172deg, color-mix(in srgb, var(--primary) 84%, var(--pa-fold-light)), var(--primary) 74%);
+  color: var(--primary-foreground);
+  box-shadow: inset 0 .0625rem 0 #ffffff26, 0 .125rem .1875rem var(--pa-soft-shadow);
+  transition: background .18s ease, border-color .18s ease, box-shadow .18s ease;
+}
+.theme-kit[data-design="paper-airplanes"] .tk-button:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--primary) 90%, var(--foreground));
+  box-shadow: inset 0 .0625rem 0 #ffffff26, 0 .1875rem .3125rem var(--pa-shadow);
+  filter: none;
+}
+.theme-kit[data-design="paper-airplanes"] .tk-button:active:not(:disabled) {
+  transform: none;
+  box-shadow: inset 0 .125rem .1875rem var(--pa-shadow);
+}
+.theme-kit[data-design="paper-airplanes"] .tk-button[data-variant="secondary"] {
+  color: var(--secondary-foreground);
+  border-color: var(--border);
+  background: linear-gradient(175deg, var(--card), var(--secondary));
+}
+.theme-kit[data-design="paper-airplanes"] .tk-button[data-variant="secondary"]:hover:not(:disabled),
+.theme-kit[data-design="paper-airplanes"] .tk-button[data-variant="secondary"][aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--foreground);
+  color: var(--accent-foreground);
+}
+.theme-kit[data-design="paper-airplanes"] .tk-button[data-variant="quiet"] {
+  color: var(--foreground);
+  border-color: transparent;
+  background: none;
+  box-shadow: none;
+}
+.theme-kit[data-design="paper-airplanes"] .tk-button[data-variant="quiet"]:hover:not(:disabled) {
+  background: var(--accent);
+  border-color: var(--pa-sheet-edge);
+  color: var(--accent-foreground);
+  box-shadow: none;
+}
+.theme-kit[data-design="paper-airplanes"] .tk-button[data-variant="danger"] {
+  color: var(--destructive-foreground);
+  border-color: var(--destructive);
+  background: var(--destructive);
+}
+.theme-kit[data-design="paper-airplanes"] .tk-button[data-variant="danger"]:hover:not(:disabled) {
+  color: var(--destructive-foreground);
+  background: color-mix(in srgb, var(--destructive) 88%, var(--foreground));
+}
+.theme-kit[data-design="paper-airplanes"] .tk-button:disabled {
+  opacity: .55;
+  box-shadow: none;
+}
+.theme-kit[data-design="paper-airplanes"] .tk-button[aria-busy="true"]::before {
+  width: .875rem;
+  height: .75rem;
+  border: 0;
+  border-radius: 0;
+  background: currentColor;
+  clip-path: polygon(0 0, 100% 50%, 0 100%, 28% 50%);
+  animation: pa-signal 1s ease-in-out infinite alternate;
+}
+
+.theme-kit[data-design="paper-airplanes"] :is(.tk-input, .tk-select, .tk-textarea) {
+  border: 1px solid var(--border);
+  border-bottom: 2px solid var(--pa-score);
+  border-radius: .125rem .125rem .375rem .125rem;
+  background: linear-gradient(135deg, transparent calc(100% - .625rem), var(--pa-fold) calc(100% - .5625rem)) top right / .875rem .875rem no-repeat, var(--input);
+  box-shadow: inset .0625rem .125rem .25rem var(--pa-soft-shadow);
+  color: var(--foreground);
+}
+.theme-kit[data-design="paper-airplanes"] :is(.tk-input, .tk-select, .tk-textarea)::placeholder {
+  color: var(--muted-foreground);
+  opacity: 1;
+}
+.theme-kit[data-design="paper-airplanes"] :is(.tk-input, .tk-select, .tk-textarea):hover:not(:disabled) {
+  border-color: var(--foreground);
+}
+.theme-kit[data-design="paper-airplanes"] :is(.tk-input, .tk-select, .tk-textarea):focus {
+  border-color: var(--ring);
+  box-shadow: inset .0625rem .125rem .25rem var(--pa-soft-shadow), 0 .125rem 0 var(--ring);
+}
+.theme-kit[data-design="paper-airplanes"] :is(.tk-input, .tk-select, .tk-textarea)[aria-invalid="true"] {
+  border-color: var(--destructive);
+  border-bottom-style: double;
+  box-shadow: 0 0 0 1px var(--destructive);
+}
+.theme-kit[data-design="paper-airplanes"] :is(.tk-input, .tk-select, .tk-textarea):disabled {
+  box-shadow: none;
+  opacity: .55;
+}
+.theme-kit[data-design="paper-airplanes"] .tk-select {
+  background: var(--input);
+}
+.theme-kit[data-design="paper-airplanes"] .tk-badge {
+  --pa-tag-ink: var(--pa-active);
+  border: 0;
+  border-bottom: 1px solid currentColor;
+  border-radius: 0;
+  background: none;
+  color: var(--pa-tag-ink);
+}
+.theme-kit[data-design="paper-airplanes"] .tk-badge[data-status="review"] { --pa-tag-ink: var(--pa-review); }
+.theme-kit[data-design="paper-airplanes"] .tk-badge[data-status="hold"] { --pa-tag-ink: var(--pa-hold); }
+.theme-kit[data-design="paper-airplanes"] .tk-badge::before {
+  width: .4375rem;
+  height: .4375rem;
+  border-radius: 0;
+  clip-path: polygon(0 0, 100% 50%, 0 100%, 25% 50%);
+}
+.theme-kit[data-design="paper-airplanes"] .tk-stamp {
+  border: 1px solid var(--border);
+  border-radius: .125rem;
+  background: var(--secondary);
+  color: var(--secondary-foreground);
+  letter-spacing: .03em;
+  text-transform: none;
+}
+
+.theme-kit[data-design="paper-airplanes"] .tk-tabs {
+  align-items: end;
+  border-bottom: 1px solid var(--pa-score);
+  padding-bottom: 0;
+}
+.theme-kit[data-design="paper-airplanes"] .tk-tabs>[role="tab"] {
+  border: 1px solid transparent;
+  border-bottom: 0;
+  border-radius: .5rem 1.25rem 0 0;
+  color: var(--muted-foreground);
+  background: var(--secondary);
+  margin-bottom: -.0625rem;
+}
+.theme-kit[data-design="paper-airplanes"] .tk-tabs>[role="tab"]:hover {
+  color: var(--foreground);
+  background: var(--accent);
+}
+.theme-kit[data-design="paper-airplanes"] .tk-tabs>[role="tab"][aria-selected="true"] {
+  border-color: var(--pa-score);
+  background: var(--card);
+  color: var(--foreground);
+  box-shadow: inset 0 .1875rem 0 var(--pa-review), 0 .0625rem 0 var(--card);
+}
+.theme-kit[data-design="paper-airplanes"] .tk-table-scroll {
+  border-top: 1px solid var(--pa-sheet-edge);
+}
+.theme-kit[data-design="paper-airplanes"] .tk-table th {
+  color: var(--muted-foreground);
+  background: var(--secondary);
+  border-bottom: 1px solid var(--pa-sheet-edge);
+  letter-spacing: .035em;
+}
+.theme-kit[data-design="paper-airplanes"] .tk-table td {
+  border-bottom: 1px dashed var(--pa-sheet-edge);
+}
+.theme-kit[data-design="paper-airplanes"] .tk-table tbody tr:hover {
+  background: var(--accent);
+  color: var(--accent-foreground);
+}
+.theme-kit[data-design="paper-airplanes"] .tk-progress,
+.theme-kit[data-design="paper-airplanes"] .tk-progress::-webkit-progress-bar {
+  height: .375rem;
+  border-radius: 0;
+  background: var(--muted);
+}
+.theme-kit[data-design="paper-airplanes"] .tk-progress::-webkit-progress-value {
+  border-radius: 0;
+  background: linear-gradient(135deg, var(--pa-review), color-mix(in srgb, var(--pa-review) 74%, var(--foreground)));
+}
+.theme-kit[data-design="paper-airplanes"] .tk-progress::-moz-progress-bar {
+  border-radius: 0;
+  background: var(--pa-review);
+}
+
+.theme-kit[data-design="paper-airplanes"] .tk-dialog {
+  position: fixed;
+  border: 1px solid var(--pa-sheet-edge);
+  border-top: .375rem solid var(--pa-review);
+  border-radius: .125rem .125rem 1.5rem .125rem;
+  padding: 1.75rem;
+  background: linear-gradient(135deg, transparent calc(100% - 1.25rem), var(--pa-fold) calc(100% - 1.1875rem)) bottom right / 2rem 2rem no-repeat, var(--card);
+  box-shadow: .375rem .75rem 1rem -.375rem var(--pa-shadow), 0 2.5rem 5rem var(--pa-shadow);
+  color: var(--card-foreground);
+}
+.theme-kit[data-design="paper-airplanes"] .tk-dialog::backdrop {
+  background: #20140dc4;
+  backdrop-filter: blur(3px);
+}
+.theme-kit[data-design="paper-airplanes"] .tk-dialog-header {
+  border-bottom: 1px solid var(--pa-sheet-edge);
+  padding-bottom: 1.125rem;
+}
+.theme-kit[data-design="paper-airplanes"] .tk-check>span:first-of-type {
+  border-radius: .0625rem .0625rem .3125rem .0625rem;
+  border-color: var(--pa-score);
+  background: var(--input);
+  box-shadow: inset .0625rem .125rem .125rem var(--pa-soft-shadow);
+}
+.theme-kit[data-design="paper-airplanes"] .tk-check input:checked+span {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--primary-foreground);
+}
+.theme-kit[data-design="paper-airplanes"] .tk-switch>span:first-of-type {
+  width: 2.375rem;
+  height: 1.375rem;
+  padding: .1875rem;
+  border-color: var(--pa-score);
+  background: var(--muted);
+  box-shadow: inset 0 .125rem .1875rem var(--pa-shadow);
+}
+.theme-kit[data-design="paper-airplanes"] .tk-switch>span:first-of-type::after {
+  width: .875rem;
+  height: .875rem;
+  border-radius: .0625rem .3125rem .0625rem .3125rem;
+  background: linear-gradient(135deg, var(--pa-fold-light) 46%, var(--pa-score) 48%, var(--pa-fold) 52%);
+  box-shadow: .0625rem .0625rem .125rem var(--pa-shadow);
+}
+.theme-kit[data-design="paper-airplanes"] .tk-switch input:checked+span {
+  border-color: var(--primary);
+  background: var(--primary);
+}
+.theme-kit[data-design="paper-airplanes"] .tk-switch input:checked+span::after {
+  transform: translateX(1rem);
+  background: linear-gradient(135deg, var(--primary-foreground) 46%, var(--pa-score) 48%, var(--pa-fold-light) 52%);
+}
+.theme-kit[data-design="paper-airplanes"] .tk-switch input { width: 2.375rem; height: 1.375rem; }
+.theme-kit[data-design="paper-airplanes"] .tk-alert {
+  border: 1px solid var(--pa-sheet-edge);
+  border-left: .25rem solid var(--pa-active);
+  border-radius: .125rem;
+  background: var(--card);
+  color: var(--card-foreground);
+  box-shadow: .125rem .25rem .5rem -.125rem var(--pa-soft-shadow);
+}
+.theme-kit[data-design="paper-airplanes"] .tk-alert[data-status="error"] {
+  border-left-color: var(--destructive);
+  border-top-color: var(--pa-sheet-edge);
+  border-right-color: var(--pa-sheet-edge);
+  border-bottom-color: var(--pa-sheet-edge);
+}
+
+.theme-kit[data-design="paper-airplanes"] .sp-topbar {
+  background: var(--card);
+  border-color: var(--pa-sheet-edge);
+  box-shadow: 0 .125rem .25rem var(--pa-soft-shadow);
+}
+.theme-kit[data-design="paper-airplanes"] .sp-mark {
+  border-radius: .0625rem .5rem .0625rem .5rem;
+  background: var(--pa-spine);
+  color: var(--pa-spine-ink);
+  box-shadow: inset 0 .0625rem .125rem #0007, 0 .0625rem 0 var(--pa-fold-light);
+}
+.theme-kit[data-design="paper-airplanes"] .tk-sidebar {
+  --foreground: var(--pa-spine-ink);
+  --muted-foreground: var(--pa-spine-muted);
+  --border: var(--pa-spine-line);
+  --accent: #5b4233;
+  --accent-foreground: var(--pa-spine-ink);
+  --ring: #efcba3;
+  background: linear-gradient(90deg, #0003 0, transparent .5rem), var(--pa-spine);
+  color: var(--pa-spine-ink);
+  border-right: .3125rem double var(--pa-spine-line);
+}
+.theme-kit[data-design="paper-airplanes"] .sp-workspace-icon {
+  border-radius: .0625rem;
+  background: transparent;
+  border-color: var(--pa-spine-line);
+  box-shadow: inset 0 0 0 .1875rem var(--pa-spine), inset 0 0 0 .25rem var(--pa-spine-line);
+}
+.theme-kit[data-design="paper-airplanes"] .tk-sidebar nav button {
+  border-radius: .0625rem 1.25rem 1.25rem .0625rem;
+  color: var(--pa-spine-muted);
+}
+.theme-kit[data-design="paper-airplanes"] .tk-sidebar nav button:hover {
+  background: #6a5042;
+  color: var(--pa-spine-ink);
+}
+.theme-kit[data-design="paper-airplanes"] .tk-sidebar nav button[aria-current="page"] {
+  background: linear-gradient(135deg, #eadac1, #fff1d9);
+  border-color: #e6d2b5;
+  box-shadow: .125rem .1875rem .25rem #0005;
+  color: #3b2924;
+}
+.theme-kit[data-design="paper-airplanes"] .sp-pinned { border-radius: .0625rem; }
+.theme-kit[data-design="paper-airplanes"] .sp-pin-dot {
+  height: .5rem;
+  border-radius: 0;
+  background: var(--pa-spine-muted);
+  clip-path: polygon(0 0, 100% 50%, 0 100%, 24% 50%);
+}
+.theme-kit[data-design="paper-airplanes"] .sp-heading h1 {
+  text-shadow: 0 .0625rem 0 var(--pa-fold-light), 0 -.0625rem 0 var(--pa-soft-shadow);
+}
+.theme-kit[data-design="paper-airplanes"] .sp-stat-strip {
+  padding: 1.25rem;
+  background: var(--secondary);
+  border: 1px solid var(--pa-sheet-edge);
+  border-radius: .125rem;
+  box-shadow: inset 0 .125rem .1875rem var(--pa-soft-shadow);
+}
+.theme-kit[data-design="paper-airplanes"] .sp-avatar,
+.theme-kit[data-design="paper-airplanes"] .sp-stat-avatars i {
+  border-radius: .125rem .5rem .125rem .5rem;
+  background: var(--secondary);
+  color: var(--secondary-foreground);
+  border-color: var(--pa-score);
+}
+.theme-kit[data-design="paper-airplanes"] .sp-state-strip {
+  border-top-style: dashed;
+  border-bottom-style: dashed;
+  border-color: var(--pa-sheet-edge);
+}
+.theme-kit[data-design="paper-airplanes"] .sp-details {
+  border-color: var(--pa-sheet-edge);
+  border-radius: .125rem .125rem .75rem .125rem;
+  background: linear-gradient(135deg, transparent calc(100% - .75rem), var(--pa-fold) calc(100% - .6875rem)) bottom right / 1.25rem 1.25rem no-repeat, var(--card);
+  box-shadow: 0 .1875rem .3125rem var(--pa-soft-shadow);
+}
+.theme-kit[data-design="paper-airplanes"] .sp-details[open] {
+  border-color: var(--pa-score);
+}
+.theme-kit[data-design="paper-airplanes"] .sp-activity-dot {
+  border-radius: 0;
+  background: var(--pa-review);
+  clip-path: polygon(0 0, 100% 50%, 0 100%, 24% 50%);
+}
+.theme-kit[data-design="paper-airplanes"] .sp-empty>svg {
+  color: var(--pa-review);
+}
+.theme-kit[data-design="paper-airplanes"] .sp-footer {
+  border-top: 1px solid var(--pa-score);
+  box-shadow: 0 -.0625rem 0 var(--pa-fold-light);
+}
+.theme-kit[data-design="paper-airplanes"] .sp-footer>span:last-child {
+  text-shadow: 0 .0625rem 0 var(--pa-fold-light);
+}
+.theme-kit[data-design="paper-airplanes"] .sp-toast {
+  box-shadow: .1875rem .375rem .75rem var(--pa-shadow);
+}
+@keyframes pa-signal { from { opacity: .4; } to { opacity: 1; } }
+@media (max-width: 1100px) {
+  .theme-kit[data-design="paper-airplanes"] .sp-project-card .tk-card-footer { flex-wrap: wrap; }
+}
+@media (max-width: 760px) {
+  .theme-kit[data-design="paper-airplanes"] .tk-sidebar {
+    border-right: 0;
+    border-bottom: .25rem double var(--pa-spine-line);
+  }
+  .theme-kit[data-design="paper-airplanes"] .tk-sidebar nav button { border-radius: .125rem .75rem .75rem .125rem; }
+  .theme-kit[data-design="paper-airplanes"] .sp-stat-strip { padding: 1.125rem; }
+  .theme-kit[data-design="paper-airplanes"] .sp-stat-strip>div { padding-right: 0; padding-left: 1rem; }
+  .theme-kit[data-design="paper-airplanes"] .sp-project-card .tk-card-footer { flex-wrap: nowrap; }
+  .theme-kit[data-design="paper-airplanes"] .sp-project-card .tk-card-header { padding-top: 1.25rem; }
+  .theme-kit[data-design="paper-airplanes"] .tk-dialog { padding: 1.375rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .theme-kit[data-design="paper-airplanes"] .sp-project-card::after { transform: none !important; }
+}

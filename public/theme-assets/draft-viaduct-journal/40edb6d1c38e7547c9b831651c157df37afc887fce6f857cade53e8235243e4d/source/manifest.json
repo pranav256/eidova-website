@@ -1,0 +1,28 @@
+{
+  "schemaVersion":1,"id":"draft-viaduct-journal","title":"Viaduct Journal","classification":"website","status":"implemented",
+  "concept":{"name":"Crossing Notes · The lime road","audience":"Walkers curious about industrial landscapes and railway architecture","purpose":"Explore the stone trade along an illustrated fictional valley route.","primaryAction":"Choose a starting point and follow the stops in walking order."},
+  "design":{
+    "summary":"A railway crosses a broad band of engraved arches above a reversible walking itinerary. Changing the start recalculates the distances and puts the four industrial history notes in the same order as the walk.",
+    "composition":["A centred title introduces the crossing and its hillside panorama.","The mill and quarry choices face a column of cumulative distances.","The reading strip becomes a single path on phones. Eidova repeats the arches at the foot of its pages."],
+    "typography":{"body":"Inter 400 for route notes","display":"Closely tracked Inter 500 and a 600 publication name","mono":"Tabular Inter numerals for distances"},
+    "palette":{"paper":"#f4f0e5","ink":"#33382e","hill":"#d5dbbf","sun":"#d3b379","action":"#394a34"},
+    "materials":["Fine masonry lines run behind a row of dark arch profiles.","Double rules separate the route from four short readings."],
+    "useCases":["Heritage trails","Railway museum guides","Illustrated architectural journals"]
+  },
+  "entrypoint":"index.html","pages":[{"path":"index.html","title":"The lime road | Crossing Notes"}],
+  "files":["index.html","walk.css","eidova.css","DESIGN.md","SETUP.md","NOTICE.txt","LICENSE","THIRD_PARTY_NOTICES.txt","fonts.css","assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2","licenses/original/LICENSE","licenses/Inter-LICENSE.txt","licenses/lucide-react-LICENSE.txt","licenses/react-LICENSE.txt","licenses/react-dom-LICENSE.txt"],
+  "siteTheme":{"layout":"editorial","css":"eidova.css","fonts":["assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2"]},
+  "documentation":{"setup":"SETUP.md","design":"DESIGN.md"},
+  "provenance":{
+    "author":"Eidova contributors, AI-assisted original drawing, route and adapter","license":"MIT",
+    "authored":["index.html","walk.css","eidova.css","DESIGN.md","SETUP.md","NOTICE.txt"],
+    "upstream":[{"source":"content/eidova/design-templates/draft-viaduct-journal","license":"MIT kit with original Apache-2.0 catalog notice","files":["fonts.css"],"notices":["LICENSE","THIRD_PARTY_NOTICES.txt","licenses/original/LICENSE"],"note":"The original Viaduct Journal light and dark colours inform the sky, hills and navigation."}],
+    "assets":[
+      {"path":"assets/inter-latin-400-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt", "source": "draft-viaduct-journal/assets/inter-latin-400-normal.woff2"},
+      {"path":"assets/inter-latin-500-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt", "source": "draft-viaduct-journal/assets/inter-latin-500-normal.woff2"},
+      {"path":"assets/inter-latin-600-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt", "source": "draft-viaduct-journal/assets/inter-latin-600-normal.woff2"}
+    ],
+    "retainedNotices":["NOTICE.txt","LICENSE","THIRD_PARTY_NOTICES.txt","licenses/original/LICENSE","licenses/Inter-LICENSE.txt","licenses/lucide-react-LICENSE.txt","licenses/react-LICENSE.txt","licenses/react-dom-LICENSE.txt"],
+    "redistributionNotes":"Keep all supplied license notices and the Inter license with the illustrated route."
+  }
+}

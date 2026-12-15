@@ -1,0 +1,59 @@
+/* Hallmark · theme: Margin Board (by request) · shape: app screen · nav: work rail · footer: index · signature: staggered pattern table */
+/* Critique: offset the image mounts, keeping reading order and the actual navigation stationary. */
+@font-face { font-family:PinrailInter; src:url('assets/inter-latin-400-normal.woff2') format('woff2'); font-weight:400; font-display:swap }
+@font-face { font-family:PinrailInter; src:url('assets/inter-latin-500-normal.woff2') format('woff2'); font-weight:500; font-display:swap }
+@font-face { font-family:PinrailInter; src:url('assets/inter-latin-600-normal.woff2') format('woff2'); font-weight:600; font-display:swap }
+.site-theme-frame[data-site-theme='draft-margin-board'] {
+  --site-background:#111216; --site-surface:#1b1d23; --site-ink:#f5f3ee; --site-muted:#aeb1bb; --site-rule:#5d606a; --site-action:#d8ff43; --site-action-ink:#12130e;
+  --rail-grid:#ffffff12; --rail-shadow:#0009; --rail-input:#17191f; --rail-clear:transparent; --rail-violet:#a880ff; --rail-orange:#ff7b45; --rail-blue:#64b5ff;
+  --site-font:PinrailInter,system-ui,sans-serif; --site-display:var(--site-font); --site-gutter:clamp(1rem,3vw,3rem); --site-section-gap:clamp(1.8rem,3vw,3rem);
+  --font-sans:var(--site-font); --font-display:var(--site-display); --background:var(--site-background); --foreground:var(--site-ink); --card:var(--site-surface); --card-foreground:var(--site-ink);
+  --primary:var(--site-action); --primary-foreground:var(--site-action-ink); --border:var(--site-rule); --input:var(--rail-input); --muted-foreground:var(--site-muted); --muted:var(--site-surface); --ring:var(--site-action);
+  background:var(--site-background); color:var(--site-ink); font:400 1rem/1.55 var(--site-font); color-scheme:dark; overflow-wrap:anywhere;
+}
+.site-theme-frame[data-site-theme='draft-margin-board'][data-appearance='light'] {
+  --site-background:#eeeae3; --site-surface:#fffdf8; --site-ink:#17181d; --site-muted:#4f5056; --site-rule:#626168; --site-action:#3321a4; --site-action-ink:#fff; --rail-input:#fffdf8; --rail-grid:#17181d18; --rail-shadow:#18181d26; color-scheme:light;
+}
+@media (prefers-color-scheme:light) {
+  .site-theme-frame[data-site-theme='draft-margin-board'][data-appearance='system'] {
+    --site-background:#eeeae3; --site-surface:#fffdf8; --site-ink:#17181d; --site-muted:#4f5056; --site-rule:#626168; --site-action:#3321a4; --site-action-ink:#fff; --rail-input:#fffdf8; --rail-grid:#17181d18; --rail-shadow:#18181d26; color-scheme:light;
+  }
+}
+.site-theme-frame[data-site-theme='draft-margin-board'] {
+  & :focus-visible { outline:.2rem solid var(--site-action); outline-offset:.25rem }
+  & .site-theme-header { border-inline-end:.0625rem solid var(--site-rule) }
+  & .site-theme-main { grid-template-columns:minmax(0,1fr); max-width:91rem; align-content:start }
+  & .site-theme-hero { max-width:none; width:100%; border-bottom:0; padding:0 }
+  & .site-theme-main h1 { font:400 clamp(2.4rem,5vw,5.8rem)/1.02 var(--site-display); letter-spacing:-.06em; max-width:20ch }
+  & .site-theme-main h2 { font-weight:500; letter-spacing:-.04em }
+  & :is(button,.site-theme-button,select,input,.migration-link) { border-radius:.25rem }
+  & :is(select,input) { background:var(--rail-input); color:var(--site-ink); border:.0625rem solid var(--site-rule) }
+  & :is(.home-hero,[aria-label='Theme catalog']>ul) {
+    display:grid; grid-template-columns:minmax(0,1fr); gap:1.8rem; padding:var(--site-gutter); border:.0625rem solid var(--site-rule);
+    background-image:linear-gradient(var(--rail-grid) .0625rem,var(--rail-clear) .0625rem),linear-gradient(90deg,var(--rail-grid) .0625rem,var(--rail-clear) .0625rem);
+    background-size:1.75rem 1.75rem; background-color:var(--rail-input); box-shadow:inset 0 .2rem .6rem var(--rail-shadow)
+  }
+  & .home-hero { width:100%; min-height:auto; text-align:left; justify-items:start }
+  & .theme-wall { order:2; width:100%; height:clamp(13rem,23vw,23rem); margin:0 }
+  & .theme-wall-track img { padding:.45rem; background:var(--site-surface); border-radius:.25rem; box-shadow:.35rem .4rem 0 var(--rail-shadow) }
+  & [aria-label='Theme catalog']>ul { grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr)); align-items:start }
+  & [aria-label='Theme catalog']>ul>li { min-width:0; padding:.85rem; background:var(--site-surface); box-shadow:.35rem .4rem 0 var(--rail-shadow); border-top:.28rem solid var(--rail-violet) }
+  & [aria-label='Theme catalog']>ul>li:nth-child(3n+2) { border-color:var(--rail-orange) }
+  & [aria-label='Theme catalog']>ul>li:nth-child(3n) { border-color:var(--rail-blue) }
+  & .docs-layout { display:grid; grid-template-columns:minmax(0,1fr); gap:1.75rem }
+  & .docs-navigation { position:static; max-height:none; display:grid; gap:.6rem; grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr)); background:var(--site-surface); padding:1.25rem; border-block:.0625rem dashed var(--site-rule) }
+  & .site-theme-secondary { padding:var(--site-gutter); border:.0625rem solid var(--site-rule); box-shadow:.35rem .4rem 0 var(--rail-shadow); background:var(--site-surface) }
+  & .site-theme-footer { border-top:.0625rem dashed var(--site-rule) }
+  & .footer-top { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr)); gap:1rem }
+  & .footer-statement { grid-column:1/-1; font-size:1.3rem; max-width:50ch; text-align:left }
+  @media (min-width:68rem) {
+    & .site-theme-header .header-inner { align-items:stretch; width:100%; gap:2.25rem }
+    & .site-theme-header .header-actions { flex-wrap:wrap }
+    & .site-theme-header .desktop-navigation { border-block:.0625rem dashed var(--site-rule); padding-block:1rem; gap:.8rem }
+    & [aria-label='Theme catalog']>ul>li:nth-child(even) { margin-top:1.8rem }
+    &:is([data-page='setup'],[data-page='detail']) .site-theme-main:has(.site-theme-secondary) { grid-template-columns:minmax(0,1fr) minmax(0,1.45fr); align-items:start }
+    &:is([data-page='setup'],[data-page='detail']) .site-theme-primary { grid-column:1 }
+    &:is([data-page='setup'],[data-page='detail']) .site-theme-secondary { grid-column:2 }
+  }
+  @media (prefers-reduced-motion:reduce) { & .theme-wall-track { animation:none } }
+}

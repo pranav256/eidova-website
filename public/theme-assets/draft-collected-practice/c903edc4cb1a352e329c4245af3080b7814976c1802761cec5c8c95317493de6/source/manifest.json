@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-collected-practice",
+  "title": "Eidova Collected Practice",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Yearwood",
+    "audience": "Natural history visitors looking at annual growth",
+    "purpose": "Compare a decade of illustrated tree rings across three sample trees.",
+    "primaryAction": "Move the year slider to highlight matching rings and find the widest one."
+  },
+  "design": {
+    "summary": "Three taped study sheets hold irregular tree sections. A red band marks the same season on every sheet.",
+    "composition": [
+      "A quiet introduction gives way to three wood samples in a row.",
+      "A yellow note below the specimens names the leading tree. A short guide explains the measurements.",
+      "The host opens with a narrow heading and a panoramic strip. Its catalog hangs in three paper columns above the setup notes, with a yellow two-column footer."
+    ],
+    "typography": {
+      "body": "Inter,system-ui,sans-serif",
+      "display": "Inter,system-ui,sans-serif"
+    },
+    "palette": {
+      "background": "#f2efeb",
+      "ink": "#272927",
+      "surface": "#fffdfa",
+      "muted": "#62615b",
+      "rule": "#b1aaa0",
+      "action": "#343b32",
+      "actionInk": "#fffdfa"
+    },
+    "materials": [
+      "Paper collage",
+      "Translucent tape",
+      "End grain"
+    ],
+    "useCases": [
+      "Woodland museums",
+      "Tree ring exhibits",
+      "Nature teaching"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Yearwood | Reading tree rings"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "LICENSE.txt",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "eidova.css",
+    "fonts.css",
+    "index.html",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "script.js",
+    "styles.css",
+    "tokens.css"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original writing, diagrams and code",
+    "license": "MIT for authored work, OFL-1.1 for fonts",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-templates/draft-collected-practice",
+        "license": "MIT for the draft with original terms retained in licenses/original",
+        "files": [
+          "fonts.css",
+          "tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/original/LICENSE",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt"
+        ],
+        "note": "Collected Practice supplies the paper collage and tape tokens. The two appearance blocks are extracted from theme-lab/kit/collected-practice.css. Retained fonts and notices accompany the source."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-collected-practice/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-collected-practice/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-collected-practice/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt"
+    ],
+    "redistributionNotes": "Preserve the listed notices with Yearwood. The illustrations and interaction code are original to this edition."
+  }
+}

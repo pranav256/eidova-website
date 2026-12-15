@@ -1,0 +1,37 @@
+@font-face{font-family:passInter;font-style:normal;font-weight:400;font-display:swap;src:url('./assets/inter-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:passInter;font-style:normal;font-weight:500;font-display:swap;src:url('./assets/inter-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:passInter;font-style:normal;font-weight:600;font-display:swap;src:url('./assets/inter-latin-600-normal.woff2') format('woff2')}
+.site-theme-frame[data-site-theme='draft-folio-pass']{--site-background:#f2eae7;--site-ink:#302b31;--site-surface:#f5f2df;--site-muted:#685c66;--site-rule:#9b8f93;--site-action:#3d3d87;--site-action-ink:#fff;--site-font:passInter,system-ui,sans-serif;--site-display:var(--site-font);overflow-wrap:anywhere;color-scheme:light}
+.site-theme-frame[data-site-theme='draft-folio-pass'][data-appearance='dark']{--site-background:#211e26;--site-ink:#f0eade;--site-surface:#373329;--site-muted:#c0b2bd;--site-rule:#96838e;--site-action:#c8bdf6;--site-action-ink:#30234f;color-scheme:dark}
+@media(prefers-color-scheme:dark){.site-theme-frame[data-site-theme='draft-folio-pass'][data-appearance='system']{--site-background:#211e26;--site-ink:#f0eade;--site-surface:#373329;--site-muted:#c0b2bd;--site-rule:#96838e;--site-action:#c8bdf6;--site-action-ink:#30234f;color-scheme:dark}}
+.site-theme-frame[data-site-theme='draft-folio-pass'] :is(.site-theme-button,.migration-link,.connect-link,select){min-height:2.75rem;max-width:100%;height:auto;white-space:normal}
+.site-theme-frame[data-site-theme='draft-folio-pass'] :is(a,button,select,summary,input):focus-visible{outline:.16rem solid var(--site-ink);outline-offset:.2rem}
+.site-theme-frame[data-site-theme='draft-folio-pass'] :is(.connect-link,.migration-link-primary,.site-theme-button[aria-pressed='true']){background:var(--site-action);color:var(--site-action-ink);padding:.7rem 1rem}
+.site-theme-frame[data-site-theme='draft-folio-pass'] .site-theme-main{grid-template-columns:minmax(0,1fr)}
+.site-theme-frame[data-site-theme='draft-folio-pass'] .theme-wall{position:relative;inset:auto;width:100%;min-height:0;margin:0;overflow:hidden}
+.site-theme-frame[data-site-theme='draft-folio-pass'] .theme-wall-track{animation:none}
+.site-theme-frame[data-site-theme='draft-folio-pass'] .site-theme-header{border-block-end:.0625rem dashed var(--site-rule)}
+.site-theme-frame[data-site-theme='draft-folio-pass'] .site-theme-controls{padding-block:1rem;display:flex;flex-wrap:wrap;gap:.75rem}
+.site-theme-frame[data-site-theme='draft-folio-pass'] .home-hero{display:grid;grid-template-columns:minmax(0,1fr);min-height:auto;padding:1.5rem 0;gap:2rem}
+.site-theme-frame[data-site-theme='draft-folio-pass'] .home-hero-copy{max-width:48rem}
+.site-theme-frame[data-site-theme='draft-folio-pass'] h1{font:600 clamp(2.5rem,6vw,6rem)/1 var(--site-display)}
+.site-theme-frame[data-site-theme='draft-folio-pass'] .theme-wall{height:clamp(14rem,32vw,28rem);border-block:.12rem dashed var(--site-rule)}
+.site-theme-frame[data-site-theme='draft-folio-pass'] :is(.lustre-editions,.docs-layout,.migration-playground,.footer-top,[aria-label='Theme catalog']>ul){display:grid;grid-template-columns:minmax(0,1fr);gap:1.25rem}
+.site-theme-frame[data-site-theme='draft-folio-pass'] :is(.lustre-edition,.migration-setup,.resource-list > li,.site-theme-secondary,[aria-label='Theme catalog']>ul>li){background:var(--site-surface);border-radius:.25rem;border-top:.125rem dashed var(--site-rule);padding:1rem}
+.site-theme-frame[data-site-theme='draft-folio-pass'] .docs-navigation{position:static;border:.0625rem dashed var(--site-rule);padding:1rem}
+.site-theme-frame[data-site-theme='draft-folio-pass'] .migration-playground-list a{border-radius:.25rem;border:.0625rem dashed var(--site-rule)}
+.site-theme-frame[data-site-theme='draft-folio-pass'] :is(.site-theme-button,.connect-link,.migration-link-primary){border-radius:.25rem;border-block-end:.2rem solid var(--site-rule)}
+.site-theme-frame[data-site-theme='draft-folio-pass'] .site-theme-footer{border-top:.0625rem dashed var(--site-rule)}
+.site-theme-frame[data-site-theme='draft-folio-pass'] .site-theme-secondary{border-bottom:.4rem dotted var(--site-background)}
+@media(min-width:68rem){
+.site-theme-frame[data-site-theme='draft-folio-pass'] .home-hero{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
+.site-theme-frame[data-site-theme='draft-folio-pass'] :is(.lustre-editions,[aria-label='Theme catalog']>ul){grid-template-columns:repeat(2,minmax(0,1fr))}
+.site-theme-frame[data-site-theme='draft-folio-pass'] :is(.docs-layout,.migration-playground){grid-template-columns:17rem minmax(0,1fr)}
+.site-theme-frame[data-site-theme='draft-folio-pass'] .site-theme-footer .footer-top{grid-template-columns:repeat(3,minmax(0,1fr))}
+.site-theme-frame[data-site-theme='draft-folio-pass'] .site-theme-hero{grid-column:1/-1}
+.site-theme-frame[data-site-theme='draft-folio-pass']:is([data-page='setup'],[data-page='detail']) .site-theme-main{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+.site-theme-frame[data-site-theme='draft-folio-pass'] .site-theme-header{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,3fr);gap:2rem}
+.site-theme-frame[data-site-theme='draft-folio-pass'] .header-inner{display:flex;flex-wrap:wrap;gap:1rem}
+}
+
+.site-theme-frame[data-site-theme='draft-folio-pass'] .migration-playground-chooser .migration-filters :is(label,input[type='search']) { min-width:0; max-width:100% }

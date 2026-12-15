@@ -1,0 +1,27 @@
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+body { margin:0; overflow-wrap:anywhere }
+h1,h2,h3,p,figure,dl,dd { margin:0 }
+button,a,input,select,summary { font:inherit; color:inherit; min-height:2.75rem; cursor:pointer; text-underline-offset:.24em }
+a { display:inline-flex; align-items:center }
+button:disabled { cursor:default }
+input,select { min-width:0; max-width:100% }
+:focus-visible { outline:.18rem solid currentColor; outline-offset:.18rem }
+svg { display:block; max-width:100% }
+header,section,article { width:min(94%,82rem); margin:auto }
+header { display:flex; justify-content:space-between; align-items:center; padding:1rem .5rem; gap:1rem }
+strong { font-size:1.2rem; letter-spacing:-.05em }
+section { background:linear-gradient(0deg,var(--fi-art-floor) 0% 19%,transparent 19%),repeating-linear-gradient(90deg,transparent 0 16%,var(--fi-edge) 16% 16.45%),linear-gradient(45deg,var(--fi-art-wall),var(--fi-art-light)); display:grid; grid-template-columns:40% 60%; align-items:center; border-radius:1.2rem; overflow:hidden }
+figure { grid-column:2; grid-row:1 }
+svg { width:100% }
+section div { grid-row:1; grid-column:1; margin:2vw 0 2vw 3vw; background:color-mix(in srgb,var(--card) 88%,transparent); border:0.0625rem solid var(--fi-edge); border-radius:1rem; padding:clamp(1.4rem,3vw,3rem); backdrop-filter:blur(1rem); box-shadow:var(--fi-shadow) }
+small { letter-spacing:.08em; font-size:.875rem; color:var(--muted-foreground) }
+h1 { font-size:clamp(2.5rem,5.6vw,5.4rem); font-weight:500; line-height:.97; letter-spacing:-.075em; margin:1.6rem 0 1rem }
+p { font-size:1.05rem; max-width:55ch }
+[role=status] { margin:1.6rem 0 .75rem; font-weight:600 }
+nav { display:flex; gap:.65rem; flex-wrap:wrap }
+button { background:var(--primary); color:var(--primary-foreground); padding:.65rem 1rem; border:0; border-radius:var(--radius); flex:1 0 auto }
+button:last-child { width:100%; background:var(--card); color:var(--foreground); border:0.0625rem solid var(--border) }
+button:disabled { background:var(--muted); color:var(--muted-foreground) }
+article { padding:3rem 1rem } article p { margin:1rem 0 }
+@media(max-width:50rem){ section { display:flex; flex-direction:column; background-size:auto 85vw; background-repeat:no-repeat; background-color:var(--fi-art-floor) } section div { width:100%; margin:0; background:var(--card); border-radius:1rem 1rem 0 0 } figure { width:100% } h1 { margin:.8rem 0 } header { gap:.5rem } strong { font-size:1rem } }

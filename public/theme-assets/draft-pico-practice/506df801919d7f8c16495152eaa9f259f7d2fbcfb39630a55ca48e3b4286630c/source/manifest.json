@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-pico-practice",
+  "title": "Eidova Pico Practice",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Small Stops",
+    "audience": "Young readers and first-time editors",
+    "purpose": "Restore missing dialogue boundaries across a complete original passage, separating spoken words from narration and speaker tags.",
+    "primaryAction": "Place opening and closing quotation marks, check every line and read the resulting proof."
+  },
+  "design": {
+    "summary": "A friendly copy desk pairs a numbered cream manuscript with an editorial margin, orange quotation marks and a separate reading proof. An original lighthouse drawing introduces a whole-passage editing task.",
+    "composition": [
+      "An asymmetric introduction leads into a nine-line manuscript beside a narrow instruction margin.",
+      "Eighteen accessible quotation-mark toggles feed a live reading proof; line-specific review preserves the working copy.",
+      "Eidova uses a desktop navigation rail, offset opening copy and preview strip, a lead catalog feature and marginal Docs index; mobile returns to a single reading column."
+    ],
+    "typography": {
+      "body": "Inter,system-ui,sans-serif",
+      "display": "Inter,system-ui,sans-serif"
+    },
+    "palette": {
+      "background": "#f7fbfd",
+      "ink": "#192f39",
+      "surface": "#fffefa",
+      "muted": "#51636b",
+      "rule": "#8ba8b3",
+      "action": "#08607f",
+      "actionInk": "#fffefa",
+      "orange": "#ffac57"
+    },
+    "materials": [
+      "Cream practice sheet",
+      "Orange quotation-mark controls",
+      "Raised lower edge"
+    ],
+    "useCases": [
+      "Writing workshops",
+      "Reading exercises",
+      "Dialogue copy-editing practice"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Small Stops | The dialogue desk"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "LICENSE.txt",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "eidova.css",
+    "fonts.css",
+    "index.html",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "script.js",
+    "styles.css",
+    "tokens.css"
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original writing, diagrams and code",
+    "license": "MIT for authored work, OFL-1.1 for fonts",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-templates/draft-pico-practice",
+        "license": "MIT for the draft with original terms retained in licenses/original",
+        "files": [
+          "fonts.css",
+          "tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/original/LICENSE",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt"
+        ],
+        "note": "Pico Practice provides two modes, the Inter fonts and soft orange controls. Its former guide credits Studiyo."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-pico-practice/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-pico-practice/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-pico-practice/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt"
+    ],
+    "redistributionNotes": "Preserve the listed notices with Small Stops. The illustrations and interaction code are original to this edition."
+  }
+}

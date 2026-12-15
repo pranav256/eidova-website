@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>One Tenth | Vernier practice</title>
+  <meta name="description" content="A magnified steel ruler and sliding scale meet along a dark seam. Three illustrated stationery samples give readers a chance to work out the missing decimal digit.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+<header><strong>One Tenth</strong><a href="#lesson">Reading guide</a></header>
+<main><div class="lead"><div><h1>Read the ruler</h1><p>Find the lower mark that lines up exactly.</p></div>
+<label>Sample<select><option>Pencil</option><option>Eraser</option><option>Paper clip</option></select></label></div>
+<section id="gauge" aria-label="Vernier exercise"><div class="item"><svg viewBox="0 0 200 90" role="img" aria-labelledby="object"><title id="object">Pencil</title>
+<g stroke="var(--dark)" stroke-width="3" fill="var(--metal)" stroke-linejoin="round"><g class="sample"><path d="M9 45L45 28H183V62H45Z"/><path d="M9 45L24 39V51Z" fill="var(--dark)"/><path d="M45 29V61M46 40H183M46 51H183M151 28V62"/></g>
+<g class="sample" hidden><path d="M42 17H163L133 73H12Z"/><path d="M99 17L69 73H133L163 17Z" fill="var(--match)"/></g><path class="sample" hidden d="M60 43H143Q156 43 156 55T143 67H45Q25 67 25 45T45 23H149Q177 23 177 49T149 77H69" fill="none" stroke-width="7" stroke-linecap="round"/></g></svg><span id="whole"></span></div>
+<svg id="ruler" viewBox="0 0 660 225" aria-labelledby="scale" role="img"><title id="scale">Fixed and sliding scales</title><rect width="660" height="112" fill="var(--metal)"/><rect y="112" width="660" height="113" fill="var(--gap)"/><g id="marks"></g></svg>
+<div id="keys" role="group" aria-label="Pick a mark"></div><div class="readout"><strong id="result" role="status"></strong><button id="reset">Try again</button></div></section>
+<article id="lesson"><h2>How the scales work</h2><p>The lower zero points to the thickness. Read the whole millimetres at or just before that zero on the upper scale.</p><p>Ten lower divisions span nine upper ones. Each lower mark is a tenth shorter. The number at the matching mark gives the tenths to add.</p></article></main><footer><a href="#top">Samples</a></footer>
+</body>
+</html>

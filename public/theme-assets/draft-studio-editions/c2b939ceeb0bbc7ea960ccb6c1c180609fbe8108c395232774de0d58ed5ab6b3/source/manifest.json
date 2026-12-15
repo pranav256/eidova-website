@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-studio-editions",
+  "title": "Studio Editions",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Ink Turn Press · Night service",
+    "audience": "Print collectors and design students interested in two-colour screenprinting",
+    "purpose": "Follow the last train through three prints and compare the contribution of each ink.",
+    "primaryAction": "Isolate an ink across the series and open a caption to read the edition record."
+  },
+  "design": {
+    "summary": "A dark proof display holds a staircase, a tunnel and a signal yard. One ink selector changes all three sheets. The horizontal index below discloses sizes, paper choices and observations from the press.",
+    "composition": ["A narrow masthead leads to the full-width proof rack and its ink selector.","Clock times order the sheets. Each title links to its own expandable print record.","On phones a single column preserves the journey. Eidova pairs the dark image strip with numbered entries and inset reading panels."],
+    "typography": {"body":"Inter 400 at 1rem with 1.5 line height", "display":"Inter 500 for the title and 600 for the press name", "mono":"Tabular Inter figures for the train times"},
+    "palette": {"ground":"#efefeb","paper":"#fbfbf7","proof rack":"#171915","green":"#36513b","poppy":"#f74d31","indigo":"#34389e"},
+    "materials": ["Each SVG keeps the ink layers on its own sheet so the overprint changes with the paper colour.","Fine rules divide the print index from the solid green process section."],
+    "useCases": ["Small press edition archives","Screenprint workshops","Graphic design collections with linked object records"]
+  },
+  "entrypoint":"index.html",
+  "pages":[{"path":"index.html","title":"Night service | Ink Turn Press"}],
+  "files":["index.html","press.css","eidova.css","DESIGN.md","SETUP.md","NOTICE.txt","LICENSE","THIRD_PARTY_NOTICES.txt","fonts.css","assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2","licenses/original/LICENSE","licenses/Inter-LICENSE.txt","licenses/lucide-react-LICENSE.txt","licenses/react-LICENSE.txt","licenses/react-dom-LICENSE.txt"],
+  "siteTheme":{"layout":"editorial","css":"eidova.css","fonts":["assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2"]},
+  "documentation":{"setup":"SETUP.md","design":"DESIGN.md"},
+  "provenance":{
+    "author":"Eidova contributors, AI-assisted original prints, archive and adapter",
+    "license":"MIT",
+    "authored":["index.html","press.css","eidova.css","DESIGN.md","SETUP.md","NOTICE.txt"],
+    "upstream":[{"source":"content/eidova/design-templates/draft-studio-editions","license":"MIT for the kit, Apache-2.0 for the original catalog source","files":["fonts.css"],"notices":["LICENSE","THIRD_PARTY_NOTICES.txt","licenses/original/LICENSE"],"note":"The Studio Editions neutrals, accent and typography surround original SVG screenprints and edition records."}],
+    "assets":[
+      {"path":"assets/inter-latin-400-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt", "source": "draft-studio-editions/assets/inter-latin-400-normal.woff2"},
+      {"path":"assets/inter-latin-500-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt", "source": "draft-studio-editions/assets/inter-latin-500-normal.woff2"},
+      {"path":"assets/inter-latin-600-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt", "source": "draft-studio-editions/assets/inter-latin-600-normal.woff2"}
+    ],
+    "retainedNotices":["NOTICE.txt","LICENSE","THIRD_PARTY_NOTICES.txt","licenses/original/LICENSE","licenses/Inter-LICENSE.txt","licenses/lucide-react-LICENSE.txt","licenses/react-LICENSE.txt","licenses/react-dom-LICENSE.txt"],
+    "redistributionNotes":"Keep all supplied notices and Inter licensing alongside the illustrated collection. The dependency notices describe the upstream preview."
+  }
+}

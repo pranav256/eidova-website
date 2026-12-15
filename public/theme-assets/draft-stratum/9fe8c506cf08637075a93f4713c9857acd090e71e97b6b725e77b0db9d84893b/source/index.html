@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rift Ledger · Read a rock face</title>
+  <meta name="description" content="Work out when four events happened from the features they left in an illustrated quarry.">
+  <link rel="stylesheet" href="outcrop.css">
+  <script defer src="outcrop.js"></script>
+</head>
+<body>
+<main><header><span>Rift Ledger</span><span>Section 07 / Elder Quarry</span></header>
+<h1>What came first?</h1><p>Choose four events from oldest to youngest. Look for the rock that cuts through the others.</p>
+<figure><svg viewBox="0 0 900 245" role="img" aria-label="Sandstone under clay. A dark vein cuts both and ends below an unbroken limestone cap.">
+<defs><pattern id="grain" width="16" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1.7" fill="#845e32"/><circle cx="11" cy="12" r="1" fill="#845e32"/></pattern><pattern id="tile" width="68" height="18" patternUnits="userSpaceOnUse"><path d="M0 0H68V9H0M27 9V18" fill="none" stroke="#797961" stroke-width="1.4"/></pattern></defs>
+<path fill="#c6925c" d="M0 109H900V245H0Z"/><path fill="url(#grain)" d="M0 109H900V245H0Z"/>
+<path fill="#ae6345" d="M0 46H900V141Q760 117 574 150T208 142L0 178Z"/>
+<g stroke="#793e2f" fill="none" stroke-width="3"><path transform="translate(0 0)" d="M0 166L208 130Q390 168 574 138T900 129"/><path transform="translate(0 -15)" d="M0 166L208 130Q390 168 574 138T900 129"/><path transform="translate(0 -30)" d="M0 166L208 130Q390 168 574 138T900 129"/><path transform="translate(0 -45)" d="M0 166L208 130Q390 168 574 138T900 129"/></g>
+<path fill="#243e33" d="M387 245L444 181L414 138L505 43H564L451 148L493 189L440 245Z"/>
+<path fill="#dad3ae" d="M0 10L195 28L260 12L585 18L720 6L900 28V70H0Z"/><path fill="url(#tile)" d="M0 10L195 28L260 12L585 18L720 6L900 28V70H0Z"/>
+<path fill="none" stroke="#36584c" stroke-width="9" d="M0 10L195 28L260 12L585 18L720 6L900 28"/></svg>
+<figcaption>Sandstone lies under clay. The vein cuts both layers. Limestone covers its top.</figcaption></figure>
+<section aria-label="Timeline"><div id="events"><button>Clay</button><button>Limestone</button><button>Dark vein</button><button>Sandstone</button></div>
+<ol aria-label="Oldest to youngest"></ol><div class="tools"><button id="undo">Undo</button><button id="check">Check order</button><button id="clear">Clear order</button><output></output></div></section></main>
+</body>
+</html>

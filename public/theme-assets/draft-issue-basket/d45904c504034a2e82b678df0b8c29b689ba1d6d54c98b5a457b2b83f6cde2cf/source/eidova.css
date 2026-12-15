@@ -1,0 +1,33 @@
+@font-face{font-family:Eidova27;src:url('assets/inter-latin-400-normal.woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Eidova27;src:url('assets/inter-latin-600-normal.woff2');font-weight:600;font-display:swap}
+.site-theme-frame[data-site-theme='draft-issue-basket']{
+  --site-background:#f4f0e7;--site-ink:#28261f;--site-surface:#fffcf4;--site-action:#304978;--site-action-ink:#fffaf0;--site-muted:#686052;--site-rule:#958975;--site-font:Eidova27,Arial,sans-serif;--site-display:Georgia,serif;--site-gutter:clamp(1rem,4vw,4rem);--site-section-gap:clamp(2rem,4vw,4rem);color-scheme:light;
+  & .site-theme-header>header{position:static;display:block;min-height:0;padding:0}
+  & .header-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding:0}
+  & .header-inner .desktop-navigation{display:flex;flex-wrap:wrap;gap:.5rem;margin:0}
+  & .mobile-menu{display:none}
+  & .desktop-navigation a{display:inline-flex;align-items:center;min-height:2.8rem;padding:.5rem .75rem}
+  & .desktop-navigation a[aria-current='page']{text-decoration:underline;text-underline-offset:.28rem}
+  & :is(.site-theme-control-actions,.site-theme-appearance,.migration-filters,.home-actions){display:flex;align-items:center;flex-wrap:wrap;gap:.75rem}
+  & :is(.site-theme-button,.connect-link,.home-actions a){white-space:normal;min-height:2.8rem;height:auto;padding:.6rem 1rem;background:var(--site-action);color:var(--site-action-ink)}
+  & .home-hero{min-height:0;padding:0}
+  & .theme-wall{position:relative;inset:auto;width:100%;overflow:hidden}
+  & section[aria-label='Theme catalog']>ul{list-style:none;padding:0}
+  & section[aria-label='Theme catalog']>ul>li{min-width:0}
+  & .site-theme-header{padding:1.4rem;background:var(--site-surface);border-inline-end:.32rem double var(--site-rule)}& .site-theme-header .header-inner{display:grid;justify-content:stretch;gap:2rem}& .site-theme-header .desktop-navigation{display:grid;gap:.4rem;width:100%}& .desktop-navigation a{border-bottom:.08rem solid var(--site-rule);font-family:var(--site-display);font-size:1.35rem}& .site-theme-controls{display:grid;margin-top:2rem;gap:1rem}
+  & .home-hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;text-align:left;background:var(--site-surface);gap:2rem;padding:1.5rem}& .theme-wall{height:28rem;border-radius:.8rem;box-shadow:0 .3rem var(--site-rule)}& .site-theme-hero h1{font:400 clamp(2.8rem,5vw,5.5rem)/1.05 var(--site-display);letter-spacing:-.045em}
+  & section[aria-label='Theme catalog']>ul{display:block;counter-reset:entry}& section[aria-label='Theme catalog']>ul>li{display:grid;grid-template-columns:3.5rem minmax(0,1fr);gap:1.25rem;align-items:center;padding:1.5rem 0;border-bottom:.075rem solid var(--site-rule)}& section[aria-label='Theme catalog']>ul>li>*{grid-column:2}
+  & section[aria-label='Theme catalog']>ul>li:before{counter-increment:entry;content:counter(entry,decimal-leading-zero);font:italic 1.7rem var(--site-display);color:var(--site-action)}
+  & .docs-layout{grid-template-columns:minmax(10rem,1fr) minmax(0,3fr);border-block:.32rem double var(--site-rule);padding-block:2rem}& .docs-navigation{font-family:var(--site-display);border-inline-end:.35rem double var(--site-rule)}& .migration-playground{grid-template-columns:1fr}& .migration-playground-list{max-height:14rem;overflow:auto}
+  & .footer-top{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem;border-top:.22rem double var(--site-rule);padding-top:2rem}& .footer-statement{grid-column:1/-1}
+}
+.site-theme-frame[data-site-theme='draft-issue-basket'][data-appearance='dark']{--site-background:#221f1a;--site-ink:#f4ecdd;--site-surface:#2c2821;--site-action:#f1c080;--site-action-ink:#302010;--site-muted:#c3b7a4;--site-rule:#93836c;color-scheme:dark}
+@media(prefers-color-scheme:dark){.site-theme-frame[data-site-theme='draft-issue-basket'][data-appearance='system']{--site-background:#221f1a;--site-ink:#f4ecdd;--site-surface:#2c2821;--site-action:#f1c080;--site-action-ink:#302010;--site-muted:#c3b7a4;--site-rule:#93836c;color-scheme:dark}}
+@media(max-width:60rem){.site-theme-frame[data-site-theme='draft-issue-basket']{
+  & :is(.site-theme-header,.site-theme-main,.home-hero,.docs-layout,.migration-playground,.footer-top){grid-template-columns:minmax(0,1fr);gap:1.5rem}
+  & .theme-wall{grid-area:auto;height:16rem}
+  & .docs-navigation{position:static}
+  & .migration-playground-list{max-height:15rem;overflow:auto}
+  & section[aria-label='Theme catalog']>ul>li{grid-template-columns:minmax(0,1fr)}
+  & section[aria-label='Theme catalog']>ul>li>*{grid-column:auto}& .site-theme-header .desktop-navigation{display:flex}& .site-theme-header{border-inline-end:0;border-bottom:.25rem double var(--site-rule)}
+}}

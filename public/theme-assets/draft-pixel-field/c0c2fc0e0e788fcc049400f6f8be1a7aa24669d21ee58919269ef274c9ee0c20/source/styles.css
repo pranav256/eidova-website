@@ -1,0 +1,36 @@
+:root { --paper:var(--background); --panel:var(--card); --ink:var(--foreground); --quiet:var(--muted-foreground); --line:var(--border); --key:var(--primary); --on:var(--primary-foreground);  }
+* { box-sizing:border-box }
+html { font:100%/1.55 Inter,system-ui,sans-serif; color:var(--ink); background:var(--paper); color-scheme:dark }
+html[data-mode=light] { color-scheme:light }
+html[data-mode=dark] { color-scheme:dark }
+body { margin:0; font-family:Inter,system-ui,sans-serif }
+h1,h2,h3,p,figure,fieldset,dl,dd { margin:0 }
+button,a,input,select,textarea,summary { color:inherit; font:inherit; min-height:2.875rem }
+button,a,label,summary { display:inline-flex; align-items:center; cursor:pointer; min-height:2.875rem }
+button { justify-content:center }
+a { text-underline-offset:.25rem }
+button:enabled:hover,a:hover { text-decoration:underline; text-underline-offset:.25rem }
+button:disabled { opacity:.55; cursor:default }
+:focus-visible { outline:.1875rem solid var(--key); outline-offset:.25rem }
+body { width:min(92%,88rem); margin:auto }
+header,.controls,.steps { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap }
+header { padding-block:1rem; border-bottom:.125rem solid var(--line) }
+header strong,#position { font:600 1.125rem/1.5 'Courier New',monospace; color:var(--pf-ink) }
+h1 { font-size:clamp(2.625rem,5.8vw,6.25rem); letter-spacing:-.06em; line-height:1.1; margin:2rem 0 .75rem }
+main>p { font-size:1.125rem; color:var(--quiet) }
+section { display:grid; grid-template-columns:minmax(0,1.8fr) minmax(19rem,1fr); gap:clamp(1.5rem,3vw,3rem); margin:2rem 0 3rem; align-items:center }
+figure,.reader { border:.125rem solid var(--line); box-shadow:.5rem .5rem 0 var(--pf-edge) }
+svg { display:block; width:100% }
+.reader { padding:clamp(1.25rem,2.5vw,2.25rem); background:var(--panel) }
+.steps { gap:.5rem; margin-bottom:1.5rem }
+i { height:.625rem; background:var(--pf-grid); flex:1 }
+i.current { background:var(--key) }
+h2 { font-weight:600; font-size:clamp(1.625rem,2.6vw,2.875rem); line-height:1.15; letter-spacing:-.04em }
+.reader h2 { margin:.5rem 0 1rem }
+#story { min-height:7.75rem }
+.controls { margin-top:1rem }
+button { padding:.625rem 1rem; color:var(--key); border:.125rem solid var(--key); background:transparent; font-weight:600; flex:1 }
+#next { background:var(--key); color:var(--on) }
+article { display:flex; flex-wrap:wrap; gap:1rem 3rem; border-top:.125rem dashed var(--line); padding-block:2rem }
+article p { max-width:54ch }
+@media(max-width:52rem) { section { grid-template-columns:100%; margin-top:1.5rem } h1 { margin-top:1.25rem } .reader { padding:1rem } #story { min-height:6.2rem } .steps { margin-bottom:.75rem } }

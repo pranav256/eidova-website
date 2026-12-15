@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pocket Letter | A notebook for unsent letters</title>
+  <meta name="description" content="Draft a few lines to a friend. Pick a first line or write your own on a private sheet that lasts until you reload the page.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body class="theme-kit" data-design="omou-notes">
+  <a href="#start" class="skip">Skip to notebook</a>
+  <div class="sheet" id="top">
+    <header>
+      <nav aria-label="Pocket Letter">
+        <a href="#prompts">First lines</a>
+        <a class="brand" href="#top">
+          <svg width="31" height="24" viewBox="0 0 31 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h27v17H2zM2 4l13.5 11L29 4M2 21l10-9m17 9-10-9"/><circle fill="currentColor" cx="15.5" cy="14.5" r="2"/></svg>
+          Pocket Letter
+        </a>
+        <a href="#questions">Questions</a>
+      </nav>
+    </header>
+    <main>
+      <section class="opening" id="start" aria-labelledby="title">
+        <img class="stamp" src="assets/wren.svg" alt="A postage stamp with a wren perched on a flowering twig under an apricot sun." width="480" height="282">
+        <h1 id="title">A notebook for <br>unsent letters.</h1>
+        <p class="invitation">Who came to mind today? Write them a few lines and keep the words here for a while.</p>
+        <form id="address" novalidate>
+          <label for="recipient">Recipient’s email <span>(optional)</span></label>
+          <div class="address-row">
+            <input id="recipient" type="email" autocomplete="off" maxlength="150" aria-describedby="address-error privacy">
+            <button id="open" type="submit">Open notebook</button>
+          </div>
+          <p class="error" role="alert" id="address-error"></p>
+          <button class="text-button" id="cancel" type="button" hidden>Cancel address change</button>
+        </form>
+        <p id="privacy">The address only labels your note. Nothing is sent. Reloading or closing this page clears your notebook.</p>
+        <noscript>Turn on JavaScript to keep notes in this page.</noscript>
+      </section>
+      <section id="notebook" aria-labelledby="book-title" hidden>
+        <div class="book-top">
+          <h2 id="book-title">Your notebook</h2>
+          <a href="#kept">Kept notes (<span id="count">0</span>)</a>
+        </div>
+        <form id="letter" novalidate>
+          <div class="recipient-line"><p id="label">Unaddressed</p><button class="text-button" id="edit" type="button">Edit address</button></div>
+          <label for="draft">Your note</label>
+          <textarea id="draft" maxlength="600" rows="6" required aria-describedby="draft-error length lifetime"></textarea>
+          <p class="error" role="alert" id="draft-error"></p>
+          <div class="tools">
+            <span id="length">0 of 600 characters</span>
+            <button type="submit">Keep note</button>
+          </div>
+          <p class="hint" id="lifetime">Your notes last until you reload or close this page.</p>
+        </form>
+        <div class="collection" id="kept">
+          <h3 tabindex="-1">Kept notes</h3>
+          <p id="empty">When you keep a note, it will appear here.</p>
+          <ol id="letters"></ol>
+          <div class="feedback"><p id="status" role="status"></p><button class="text-button" id="undo" type="button" hidden>Undo removal</button></div>
+        </div>
+      </section>
+      <section class="prompts" id="prompts" aria-labelledby="choose">
+        <div><h2 id="choose">A place to begin</h2><p>Choose a first line to add it to your draft. You can change every word.</p></div>
+        <div class="starters">
+          <button>On my way home, I heard</button>
+          <button>I still make tea the way you</button>
+          <button>If we had another hour together,</button>
+        </div>
+      </section>
+      <section id="questions" class="questions" aria-labelledby="questions-title">
+        <h2 id="questions-title">Before you fold the page</h2>
+        <details><summary>Do I need an email address?</summary><p>You can open the notebook with the field empty. If you add an address, it appears above the note you keep. You can change the address for your next note.</p></details>
+        <details><summary>Where do the letters go?</summary><p>They stay in this open page. To keep a letter longer, copy it somewhere else before you reload or close the page.</p></details>
+        <details><summary>Can I take a note back?</summary><p>Use Remove beside the note. Undo removal brings back the most recently removed note, in its original place.</p></details>
+      </section>
+    </main>
+    <footer><span>Pocket Letter</span><a href="#top">Back to top ↑</a></footer>
+  </div>
+</body>
+</html>

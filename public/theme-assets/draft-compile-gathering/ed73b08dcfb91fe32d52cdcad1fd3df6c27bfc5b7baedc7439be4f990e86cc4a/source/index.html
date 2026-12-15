@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Open Floor | A ranked ballot workshop</title>
+  <meta name="description" content="Choose a Friday activity as a group and follow a ranked vote across two rounds on one device.">
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="styles.css"><script defer src="script.js"></script>
+</head>
+<body>
+  <header><a href="#vote" class="brand">Open Floor</a><span>Friday arts assembly</span><a href="#method">How votes move</a></header>
+  <main>
+    <section id="vote" aria-labelledby="title">
+      <div class="mast">
+        <h1 id="title">What should we host?</h1>
+        <svg viewBox="0 0 420 132" aria-hidden="true" fill="none" stroke-width="5">
+          <path d="M0 10H123C232 10 188 122 298 122H420" class="rust"/>
+          <path d="M0 37H115C223 37 198 95 297 95H420" class="blue"/>
+          <path d="M0 66H420" class="ochre"/>
+          <path d="M0 95H115C223 95 198 37 297 37H420" class="green"/>
+          <path d="M0 122H123C232 122 188 10 298 10H420" class="violet"/>
+        </svg>
+      </div>
+      <p id="help">Choose all three activities in order of preference. Choose again to remove one.</p>
+      <div class="options" role="group" aria-label="Rank the activities" aria-describedby="help">
+        <button class="rust" aria-pressed="false">
+          <svg viewBox="0 0 260 128" aria-hidden="true"><path d="M23 105L87 19L151 105ZM42 105L87 45L132 105ZM61 105L87 70L113 105Z"/><circle cx="188" cy="68" r="45"/><circle cx="188" cy="68" r="32"/><circle cx="188" cy="68" r="19"/></svg>
+          <strong>Shape jam</strong><span>Build a cardboard city together.</span><b>Choose</b>
+        </button>
+        <button class="blue" aria-pressed="false">
+          <svg viewBox="0 0 260 128" aria-hidden="true"><path d="M19 109Q20 20 79 20T137 109M38 109Q39 39 79 39T118 109M57 109Q58 58 79 58T99 109M123 19V61Q123 108 181 108T241 19M142 19V61Q142 89 181 89T222 19M161 19V61Q161 70 181 70T203 19"/></svg>
+          <strong>Comic relay</strong><span>Pass a story from pen to pen.</span><b>Choose</b>
+        </button>
+        <button class="green" aria-pressed="false">
+          <svg viewBox="0 0 260 128" aria-hidden="true"><path d="M17 63H37L53 32L71 98L90 12L110 117L130 24L147 96L166 49L185 85L205 23L223 63H243M17 78H37M223 78H243M17 48H37M223 48H243"/></svg>
+          <strong>Foley night</strong><span>Make film sounds with household objects.</span><b>Choose</b>
+        </button>
+      </div>
+      <div class="bar"><p role="status" id="status">Pick your first choice.</p><button id="add" disabled>Add ballot</button></div>
+      <noscript>Enable JavaScript to rank the activities.</noscript>
+    </section>
+    <section class="tally" aria-labelledby="total"><div><h2 id="total">0 ballots</h2><p>Pass this device to each voter. Reloading clears the session.</p></div><div class="tools"><button id="count" disabled>Count votes</button><button id="example">Try 9 sample ballots</button><button id="reset" hidden>Start over</button></div></section>
+    <section id="result" hidden tabindex="-1" aria-label="Vote count"></section>
+    <details id="method"><summary>How votes move</summary><p>More than half the first choices wins. Otherwise the activity with the fewest first choices drops out. Its ballots move to each voter’s next choice.</p><p>A tie for last place or a tied final count leaves the decision open. Add another ballot or discuss the tie. The sample uses nine fictional votes and runs separately from your group.</p></details>
+  </main>
+  <footer>Open Floor workshop<a href="#vote">Back to the ballot</a></footer>
+</body>
+</html>

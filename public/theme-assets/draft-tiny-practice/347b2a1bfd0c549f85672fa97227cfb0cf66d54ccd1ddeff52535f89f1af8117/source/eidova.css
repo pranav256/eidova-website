@@ -1,0 +1,44 @@
+@font-face{font-family:LocalInter;font-weight:400;font-display:swap;src:url('inter-400.woff2') format('woff2')}
+@font-face{font-family:LocalInter;font-weight:600;font-display:swap;src:url('inter-600.woff2') format('woff2')}
+.site-theme-frame[data-site-theme='draft-tiny-practice'] {
+  --site-background:#f7f5ef;--site-ink:#282e27;--site-surface:#fffdf7;--site-action:#344f40;--site-action-ink:#fffdf7;--site-muted:#62665e;--site-rule:#c9cbc2;
+  --background:var(--site-background);--foreground:var(--site-ink);--card:var(--site-surface);--card-foreground:var(--site-ink);--border:var(--site-rule);--input:var(--site-surface);--muted:var(--site-surface);--muted-foreground:var(--site-muted);--primary:var(--site-action);--primary-foreground:var(--site-action-ink);--secondary:var(--site-surface);--secondary-foreground:var(--site-ink);--action:var(--site-action);--action-foreground:var(--site-action-ink);--ring:var(--site-action);
+  --site-font:LocalInter,Arial,sans-serif;--font-sans:var(--site-font);--font-display:var(--site-font);--site-display:var(--site-font);
+  background:var(--site-background);color:var(--site-ink);font-family:var(--site-font);color-scheme:light;
+}
+.site-theme-frame[data-site-theme='draft-tiny-practice'][data-appearance='dark'] {--site-background:#1d231f;--site-ink:#edece2;--site-surface:#252d27;--site-action:#d6e2c1;--site-action-ink:#233027;--site-muted:#b8beb2;--site-rule:#4f5c4e;color-scheme:dark}
+@media(prefers-color-scheme:dark){.site-theme-frame[data-site-theme='draft-tiny-practice'][data-appearance='system']{--site-background:#1d231f;--site-ink:#edece2;--site-surface:#252d27;--site-action:#d6e2c1;--site-action-ink:#233027;--site-muted:#b8beb2;--site-rule:#4f5c4e;color-scheme:dark}}
+.site-theme-frame[data-site-theme='draft-tiny-practice'] .site-header {position:relative;background:var(--site-background);backdrop-filter:none}
+.site-theme-frame[data-site-theme='draft-tiny-practice'] .header-inner {display:flex;flex-wrap:wrap;justify-content:space-between}
+.site-theme-frame[data-site-theme='draft-tiny-practice'] .home-title-mark {background:none}
+.site-theme-frame[data-site-theme='draft-tiny-practice'] .home-actions .migration-link-primary {background:var(--site-action);color:var(--site-action-ink)}
+.site-theme-frame[data-site-theme='draft-tiny-practice'] .site-theme-appearance {display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.site-theme-frame[data-site-theme='draft-tiny-practice'] :is(.site-theme-main,.docs-content,.docs-section-heading>div,.lustre-connect>*,.lustre-index>*) {min-width:0}
+.site-theme-frame[data-site-theme='draft-tiny-practice']{--site-section-gap:2rem;--radius:.1875rem}
+.site-theme-frame[data-site-theme='draft-tiny-practice'] .site-theme-header{border-block:.2rem double var(--site-action)}
+.site-theme-frame[data-site-theme='draft-tiny-practice'] .site-theme-controls{display:grid;grid-template-columns:minmax(0,1fr);padding-block:.75rem;gap:.6rem}
+.site-theme-frame[data-site-theme='draft-tiny-practice'] .site-theme-main{max-width:76rem;grid-template-columns:minmax(0,1fr)}
+.site-theme-frame[data-site-theme='draft-tiny-practice'] .site-theme-hero h1{font-size:clamp(2.25rem,4vw,4rem);line-height:1.08;letter-spacing:-.055em;max-width:16ch}
+.site-theme-frame[data-site-theme='draft-tiny-practice'] .home-hero{display:block;padding:0;min-height:0}
+.site-theme-frame[data-site-theme='draft-tiny-practice'] .theme-wall{display:none}
+.site-theme-frame[data-site-theme='draft-tiny-practice'] .site-theme-primary{border:.0625rem solid var(--site-rule);padding:clamp(.75rem,2vw,2rem);background:var(--site-surface);box-shadow:.4rem .4rem var(--site-rule)}
+.site-theme-frame[data-site-theme='draft-tiny-practice'] .site-theme-secondary{grid-column:1/-1;border-top:.12rem dashed var(--site-action);padding-top:2rem}
+.site-theme-frame[data-site-theme='draft-tiny-practice'] :is(.lustre-editions,.docs-layout){grid-template-columns:minmax(0,1fr)}
+.site-theme-frame[data-site-theme='draft-tiny-practice'] .docs-navigation{position:static;border-block:.18rem double var(--site-action);padding:1rem 0}
+.site-theme-frame[data-site-theme='draft-tiny-practice'] section[aria-label='Theme catalog']>ul{display:block}
+.site-theme-frame[data-site-theme='draft-tiny-practice'] section[aria-label='Theme catalog']>ul>li{border:0;border-bottom:.12rem dashed var(--site-rule);border-radius:0;padding-block:1.4rem}
+.site-theme-frame[data-site-theme='draft-tiny-practice'] .footer-top{display:flex;flex-wrap:wrap;gap:2rem;justify-content:space-between}
+.site-theme-frame[data-site-theme='draft-tiny-practice'] .site-theme-footer{max-width:76rem;margin:auto;border-top:.22rem double var(--site-action)}
+@media(min-width:68rem){
+ .site-theme-frame[data-site-theme='draft-tiny-practice'][data-page='home'] .site-theme-main,.site-theme-frame[data-site-theme='draft-tiny-practice'][data-page='catalog'] .site-theme-main {grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
+ .site-theme-frame[data-site-theme='draft-tiny-practice'][data-page='home'] .site-theme-hero,.site-theme-frame[data-site-theme='draft-tiny-practice'][data-page='catalog'] .site-theme-hero{grid-column:1;align-self:start;position:sticky;top:2rem}
+ .site-theme-frame[data-site-theme='draft-tiny-practice'] .lustre-edition{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem;border-bottom:.1rem dashed var(--site-rule);padding-block:1rem}
+ .site-theme-frame[data-site-theme='draft-tiny-practice'] section[aria-label='Theme catalog']>form{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+@media(max-width:42.5rem){
+  .site-theme-frame[data-site-theme='draft-tiny-practice'] :is(.desktop-navigation,.header-actions){display:none}
+  .site-theme-frame[data-site-theme='draft-tiny-practice'] .mobile-menu nav {background:var(--site-surface);color:var(--site-ink);z-index:10}
+  .site-theme-frame[data-site-theme='draft-tiny-practice'] .footer-top {grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){.site-theme-frame[data-site-theme='draft-tiny-practice'] *{transition:none!important;animation:none!important;scroll-behavior:auto!important}}

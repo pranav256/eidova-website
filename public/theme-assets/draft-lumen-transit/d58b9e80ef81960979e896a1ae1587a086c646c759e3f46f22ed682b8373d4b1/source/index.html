@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Doorstep Rail · Train door guide</title>
+  <meta name="description" content="Find the nearest train door to a connecting platform, including a step-free option.">
+  <link rel="stylesheet" href="platform.css">
+  <script defer src="platform.js"></script>
+</head>
+<body>
+<header><b><i>R</i> Doorstep Rail</b><a href="#guide">Station guide</a></header>
+<main>
+<h1>Holloway Dock</h1>
+<p>Find the closest door for your next train.</p>
+<section aria-label="Transfer planner">
+<div class="route"><label for="platform">Next train</label><select id="platform"><option>2 · Orchard</option><option>4 · Quarry Hill</option><option>6 · Moorside</option></select><label class="lift"><input type="checkbox"> Use the lift</label></div>
+<svg viewBox="0 0 800 190" aria-hidden="true">
+<defs><g id="car"><rect x="-76" y="26" width="152" height="93" rx="16" fill="#ccd2ea"/><path stroke="#6268a2" stroke-width="12" d="M-76 86H76"/><path fill="#272f41" d="M-66 42H-32V70H-66ZM32 42H66V70H32Z"/><rect x="-22" y="38" width="44" height="81" rx="4" fill="currentColor"/><path d="M0 39V119M-58 126H-24M24 126H58" stroke="#171c2b" stroke-width="4"/></g></defs>
+<g color="#787e9e"><use href="#car" x="80"/><use href="#car" x="240"/><use href="#car" x="400"/><use href="#car" x="560"/><use href="#car" x="720"/></g>
+<use id="active" href="#car" color="#ffda78" x="80"/><path stroke="#727e97" stroke-dasharray="4 5" stroke-width="4" d="M0 140H800"/><path id="walk" stroke="#c5bef9" fill="none" stroke-width="6"/><circle id="exit" r="12" cy="169" fill="#ffda78"/></svg>
+<div class="doors" role="group" aria-label="Train door"><button>A</button><button>B</button><button>C</button><button>D</button><button>E</button></div>
+<div class="result"><output></output><button id="best">Choose nearest door</button></div></section>
+<aside id="guide"><h2>Station guide</h2><p>The gold dot marks the exit. Distances cover the platform only.</p><small>Fictional station</small></aside></main>
+</body>
+</html>

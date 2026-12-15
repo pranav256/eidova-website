@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Two ways to the ferry | Spoke</title><meta name="description" content="Compare a riverside cycle path with city streets on a fictional station-to-ferry route, with matching maps and turn lists."><link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="route.css"></head>
+<body>
+<header><strong>Spoke / Cycle guide</strong><a href="#directions">Turn list ↓</a></header>
+<main>
+  <section>
+    <h1>Station to ferry</h1>
+    <fieldset><legend>Choose a ride</legend>
+      <label><input type="radio" id="park" name="ride" checked>Park path <span>22 min</span></label>
+      <label><input type="radio" id="city" name="ride">City streets <span>15 min</span></label>
+    </fieldset>
+    <p class="park-note">5.2 km · A level riverside path. Expect loose gravel beneath the lime trees.</p>
+    <p class="city-note">3.6 km · Paved all the way. Allow time for two traffic lights at the market.</p>
+  </section>
+  <figure>
+    <svg viewBox="0 0 600 460" role="img" aria-label="Schematic from the station in the southwest to the ferry in the northeast. The park path loops north and the city streets cross Market Square.">
+      <defs><pattern id="blocks" width="65" height="60" patternUnits="userSpaceOnUse"><rect width="57" height="52" rx="5" fill="#d9d6ca"/></pattern></defs>
+      <rect width="600" height="460" fill="#fffefa"/><rect width="600" height="460" fill="url(#blocks)"/>
+      <path fill="#b0cfa6" d="M0 0H430L323 108 244 250 0 321Z"/>
+      <path fill="none" stroke="#8dc6c6" stroke-width="48" d="M-20 215Q136 211 195 72T458 35Q605 67 564 243T580 490"/>
+      <g fill="#628765"><circle cx="51" cy="90" r="25"/><circle cx="90" cy="65" r="27"/><circle cx="100" cy="118" r="20"/><circle cx="192" cy="207" r="21"/><circle cx="216" cy="178" r="14"/><circle cx="282" cy="104" r="18"/></g>
+      <g fill="none" stroke="#b44128" stroke-width="10" stroke-linejoin="round">
+        <path class="park-line" d="M65 365V262Q193 208 249 91Q272 34 377 70L509 109"/>
+        <path class="city-line" d="M65 365H191V236H389V109H509"/>
+      </g>
+      <g fill="#1a1e1c" stroke="#fffefa" stroke-width="4"><circle cx="65" cy="365" r="13"/><circle cx="509" cy="109" r="13"/></g>
+      <g font-family="Inter,sans-serif" font-size="23" fill="#18261f" font-weight="600"><text x="30" y="415">Station</text><text x="426" y="152">Ferry</text><text x="28" y="168">Lime Park</text><text x="218" y="277">Market Square</text></g>
+    </svg>
+    <figcaption>Spoke map 04 · Fictional route, drawn to show turns</figcaption>
+  </figure>
+  <div id="directions"><h2>Turn list</h2>
+    <ol class="park-note"><li>Ride north from the station to the park gate.</li><li>Follow the curve of the river through the lime grove.</li><li>Turn east at the timber shelter and follow the bank to the ferry.</li></ol>
+    <ol class="city-note"><li>Head east from the station and turn left at the bakery.</li><li>Turn right into Market Square and ride east to the clock tower.</li><li>Turn north, then right into Ferry Lane.</li></ol>
+  </div>
+</main><footer><span>Spoke local routes</span><a href="#park">Compare rides ↑</a></footer>
+</body></html>

@@ -1,0 +1,29 @@
+/* Hallmark · theme: Eidova Vector Return · shape: interactive site */
+/* Critique: preserve the reading order and all controls on small screens. */
+@font-face{font-family:Inter33;font-style:normal;font-display:swap;font-weight:400;src:url('./assets/inter-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:Inter33;font-style:normal;font-display:swap;font-weight:500;src:url('./assets/inter-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:Inter33;font-style:normal;font-display:swap;font-weight:600;src:url('./assets/inter-latin-600-normal.woff2') format('woff2')}
+
+.site-theme-frame[data-site-theme='draft-vector-return']{
+  --site-background:#fafaf8;--site-surface:#f7f7f4;--site-ink:#282a27;--site-muted:#60625b;--site-rule:#93968c;--site-action:#282a27;--site-action-ink:#fafaf8;color-scheme:light;
+  --site-font:Inter33,system-ui,sans-serif;--site-display:var(--site-font);--font-sans:var(--site-font);--font-display:var(--site-display);
+  --background:var(--site-background);--foreground:var(--site-ink);--card:var(--site-surface);--card-foreground:var(--site-ink);--primary:var(--site-action);--primary-foreground:var(--site-action-ink);--muted:var(--site-background);--muted-foreground:var(--site-muted);--border:var(--site-rule);--input:var(--site-surface);--ring:var(--site-ink);
+  font:1rem/1.55 var(--site-font);color:var(--site-ink);background:var(--site-background);overflow-wrap:anywhere
+}
+.site-theme-frame[data-site-theme='draft-vector-return'][data-appearance='dark']{--site-background:#181b18;--site-surface:#20241f;--site-ink:#e8ebe3;--site-muted:#b5bdae;--site-rule:#79866c;--site-action:#e8ebe3;--site-action-ink:#1c201a;color-scheme:dark}
+@media(prefers-color-scheme:dark){.site-theme-frame[data-site-theme='draft-vector-return'][data-appearance='system']{--site-background:#181b18;--site-surface:#20241f;--site-ink:#e8ebe3;--site-muted:#b5bdae;--site-rule:#79866c;--site-action:#e8ebe3;--site-action-ink:#1c201a;color-scheme:dark}}
+.site-theme-frame[data-site-theme='draft-vector-return']{
+  & :focus-visible{outline:.2rem solid var(--site-ink);outline-offset:.22rem}
+  & .site-theme-main :is(h1,h2,h3){min-width:0;overflow-wrap:break-word}
+  @media(prefers-reduced-motion:reduce){& .theme-wall-track{animation:none}}
+  --site-gutter:clamp(1.1rem,3vw,3.7rem);--site-section-gap:2.4rem;
+  & .header-inner{display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center;justify-content:space-between;border-bottom:.1rem solid var(--site-ink);padding-block:.8rem}
+  & .site-theme-main{max-width:96rem;display:grid;grid-template-columns:minmax(0,1fr);gap:1.8rem} & .site-theme-main>*{min-width:0;grid-column:1/-1}
+  & .home-hero{display:grid;gap:1rem;align-content:start;min-height:auto;padding-block:0 1.6rem;border-bottom:.1rem solid var(--site-ink)} & .home-hero-copy{display:grid;max-width:none;width:100%;align-items:start;gap:1rem}
+  & .site-theme-main h1{font:500 clamp(2.5rem,5vw,5.6rem)/1.04 var(--site-font);letter-spacing:-.06em}
+  & .theme-wall{position:relative;inset:auto;width:100%;height:clamp(12rem,24vw,24rem);margin:0;border-inline:.065rem solid var(--site-rule);padding-inline:1rem;background:var(--site-surface)}
+  & [aria-label='Theme catalog']>ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1.4rem .75rem} & [aria-label='Theme catalog']>ul>li{padding-top:.8rem;border-top:.0625rem dashed var(--site-rule)}
+  & .site-theme-secondary{display:flex;flex-direction:column;gap:1.5rem;border-top:.0625rem solid var(--site-rule)} & .docs-navigation{display:grid;gap:.7rem;border-left:.1rem solid var(--site-ink);padding-left:1rem}
+  & .footer-top{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr))} & .footer-statement{max-width:19ch}
+  @media(min-width:66rem){& .home-hero-copy{grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);align-items:baseline} & .site-theme-main{grid-template-columns:minmax(0,3fr) minmax(14rem,1fr)} & .site-theme-main>.site-theme-primary{grid-column:1} & .site-theme-main>.site-theme-secondary{grid-column:2;padding-left:1.4rem;border-left:.0625rem solid var(--site-rule)} & .footer-top{grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr))}}
+}

@@ -1,0 +1,12 @@
+:root{--steel:#77818a;--shine:#fff;--metal:#e0e3e4;--rim:#111316;--paper:#eceeed;--ink:#161a1e;--surface:#f6f7f6;--rule:#c5cbcf;--muted:#525b63;--action:#923d36;--on:#ffffff}
+:root[data-mode=dark]{color-scheme:dark;--paper:#08090b;--ink:#eef0f1;--surface:#171a1e;--rule:#525b63;--muted:#dce1e5;--action:#ffb0a7;--on:#161a1e}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:1rem/1.5 Inter,sans-serif}
+a{color:inherit;text-underline-offset:.25em}
+button,select,input,textarea{font:inherit;color:inherit;min-height:2.8rem;max-width:100%}
+button,select,summary{cursor:pointer}
+button:disabled{opacity:.52;cursor:default}
+:focus-visible{outline:.19rem solid var(--ink);outline-offset:.22rem}
+[hidden]{display:none!important}
+body{width:min(92%,81rem);margin:auto}header{display:flex;justify-content:space-between;gap:.5rem;flex-wrap:wrap;padding:1.35rem 0;border-bottom:.08rem solid var(--rule)}strong{font-weight:600}main{display:grid;grid-template-columns:minmax(0,3fr) minmax(16rem,1fr);gap:1.5rem 3rem;padding:2rem 0}section{grid-column:1/-1}h1,h2,p{margin:0}h1{font-size:clamp(2rem,5vw,4.8rem);line-height:1.1;letter-spacing:-.06em;font-weight:600}p{margin-top:.65rem;max-width:68ch;color:var(--muted)}.optic{border-radius:1.55rem;background:linear-gradient(148deg,var(--steel),var(--shine) 25%,var(--steel) 70%,var(--metal));padding:.65rem;align-self:center}svg{display:block;border-radius:1rem;border:.8rem solid var(--rim);width:100%}aside{display:flex;flex-direction:column;gap:.9rem;justify-content:center}label{display:grid;font-weight:500;gap:.25rem}input{width:100%;margin:0;accent-color:var(--action)}select,button,#save{padding:.7rem;border:.08rem solid var(--rule);background:var(--surface);border-radius:.55rem;text-align:center}#save{color:var(--on);background:var(--action);text-decoration:none;font-weight:600}#save:hover,button:hover{text-decoration:underline}output{font-variant-numeric:tabular-nums;color:var(--muted)}#practice{border-top:.08rem solid var(--rule);padding:1.7rem 0}h2{font-weight:500}
+@media(max-width:52rem){main{display:block;padding-top:1.25rem}aside,.optic,#practice{margin-top:1.25rem}aside{display:grid;grid-template-columns:1.7fr 1fr;gap:.45rem 1rem}aside>*{min-width:0}label:first-child,output{grid-column:1/-1}svg{border-width:.4rem}}

@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-clearcase",
+  "title": "Eidova Clearcase",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Relay Desk",
+    "audience": "Swim coaches practising team selection",
+    "purpose": "Assign four different swimmers to a medley and compare their combined seed time with a saved lineup.",
+    "primaryAction": "Choose a swimmer for each stroke and save a time to compare."
+  },
+  "design": {
+    "summary": "Four roster rows sit beside a clear blue timing slip printed with a swimmer seen from above.",
+    "composition": [
+      "The stroke order follows the relay. Each selection shows the swimmer’s name and their 50 metre split.",
+      "The timing slip keeps the saved roster and time together. Repeated names mark both affected strokes and suspend the total.",
+      "The host connects a two-tier nameplate to a full-width collection. A frosted setup strip precedes the cards, while Docs divides into a short index and a wider page."
+    ],
+    "typography": {
+      "body": "Inter with tabular numbers",
+      "display": "Inter semibold"
+    },
+    "palette": {
+      "background": "#f8fafb",
+      "surface": "#ffffff",
+      "ink": "#182733",
+      "muted": "#526574",
+      "rule": "#a1b6c3",
+      "action": "#225879",
+      "action-ink": "#ffffff"
+    },
+    "materials": [
+      "Pool blue",
+      "Frosted acrylic",
+      "Timing paper"
+    ],
+    "useCases": [
+      "Swim clubs",
+      "Team selection",
+      "Sports arithmetic"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Relay Desk | Medley lineup"
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original work",
+    "license": "MIT for original work. Inter is OFL-1.1. All upstream notices are retained.",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "eidova.css",
+      "DESIGN.md",
+      "README.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/draft-clearcase",
+        "license": "MIT",
+        "files": [
+          "fonts.css",
+          "tokens.css"
+        ],
+        "notices": [
+          "LICENSE.txt",
+          "NOTICE.txt",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/Template-MIT.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/original/LICENSE",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt"
+        ],
+        "note": "Pranav’s Clearcase kit supplied the two palette rules in tokens.css. Reference ID qnarorr."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-clearcase/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-clearcase/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-clearcase/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/Template-MIT.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt"
+    ],
+    "redistributionNotes": "Keep all included licenses, notices and credits with the source."
+  },
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 786,
+      "sha256": "937a12836b7a705417a364e069cc088bdfcda205d30c02eb575c287876cadf82",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 572,
+      "sha256": "e8afe2a4c5a377df4f2bb94f5400e8a5fae55c66f7aaf5caf9ac070d8eda5767",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 546,
+      "sha256": "3f06fffa95b6585f6ba8569186005a1a16bd14ac349d791ab2e17fbdff5598ba",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 568,
+      "sha256": "5eb205d7fca0488e31dd0707f4f8d7425057fb90d4bada6c4dc4a44d07a5b0d5",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "assets/inter-latin-400-normal.woff2",
+      "bytes": 23664,
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-500-normal.woff2",
+      "bytes": 24272,
+      "sha256": "f3779f1efccc4bdcdf9c0a02ab95bf6bd092ed09c48c08cedc725889edd1d19f",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-600-normal.woff2",
+      "bytes": 24452,
+      "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 4339,
+      "sha256": "68ed7d828cc6504a07e79e2259c2efb11a265afa7bf0fd5f5b0546900ef2c3af",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "fonts.css",
+      "bytes": 578,
+      "sha256": "2291d6113784959a00f858197dd0ee1b8de147e7396f8507f59385c746576a18",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 2295,
+      "sha256": "485650200498902795b9bb50e6f2597efda51795645caa2c0baa1bf483ce67c2",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/Inter-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/Template-MIT.txt",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/lucide-react-LICENSE.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-dom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 4795,
+      "sha256": "6882f65907cb41f242766a5bbc902f9ea119c9d6436aeebbf6d2727d7314b69e",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 2365,
+      "sha256": "efd945ac7f058856832a8a2b040350c4fa4bafe414cc270b007918c1472bfec1",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 3122,
+      "sha256": "8d72a0a0497ff27e2aa78922540c8d369c26bfda361f6e04928bfa5f0629b611",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "tokens.css",
+      "bytes": 1321,
+      "sha256": "36f1d7fd139d1bfb8ca4e147351d749f3031ed1ead9dad11e023afd9225356d4",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "revision": "8dab30783f31665a8eb0eefebb57f0cf9b1de2f4034a3d7a842f02f1c4061ade",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 89708,
+    "sha256": "53989759ec9549d7c07c9fa4d20c6452a19346ddee80423f07047779b50c4035",
+    "mimeType": "application/gzip"
+  }
+}

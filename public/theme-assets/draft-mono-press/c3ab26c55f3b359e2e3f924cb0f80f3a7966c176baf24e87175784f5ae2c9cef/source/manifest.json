@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-mono-press",
+  "title": "Eidova Mono Press · From Line to Leaf",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Stencil Yard",
+    "audience": "Sign painters and students preparing their first stencil",
+    "purpose": "Discover why the enclosed shapes inside cut letters need paper bridges",
+    "primaryAction": "Change the bridges on three letters and compare the stencil with its printed impression"
+  },
+  "design": {
+    "summary": "A large cut letter and its blue print share a ruled workbench. Adding a strip of paper keeps a centre attached when the sheet lifts. Each letter remembers its own cuts.",
+    "composition": [
+      "A heavy typographic heading and letter selector share the top rule.",
+      "A narrow strip of controls runs beside two equal proof sheets. On phones the sheets stay paired and the controls move below.",
+      "Eidova uses a wide masthead and a typographic title band with separate copy and actions. The catalog pairs entries under a full-width search bar. A ruled Docs contents column sits at the left, the Playground splits into two equal sheets and the footer repeats a four-column grid."
+    ],
+    "typography": {
+      "body": "Inter,Arial,sans-serif",
+      "display": "Inter,Arial,sans-serif",
+      "mono": "System monospace for values"
+    },
+    "palette": {
+      "paper": "#eeefe9",
+      "ink": "#252a30",
+      "panel": "#fafaf4",
+      "sub": "#59636b",
+      "rule": "#8997a7",
+      "action": "#224ec4",
+      "on": "#ffffff"
+    },
+    "materials": [
+      "Blue printing ink",
+      "Ruled grey stock",
+      "Square proof frames"
+    ],
+    "useCases": [
+      "Stencil workshops",
+      "Typography classes",
+      "Sign making"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Stencil Yard | A lettering workshop"
+    }
+  ],
+  "files": [
+    "index.html",
+    "styles.css",
+    "script.js",
+    "eidova.css",
+    "README.md",
+    "DESIGN.md",
+    "NOTICE.txt",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.txt",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "theme-lab/kit/mono-press.css",
+    "fonts.css"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original Stencil Yard site and artwork",
+    "license": "MIT for new work and kit, OFL-1.1 for Inter, retained catalog terms in licenses/original/LICENSE",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/draft-mono-press",
+        "license": "MIT for the supplied theme kit and font declarations with original catalog terms retained",
+        "files": [
+          "theme-lab/kit/mono-press.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/original/LICENSE",
+          "NOTICE.txt"
+        ],
+        "note": "The original theme-lab/kit/mono-press.css, fonts.css, Inter Latin font files and notices come from content/eidova/design-templates/draft-mono-press. Preserve the Apache 2.0 catalog terms in licenses/original/LICENSE and the OFL in licenses/Inter-LICENSE.txt. Historical runtime notices describe the source preview."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Preserve the bundled notices. The custom O, A and B lettering, bridge cuts and register marks is original to Stencil Yard."
+  }
+}

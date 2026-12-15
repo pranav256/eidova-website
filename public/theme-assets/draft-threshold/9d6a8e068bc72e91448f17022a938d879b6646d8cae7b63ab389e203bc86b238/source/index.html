@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lantern Court | Stained glass studio</title>
+  <meta name="description" content="Colour an arched window, watch the light change on the cloister floor and save the glass design.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header><strong>Lantern Court</strong><a href="#guide">Studio notes</a></header>
+  <main>
+    <section class="tools">
+      <h1>Paint the window</h1>
+      <p>Choose a colour, then select a pane.</p>
+      <div class="palette" role="group" aria-label="Glass colours"></div>
+      <div class="actions"><button id="undo" disabled>Undo</button><button id="restore">Reset</button><a id="save" download="lantern-court.svg">Save window</a></div>
+      <output aria-live="polite"></output>
+    </section>
+    <figure>
+      <svg class="court" viewBox="0 0 600 620" aria-label="Cloister with a nine-pane window and reflected light" role="group">
+        <defs>
+          <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#282545"/><stop offset="1" stop-color="#66567b"/></linearGradient>
+          <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#93869f"/><stop offset="1" stop-color="#39334e"/></linearGradient>
+          <g id="column"><rect width="48" height="415" fill="#392f53"/><rect width="12" height="415" fill="#514766"/><path d="M-13 402H61V423H-13ZM-22 423H70V444H-22Z" fill="#26233e"/><path d="M-13 402H61V408H-13ZM-22 423H70V429H-22Z" fill="#80718a"/></g>
+        </defs>
+        <rect width="600" height="620" fill="url(#wall)"/>
+        <path d="M0 450H600V620H0Z" fill="url(#floor)"/>
+        <g stroke="#413954" fill="none" stroke-width="3"><path d="M0 475H600M0 522H600M0 590H600M113 450L0 565M185 450L96 620M300 450V620M415 450L504 620M487 450L600 565"/></g>
+        <path d="M0 100Q80 110 110 249V450H0ZM600 100Q520 110 490 249V450H600Z" fill="#171b32"/>
+        <path d="M0 82Q110 99 122 245M600 82Q490 99 478 245" stroke="#8d7d9a" stroke-width="8" fill="none"/>
+        <use href="#column" x="28" y="16"/><use href="#column" x="524" y="16"/>
+        <path d="M143 431V190A157 157 0 0 1 457 190V431Z" fill="#1a1b39" stroke="#a69ac0" stroke-width="7"/>
+        <path d="M126 432H474V450H126Z" fill="#302943" stroke="#8f86a7" stroke-width="4"/>
+        <g id="reflection" aria-hidden="true" transform="matrix(1.26 0 -.26 -.39 234 617)" opacity=".74"></g>
+        <g id="window" transform="translate(159 49)" stroke="#17182e" stroke-width="6" stroke-linejoin="round" role="group" aria-label="Paintable panes"></g>
+      </svg>
+      <figcaption><span>The east cloister</span><span>Nine panes</span></figcaption>
+    </figure>
+    <section id="guide"><h2>Studio notes</h2><p>Each pane casts a patch of colour on the floor. Use Tab to reach a pane and press Enter or Space to paint it. Undo takes back one change, including a reset.</p><p>Save window downloads the glass and its lead lines as a scalable vector drawing. Open the file in a browser or vector editor to see the design on its own.</p></section>
+  </main>
+</body>
+</html>

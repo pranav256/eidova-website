@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jack &amp; Gravel | Pétanque scores</title>
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body class="theme-kit" data-design="fieldbreak">
+  <header><b>Jack &amp; Gravel</b><a href="#rules">Scoring guide</a></header>
+  <main>
+    <div class="board">
+      <h1>Pétanque triples</h1>
+      <div class="screen">
+        <div class="scores"><p>Pines <strong id="pines">00</strong></p><p>Oaks <strong id="oaks">00</strong></p></div>
+        <svg viewBox="0 0 540 112" aria-hidden="true">
+          <defs>
+            <g id="pine"><path d="M-2 0V-18H-22L-11 -34H-18L-8 -49H-13L0 -73L13 -49H8L18 -34H11L22 -18H2V0Z"/></g>
+            <g id="oak"><path d="M-3 0V-22Q-33 -19 -29 -40Q-27 -55 -16 -53Q-4 -79 13 -58Q32 -55 25 -42Q38 -16 3 -21V0Z"/></g>
+            <g id="boule"><ellipse cx="6" cy="13" rx="22" ry="5" class="shade"/><circle r="16" class="steel"/><path d="M-13 -8Q-6 9 13 9M-15 -4Q-8 12 9 13" class="groove"/></g>
+          </defs>
+          <circle cx="300" cy="45" r="28" class="sun"/>
+          <path d="M0 39Q68 7 164 37T336 39T540 21V110H0Z" class="far"/>
+          <path d="M0 32Q90 74 203 48Q273 33 350 53Q456 84 540 21V112H0Z" class="near"/>
+          <g class="trees"><use href="#pine" transform="translate(32 77)"/><use href="#pine" transform="translate(65 76) scale(.75)"/><use href="#pine" transform="translate(103 70) scale(.6)"/><use href="#oak" transform="translate(473 74) scale(.72)"/><use href="#oak" transform="translate(509 70)"/></g>
+          <path d="M0 75Q175 61 340 70T540 65V112H0Z" class="gravel"/>
+          <path d="M24 91h19m52 6h6m31 -17h18m172 14h9m31 -12h15m47 14h22m44 -9h8" class="groove"/>
+          <use href="#boule" transform="translate(177 75) scale(.86)"/><use href="#boule" transform="translate(236 90) rotate(-12)"/><use href="#boule" transform="translate(406 81) scale(.8)"/>
+          <circle cx="273" cy="85" r="7" class="jack"/>
+        </svg>
+      </div>
+      <p id="instruction" role="status">Choose the scoring team and its points.</p>
+      <div class="keys">
+        <div class="sides" role="group" aria-label="Scoring team">
+          <button aria-pressed="false">Pines</button><button aria-pressed="false">Oaks</button>
+        </div>
+        <div class="points" role="group" aria-label="Points this end">
+          <button aria-pressed="false">1</button><button aria-pressed="false">2</button><button aria-pressed="false">3</button>
+          <button aria-pressed="false">4</button><button aria-pressed="false">5</button><button aria-pressed="false">6</button>
+        </div>
+        <div class="commit"><button id="record" disabled>Record end</button><button id="blank">No score</button></div>
+      </div>
+      <noscript>Turn on JavaScript to keep score.</noscript>
+    </div>
+    <div class="slip">
+      <h2>Score slip</h2>
+      <p id="empty">The first end will appear here.</p>
+      <table hidden><caption>Latest end first</caption>
+        <thead><tr><th>End</th><th>Scored</th><th>Pines</th><th>Oaks</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <div class="manage"><button id="undo" disabled>Undo last end</button><button id="new" disabled>New game</button></div>
+      <div id="confirm" hidden><p>Erase the score slip?</p><button id="cancel">Keep game</button> <button id="erase">Erase scores</button></div>
+    </div>
+    <section id="rules">
+      <h2>Scoring guide</h2>
+      <p>Once both triples have played, the closest boule wins the end. Count one point for each winning boule closer to the jack than the other team’s best boule. Choose No score for a void end.</p>
+      <p>The first team to reach 13 wins. This counter keeps the full final end and clears when you reload the page.</p>
+      <a href="#instruction">Back to the keys</a>
+    </section>
+  </main>
+</body>
+</html>

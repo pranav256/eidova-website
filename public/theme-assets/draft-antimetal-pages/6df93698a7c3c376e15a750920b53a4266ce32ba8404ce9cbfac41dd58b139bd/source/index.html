@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="See how a rotary telephone represented each digit with a series of pulses.">
+  <title>Dial Tone | Telephone gallery</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header><b>Dial Tone</b><a href="#mechanism">How it works</a></header>
+<main><div class="instrument" role="group" aria-label="Rotary dial">
+    <svg viewBox="0 0 420 110" aria-hidden="true"><path d="M18 98Q-2 26 65 20Q210 -5 355 20Q422 26 402 98L316 88L296 60Q210 48 124 60L104 88Z"/><path d="M9 98L13 79L111 69L116 91Z M304 91L309 69L407 79L411 98Z"/></svg>
+    <div class="wheel"><span aria-hidden="true">Dial<br>Tone</span>
+      <button data-primary style="left:82.67%;top:32.63%">1</button>
+      <button  style="left:69.61%;top:18.62%">2</button>
+      <button  style="left:51.29%;top:13.02%">3</button>
+      <button  style="left:32.63%;top:17.33%">4</button>
+      <button  style="left:18.62%;top:30.39%">5</button>
+      <button  style="left:13.02%;top:48.71%">6</button>
+      <button  style="left:17.33%;top:67.37%">7</button>
+      <button  style="left:30.39%;top:81.38%">8</button>
+      <button  style="left:48.71%;top:86.98%">9</button>
+      <button  style="left:67.37%;top:82.67%">0</button>
+    </div>
+  </div>
+  <section><h1>Count the pulses</h1><p id="intro">Choose a digit on the wheel to see its signal.</p>
+    <div class="strip"><p role="status">Your first signal will appear here.</p><ol reversed aria-label="Recent signals"></ol></div>
+    <div class="tools"><button id="undo" disabled>Undo</button><button id="clear" disabled>Clear all</button></div>
+  </section>
+  <aside id="mechanism"><h2>How it works</h2><p>As the dial sprang back, it briefly interrupted the line. Each raised step here represents one interruption. Dialling 1 made one pulse. Dialling 0 made ten. This display keeps the last four signals, newest first.</p></aside>
+</main>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="relay-runtime">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roof Current | Solar power simulator</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header><strong><svg width="38" height="32" viewBox="0 0 38 32" aria-hidden="true"><path fill="currentColor" d="M0 12 19 1l19 11-7 4-12-7L7 16Zm0 8 7-4 12 7 12-7 7 4-19 11Z"/><path fill="var(--rr-cyan)" d="m12 16 7-4 7 4-7 4Z"/></svg>Roof Current</strong><a href="#method">How it works</a></header>
+  <main>
+    <h1>Can your roof power the house?</h1>
+    <p>Adjust the sunlight and switch on appliances to see where the power goes.</p>
+    <section class="board" aria-label="Solar power simulator">
+      <div class="sun"><label for="sunlight">Sunlight <span id="level">60%</span></label><input type="range" id="sunlight" min="0" max="100" step="5" value="60"><button type="button" id="reset">Reset house</button></div>
+      <figure>
+        <svg viewBox="0 0 760 355" role="img" aria-labelledby="flow">
+          <title id="flow">Power from the roof supplies the house and feeds the grid.</title>
+          <defs>
+            <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle r="1.6" cx="10" cy="10" fill="var(--rr-grid)"/></pattern>
+            <g id="pad"><path d="M-104 5 0-47 104 5v20L0 77-104 25Z" fill="var(--rr-node-shadow)"/><path fill="var(--rr-stack)" d="M-104 0 0-52 104 0v16L0 68-104 16Z"/><path d="M-104 0 0-52 104 0 0 52Z" fill="var(--card)" stroke="var(--border)" stroke-width="2"/></g>
+            <g id="panel"><path d="M0 0 77-38 129 17 52 55Z" fill="#392e75" stroke="#a294fa" stroke-width="3"/><path d="M26-13 78 42M51-25 103 30M17 18 94-20M35 37 112-1" stroke="#9aa2ed" stroke-width="2"/></g>
+            <g id="tower" fill="none" stroke-linejoin="round" stroke="#7885a6" stroke-width="6"><path d="M-37 0 0-144 37 0M-43-100H43L0-119ZM-54-62H54L0-80ZM-31-20 16-62M31-20-16-62M-20-65 9-101M20-65-9-101"/><path stroke="var(--rr-pink)" d="M-42-100v15m84-15v15m-95 23v15m106-15v15"/></g>
+          </defs>
+          <path fill="url(#dots)" d="M0 0h760v355H0z"/>
+          <g fill="none" stroke-width="7" stroke-linecap="round"><path id="supply" stroke="var(--rr-cyan)" d="M135 210 265 275 388 213"/><path id="wire" stroke="var(--rr-pink)" d="M385 213 510 275 635 212"/></g>
+          <path id="solar-arrow" fill="var(--rr-cyan)" d="m270 254 28 5-14 24Z"/><path id="grid-arrow" fill="var(--rr-pink)" d="m512 255 30 4-15 25Z"/>
+          <use href="#pad" x="130" y="204"/><use href="#pad" x="385" y="204"/><use href="#pad" x="635" y="204"/>
+          <g id="day"><circle cx="116" cy="88" r="37" fill="#ffbf45"/><circle cx="116" cy="88" r="52" stroke="#ffbf45" stroke-width="7" stroke-dasharray="5 15" fill="none"/></g>
+          <path d="M69 153v59m77-97v59m-25 34v24m77-64v22" stroke="#818299" stroke-width="6"/><use href="#panel" x="69" y="153"/>
+          <path d="M315 195v-77l69-38 70 38v77l-70 36Z" fill="#afa9d4"/><path d="M315 118 385 83l69 35-70 35v78l-69-36Z" fill="#ece9ff"/><path d="M301 117 374 54l71 35 24 32-85 42Z" fill="#503690"/><path d="M301 117 374 54l79 40-69 69Z" fill="#926fe0"/><path d="M404 174l28-14v46l-28 14Z" fill="#48367e"/><path d="M330 154l34 17v29l-34-17Z" fill="#429aa7"/>
+          <use href="#tower" x="635" y="208"/>
+        </svg>
+        <figcaption aria-live="polite" aria-atomic="true"><div>Solar<strong id="solar"></strong></div><div>Home use<strong id="load"></strong></div><div><span id="direction"></span><strong id="balance"></strong></div></figcaption>
+      </figure>
+      <fieldset><legend>Appliances</legend>
+        <label><input type="checkbox" value="500" checked>Computer <span>500 W</span></label>
+        <label><input type="checkbox" value="800" checked>Washer <span>800 W</span></label>
+        <label><input type="checkbox" value="1200">Toaster <span>1,200 W</span></label>
+        <label><input type="checkbox" value="2000">Kettle <span>2,000 W</span></label>
+        <p>Always on <span>200 W</span></p>
+      </fieldset>
+    </section>
+    <section id="method"><h2>How it works</h2><p>This example roof produces up to 3,000 watts. At half sunlight it supplies 1,500 watts. The fridge and other essentials draw 200 watts throughout.</p><p>Surplus power goes to the grid. When the house needs more, the grid supplies the difference. The model uses constant appliance loads and assumes no battery.</p></section>
+  </main>
+  <footer>Roof Current <a href="#top">Back to simulator</a></footer>
+</body>
+</html>

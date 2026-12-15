@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Index Clerk | Page range editor</title><meta name="description" content="Format an index entry by sorting page references, removing duplicates and joining longer consecutive runs.">
+  <link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head><body id="top">
+<header><strong>Index Clerk</strong><a href="#style">House style</a></header><main><h1>Make an index entry</h1><p>Sort page numbers and combine long runs.</p>
+<div class="spread"><form><label for="term">Index heading</label><input id="term" maxlength="90" value="Cabinetmaking" required><label for="pages">Page numbers</label><textarea rows="4" id="pages" maxlength="1600" required aria-describedby="help">35, 12, 14, 34, 13, 8, 12, 91</textarea><p id="help">Separate pages with commas or spaces.</p><button>Format entry</button></form>
+<section class="proof"><div id="letter" aria-hidden="true"></div><h2>Page proof</h2><p id="line"></p><p id="status" role="status"></p><button id="select">Select proof</button></section></div>
+<article id="style"><h2>House style</h2><p>List one or two consecutive pages separately. Link a longer run with an en dash. For example, 12, 13, 14 becomes 12–14.</p><p>Use individual page numbers from 1 to 9999. Check the actual text before grouping references to separate discussions.</p></article></main>
+<noscript>Enable JavaScript to use Index Clerk.</noscript>
+<footer><a href="#top">Back to top</a><a href="NOTICE.txt">Credits</a></footer>
+</body></html>

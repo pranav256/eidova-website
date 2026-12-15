@@ -1,0 +1,9 @@
+<!doctype html><html lang="en" class="theme-kit" data-design="office-index"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Date Stone | Roman numerals on buildings</title><link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="styles.css"><script defer src="script.js"></script></head>
+<body><header>Date Stone <a href="#quiz">Read a building</a></header>
+<main><section class="work"><h1>Years in stone</h1><p>Translate a year into Roman numerals. Then try reading three dates above the doors of public buildings.</p>
+<div class="desk"><div><label for="year">Year from 1 to 3999</label><input type="number" id="year" value="1924" min="1" max="3999" required aria-describedby="result"><p id="result" role="status"></p></div>
+<figure><svg viewBox="0 0 650 114" aria-hidden="true"><path d="M2 111V94L325 3l323 91v17ZM33 93h584L325 15ZM215 83h220l-110-36Z"/><circle cx="325" cy="69" r="9"/></svg><output id="roman" for="year"></output>
+<svg viewBox="0 0 650 142" aria-hidden="true"><defs><g id="pillar"><path d="M0 14h93v14H0Zm8 14v9h77v-9M14 37v99h65V37M24 43v84m11-84v84m11-84v84m11-84v84m11-84v84"/></g></defs><path d="M2 1v13h646V1M0 136h650"/><use href="#pillar" x="14"/><use href="#pillar" x="146"/><use href="#pillar" x="410"/><use href="#pillar" x="542"/><path d="M270 136V84a55 55 0 0 1 110 0v52M283 136V84a42 42 0 0 1 84 0v52M325 135V42M284 83h82"/></svg></figure></div></section>
+<section class="key"><h2>Letter values</h2><p>Read from the left. A smaller value before a larger one means subtraction. For example, nine is written as I before X.</p><dl></dl></section>
+<section id="quiz"><h2>Read a building</h2><div><p id="place"></p><p id="date"></p><div id="answers"></div><p id="feedback" role="status"></p><button hidden id="again">Try the dates again</button></div></section>
+</main><footer>Public lettering / Roman dates</footer></body></html>

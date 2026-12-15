@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Follow six calls by swapping two neighbouring bells at a time.">
+  <title>Four Aloft | Bell order practice</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header><b>Four Aloft</b><a href="#record">Ringing record</a></header>
+<main><div class="heading"><h1>Called changes</h1><p id="intro">Swap the two bells named in each call.</p></div>
+  <p class="heading lesson-note">A call names two bells that are next to each other in the row. Find their current places, then choose First, Middle or Last for the pair of places to exchange. The bell numbers stay attached to the bells as they move. Complete all six calls to return them to rounds: 1, 2, 3, 4.</p>
+  <section class="tower" aria-label="Bell order">
+    <svg viewBox="0 0 600 245" aria-hidden="true">
+      <defs><g id="bell"><path d="M-7 40V8H7V40"/><circle cy="189" r="17"/><path d="M-60 181Q-39 161 -38 96C-38 22 38 22 38 96Q39 161 60 181Z"/><path d="M-60 181H60V193H-60Z"/></g></defs>
+      <path class="beam" d="M8 8H592V26H8Z"/>
+      <g id="row"></g>
+    </svg>
+    <div class="keys" role="group" aria-label="Swap a pair"><button data-primary aria-label="First pair">First</button><button aria-label="Middle pair">Middle</button><button aria-label="Last pair">Last</button></div>
+  </section>
+  <section class="calls"><div role="status"><h2 id="call"></h2><p id="hint"></p></div><button id="restart">Start over</button></section>
+  <section id="record"><h2>Ringing record</h2><ol></ol></section>
+</main>
+</body>
+</html>

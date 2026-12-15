@@ -1,0 +1,35 @@
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+body { margin:0; overflow-wrap:anywhere }
+h1,h2,h3,p,figure,dl,dd { margin:0 }
+a,button,select,input,summary { min-height:2.75rem; color:inherit; font:inherit; cursor:pointer; text-underline-offset:.24em }
+a { display:inline-flex; align-items:center }
+button:disabled { cursor:default }
+:focus-visible { outline:.1875rem solid currentColor; outline-offset:.24rem }
+svg { display:block; max-width:100% }
+body.theme-kit { font:1rem/1.5 Inter,ui-sans-serif,system-ui,sans-serif; width:min(92%,76rem); margin:auto; color:var(--foreground); background:var(--ci-paper) }
+header,.heading { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; padding:1rem 0; border-bottom:0.0625rem solid var(--border) }
+b { font-size:1.3rem; letter-spacing:-.06em }
+h1 { font-weight:500; letter-spacing:-.065em; font-size:clamp(2.75rem,6vw,5.6rem); line-height:1.07 }
+.heading p,figcaption { font: .94rem/1.4 ui-monospace,monospace }
+section { display:grid; grid-template-columns:minmax(0,2.5fr) minmax(17rem,1fr); gap:2rem; align-items:center; padding-block:2rem; border-bottom:0.0625rem solid var(--border) }
+svg { width:100%; background:var(--ci-paper); color:var(--foreground); border:0.0625rem solid var(--border) }
+svg text { fill:currentColor; font-size:1.15rem }
+svg path { vector-effect:non-scaling-stroke }
+#curves { fill:none; stroke:var(--ci-ink); stroke-width:.8; opacity:.65 }
+#shore { fill:var(--ci-water); stroke:currentColor; stroke-width:2 }
+#old { fill:none; stroke:var(--ring); stroke-width:3; stroke-dasharray:7 6; display:none }
+figcaption { margin-top:1rem }
+input { width:100%; accent-color:var(--primary); margin:.8rem 0 }
+h2 { font-size:2rem; font-weight:500; line-height:1.2; letter-spacing:-.05em }
+.gauge h2 { font-size:4rem }
+#volume { font-size:1.3rem }
+#difference { margin-top:1rem }
+button { margin:1.5rem 0 .85rem; padding:.7rem 1rem; border:0.0625rem solid currentColor; background:transparent }
+button[aria-pressed=true] { background:var(--primary); color:var(--primary-foreground) }
+article { max-width:42rem; padding:3rem 0 }
+article p { margin:1rem 0 }
+table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; margin-bottom:1.5rem; text-align:left }
+td,th { border-bottom:0.0625rem solid var(--border); padding:.6rem .25rem; font-weight:400 }
+tr[aria-current=true] { background:var(--ci-notice) }
+@media(max-width:50rem){ section { grid-template-columns:minmax(0,1fr); gap:1rem } input { margin:0 } .gauge h2 { font-size:2.5rem } table { font-size:.9rem } }

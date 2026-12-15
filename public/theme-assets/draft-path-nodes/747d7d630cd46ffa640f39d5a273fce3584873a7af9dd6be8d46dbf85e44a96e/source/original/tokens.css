@@ -1,0 +1,37 @@
+/* Path Nodes: warm drawing stock, exposed anchors and pink selection edges. */
+.theme-kit[data-design="path-nodes"]{--background:#f5eee2;--foreground:#35263b;--card:#fffaf1;--card-foreground:#35263b;--popover:#fffaf1;--popover-foreground:#35263b;--primary:#bd1d67;--primary-foreground:#fff8fc;--secondary:#e9d9e5;--secondary-foreground:#35263b;--muted:#e9e1d5;--muted-foreground:#6b596e;--accent:#f3cce0;--accent-foreground:#59233f;--border:#9b829a;--input:#fffaf1;--ring:#3f55c9;--destructive:#a32f36;--destructive-foreground:#fff8f4;--radius:.25rem;--pn-line:#cdbac8;--pn-paper:#eee3d3;--pn-pink:#bd1d67;--pn-blue:#3f55c9;--pn-ink:#35263b;--pn-node-fill:#fffaf1;--pn-figure-rose:#f1bed3;--pn-figure-blue:#c5d2ef;--pn-figure-sand:#e6c8a1}
+.theme-kit[data-design="path-nodes"][data-mode="dark"]{--background:#261f29;--foreground:#f8eae0;--card:#332a37;--card-foreground:#f8eae0;--popover:#3b2e40;--popover-foreground:#f8eae0;--primary:#ff9ecb;--primary-foreground:#3e1530;--secondary:#4b354c;--secondary-foreground:#f8eae0;--muted:#3c303f;--muted-foreground:#cbb6cc;--accent:#5c304b;--accent-foreground:#ffe7f2;--border:#a68ca8;--input:#302535;--ring:#bdc7ff;--destructive:#ffb7ad;--destructive-foreground:#431e22;--pn-line:#66506b;--pn-paper:#302634;--pn-pink:#ff9ecb;--pn-blue:#bdc7ff;--pn-node-fill:#261f29}
+.theme-kit[data-design="path-nodes"] .tk-button{position:relative;min-height:2.75rem;border-radius:0;border:1px solid var(--border);box-shadow:none}
+.theme-kit[data-design="path-nodes"] .tk-button:before,.theme-kit[data-design="path-nodes"] .tk-button:after{content:"";position:absolute;width:.3rem;height:.3rem;border:1px solid currentColor;background:var(--node-fill,var(--pn-node-fill));pointer-events:none}
+.theme-kit[data-design="path-nodes"] .tk-button:before{left:-.2rem;top:-.2rem}.theme-kit[data-design="path-nodes"] .tk-button:after{right:-.2rem;bottom:-.2rem}
+.theme-kit[data-design="path-nodes"] .tk-button[data-variant="primary"]{--node-fill:var(--primary);border-color:var(--primary)}
+.theme-kit[data-design="path-nodes"] .tk-button[data-variant="quiet"]{border-color:transparent}
+.theme-kit[data-design="path-nodes"] .tk-button[data-variant="quiet"]:before,.theme-kit[data-design="path-nodes"] .tk-button[data-variant="quiet"]:after{display:none}
+.theme-kit[data-design="path-nodes"] .tk-button[data-variant="danger"]{--node-fill:var(--destructive);background:var(--destructive);color:var(--destructive-foreground)}
+.theme-kit[data-design="path-nodes"] .tk-button:disabled{opacity:1;background:var(--muted);color:var(--muted-foreground);border-style:dashed;--node-fill:var(--muted)}
+.theme-kit[data-design="path-nodes"] :is(.tk-input,.tk-select,.tk-textarea){border-radius:0;border:1px solid var(--border);border-bottom:2px solid var(--border);box-shadow:none}
+.theme-kit[data-design="path-nodes"] :is(.tk-input,.tk-select,.tk-textarea):focus{border-color:var(--ring);box-shadow:0 0 0 1px var(--ring)}
+.theme-kit[data-design="path-nodes"] .tk-card{border:1px solid var(--border);border-radius:0;box-shadow:none;position:relative}
+.theme-kit[data-design="path-nodes"] .tk-card:before,.theme-kit[data-design="path-nodes"] .tk-card:after{content:"";position:absolute;width:.5rem;height:.5rem;border:1px solid var(--pn-pink);background:var(--pn-node-fill);z-index:1;pointer-events:none}
+.theme-kit[data-design="path-nodes"] .tk-card:before{left:-.25rem;top:-.25rem}.theme-kit[data-design="path-nodes"] .tk-card:after{right:-.25rem;bottom:-.25rem}
+.theme-kit[data-design="path-nodes"] .tk-card-footer{background:var(--pn-paper);border-top-style:dashed}
+.theme-kit[data-design="path-nodes"] .tk-badge{border-radius:0;border-color:var(--border);background:var(--secondary);color:var(--secondary-foreground)}
+.theme-kit[data-design="path-nodes"] .tk-badge[data-status="active"]:before{border-radius:0;transform:rotate(45deg)}
+.theme-kit[data-design="path-nodes"] .tk-badge[data-status="review"]{border-color:var(--pn-pink);background:var(--accent);color:var(--accent-foreground)}
+.theme-kit[data-design="path-nodes"] .tk-badge[data-status="hold"]{background:var(--muted);color:var(--muted-foreground);border-style:dashed}
+.theme-kit[data-design="path-nodes"] .tk-tabs{gap:.5rem;padding-bottom:.5rem;border-color:var(--pn-line);flex-wrap:wrap}
+.theme-kit[data-design="path-nodes"] .tk-tabs>[role="tab"]{border-radius:0;min-height:2.75rem;border:1px solid transparent}
+.theme-kit[data-design="path-nodes"] .tk-tabs>[role="tab"][aria-selected="true"]{background:var(--accent);color:var(--accent-foreground);border-color:var(--pn-pink);text-decoration:underline;text-underline-offset:.3rem}
+.theme-kit[data-design="path-nodes"] .tk-sidebar{background:var(--pn-paper);border-color:var(--pn-line)}
+.theme-kit[data-design="path-nodes"] .tk-sidebar nav button{border-radius:0;min-height:2.75rem}
+.theme-kit[data-design="path-nodes"] .tk-sidebar nav button[aria-current="page"]{background:var(--secondary);color:var(--foreground);border:1px solid var(--pn-pink)}
+.theme-kit[data-design="path-nodes"] .tk-dialog{border-radius:0;border:2px solid var(--pn-pink);box-shadow:none}
+.theme-kit[data-design="path-nodes"] .tk-table th{background:var(--pn-paper);color:var(--muted-foreground);border-bottom:1px dashed var(--border)}
+.theme-kit[data-design="path-nodes"] .tk-table td{border-color:var(--pn-line)}
+.theme-kit[data-design="path-nodes"] .tk-alert{border-radius:0;background:var(--pn-paper);border-style:dashed}
+.theme-kit[data-design="path-nodes"] .tk-stamp{border-radius:0;transform:rotate(-2deg);background:var(--secondary);color:var(--foreground)}
+.theme-kit[data-design="path-nodes"] .tk-check{min-height:2.75rem}
+.theme-kit[data-design="path-nodes"] .tk-check>span:first-of-type{border-radius:0}
+.theme-kit[data-design="path-nodes"] .tk-progress{height:.375rem}
+@media(hover:hover) and (pointer:fine){.theme-kit[data-design="path-nodes"] .tk-button:hover:not(:disabled){filter:none;box-shadow:none;border-color:var(--foreground)}.theme-kit[data-design="path-nodes"] .tk-button[data-variant="quiet"]:hover:not(:disabled){background:var(--secondary);color:var(--foreground)}}
+@media(max-width:380px){.theme-kit[data-design="path-nodes"] .sp-sidebar>nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}

@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Soft Current · Laundry ticket</title><link rel="stylesheet" href="styles.css"><script defer src="script.js"></script></head>
+<body><header><b>Soft Current</b><span>Wash house / 04</span><a href="#batch">Open batch ↓</a></header>
+<main><section class="lead"><div><p class="tag">Neighbourhood wash house</p><h1>Sort a small wash.</h1><p>Choose sample garments to make a paper sorting ticket.</p></div><aside><svg viewBox="0 0 300 118" role="img" aria-label="A shirt, a scarf and a kitchen cloth drying on a line" stroke="currentColor" stroke-width="3" fill="none"><path d="M0 9Q156 36 300 9"/><path fill="var(--paper)" d="M25 20 51 15Q64 32 80 18L108 34 94 57 83 48 80 103 29 98 34 45 20 53 8 29Z"/><path d="M122 25h39v69h-39zM122 76h39m-39 8h39m-33 10v12m9-12v12m9-12v12m9-12v12M188 24l83-10 9 71-83 10zM201 23l9 71m46-78 9 71m-75-48 83-10m-77 53 82-10"/></svg><strong>Counter 04</strong><small>Practice batch</small></aside></section>
+<section class="split" id="batch"><div><h2>Batch list</h2><p>Select the pieces in your hamper. Sort by each garment’s sewn-in care label.</p><div class="items">
+<label><input type="checkbox" data-group="30"> <span><b>01</b> Linen shirt <small>30° · gentle</small></span></label>
+<label><input type="checkbox" data-group="30"> <span><b>02</b> Cotton tee <small>30° · everyday</small></span></label>
+<label><input type="checkbox" data-group="30"> <span><b>03</b> Wool scarf <small>30° · wool cycle</small></span></label>
+<label><input type="checkbox" data-group="40"> <span><b>04</b> Kitchen cloth <small>40° · cotton</small></span></label>
+<label><input type="checkbox" data-group="40"> <span><b>05</b> Denim apron <small>40° · turn inside out</small></span></label></div></div>
+<aside class="ticket" aria-live="polite"><div class="stub"><b>Your wash</b><span>Soft Current / 04</span></div><h2 id="count">Nothing selected</h2><div id="groups"></div><p id="tip">Check the care label before choosing a cycle.</p><button id="print" disabled>Print ticket</button></aside></section>
+<section class="note"><h2>Sort by the label.</h2><p>These sample garments use two temperature groups. The wool piece still needs its own wool cycle; sharing a temperature does not make cycles interchangeable.</p><button id="reset">Clear batch</button></section></main>
+<footer>Fictional neighbourhood service · <a href="NOTICE.txt">Credits</a> · <a href="LICENSE">License</a></footer></body></html>

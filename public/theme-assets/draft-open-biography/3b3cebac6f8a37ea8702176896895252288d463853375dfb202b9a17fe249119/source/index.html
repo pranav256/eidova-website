@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="open-biography" data-mode="light">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The house on Larch Lane</title>
+  <meta name="description" content="Read a fictional house history through four illustrated elevations and the objects left behind by its residents.">
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="lane.css">
+  <script defer src="chapters.js"></script>
+</head>
+<body id="start">
+  <header><a href="#start">14 Larch Lane</a><nav aria-label="Reading"><a href="#objects">Object labels</a><button id="evening" aria-pressed="false">Evening</button></nav></header>
+  <main>
+    <h1>A house in four lives</h1>
+    <p class="intro">Choose a year to see who changed the house.</p>
+    <label>Chapter <select data-action="Choose a year" id="year">
+      <option value="1908">1908. The baker</option><option value="1942">1942. The twins</option><option value="1976">1976. The mechanic</option><option value="2025">2025. The neighbours</option>
+    </select></label>
+    <figure>
+      <svg id="elevation" role="img" aria-labelledby="scene" viewBox="0 0 900 360" data-year="1908">
+        <title id="scene">A cream cottage with a flour hatch beside the front door</title>
+        <defs>
+          <g id="fir"><path d="M-6 0V-80H6V0" fill="var(--ink)"/><path d="M0-186L-38-106L-20-110L-57-50L-31-54L-66-18Q-5-4 66-18L31-54L57-50L20-110L38-106Z" fill="var(--ob-tree)"/><path d="M0-186L-38-106L-20-110L-57-50L-31-54L-66-18L0-12Z" opacity=".15"/></g>
+          <g id="sash" stroke="var(--ob-cover-ink)" stroke-width="5"><rect width="53" height="69" fill="var(--pane)"/><path d="M26 0V69M0 31H53"/><path d="M-8 72H61" stroke="var(--ink)"/></g>
+          <pattern id="tile" width="24" height="16" patternUnits="userSpaceOnUse"><path d="M0 1H24M0 9H24M0 1V9M12 9V17" stroke="var(--ink)" opacity=".3"/></pattern>
+        </defs>
+        <path fill="var(--ob-sky)" d="M0 0H900V360H0Z"/><circle cx="730" cy="74" r="44" fill="var(--ob-cover-ink)"/>
+        <path fill="var(--ob-distant)" d="M0 173Q154 42 313 124T627 157T900 111V360H0Z"/>
+        <path fill="var(--ob-middle)" d="M0 159Q138 139 340 210T900 147V360H0Z"/>
+        <path fill="var(--ob-meadow)" d="M0 230L900 207V360H0Z"/>
+        <use href="#fir" transform="translate(91 268) scale(1.27)"/><use href="#fir" x="211" y="246"/><use href="#fir" transform="translate(808 245) scale(.78)"/>
+        <path d="M434 260H491L641 360H377Z" fill="var(--ob-map-road)"/>
+        <path d="M309 76V27H338V76" fill="var(--ink)"/><path d="M282 122H634V270H282Z" fill="var(--wall)"/>
+        <path d="M309 58H607L660 138H256Z" fill="var(--ob-cover)"/>
+        <path d="M309 58H607L660 138H256Z" fill="url(#tile)"/><path d="M282 139H634V152L282 144Z" opacity=".23"/>
+        <use href="#sash" x="533" y="165"/><use href="#sash" x="333" y="165"/>
+        <path fill="var(--ink)" d="M429 270V165H489V270Z"/><circle cx="477" cy="224" r="4" fill="var(--ob-cover-ink)"/>
+        <g id="hatch"><path d="M311 181H404V237H311Z" fill="var(--ink)"/><path d="M298 180L314 149H401L417 180Z" fill="var(--ob-cover)"/><path d="M309 235H408" stroke="var(--ob-cover-ink)" stroke-width="8"/><path d="M320 231Q328 201 359 231M359 231Q368 199 398 231" fill="var(--loaf)"/></g>
+        <g id="loft"><path d="M391 112V60L459 17L527 60V112Z" fill="var(--wall)"/><path d="M382 65L459 12L536 65" fill="none" stroke="var(--ink)" stroke-width="10"/><use href="#sash" transform="translate(442 52) scale(.65)"/></g>
+        <g id="shed"><path fill="var(--ink)" d="M634 174H760V270H634Z"/><path fill="var(--ob-cover)" d="M634 145L777 176H634Z"/><path stroke="var(--ob-cover-ink)" stroke-width="3" d="M649 194H745M649 213H745M649 232H745M649 251H745"/></g>
+        <g id="table"><path d="M208 282H411M239 282L227 317M382 282L392 317" stroke="var(--ink)" stroke-width="10"/><path fill="var(--ob-cover)" d="M249 246H294L284 277H259Z"/><path d="M271 246Q239 211 271 225Q301 206 271 246" fill="var(--ob-tree)"/></g>
+        <path stroke="var(--ob-paper)" stroke-width="4" opacity=".8" d="M23 301H128M27 320H54M669 302H827M120 339H215M783 329H886"/>
+      </svg>
+      <figcaption>South elevation, Larch Lane</figcaption>
+    </figure>
+    <noscript>The first chapter and the object labels are available below. Enable JavaScript to change years.</noscript>
+    <article aria-live="polite">
+      <h2 id="chapter">1908. The flour hatch</h2>
+      <p id="story">Ada cut a square in the front wall. The first loaves went through it before dawn, still steaming, straight into the baskets of people on their way to the spinning mill.</p>
+      <p id="trace">Look under the red awning. The counter sits low enough for a child to reach.</p>
+    </article>
+    <a id="next" href="#year">Continue to 1942</a>
+    <section id="objects"><h2>What survived</h2>
+      <details><summary>1908. Counter board</summary><p>One edge is smooth where the baskets rested. The other still bears the short marks Ada made for loaves sold on credit.</p></details>
+      <details><summary>1942. Tin whistle</summary><p>A dented mouthpiece fits the gap between the two floorboards beneath the dormer. A length of green string kept it close.</p></details>
+      <details><summary>1976. Enamel sign</summary><p>The words “Back in ten” are still legible over three thick coats of blue. Two small holes mark where it hung on the shed.</p></details>
+      <details><summary>2025. Long table</summary><p>Underneath, neighbours signed the boards in pencil. Each year a new name goes under the last coat of oil.</p></details>
+    </section>
+  </main>
+  <footer><span>A fictional house history</span><a href="#start">Back to the house</a></footer>
+</body>
+</html>

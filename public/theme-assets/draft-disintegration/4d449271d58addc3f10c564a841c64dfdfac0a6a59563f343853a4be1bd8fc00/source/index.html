@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sort Room · Letterpress type checker</title>
+  <meta name="description" content="Count the metal letters needed for a headline and check which sorts to borrow before setting the type.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="theme-lab/kit/disintegration.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="theme-kit" data-design="disintegration" id="top">
+  <header>
+    <h1>Sort Room</h1>
+    <p>Letterpress workshop<br>Capital letters / A–Z</p>
+    <a href="#guide">How to count type</a>
+  </header>
+  <main>
+    <noscript>Enable JavaScript to count the letters. You can also use the manual method below.</noscript>
+    <form hidden>
+      <section class="copy">
+        <label for="line">01 / Your headline</label>
+        <textarea id="line" maxlength="120" rows="2" spellcheck="false" aria-describedby="scope">Press Express</textarea>
+        <p id="scope">Enter up to 120 characters. Lowercase letters count as capitals. Only A–Z are checked.</p>
+      </section>
+      <section class="slip" aria-labelledby="result">
+        <h2 id="result">Picking slip</h2>
+        <div role="status" aria-atomic="true">
+          <p id="total"></p>
+          <p id="shortage"></p>
+          <p id="excluded"></p>
+        </div>
+      </section>
+      <section class="case" aria-labelledby="case-title">
+        <h2 id="case-title">02 / Type on hand</h2>
+        <p>Start with two of each letter. Edit the counts below to match your drawer.</p>
+        <div id="sorts"></div>
+        <div class="actions">
+          <button type="reset">Restore example</button>
+          <a id="save" download="picking-slip.txt">Save picking slip</a>
+        </div>
+      </section>
+    </form>
+    <section id="guide" aria-labelledby="guide-title">
+      <h2 id="guide-title">How to count type</h2>
+      <p>A sort is one piece of type. To print the word “Press”, pull a P, an R, an E and two S sorts. If you print fifty copies from the same setting, you still need just those five pieces.</p>
+      <p>Count only loose letters of the same face and size. Include every line you plan to set at once. Check spacing material, punctuation and accented letters by hand.</p>
+    </section>
+  </main>
+  <footer><span>Stock counts last until you reload this page.</span><a href="#top">Back to the case</a></footer>
+</body>
+</html>

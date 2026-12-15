@@ -1,0 +1,40 @@
+@font-face{font-family:ViaductInter;font-weight:400;font-display:swap;src:url('assets/inter-latin-400-normal.woff2')}
+@font-face{font-family:ViaductInter;font-weight:500;font-display:swap;src:url('assets/inter-latin-500-normal.woff2')}
+@font-face{font-family:ViaductInter;font-weight:600;font-display:swap;src:url('assets/inter-latin-600-normal.woff2')}
+.site-theme-frame[data-site-theme='draft-viaduct-journal'] {
+  --site-background:#f4f0e5; --site-surface:#faf7ed; --site-ink:#33382e; --site-muted:#626555; --site-rule:#8b927c; --site-action:#394a34; --site-action-ink:#fffdf4; --vj-hill:#d5dbbf; --vj-near:#e1e6d3;
+  --site-font:ViaductInter,sans-serif; --site-display:var(--site-font); --site-gutter:clamp(1rem,5vw,5rem); --site-section-gap:clamp(2rem,4vw,4rem); --font-sans:var(--site-font); --font-display:var(--site-display);
+  --background:var(--site-background); --foreground:var(--site-ink); --card:var(--site-surface); --card-foreground:var(--foreground); --popover:var(--card); --popover-foreground:var(--foreground); --primary:var(--site-action); --primary-foreground:var(--site-action-ink); --action:var(--primary); --action-foreground:var(--primary-foreground);
+  --secondary:var(--vj-near); --secondary-foreground:var(--site-ink); --muted:var(--vj-near); --muted-foreground:var(--site-muted); --accent:var(--vj-hill); --accent-foreground:var(--site-ink); --border:var(--site-rule); --ring:var(--site-action); --input:var(--site-surface); --radius:.125rem; --lsp-gutter:0rem; --vj-rule:.25rem double var(--site-ink);
+  & .site-theme-header { border:0 }
+  & .site-theme-header .header-inner { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem; padding-block:.75rem; border-bottom:var(--vj-rule) }
+  & .site-theme-header .desktop-navigation { width:auto; margin:auto; border:0; padding:0 }
+  & .site-theme-controls { display:flex; gap:.75rem; flex-wrap:wrap; justify-content:center }
+  & .site-theme-main { width:100%; max-width:94rem; grid-template-columns:minmax(0,1fr); gap:var(--site-section-gap) }
+  & .site-theme-hero { padding:0 0 2rem; border-bottom:var(--vj-rule) }
+  & .site-theme-hero h1 { font:500 clamp(2.5rem,6.75vw,6.5rem)/1.08 var(--site-font); letter-spacing:-.06em; text-align:center; margin-inline:auto; overflow-wrap:anywhere }
+  & .home-hero { display:grid; grid-template-columns:minmax(0,1fr); padding:0; gap:2rem; text-align:center; min-height:0 }
+  & .home-hero .theme-wall { display:block; position:relative; inset:auto; width:100%; height:clamp(12rem,24vw,23rem); min-height:0; margin:0; background:var(--vj-near); border-block:var(--vj-rule) }
+  & :is(.resource-list,.lustre-editions,[aria-label='Theme catalog'] > ul) { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr)); gap:2rem }
+  & :is(.resource-list > li,.lustre-edition,[aria-label='Theme catalog'] > ul > li) { margin:0; grid-column:auto; border:0; padding:.75rem 0; border-top:var(--vj-rule); border-radius:0; background:transparent }
+  & :is(.resource-list,.lustre-editions,[aria-label='Theme catalog']) img { border-radius:50% 50% 0 0 / 35% 35% 0 0 }
+  & .site-theme-secondary { grid-column:1/-1; padding:1.5rem; background:var(--vj-near); border-top:0 }
+  & :is(.docs-layout,.migration-playground) { display:grid; grid-template-columns:minmax(0,1fr); gap:2rem }
+  & :is(.docs-navigation,.migration-playground-list) { display:flex; flex-wrap:wrap; gap:1rem; justify-content:center; position:static; border-block:var(--vj-rule); padding:1rem }
+  & :is(.docs-content,.migration-reading) { max-width:70ch; margin-inline:auto }
+  & :is(.site-theme-button,.connect-link,.od-button) { min-height:2.75rem; border-radius:.125rem; white-space:normal }
+  & :focus-visible { outline:.1875rem solid var(--ring); outline-offset:.2rem }
+  & .site-theme-footer { border-top:var(--vj-rule); padding-bottom:5rem; background:radial-gradient(ellipse at 50% 100%,transparent 54%,var(--site-rule) 55% 57%,var(--vj-hill) 58%) bottom left / 7rem 3.5rem repeat-x }
+  & .footer-top { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr)); gap:1rem }
+  & .footer-statement { grid-column:1/-1; margin-inline:auto; text-align:center; font:500 1.65rem/1.25 var(--site-font) }
+}
+@media(min-width:62rem) {
+  .site-theme-frame[data-site-theme='draft-viaduct-journal']:is([data-page='detail'],[data-page='theme-detail'],[data-page='setup']) {
+    & .site-theme-main:has(.site-theme-secondary) { grid-template-columns:minmax(0,1.6fr) minmax(0,1fr); align-items:start }
+    & .site-theme-secondary { grid-column:2; border-block:var(--vj-rule) }
+  }
+}
+.site-theme-frame[data-site-theme='draft-viaduct-journal'][data-appearance='dark'] { --site-background:#1d292a; --site-surface:#263335; --site-ink:#e8e6d5; --site-muted:#bac5b9; --site-rule:#83938a; --site-action:#d4d9b9; --site-action-ink:#25302a; --vj-hill:#435750; --vj-near:#334941 }
+@media(prefers-color-scheme:dark) {
+  .site-theme-frame[data-site-theme='draft-viaduct-journal'][data-appearance='system'] { --site-background:#1d292a; --site-surface:#263335; --site-ink:#e8e6d5; --site-muted:#bac5b9; --site-rule:#83938a; --site-action:#d4d9b9; --site-action-ink:#25302a; --vj-hill:#435750; --vj-near:#334941 }
+}

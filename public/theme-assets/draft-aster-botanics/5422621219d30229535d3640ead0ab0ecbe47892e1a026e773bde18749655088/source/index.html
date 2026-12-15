@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mill Lane Seed Exchange · Spring flower table</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#packets">Skip to packets</a>
+  <header>
+    <a class="mark" href="#top">Mill Lane <span>Seed Exchange</span></a>
+    <nav aria-label="Exchange"><a href="#packets">Packets</a><a href="#visit">Swap day</a><a href="#slip">My list <span id="tally"></span></a></nav>
+  </header>
+  <main>
+    <div class="heading">
+      <div><p class="label">Spring exchange / Table F</p><h1>Flowers to share</h1></div>
+      <p>Saturday 20 March 2027<br>10 am to noon · Mill Lane reading room</p>
+    </div>
+    <div class="desk">
+      <figure>
+        <div class="plate">
+          <img src="assets/nasturtium.svg" width="360" height="460" alt="A scarlet nasturtium above round, veined leaves.">
+          <img src="assets/calendula.svg" width="360" height="460" alt="An amber calendula with overlapping rays and a closed bud.">
+          <img src="assets/cosmos.svg" width="360" height="460" alt="A pink cosmos with notched petals and feathery foliage.">
+        </div>
+        <figcaption><span>Plate 01</span> Three annuals from the lane</figcaption>
+      </figure>
+      <div class="register">
+        <section id="packets" aria-labelledby="packet-title">
+          <h2 id="packet-title">Choose your packets</h2>
+          <p>Pick up to two. Open a grower’s note for planting tips.</p>
+          <noscript><p>Jot down your two lot numbers. With JavaScript on, you can also make a list here.</p></noscript>
+          <div class="lot">
+            <label><input type="checkbox" value="F01"><span>Nasturtium</span> <small>F01 · 8 seeds</small></label>
+            <details><summary>June’s window box</summary><p>“I let the stems spill over the sill. The first flowers were the colour of brick, then a few opened almost yellow.”</p><p><i>Tropaeolum majus</i> · Saved in September 2026. Leave room for trailing stems.</p></details>
+          </div>
+          <div class="lot">
+            <label><input type="checkbox" value="F02"><span>Calendula</span> <small>F02 · 16 seeds</small></label>
+            <details><summary>Sam’s path edge</summary><p>“These grew along the sunny edge of our allotment. I picked a few heads every week for the kitchen jug.”</p><p><i>Calendula officinalis</i> · Saved in August 2026. Look for the curled seeds in the envelope.</p></details>
+          </div>
+          <div class="lot">
+            <label><input type="checkbox" value="F03"><span>Cosmos</span> <small>F03 · 20 seeds</small></label>
+            <details><summary>Kit’s back fence</summary><p>“By autumn I could see the flowers above the fence from the bus stop. The stems leaned into the lane after rain.”</p><p><i>Cosmos bipinnatus</i> · Saved in October 2026. Give this tall mix a sheltered spot.</p></details>
+          </div>
+        </section>
+        <section id="slip" aria-labelledby="list-title">
+          <h2 id="list-title">My list</h2>
+          <p id="count" role="status">Choose a packet above to start your list.</p>
+          <div id="paper" hidden>
+            <label for="summary">Select this text to copy your list</label>
+            <textarea id="summary" rows="5" readonly></textarea>
+            <button id="clear" type="button">Clear choices</button>
+          </div>
+          <p class="fine">This sample exchange keeps choices on this page only. No packets are reserved.</p>
+        </section>
+      </div>
+    </div>
+    <section id="visit" aria-labelledby="visit-title">
+      <h2 id="visit-title">Swap day</h2>
+      <div><h3>At the reading room</h3><p>Use the step-free courtyard door. Find the flower table by the big window and read out your lot numbers. The first round ends at 11. After that, take another packet if there are spares.</p></div>
+      <div><h3>Bringing seeds?</h3><p>Write the plant name, collection month and year on each envelope. Add a line about the place it grew. You can take part even if your pockets are empty.</p></div>
+    </section>
+  </main>
+  <footer><span>Mill Lane · A fictional exchange</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

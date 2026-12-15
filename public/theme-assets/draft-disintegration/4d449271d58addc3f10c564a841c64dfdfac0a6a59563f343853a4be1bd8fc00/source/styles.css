@@ -1,0 +1,41 @@
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+body { width:min(91%,88rem); margin:auto; line-height:1.5; overflow-wrap:anywhere }
+h1,h2,p { margin:0 }
+a,button,input,textarea { font:inherit; color:inherit }
+a,button { display:inline-flex; align-items:center; min-height:2.75rem; cursor:pointer; text-underline-offset:.25rem }
+header,footer,.actions { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.65rem 1.5rem }
+header,footer { padding-block:1rem; font-size:.9rem; border-block-end:.0625rem dotted var(--border) }
+h1 { font-size:clamp(2.6rem,6vw,6rem); font-weight:500; line-height:1.12; letter-spacing:-.08em }
+h1::before { content:""; display:inline-block; width:.8em; height:.7em; margin-right:.22em; background:repeating-linear-gradient(105deg,currentColor 0 .06em,transparent .06em .11em); clip-path:polygon(0 0,100% 0,100% 38%,74% 38%,74% 62%,100% 62%,100% 100%,0 100%) }
+form { display:grid; grid-template-columns:minmax(0,2.4fr) minmax(16rem,1fr); gap:2rem clamp(1.4rem,4vw,4rem); padding-block:2.25rem }
+h2,.copy label { font-size:.94rem; font-weight:600; letter-spacing:.025em }
+.copy textarea { display:block; width:100%; margin-block:.75rem; padding:.18em .08em; border:0; border-block:.0625rem solid var(--foreground); border-radius:0; resize:vertical; background:var(--input); font-size:clamp(2.2rem,6vw,6.5rem); line-height:1.04; letter-spacing:-.065em }
+.copy p,.case > p,#excluded,footer { font-size:.9rem; color:var(--muted-foreground) }
+.slip { position:relative; align-self:stretch; padding:1.25rem 1.5rem 2rem; background:var(--foreground); color:var(--background); font-variant-numeric:tabular-nums }
+.slip::after { content:""; position:absolute; inset:auto 0 0; height:.65rem; background:radial-gradient(circle at 50% 100%,var(--background) .46rem,transparent .48rem) 0 0/1.35rem 100% }
+.slip h2 { padding-bottom:.75rem; border-bottom:.0625rem dashed currentColor }
+#total { margin-block:1rem .5rem }
+#shortage { font-size:clamp(1.65rem,2.8vw,3rem); line-height:1.12; letter-spacing:-.045em; text-wrap:balance }
+#excluded { color:inherit; margin-top:.8rem }
+.case { grid-column:1/-1; border-top:.0625rem dotted var(--border); padding-top:1.25rem }
+.case > p { margin:.3rem 0 1rem }
+#sorts { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(8.2rem,100%),1fr)); gap:.6rem; align-items:start }
+#sorts label { display:grid; grid-template-columns:minmax(0,1fr); min-width:0; gap:.4rem; background:var(--secondary); padding:.9rem; border:.0625rem solid var(--border); border-bottom:.38rem double var(--border); font-variant-numeric:tabular-nums }
+#sorts span { font-size:clamp(3.8rem,6vw,6rem); line-height:1; text-align:center; font-weight:500 }
+#sorts strong,#sorts small { font-weight:500; font-size:.9rem; text-align:center }
+#sorts .short { border-color:var(--foreground); background:repeating-linear-gradient(-45deg,var(--di-hairline) 0 .0625rem,transparent .0625rem .3125rem) 0 0/100% .45rem no-repeat,var(--card) }
+#sorts .short small { background:var(--foreground); color:var(--background) }
+#sorts input { width:100%; min-width:0; min-height:2.75rem; border:.0625rem solid var(--border); border-radius:0; padding:.35rem; background:var(--background); text-align:center; font-size:1.15rem }
+.actions { margin-top:1.3rem }
+button,#save { padding:.65rem 1.1rem; border:.0625rem dashed var(--foreground); background:transparent }
+#save { background:var(--foreground); color:var(--background); text-decoration:none }
+button:hover,#save:hover { text-decoration:underline }
+#guide { display:grid; grid-template-columns:1fr 2fr 2fr; gap:1rem 3rem; padding-block:2.5rem; border-block:.0625rem dotted var(--border) }
+footer { border-bottom:0 }
+@media (max-width:52rem) {
+  form,#guide { grid-template-columns:minmax(0,1fr); gap:1.4rem }
+  header p { display:none }
+  .copy textarea { font-size:clamp(2rem,9.5vw,4.5rem) }
+  #sorts { grid-template-columns:repeat(auto-fit,minmax(min(7.75rem,100%),1fr)) }
+}

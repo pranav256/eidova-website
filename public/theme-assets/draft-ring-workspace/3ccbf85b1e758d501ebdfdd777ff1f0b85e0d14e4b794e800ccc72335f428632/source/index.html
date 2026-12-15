@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Needle Room | The speed bench</title>
+  <meta name="description" content="See how turntable speed changes the pitch and running time of a three-minute record.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+<main><header><strong>Needle Room</strong><a href="#method">How it works</a></header>
+<h1>Turntable speed</h1><p>Set the record and player speeds to see how a three-minute track changes.</p>
+<div class="deck"><figure><svg viewBox="0 0 470 375" role="img" aria-label="Turntable with an amber centre label and a silver tonearm"><defs><linearGradient id="metal" x2="1" y2=".1"><stop stop-color="#626765"/><stop offset=".34" stop-color="#f8f9f5"/><stop offset="1" stop-color="#848983"/></linearGradient><radialGradient id="vinyl"><stop stop-color="#313632"/><stop offset="1" stop-color="#101312"/></radialGradient></defs>
+<rect width="470" height="375" rx="32" fill="#323935"/><circle cx="188" cy="187" r="172" fill="url(#metal)"/><circle cx="188" cy="187" r="163" fill="url(#vinyl)"/><g id="grooves" fill="none" stroke="#565d57" stroke-width=".9"></g><circle cx="188" cy="187" r="58" fill="#f1ca55"/><text id="label" x="188" y="167" fill="#202520" text-anchor="middle" font-size="20" font-weight="600"></text><circle cx="188" cy="187" r="6" fill="#202520"/><path d="M166 212Q188 228 210 212" stroke="#25260f" stroke-width="5" fill="none"/>
+<circle cx="408" cy="64" r="43" fill="#151916"/><circle cx="408" cy="64" r="32" fill="url(#metal)"/><path d="M414 32L392 218L300 278" fill="none" stroke="#111413" stroke-width="19"/><path d="M415 27L392 214L300 274" stroke="url(#metal)" stroke-width="12" fill="none"/><rect x="279" y="259" width="56" height="28" rx="6" transform="rotate(-32 307 273)" fill="#bcc2bc"/><circle cx="410" cy="323" r="16" fill="#f1ca55"/></svg></figure>
+<section><h2>Record label</h2><div class="switch" role="group" aria-label="Record speed"><button>33⅓ rpm</button><button>45 rpm</button></div><h2>Player setting</h2><div class="switch" role="group" aria-label="Player speed"><button>33⅓ rpm</button><button>45 rpm</button></div><label for="fine">Fine adjustment <b></b></label><input type="range" id="fine" min="-6" max="6" step="0.5" value="0"><button id="match">Match record</button></section></div>
+<dl aria-live="polite"><div><dt>Platter speed</dt><dd></dd></div><div><dt>Pitch change</dt><dd></dd></div><div><dt>Track time</dt><dd></dd></div></dl>
+<section id="method"><h2>How it works</h2><p>A record cut for 33⅓ revolutions per minute runs 35% faster at 45. Its notes move up in pitch and the track ends sooner. This silent model shows the pitch change in semitones and rounds time to the nearest second.</p></section></main>
+</body>
+</html>

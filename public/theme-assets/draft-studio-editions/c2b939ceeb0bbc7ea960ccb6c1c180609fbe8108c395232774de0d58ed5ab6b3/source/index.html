@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Night service | Ink Turn Press</title>
+  <meta name="description" content="Three two-colour screenprints follow the last train through West Stair, Underpass and Yard Lights. Isolate poppy or indigo ink, open each edition record and read how the transparent layers meet.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="press.css">
+</head>
+<body id="top">
+  <header>
+    <a href="#top" class="press">Ink Turn Press</a>
+    <nav aria-label="Collection"><a href="#proofs">Proofs</a><a href="#index">Print index</a><a href="#process">Process</a></nav>
+  </header>
+  <main>
+    <section class="bench" id="proofs" aria-labelledby="series">
+      <div class="heading">
+        <h1 id="series">Night service</h1>
+        <p>Isolate one ink across all three prints.</p>
+        <fieldset>
+          <legend>Show ink layers</legend>
+          <label><input type="radio" id="both" name="ink" checked>Both</label>
+          <label><input type="radio" id="red" name="ink">Poppy</label>
+          <label><input type="radio" id="blue" name="ink">Indigo</label>
+        </fieldset>
+      </div>
+      <div class="rack">
+        <figure>
+          <svg viewBox="0 0 320 400" role="img" aria-labelledby="stairs">
+            <title id="stairs">A poppy sun behind indigo station stairs and railings</title>
+            <g class="poppy">
+              <circle cx="146" cy="152" r="124"/>
+              <path d="M24 288H296V315H24ZM24 326H296V336H24ZM24 347H296V352H24Z"/>
+            </g>
+            <g class="indigo">
+              <path d="M24 280H58V250H92V220H126V190H160V160H194V130H228V100H262V70H296V376H262V165L24 375Z"/>
+              <path fill="none" stroke="currentColor" stroke-width="6" d="M27 259L285 31M50 240V286M117 181V228M185 121V167M252 62V109"/>
+            </g>
+          </svg>
+          <figcaption><a href="#flight">01 &nbsp; West stair ↓</a><span>22:48</span></figcaption>
+        </figure>
+        <figure>
+          <svg viewBox="0 0 320 400" role="img" aria-labelledby="train">
+            <title id="train">Poppy carriage windows cut across indigo tunnel arches</title>
+            <defs>
+              <path id="arch" d="M38 378V164a122 122 0 0 1 244 0V378"/>
+              <path id="window" d="M0 0H47V75H0Z"/>
+            </defs>
+            <g class="indigo" fill="none" stroke="currentColor" stroke-width="26">
+              <use href="#arch"/>
+              <path d="M83 378V164a77 77 0 0 1 154 0V378M128 378V164a32 32 0 0 1 64 0V378"/>
+            </g>
+            <g class="poppy" transform="translate(23 232) skewY(-14)">
+              <path d="M0-42H274V-8H0ZM0 83H274V138H0Z"/>
+              <use href="#window"/><use href="#window" x="57"/><use href="#window" x="114"/><use href="#window" x="171"/><use href="#window" x="228"/>
+            </g>
+          </svg>
+          <figcaption><a href="#bore">02 &nbsp; Underpass ↓</a><span>23:07</span></figcaption>
+        </figure>
+        <figure>
+          <svg viewBox="0 0 320 400" role="img" aria-labelledby="yards">
+            <title id="yards">Indigo track lines converge under two poppy signal lamps</title>
+            <defs>
+              <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="3.5" r="2.4" class="indigo"/></pattern>
+            </defs>
+            <g class="indigo">
+              <path d="M26 377L157 111 86 377ZM122 377L162 111 169 377ZM209 377L167 111 294 377Z"/>
+              <path d="M30 263H290V273H30ZM30 215H290V222H30ZM30 181H290V185H30ZM30 325H290V341H30Z"/>
+              <path fill="url(#dots)" d="M26 25H294V156H26Z"/>
+            </g>
+            <g class="poppy">
+              <circle cx="98" cy="105" r="73"/><circle cx="239" cy="91" r="54"/>
+              <path d="M88 167H108V306H88ZM233 140H245V202H233Z"/>
+            </g>
+          </svg>
+          <figcaption><a href="#signal">03 &nbsp; Yard lights ↓</a><span>23:31</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="index" aria-labelledby="list">
+      <h2 id="list">Print index</h2>
+      <details id="flight">
+        <summary><span>01</span><strong>West stair</strong><span>Edition of 24</span></summary>
+        <p>The railing follows the last strip of light across the station. The stair lands one step short of the edge so the yellow paper shows through. Printed on 32 × 40 cm straw stock.</p>
+      </details>
+      <details id="bore">
+        <summary><span>02</span><strong>Underpass</strong><span>Edition of 16</span></summary>
+        <p>Five windows lean into the tunnel. The narrow gaps between them expose strips of the first screen. A cooler 40 × 50 cm sheet keeps the unprinted arches bright.</p>
+      </details>
+      <details id="signal">
+        <summary><span>03</span><strong>Yard lights</strong><span>Edition of 30</span></summary>
+        <p>The points divide into three tracks beneath the lamps. A coarse dot screen breaks up the light without adding a third ink. Printed on 24 × 30 cm oatmeal paper.</p>
+      </details>
+    </section>
+    <section id="process" aria-labelledby="method">
+      <h2 id="method">At the press</h2>
+      <div><p>We print indigo first and leave the sheets on the drying rack overnight. Poppy goes down the following morning. Where the two inks meet, the stair, windows and lamps turn plum.</p>
+      <p>These digital proofs simulate transparent inks. For the closest comparison, look at the circles above the tracks with each ink alone, then switch back to Both.</p></div>
+      <a href="#proofs">Compare inks ↑</a>
+    </section>
+  </main>
+  <footer>Ink Turn Press <span>Night service / Print archive</span></footer>
+  <script>
+    function revealPrint() {
+      const entry = document.getElementById(location.hash.slice(1));
+      if (entry instanceof HTMLDetailsElement) entry.open = true;
+    }
+    window.addEventListener('hashchange', revealPrint);
+    document.querySelectorAll('figcaption a').forEach(link => link.addEventListener('click', () => {
+      document.getElementById(link.hash.slice(1)).open = true;
+    }));
+    revealPrint();
+  </script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="vector-return" data-mode="light">
+<head>
+  <title>Cube Yard | Drawing elevations</title>
+  <meta name="description" content="Explore front and right elevations of a four-stack cube model. Adjust the plan to fit three pairs of measured drawings.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><strong>Cube Yard</strong><a href="#drawing">Drawing board</a><a href="#method">Reading elevations</a><button id="mode" aria-pressed="false">Dark paper</button></header>
+  <main>
+    <section id="drawing">
+      <div class="title"><h1>Match both views</h1><p class="intro">Change the stack heights until the solid squares fill both outlines.</p></div>
+      <div id="plan"><h2>Plan</h2><label>Drawing <select id="sheet" data-action="Choose drawing"><option>West stair</option><option>Corner post</option><option>Low wall</option></select></label>
+        <div class="heights">
+          <label>Back left<select></select></label><label>Back right<select></select></label>
+          <label>Front left<select></select></label><label>Front right<select></select></label>
+        </div>
+        <button id="reset" data-action>Reset heights</button>
+      </div>
+      <figure>
+        <svg viewBox="0 0 480 430" role="img" aria-labelledby="description">
+          <title id="description">Stacks of cubes</title>
+          <defs>
+            <pattern id="paper" width="136" height="68" patternUnits="userSpaceOnUse" x="104" y="37"><path d="M0 0L136 68M136 0L0 68" stroke="var(--vr-guide)" stroke-width="1" opacity=".48"/></pattern>
+            <g id="cube" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+              <path fill="var(--paper)" d="M0-106L68-72L0-38L-68-72Z"/>
+              <path fill="var(--accent)" d="M-68-72L0-38V34L-68 0Z"/>
+              <path fill="var(--vr-node)" d="M0-38L68-72V0L0 34Z"/>
+            </g>
+          </defs>
+          <rect width="480" height="430" fill="url(#paper)"/>
+          <path d="M240 241L376 309L240 377L104 309Z" fill="var(--vr-wash)" stroke="currentColor" stroke-width="2"/>
+          <g id="model"></g>
+          <g font-size="23" fill="currentColor" text-anchor="middle"><text transform="translate(143 372) rotate(26.565)">Front</text><text transform="translate(337 372) rotate(-26.565)">Right</text></g>
+        </svg>
+        <figcaption></figcaption>
+      </figure>
+      <div id="views"><h2>Elevations</h2><div id="profiles"></div><p role="status"></p></div>
+    </section>
+    <section id="method"><h2>Reading elevations</h2><p>From the front, the tallest stack on the left sets the first column. Do the same on the right. Now look from the right side, reading from front to back. A shorter stack can hide behind a taller one, so more than one plan can fit.</p><a href="#drawing">Try another plan</a></section>
+  </main>
+</body>
+</html>

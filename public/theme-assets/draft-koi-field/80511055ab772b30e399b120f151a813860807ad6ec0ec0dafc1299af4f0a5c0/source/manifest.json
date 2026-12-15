@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-koi-field",
+  "title": "Eidova Koi Field",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Two Shoals",
+    "audience": "Families looking for a short logic puzzle",
+    "purpose": "Move four koi past one another in a channel with one free space.",
+    "primaryAction": "Select a fish to swim forward or jump over one neighbour until both pairs have changed sides."
+  },
+  "design": {
+    "summary": "A band of deep water stretches between cropped lily pads. Two coral backs face two blue backs across the only open pool. Each fish carries a direction marker.",
+    "composition": [
+      "Two pairs of fish face the single vacancy in a horizontal water channel; direction markers, move feedback and undo controls explain the changing board.",
+      "Eidova separates the hero title from its controls with a central preview and staggers catalog entries in two offset columns beside a navigation rail."
+    ],
+    "typography": {
+      "display": "Inter semibold",
+      "body": "Inter regular",
+      "mono": "Tabular Inter"
+    },
+    "palette": {
+      "background": "#071b36",
+      "surface": "#0b2c51",
+      "foreground": "#f3f9ff",
+      "secondaryText": "#bbd1e2",
+      "accent": "#77e3f4",
+      "accentText": "#052844",
+      "border": "#85a5be",
+      "focus": "#ffbd73"
+    },
+    "materials": [
+      "Dark water",
+      "Coral scales",
+      "Aqua ripples"
+    ],
+    "useCases": [
+      "Logic clubs",
+      "Family puzzle breaks",
+      "Interactive museum guides"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Two Shoals · A koi crossing puzzle"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "NOTICE.txt",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "catalog-themes.json",
+    "eidova.css",
+    "index.html",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/Template-MIT.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "original/tokens.css",
+    "shoals.css",
+    "shoals.js"
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "NOTICE.txt",
+      "README.md",
+      "eidova.css",
+      "index.html",
+      "shoals.css",
+      "shoals.js"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-templates/draft-koi-field",
+        "license": "MIT for the supplied adaptation",
+        "files": [
+          "catalog-themes.json",
+          "original/tokens.css"
+        ],
+        "notices": [
+          "licenses/Template-MIT.txt",
+          "THIRD_PARTY_NOTICES.txt"
+        ]
+      },
+      {
+        "source": "Open Design catalog",
+        "license": "Supplied Open Design terms including modified Apache-2.0 sections 6 and 9",
+        "files": [],
+        "notices": [
+          "licenses/original/LICENSE"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "NOTICE.txt",
+      "licenses/Template-MIT.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "The koi, lily pads, pond puzzle and direction markers are original. Deep blue, coral and aqua follow Koi Field. Retain the original notices with the website."
+  }
+}

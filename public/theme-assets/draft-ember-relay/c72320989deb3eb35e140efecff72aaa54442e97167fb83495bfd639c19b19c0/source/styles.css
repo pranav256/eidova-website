@@ -1,0 +1,42 @@
+/* Hallmark · Eidova Ember Relay · Fold & Fork */
+/* Line drawings bring the surfaces of the pasta into focus. Each short recipe describes the pan before the pasta goes in. */
+:root { --background:#edece5; --surface:#f8f7f0; --ink:#242a31; --muted:#515a5d; --rule:#737873; --action:#784121; --action-ink:#fff8ed; --face:Inter,sans-serif; --plate:#f5efe0; --kiln:#824626; --dough:#efc468; --inside:#d48c41; --shade:#854222; }
+@media(prefers-color-scheme:dark) { :root { --background:#11181e; --surface:#1a252d; --ink:#eee9df; --muted:#b2beba; --rule:#818e98; --action:#edc69e; --action-ink:#2b2119; color-scheme:dark;  } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0; background:var(--background); color:var(--ink); font:1rem/1.5 var(--face) }
+h1,h2,p,figure { margin:0 }
+h1,h2 { line-height:1.08; text-wrap:balance; overflow-wrap:break-word; font-weight:600 }
+button,input,select { color:inherit; min-height:2.85rem; font:inherit }
+button,summary,select { cursor:pointer }
+button,select { background:var(--surface); border:.08rem solid var(--rule); padding:.55rem .9rem }
+button:disabled { background:var(--background); color:var(--muted); border-style:dashed; cursor:default }
+button:enabled:active { transform:translateY(.08rem) }
+button:enabled:hover,summary:hover { text-decoration:underline; text-underline-offset:.2em }
+a { color:inherit; text-underline-offset:.22em; display:inline-flex; align-items:center; min-height:2.85rem }
+:focus-visible { outline:.18rem solid var(--action); outline-offset:.18rem }
+svg { display:block; max-width:100% }
+[hidden] { display:none }
+body { max-width:79rem; padding:0 5%; margin:auto }
+header,.title,aside { display:flex; justify-content:space-between; gap:1rem; align-items:center; flex-wrap:wrap }
+header { padding-block:.5rem; border-bottom:.26rem double var(--rule) }
+header b { font-size:1.65rem; letter-spacing:-.075em; color:var(--action) }
+main { display:grid; grid-template-columns:1fr 1fr; gap:2rem 7%; margin:2rem 0; align-items:center }
+.title,.index,aside { grid-column:1/-1 }
+h1 { font-size:clamp(2.6rem,6vw,6.3rem); letter-spacing:-.08em }
+#intro { font-size:1.1rem; max-width:28ch }
+.index { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)) }
+button { display:flex; justify-content:space-between; gap:.25rem; padding:1rem; align-items:center; font-weight:600 }
+button span { font-size:.9rem; font-weight:400 }
+button[aria-pressed=true] { background:var(--action); color:var(--action-ink) }
+figure { width:min(100%,29rem); margin:auto }
+svg { width:100%; fill:var(--plate); stroke:var(--kiln); stroke-width:2.2; stroke-linejoin:round }
+.dough { fill:var(--dough) } .inside { fill:var(--inside) } .shade { fill:var(--shade) } .away { display:none }
+figcaption { margin-top:.75rem; text-align:center; color:var(--muted) }
+#sauce { font-size:clamp(2.2rem,4.6vw,4.7rem); color:var(--action); letter-spacing:-.07em; line-height:1.03; margin-bottom:1rem }
+article p { font-size:1.1rem; max-width:43ch }
+h3 { border-top:.08rem solid var(--rule); padding-top:1rem; margin:1.4rem 0 .5rem }
+aside { padding:1.3rem 0; border-block:.25rem double var(--rule) }
+aside p { max-width:58ch }
+@media(max-width:53rem) { main { grid-template-columns:minmax(0,1fr); gap:1.15rem; margin:1.2rem 0 } figure { max-width:19rem } button { flex-direction:column; justify-content:center; padding:.5rem .1rem; font-size:.92rem } .title { gap:.5rem } #intro { max-width:none } article p { font-size:1rem } }
+@media(max-width:23rem) { .index { grid-template-columns:1fr } button { flex-direction:row; justify-content:space-between; padding-inline:1rem } }

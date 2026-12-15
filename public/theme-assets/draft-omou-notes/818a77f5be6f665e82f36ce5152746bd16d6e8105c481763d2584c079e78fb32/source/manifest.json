@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-omou-notes",
+  "title": "Eidova Pocket Letter",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Pocket Letter",
+    "audience": "People who want a quiet place to draft a message to a friend before deciding what to share",
+    "purpose": "Write short unsent letters, collect them on the current page and use a first line to get started.",
+    "primaryAction": "Open the notebook with or without an address and keep a note until the page closes."
+  },
+  "design": {
+    "summary": "An illustrated wren stamp opens a correspondence notebook on warm olive paper. The cover gives way to a ruled writing surface beside a numbered stack of letters. Three first lines and a short guide invite the next draft.",
+    "composition": [
+      "A centered wordmark and a pair of overlapping postage stamps sit above a compact optional address field.",
+      "The cover contracts into a small heading while an open notebook shows the draft and the kept letters together.",
+      "A perforated strip of first lines and three expandable answers sit below the desk.",
+      "Eidova arranges the navigation around the wordmark, turns the theme wall into a postage inset, and pairs thumbnail slips in the catalog."
+    ],
+    "typography": {"body": "Local Inter 400 for writing, 500 for actions and 600 for note labels", "display": "Regular Inter with close tracking on two centered lines"},
+    "palette": {"desk": "#d8dacf", "sheet": "#fffef8", "ink": "#30342f", "stamp": "#dfe5cf", "clay": "#86523a", "night sheet": "#29312d", "night ink": "#eeeee5"},
+    "materials": ["Scalloped olive and clay stamps with a hand-drawn wren and cancellation", "Ruled writing paper with a shallow offset under the kept letters", "Dashed joins and a muted green strip of writing prompts"],
+    "useCases": ["Letter-writing exercises", "Page-local reflection notebooks", "Stationery previews and compact writing workshops"]
+  },
+  "entrypoint": "index.html",
+  "pages": [{"path": "index.html", "title": "Pocket Letter | A notebook for unsent letters"}],
+  "siteTheme": {"layout": "atlas", "css": "eidova.css", "fonts": ["assets/inter-latin-400-normal.woff2", "assets/inter-latin-500-normal.woff2", "assets/inter-latin-600-normal.woff2"]},
+  "documentation": {"setup": "README.md", "design": "DESIGN.md"},
+  "files": [
+    "index.html", "styles.css", "script.js", "eidova.css", "assets/wren.svg", "README.md", "DESIGN.md", "LICENSE.txt",
+    "tokens.css", "fonts.css", "assets/inter-latin-400-normal.woff2", "assets/inter-latin-500-normal.woff2", "assets/inter-latin-600-normal.woff2",
+    "LICENSE", "THIRD_PARTY_NOTICES.txt", "licenses/Inter-LICENSE.txt", "licenses/lucide-react-LICENSE.txt", "licenses/react-dom-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/original/LICENSE"
+  ],
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted writing, illustration and implementation",
+    "license": "MIT for original work, OFL-1.1 for Inter",
+    "authored": ["index.html", "styles.css", "script.js", "eidova.css", "assets/wren.svg", "README.md", "DESIGN.md", "LICENSE.txt"],
+    "upstream": [{
+      "source": "content/eidova/design-templates/draft-omou-notes",
+      "license": "MIT for Pocket Letter. The original catalog terms are retained separately.",
+      "files": ["tokens.css", "fonts.css"],
+      "notices": ["LICENSE", "THIRD_PARTY_NOTICES.txt", "licenses/original/LICENSE", "licenses/Inter-LICENSE.txt"],
+      "note": "Both token blocks come from theme-lab/kit/omou-notes.css. The prior guide credits Omou by Justin Schueler as visual inspiration. All postage art and writing here are new."
+    }],
+    "assets": [
+      {"path": "assets/wren.svg", "author": "Eidova contributors", "license": "MIT", "source": "Original two-stamp illustration of an orchard wren", "notice": "LICENSE.txt"},
+      {"path": "assets/inter-latin-400-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "notice": "licenses/Inter-LICENSE.txt", "source": "draft-omou-notes/assets/inter-latin-400-normal.woff2"},
+      {"path": "assets/inter-latin-500-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "notice": "licenses/Inter-LICENSE.txt", "source": "draft-omou-notes/assets/inter-latin-500-normal.woff2"},
+      {"path": "assets/inter-latin-600-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "notice": "licenses/Inter-LICENSE.txt", "source": "draft-omou-notes/assets/inter-latin-600-normal.woff2"}
+    ],
+    "retainedNotices": ["LICENSE.txt", "LICENSE", "THIRD_PARTY_NOTICES.txt", "licenses/Inter-LICENSE.txt", "licenses/lucide-react-LICENSE.txt", "licenses/react-dom-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/original/LICENSE"],
+    "redistributionNotes": "Preserve both MIT licenses, Inter’s OFL, the original catalog terms and the supplied preview notices. The original preview included React, React DOM and Lucide. This notebook runs from local files without a remote service."
+  }
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="lumenline" data-mode="light">
+<head>
+  <title>Lockbox | Canal food run</title>
+  <meta name="description" content="Steer a produce barge along a fictional canal. Read the orders and share twelve crates across three community kitchens.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><strong>Lockbox</strong><a href="#orders">Kitchen orders</a><a href="#rules">Route guide</a><button id="night" aria-pressed="false">Night map</button></header>
+  <main>
+    <h1>The canal food run</h1><p class="intro">Deliver twelve crates of produce to three kitchens. Each crate feeds six people.</p>
+    <div id="route">
+      <figure>
+        <svg viewBox="0 0 720 402" role="img" aria-labelledby="map-title">
+          <title id="map-title">Canal route with three landings</title>
+          <defs>
+            <pattern id="orchard" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="6" fill="var(--rule)"/></pattern>
+            <path id="canal" d="M-10 343H155Q231 343 231 266V213Q231 153 299 153H455Q522 153 522 90V76Q522 45 576 45H735"/>
+            <g id="house" stroke="currentColor" fill="var(--peach)" stroke-width="3"><path d="M-35 25V-8L0-35L35-8V25ZM-8 25V3H8V25"/></g>
+          </defs>
+          <path fill="url(#orchard)" d="M26 30H210V154H26ZM486 229H687V370H486Z"/>
+          <g fill="none"><path d="M0 230H153L327 402M328 0V85L482 238V402M577 402V278L720 135" stroke="var(--rule)" stroke-width="9"/><use href="#canal" stroke="var(--action)" stroke-width="57"/><use href="#canal" stroke="var(--water)" stroke-width="49"/><use href="#canal" stroke="var(--action)" stroke-width="2" stroke-dasharray="12 8"/></g>
+          <g id="houses"><use href="#house" x="110" y="276"/><use href="#house" x="369" y="225"/><use href="#house" x="624" y="119"/></g>
+          <g id="boat" fill="var(--action)" stroke="var(--ink)" stroke-width="2"><path d="M-43-14H30L49 0L30 14H-43Z"/><path d="M-33-10H-11V10H-33ZM0-9H26V9H0Z" fill="var(--paper)"/></g>
+        </svg>
+        <figcaption id="load" role="status"></figcaption>
+      </figure>
+      <section id="orders"><h2>Kitchen orders</h2>
+        <ol><li>Mill Yard <span>18 people</span></li><li>Old Weir <span>30 people</span></li><li>East Lock <span>24 people</span></li></ol>
+        <form><label for="crates">Crates for Mill Yard</label><select id="crates"></select><button class="primary" data-action>Unload crates</button></form>
+        <p id="note" role="status"></p>
+        <div class="actions"><button id="back" disabled>Undo stop</button><button id="reset">Reload barge</button></div>
+      </section>
+    </div>
+    <section id="rules"><h2>Route guide</h2><p>The kitchens take whole crates. Divide the number of diners by six and unload that many at each landing. If the totals are off, use Undo stop to return the last delivery to the boat.</p><a href="#route">Return to the map</a></section>
+  </main>
+</body>
+</html>

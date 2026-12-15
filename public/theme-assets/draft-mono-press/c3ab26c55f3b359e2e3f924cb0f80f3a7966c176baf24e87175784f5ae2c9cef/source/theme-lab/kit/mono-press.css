@@ -1,0 +1,21 @@
+/* Mono Press: ruled proof stock, ink impressions and square registration edges. */
+.theme-kit[data-design="mono-press"]{--background:#eeefe9;--foreground:#252a30;--card:#fafaf4;--card-foreground:#252a30;--popover:#fafaf4;--popover-foreground:#252a30;--primary:#224ec4;--primary-foreground:#fff;--secondary:#e0e5ee;--secondary-foreground:#252a30;--muted:#e2e5de;--muted-foreground:#59636b;--accent:#d8deea;--accent-foreground:#252a30;--border:#8997a7;--input:#fafaf4;--ring:#224ec4;--destructive:#a12d2a;--destructive-foreground:#fff;--radius:0;--mp-blue:#224ec4;--mp-carbon:#252a30;--mp-grid:#bbc6d138;--mp-rule:#a0b2cc;--mp-stock:#f9f9ee;--mp-tray:#dce1dd;--mp-sheet-ink:#224ec4;--mp-shadow:#182c4017}
+.theme-kit[data-design="mono-press"][data-mode="dark"]{--background:#1d2429;--foreground:#e8efe9;--card:#273239;--card-foreground:#e8efe9;--popover:#273239;--popover-foreground:#e8efe9;--primary:#a9c6ff;--primary-foreground:#172e59;--secondary:#34454e;--secondary-foreground:#e8efe9;--muted:#2b3941;--muted-foreground:#bac9ce;--accent:#3b4c56;--accent-foreground:#f1f5ee;--border:#7d949f;--input:#233038;--ring:#a9c6ff;--destructive:#ffb1a9;--destructive-foreground:#471c18;--mp-blue:#aac7ff;--mp-carbon:#e8efe9;--mp-grid:#a0bad315;--mp-rule:#526f85;--mp-stock:#dbe1d6;--mp-tray:#172027;--mp-sheet-ink:#224ec4;--mp-shadow:#0004}
+.theme-kit[data-design="mono-press"] .tk-button{border-radius:0;min-height:2.75rem;border:0.0625rem solid currentColor;box-shadow:inset 0 0 0 0.1875rem var(--background);font-weight:500;transition:background .12s,border-color .12s}
+.theme-kit[data-design="mono-press"] .tk-button[data-variant="quiet"]{box-shadow:none;border-color:transparent}
+.theme-kit[data-design="mono-press"] .tk-button[data-variant="danger"]{background:var(--destructive);color:var(--destructive-foreground)}
+.theme-kit[data-design="mono-press"] .tk-button:disabled{opacity:1;background:var(--muted);color:var(--muted-foreground);border-style:dashed;box-shadow:none}
+.theme-kit[data-design="mono-press"] :is(.tk-input,.tk-select,.tk-textarea){border-radius:0;border:0.0625rem solid var(--border);border-bottom:0.1875rem double var(--border);box-shadow:none}
+.theme-kit[data-design="mono-press"] :is(.tk-input,.tk-select,.tk-textarea):focus{border-color:var(--ring);box-shadow:0 0 0 0.0625rem var(--ring)}
+.theme-kit[data-design="mono-press"] .tk-card{border-radius:0;border:0.0625rem solid var(--border);box-shadow:0.25rem 0.25rem 0 var(--muted)}
+.theme-kit[data-design="mono-press"] .tk-card-footer{border-top-style:dashed;background:var(--muted)}
+.theme-kit[data-design="mono-press"] .tk-badge{border-radius:0;border-style:dashed;background:var(--secondary);color:var(--secondary-foreground)}
+.theme-kit[data-design="mono-press"] .tk-tabs>[role=tab]{border-radius:0;min-height:2.75rem;border:0.0625rem solid transparent}
+.theme-kit[data-design="mono-press"] .tk-tabs>[role=tab][aria-selected=true]{border-color:var(--primary);box-shadow:inset 0 -0.1875rem 0 var(--primary-foreground)}
+.theme-kit[data-design="mono-press"] .tk-table th{background:var(--muted);border-bottom:0.0625rem dashed var(--border)}
+.theme-kit[data-design="mono-press"] .tk-progress,.theme-kit[data-design="mono-press"] .tk-progress::-webkit-progress-bar,.theme-kit[data-design="mono-press"] .tk-progress::-webkit-progress-value{border-radius:0}
+.theme-kit[data-design="mono-press"] .tk-alert{border-radius:0;border:0.1875rem double var(--border)}
+.theme-kit[data-design="mono-press"] .tk-sidebar nav button{border-radius:0;min-height:2.75rem}
+.theme-kit[data-design="mono-press"] .tk-stamp{border-style:dashed}
+@media(hover:hover) and (pointer:fine){.theme-kit[data-design="mono-press"] .tk-button:hover:not(:disabled){filter:none;box-shadow:inset 0 0 0 0.1875rem var(--background);border-color:currentColor}.theme-kit[data-design="mono-press"] .tk-button[data-variant="quiet"]:hover:not(:disabled){box-shadow:none;border-color:var(--border);background:var(--muted);color:var(--foreground)}}
+@media(max-width:22.5rem){.theme-kit[data-design="mono-press"] .sp-sidebar nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.theme-kit[data-design="mono-press"] .sp-sidebar nav button{padding-inline:0.3125rem;gap:0.3125rem}}

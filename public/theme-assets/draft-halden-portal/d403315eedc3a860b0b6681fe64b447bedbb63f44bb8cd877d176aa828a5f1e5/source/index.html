@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pear Tree Song | Linden Choir</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="song.css">
+  <script defer src="song.js"></script>
+</head>
+<body>
+  <a class="skip" href="#score">Skip to the music</a>
+  <header id="top">
+    <a href="#score">Song sheet</a>
+    <a href="#top" class="choir"><svg viewBox="0 0 44 40" aria-hidden="true"><path d="M7 13Q7 32 21 32Q21 16 7 13M24 20Q42 21 41 4Q24 4 24 20M20 21Q19 7 4 4Q4 18 20 21"/><path d="M21 37Q26 25 20 3" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>Linden Choir</a>
+    <a href="#rehearse">Practice notes</a>
+  </header>
+  <main>
+    <img class="orchard" src="orchard.svg" width="1200" height="234" alt="Two blackbirds sing across a pear orchard in the evening light.">
+    <section id="score" aria-labelledby="song">
+      <h1 id="song">Pear Tree Song</h1>
+      <p>Learn your part, then sing it with the other voices.</p>
+      <div class="rehearsal" hidden>
+        <fieldset>
+          <legend>Choose your voice</legend>
+          <label><input type="radio" name="voice" value="high" checked>High</label>
+          <label><input type="radio" name="voice" value="middle">Middle</label>
+          <label><input type="radio" name="voice" value="low">Low</label>
+        </fieldset>
+        <div class="transport">
+          <label>Tempo <select id="tempo"><option value="60">60 bpm</option><option value="90" selected>90 bpm</option><option value="120">120 bpm</option></select></label>
+          <button id="play" type="button">Play phrase</button>
+          <label><input type="checkbox" id="together">All voices</label>
+        </div>
+        <p id="status" role="status"></p>
+      </div>
+      <ol class="beats" aria-label="One word on each beat">
+        <li>Rain</li><li>taps</li><li>twice</li><li>on</li><li>each</li><li>new</li><li>green</li><li>leaf.</li>
+      </ol>
+    </section>
+    <section id="rehearse" aria-labelledby="notes">
+      <h2 id="notes">Practice notes</h2>
+      <div class="lines">
+        <article><h3>High</h3><p id="high">G4 A4 A4 G4 F4 F4 G4 E4</p><p>Lift from “Rain” to “taps”. Keep the next word on the same pitch and let the final E ring above the other voices.</p></article>
+        <article><h3>Middle</h3><p id="middle">E4 F4 E4 D4 C4 D4 B3 C4</p><p>Sing the first four words as one thought. Dip just below middle C for “green”, then come home on “leaf”.</p></article>
+        <article><h3>Low</h3><p id="low">C3 F3 A3 G3 F3 D3 G3 C3</p><p>Hum the opening leap before adding words. Land lightly on the last G and drop to the C where you began.</p></article>
+      </div>
+    </section>
+    <aside aria-labelledby="circle">
+      <h2 id="circle">At the next rehearsal</h2>
+      <p>Stand in three small groups. Let the low voices sing once alone, bring in the middle line on the next pass, then invite the high line to finish the chord. Hold the last vowel until everyone takes the same breath.</p>
+      <a href="#score">Return to the song</a>
+    </aside>
+  </main>
+  <footer><span>Linden Choir songbook</span><a href="NOTICE.txt">Song and artwork credits</a></footer>
+</body>
+</html>

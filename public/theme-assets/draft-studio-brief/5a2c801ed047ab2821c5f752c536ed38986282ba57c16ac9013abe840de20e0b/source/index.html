@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Brim Counter · Millinery fitting notes</title>
+  <meta name="description" content="Compare three hat crown profiles and adjust a brim from 18 to 72 millimetres in an illustrated fitting study."><link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><strong>Brim Counter ◒</strong><nav><a href="#fitting">Fit test</a><a href="#bench">On the bench</a></nav></header>
+<main>
+ <section id="fitting" class="bench">
+  <div><p>Millinery workshop / Block 07</p><h1>Shape a hat</h1><p>Pick a crown and slide the brim to see the profile change.</p></div>
+  <figure>
+   <svg viewBox="0 0 640 390" role="img" aria-labelledby="hat-title">
+    <title id="hat-title">Sample felt hat</title>
+    <defs>
+     <linearGradient id="felt"><stop stop-color="#102c43"/><stop offset=".35" stop-color="#527995"/><stop offset=".91" stop-color="#183f60"/><stop offset="1" stop-color="#102c43"/></linearGradient>
+     <pattern id="weft" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 1L5 4" stroke="#ffffff" opacity=".2"/></pattern>
+    </defs>
+    <path d="M28 277L290 184L616 243L350 367Z" fill="#bfd2e0" stroke="white"/><path d="M28 277V291L350 382V367Z" fill="#9cb2c3"/><path d="M350 367V382L616 258V243Z" fill="#7698ae"/>
+    <ellipse cx="332" cy="292" rx="170" ry="42" fill="#173f5d" opacity=".24"/>
+    <g class="brim"><ellipse cx="330" cy="269" rx="216" ry="52" fill="#102c43"/><ellipse cx="330" cy="261" rx="216" ry="52" fill="url(#felt)"/><ellipse cx="330" cy="261" rx="209" ry="46" stroke="#b2d5ee" stroke-dasharray="3 4" fill="none"/></g>
+    <path class="crown" id="crown" fill="url(#felt)"/><use href="#crown" fill="url(#weft)"/>
+    <path d="M201 233Q321 259 440 227L440 258Q321 292 201 265Z" fill="#ae754c"/><path d="M367 242L409 230V266L367 257L338 270V238Z" fill="#d3a578"/><circle cx="369" cy="250" r="7" fill="#f2dcb9"/>
+   </svg>
+   <figcaption><strong id="name"></strong><span id="description"></span></figcaption>
+  </figure>
+  <div><fieldset><legend>Crown shape</legend>
+   <label><input type="radio" name="shape" value="pillbox" checked>Pillbox</label><label><input type="radio" name="shape" value="cloche">Cloche</label><label><input type="radio" name="shape" value="boat">Boat</label>
+  </fieldset><label for="brim">Brim width <output id="measure" for="brim"></output></label><input id="brim" type="range" min="18" max="72" value="38"><p id="fit-note" aria-live="polite"></p></div>
+ </section>
+ <section id="bench" class="notes"><h2>On the bench</h2><p><strong>Block</strong> Shape damp felt over a wooden form. Its upper edge sets the curve you see above the band.</p><p><strong>Bind</strong> A folded ribbon around the outer edge hides the cut felt. A second row of stitches helps a wide brim hold its line.</p><a href="#fitting">Try another profile ↑</a></section>
+</main><footer>Brim Counter / Illustrated samples for study</footer><script src="app.js"></script></body></html>

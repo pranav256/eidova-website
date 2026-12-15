@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-clearcase",
+  "title": "Eidova Clearcase",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Relay Desk",
+    "audience": "Swim coaches practising team selection",
+    "purpose": "Assign four different swimmers to a medley and compare their combined seed time with a saved lineup.",
+    "primaryAction": "Choose a swimmer for each stroke and save a time to compare."
+  },
+  "design": {
+    "summary": "Four roster rows sit beside a clear blue timing slip printed with a swimmer seen from above.",
+    "composition": [
+      "The stroke order follows the relay. Each selection shows the swimmer’s name and their 50 metre split.",
+      "The timing slip keeps the saved roster and time together. Repeated names mark both affected strokes and suspend the total.",
+      "The host connects a two-tier nameplate to a full-width collection. A frosted setup strip precedes the cards, while Docs divides into a short index and a wider page."
+    ],
+    "typography": {
+      "body": "Inter with tabular numbers",
+      "display": "Inter semibold"
+    },
+    "palette": {
+      "background": "#f8fafb",
+      "surface": "#ffffff",
+      "ink": "#182733",
+      "muted": "#526574",
+      "rule": "#a1b6c3",
+      "action": "#225879",
+      "action-ink": "#ffffff"
+    },
+    "materials": [
+      "Pool blue",
+      "Frosted acrylic",
+      "Timing paper"
+    ],
+    "useCases": [
+      "Swim clubs",
+      "Team selection",
+      "Sports arithmetic"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Relay Desk | Medley lineup"
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original work",
+    "license": "MIT for original work. Inter is OFL-1.1. All upstream notices are retained.",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "eidova.css",
+      "DESIGN.md",
+      "README.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/draft-clearcase",
+        "license": "MIT",
+        "files": [
+          "fonts.css",
+          "tokens.css"
+        ],
+        "notices": [
+          "LICENSE.txt",
+          "NOTICE.txt",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/Template-MIT.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/original/LICENSE",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt"
+        ],
+        "note": "Pranav’s Clearcase kit supplied the two palette rules in tokens.css. Reference ID qnarorr."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-clearcase/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-clearcase/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-clearcase/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/Template-MIT.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt"
+    ],
+    "redistributionNotes": "Keep all included licenses, notices and credits with the source."
+  },
+  "files": [
+    "DESIGN.md",
+    "LICENSE.txt",
+    "NOTICE.txt",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "eidova.css",
+    "fonts.css",
+    "index.html",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/Template-MIT.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "script.js",
+    "styles.css",
+    "tokens.css"
+  ]
+}

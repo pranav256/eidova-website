@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evening Fold | The estuary issue</title>
+  <meta name="description" content="An illustrated evening newspaper from the North Channel. Read the low-tide dispatch, compare six views of the moon and collect field notes.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="theme-kit" data-design="blue-hour" id="top">
+  <a class="skip" href="#cover">Skip to the cover</a>
+  <header>
+    <div class="rail">
+      <span class="edition"><svg viewBox="0 0 42 32" width="42" height="32" aria-hidden="true"><path fill="currentColor" d="M5 17a16 16 0 0 1 32 0"/><path fill="none" stroke="currentColor" stroke-width="3" d="M0 23h26m3 0h13M6 29h9m3 0h19"/></svg>North Channel</span>
+      <nav aria-label="In this issue"><a href="#dispatch">Dispatch</a><a href="#moon">Moon table</a><a href="#notes">Field notes</a></nav>
+      <a class="desk-link" href="#desk">Clippings (<span id="count">0</span>)</a>
+    </div>
+    <div class="nameplate">
+      <h1>Evening Fold</h1>
+      <p><strong>The estuary issue</strong> <span>November 2026</span> <span>Edition Nº 07</span></p>
+    </div>
+  </header>
+  <main id="cover">
+    <div class="front">
+      <figure>
+        <img src="assets/north-channel.svg" width="960" height="600" alt="A cobalt print of a crescent moon above the white channel light, curved banks of wet sand and a flock of waders.">
+        <figcaption><span>Plate 01 &nbsp; North Channel at ebb</span><span>16.42</span></figcaption>
+      </figure>
+      <div class="teaser">
+        <p class="slug">From the west bank</p>
+        <h2><a href="#dispatch">The sea keeps two clocks.</a></h2>
+        <p>One hangs in the ferry office. The other leaves a band of silver on the mud.</p>
+        <a class="jump" href="#dispatch">Read the dispatch <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+    <article id="dispatch" class="dispatch">
+      <div>
+        <p class="slug">Dispatch &nbsp; / &nbsp; 16.42</p>
+        <h2>The sea keeps two clocks</h2>
+        <button class="clip" aria-pressed="false">Clip dispatch</button>
+      </div>
+      <div class="story">
+        <p>By the time I get to the ferry office the clock above the hatch says four. It has said four for three weeks. Someone has put a paper sign under it, in the same blue biro used for the fares. <em>Please use the river.</em></p>
+        <p>Kit, who runs the last boat, points to a rusty ladder on the opposite wall. Two rungs and she can bring the boat alongside. Four and we have to walk out along the floating pier. Today there are six.</p>
+        <p>On the new strip of beach a curlew walks the moving edge of the water. It pushes its bill in so far that, for a moment, the bird looks fastened to the sand. Then the water turns. I lose a rung in the time it takes to drink a cup of tea.</p>
+        <p>On the crossing back I can see the little sign through the hatch. Kit has put a line through the last word. Someone has written <em>ladder</em> underneath.</p>
+        <p class="byline">Mira North, aboard the last ferry</p>
+      </div>
+    </article>
+    <section id="moon" aria-labelledby="table-title">
+      <div class="section-line"><h2 id="table-title">Moon table</h2><span>Six views from the northern shore</span></div>
+      <div class="study">
+        <div class="phases" role="group" aria-label="Compare moon phases">
+          <button aria-pressed="false">New moon</button>
+          <button aria-pressed="true">Waxing crescent</button>
+          <button aria-pressed="false">First quarter</button>
+          <button aria-pressed="false">Waxing gibbous</button>
+          <button aria-pressed="false">Full moon</button>
+          <button aria-pressed="false">Last quarter</button>
+        </div>
+        <div class="plate">
+          <svg viewBox="-125 -125 250 250" width="250" height="250" aria-hidden="true">
+            <circle r="114" fill="none" stroke="#dfe4ff" stroke-dasharray="1 5"/>
+            <path d="M0-125v26M125 0H99M0 125V99M-125 0h26" stroke="#f8f7f1"/>
+            <circle r="89" fill="#171b29"/>
+            <path id="light" fill="#f8f7f1" d="M0-89a89 89 0 0 1 0 178A58 89 0 0 0 0-89Z"/>
+          </svg>
+          <div aria-live="polite" aria-atomic="true">
+            <p id="fraction">17% lit</p>
+            <h3 id="phase">Waxing crescent</h3>
+            <p id="tip">Look west after sunset. Earthlight can pick out the rest of the disc inside the bright hook.</p>
+          </div>
+        </div>
+      </div>
+      <p class="caption">The diagrams show selected points in a lunar cycle. Times and illumination are approximate.</p>
+    </section>
+    <section id="notes" aria-labelledby="notes-title">
+      <div class="section-line"><h2 id="notes-title">Field notes</h2><span>Three stops along the sea wall</span></div>
+      <div class="notes">
+        <article id="rope"><p class="slug">17.12 &nbsp; / &nbsp; Pier</p><h3>A line of knots</h3><p>The mooring rope has gone slack. Where it touches the stone, salt has dried into a white sleeve. A second, shorter sleeve marks yesterday’s reach.</p><button class="clip" aria-pressed="false">Clip note</button></article>
+        <article id="birds"><p class="slug">17.36 &nbsp; / &nbsp; Sand spit</p><h3>The quick change</h3><p>A hundred dunlin bank together. Their dark backs turn to white bellies, then narrow to the width of a pencil stroke. For one wingbeat the whole flock disappears.</p><button class="clip" aria-pressed="false">Clip note</button></article>
+        <article id="bell"><p class="slug">18.03 &nbsp; / &nbsp; Slipway</p><h3>One bell behind</h3><p>The ferry’s wake reaches the first buoy, then the second. Eyes shut, I can follow the boat by the brief argument between the two bells.</p><button class="clip" aria-pressed="false">Clip note</button></article>
+      </div>
+    </section>
+    <section id="desk" aria-labelledby="desk-title">
+      <div class="section-line"><h2 id="desk-title" tabindex="-1">Clippings</h2><span>Cleared when you reload or close this page</span></div>
+      <p id="empty">Clip the <a href="#dispatch">dispatch</a> or a <a href="#notes">field note</a> to keep it here while you read.</p>
+      <ul id="clippings"></ul>
+      <p class="sr" role="status" id="message"></p>
+    </section>
+  </main>
+  <footer><span>Evening Fold &nbsp; / &nbsp; A fictional coastal newspaper</span><a href="#top">Back to the masthead ↑</a></footer>
+</body>
+</html>

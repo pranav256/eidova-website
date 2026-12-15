@@ -1,0 +1,28 @@
+:root { --paper:#f6f4ed; --ink:#242822; --red:#b44128; --line:#92948b; --panel:#222826; --chalk:#f1f0df; --active:#d6ed84; --sheet:#fffefa; color-scheme:light }
+@media(prefers-color-scheme:dark) { :root { --paper:#191e1d; --ink:#eff0e8; --red:#f0b89c; --line:#8b9994; color-scheme:dark } }
+* { box-sizing:border-box }
+body { margin:auto; max-width:100rem; background:var(--paper); color:var(--ink); font:400 1rem/1.55 Inter,sans-serif }
+header,footer { margin:0 5vw; padding:1rem 0; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:1rem }
+header { border-bottom:.0625rem solid var(--line) }
+strong { font-weight:600 }
+a { color:var(--red); padding:.75rem 0; text-underline-offset:.25rem }
+:focus-visible,label:has(:focus-visible) { outline:.1875rem solid var(--red); outline-offset:.2rem }
+main { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,3fr); gap:4vw; align-items:center; padding-top:4vw }
+section { padding-left:5vw }
+h1 { font:600 clamp(2.75rem,6vw,6rem)/1 Inter,sans-serif; letter-spacing:-.065em; margin:0 0 2rem; max-width:10ch }
+fieldset { min-width:0; margin:0; padding:0; border:0 }
+legend { padding:0 0 .65rem }
+label { display:flex; align-items:center; gap:.7rem; min-height:3.75rem; border-top:.0625rem solid var(--line); cursor:pointer; font-weight:500 }
+label span { margin-left:auto; font-variant-numeric:tabular-nums }
+label:has(:checked) { color:var(--red) }
+input { margin:0; width:1.125rem; height:1.125rem; accent-color:var(--red) }
+figure { margin:1rem 6vw 1rem 0; transform:rotate(2deg); padding:1rem; background:var(--sheet); color:var(--panel); box-shadow:0 .6rem 1.75rem #1e26141a }
+svg { display:block; width:100% }
+figcaption { padding-top:.7rem; font-size:.875rem }
+#directions { grid-column:1/-1; padding:2.5rem 5vw; background:var(--panel); color:var(--chalk) }
+h2 { color:var(--active); font-weight:500; margin:0 0 1rem }
+ol { margin:0; padding:0 0 0 1.4rem; display:grid; grid-template-columns:repeat(3,1fr); gap:2.5rem }
+.city-line,.city-note,main:has(#city:checked) :is(.park-note,.park-line) { display:none }
+main:has(#city:checked) :is(.city-line,p.city-note) { display:block }
+main:has(#city:checked) ol.city-note { display:grid }
+@media(max-width:48rem) { main,ol { grid-template-columns:1fr; gap:1rem } section { padding:1rem 5vw 0 } figure { margin:0 5vw 1.5rem; padding:.65rem } h1 { max-width:none; margin-bottom:1rem } }

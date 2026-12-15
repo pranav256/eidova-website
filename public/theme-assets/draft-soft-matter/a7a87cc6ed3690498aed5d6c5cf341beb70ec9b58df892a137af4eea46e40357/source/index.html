@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Even Measures | A two-jug puzzle</title>
+  <meta name="description" content="Measure an exact volume by filling, emptying and pouring between two different water jugs.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+<main><header><strong>Even Measures</strong><label>Challenge <select><option value="0">Four litres</option><option value="1">Two litres</option></select></label></header>
+<h1>Measure <span>4 litres</span></h1><p>Leave the target amount in either jug. Pour until one jug is empty or the other is full.</p>
+<div class="tray"><section><h2>Left jug</h2><div class="space"><div class="jug"><div></div></div></div><b></b><button>Fill left</button><button>Empty left</button><button>Pour right →</button></section>
+<section><h2>Right jug</h2><div class="space"><div class="jug"><div></div></div></div><b></b><button>Fill right</button><button>Empty right</button><button>← Pour left</button></section></div>
+<p role="status"></p><div class="actions"><button id="undo">Undo</button><button id="reset">Start over</button></div>
+<details><summary>Move history</summary><ol></ol></details></main>
+</body>
+</html>

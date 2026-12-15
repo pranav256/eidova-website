@@ -1,0 +1,42 @@
+/* Hallmark · Eidova Signal Return · Parcel Row */
+/* Keep the prefix key on the bags so it stays in sight during the exercise. */
+:root { --background:#f8f2ec; --surface:#fffaf4; --ink:#302527; --muted:#665256; --rule:#927b81; --action:#3e2731; --action-ink:#fffaf4; --face:Inter,sans-serif; --lilac:#d9c5ed; --peach:#fc9f78; --pear:#e8ec96; --plum:#3e2731; --paper:#fffaf4; }
+@media(prefers-color-scheme:dark) { :root { --background:#241e2b; --surface:#332837; --ink:#f8f0e6; --muted:#d3bec9; --rule:#a7899d; --action:#f6dfb8; --action-ink:#30212b; color-scheme:dark; } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0; background:var(--background); color:var(--ink); font:1rem/1.5 var(--face) }
+h1,h2,p,figure { margin:0 }
+h1,h2 { line-height:1.06; overflow-wrap:break-word; min-width:0; text-wrap:balance; font-weight:600 }
+a { color:inherit; text-underline-offset:.24em; min-height:2.85rem; display:inline-flex; align-items:center }
+button,input,select,textarea { font:inherit; color:inherit; min-height:2.85rem }
+button,summary,select { cursor:pointer }
+button { background:var(--surface); border:.1rem solid var(--rule); padding:.5rem .9rem }
+button:disabled { cursor:default; color:var(--muted) }
+button:enabled:active { transform:translateY(.1rem) }
+button:enabled:hover,a:hover,summary:hover { text-decoration:underline; text-underline-offset:.18em }
+:focus-visible { outline:.2rem solid var(--action); outline-offset:.25rem }
+svg { display:block; max-width:100% }
+[hidden] { display:none }
+body { margin:auto; padding:0 4%; max-width:70rem; text-align:center }
+header { display:flex; align-items:center; justify-content:space-between; border-bottom:.08rem solid var(--rule); padding:.6rem 0 }
+header b { font-size:1.45rem; letter-spacing:-.06em }
+h1 { font-size:clamp(2.6rem,5.5vw,5.2rem); letter-spacing:-.065em; margin:1.6rem 0 .6rem }
+article { display:grid; grid-template-columns:1.15fr 1fr; gap:5%; max-width:35rem; margin:2rem auto 1.5rem; background:var(--paper); color:var(--plum); padding:1rem; border:.1rem solid var(--plum); box-shadow:.45rem .45rem var(--lilac), .54rem .54rem var(--plum); align-items:center }
+article>svg { width:100% }
+.address { text-align:left; border-left:.08rem solid; padding-left:10% }
+.address svg { width:60%; margin:0 0 1rem auto }
+#street { border-bottom:.07rem solid; padding-bottom:.4rem }
+#code { font-size:clamp(1.2rem,3vw,2.1rem); letter-spacing:.04em }
+#cue { color:var(--muted); min-height:3rem }
+#bags { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:2%; margin:0 auto; width:96% }
+#bags button { display:grid; gap:.35rem; color:var(--plum); background:var(--lilac); border:.12rem solid; border-radius:2.5rem 2.5rem 1rem 1rem; padding:1rem .2rem; font-weight:600 }
+#bags button:nth-child(2) { background:var(--peach) }
+#bags button:last-child { background:var(--pear) }
+#bags button:disabled { border-style:dashed; cursor:default; color:var(--plum) }
+#bags b { font-size:clamp(1.6rem,3vw,2.6rem); line-height:1.2; letter-spacing:-.05em }
+#bags span { font-size:.92rem; font-weight:400 }
+#again { margin:1rem auto 2rem; border:0; text-decoration:underline; background:none }
+#sorting-guide { max-width:52rem; margin:1rem auto 3rem; padding:1.25rem 0; border-top:.08rem solid var(--rule); text-align:left }
+#sorting-guide h2 { font-size:clamp(1.35rem,2.4vw,2rem); margin-bottom:.65rem }
+#sorting-guide p+p { margin-top:.75rem }
+@media(max-width:32rem) { article { margin:1.5rem .4rem; padding:.6rem; grid-template-columns:minmax(0,1fr); gap:1rem } .address { padding-left:0; padding-top:1rem; border-left:0; border-top:.08rem solid; font-size:.9rem } #bags { width:100% } #bags button { font-size:.92rem; border-radius:1.5rem 1.5rem .5rem .5rem } }

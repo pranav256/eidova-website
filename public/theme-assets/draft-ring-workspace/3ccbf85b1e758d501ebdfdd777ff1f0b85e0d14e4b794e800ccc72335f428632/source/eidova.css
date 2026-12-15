@@ -1,0 +1,20 @@
+.site-theme-frame[data-site-theme='draft-ring-workspace']{--site-background:#ebece8;--site-ink:#202520;--site-surface:#f8f9f5;--site-rule:#8c9688;--site-muted:#5c655b;--site-action:#f1ca55;--site-action-ink:#292711;--site-font:Inter,Arial,sans-serif;--site-display:Inter,Arial,sans-serif;overflow-wrap:anywhere}
+.site-theme-frame[data-site-theme='draft-ring-workspace'][data-appearance=dark]{--site-background:#111413;--site-ink:#edf1e8;--site-surface:#202622;--site-rule:#768571;--site-muted:#b2bdaf;--site-action:#f0cf66;--site-action-ink:#25260f}
+@media(prefers-color-scheme:dark){.site-theme-frame[data-site-theme='draft-ring-workspace'][data-appearance=system]{--site-background:#111413;--site-ink:#edf1e8;--site-surface:#202622;--site-rule:#768571;--site-muted:#b2bdaf;--site-action:#f0cf66;--site-action-ink:#25260f}}
+.site-theme-frame[data-site-theme='draft-ring-workspace'] .site-theme-header .header-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding-block:.85rem}
+.site-theme-frame[data-site-theme='draft-ring-workspace'] .desktop-navigation{gap:.45rem;border:.08rem solid var(--site-rule);padding:.3rem;border-radius:1.2rem}
+.site-theme-frame[data-site-theme='draft-ring-workspace'] .desktop-navigation a{border-radius:.85rem;padding:.55rem .9rem}
+.site-theme-frame[data-site-theme='draft-ring-workspace'] .desktop-navigation a[aria-current=page]{color:var(--site-action-ink);background:var(--site-action)}
+.site-theme-frame[data-site-theme='draft-ring-workspace'] .site-theme-main{max-width:98rem;grid-template-columns:minmax(0,1fr);gap:1.45rem}
+.site-theme-frame[data-site-theme='draft-ring-workspace'] .site-theme-hero{grid-column:1/-1;background:var(--site-surface);border:.08rem solid var(--site-rule);border-radius:1.6rem;padding:clamp(1rem,3vw,3rem)}
+.site-theme-frame[data-site-theme='draft-ring-workspace'] h1{font-size:clamp(2.7rem,5vw,5rem);letter-spacing:-.07em}
+.site-theme-frame[data-site-theme='draft-ring-workspace'] .site-theme-secondary{align-self:end;padding:1.6rem;border-radius:1.8rem;border:.12rem solid var(--site-action);background:var(--site-surface)}
+.site-theme-frame[data-site-theme='draft-ring-workspace'] .footer-top{display:flex;flex-wrap:wrap;align-items:center;gap:1.5rem;justify-content:space-evenly;padding:1.6rem;border-radius:1.4rem;background:var(--site-surface)}
+@media(min-width:65rem){
+ .site-theme-frame[data-site-theme='draft-ring-workspace'] .site-theme-main:has(.site-theme-secondary){grid-template-columns:minmax(0,2fr) minmax(15rem,1fr)}
+ .site-theme-frame[data-site-theme='draft-ring-workspace'] .site-theme-hero{display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+ .site-theme-frame[data-site-theme='draft-ring-workspace'] .site-theme-main .site-theme-secondary{grid-column:2;grid-row:2}
+ .site-theme-frame[data-site-theme='draft-ring-workspace'] section[aria-label='Theme catalog']>ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem}
+ .site-theme-frame[data-site-theme='draft-ring-workspace'] section[aria-label='Theme catalog']>ul>li{background:var(--site-surface);border-radius:1.5rem;padding:1.4rem}
+ .site-theme-frame[data-site-theme='draft-ring-workspace'] section[aria-label='Theme catalog']>ul>li:nth-child(3n){grid-column:1/-1;display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+}

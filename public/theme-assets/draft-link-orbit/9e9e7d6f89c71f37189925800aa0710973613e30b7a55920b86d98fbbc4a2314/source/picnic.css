@@ -1,0 +1,29 @@
+/* Hallmark | Link Orbit | Bonjour Picnic | A picnic spread with four word tiles */
+/* Correct words collect on a writing line with the illustration in sight. */
+@font-face{font-family:Inter;src:url('assets/inter-latin-400-normal.woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url('assets/inter-latin-600-normal.woff2');font-weight:600;font-display:swap}
+:root{--type:Inter,Arial,sans-serif;--rule:.09rem solid var(--border)}
+*{box-sizing:border-box}html,body{overflow-x:clip}
+body{max-width:85rem;margin:auto;padding:0 clamp(1rem,5vw,4rem);font:1rem/1.55 var(--type);background:var(--background);color:var(--foreground)}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap;padding:1.2rem 0}
+a{display:inline-flex;min-height:2.75rem;align-items:center;color:inherit;text-underline-offset:.3em}
+.brand{font-size:1.4rem;font-weight:600;letter-spacing:-.05em;text-decoration:none}
+:focus-visible{outline:.2rem solid var(--ring);outline-offset:.25rem}
+.spread{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);align-items:center;gap:5%;background:var(--lo-field);border-radius:3.5rem .75rem;padding:clamp(1.5rem,4vw,4rem)}
+figure{margin:0;position:relative}svg{width:100%;display:block}
+figcaption{position:absolute;bottom:1rem;left:1rem;background:var(--lo-lime);color:var(--lo-ink);transform:rotate(-6deg);border:.1rem solid;border-radius:2rem;padding:.6rem 1.2rem;font-weight:600}
+h1,h2{font-weight:600;line-height:1.06;letter-spacing:-.06em;margin:0;min-width:0;overflow-wrap:break-word}
+h1{font-size:clamp(2.4rem,5.1vw,4.6rem)}h2{font-size:clamp(2rem,3vw,3rem)}
+#progress{color:var(--muted-foreground);margin:0 0 1rem}
+#line{min-height:3.75rem;font-size:clamp(1.25rem,2.2vw,1.7rem);border-bottom:.12rem dashed var(--lo-line);margin:1rem 0 1.5rem;padding:.45rem 0}
+#words{display:flex;gap:.8rem;flex-wrap:wrap}
+button{min-height:2.9rem;padding:.7rem 1.15rem;background:var(--primary);color:var(--primary-foreground);font:600 1rem var(--type);border:0;border-radius:2rem;cursor:pointer}
+#words button{font-size:1.18rem;color:var(--lo-ink);background:var(--lo-lilac);border:.1rem solid;border-radius:1.2rem .25rem;box-shadow:0 .2rem var(--lo-ink)}
+#words button:nth-child(2n){background:var(--lo-lime);border-radius:.25rem 1.2rem}#words button:nth-child(3){background:var(--lo-rose)}
+button:hover:enabled,a:hover{text-decoration:underline;text-underline-offset:.25rem}
+#words button:disabled{box-shadow:none;opacity:.55;cursor:default;text-decoration:line-through}
+#hint{min-height:1.6em;margin:1.1rem 0 .5rem}
+#again{background:none;color:var(--foreground);padding-left:0}
+#notebook{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:2rem;padding:clamp(2.5rem,6vw,6rem) 0;border-bottom:var(--rule)}
+dl{margin:0}dt{border-top:var(--rule);padding-top:1rem;font-weight:600;font-size:1.2rem}dd{margin:.5rem 0 1.5rem;max-width:49ch}
+@media(max-width:50rem){.spread,#notebook{grid-template-columns:minmax(0,1fr);gap:1.25rem}.spread{padding:1.25rem;border-radius:2rem .6rem}figure{max-width:15rem;margin:auto}figcaption{left:0;bottom:0;font-size:.85rem;padding:.3rem .75rem}#words button{padding:.65rem .8rem}header{padding:.7rem 0}}

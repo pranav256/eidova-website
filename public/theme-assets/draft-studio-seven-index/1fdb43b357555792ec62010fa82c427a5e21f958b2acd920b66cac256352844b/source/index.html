@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Label Desk | Product image descriptions</title>
+  <meta name="description" content="Practise writing product alt text that helps shoppers tell similar items apart. Draft descriptions for six illustrated products, compare an editorial example and see your progress in the editor.">
+  <link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="counter.css"><script defer src="counter.js"></script>
+</head><body id="desk">
+<header><strong>Picture editing</strong><span>Product catalogue</span><a href="#procedure">Writing guide</a></header>
+<main>
+  <h1>Label Desk</h1>
+  <section class="docket" aria-labelledby="brief">
+    <h2 id="brief">Editor’s brief</h2>
+    <p>Write alt text for a shop image. Which detail helps someone choose between two similar products?</p>
+  </section>
+  <section class="register" aria-labelledby="list">
+    <div><h2 id="list">Image index</h2><p id="progress" role="status">0 of 6 drafted</p></div>
+    <div id="tags">
+      <button data-example="Blue flask with a black cap and one white stripe." aria-pressed="true"><b>01</b> Flask A <span>Blank</span></button>
+      <button data-example="Folded orange umbrella with a curved wooden handle." aria-pressed="false"><b>02</b> Umbrella A <span>Blank</span></button>
+      <button data-example="Cream tote bag with a round yellow patch." aria-pressed="false"><b>03</b> Tote A <span>Blank</span></button>
+      <button data-example="Blue flask with a black cap and two white stripes." aria-pressed="false"><b>04</b> Flask B <span>Blank</span></button>
+      <button data-example="Cream tote bag with a square blue patch." aria-pressed="false"><b>05</b> Tote B <span>Blank</span></button>
+      <button data-example="Folded orange umbrella with a straight black handle." aria-pressed="false"><b>06</b> Umbrella B <span>Blank</span></button>
+    </div>
+    <p class="local">Your drafts stay here until you reload or close this page.</p>
+  </section>
+  <section class="inspection" aria-labelledby="selected">
+    <figure>
+      <svg viewBox="0 0 360 260" role="img" aria-label="Blue flask with a black cap and one white stripe." stroke="#1f2b35" stroke-width="2.5" stroke-linejoin="round">
+        <defs>
+          <g id="flask"><rect x="142" y="25" width="76" height="38" rx="7" fill="#283845"/><path d="M152 31v19m10-19v19m10-19v19m10-19v19m10-19v19m10-19v19" stroke="#687e8e"/><path fill="#4074aa" d="M146 56h68v14q21 4 21 26v112q0 19-17 19h-76q-17 0-17-19V96q0-22 21-26Z"/><path d="M125 120h110" stroke="white" stroke-width="13"/><path d="M139 94v111" stroke="#ffffff3b" stroke-width="9"/></g>
+          <g id="rain"><path d="M181 18v190" stroke-width="7"/><path fill="#d2774c" d="M180 28 216 189l-17-8-19 9-18-9-16 9Z"/><path d="m162 181 18-153 19 153" fill="none"/><rect x="155" y="126" width="51" height="16" rx="4" fill="#90371e"/></g>
+          <g id="bag"><path d="M131 107V68a49 42 0 0 1 98 0v39" fill="none" stroke-width="22"/><path d="M131 107V68a49 42 0 0 1 98 0v39" fill="none" stroke="#ceb897" stroke-width="17"/><path d="M77 87h206l-11 141H88Z" fill="#ede3c8"/><path d="M79 107h202m-177 0-3 121m154-121 3 121" stroke-dasharray="5 4" fill="none"/></g>
+        </defs>
+        <path d="M22 46V20h26m264 0h26v26M22 214v26h26m264 0h26v-26" stroke="#8a969e" fill="none"/>
+        <g transform="rotate(14 180 130)" id="drawings">
+          <g><use href="#flask"/></g>
+          <g><use href="#rain"/><path d="M181 200v14c0 28 33 28 33 0" stroke="#795839" fill="none" stroke-width="13" stroke-linecap="round"/></g>
+          <g><use href="#bag"/><circle cx="182" cy="167" r="34" fill="#f5c331"/></g>
+          <g><use href="#flask"/><path d="M125 144h110" stroke="white" stroke-width="13"/></g>
+          <g><use href="#bag"/><rect x="150" y="138" width="60" height="60" fill="#4074aa"/></g>
+          <g><use href="#rain"/><rect x="170" y="196" width="22" height="43" rx="4" fill="#121619"/></g>
+        </g>
+      </svg>
+      <figcaption id="selected" aria-live="polite">Image 01 · Flask A</figcaption>
+    </figure>
+    <label for="draft">Your alt text</label>
+    <textarea id="draft" rows="3" aria-describedby="selected"></textarea>
+    <div class="response"><button id="compare" aria-expanded="false" aria-controls="example">Show example</button><span id="count">0 characters</span></div>
+    <p id="example" hidden></p>
+    <noscript>Enable JavaScript to change images and compare examples.</noscript>
+  </section>
+  <section id="procedure"><h2>Writing guide</h2><p>Alt text describes the image for people who cannot see it. Imagine reading a product list aloud. Name the object and mention the detail a shopper needs to tell the versions apart.</p><p>Compare your draft with the example. Different wording can work just as well. The character count can help you spot long descriptions.</p></section>
+</main><footer><a href="#desk">Back to images</a><a href="NOTICE.txt">Credits</a></footer>
+</body></html>

@@ -1,0 +1,42 @@
+/* Hallmark · Eidova Roster Room · Four Aloft */
+/* The numbers identify the bells independently of their colours. */
+:root { --background:#f7f6f8; --surface:#ffffff; --ink:#29262e; --muted:#61596a; --rule:#7c7184; --action:#4c3c65; --action-ink:#ffffff; --face:Inter,sans-serif; --gold:#e6b245; --lilac:#bb75e5; --mint:#83c7a9; --pearl:#ded6eb; --rope:#59456f; --number:#201728; }
+@media(prefers-color-scheme:dark) { :root { --background:#26232c; --surface:#332e3c; --ink:#f0edf4; --muted:#cec4d6; --rule:#998da4; --action:#e3d7f0; --action-ink:#33253f; color-scheme:dark;  } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0; background:var(--background); color:var(--ink); font:1rem/1.5 var(--face) }
+h1,h2,p,figure { margin:0 }
+h1,h2 { line-height:1.08; text-wrap:balance; overflow-wrap:break-word; font-weight:600 }
+button,input,select { color:inherit; min-height:2.85rem; font:inherit }
+button,summary,select { cursor:pointer }
+button,select { background:var(--surface); border:.08rem solid var(--rule); padding:.55rem .9rem }
+button:disabled { background:var(--background); color:var(--muted); border-style:dashed; cursor:default }
+button:enabled:active { transform:translateY(.08rem) }
+button:enabled:hover,summary:hover { text-decoration:underline; text-underline-offset:.2em }
+a { color:inherit; text-underline-offset:.22em; display:inline-flex; align-items:center; min-height:2.85rem }
+:focus-visible { outline:.18rem solid var(--action); outline-offset:.18rem }
+svg { display:block; max-width:100% }
+[hidden] { display:none }
+body { margin:auto; max-width:80rem; padding:0 5% }
+header,.heading { display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap }
+header { border-bottom:.08rem solid var(--rule); padding:.9rem 0 }
+header b { color:var(--action); font-size:1.45rem; letter-spacing:-.06em }
+main { display:grid; grid-template-columns:minmax(0,2fr) minmax(15rem,1fr); gap:1.4rem; margin:2.4rem 0 }
+.heading,#record { grid-column:1/-1 }
+h1 { letter-spacing:-.07em; font-size:clamp(2.8rem,5.6vw,5.5rem) }
+#intro { font-size:1.12rem }
+.tower,.calls { padding:clamp(1rem,2vw,2rem); border-radius:1.4rem; background:var(--surface); border:.08rem solid var(--rule) }
+svg { fill:var(--rope); stroke:var(--number); stroke-width:4; stroke-linejoin:round; width:100% }
+.one { fill:var(--gold) } .two { fill:var(--lilac) } .three { fill:var(--mint) } .four { fill:var(--pearl) }
+text { font-size:3.6rem; font-weight:600; fill:var(--number); stroke:none; text-anchor:middle }
+.keys { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.6rem }
+button { border-radius:.65rem; font-weight:500 }
+.keys button:enabled { background:var(--action); color:var(--action-ink) }
+.calls { display:flex; flex-direction:column; justify-content:space-between; gap:1rem }
+#call { font-size:clamp(1.65rem,3vw,3rem); letter-spacing:-.055em }
+#hint { margin-top:1rem }
+#record { padding:1.3rem 0; border-top:.08rem solid var(--rule) }
+ol { display:flex; flex-wrap:wrap; padding:0; gap:.5rem; list-style:none }
+li { padding:.65rem 1rem; border-radius:.5rem; background:var(--surface); font-variant-numeric:tabular-nums; letter-spacing:.14em }
+li:last-child { background:var(--action); color:var(--action-ink) }
+@media(max-width:48rem) { main { grid-template-columns:minmax(0,1fr); gap:1rem; margin:1.25rem 0 } .keys button { padding:.5rem .25rem; font-size:.94rem } .tower { padding:.8rem } .calls { padding:1rem } }

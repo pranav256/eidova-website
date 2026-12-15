@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-issue-basket",
+  "title": "Issue Basket · Index Clerk",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Index Clerk",
+    "audience": "Book editors preparing an index",
+    "purpose": "Turn a list of page references into one typeset back-of-book index entry.",
+    "primaryAction": "Enter a term and page numbers to sort, deduplicate and collapse consecutive references."
+  },
+  "design": {
+    "summary": "The input slip and a facing proof form a small open book. A blue index tab repeats the first letter of the term, and fine page edges run along the bottom.",
+    "composition": [
+      "Reference slip",
+      "Facing proof",
+      "Range conventions",
+      "Numbered catalog"
+    ],
+    "typography": {
+      "body": "Inter,Arial,sans-serif",
+      "display": "Georgia,serif",
+      "mono": "Consolas, Courier New and monospace"
+    },
+    "palette": {
+      "background": "#f4f0e7",
+      "foreground": "#28261f",
+      "card": "#fffcf4",
+      "primary": "#304978",
+      "primary-foreground": "#fffaf0",
+      "muted-foreground": "#686052",
+      "border": "#958975"
+    },
+    "materials": [
+      "Bound paper",
+      "Ink blue",
+      "Recessed rules"
+    ],
+    "useCases": [
+      "Book indexing",
+      "Editorial production",
+      "Page proofing"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Index Clerk | Page range editor"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "LICENSE.txt",
+    "NOTICE.txt",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "app.js",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "eidova.css",
+    "index.html",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "licenses/retained-MIT.txt",
+    "style.css",
+    "tokens.css"
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "README.md",
+      "app.js",
+      "eidova.css",
+      "index.html",
+      "style.css"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-templates/draft-issue-basket",
+        "license": "MIT",
+        "files": [
+          "tokens.css"
+        ],
+        "notices": [
+          "licenses/retained-MIT.txt",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt",
+          "licenses/lucide-react-LICENSE.txt"
+        ]
+      },
+      {
+        "source": "Retained original catalog notice for Issue Basket · Index Clerk",
+        "license": "Apache-2.0-labelled supplied terms with modified sections 6 and 9",
+        "files": [],
+        "notices": [
+          "licenses/original/LICENSE"
+        ]
+      },
+      {
+        "source": "Inter Latin from @fontsource/inter 5.3.0",
+        "license": "OFL-1.1",
+        "files": [
+          "assets/inter-latin-400-normal.woff2",
+          "assets/inter-latin-600-normal.woff2"
+        ],
+        "notices": [
+          "licenses/Inter-LICENSE.txt"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-issue-basket/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-issue-basket/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/retained-MIT.txt"
+    ],
+    "redistributionNotes": "Keep the supplied MIT and third-party notices together with the Inter OFL and original license. The earlier example’s runtime notices describe its supplied dependencies."
+  }
+}

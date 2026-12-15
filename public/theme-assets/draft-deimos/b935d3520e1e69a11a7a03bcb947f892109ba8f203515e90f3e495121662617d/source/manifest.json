@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-deimos",
+  "title": "Eidova Deimos Archive",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {"name":"Deimos Archive", "audience":"Design students and visitors interested in paper instruments", "purpose":"Compare three fictional teaching instruments from the Orlo workshop.", "primaryAction":"Search for a model and turn it through four illustrated positions."},
+  "design": {
+    "summary":"A rose and cream paper archive places three movable astronomical instruments between a searchable register and a workshop record. A slider turns each model and reveals the corresponding observation.",
+    "composition":["A short heading and date range introduce an instrument folio.","The searchable register faces an original working diagram and a materials record.","A colophon explains the fictional workshop and the plate scale.","Eidova positions catalog filters beside the collection and allocates a smaller paper inset to related content."],
+    "typography":{"body":"Local Inter 400 for descriptions and measures","display":"Inter 500 with close tracking and 600 for the archive identity"},
+    "palette":{"cream":"#f8f4f0","plum":"#302328","rose":"#d9a0a3","green":"#597c68","blue":"#4e7087","night":"#211b20"},
+    "materials":["Paper gears and cut leaves on a registration grid","Hatched drawing surfaces and a shared brass pin","Tinted margin and thin catalog rules"],
+    "useCases":["Museum instrument registers","Design workshop archives","Teaching collections with interactive plates"]
+  },
+  "entrypoint":"index.html",
+  "pages":[{"path":"index.html","title":"Deimos Archive | Instruments for an imagined sky"}],
+  "files":["index.html","styles.css","script.js","eidova.css","README.md","DESIGN.md","LICENSE.txt","LICENSE","tokens.css","fonts.css","assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2","THIRD_PARTY_NOTICES.txt","licenses/Inter-LICENSE.txt","licenses/lucide-react-LICENSE.txt","licenses/react-dom-LICENSE.txt","licenses/react-LICENSE.txt","licenses/original/LICENSE"],
+  "siteTheme":{"layout":"editorial","css":"eidova.css","fonts":["assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2"]},
+  "documentation":{"setup":"README.md","design":"DESIGN.md"},
+  "provenance":{
+    "author":"Eidova contributors, AI-assisted original paper models and implementation",
+    "license":"MIT for original work, OFL-1.1 for Inter",
+    "authored":["index.html","styles.css","script.js","eidova.css","README.md","DESIGN.md"],
+    "upstream":[{"source":"content/eidova/design-templates/draft-deimos","license":"MIT for Deimos Archive with original catalog terms retained separately","files":["tokens.css","fonts.css"],"notices":["LICENSE","THIRD_PARTY_NOTICES.txt","licenses/original/LICENSE","licenses/Inter-LICENSE.txt"],"note":"The two theme blocks are extracted from theme-lab/kit/deimos.css. The source guide names Deimos Designer Encyclopedia as a visual reference."}],
+    "assets":[
+      {"path":"assets/inter-latin-400-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt", "source": "draft-deimos/assets/inter-latin-400-normal.woff2"},
+      {"path":"assets/inter-latin-500-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt", "source": "draft-deimos/assets/inter-latin-500-normal.woff2"},
+      {"path":"assets/inter-latin-600-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt", "source": "draft-deimos/assets/inter-latin-600-normal.woff2"}
+    ],
+    "retainedNotices":["LICENSE","LICENSE.txt","THIRD_PARTY_NOTICES.txt","licenses/Inter-LICENSE.txt","licenses/lucide-react-LICENSE.txt","licenses/react-dom-LICENSE.txt","licenses/react-LICENSE.txt","licenses/original/LICENSE"],
+    "redistributionNotes":"Keep both MIT licenses and all retained notices with the original Inter files. The inline drawings and fictional collection text belong to this edition. The other dependency notices describe the retained draft preview."
+  }
+}

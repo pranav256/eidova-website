@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Half Sheet | Cut or fold?</title>
+  <meta name="description" content="Work from an A2 sheet. Choose cuts or folds, follow the dimensions and layers, and check your sequence against a paper workshop brief.">
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to the workshop</a>
+<header><b>Half Sheet</b><a href="#measure">Measuring notes</a></header>
+<main id="work">
+  <div><p class="eyebrow">Paper workshop / A2 stock</p><h1>Cut or fold?</h1><p>Same outline. Different layers. Make the piece in the brief.</p>
+    <label for="brief">Choose a brief</label><select id="brief"><option value="0">01 / Folded leaflet</option><option value="1">02 / Single card</option></select>
+    <p id="target"></p>
+    <form id="operation"><fieldset><legend>Next operation</legend><label><input type="radio" name="kind" value="fold" checked> Fold in half</label><label><input type="radio" name="kind" value="cut"> Cut in half; keep one half</label></fieldset>
+      <label for="axis">Dimension to halve</label><select id="axis"><option value="width">Width (left to right)</option><option value="height">Height (top to bottom)</option></select>
+      <button type="submit">Apply operation</button>
+    </form>
+    <div class="actions"><button id="undo" type="button">Undo last</button><button id="reset" type="button">Start this brief again</button><button id="check" type="button">Check my piece</button></div>
+    <p id="feedback" role="status" aria-live="polite" aria-atomic="true">Choose an operation. Nothing is timed.</p>
+  </div>
+  <figure><div class="stock"><div id="piece" aria-hidden="true"><span id="layer-mark"></span></div></div><figcaption id="dimensions"></figcaption><p class="diagram-note">The retained piece inside the original A2 outline. Text gives the exact measurements.</p></figure>
+  <section class="record" aria-labelledby="record-title"><h2 id="record-title">Your sequence</h2><ol id="history"></ol><p id="empty">No operations yet. Start with one flat sheet, 420 × 594 mm.</p></section>
+  <section id="measure"><h2>Measuring notes</h2><div><p>A fold halves one outer dimension and doubles the layers. A cut goes through every layer; keep one half and set the other aside. Cutting does not add layers. Undo restores the previous piece.</p><p>This exercise uses exact halves: 297 ÷ 2 is 148.5 mm. These are geometric dimensions, not a lookup of rounded standard paper sizes. Thickness, blade loss, bleed and safe tool handling are outside this screen exercise. No physical cutting instructions are implied.</p><p>Each brief starts fresh when selected. Work stays in this page until you reload. After four operations, undo or restart to try a different sequence.</p></div></section>
+</main><noscript><p>Enable JavaScript for the workshop. The measuring notes explain the operations.</p></noscript>
+</body>
+</html>

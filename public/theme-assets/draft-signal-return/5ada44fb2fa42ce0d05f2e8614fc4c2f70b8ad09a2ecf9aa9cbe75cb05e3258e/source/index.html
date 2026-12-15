@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Sort four postcards into delivery rounds by matching each postcode prefix to its mailbag.">
+  <title>Parcel Row | The morning post</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header><b>Parcel Row</b><a href="#bags">Delivery rounds</a></header>
+<main>
+  <h1>The morning post</h1>
+  <p id="intro">Match the first two letters to a bag. For example, HV stands for Hill View.</p>
+  <article aria-label="Top postcard">
+    <svg viewBox="0 0 230 178" aria-hidden="true">
+      <rect width="230" height="178" rx="5" fill="var(--lilac)"/><circle cx="165" cy="46" r="29" fill="var(--peach)"/><path d="M0 89Q95 42 230 138V178H0Z" fill="var(--paper)"/><path d="M0 141Q155 67 230 103V178H0Z" fill="var(--pear)"/><g fill="var(--plum)"><path d="M47 138V65H53V138M84 129V90H90V129M170 141V113H176V141"/><ellipse cx="50" cy="64" rx="31" ry="49"/><ellipse cx="87" cy="82" rx="22" ry="36"/><ellipse cx="173" cy="107" rx="18" ry="25"/></g><path d="M97 178Q198 146 119 128Q97 120 141 100Q118 119 139 124Q219 141 166 178" fill="var(--peach)"/><g fill="var(--pear)"><circle cx="42" cy="50" r="5"/><circle cx="54" cy="86" r="5"/><circle cx="91" cy="68" r="5"/><circle cx="176" cy="110" r="4"/></g>
+    </svg>
+    <div class="address"><svg viewBox="0 0 130 60" aria-hidden="true"><rect x="79" y="5" width="43" height="50" fill="var(--peach)"/><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="84" cy="31" r="25"/><circle cx="84" cy="31" r="19"/><path d="M0 18q13 -6 26 0t26 0m-52 9q13 -6 26 0t26 0m-52 9q13 -6 26 0t26 0"/></g></svg><p id="street"></p><strong id="code"></strong></div>
+  </article>
+  <p role="status" id="cue"></p>
+  <div id="bags" role="group" aria-label="Choose a delivery round">
+    <button data-route="HV" data-primary>Hill View <b>(HV)</b><span></span></button>
+    <button data-route="MK">Market <b>(MK)</b><span></span></button>
+    <button data-route="RB">River Bend <b>(RB)</b><span></span></button>
+  </div>
+  <button id="again">Start again</button>
+  <section id="sorting-guide" aria-labelledby="guide-title"><h2 id="guide-title">Read the two-letter route</h2><p>Hill View, Market and River Bend each have a different two-letter postcode prefix. Choose the matching bag; a wrong choice leaves the card in place.</p></section>
+</main>
+</body>
+</html>
