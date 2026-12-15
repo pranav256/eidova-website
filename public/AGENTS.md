@@ -10,6 +10,7 @@ This file guides a connected coding agent. It does not configure an MCP connecti
 - Read the kit's `design://systems/<id>/design.md` and merge the selected design context into DESIGN.md without replacing existing decisions.
 - Use `search-resources` and `read-resource` for bundled guidance, files and licenses. Preserve original notices.
 - For interface animation and scrolling effects, read the relevant UI guidance and source examples. For 3D, shaders or WebGPU, load `get-three-js-guide`. Use `get-motion-guide` for Remotion/video work. Select these resources from the user's request; the user does not need to name tools.
+- Use `get-design-workflow` for review and verification. Send the current `sourceRevision`, evidence and findings. Give every `pass` a nonblank `artifact` label. Inspect the evidence yourself and follow `next.actions` when verification is incomplete.
 - Before delivery use `get-review-rules`, `review-ui-code`, `check-comprehension` and `inspect-spacing`. Supply actual rendered DOM at 390, 1440 and 1728px for visual checks; source alone is not visual evidence. Fix critical and serious findings.
 - Report unavailable tools or captures honestly. For dashboards, check structure and rendered task behavior; report unverified states.
 - Keep source findings, measured geometry and human judgments separate. A clean source result means “No deterministic issues found in the supplied source.” Dynamic names/labels, computed contrast, interaction and visual hierarchy remain unverified.

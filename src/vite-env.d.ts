@@ -1,3 +1,11 @@
-/// <reference types="vite/client" />
+// Retained source harnesses still use these contracts; production runs through src/app.
+declare module '*?raw' {
+  const source: string;
+  export default source;
+}
 
-declare const __EIDOVA_STATS__: { websiteThemes: number; palettes: number; tools: number; packages: number };
+declare module '*?inline' {
+  const source: string;
+  export default source;
+}
+

@@ -8,7 +8,6 @@ export type ThemeSimilarityMatch = { id: string; title: string; score: number; e
 export type ThemeSimilarityPair = { a: string; b: string; score: number; exact: boolean; breakdown: SimilarityBreakdown };
 export const themeSimilarityThreshold = 40;
 export const themeSimilarityWeights: SimilarityBreakdown = { accents: 55, surfaces: 15, text: 10, typography: 15, corners: 5 };
-export const themeSimilarityMethod = 'Estimated token similarity: accents 55%, surfaces 15%, text 10%, declared fonts 15%, corners 5%. Native appearance counts 70%; alternate appearance 30%. Colors use OKLab distance; a distance of 0.25 scores zero. It does not compare layouts, imagery or original components.';
 
 const colorRoles = {
   accents: { '--primary': .65, '--action': .25, '--accent': .1 },

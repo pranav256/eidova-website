@@ -1,0 +1,66 @@
+@import "tailwindcss" source("..");
+@import "tw-animate-css";
+@import "../theme-fonts.css";
+@import "../styles.css";
+@import "../brand.css";
+@import "../quick-start.css";
+@custom-variant dark (&:is([data-theme="dark"] *));
+
+@theme inline {
+  --color-background: var(--background); --color-foreground: var(--foreground);
+  --color-card: var(--card); --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover); --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary); --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary); --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted); --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent); --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border); --color-input: var(--input); --color-ring: var(--ring);
+}
+
+:root {
+  --background: #f6f5f0; --foreground: #222421; --card: #fffefa; --card-foreground: #222421;
+  --primary: #244bdf; --primary-foreground: #fff; --secondary: #e8e9e3; --secondary-foreground: #222421;
+  --muted: #e8e9e3; --muted-foreground: #575d55; --accent: #e5eaff; --accent-foreground: #222421;
+  --border: #c6c9be; --input: #fffefa; --ring: #244bdf; --popover: #fffefa; --popover-foreground: #222421;
+  --font-sans: Inter, system-ui, sans-serif; --font-display: Inter, system-ui, sans-serif;
+  --font-mono: "SF Mono", ui-monospace, Menlo, monospace; --radius: .5rem;
+  --action: var(--primary); --action-foreground: var(--primary-foreground);
+  --field: var(--input); --control-border: var(--border); --line-strong: var(--border);
+  --primary-hover: color-mix(in srgb, var(--primary) 85%, var(--foreground));
+}
+body { background: var(--background); color: var(--foreground); font-family: var(--font-sans); line-height: 1.6; }
+.site-theme-frame {
+  --background: var(--site-background); --foreground: var(--site-ink); --card: var(--site-surface); --card-foreground: var(--site-ink);
+  --primary: var(--site-action); --primary-foreground: var(--site-action-ink); --secondary: var(--site-surface); --secondary-foreground: var(--site-ink);
+  --muted: var(--site-surface); --muted-foreground: var(--site-muted); --accent: var(--site-surface); --accent-foreground: var(--site-ink);
+  --border: var(--site-rule); --input: var(--site-surface); --ring: var(--site-action); --popover: var(--site-surface); --popover-foreground: var(--site-ink);
+  --font-sans: var(--site-font); --font-display: var(--site-display); --field: var(--site-surface); --control-border: var(--site-rule); --line-strong: var(--site-rule);
+}
+button, summary { cursor: pointer; }
+.migration-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
+.migration-link { display: inline-flex; align-items: center; min-height: 2.75rem; padding: .625rem 1rem; border: .0625rem solid var(--border); border-radius: var(--radius); }
+.migration-link.migration-link-primary { background: var(--primary); color: var(--primary-foreground); border-color: var(--primary); }
+.migration-section { display: grid; gap: 1.5rem; padding-block: 3rem; }
+.migration-section h2 { font-size: clamp(1.75rem, 4vw, 3rem); line-height: 1.15; letter-spacing: -.04em; }
+.migration-reading { max-width: 72ch; display: grid; gap: 1rem; }
+.migration-reading > a { display: flex; align-items: center; min-width: 0; max-width: 100%; min-height: 2.75rem; }
+.migration-reading a, .migration-inline-link { text-decoration: underline; text-underline-offset: .2em; }
+.migration-error { max-width: 50rem; margin: auto; padding: 6rem 1.5rem; display: grid; gap: 1.5rem; }
+.migration-error h1 { font-size: clamp(2rem, 5vw, 4rem); line-height: 1.1; }
+.migration-heading { display: grid; gap: 1rem; padding-block: 4rem 2rem; }
+.migration-heading h1 { max-width: 18ch; font-size: clamp(2.5rem, 6vw, 5rem); line-height: 1.05; letter-spacing: -.055em; }
+.migration-heading > p { max-width: 65ch; color: var(--muted-foreground); }
+.migration-pagination { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-block: 2rem; }
+.migration-pagination a { display: inline-flex; min-height: 2.75rem; padding: .5rem 1rem; border: .0625rem solid var(--border); }
+.migration-status { color: var(--muted-foreground); }
+.migration-filters { display: flex; flex-wrap: wrap; align-items: end; gap: 1rem; }
+.migration-filters label { display: grid; gap: .5rem; flex: 1 1 14rem; }
+.migration-filters input, .migration-filters select { min-height: 2.75rem; padding: .625rem .75rem; width: 100%; border: .0625rem solid var(--border); border-radius: var(--radius); background: var(--input); color: var(--foreground); }
+.migration-filters button { min-height: 2.75rem; padding: .625rem 1.25rem; background: var(--primary); color: var(--primary-foreground); border-radius: var(--radius); }
+.migration-setup { padding: 1.5rem; border: .0625rem solid var(--border); background: var(--card); }
+.migration-setup pre { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 100%; padding: 1rem; border: .0625rem solid var(--border); background: var(--background); }
+.migration-setup .quick-start-clients > div { display: flex; flex-wrap: wrap; gap: .25rem; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --background: #151713; --foreground: #f5f6ef; --card: #1d201a; --card-foreground: #f5f6ef; --primary: #9db1ff; --primary-foreground: #12204f; --secondary: #2b3025; --secondary-foreground: #f5f6ef; --muted: #2b3025; --muted-foreground: #b3bbab; --accent: #283753; --accent-foreground: #f5f6ef; --border: #47503e; --input: #1d201a; --ring: #9db1ff; --popover: #1d201a; --popover-foreground: #f5f6ef; }
+}
+:root[data-theme="dark"] { --background: #151713; --foreground: #f5f6ef; --card: #1d201a; --card-foreground: #f5f6ef; --primary: #9db1ff; --primary-foreground: #12204f; --secondary: #2b3025; --secondary-foreground: #f5f6ef; --muted: #2b3025; --muted-foreground: #b3bbab; --accent: #283753; --accent-foreground: #f5f6ef; --border: #47503e; --input: #1d201a; --ring: #9db1ff; --popover: #1d201a; --popover-foreground: #f5f6ef; }

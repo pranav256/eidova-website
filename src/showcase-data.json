@@ -1,5 +1,5 @@
 {
-  "publicTools": 45,
+  "publicTools": 46,
   "tools": [
     {
       "name": "get-ui-principle",
@@ -732,7 +732,7 @@
     },
     {
       "name": "get-design-system-kit",
-      "description": "Return React/Radix install commands or an HTML/DTCG kit, plus a portable DESIGN.md resource for catalog systems. Request needed React names with component; unknown names are errors. React requires Tailwind 4 and @/ alias; no hosted installation. HTML leads with setup; detail:full includes complete prose. Preserve existing design and review source, copy and rendered spacing.",
+      "description": "Return React/Radix install commands or an HTML/DTCG kit, plus a portable DESIGN.md resource for catalog systems. Request needed React names with component; unknown names are errors. React requires Tailwind 4 and @/ alias; no hosted installation. HTML summary gives setup and any paginated original-source manifest route. detail:full returns complete kit JSON text and may exceed client output limits. Original matching sources differ from the generated scaffold. Preserve existing design and review source, copy and rendered spacing.",
       "category": "Design systems",
       "parameters": [
         {
@@ -1188,6 +1188,24 @@
           "type": "string",
           "required": false,
           "choices": []
+        },
+        {
+          "name": "limit",
+          "type": "integer",
+          "required": false,
+          "choices": []
+        },
+        {
+          "name": "offset",
+          "type": "integer",
+          "required": false,
+          "choices": []
+        },
+        {
+          "name": "reviewId",
+          "type": "string",
+          "required": false,
+          "choices": []
         }
       ]
     },
@@ -1268,7 +1286,7 @@
     },
     {
       "name": "find-website-theme",
-      "description": "Search or browse the complete collection of standalone website themes. Results include exact IDs, license, preview, source manifest and the next retrieval call; use this for full-page composition rather than component-only kits.",
+      "description": "Search or browse concise website theme matches with IDs, descriptions, licenses, review status and source/preview links. Get the selected theme for guidance, sources and notices; detail:full returns complete discovery metadata.",
       "category": "Tools",
       "parameters": [
         {
@@ -1288,12 +1306,21 @@
           "type": "integer",
           "required": false,
           "choices": []
+        },
+        {
+          "name": "detail",
+          "type": "string",
+          "required": false,
+          "choices": [
+            "summary",
+            "full"
+          ]
         }
       ]
     },
     {
       "name": "get-website-theme",
-      "description": "Retrieve a selected website theme with its runnable HTML, CSS, JavaScript, adaptation notes, license, preview and source-file URIs. Small text files are included inline; read-resource retrieves larger files in pages and binary assets by URI. No code is executed or installed.",
+      "description": "Return a concise theme manifest with a 12-file metadata page, complete notice links, page/component entrypoints and designGuideUri. Follow nextFiles for the remaining metadata. Source bodies require paths or read-resource. detail:full returns all metadata, guidance and small text sources. No execution or installation.",
       "category": "Tools",
       "parameters": [
         {
@@ -1307,6 +1334,15 @@
           "type": "array",
           "required": false,
           "choices": []
+        },
+        {
+          "name": "detail",
+          "type": "string",
+          "required": false,
+          "choices": [
+            "summary",
+            "full"
+          ]
         }
       ]
     },
@@ -1362,6 +1398,25 @@
           "required": false,
           "choices": []
         }
+      ]
+    },
+    {
+      "name": "get-design-workflow",
+      "description": "Continue from brief through direction, composition, type/materials, assets, implementation, rendered critique, repair and verification. Missing details get provisional assumptions. Supply sourceRevision, bounded caller evidence and findings. Every pass requires an artifact label. Follow next.actions for incomplete verification. Stateless. Coding host runs and renders. No trusted capture or visual approval.",
+      "category": "Workflow",
+      "parameters": [
+        { "name": "phase", "type": "string", "required": false, "choices": ["brief", "direction", "composition", "typography-materials", "assets", "implementation", "critique", "repair", "verification"] },
+        { "name": "brief", "type": "string", "required": false, "choices": [] },
+        { "name": "audience", "type": "string", "required": false, "choices": [] },
+        { "name": "primaryAction", "type": "string", "required": false, "choices": [] },
+        { "name": "constraints", "type": "string", "required": false, "choices": [] },
+        { "name": "direction", "type": "string", "required": false, "choices": ["editorial", "cinematic", "typographic", "product"] },
+        { "name": "themeId", "type": "string", "required": false, "choices": [] },
+        { "name": "sourceRevision", "type": "string", "required": false, "choices": [] },
+        { "name": "requiredWidths", "type": "array", "required": false, "choices": [] },
+        { "name": "requiredStates", "type": "array", "required": false, "choices": [] },
+        { "name": "evidence", "type": "array", "required": false, "choices": [] },
+        { "name": "findings", "type": "array", "required": false, "choices": [] }
       ]
     },
     {
@@ -1483,7 +1538,7 @@
     },
     {
       "name": "read-resource",
-      "description": "Read an Eidova resource manifest or file using a URI from search-resources. Text is paginated by Unicode characters; follow nextOffset to finish. Binary assets return typed download links. File reads never execute content.",
+      "description": "Read a returned bundled or revisioned original-website URI. Manifest offsets count files, at most 12 per page; text offsets count Unicode code points, at most 24000. Follow nextOffset to finish. Binary reads give verified download links. Reads never execute content.",
       "category": "Resources",
       "parameters": [
         {

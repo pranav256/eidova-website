@@ -1,8 +1,9 @@
 import palettes from './catalog-themes.json' with { type: 'json' };
 
-export const defaultDesignSystemId = 'mistral-ai';
+export const defaultDesignSystemId = 'cosmic';
 export type ThemeMode = 'dark' | 'light';
-type Palette = { adapted: boolean; tokens: Record<string, string>; siteOverrides: Record<string, string> };
+export type Palette = { adapted: boolean; tokens: Record<string, string>; siteOverrides: Record<string, string> };
+export const sitePalettes: Record<ThemeMode, Palette> = palettes.cosmic.modes;
 export type DesignSystem = {
   id: string;
   title: string;

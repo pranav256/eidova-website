@@ -1,26 +1,4 @@
 {
-  "framework": "vite",
-  "buildCommand": "npm run build",
-  "outputDirectory": "dist",
-  "rewrites": [
-    { "source": "/mcp", "destination": "https://eidova-mcp.vercel.app/mcp" },
-    { "source": "/server.json", "destination": "https://eidova-mcp.vercel.app/server.json" },
-    { "source": "/playground", "destination": "/playground/index.html" },
-    { "source": "/playground/", "destination": "/playground/index.html" },
-    { "source": "/resources", "destination": "/resources/index.html" },
-    { "source": "/resources/", "destination": "/resources/index.html" },
-    { "source": "/docs", "destination": "/docs/index.html" },
-    { "source": "/docs/", "destination": "/docs/index.html" },
-    { "source": "/api/catalog", "destination": "https://eidova-mcp.vercel.app/api/catalog" },
-    { "source": "/api/resources/:resourceRoute*", "destination": "https://eidova-mcp.vercel.app/api/resources/:resourceRoute*" },
-    { "source": "/api/resource-previews/:previewRoute*", "destination": "https://eidova-mcp.vercel.app/api/resource-previews/:previewRoute*" },
-    { "source": "/api/design-systems/:id/design.md", "destination": "https://eidova-mcp.vercel.app/api/design-systems/:id/design.md" },
-    { "source": "/registry/:path*", "destination": "https://eidova-mcp.vercel.app/registry/:path*" }
-  ],
-  "headers": [
-    { "source": "/(.*)", "headers": [
-      { "key": "X-Content-Type-Options", "value": "nosniff" },
-      { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
-    ] }
-  ]
+  "framework": "nextjs",
+  "buildCommand": "npm run build"
 }
