@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Bring a broken household object, meet a patient repairer, and learn what might give it another useful year. An original Sunday Repair Club demonstration.">
+  <meta name="theme-color" content="#fff8d7">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Sunday Repair Club: Give your things another chapter</title>
+  <link rel="icon" type="image/svg+xml" href="assets/repair-path.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to the workshop</a>
+  <header class="club-header">
+    <a class="club-name" href="#top" aria-label="Sunday Repair Club home"><span>Sunday<br>Repair Club</span><svg aria-hidden="true" viewBox="0 0 40 40" width="40" height="40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M20 3V37M3 20H37M8 8L32 32M8 32L32 8"/></svg></a>
+    <nav aria-label="Main navigation"><a href="#workshops">Find a workshop</a><a href="#bring">What to bring</a><a href="#questions">First time?</a></nav>
+    <a class="header-note" href="#repair-card">Make a repair card <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="main-content">
+    <section class="noticeboard" id="top" aria-labelledby="opening-title">
+      <h1 id="opening-title">Small repairs.<br><span>Big second chances.</span></h1>
+      <div class="opening-body">
+        <p>Bring a wobbly chair, a broken lamp or a torn sleeve.<br>We’ll take a look together.</p>
+        <p class="opening-note">Share a table and tools<br>with a volunteer repairer.</p>
+      </div>
+      <div class="bench-strip">
+        <figure class="repair-figure"><img src="assets/repair-path.svg" width="820" height="150" alt="A broken line becomes a joined line through a simple stitch, a tightened fastener, and a tested connection."><figcaption><ol class="repair-steps" aria-label="Diagram captions, from left to right"><li>A patient stitch.</li><li>A better connection.</li><li>A fresh start.</li></ol><p>Find the loose end. Work on it together.</p></figcaption></figure>
+        <div class="next-workshop">
+          <h2>Next at the table</h2><p><strong>Sunday 17 January</strong><br>10 am–1 pm · The old school hall</p>
+          <a class="button button-ink" href="#workshops">Choose a workshop <span aria-hidden="true">↓</span></a>
+          <p class="small-note">Illustrative programme. Drop-in times below.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="workshops section" id="workshops" aria-labelledby="workshop-title">
+      <div class="section-intro"><h2 id="workshop-title">Pull up a chair.</h2><p>Pick the kind of thing you’re bringing. Then choose a table that has the right tools.</p></div>
+      <fieldset class="repair-filters"><legend>What needs a little attention?</legend>
+        <label><input type="radio" name="repair-kind" value="all" checked><span>Anything repairable</span></label>
+        <label><input type="radio" name="repair-kind" value="electrical"><span>Lamps &amp; small appliances</span></label>
+        <label><input type="radio" name="repair-kind" value="textile"><span>Clothes &amp; bags</span></label>
+        <label><input type="radio" name="repair-kind" value="mechanical"><span>Furniture &amp; everyday things</span></label>
+      </fieldset>
+      <p class="result-count" id="workshop-count" role="status">Three workshops to choose from.</p>
+      <div class="session-list">
+        <article class="session" data-session="january-17" data-kinds="electrical textile mechanical">
+          <div class="session-date"><span>January</span><strong>17</strong><span>Sunday</span></div>
+          <div class="session-copy"><h3>A bit of everything</h3><p>10 am–1 pm · The old school hall</p><p>Lamps, seams, squeaky hinges, and the things you’re not quite sure about.</p></div>
+          <button class="button choose-session" type="button" data-session-choice="january-17" aria-pressed="false">Choose 17 January</button>
+        </article>
+        <article class="session" data-session="january-31" data-kinds="textile">
+          <div class="session-date"><span>January</span><strong>31</strong><span>Sunday</span></div>
+          <div class="session-copy"><h3>Needles, thread &amp; second chances</h3><p>11 am–2 pm · The library making room</p><p>A loose button, a favourite jumper, a bag with one tired strap. Bring the pieces you still have.</p></div>
+          <button class="button choose-session" type="button" data-session-choice="january-31" aria-pressed="false">Choose 31 January</button>
+        </article>
+        <article class="session" data-session="february-14" data-kinds="mechanical electrical">
+          <div class="session-date"><span>February</span><strong>14</strong><span>Sunday</span></div>
+          <div class="session-copy"><h3>Give it another useful year</h3><p>10 am–1 pm · The old school hall</p><p>Small appliances and small furniture. We’ll work out what’s possible before anything comes apart.</p></div>
+          <button class="button choose-session" type="button" data-session-choice="february-14" aria-pressed="false">Choose 14 February</button>
+        </article>
+      </div>
+      <p class="programme-note">This fictional programme demonstrates the website. Choosing a workshop prepares a local repair card; it does not reserve a place.</p>
+    </section>
+
+    <section class="bring-section section" id="bring" aria-labelledby="bring-title">
+      <div class="bring-heading"><h2 id="bring-title">Bring the thing.<br>And its story.</h2><p>Not sure what’s wrong? We can start with what you’ve noticed.</p></div>
+      <div class="packing-list">
+        <h3>A small checklist</h3>
+        <label><input type="checkbox"><span>The object, cleaned and unplugged</span></label>
+        <label><input type="checkbox"><span>Loose pieces, cables or matching parts</span></label>
+        <label><input type="checkbox"><span>A note about what happened</span></label>
+        <label><input type="checkbox"><span>Time to learn alongside a repairer</span></label>
+        <p>Leave gas appliances, microwaves, large white goods, and anything containing hazardous materials with a qualified specialist.</p>
+      </div>
+    </section>
+
+    <section class="card-section section" id="repair-card" aria-labelledby="card-title">
+      <div class="card-intro"><h2 id="card-title">Make a repair card.<br>Bring it along.</h2><p>Nothing here is sent. Save a draft in this browser only if you choose.</p><p class="selected-workshop" id="selected-workshop">Choose a workshop above, or select one in the form.</p></div>
+      <form id="repair-card-form" class="repair-card-form">
+        <label for="card-session">Your workshop</label><select id="card-session" name="session" required><option value="">Choose a workshop</option><option value="january-17">17 January · A bit of everything</option><option value="january-31">31 January · Needles, thread &amp; second chances</option><option value="february-14">14 February · Give it another useful year</option></select>
+        <label for="object-name">What are you bringing?</label><input id="object-name" name="object" maxlength="80" required placeholder="e.g. a desk lamp with a loose switch" autocomplete="off">
+        <label for="object-story">What happened?</label><textarea id="object-story" name="story" rows="4" maxlength="360" required placeholder="What stopped working? What have you noticed?"></textarea>
+        <div class="form-actions"><button class="button button-ink" type="submit">Make my repair card</button><button class="text-button" id="save-draft" type="button">Keep a draft here</button></div>
+        <p class="form-status" id="form-status" role="status"></p>
+        <noscript><p>Repair cards need JavaScript. The programme and preparation checklist remain available above.</p></noscript>
+      </form>
+      <section class="prepared-card" id="prepared-card" hidden aria-labelledby="prepared-title"><h3 id="prepared-title" tabindex="-1">One more chapter, coming up.</h3><p>Your card is ready to keep. This is a preparation note, not a booking confirmation.</p><label for="card-output">Your repair card</label><textarea id="card-output" rows="8" readonly></textarea><div class="form-actions"><button class="button" id="copy-card" type="button">Copy the card</button><button class="text-button" id="edit-card" type="button">Keep editing</button></div><p id="copy-status" role="status"></p></section>
+    </section>
+
+    <section class="questions section" id="questions" aria-labelledby="questions-title"><h2 id="questions-title">A few things<br>before you come.</h2><div class="question-list">
+      <details><summary>Do I need to know how to repair things?</summary><p>No. You bring the object and what you remember about it. A volunteer helps you work out what to try, and you stay involved in the repair.</p></details>
+      <details><summary>Can you promise it will be fixed?</summary><p>No repair can be promised before the object is examined. Sometimes the useful outcome is a diagnosis, a part to look for, or knowing when a specialist is needed.</p></details>
+      <details><summary>What if a new part is needed?</summary><p>Take a note of its exact name with your repairer. You decide what to buy and whether another visit makes sense. No purchases are made through this demonstration.</p></details>
+      <details><summary>What does the website save?</summary><p>Only the repair card you explicitly ask this browser to keep. There is no account, analytics, or submission service. Use the clear-draft action below to remove it.</p></details>
+    </div></section>
+  </main>
+  <footer class="club-footer"><p class="footer-invitation">Less throwing away.<br>More figuring it out.</p><nav aria-label="Footer navigation"><a href="#workshops">Find a workshop</a><a href="#bring">Preparation checklist</a><a href="#repair-card">Your repair card</a></nav><div class="footer-small"><p>Sunday Repair Club is an original fictional website for the Doodle theme. Programme details are illustrative.</p><button class="text-button" id="clear-draft" type="button">Clear the draft from this browser</button><p id="draft-status" role="status"></p></div></footer>
+</body>
+</html>

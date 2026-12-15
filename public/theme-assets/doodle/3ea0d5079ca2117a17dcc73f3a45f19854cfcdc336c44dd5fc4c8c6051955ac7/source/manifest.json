@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "doodle",
+  "title": "Doodle",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {"name":"Sunday Repair Club","audience":"Neighbors bringing an unfamiliar broken household object to a volunteer workshop","purpose":"Help a first-time visitor choose a suitable session and prepare a useful repair note","primaryAction":"Choose a workshop and make a repair card"},
+  "design": {
+    "summary":"A cream community noticeboard with handwritten scale, dark purple ink, orange workshop notes, a geometric joining diagram and a ruled programme.",
+    "composition":["Full-width opening message with a joining diagram and practical next-session note","Native category filters above a ruled workshop programme","Warm packing checklist followed by an asymmetric preparation form","Eidova masthead, full-width title, primary column and supporting sheet with list-based catalogs"],
+    "typography":{"body":"Comic Sans MS, Trebuchet MS, sans-serif","display":"Comic Sans MS, Trebuchet MS, sans-serif","mono":"ui-monospace, monospace"},
+    "palette":{"background":"#fff8d7","foreground":"#1d1836","accent":"#ff6b00","surface":"#ffffff","secondary":"#ffef9f","supportingText":"#4c426c"},
+    "materials":["Warm paper","Fine ink rules","Rounded handwritten notes","Exact line-and-stitch diagram"],
+    "useCases":["Community workshops","Educational programmes","Informal maker organizations","Practical preparation guides"]
+  },
+  "entrypoint":"index.html",
+  "pages":[{"path":"index.html","title":"Sunday Repair Club programme and repair card"}],
+  "files":["index.html","styles.css","script.js","site.css","assets/repair-path.svg","PRODUCT.md","README.md","DESIGN.md","LICENSE","THIRD_PARTY_NOTICES.txt","PROVENANCE.json","original/tokens.css","original/LICENSE"],
+  "siteTheme":{"layout":"editorial","css":"site.css","fonts":[]},
+  "documentation":{"setup":"README.md","design":"DESIGN.md"},
+  "provenance":{
+    "author":"Eidova contributors",
+    "license":"MIT for newly authored work; Apache-2.0-labelled upstream terms for retained source tokens (modified sections 6 and 9; see original/LICENSE)",
+    "authored":["index.html","styles.css","script.js","site.css","assets/repair-path.svg","PRODUCT.md","README.md","DESIGN.md","LICENSE","THIRD_PARTY_NOTICES.txt","PROVENANCE.json"],
+    "upstream":[{"source":"Bundled Doodle source tokens","url":"https://github.com/nexu-io/open-design/tree/b4ec310921f49ae512de1f0a1f3a4e7ce3d05f2f/design-systems/doodle","license":"Apache-2.0-labelled upstream terms; modified sections 6 and 9 in original/LICENSE","files":["original/tokens.css"],"notices":["original/LICENSE","THIRD_PARTY_NOTICES.txt"],"note":"Original token and license bytes preserved unchanged; no upstream composition or media copied."}],
+    "assets":[{"path":"assets/repair-path.svg","author":"Eidova contributors","license":"MIT","source":"Original geometric diagram"}],
+    "retainedNotices":["LICENSE","original/LICENSE","THIRD_PARTY_NOTICES.txt"],
+    "redistributionNotes":"Read the separate new-work and upstream notices. No third-party images or font binaries are bundled; package license labels do not establish other asset rights. Programme and organization are fictional."
+  }
+}

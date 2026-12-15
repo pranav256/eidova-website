@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Soft Landing | Cat foster handovers</title>
+  <meta name="description" content="Prepare a foster cat handover with familiar routines, packed belongings and a personal note for the next home.">
+  <link rel="stylesheet" href="styles.css"><script defer src="script.js"></script>
+</head>
+<body>
+  <header><a href="#desk" class="brand"><svg viewBox="0 0 44 38" aria-hidden="true"><path d="M3 4L15 11Q22 9 29 11L41 4V24C41 39 3 39 3 24Z"/><path d="M10 21Q14 15 18 21M26 21Q30 15 34 21"/></svg>Soft Landing</a><a href="#guide">Moving day guide</a></header>
+  <main id="desk">
+    <div class="intro"><h1>Foster handover</h1><p>Pack familiar things and leave a note for the next home.</p></div>
+    <div class="desk">
+      <section class="profile" aria-label="Foster record">
+        <div class="choose"><label for="cat">Choose a cat</label><select id="cat"><option>Pip</option><option>Miso</option><option>Velvet</option></select></div>
+        <svg id="portrait" role="img" aria-labelledby="portrait-title" viewBox="0 0 440 292">
+          <title id="portrait-title">Pip, a ginger cat on a lavender blanket</title>
+          <path d="M28 263C-3 161 51 64 156 93C227 9 383 40 396 140Q445 193 402 263Z" fill="#45475a"/>
+          <g fill="#f9e2af"><path d="M61 43L68 65L88 73L68 81L61 104L54 81L34 73L54 65Z"/><circle cx="381" cy="92" r="6"/><path d="M331 30L335 43L349 47L335 51L331 65L327 51L313 47L327 43Z"/></g>
+          <g stroke="#181825" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M198 212C135 269 42 241 76 177C104 128 47 122 42 175C29 280 155 293 198 244" class="fur"/>
+            <path d="M120 260C103 222 132 173 163 158L281 150C315 154 367 198 346 262Z" class="fur"/>
+            <path d="M125 114L118 20Q117 5 132 15L192 62Q224 53 260 63L316 16Q328 5 328 22L319 120C373 240 79 241 125 114Z" class="fur"/>
+            <path d="M140 87L137 44L171 72M277 71L309 43L305 87" stroke="none" fill="#f5c2e7"/>
+            <g id="stripes" fill="#b95546" stroke="none"><path d="M195 62L205 97L211 59L225 58L229 96L239 60L254 62L254 97L265 60Q222 49 195 62Z"/><path d="M120 128L150 137L119 143L148 156L122 155M325 128L295 137L326 143L297 156L323 155"/></g>
+            <path id="patch" d="M136 101Q138 59 183 66C225 73 202 157 157 147Q125 144 136 101Z" fill="#89b4fa" stroke="none"/>
+            <path d="M152 246Q175 184 216 183Q274 179 298 245Z" fill="#fff1e7" stroke="none"/>
+            <g fill="#fff1e7"><ellipse cx="174" cy="117" rx="21" ry="26"/><ellipse cx="270" cy="117" rx="21" ry="26"/></g>
+            <g fill="#181825"><ellipse cx="180" cy="119" rx="8" ry="15"/><ellipse cx="264" cy="119" rx="8" ry="15"/></g>
+            <path d="M214 143H230L222 150Z" fill="#f5c2e7"/>
+            <path d="M202 156Q211 166 222 152Q233 166 242 156M148 151L95 140M146 160L98 170M297 151L350 140M299 160L347 170" fill="none" stroke-width="4"/>
+            <rect x="25" y="240" width="390" height="44" rx="22" fill="#cba6f7"/>
+            <path d="M137 239C136 200 193 201 193 239C193 259 137 259 137 239ZM254 239C253 200 310 201 310 239C310 259 254 259 254 239Z" class="fur"/>
+            <path d="M156 253V241M171 253V241M273 253V241M288 253V241" stroke-width="3"/>
+          </g>
+        </svg>
+        <div aria-live="polite"><h2 id="name">Pip</h2><p id="routine">Pip likes to watch the room from a high shelf. A slow blink usually earns one back.</p></div>
+      </section>
+      <section class="packing" aria-label="Handover details">
+        <fieldset><legend>Packed for the move</legend><div id="items"></div></fieldset>
+        <label for="note">Note for the next home</label>
+        <textarea id="note" rows="4" maxlength="800" aria-describedby="lifetime" placeholder="Where did they settle in for a nap?"></textarea>
+        <p id="lifetime">Each cat’s draft stays here until you reload.</p>
+        <details><summary>Preview handover</summary><pre id="preview"></pre></details>
+        <a class="save" id="save" download="pip-handover.txt">Save handover as text</a>
+      </section>
+    </div>
+    <noscript>Enable JavaScript to prepare a handover.</noscript>
+    <section id="guide"><h2>Moving day guide</h2><ol><li>Set aside anything that smells familiar. Mark only the items that made it into the bag.</li><li>Describe one routine the next household can repeat. Check the preview for anything still to pack.</li><li>Save the text file to share yourself. This practice desk uses fictional cats and sends nothing.</li></ol></section>
+  </main>
+  <footer>Soft Landing foster desk<a href="#desk">Back to the handover</a></footer>
+</body>
+</html>

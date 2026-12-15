@@ -1,0 +1,113 @@
+{
+  "id": "linear-quality",
+  "title": "Linear Quality",
+  "classification": "system",
+  "status": "implemented",
+  "revision": "6eb64a5c8a3bb4789d547c111e91bf07137f833460159cfbef5e6bc209e59183",
+  "concept": {
+    "name": "Parallel Six",
+    "audience": "Programming students seeing parallel comparisons for the first time",
+    "purpose": "Trace the path of six numbers through a sorting network and see which neighbours trade places.",
+    "primaryAction": "Step through the six comparison rounds"
+  },
+  "design": {
+    "summary": "Six vertical lanes plot a stable sorting network. Violet crossings record swaps and a highlighted row shows the current order at a glance.",
+    "composition": [
+      "Number editor",
+      "Trace of simultaneous swaps",
+      "Round controls",
+      "Comparison log"
+    ],
+    "typography": {
+      "body": "Inter,Geist,system-ui,sans-serif",
+      "display": "Inter,Geist,system-ui,sans-serif"
+    },
+    "palette": {
+      "paper": "oklch(0.975 0.0024 286.07)",
+      "ink": "oklch(0.23 0.0024 286.07)",
+      "surface": "oklch(1 0.0024 286.07)",
+      "rule": "oklch(0.8 0.0024 286.07)",
+      "muted": "oklch(0.5 0.0024 286.07)",
+      "action": "oklch(0.5966 0.167 278.56)",
+      "on": "oklch(1 0 0)"
+    },
+    "materials": [
+      "Graphite panel",
+      "Violet crossings",
+      "Thin connector lines"
+    ],
+    "useCases": [
+      "Sorting networks",
+      "Algorithm lessons",
+      "Parallel comparisons"
+    ]
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md",
+      "LICENSE.txt",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Marvin Kaunda, Linear Quality component registry. Adapted the palette, type stacks and corner radii.",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "REGISTRY.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "REGISTRY.txt",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Retain LICENSE.txt, REGISTRY.txt, NOTICE.txt with the source and its assets."
+  },
+  "inherited": {
+    "kind": "registry",
+    "sourcePath": "assets/registry/linear-quality",
+    "sourceUri": null,
+    "sourceTokenUri": null,
+    "origin": "registry",
+    "revision": null,
+    "fileCount": null,
+    "bytes": null,
+    "license": "MIT",
+    "licensePaths": [
+      "design-templates/draft-baseline-linear-quality/licenses/original/registry-MIT.txt"
+    ],
+    "componentSource": "linear-quality",
+    "sourcePalettePath": "../eidova-website/src/catalog-themes.json#/linear-quality",
+    "baselineDraftId": "draft-baseline-linear-quality"
+  },
+  "manifestPath": "content/website-artifacts/6eb64a5c8a3bb4789d547c111e91bf07137f833460159cfbef5e6bc209e59183/manifest.json",
+  "manifestUrl": "/theme-assets/linear-quality/6eb64a5c8a3bb4789d547c111e91bf07137f833460159cfbef5e6bc209e59183/manifest.json",
+  "previewUrl": "/theme-assets/linear-quality/6eb64a5c8a3bb4789d547c111e91bf07137f833460159cfbef5e6bc209e59183/source/index.html",
+  "downloadUrl": "/theme-assets/linear-quality/6eb64a5c8a3bb4789d547c111e91bf07137f833460159cfbef5e6bc209e59183/source.tar.gz",
+  "siteTheme": {
+    "id": "linear-quality",
+    "title": "Linear Quality",
+    "revision": "6eb64a5c8a3bb4789d547c111e91bf07137f833460159cfbef5e6bc209e59183",
+    "layout": "studio",
+    "css": "/theme-assets/linear-quality/6eb64a5c8a3bb4789d547c111e91bf07137f833460159cfbef5e6bc209e59183/source/eidova.css",
+    "fonts": [],
+    "status": "original"
+  },
+  "screenshots": [],
+  "verification": {
+    "integrity": "passed",
+    "standalone": "unreviewed",
+    "eidova": "unreviewed",
+    "humanApproved": false
+  }
+}

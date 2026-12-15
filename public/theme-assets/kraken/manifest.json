@@ -1,0 +1,117 @@
+{
+  "id": "kraken",
+  "title": "Kraken",
+  "classification": "system",
+  "status": "implemented",
+  "revision": "92f62c246c508d0ea78dfa757b3737cc706ea5ee9c843d7c814fc7c4127b7264",
+  "concept": {
+    "name": "Half Range",
+    "audience": "Students learning how binary search narrows a range",
+    "purpose": "Find an unknown integer in six guesses by halving a set of possible numbers.",
+    "primaryAction": "Use higher and lower clues to isolate a hidden number in a field of 63."
+  },
+  "design": {
+    "summary": "A violet matrix of 63 cells fades in sections as each comparison narrows the search. Follow higher and lower clues to find the hidden number.",
+    "composition": [
+      "Turn count",
+      "Number matrix",
+      "Guess form",
+      "Comparison history"
+    ],
+    "typography": {
+      "body": "Inter,system-ui,sans-serif",
+      "display": "Inter,system-ui,sans-serif",
+      "mono": "Roboto Mono,ui-monospace,monospace"
+    },
+    "palette": {
+      "background": "#0b1020",
+      "surface": "#121a33",
+      "foreground": "#f8fafc",
+      "secondaryText": "#cbd5e1",
+      "accent": "#7132f5",
+      "accentText": "#ffffff",
+      "border": "#536184"
+    },
+    "materials": [
+      "Midnight field",
+      "Violet squares",
+      "Green answer light"
+    ],
+    "useCases": [
+      "Algorithm lessons",
+      "Logic clubs",
+      "Numerical puzzles"
+    ]
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "NOTICE.txt",
+      "index.html",
+      "style.css",
+      "app.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-systems/kraken",
+        "license": "Apache-2.0-labelled terms with modified sections 6 and 9",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "original/LICENSE",
+          "NOTICE.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "original/LICENSE",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Retain NOTICE.txt, the original license files and source credits."
+  },
+  "inherited": {
+    "kind": "design-systems",
+    "sourcePath": "content/eidova/design-systems/kraken",
+    "sourceUri": "design://eidova/design-systems/kraken",
+    "sourceTokenUri": "design://eidova/design-systems/kraken/files/tokens.css",
+    "origin": "bundled",
+    "revision": null,
+    "fileCount": 24,
+    "bytes": 139456,
+    "license": "Apache-2.0",
+    "licensePaths": [
+      "LICENSE"
+    ],
+    "componentSource": "minimal-light",
+    "sourcePalettePath": "../eidova-website/src/catalog-themes.json#/kraken",
+    "baselineDraftId": "draft-baseline-kraken"
+  },
+  "manifestPath": "content/website-artifacts/92f62c246c508d0ea78dfa757b3737cc706ea5ee9c843d7c814fc7c4127b7264/manifest.json",
+  "manifestUrl": "/theme-assets/kraken/92f62c246c508d0ea78dfa757b3737cc706ea5ee9c843d7c814fc7c4127b7264/manifest.json",
+  "previewUrl": "/theme-assets/kraken/92f62c246c508d0ea78dfa757b3737cc706ea5ee9c843d7c814fc7c4127b7264/source/index.html",
+  "downloadUrl": "/theme-assets/kraken/92f62c246c508d0ea78dfa757b3737cc706ea5ee9c843d7c814fc7c4127b7264/source.tar.gz",
+  "siteTheme": {
+    "id": "kraken",
+    "title": "Kraken",
+    "revision": "92f62c246c508d0ea78dfa757b3737cc706ea5ee9c843d7c814fc7c4127b7264",
+    "layout": "studio",
+    "css": "/theme-assets/kraken/92f62c246c508d0ea78dfa757b3737cc706ea5ee9c843d7c814fc7c4127b7264/source/eidova.css",
+    "fonts": [],
+    "status": "original"
+  },
+  "screenshots": [],
+  "verification": {
+    "integrity": "passed",
+    "standalone": "unreviewed",
+    "eidova": "unreviewed",
+    "humanApproved": false
+  }
+}

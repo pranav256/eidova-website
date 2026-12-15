@@ -1,0 +1,68 @@
+.site-theme-frame[data-site-theme='apple'] {
+  --site-background:#f5f5f7;--site-surface:#fff;--site-ink:#1d1d1f;--site-muted:#545459;--site-rule:#d2d2d7;--site-action:#06c;--site-action-ink:#fff;
+  --site-font:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --site-display:var(--site-font);--site-gutter:clamp(1rem,4vw,4rem);--site-section-gap:clamp(1.25rem,3vw,3rem);
+  --background:var(--site-background);--foreground:var(--site-ink);--card:var(--site-surface);--card-foreground:var(--site-ink);--secondary:var(--site-surface);--secondary-foreground:var(--site-ink);--muted:var(--site-surface);--muted-foreground:var(--site-muted);--border:var(--site-rule);--input:var(--site-rule);--primary:var(--site-action);--primary-foreground:var(--site-action-ink);--action:var(--site-action);--action-foreground:var(--site-action-ink);--ring:var(--site-action);--font-display:var(--site-font);--font-sans:var(--site-font);--radius:1.125rem;
+  background:var(--site-background);color:var(--site-ink);font:1.0625rem/1.48 var(--site-font);color-scheme:light;
+}
+.site-theme-frame[data-site-theme='apple'][data-appearance='dark'] {--site-background:#000;--site-surface:#1d1d1f;--site-ink:#f5f5f7;--site-muted:#c4c4cc;--site-action:#78bbff;--site-action-ink:#00152b;--site-rule:#525258;color-scheme:dark}
+@media(prefers-color-scheme:dark){
+  .site-theme-frame[data-site-theme='apple'][data-appearance='system'] {--site-background:#000;--site-surface:#1d1d1f;--site-ink:#f5f5f7;--site-muted:#c4c4cc;--site-action:#78bbff;--site-action-ink:#00152b;--site-rule:#525258;color-scheme:dark}
+}
+.site-theme-frame[data-site-theme='apple'] .site-theme-header {background:var(--site-surface);border:0}
+.site-theme-frame[data-site-theme='apple'] .site-header {position:relative;min-height:0;padding:0}
+.site-theme-frame[data-site-theme='apple'] .header-inner {display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;min-height:4.25rem}
+.site-theme-frame[data-site-theme='apple'] .desktop-navigation {margin:0;font-size:.94rem}
+.site-theme-frame[data-site-theme='apple'] .wordmark {font:700 1.65rem var(--site-font);letter-spacing:-.05em}
+.site-theme-frame[data-site-theme='apple'] .site-theme-controls {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 1rem;border-top:.0625rem solid var(--site-rule);padding:.65rem 0;max-width:100rem;margin:auto}
+.site-theme-frame[data-site-theme='apple'] .site-theme-control-actions {align-items:center;gap:.45rem .8rem}
+.site-theme-frame[data-site-theme='apple'] .site-theme-appearance {display:flex;align-items:center;flex-wrap:wrap;gap:.5rem}
+.site-theme-frame[data-site-theme='apple'] .site-theme-status:empty {display:none}
+.site-theme-frame[data-site-theme='apple'] :is(.site-theme-button,.migration-link,.header-actions a) {border-radius:61.25rem;min-height:2.75rem;padding-inline:1.2rem}
+.site-theme-frame[data-site-theme='apple'] .site-theme-main {max-width:96rem;grid-template-columns:minmax(0,1fr);align-items:start}
+.site-theme-frame[data-site-theme='apple'] .site-theme-hero {padding-block:var(--site-section-gap);grid-column:1/-1}
+.site-theme-frame[data-site-theme='apple'] .site-theme-hero h1 {font:650 clamp(2.5rem,5.3vw,5rem)/1.04 var(--site-font);letter-spacing:-.055em;max-width:19ch;overflow-wrap:anywhere}
+.site-theme-frame[data-site-theme='apple'] .site-theme-hero p {max-width:55ch;color:var(--site-muted);font:400 1.2rem/1.45 var(--site-font)}
+.site-theme-frame[data-site-theme='apple'] :is(h2,h3) {font-family:var(--site-font);letter-spacing:-.03em}
+.site-theme-frame[data-site-theme='apple'] .home-hero {display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;min-height:0;gap:var(--site-section-gap);padding:0}
+.site-theme-frame[data-site-theme='apple'] .home-title-mark {background:none;color:var(--site-muted)}
+.site-theme-frame[data-site-theme='apple'] .home-actions .migration-link-primary {background:var(--site-action);color:var(--site-action-ink)}
+.site-theme-frame[data-site-theme='apple'] .theme-wall {display:grid;place-items:center;position:relative;inset:auto;isolation:isolate;min-height:0;height:auto;width:100%;aspect-ratio:1.3;overflow:visible;transform:none}
+.site-theme-frame[data-site-theme='apple'] .theme-wall-mask {display:none}
+.site-theme-frame[data-site-theme='apple'] .theme-wall::before {content:"";position:static;width:66%;height:49%;background:linear-gradient(140deg,#fbfbfd,#c8ccd1);border:.0625rem solid #fff;border-radius:1.125rem;transform:rotate(-17deg) skewX(20deg);box-shadow:0 1.5rem 0 -.1rem #768295,0 3rem 0 -.2rem #0071e3,0 4rem 2rem #0002}
+.site-theme-frame[data-site-theme='apple'] .home-stats {display:flex;flex-wrap:wrap;justify-content:space-around;gap:1rem;background:var(--site-surface);border:0;border-radius:var(--radius);padding:1.5rem}
+.site-theme-frame[data-site-theme='apple'] .lsp-studies {background:#101011;color:#f5f5f7;--site-ink:#f5f5f7;--site-muted:#d2d2d7;--site-action:#78bbff;--foreground:#f5f5f7;--muted-foreground:#d2d2d7;--primary:#78bbff;padding:var(--site-section-gap);border-radius:var(--radius);margin-top:var(--site-section-gap)}
+.site-theme-frame[data-site-theme='apple'] .lsp-studies :is(h2,h3,p,a) {color:inherit}
+.site-theme-frame[data-site-theme='apple'] .lustre-editions {display:flex;overflow-x:auto;gap:1.5rem;scroll-snap-type:x proximity;padding:.5rem .5rem 1rem}
+.site-theme-frame[data-site-theme='apple'] .lustre-edition {flex:0 0 min(88%,29rem);min-width:0;display:flex;flex-direction:column;scroll-snap-align:start}
+.site-theme-frame[data-site-theme='apple'] .lustre-edition-copy {padding:1rem 0}
+.site-theme-frame[data-site-theme='apple'] :is(.lustre-connect,.lustre-index) {padding:var(--site-section-gap);background:var(--site-surface);border-radius:var(--radius);grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:var(--site-section-gap)}
+.site-theme-frame[data-site-theme='apple'] :is(.lustre-connect,.lustre-index,.docs-layout)>* {min-width:0}
+.site-theme-frame[data-site-theme='apple'] section[aria-label='Theme catalog'] {display:grid;grid-template-columns:minmax(13rem,1fr) minmax(0,4fr);gap:1.5rem;align-items:start}
+.site-theme-frame[data-site-theme='apple'] section[aria-label='Theme catalog']>form {display:grid;grid-template-columns:minmax(0,1fr);grid-row:1/4;padding:1rem;background:var(--site-surface);border-radius:var(--radius)}
+.site-theme-frame[data-site-theme='apple'] section[aria-label='Theme catalog']>ul {grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
+.site-theme-frame[data-site-theme='apple'] section[aria-label='Theme catalog']>ul>li {border:0;border-radius:var(--radius);background:var(--site-surface);padding:1.25rem}
+.site-theme-frame[data-site-theme='apple'] section[aria-label='Theme catalog']>ul img {width:100%;aspect-ratio:1.6;object-fit:cover;border-radius:.75rem}
+.site-theme-frame[data-site-theme='apple']:is([data-page='detail'],[data-page='setup']) .site-theme-main {grid-template-columns:minmax(0,2.4fr) minmax(16rem,1fr)}
+.site-theme-frame[data-site-theme='apple']:is([data-page='detail'],[data-page='setup']) .site-theme-secondary {background:var(--site-surface);border-radius:var(--radius);padding:1.4rem}
+.site-theme-frame[data-site-theme='apple'] section[aria-labelledby='theme-preview-heading'] {background:var(--site-surface);padding:var(--site-section-gap);border-radius:var(--radius)}
+.site-theme-frame[data-site-theme='apple'] .docs-layout {display:grid;grid-template-columns:minmax(12rem,1fr) minmax(0,3fr);gap:var(--site-section-gap);max-width:78rem;margin:auto}
+.site-theme-frame[data-site-theme='apple'] .docs-navigation {background:var(--site-surface);border-radius:var(--radius);padding:1.25rem;align-self:start}
+.site-theme-frame[data-site-theme='apple'] .docs-section {border-top:.0625rem solid var(--site-rule);padding-block:var(--site-section-gap)}
+.site-theme-frame[data-site-theme='apple'] .docs-section-heading>div {min-width:0}
+.site-theme-frame[data-site-theme='apple'] .site-theme-footer {background:var(--site-surface);border:0}
+.site-theme-frame[data-site-theme='apple'] .footer-top {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
+.site-theme-frame[data-site-theme='apple'] .footer-statement {grid-column:1/-1;max-width:32ch;font:600 1.7rem/1.15 var(--site-font)}
+@media(max-width:62rem){
+  .site-theme-frame[data-site-theme='apple'] :is(.home-hero,.docs-layout,.lustre-connect,.lustre-index,section[aria-label='Theme catalog']),.site-theme-frame[data-site-theme='apple']:is([data-page='detail'],[data-page='setup']) .site-theme-main {grid-template-columns:minmax(0,1fr)}
+  .site-theme-frame[data-site-theme='apple'] section[aria-label='Theme catalog']>form {grid-row:auto}
+  .site-theme-frame[data-site-theme='apple'] .theme-wall {max-width:24rem;justify-self:center}
+}
+@media(max-width:42.5rem){
+  .site-theme-frame[data-site-theme='apple'] :is(.header-actions,.desktop-navigation) {display:none}
+  .site-theme-frame[data-site-theme='apple'] .mobile-menu nav {background:var(--site-surface);color:var(--site-ink);z-index:5}
+  .site-theme-frame[data-site-theme='apple'] .footer-top,.site-theme-frame[data-site-theme='apple'] section[aria-label='Theme catalog']>ul {grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){
+  .site-theme-frame[data-site-theme='apple'] * {transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}

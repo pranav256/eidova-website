@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "id": "kraken",
+  "title": "Kraken",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Half Range",
+    "audience": "Students learning how binary search narrows a range",
+    "purpose": "Find an unknown integer in six guesses by halving a set of possible numbers.",
+    "primaryAction": "Use higher and lower clues to isolate a hidden number in a field of 63."
+  },
+  "design": {
+    "summary": "A violet matrix of 63 cells fades in sections as each comparison narrows the search. Follow higher and lower clues to find the hidden number.",
+    "composition": [
+      "Turn count",
+      "Number matrix",
+      "Guess form",
+      "Comparison history"
+    ],
+    "typography": {
+      "body": "Inter,system-ui,sans-serif",
+      "display": "Inter,system-ui,sans-serif",
+      "mono": "Roboto Mono,ui-monospace,monospace"
+    },
+    "palette": {
+      "background": "#0b1020",
+      "surface": "#121a33",
+      "foreground": "#f8fafc",
+      "secondaryText": "#cbd5e1",
+      "accent": "#7132f5",
+      "accentText": "#ffffff",
+      "border": "#536184"
+    },
+    "materials": [
+      "Midnight field",
+      "Violet squares",
+      "Green answer light"
+    ],
+    "useCases": [
+      "Algorithm lessons",
+      "Logic clubs",
+      "Numerical puzzles"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Half Range | Find the hidden number"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 557,
+      "sha256": "40d2de1839b45c3fa1ee2f2760d2f96bf4eeb3ef23e86ed46aa3589395100d6c",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 403,
+      "sha256": "d761cd977ae2839960b00fa2c6e82952976b7277e88750e45d6728a3aef16221",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 777,
+      "sha256": "d77a693da6daa9f9b8e6ab78e4272e032a63568a22b3e4eee4c44b31b071db18",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "app.js",
+      "bytes": 1650,
+      "sha256": "0faec0b23d0a50a049c1d22caec4773332bdd9d507be4ae53140981167ab5288",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 3311,
+      "sha256": "5248efa7641c5ff511501f1cd5533a1c4372ae278a1227049ab692e8cd6b3f18",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 1355,
+      "sha256": "b8b4e967d970abeacdb5241f91f8f6355d12092ff9006192ddbe443ac461da19",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2639,
+      "sha256": "9361f2321cadf4748c1613a4e79b3b10b52aad1915d5de847fcbc4d1693dc13a",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 1733,
+      "sha256": "a544f08a99b45d79dfe0ae1f080be1f5228e716906ec9938dfb6215e23f84a77",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "style.css",
+      "bytes": 2610,
+      "sha256": "55c9537865fbb1c2826ffc3e080021e3281e25c60863adc82b8dc68fa2ff1e1a",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "NOTICE.txt",
+      "index.html",
+      "style.css",
+      "app.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-systems/kraken",
+        "license": "Apache-2.0-labelled terms with modified sections 6 and 9",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "original/LICENSE",
+          "NOTICE.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "original/LICENSE",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Retain NOTICE.txt, the original license files and source credits."
+  },
+  "revision": "92f62c246c508d0ea78dfa757b3737cc706ea5ee9c843d7c814fc7c4127b7264",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 10306,
+    "sha256": "b7a91a9e367fd1ab42667f8df9046f213c6797313318932a7b2f907d9306664a",
+    "mimeType": "application/gzip"
+  }
+}

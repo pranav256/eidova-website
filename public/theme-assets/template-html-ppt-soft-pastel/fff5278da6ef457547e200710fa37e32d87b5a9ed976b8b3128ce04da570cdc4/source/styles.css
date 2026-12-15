@@ -1,0 +1,32 @@
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+body { margin:0; overflow-wrap:anywhere }
+h1,h2,h3,p,figure,dl,dd { margin:0 }
+a,button,select,input,summary { min-height:2.75rem; color:inherit; font:inherit; cursor:pointer; text-underline-offset:.24em }
+a { display:inline-flex; align-items:center }
+button:disabled { cursor:default }
+:focus-visible { outline:.1875rem solid currentColor; outline-offset:.24rem }
+svg { display:block; max-width:100% }
+body { background:var(--bg); color:var(--text-1); font:1rem/1.5 var(--font-sans) }
+body:before { content:''; display:block; height:1.6rem; background:repeating-linear-gradient(90deg,var(--accent) 0 3rem,var(--bg-soft) 3rem 6rem) }
+main,header { width:min(90%,64rem); margin:auto }
+header,.actions,.flavours button { display:flex; justify-content:space-between; align-items:center; gap:.5rem }
+header { padding:1rem 0 }
+b { font-size:1.4rem; letter-spacing:-.05em }
+h1 { font-weight:600; font-size:clamp(2.4rem,7vw,6rem); text-align:center; letter-spacing:-.065em; margin-bottom:.38em; line-height:1.1 }
+section { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:6%; align-items:center }
+figure { text-align:center }
+svg { width:88%; margin:auto }
+figcaption { font-weight:600; padding:1rem 0 }
+h2 { font-size:clamp(1.3rem,2.4vw,2rem); letter-spacing:-.045em; font-weight:600 }
+button { border:0.0625rem solid var(--border-strong); background:var(--surface); padding:.65rem 1rem; border-radius:var(--radius-lg); font-weight:500 }
+button:disabled { color:var(--text-2); background:var(--bg-soft) }
+.flavours { display:grid; gap:.6rem; margin:1.3rem 0 }
+.flavours button { justify-content:start; gap:1rem }
+.flavours button:not(:disabled):hover { border-color:var(--text-1) }
+span { width:2.1rem; height:2.1rem; display:grid; place-content:center; background:var(--scoop); border:0.0625rem solid var(--text-1); border-radius:50%; font-size:1.45rem }
+.actions { flex-wrap:wrap; justify-content:start }
+#undo:not(:disabled) { background:var(--accent) }
+article { max-width:50ch; padding-block:3rem }
+article p { margin:1rem 0 }
+@media(max-width:45rem){ section { grid-template-columns:minmax(0,1fr); gap:1rem } svg { width:min(70%,16rem) } .flavours { grid-template-columns:repeat(2,minmax(0,1fr)) } .flavours button { flex-direction:column; gap:.3rem; padding:.4rem } .actions button { flex:1; padding:.6rem } }

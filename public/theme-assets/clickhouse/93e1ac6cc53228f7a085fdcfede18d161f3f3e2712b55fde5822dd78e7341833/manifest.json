@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "id": "clickhouse",
+  "title": "ClickHouse",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Line 42",
+    "audience": "Bus riders and transport students comparing timetables",
+    "purpose": "Show how two services with the same average time between buses can give a rider very different waits.",
+    "primaryAction": "Move the arrival slider to compare waits and locate the next departure in each timetable column."
+  },
+  "design": {
+    "summary": "A striped interval on a charcoal chart marks an 18-minute gap between buses. A dashed arrival line connects the rider’s choice to two yellow departure cells.",
+    "composition": [
+      "A route name and a single question lead into two aligned departure plots.",
+      "The arrival slider sits above both wait times. The adjacent timetable moves below the chart on small screens.",
+      "Eidova uses a left navigation rail, ruled catalog rows and a right-hand reference column on wide reading pages."
+    ],
+    "typography": {
+      "display": "Inter, Basier, Arial, sans-serif",
+      "body": "Inter, system-ui, sans-serif",
+      "mono": "Inconsolata, Consolas, monospace"
+    },
+    "palette": {
+      "background": "#000000",
+      "surface": "#141414",
+      "ink": "#ffffff",
+      "highlight": "#faff69"
+    },
+    "materials": [
+      "Charcoal plotting surface",
+      "Diagonal hatching",
+      "Ruled numeric columns"
+    ],
+    "useCases": [
+      "Transit service comparisons",
+      "Queue simulations",
+      "Interactive statistics lessons"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Line 42 · Headway explorer"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 1588,
+      "sha256": "e607194f00ad10173d2b5f4ed8bb58855f42c43ec5c350508f2f3b52016c791e",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 1025,
+      "sha256": "d15fe682554eecb8295aa3092d5d4fd831ddc2d38530d7a7c0e546c204d3686b",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "SETUP.md",
+      "bytes": 1206,
+      "sha256": "7e6ebdd7ece36d48b5823419d6b2475c1cb39c476159950844000a392cfe3c7e",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 11301,
+      "sha256": "33f038bd497d2a19931712d224c3e3a26f5a361c0d56b4792183515bc7bc6ee0",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "explore.js",
+      "bytes": 1389,
+      "sha256": "da4d3d77f72133f39c72371a4b61e7eea20f1be8d4ed62d49a21adf246ade622",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "headways.svg",
+      "bytes": 2181,
+      "sha256": "cd3acc995b6f4512bd8009f3d21f171bc4f16c50af5acd6d18f05513ccbe8add",
+      "mimeType": "image/svg+xml",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 2937,
+      "sha256": "96fcc3f8e3542a99da5b4fbe88e56df6514d2580a54e54bceb832f468163f9da",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3034,
+      "sha256": "da9d4deb60cc233241152d16bd17b79e6156465730a85c1ae52d831361f718d9",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 8999,
+      "sha256": "194bef152cbac70ee0ce7f51e8f54c9594285fa520bd2b098020f8555e236581",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "style.css",
+      "bytes": 3100,
+      "sha256": "a56a8357553f2b1820cfdbb19174c2ef5be216bfb0cf55c36a964699105ce070",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "style.css",
+      "explore.js",
+      "headways.svg",
+      "eidova.css",
+      "SETUP.md",
+      "DESIGN.md",
+      "LICENSE",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Open Design curated ClickHouse design system at design://eidova/design-systems/clickhouse",
+        "license": "Apache-2.0 as supplied in original/LICENSE",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "original/LICENSE",
+          "NOTICE.txt"
+        ],
+        "note": "The original tokens are retained for reference. The explorer and Eidova adapter adapt the palette and type stacks to the new layouts."
+      }
+    ],
+    "assets": [
+      {
+        "path": "headways.svg",
+        "author": "Eidova contributors",
+        "license": "MIT",
+        "source": "Original vector chart drawn from the two fictional Line 42 schedules",
+        "notice": "LICENSE"
+      }
+    ],
+    "retainedNotices": [
+      "NOTICE.txt",
+      "original/LICENSE"
+    ],
+    "redistributionNotes": "Keep the original ClickHouse tokens and supplied license with the Line 42 notice and MIT license."
+  },
+  "revision": "93e1ac6cc53228f7a085fdcfede18d161f3f3e2712b55fde5822dd78e7341833",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 16021,
+    "sha256": "252d20352bccd2fbd42cf2f31563e5f621125a9087aedfb77f5ebaefc153ee26",
+    "mimeType": "application/gzip"
+  }
+}

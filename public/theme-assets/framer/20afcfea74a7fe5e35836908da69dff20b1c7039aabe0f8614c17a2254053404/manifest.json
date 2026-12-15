@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "id": "framer",
+  "title": "Framer",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Ratio Trace",
+    "audience": "Designers exploring the geometry of periodic motion",
+    "purpose": "Draw closed Lissajous figures from two whole frequencies and a phase difference.",
+    "primaryAction": "Change the cycles and phase of two oscillations to turn a loop into a woven figure."
+  },
+  "design": {
+    "summary": "A fine blue trace crosses a precise square grid on a black plotting surface. The ratio sits beside three numeric controls.",
+    "composition": [
+      "Plotter masthead",
+      "Large trace plate",
+      "Frequency and phase controls",
+      "Equation notes"
+    ],
+    "typography": {
+      "body": "\"Inter Variable\",Inter,system-ui,sans-serif",
+      "display": "\"Inter Variable\",Inter,system-ui,sans-serif",
+      "mono": "System monospace"
+    },
+    "palette": {
+      "background": "#000000",
+      "surface": "#090909",
+      "foreground": "#ffffff",
+      "secondaryText": "#a6a6a6",
+      "accent": "#0099ff",
+      "accentText": "#000000",
+      "border": "#545454"
+    },
+    "materials": [
+      "Void black ground",
+      "Blue phosphor",
+      "Silver labels"
+    ],
+    "useCases": [
+      "Interactive mathematics",
+      "Generative drawing",
+      "Motion studies"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Ratio Trace | Draw a Lissajous curve"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 831,
+      "sha256": "46aeb8e9baa60fa250e6b36f967b547772c16fe1bb52441f3f11a1f0443f6ad8",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 404,
+      "sha256": "63423d461ebd6e1ef99d754f53f8f44a052120b581546eef0f5252055f5658c6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 471,
+      "sha256": "f9a48d48c63925b3b4398904619607c5ce4456ec61c5d881748735594476daba",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "app.js",
+      "bytes": 894,
+      "sha256": "a04ab5312810ba118325ea6cf0ce4419db267ee68109f15b52b6716b23cefe65",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 4239,
+      "sha256": "3fe9882585a9eb9392ea8015496a5065c3ef92d2d5c454a127e409ada0b3e5b2",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 1935,
+      "sha256": "ab4ff447e476f3a9a9f5044bc7886547406d5551644b561e67ec3489cb8f4755",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2689,
+      "sha256": "f7d567ac059a6c82bd82b2f84e970b3f3becef0a941459e9f934e09f7a4ed7f2",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 14400,
+      "sha256": "be966384e89750f2d0e707742c3893ff35174e440adae2e63805d80620e40474",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "style.css",
+      "bytes": 2079,
+      "sha256": "09c39fa173e7d4cb197c78f8d96894b6940d251cc27911ced9d587f47a0df217",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "NOTICE.txt",
+      "index.html",
+      "style.css",
+      "app.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-systems/framer",
+        "license": "Apache-2.0-labelled terms with modified sections 6 and 9",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "original/LICENSE",
+          "NOTICE.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "original/LICENSE",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Retain NOTICE.txt, the original license files and source credits."
+  },
+  "revision": "20afcfea74a7fe5e35836908da69dff20b1c7039aabe0f8614c17a2254053404",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 14033,
+    "sha256": "c7141463da755f744f13a301d8ca0fbacff76c6d7f72b8c15c37e21d219e03d8",
+    "mimeType": "application/gzip"
+  }
+}

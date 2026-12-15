@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Read six fictional radio programs and play a quiet listening bed made on your device.">
+  <title>Lowline Radio | Independent radio after hours</title>
+  <link rel="stylesheet" href="arc-tokens.css">
+  <link rel="stylesheet" href="room.css">
+  <script src="room.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#listen">Skip to listening room</a>
+  <header>
+    <a class="brand" href="#listen"><i aria-hidden="true"></i>Lowline</a>
+    <p>Independent radio<br>after hours</p>
+    <nav aria-label="Station">
+      <a href="#listen">Listen</a><a href="#rooms">Rooms</a><a href="#archive">Archive</a><a href="#about">About</a>
+    </nav>
+    <a id="saved-link" href="#saved" hidden>Saved programs <span>0</span></a>
+  </header>
+  <main>
+    <section id="listen" tabindex="-1" aria-labelledby="greeting">
+      <div class="cover">
+        <div><h1 id="greeting">Stay a little longer.</h1>
+        <p>Read six stories with a quiet soundtrack.</p></div>
+        <div class="dial" aria-hidden="true"><div></div></div>
+      </div>
+      <div id="desk" hidden>
+        <label>Listening room
+          <select id="room"><option value="blue">Blue Hour</option><option value="field">Field Notes</option><option value="long">Longform</option></select>
+        </label>
+        <button id="play" aria-describedby="disclosure">Start room tone</button>
+        <label>Volume <output id="level" for="volume">25%</output>
+          <input type="range" id="volume" min="0" max="100" value="25">
+        </label>
+        <p id="status" role="status">Room tone is off</p>
+      </div>
+      <noscript>Enable JavaScript for room tones, filters and saved programs. All six notes are available below.</noscript>
+      <p id="disclosure">Sound is generated locally. No broadcasts or recordings.</p>
+    </section>
+    <section id="rooms" tabindex="-1" aria-labelledby="choose">
+      <h2 id="choose">Choose the room for tonight.</h2>
+      <div class="rooms">
+        <div><h3>Blue Hour</h3><p>Two low notes drift past one another, like ferry horns at dusk.</p><a href="#programs/ferry">Read the harbor note</a><button data-room="blue" hidden>Play Blue Hour</button></div>
+        <div><h3>Field Notes</h3><p>A high, clear chord over a soft rustle. Leave a window open.</p><a href="#programs/snow">Read the winter note</a><button data-room="field" hidden>Play Field Notes</button></div>
+        <div><h3>Longform</h3><p>A steady open fifth for reading, with barely a trace of hiss.</p><a href="#programs/hour">Read the kitchen note</a><button data-room="long" hidden>Play Longform</button></div>
+      </div>
+    </section>
+    <section id="archive" tabindex="-1" aria-labelledby="collection">
+      <h2 id="collection">Programs, collected slowly.</h2>
+      <p>These are fictional program notes. Times describe the proposed episodes.</p>
+      <form id="filters" hidden>
+        <label>Search notes<input type="search" id="query"></label>
+        <label>Subject<select id="topic"><option value="">All subjects</option><option>Places</option><option>Work</option><option>Music</option></select></label>
+        <label>Format<select id="format"><option value="">All formats</option><option>Field diary</option><option>Essay</option><option>Conversation</option></select></label>
+        <label class="check"><input type="checkbox" id="saved"> Saved only</label>
+        <button type="reset">Clear filters</button>
+      </form>
+      <p id="count" role="status"></p>
+      <p id="storage" hidden>Saved titles stay in this browser.</p>
+      <div id="shelf">
+        <article id="programs/ferry" tabindex="-1" data-room="blue">
+          <p><span>Places</span> / <span>Field diary</span> / 18 min</p>
+          <h3><a href="#programs/ferry">The Last Ferry Home</a></h3>
+          <p>Deckhand Jo Vale can tell which bank is near with her eyes shut.</p>
+          <div class="note"><p>On the west side the engine comes back twice, first off a flour mill and then from the underside of the bridge. On the east side there’s only the dull knock of rubber against stone. Jo keeps a pencil map of the crossing on the galley wall. Where most maps put a compass, hers has a small drawing of a spoon. It rattles against the mug just before the turn.</p><a href="#programs/market">Next read, After the Market Closes</a></div>
+        </article>
+        <article id="programs/library" tabindex="-1" data-room="long">
+          <p><span>Places</span> / <span>Essay</span> / 24 min</p>
+          <h3><a href="#programs/library">Rooms That Remember</a></h3>
+          <p>Lea Moss listens to a library change as the books come out.</p>
+          <div class="note"><p>The builders leave the carpet until last. For a week the only thing missing is paper. Suddenly a stamp at the front desk carries into the children’s room. Lea follows the book carts to temporary storage and finds the missing quiet in a tin shed. She returns with three questions for the architect and a borrowed book about felt.</p><a href="#programs/snow">Next read, Listening for Snow</a></div>
+        </article>
+        <article id="programs/garden" tabindex="-1" data-room="field">
+          <p><span>Music</span> / <span>Conversation</span> / 32 min</p>
+          <h3><a href="#programs/garden">Antenna Garden</a></h3>
+          <p>Ira Chen asks who gets to choose the songs on a shared roof.</p>
+          <div class="note"><p>Every Friday the gardeners bring one record each to the roof of a former printing works. A handwritten running order sits under the watering can. Ira meets the two neighbors who started the exchange and the boy who introduced a new rule. If you bring the same record twice, you have to tell everyone what you missed the first time.</p><a href="#programs/hour">Next read, The Borrowed Hour</a></div>
+        </article>
+        <article id="programs/market" tabindex="-1" data-room="blue">
+          <p><span>Work</span> / <span>Field diary</span> / 16 min</p>
+          <h3><a href="#programs/market">After the Market Closes</a></h3>
+          <p>Sam Hale walks the fruit aisle when the shutters come down.</p>
+          <div class="note"><p>The melon sellers roll their awnings in opposite directions. One crank squeaks and one clicks. Between them, the last customers pick through loose plums. Sam follows the empty crates down to the loading bay. A cleaner uses the sound of the wheels to decide whether the concrete is dry enough to sweep.</p><a href="#programs/ferry">Next read, The Last Ferry Home</a></div>
+        </article>
+        <article id="programs/snow" tabindex="-1" data-room="field">
+          <p><span>Places</span> / <span>Field diary</span> / 12 min</p>
+          <h3><a href="#programs/snow">Listening for Snow</a></h3>
+          <p>Noor Bell follows a bus route through the first snowfall.</p>
+          <div class="note"><p>The road usually reaches the bedroom before the alarm. Today the bus announces itself with a brief puff of air at the stop. Noor takes a notebook outside and walks a block behind it. By the school gates the tires have made two wet tracks, and the familiar shush has begun to return.</p><a href="#programs/library">Next read, Rooms That Remember</a></div>
+        </article>
+        <article id="programs/hour" tabindex="-1" data-room="long">
+          <p><span>Music</span> / <span>Conversation</span> / 28 min</p>
+          <h3><a href="#programs/hour">The Borrowed Hour</a></h3>
+          <p>Min Park meets a baker who writes tunes before the dough rises.</p>
+          <div class="note"><p>There’s an hour between the last mix and the first tray. The kitchen radio stays off. A small keyboard lives in a flour sack by the door, and each chord has to fit between two oven timers. Min asks how a three-note tune found its way into the neighborhood choir’s Sunday rehearsal.</p><a href="#programs/garden">Next read, Antenna Garden</a></div>
+        </article>
+      </div>
+    </section>
+    <section id="about" tabindex="-1" aria-labelledby="station"><h2 id="station">A station without a transmitter.</h2>
+      <p>Lowline Radio collects small histories of sound. Each note imagines a program you could make with a neighbor, a notebook and a spare evening.</p>
+      <p>The three rooms mix sine waves with filtered noise on your device. Listening starts only when you press play. The room never uses a microphone. You can change the volume or stop the tone at the listening desk.</p>
+      <a href="#listen">Return to the listening room</a>
+    </section>
+    <footer><a href="SETUP.md">Use this site</a><a href="DESIGN.md">Design notes</a><a href="NOTICE.txt">Credits</a><a href="LICENSE.txt">License</a></footer>
+  </main>
+</body>
+</html>

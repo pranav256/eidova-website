@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "clickhouse",
+  "title": "ClickHouse",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Line 42",
+    "audience": "Bus riders and transport students comparing timetables",
+    "purpose": "Show how two services with the same average time between buses can give a rider very different waits.",
+    "primaryAction": "Move the arrival slider to compare waits and locate the next departure in each timetable column."
+  },
+  "design": {
+    "summary": "A striped interval on a charcoal chart marks an 18-minute gap between buses. A dashed arrival line connects the rider’s choice to two yellow departure cells.",
+    "composition": [
+      "A route name and a single question lead into two aligned departure plots.",
+      "The arrival slider sits above both wait times. The adjacent timetable moves below the chart on small screens.",
+      "Eidova uses a left navigation rail, ruled catalog rows and a right-hand reference column on wide reading pages."
+    ],
+    "typography": {
+      "display": "Inter, Basier, Arial, sans-serif",
+      "body": "Inter, system-ui, sans-serif",
+      "mono": "Inconsolata, Consolas, monospace"
+    },
+    "palette": { "background": "#000000", "surface": "#141414", "ink": "#ffffff", "highlight": "#faff69" },
+    "materials": ["Charcoal plotting surface", "Diagonal hatching", "Ruled numeric columns"],
+    "useCases": ["Transit service comparisons", "Queue simulations", "Interactive statistics lessons"]
+  },
+  "entrypoint": "index.html",
+  "pages": [{ "path": "index.html", "title": "Line 42 · Headway explorer" }],
+  "files": ["index.html", "style.css", "explore.js", "headways.svg", "eidova.css", "SETUP.md", "DESIGN.md", "LICENSE", "NOTICE.txt", "original/tokens.css", "original/LICENSE"],
+  "siteTheme": { "layout": "studio", "css": "eidova.css", "fonts": [] },
+  "documentation": { "setup": "SETUP.md", "design": "DESIGN.md" },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": ["index.html", "style.css", "explore.js", "headways.svg", "eidova.css", "SETUP.md", "DESIGN.md", "LICENSE", "NOTICE.txt"],
+    "upstream": [{
+      "source": "Open Design curated ClickHouse design system at design://eidova/design-systems/clickhouse",
+      "license": "Apache-2.0 as supplied in original/LICENSE",
+      "files": ["original/tokens.css"],
+      "notices": ["original/LICENSE", "NOTICE.txt"],
+      "note": "The original tokens are retained for reference. The explorer and Eidova adapter adapt the palette and type stacks to the new layouts."
+    }],
+    "assets": [{
+      "path": "headways.svg",
+      "author": "Eidova contributors",
+      "license": "MIT",
+      "source": "Original vector chart drawn from the two fictional Line 42 schedules",
+      "notice": "LICENSE"
+    }],
+    "retainedNotices": ["NOTICE.txt", "original/LICENSE"],
+    "redistributionNotes": "Keep the original ClickHouse tokens and supplied license with the Line 42 notice and MIT license."
+  }
+}

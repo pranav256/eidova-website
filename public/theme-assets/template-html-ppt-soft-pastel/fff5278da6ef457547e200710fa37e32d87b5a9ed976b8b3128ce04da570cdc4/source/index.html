@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scoop Parade · Sundae counter</title>
+  <meta name="description" content="Build a three-scoop sundae in a painted glass dish and see its menu price.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="original/assets/themes/soft-pastel.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+<header><b>Scoop Parade</b><a href="#menu">Price list ↓</a></header>
+<main><h1>Build a sundae</h1><section><figure><svg viewBox="0 0 320 320" role="img" aria-label="Sundae glass">
+<circle cx="160" cy="160" r="158" fill="var(--accent-3)"/>
+<ellipse cx="160" cy="275" rx="82" ry="12" fill="#dfa475"/>
+<path d="M151 196H169V247Q172 257 213 264V273H107V264Q148 257 151 247Z" fill="var(--surface)" stroke="currentColor" stroke-width="3"/>
+<g id="scoops"></g><path d="M50 155Q65 226 160 226T270 155Q245 173 221 155Q194 173 160 155Q126 173 99 155Q73 173 50 155Z" fill="var(--accent-2)" stroke="currentColor" stroke-width="3"/>
+<path d="M79 177Q97 205 141 207" fill="none" stroke="white" stroke-width="8" stroke-linecap="round"/></svg><figcaption role="status"></figcaption></figure>
+<div class="choice"><h2>Choose up to three scoops</h2>
+<div class="flavours"><button style="--scoop:var(--accent)"><span aria-hidden="true">+</span> Strawberry</button><button style="--scoop:var(--good)"><span aria-hidden="true">+</span> Pistachio</button><button style="--scoop:#c9b7e8"><span aria-hidden="true">+</span> Blueberry</button><button style="--scoop:#fffaf2"><span aria-hidden="true">+</span> Coconut</button></div>
+<div class="actions"><button id="undo">Undo scoop</button><button id="reset">Start again</button></div></div></section>
+<article id="menu"><h2>Price list</h2><p>The first scoop is $3. Each extra scoop is $1.50. Pick the same flavour twice or try a different one each time. This is an imaginary parlour.</p><a href="#top">Back to the counter ↑</a></article></main>
+</body>
+</html>

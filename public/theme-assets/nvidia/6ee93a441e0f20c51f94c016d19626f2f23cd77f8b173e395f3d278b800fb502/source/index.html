@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drop Study | Paper parachutes</title><link rel="stylesheet" href="styles.css"><script defer src="script.js"></script></head>
+<body id="top"><header>Drop Study <a href="#model">Model notes</a></header>
+<main>
+ <section class="lab"><div class="console"><h1>Slow the fall</h1><p>How fast would a toy parachute fall at a steady speed? Change the paper canopy or the mass it carries.</p>
+ <label for="area">Canopy area <output id="size"></output></label><input id="area" type="range" min="100" max="900" step="50" value="400">
+ <label for="mass">Total mass <output id="load"></output></label><input id="mass" type="range" min="5" max="80" step="5" value="20">
+  <div class="actions"><button id="pin">Keep this estimate</button><button id="reset">Reset values</button></div></div>
+ <figure><svg viewBox="0 0 540 400" role="img" aria-label="A curved paper canopy and a suspended cube change size with the controls">
+  <defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M0 0H30V30" fill="none" stroke="#363636"/></pattern></defs>
+  <rect width="540" height="400" fill="url(#grid)"/>
+  <g fill="none" stroke="#76b900" stroke-width="2"><path d="M34 36h32m-32 0v32M506 36h-32m32 0v32M34 364h32m-32 0v-32M506 364h-32m32 0v-32"/>
+  <path id="lines"/><g id="canopy"><path d="M-180 0C-169-202 169-202 180 0Q135-45 90 0Q45-45 0 0Q-45-45-90 0Q-135-45-180 0" fill="#242424"/><path d="M-90 0Q-90-148 0-151Q90-148 90 0M0-151V0M-161-65Q0-104 161-65"/><path d="M-174-12Q-135-49-90-11Q-45-49 0-11Q45-49 90-11Q135-49 174-12" stroke="#eee"/></g></g>
+  <g id="cube" stroke="#fff" stroke-width="2"><path d="M0-24 33-9V24L0 39-33 24V-9Z" fill="#151515"/><path d="M0 39V6L-33-9 0-24 33-9 0 6" fill="#666"/></g>
+ </svg><figcaption>Terminal speed <strong id="speed"></strong></figcaption></figure></section>
+ <section class="results"><h2>Side by side</h2><div><p id="now"></p><meter id="current" min="0" max="10" aria-label="Current speed in metres per second"></meter><p id="old"></p><meter id="saved" min="0" max="10" aria-label="Kept speed in metres per second"></meter><p role="status" id="difference"></p></div></section>
+ <article id="model"><h2>The model</h2><p>At terminal speed the upward drag balances the weight. Double the canopy area at the same mass and the speed drops to about 71% of the original.</p><p>This classroom estimate assumes a fully open canopy, still air at 1.225 kilograms per cubic metre and a drag coefficient of 1.5. Real paper bends and catches gusts.</p></article>
+</main><footer>Paper physics / 01 <a href="#top">Adjust the model</a></footer></body></html>

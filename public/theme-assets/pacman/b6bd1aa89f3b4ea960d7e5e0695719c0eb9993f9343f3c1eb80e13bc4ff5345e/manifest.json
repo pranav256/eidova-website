@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "pacman",
+  "title": "Pacman",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Parcel Plunge",
+    "audience": "Arcade players who like short, replayable rounds",
+    "purpose": "Catch twelve falling deliveries by moving a cart between five loading bays in timed or step play.",
+    "primaryAction": "Steer the trolley under a falling parcel"
+  },
+  "design": {
+    "summary": "A yellow trolley rolls under five numbered chutes in a blue-edged sorting hall. A pink parcel drops one floor at a time. Score and direction controls sit on a separate console.",
+    "composition": [
+      "Arcade marquee",
+      "Five-lane sorting hall",
+      "Trolley keys",
+      "Round console"
+    ],
+    "typography": {
+      "body": "Inter,system-ui,sans-serif",
+      "display": "\"Press Start 2P\",\"Arial Black\",system-ui,sans-serif"
+    },
+    "palette": {
+      "paper": "#fff7d6",
+      "ink": "#101014",
+      "surface": "#ffffff",
+      "rule": "#2338ff",
+      "muted": "#464023",
+      "action": "#101014",
+      "on": "#ffcc00"
+    },
+    "materials": [
+      "Blue illuminated rails",
+      "Yellow pixel cart",
+      "Pink wrapping"
+    ],
+    "useCases": [
+      "Parcel catching game",
+      "Keyboard practice",
+      "Turn-based arcade games"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Parcel Plunge | Parcel catching game"
+    }
+  ],
+  "files": [
+    {
+      "path": "CATALOG.txt",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "DESIGN.md",
+      "bytes": 643,
+      "sha256": "4d48de52719fcd5eb7ed72c41e71f10f1edbb7bc584c3f9bb5516d08180ccc0e",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 580,
+      "sha256": "c45df2938aa47cfb22ff880a888aeb44341fb568a466c63d6549169cbde4aa97",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 2960,
+      "sha256": "13a74c09f65232ca4f4b73c8aae68d2f7deee1f471dec8a792f3565e57689d45",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 1947,
+      "sha256": "bb6d0d5252799dc12b42e73b3601372c11e806c7cf5ad2a0d1d0fff37fbf7c63",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2594,
+      "sha256": "1a1b5fb8d486884150c1e01adb084b332e958f7e4910a18fe78ea3ba0cfc682d",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 2767,
+      "sha256": "333abb62578dccc8bdaf23e03d5d4122972468279d64abc9d4fbbd5caf70b9aa",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 2897,
+      "sha256": "6f1036aa5dac5b54a52905fd032fd05ddc977c06f33ac78f809561a43682eff6",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Open Design contributors, bundled Pacman design system. Adapted colours, materials and font stacks.",
+        "license": "Apache-2.0 per bundled catalog, supplied terms retained",
+        "files": [],
+        "notices": [
+          "CATALOG.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "CATALOG.txt",
+      "LICENSE.txt"
+    ],
+    "redistributionNotes": "Retain CATALOG.txt, LICENSE.txt. The Parcel Plunge interface, illustration and interactions are original."
+  },
+  "revision": "b6bd1aa89f3b4ea960d7e5e0695719c0eb9993f9343f3c1eb80e13bc4ff5345e",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 9933,
+    "sha256": "07e9a9e26e50a56980257496e80c8c5502c21975aafb85fcebcfcc00444de082",
+    "mimeType": "application/gzip"
+  }
+}

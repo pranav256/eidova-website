@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "nvidia",
+  "title": "NVIDIA",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Drop Study",
+    "audience": "Physics students comparing small paper parachutes",
+    "purpose": "Explore the relationship between mass, canopy area and terminal speed for a toy parachute.",
+    "primaryAction": "Change the mass and area and keep a speed reading for comparison."
+  },
+  "design": {
+    "summary": "A bold white title and two sliders face a gridded cutaway of a paper canopy and a small cube. Green outlines identify the moving parts.",
+    "composition": [
+      "The dark workbench shows the estimated speed beside the model.",
+      "A white band compares two readings. A final dark section states the assumptions.",
+      "The host has a black navigation strip with a narrow signal edge. A split introduction opens onto a full-width index with a wide first record and three compact columns below it. Setup gets its own contrasting band."
+    ],
+    "typography": {
+      "body": "\"NVIDIA-EMEA\",Arial,Helvetica,sans-serif",
+      "display": "\"NVIDIA-EMEA\",Arial,Helvetica,sans-serif"
+    },
+    "palette": {
+      "background": "#fff",
+      "ink": "#000",
+      "surface": "#eee",
+      "muted": "#444",
+      "rule": "#777",
+      "action": "#345b00",
+      "actionInk": "#fff"
+    },
+    "materials": [
+      "Black plotting grid",
+      "Green contour lines",
+      "White comparison strip"
+    ],
+    "useCases": [
+      "Physics workshops",
+      "Toy model comparisons",
+      "Interactive engineering diagrams"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Drop Study | Paper parachutes"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "LICENSE.txt",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "eidova.css",
+    "index.html",
+    "original/LICENSE",
+    "original/tokens.css",
+    "script.js",
+    "styles.css"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original writing, diagrams and code",
+    "license": "MIT for authored work, bundled terms for original/tokens.css",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "OpenDesign bundled NVIDIA system in content/eidova/design-systems/nvidia",
+        "license": "Apache-2.0-labelled bundled terms with modified sections 6 and 9",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "THIRD_PARTY_NOTICES.txt",
+          "original/LICENSE"
+        ],
+        "note": "The supplied NVIDIA system token sheet is retained byte for byte. Active declarations use matching signals and the documented local type fallback."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "original/LICENSE"
+    ],
+    "redistributionNotes": "Preserve the listed notices with Drop Study. The illustrations and interaction code are original to this edition."
+  }
+}

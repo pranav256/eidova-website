@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en" data-appearance="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Night Assembly is an original demonstration observatory: choose a sample evening, explore the field guide and make a local calendar reminder.">
+  <title>Night Assembly: A little closer to the sky</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiBhcmlhLWhpZGRlbj0idHJ1ZSI+PGNpcmNsZSBjeD0iMTYiIGN5PSIxNiIgcj0iMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIi8+PHBhdGggZD0iTTE2IDB2MzJNMCAxNmgzMiIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiLz48Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSI0IiBmaWxsPSJjdXJyZW50Q29sb3IiLz48L3N2Zz4=">
+  <link rel="preload" href="assets/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <a class="identity" href="#home" aria-label="Night Assembly home"><svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><circle cx="16" cy="16" r="12" fill="none" stroke="currentColor"/><path d="M16 0v32M0 16h32" stroke="currentColor"/><circle cx="16" cy="16" r="4" fill="currentColor"/></svg><span>Night<br>Assembly</span></a>
+    <nav aria-label="Main navigation"><a href="#programme">The programme</a><a href="#field-guide">Field guide</a><a href="#visit">Before you visit</a></nav>
+    <button class="reading-mode" id="reading-mode" type="button" aria-pressed="false">Day reading</button>
+  </header>
+  <main id="main">
+    <section class="opening" id="home" aria-labelledby="opening-title">
+      <div class="opening-copy">
+        <h1 id="opening-title">A little closer<br>to the sky.</h1>
+        <p>Share a telescope. Meet the constellations. Make a little time for the sky, whether this is your first evening out or your fiftieth.</p>
+        <a class="action" href="#programme">Find your evening <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+        <p class="demonstration">A fictional observatory with a sample programme. No live events or reservations.</p>
+      </div>
+      <figure class="sky" aria-labelledby="sky-caption">
+        <svg class="sky-map" viewBox="0 0 600 600" role="img" aria-labelledby="sky-title sky-desc">
+          <title id="sky-title">An illustrated northern sky</title><desc id="sky-desc">Circular observing diagram with three suggested objects. This is an illustrative composition, not a live astronomical chart.</desc>
+          <g class="sky-rules" fill="none"><circle cx="300" cy="300" r="248"/><circle cx="300" cy="300" r="185"/><circle cx="300" cy="300" r="122"/><path d="M300 38v524M38 300h524M115 115l370 370M115 485l370-370"/><ellipse cx="300" cy="300" rx="248" ry="84" transform="rotate(-32 300 300)"/></g>
+          <g class="sky-points"><circle cx="175" cy="174" r="3"/><circle cx="206" cy="155" r="2"/><circle cx="230" cy="205" r="4"/><circle cx="264" cy="165" r="2"/><circle cx="353" cy="100" r="3"/><circle cx="427" cy="177" r="4"/><circle cx="474" cy="289" r="2"/><circle cx="435" cy="350" r="3"/><circle cx="378" cy="401" r="4"/><circle cx="324" cy="467" r="2"/><circle cx="187" cy="417" r="3"/><circle cx="104" cy="347" r="2"/><circle cx="179" cy="269" r="3"/><circle cx="267" cy="333" r="2"/><circle cx="337" cy="267" r="3"/><circle cx="395" cy="276" r="2"/><circle cx="311" cy="218" r="2"/></g>
+          <g class="constellation" fill="none"><path d="m175 174 31-19 24 50 34-40m-85 104 88 64 70-66 58 9"/></g>
+          <g id="sky-highlight" transform="translate(427 177)"><circle class="object-ring" r="26" fill="none"/><circle class="object" r="10"/><path d="M-36 0h-8m80 0h8M0-36v-8m0 80v8" stroke="currentColor"/></g>
+          <g class="cardinals" text-anchor="middle"><text x="300" y="20">N</text><text x="582" y="306">E</text><text x="300" y="588">S</text><text x="18" y="306">W</text></g>
+        </svg>
+        <figcaption id="sky-caption"><span>Choose a starting point</span><span>Illustrative sky, not a live chart</span></figcaption>
+        <div class="sky-choices" role="group" aria-label="Explore an observing object"><button type="button" data-object="moon" aria-pressed="true">The Moon</button><button type="button" data-object="jupiter" aria-pressed="false">Jupiter</button><button type="button" data-object="pleiades" aria-pressed="false">The Pleiades</button></div>
+        <p class="sky-description" id="sky-description" role="status">Start with the Moon. Look along the boundary between light and dark to find the most visible crater shadows.</p>
+      </figure>
+    </section>
+    <section class="programme" id="programme" aria-labelledby="programme-title">
+      <div class="section-heading"><h2 id="programme-title">Make room<br>for the evening.</h2><p>Choose a sample gathering and download a reminder. Times use Coordinated Universal Time (UTC). Nothing is booked or sent.</p></div>
+      <form class="programme-body" id="calendar-form">
+        <fieldset class="sessions"><legend>Choose an evening</legend>
+          <label class="session" for="session-moon"><input id="session-moon" name="session" type="radio" value="moon" checked><span class="session-date"><strong>19</strong>December</span><span class="session-copy"><strong>The Moon, up close</strong><span>A slow introduction to craters, shadows and the telescope.</span></span><span class="session-time">18:00–19:30<span>Upper terrace</span></span></label>
+          <label class="session" for="session-jupiter"><input id="session-jupiter" name="session" type="radio" value="jupiter"><span class="session-date"><strong>19</strong>December</span><span class="session-copy"><strong>Four small worlds</strong><span>Meet Jupiter and learn to keep a simple observing notebook.</span></span><span class="session-time">19:00–20:30<span>Upper terrace</span></span></label>
+          <label class="session" for="session-quiet"><input id="session-quiet" name="session" type="radio" value="quiet"><span class="session-date"><strong>27</strong>December</span><span class="session-copy"><strong>A quiet sky walk</strong><span>An evening for looking without rushing. Binoculars welcome.</span></span><span class="session-time">18:30–20:00<span>Garden path</span></span></label>
+        </fieldset>
+        <div class="calendar-panel"><h3>Save your evening.</h3><p>The reminder includes the sample date, time and what to bring.</p><label for="reminder">Remind me before<select id="reminder" name="reminder"><option value="15">15 minutes</option><option value="30" selected>30 minutes</option><option value="60">1 hour</option></select></label><a class="action" id="calendar-download" href="night-assembly.ics" download="night-assembly.ics">Download calendar file</a><p class="calendar-feedback" id="calendar-feedback" role="status">A local .ics file. No account needed.</p><noscript><p>The download contains the first evening. Enable JavaScript to change the evening or reminder.</p></noscript></div>
+      </form>
+    </section>
+    <section class="field-guide" id="field-guide" aria-labelledby="guide-title">
+      <div><h2 id="guide-title">Less equipment.<br>More looking.</h2><p>A few useful things to know before your first evening outside.</p><a href="field-notes.txt" download>Take the field notes with you</a></div>
+      <div class="guide-entries">
+        <details open><summary>Let your eyes settle</summary><p>Give your eyes time away from bright screens. Keep a dim red light for finding your way, and ask before shining it near someone’s telescope.</p></details>
+        <details><summary>Start with one thing</summary><p>Look at the same object for a few minutes. Describe what you can see before checking a photograph. A pencil sketch often reveals what you missed at first.</p></details>
+        <details><summary>Use the view you have</summary><p>You do not need a telescope to begin. Find a comfortable place to stand, notice the horizon and pick out a bright landmark. Binoculars can make a familiar part of the sky feel new.</p></details>
+        <details><summary>Keep a small record</summary><p>Write down the date, time, weather and what you noticed. Leave room for a question. A useful observing notebook records your attention, not how much you already know.</p></details>
+      </div>
+    </section>
+    <section class="visit" id="visit" aria-labelledby="visit-title"><h2 id="visit-title">Come curious.<br>Bring a warm layer.</h2><div><p>For a real observing evening, check the weather and the organiser’s access information before setting off. Outdoor sessions depend on clear, safe conditions.</p><ul><li>A warm layer and comfortable shoes.</li><li>A small notebook and pencil.</li><li>A dim light, pointed toward the ground.</li><li>Your questions. We all start somewhere.</li></ul><p>This demonstration has no physical venue. Its sample locations and programme are fictional.</p><a class="text-link" href="#programme">Return to the programme</a></div></section>
+  </main>
+  <footer><a class="footer-name" href="#home">Night Assembly</a><p>An original Cosmic showcase by Eidova contributors.<br>Fictional programme. Real curiosity.</p><nav aria-label="Footer"><a href="SETUP.md">Use this source</a><a href="DESIGN.md">Design notes</a><a href="NOTICE.txt">Attribution and licenses</a><a href="#home">Back to the sky</a></nav></footer>
+</body>
+</html>

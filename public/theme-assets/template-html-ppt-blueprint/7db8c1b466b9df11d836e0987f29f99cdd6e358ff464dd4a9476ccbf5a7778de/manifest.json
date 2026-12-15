@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "id": "template-html-ppt-blueprint",
+  "title": "Eidova Blueprint",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Lift Table",
+    "audience": "Geometry students exploring linked triangles",
+    "purpose": "Compare the height and span of one or two stacked pairs of equal crossed bars.",
+    "primaryAction": "Set the angle and choose the number of stages."
+  },
+  "design": {
+    "summary": "A technical drawing in white ink on a blue grid shows two crossed bars and their pivot. Adjust the angle and stage count to compare height and span.",
+    "composition": [
+      "A settings column runs down the left of the sheet. At right a front elevation shares its baseline with a span dimension.",
+      "Changing the angle redraws the joints and the yellow dimension lines. Height and span sit together in the title block.",
+      "A shallow top rail carries navigation above the drafting grid. A large preview sits to the right of a compact introduction. A numbered index leads to a two-column catalog and a boxed setup strip."
+    ],
+    "typography": {
+      "body": "JetBrains Mono with system monospace fallback",
+      "display": "JetBrains Mono bold"
+    },
+    "palette": {
+      "background": "#0b3a6f",
+      "surface": "#0a3260",
+      "ink": "#e8f3ff",
+      "muted": "#b8d4f0",
+      "rule": "#7799be",
+      "action": "#ffffff",
+      "action-ink": "#0b3a6f"
+    },
+    "materials": [
+      "Cyan grid",
+      "Blue drafting sheet",
+      "White linework"
+    ],
+    "useCases": [
+      "Geometry exercises",
+      "Mechanism exhibits",
+      "Trigonometry revision"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Lift Table | Scissor geometry"
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original work",
+    "license": "MIT for original work. Inter is OFL-1.1. All upstream notices are retained.",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "eidova.css",
+      "DESIGN.md",
+      "README.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/draft-baseline-template-html-ppt-blueprint",
+        "license": "MIT baseline and Apache-2.0 catalog with MIT theme",
+        "files": [
+          "fonts.css",
+          "original/assets/themes/blueprint.css"
+        ],
+        "notices": [
+          "LICENSE.txt",
+          "NOTICE.txt",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/Template-MIT.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/original/LICENSE",
+          "licenses/original/design-templates/html-ppt/LICENSE",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt",
+          "original/LICENSE"
+        ],
+        "note": "The HTML PPT Blueprint palette by lewis is retained at original/assets/themes/blueprint.css under MIT with original/LICENSE and the catalog notices."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "@fontsource/inter/files/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "@fontsource/inter/files/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "@fontsource/inter/files/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/Template-MIT.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/original/design-templates/html-ppt/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "original/LICENSE"
+    ],
+    "redistributionNotes": "Keep all included licenses, notices and credits with the source."
+  },
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 1102,
+      "sha256": "93de6f7d39ff5ea1c06e3502d97bcf4205e111385500e8a93db58c00b2b0e694",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 655,
+      "sha256": "be88e3fab7ade06554b07f9d6e2b6474b1f1c33dce44fa8de77fa895a7201eb4",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 520,
+      "sha256": "5a33f10ab7c7e97c14772c29dc8d6ac39e55ce2ff15c52a4f1feacce0dac4939",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 866,
+      "sha256": "452f353c66d727a8b4ffc504f77dee83bea88833c00ed5bffbe1ab140505fd7b",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "assets/inter-latin-400-normal.woff2",
+      "bytes": 23664,
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-500-normal.woff2",
+      "bytes": 24272,
+      "sha256": "f3779f1efccc4bdcdf9c0a02ab95bf6bd092ed09c48c08cedc725889edd1d19f",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-600-normal.woff2",
+      "bytes": 24452,
+      "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 5193,
+      "sha256": "9a3c0d0dff55a220699ab496f7c70d6aa85a0da4755cd307d20508030703c88a",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "fonts.css",
+      "bytes": 578,
+      "sha256": "2291d6113784959a00f858197dd0ee1b8de147e7396f8507f59385c746576a18",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 2181,
+      "sha256": "d339c91abbac2ae3d94a3b22982dd42567ae78e871b3c6c50652cea355454473",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/Inter-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/Template-MIT.txt",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/lucide-react-LICENSE.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/original/design-templates/html-ppt/LICENSE",
+      "bytes": 1084,
+      "sha256": "a5ed4059e25a3ec35e439abd2623753d1f42d4aa4989ffb5c6b7a97b61f6a949",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-dom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 5372,
+      "sha256": "fb92eae1b45127695c0b2b95c7b6fcf2dc887be9cc83c6b673621e4414d23f2f",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/LICENSE",
+      "bytes": 1084,
+      "sha256": "a5ed4059e25a3ec35e439abd2623753d1f42d4aa4989ffb5c6b7a97b61f6a949",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "original/assets/themes/blueprint.css",
+      "bytes": 956,
+      "sha256": "27bd9486619d76c3f2cc1ec85906f290cbba424dff937ca6796fc3996299cd14",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 1857,
+      "sha256": "b7ab3bebc6f9fc7c1dc64b4aa98d64df8aa13d527321605a6e3c9aa39311074c",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 2868,
+      "sha256": "fcd9e70b209107cb13e8c926eb82540a2e7c662139da59c8412287afd63ad343",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "revision": "7db8c1b466b9df11d836e0987f29f99cdd6e358ff464dd4a9476ccbf5a7778de",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 89708,
+    "sha256": "31c5c154e5cc9e29fd3fe4e675d3325a7d7e54fa7fff4bc1bc64678c9ac19120",
+    "mimeType": "application/gzip"
+  }
+}

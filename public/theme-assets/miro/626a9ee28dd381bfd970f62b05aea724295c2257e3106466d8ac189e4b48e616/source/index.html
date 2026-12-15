@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Market Row | Saturday pitch plan</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="market.css">
+  <script defer src="market.js"></script>
+</head>
+<body>
+  <header>
+    <strong><svg aria-hidden="true" viewBox="0 0 48 42"><path d="M6 19v20h36V19M1 17 8 3h32l7 14Q42 26 35 18 30 26 24 18 18 26 13 18 6 26 1 17Z" fill="#ffd02f" stroke="currentColor" stroke-width="2.5"/><path d="M16 4 13 17M24 4v13M32 4l3 13M14 39V27h9v12" fill="none" stroke="currentColor" stroke-width="3"/></svg>Market Row</strong>
+    <nav aria-label="Market"><a href="#plan">Pitch plan</a><a href="#crew">Crew notes</a></nav>
+  </header>
+  <main>
+    <div class="intro"><div><p>Mill Lane · Saturday, 5 June 2027</p><h1>Set up the street.</h1></div>
+      <p>Pick a trader, then a numbered pitch. Two placed traders swap spots. A new trader sends the previous one back to the list. <a href="#sheet">View setup sheet ↓</a></p>
+    </div>
+    <div id="plan">
+      <aside aria-labelledby="traders">
+        <h2 id="traders">Traders</h2>
+        <div id="roster">
+          <button data-load="2 trestles" data-color="#ffbd9c">Bun Club</button>
+          <button data-load="1 flower rack" data-color="#f4afdc">Poppy Cart</button>
+          <button data-load="3 crates" data-color="#afe6bf">Orchard Six</button>
+          <button data-load="1 clothes rail" data-color="#afdbff">Offcut</button>
+          <button data-load="2 book racks" data-color="#c4b1ff">Dog Ear</button>
+          <button data-load="1 cooler" data-color="#ffd02f">Lemon Post</button>
+        </div>
+        <button id="undo" disabled>↶ Undo move</button>
+      </aside>
+      <section aria-labelledby="street">
+        <div class="counter"><h2 id="street">Mill Lane</h2><strong id="count"></strong></div>
+        <div id="map">
+          <button>1</button><button>2</button><button>3</button>
+          <div class="lane"><b>Gate A</b><span>Keep lane clear →</span><b>Gate B</b></div>
+          <button>4</button><button>5</button><button>6</button>
+        </div>
+        <p id="message" role="status">Select a trader to begin.</p>
+        <noscript>Enable JavaScript to assign traders and download a sheet. The crew notes are available below.</noscript>
+      </section>
+    </div>
+    <section id="sheet" aria-labelledby="sheet-title">
+      <div class="counter"><h2 id="sheet-title">Setup sheet</h2><a id="save" download="mill-lane.txt" hidden>Save sheet (.txt)</a></div>
+      <ol></ol>
+      <p>Changes last until you reload. Save a copy for the crew before leaving.</p>
+    </section>
+    <section id="crew" aria-labelledby="crew-title">
+      <h2 id="crew-title">Crew notes</h2>
+      <details open><summary>07:00 · Mark the pitches</summary><p>Start at Gate A. Number the north side 1 to 3, then walk back to the gate and mark 4 to 6 on the south side. Leave the middle clear for deliveries.</p></details>
+      <details><summary>07:30 · Meet the traders</summary><p>Check names against the sheet at Gate A. Bring the racks out first, then send the trestles and crates to their pitches. Collect empty carts at Gate B.</p></details>
+      <details><summary>09:00 · Open the market</summary><p>Walk both rows with a copy of the sheet. Check that all six traders have their equipment and remove any loose tape before opening the gates.</p></details>
+    </section>
+  </main>
+  <footer>Market Row is a fictional market for practising stall layouts. <a href="NOTICE.txt">Credits</a></footer>
+</body>
+</html>

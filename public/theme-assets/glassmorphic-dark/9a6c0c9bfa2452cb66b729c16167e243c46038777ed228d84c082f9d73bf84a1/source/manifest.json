@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "id": "glassmorphic-dark",
+  "title": "Glassmorphic Dark",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Afterflash",
+    "audience": "Weather learners reading a simulated sound trace",
+    "purpose": "Estimate the distance to a fictional storm from the gap between lightning and thunder.",
+    "primaryAction": "Mark the first burst on each trace and compare the distances."
+  },
+  "design": {
+    "summary": "A blue valley under lightning sits behind a glass panel. The amber marker on a waveform turns a delay into a distance.",
+    "composition": [
+      "Introduce the scene with an illustrated flash above a cabin.",
+      "Let visitors inspect three independent traces, mark their estimates and read the distance rule below.",
+      "The preview stretches behind a translucent reading panel on larger screens. A compact navigation capsule and two-column grid lead into a darker, full-width setup area."
+    ],
+    "typography": {
+      "body": "Geist,system-ui,sans-serif",
+      "display": "Geist,system-ui,sans-serif"
+    },
+    "palette": {
+      "background": "#f7f9fd",
+      "ink": "#101c36",
+      "surface": "#fff",
+      "muted": "#334564",
+      "rule": "#8698af",
+      "action": "#133966",
+      "actionInk": "#fff"
+    },
+    "materials": [
+      "Layered blue hills",
+      "Frosted glass",
+      "Amber cursor"
+    ],
+    "useCases": [
+      "Weather education",
+      "Waveform reading",
+      "Sound experiments"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Afterflash | A thunder timeline"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "LICENSE.txt",
+    "README.md",
+    "assets/geist-latin-400-normal.woff2",
+    "assets/geist-latin-500-normal.woff2",
+    "assets/geist-latin-600-normal.woff2",
+    "eidova.css",
+    "index.html",
+    "licenses/fontsource-geist-LICENSE.txt",
+    "original/LICENSE",
+    "original/tokens.css.txt",
+    "script.js",
+    "styles.css",
+    "tokens.css"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/geist-latin-400-normal.woff2",
+      "assets/geist-latin-500-normal.woff2",
+      "assets/geist-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original writing, diagrams and code",
+    "license": "MIT for authored work, OFL-1.1 for fonts",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "Eidova registry Glassmorphic Dark kit and the matching catalog mode definitions",
+        "license": "MIT",
+        "files": [
+          "original/tokens.css.txt",
+          "tokens.css"
+        ],
+        "notices": [
+          "licenses/fontsource-geist-LICENSE.txt",
+          "original/LICENSE"
+        ],
+        "note": "The original Glassmorphic Dark sheet contains a remote font import. It is preserved verbatim as a text reference. Active declarations use both catalog modes and local Geist files with the registry MIT and font notices."
+      },
+      {
+        "source": "@fontsource/geist 5.3.0",
+        "license": "OFL-1.1",
+        "files": [
+          "assets/geist-latin-400-normal.woff2",
+          "assets/geist-latin-500-normal.woff2",
+          "assets/geist-latin-600-normal.woff2"
+        ],
+        "notices": [
+          "licenses/fontsource-geist-LICENSE.txt"
+        ],
+        "note": "Latin weights from the matching local dependency."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/geist-latin-400-normal.woff2",
+        "author": "The Geist Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/fontsource-geist-LICENSE.txt", "source": "@fontsource/geist/files/geist-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/geist-latin-500-normal.woff2",
+        "author": "The Geist Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/fontsource-geist-LICENSE.txt", "source": "@fontsource/geist/files/geist-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/geist-latin-600-normal.woff2",
+        "author": "The Geist Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/fontsource-geist-LICENSE.txt", "source": "@fontsource/geist/files/geist-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "licenses/fontsource-geist-LICENSE.txt",
+      "original/LICENSE"
+    ],
+    "redistributionNotes": "Preserve the listed notices with Afterflash. The illustrations and interaction code are original to this edition."
+  }
+}

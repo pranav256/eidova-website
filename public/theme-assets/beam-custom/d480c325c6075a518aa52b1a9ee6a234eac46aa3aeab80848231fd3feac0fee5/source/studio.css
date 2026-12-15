@@ -1,0 +1,110 @@
+/* Hallmark · scope: app · theme: Beam Custom · signature: a lift plan with a live woven face */
+/* Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V4 · weakest: R, keep the fabric beside the controls until they need to stack */
+/* Hallmark · waive 22 · achromatic work surfaces · the retained neutral loom lets the yarn colors stay distinct */
+:root {
+  color-scheme: dark;
+  --background: oklch(.12 0 0);
+  --foreground: oklch(.97 .005 280);
+  --card: oklch(.15 0 0);
+  --secondary: oklch(.2 0 0);
+  --accent: oklch(.22 .04 320);
+  --label: oklch(.78 .005 280);
+  --edge: oklch(1 0 0 / .08);
+  --control: oklch(.58 .005 280);
+  --primary: oklch(.66 .24 340);
+  --action-ink: oklch(.12 0 0);
+  --rose: rgb(240,50,180);
+  --ink: oklch(.31 .045 280);
+  --flax: oklch(.94 .025 90);
+  --lagoon: rgb(30,185,170);
+  --amber: rgb(255,120,40);
+  --iris: rgb(100,70,255);
+  --fiber: oklch(1 0 0 / .13);
+  --beam: conic-gradient(from 210deg, var(--rose),var(--iris),var(--lagoon),var(--amber),var(--rose));
+  --shadow: inset 0 .0625rem 0 var(--edge), 0 .125rem .25rem oklch(0 0 0 / .5), 0 .25rem .5rem oklch(0 0 0 / .25);
+  --well: inset 0 .125rem .25rem oklch(0 0 0 / .45);
+  --radius: .875rem;
+  --sans: system-ui,sans-serif;
+  --mono: 'JetBrains Mono Variable',monospace;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+    --background: oklch(.975 0 340.09);
+    --foreground: oklch(.23 0 340.09);
+    --card: oklch(1 0 340.09);
+    --label: oklch(.43 0 340.09);
+    --secondary: oklch(.93 0 340.09);
+    --accent: oklch(.90 0 340.09);
+    --edge: oklch(.80 0 340.09);
+    --shadow: 0 .125rem .5rem oklch(.23 0 0 / .12);
+    --well: inset 0 .125rem .25rem oklch(.23 0 0 / .12);
+  }
+}
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:auto; width:min(100% - 2rem,73rem); background:var(--background); color:var(--foreground); font:1rem/1.5 var(--sans) }
+header,footer,nav,.line,.plans,.tools { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.75rem }
+header,footer { padding-block:1rem; border-bottom:.0625rem solid var(--edge) }
+footer { border-top:.0625rem solid var(--edge); margin-top:3rem }
+.brand { gap:.75rem; font-size:1.25rem; font-weight:700; text-decoration:none }
+svg { fill:none; stroke:var(--primary); stroke-width:3; stroke-linecap:round }
+h1,h2 { overflow-wrap:break-word; min-width:0; margin:0; text-wrap:balance; line-height:1.15 }
+h1 { margin-top:1.5rem; font-size:2.25rem; letter-spacing:-.035em }
+h2 { font-size:1.25rem }
+p { color:var(--label); max-width:63ch; margin:.625rem 0 1.25rem }
+a,summary,button,select { color:inherit; font:inherit; min-height:2.75rem; cursor:pointer }
+a { display:inline-flex; align-items:center; text-underline-offset:.25rem }
+summary { padding-block:.875rem; border-bottom:.0625rem solid var(--edge) }
+button,select,#save { border:.0625rem solid var(--control); border-radius:2rem; padding:.5rem .875rem; background:var(--secondary); font-weight:600; box-shadow:var(--shadow); transition:transform .14s ease }
+button,select { font-size:.9375rem }
+select { width:100%; min-width:0; box-shadow:var(--well); margin-top:.375rem }
+button:disabled { opacity:.6; cursor:default; box-shadow:none }
+button:enabled:hover,#save:hover { border-color:var(--foreground) }
+button:enabled:active,#save:active { transform:translateY(.0625rem); box-shadow:var(--well) }
+button[aria-pressed=true],#save { color:var(--action-ink); background:var(--primary); border-color:var(--primary); text-decoration:none }
+:focus-visible { outline:.1875rem solid var(--foreground); outline-offset:.125rem }
+.bench { display:grid; grid-template-columns:20rem minmax(0,1fr); gap:1.5rem; align-items:start }
+.console,.cloth { padding:1.25rem; background:var(--card); border-radius:var(--radius); box-shadow:var(--shadow); border:.0625rem solid var(--edge) }
+.plans,.tools { margin-top:1rem; gap:.5rem }
+.plans button,.tools button { flex:auto }
+table { width:100%; border-spacing:.25rem; table-layout:fixed; text-align:center; margin-top:.5rem }
+th,#picks { font:.875rem/1.5 var(--mono); font-variant-numeric:tabular-nums }
+th { color:var(--label) }
+td,th { padding:0 }
+td button { display:block; width:100%; font-size:1.125rem; padding:.25rem; border-radius:.625rem }
+td button[aria-pressed=true] { box-shadow:var(--well) }
+.cloth { border:.125rem solid transparent; background:linear-gradient(var(--card),var(--card)) padding-box,var(--beam) border-box }
+canvas { width:100%; height:auto; display:block; border-radius:.625rem; margin-block:1.25rem }
+.yarns { align-items:end }
+label { color:var(--label); font-size:.875rem; flex:1 1 7rem; min-width:0 }
+label select { color:var(--foreground) }
+#status { margin-bottom:0 }
+.jump,#validation:empty { display:none }
+#validation { color:var(--foreground); font-weight:600 }
+#card,#guide { padding-top:2rem }
+#picks { display:grid; grid-template-columns:repeat(8,minmax(0,1fr)); gap:.5rem; padding:0; list-style-position:inside }
+#picks li { background:var(--secondary); padding:1rem .5rem; text-align:center; border-radius:.625rem; box-shadow:var(--well) }
+#picks li::marker { color:var(--label) }
+[hidden] { display:none }
+@media(max-width:62rem) { #picks { grid-template-columns:repeat(4,minmax(0,1fr)) } }
+@media(max-width:48rem) {
+  .jump { display:inline-flex; margin-top:.5rem }
+  .bench { grid-template-columns:minmax(0,1fr) }
+  .console,.cloth { padding:1rem }
+  .yarns { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)) }
+  #swap { grid-column:1/-1; grid-row:2 }
+  #picks { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  button,select,#save { min-height:3rem }
+}
+@media(max-width:23rem) {
+  .console { padding:.75rem .25rem }
+  .console :is(h2,.plans,.tools) { padding-inline:.5rem }
+  .plans button { padding-inline:.5rem }
+}
+@media(prefers-reduced-motion:reduce) { button,select,#save { transition:none; transform:none } }
+@media print {
+  :root { color-scheme:light; --foreground:var(--action-ink); --label:var(--action-ink); --background:var(--flax) }
+  header,footer,.bench,#guide,#save,main>p { display:none }
+  #picks li { background:none; box-shadow:none }
+}

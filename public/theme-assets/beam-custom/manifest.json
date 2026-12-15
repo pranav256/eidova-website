@@ -1,0 +1,133 @@
+{
+  "id": "beam-custom",
+  "title": "Beam Custom",
+  "classification": "system",
+  "status": "implemented",
+  "revision": "d480c325c6075a518aa52b1a9ee6a234eac46aa3aeab80848231fd3feac0fee5",
+  "concept": {
+    "name": "Night Shuttle",
+    "audience": "Handweavers and textile students exploring four-shaft patterns",
+    "purpose": "Compare the two faces of a woven repeat before setting up a loom.",
+    "primaryAction": "Edit the eight picks and download a loom card listing the shafts to raise."
+  },
+  "design": {
+    "summary": "A four-shaft weaving studio pairs 32 tactile keys with a live cloth sample. A spectrum rim frames the yarn crossings. The lift plan becomes a numbered card that weavers can take to the loom.",
+    "composition": [
+      "The lift plan arranges eight picks beneath four shaft headings, with raised keys marked by arrows.",
+      "A wider canvas repeats the draft across 48 warp ends and 32 picks. Yarn selectors sit directly below the cloth.",
+      "The printable card lists the shafts for each pick. Short field notes explain the draft and its reverse face.",
+      "Eidova centers its navigation above a control strip and an image band. The wide catalog separates filters from results and the Playground keeps the full width for the preview."
+    ],
+    "typography": {
+      "body": "System UI at 1rem with a 1.5 line height for instructions and labels",
+      "display": "Bold system UI at 2.25rem for the draft title and 1.25rem for panel headings",
+      "mono": "JetBrains Mono Variable with a local monospace fallback for shaft and pick numbers"
+    },
+    "palette": {
+      "ground": "oklch(0.12 0 0)",
+      "panel": "oklch(0.15 0 0)",
+      "text": "oklch(0.97 0.005 280)",
+      "raised key": "oklch(0.66 0.24 340)",
+      "rose": "rgb(240, 50, 180)",
+      "iris": "rgb(100, 70, 255)",
+      "lagoon": "rgb(30, 185, 170)",
+      "amber": "rgb(255, 120, 40)"
+    },
+    "materials": [
+      "Inset keys and rounded selectors use narrow highlights on neutral surfaces.",
+      "The cloth renderer draws strands and shaded crossings from the current draft.",
+      "A stationary spectrum edge keeps the fabric visible without continuous motion."
+    ],
+    "useCases": [
+      "Four-shaft weaving workshops",
+      "Interactive textile lessons",
+      "Craft editors that preview the result of each control change"
+    ]
+  },
+  "provenance": {
+    "author": "Eidova contributors",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "loom.js",
+      "studio.css",
+      "eidova.css",
+      "DESIGN.md",
+      "SETUP.md",
+      "LICENSE",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Marvin Kaunda, better-design Beam Custom registry. Retained design reference at design://systems/beam-custom/design.md",
+        "url": "https://github.com/marvkr/better-design/tree/175e7ba49bcf83857abc32933686b5aa3abb197e",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "REGISTRY-LICENSE",
+          "NOTICE.txt"
+        ],
+        "note": "The palette, radius, depth cues and spectrum colors come from the retained registry. The original editor, drawing code and host layout use native browser controls. No third-party component source or fonts are bundled."
+      }
+    ],
+    "assets": [
+      {
+        "path": "index.html",
+        "author": "Eidova contributors",
+        "license": "MIT",
+        "source": "Original inline SVG of crossing threads for the Night Shuttle wordmark",
+        "notice": "LICENSE"
+      },
+      {
+        "path": "loom.js",
+        "author": "Eidova contributors",
+        "license": "MIT",
+        "source": "Original canvas drawing of the cloth, generated from the selected lift plan and yarn pair",
+        "notice": "LICENSE"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "REGISTRY-LICENSE",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Retain both MIT licenses and the attribution notice when sharing Night Shuttle. The inline mark and the cloth renderer ship in the source files. No separate image packs or font downloads are needed."
+  },
+  "inherited": {
+    "kind": "registry",
+    "sourcePath": "assets/registry/beam-custom",
+    "sourceUri": null,
+    "sourceTokenUri": null,
+    "origin": "registry",
+    "revision": null,
+    "fileCount": null,
+    "bytes": null,
+    "license": "MIT",
+    "licensePaths": [
+      "design-templates/draft-baseline-beam-custom/licenses/original/registry-MIT.txt"
+    ],
+    "componentSource": "beam-custom",
+    "sourcePalettePath": "../eidova-website/src/catalog-themes.json#/beam-custom",
+    "baselineDraftId": "draft-baseline-beam-custom"
+  },
+  "manifestPath": "content/website-artifacts/d480c325c6075a518aa52b1a9ee6a234eac46aa3aeab80848231fd3feac0fee5/manifest.json",
+  "manifestUrl": "/theme-assets/beam-custom/d480c325c6075a518aa52b1a9ee6a234eac46aa3aeab80848231fd3feac0fee5/manifest.json",
+  "previewUrl": "/theme-assets/beam-custom/d480c325c6075a518aa52b1a9ee6a234eac46aa3aeab80848231fd3feac0fee5/source/index.html",
+  "downloadUrl": "/theme-assets/beam-custom/d480c325c6075a518aa52b1a9ee6a234eac46aa3aeab80848231fd3feac0fee5/source.tar.gz",
+  "siteTheme": {
+    "id": "beam-custom",
+    "title": "Beam Custom",
+    "revision": "d480c325c6075a518aa52b1a9ee6a234eac46aa3aeab80848231fd3feac0fee5",
+    "layout": "atlas",
+    "css": "/theme-assets/beam-custom/d480c325c6075a518aa52b1a9ee6a234eac46aa3aeab80848231fd3feac0fee5/source/eidova.css",
+    "fonts": [],
+    "status": "original"
+  },
+  "screenshots": [],
+  "verification": {
+    "integrity": "passed",
+    "standalone": "unreviewed",
+    "eidova": "unreviewed",
+    "humanApproved": false
+  }
+}

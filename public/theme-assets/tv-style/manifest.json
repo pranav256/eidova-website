@@ -1,0 +1,114 @@
+{
+  "id": "tv-style",
+  "title": "Tv Style",
+  "classification": "system",
+  "status": "implemented",
+  "revision": "ec77c30438004d14831a8e05eb73057ab2e777baa4e404f264aed32a066d15be",
+  "concept": {
+    "name": "Call Time",
+    "audience": "Stage managers and small theatre companies timing a rehearsal",
+    "purpose": "Run a sequence of three timed cues from a clock visible across the room.",
+    "primaryAction": "Set cue names and durations, then start the rehearsal clock."
+  },
+  "design": {
+    "summary": "A mechanical display sets amber minutes and seconds across four dark tiles. A cyan stage light drawing sits beside the current cue, with the editable running order below.",
+    "composition": [
+      "Place the timer and playback controls beside the cue monitor.",
+      "Align cue names with a narrow column of editable durations.",
+      "Eidova pairs numbered entries beside a tall supporting rail."
+    ],
+    "typography": {
+      "body": "Helvetica Neue, Helvetica or Arial for the cue sheet",
+      "display": "Bold tabular numerals with a split across the middle of each tile"
+    },
+    "palette": {
+      "canvas": "oklch(0.14 0 0)",
+      "tile": "oklch(0.2 0 0)",
+      "amber": "oklch(0.87 0.17 95)",
+      "cyan": "oklch(0.78 0.16 220)"
+    },
+    "materials": [
+      "Split-flap tiles",
+      "Recessed controls",
+      "Amber and cyan indicators"
+    ],
+    "useCases": [
+      "Rehearsal clocks",
+      "Timed performance schedules",
+      "Venue information displays"
+    ]
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original clock, stage illustration and adapter",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "clock.css",
+      "clock.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "upstream": [
+      {
+        "source": "assets/registry/tv-style/globals.json",
+        "url": "https://github.com/marvkr/better-design/tree/175e7ba49bcf83857abc32933686b5aa3abb197e",
+        "license": "MIT, copyright 2026 Marvin Kaunda",
+        "files": [
+          "original/tokens.css",
+          "tokens.css"
+        ],
+        "notices": [
+          "original/LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Retained the registry root tokens and license. The live subset uses rem units for shadows."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "original/LICENSE",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Distribute the project and registry notices together with the inline original illustration. No font software is included."
+  },
+  "inherited": {
+    "kind": "registry",
+    "sourcePath": "assets/registry/tv-style",
+    "sourceUri": null,
+    "sourceTokenUri": null,
+    "origin": "registry",
+    "revision": null,
+    "fileCount": null,
+    "bytes": null,
+    "license": "MIT",
+    "licensePaths": [
+      "design-templates/draft-baseline-tv-style/licenses/original/registry-MIT.txt"
+    ],
+    "componentSource": "tv-style",
+    "sourcePalettePath": "../eidova-website/src/catalog-themes.json#/tv-style",
+    "baselineDraftId": "draft-baseline-tv-style"
+  },
+  "manifestPath": "content/website-artifacts/ec77c30438004d14831a8e05eb73057ab2e777baa4e404f264aed32a066d15be/manifest.json",
+  "manifestUrl": "/theme-assets/tv-style/ec77c30438004d14831a8e05eb73057ab2e777baa4e404f264aed32a066d15be/manifest.json",
+  "previewUrl": "/theme-assets/tv-style/ec77c30438004d14831a8e05eb73057ab2e777baa4e404f264aed32a066d15be/source/index.html",
+  "downloadUrl": "/theme-assets/tv-style/ec77c30438004d14831a8e05eb73057ab2e777baa4e404f264aed32a066d15be/source.tar.gz",
+  "siteTheme": {
+    "id": "tv-style",
+    "title": "Tv Style",
+    "revision": "ec77c30438004d14831a8e05eb73057ab2e777baa4e404f264aed32a066d15be",
+    "layout": "atlas",
+    "css": "/theme-assets/tv-style/ec77c30438004d14831a8e05eb73057ab2e777baa4e404f264aed32a066d15be/source/eidova.css",
+    "fonts": [],
+    "status": "original"
+  },
+  "screenshots": [],
+  "verification": {
+    "integrity": "passed",
+    "standalone": "unreviewed",
+    "eidova": "unreviewed",
+    "humanApproved": false
+  }
+}

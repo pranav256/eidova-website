@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "miro",
+  "classification": "system",
+  "title": "Miro",
+  "status": "implemented",
+  "concept": {
+    "name": "Market Row",
+    "audience": "Volunteers setting up a six-stall neighbourhood market",
+    "purpose": "Arrange traders on both sides of Mill Lane and tell the delivery crew which equipment goes where.",
+    "primaryAction": "Assign pitches, swap traders and download a setup sheet."
+  },
+  "design": {
+    "summary": "A yellow trader list sits against a dotted street map. Numbered paper stalls carry the colour and name of each trader across the lane.",
+    "composition": ["A two-row pitch map keeps the delivery lane clear between gates.", "The equipment sheet lists each pitch in walking order above the crew schedule.", "Eidova places a full-width introduction above a catalog board with a lilac notes column and a floating navigation strip."],
+    "typography": {"body": "Formular, Inter or Arial from the local system", "display": "Heavy sans serif with close tracking and large pitch numbers"},
+    "palette": {"sun": "#ffd02f", "ink": "#050038", "board": "#fff7c2", "paper": "#ffffff", "lilac": "#eeeaff"},
+    "materials": ["Dot grid", "Coloured paper slips", "Raised pitch markers"],
+    "useCases": ["Street market planning", "Workshop seating", "Volunteer logistics"]
+  },
+  "entrypoint": "index.html",
+  "pages": [{"path": "index.html", "title": "Market Row | Saturday pitch plan"}],
+  "siteTheme": {"layout": "atlas", "css": "eidova.css", "fonts": []},
+  "documentation": {"setup": "SETUP.md", "design": "DESIGN.md"},
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original market planner and adapter",
+    "license": "MIT for original work. Open Design tokens retain Apache-2.0 terms.",
+    "authored": ["index.html", "market.js", "market.css", "eidova.css", "SETUP.md", "DESIGN.md", "LICENSE", "NOTICE.txt"],
+    "upstream": [{"source": "Open Design curated Miro fixture at design://eidova/design-systems/miro", "license": "Apache-2.0", "files": ["tokens.css"], "notices": ["UPSTREAM-LICENSE", "NOTICE.txt"]}],
+    "assets": [],
+    "retainedNotices": ["LICENSE", "UPSTREAM-LICENSE", "NOTICE.txt"],
+    "redistributionNotes": "Include the original MIT and upstream Apache licenses with the credits. The market symbol is drawn inline and fonts resolve locally."
+  },
+  "files": ["index.html", "market.js", "market.css", "eidova.css", "tokens.css", "SETUP.md", "DESIGN.md", "LICENSE", "UPSTREAM-LICENSE", "NOTICE.txt"]
+}

@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "resend",
+  "title": "Resend",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Before Open",
+    "audience": "Newsletter editors checking subject and preview text",
+    "purpose": "Preview the same email subject and opening line at three inbox widths before sending a newsletter.",
+    "primaryAction": "Edit the subject and compare how much of the preview fits"
+  },
+  "design": {
+    "summary": "A frosted editing desk pairs a narrow composition form with a live inbox. An orange folded envelope and thin rules frame each simulated message.",
+    "composition": [
+      "Envelope masthead",
+      "Message fields",
+      "Width selector",
+      "Inbox sample",
+      "Truncation report"
+    ],
+    "typography": {
+      "body": "Inter,-apple-system,system-ui,\"Segoe UI\",Arial,sans-serif",
+      "display": "\"ABC Favorit\",Inter,system-ui,sans-serif"
+    },
+    "palette": {
+      "paper": "#ffffff",
+      "ink": "#111111",
+      "surface": "#f6f6f6",
+      "rule": "#c8cdd1",
+      "muted": "#55595c",
+      "action": "#151515",
+      "on": "#ffffff"
+    },
+    "materials": [
+      "Frosted outlines",
+      "Dark glass",
+      "Orange fold"
+    ],
+    "useCases": [
+      "Newsletter editing",
+      "Subject line testing",
+      "Inbox previews"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Before Open | Newsletter editing"
+    }
+  ],
+  "files": [
+    "index.html",
+    "styles.css",
+    "script.js",
+    "eidova.css",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE.txt",
+    "CATALOG.txt"
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Open Design contributors, bundled Resend design system. Adapted colours, materials and font stacks.",
+        "license": "Apache-2.0 per bundled catalog, supplied terms retained",
+        "files": [],
+        "notices": [
+          "CATALOG.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "CATALOG.txt",
+      "LICENSE.txt"
+    ],
+    "redistributionNotes": "Retain CATALOG.txt, LICENSE.txt. The Before Open interface, illustration and interactions are original."
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "lumen-dark",
+  "title": "Lumen Dark",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Bellmetal",
+    "audience": "Music students comparing the notes in a single bell strike",
+    "purpose": "Explore how five decaying tones combine into a bell sound.",
+    "primaryAction": "Strike a model bell, isolate a partial and compare the waveforms."
+  },
+  "design": {
+    "summary": "A suspended brass bell glows against a dark stage. Five partials fan out from it and can be heard together or one at a time.",
+    "composition": [
+      "Pair the bell with the listening controls and put six tone choices beneath the drawing.",
+      "Show a graph of the first 30 milliseconds with the explanation for the chosen tone. Finish with a short listening exercise.",
+      "Eidova opens with a centred charcoal stage, a wide preview and a bank of actions. The catalog alternates broad featured records with pairs of smaller ones. Setup notes and links sit in a raised footer."
+    ],
+    "typography": {
+      "body": "system-ui,sans-serif",
+      "display": "system-ui,sans-serif"
+    },
+    "palette": {
+      "background": "#fafafa",
+      "ink": "#1c1a13",
+      "surface": "#eee",
+      "muted": "#444",
+      "rule": "#aaa",
+      "action": "#e9b340",
+      "actionInk": "#211b10"
+    },
+    "materials": [
+      "Burnished brass",
+      "Dark listening room",
+      "Wave trace"
+    ],
+    "useCases": [
+      "Music classes",
+      "Acoustics exhibits",
+      "Interactive listening guides"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Bellmetal | Five notes in a single strike"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 837,
+      "sha256": "bed5974688634ffbce56b6e0127522b2aa2860b62a8a03abd7fa22d53a08de81",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1131,
+      "sha256": "a933d1b43dcf8231562e6053c3a662aad8bc476eb538cf2611b36f62719b56a9",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 521,
+      "sha256": "0e2d52393db72892d69c4d6d7b08781f6bbb0a8a458abd3a570b0db5586ad39e",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 4599,
+      "sha256": "7c259f32d4a6e382fc25be6dc9d8674ff796287dd52b2d9b39ef7bae6d6d9c04",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 4300,
+      "sha256": "ec27e04fdf5c3acb4f8fc2d79d6f57b31a10dabf0b186471d673475c031c6c12",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3166,
+      "sha256": "701a3e8d9e47c7dcce37a298398de4fc20b9eba23707bd870f8ea126e0439750",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/LICENSE",
+      "bytes": 1070,
+      "sha256": "5546dea80062ab23224f8f2dcc84792f9a584998763b66f487cf3904ee249777",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 6048,
+      "sha256": "45c5761480a460348390ab7722c75ae4c8ade51733c2d3913e6c5ccfbb40465d",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 4055,
+      "sha256": "59a4eac92eab39b7149962ab375a531a773eebdc243628130daa77a876bf060f",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 2876,
+      "sha256": "31667b59848189bcf40d9a9ce60cb86912e0443a8f1602b68861d2eae0391b4c",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "tokens.css",
+      "bytes": 1294,
+      "sha256": "9e0768a3a78f8eb6fad60cae7367ba496a298fa31021c569922b75d9635db1a9",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original writing, diagrams and code",
+    "license": "MIT for authored work",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "Eidova registry Lumen Dark kit and the matching catalog mode definitions",
+        "license": "MIT",
+        "files": [
+          "original/tokens.css",
+          "tokens.css"
+        ],
+        "notices": [
+          "original/LICENSE"
+        ],
+        "note": "The Lumen Dark HTML kit tokens are retained verbatim in original/tokens.css with the registry MIT terms. Active tokens.css uses the supplied catalog appearances. The instrument, wave plot and local synthesis are original."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "original/LICENSE"
+    ],
+    "redistributionNotes": "Preserve the listed notices with Bellmetal. The illustrations and interaction code are original to this edition."
+  },
+  "revision": "e480f138b7be237b12a58d97ad75201d0fb855fc16b89a6b63a6471cf9b316b6",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 9081,
+    "sha256": "27c8a414543543ca5e14c6e4efe14c48237699f70fb06c79dd72ea4e90d0b11f",
+    "mimeType": "application/gzip"
+  }
+}

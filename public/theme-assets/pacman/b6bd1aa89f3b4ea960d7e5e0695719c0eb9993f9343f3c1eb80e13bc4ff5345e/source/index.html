@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parcel Plunge | Parcel catching game</title>
+<meta name="description" content="Catch twelve falling deliveries by moving a cart between five loading bays in timed or step play.">
+<link rel="stylesheet" href="styles.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<header><strong>Parcel Plunge</strong><a href="#how">How to play</a></header><main><section class="hall"><h1>Catch the parcels</h1>
+<div id="floor" role="img" aria-label="Five delivery bays"><div class="lanes"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div><svg id="box" viewBox="0 0 80 70" aria-hidden="true"><path fill="#ff71ad" d="M6 6H74V64H6Z"/><path fill="#ffcc00" d="M34 6H46V64H34ZM6 22H74V33H6Z"/><path fill="#fff7d6" d="M50 42H68V54H50Z"/></svg><svg id="cart" viewBox="0 0 100 62" aria-hidden="true"><path fill="#ffcc00" d="M2 0H13V23H87V0H98V36H2Z"/><path fill="#fff7d6" d="M14 39H32V57H14ZM68 39H86V57H68Z"/></svg></div>
+<div class="arrows"><button id="left">← Left</button><button id="right">Right →</button></div></section>
+<section id="how"><h2>Loading bay</h2><p>Use arrow keys or buttons to move the cart.</p><div class="score"><span>Caught <b id="caught">0</b></span><span>Left <b id="remaining">12</b></span></div><p id="message" role="status"></p>
+<label>Play mode<select><option value="timed">Timed</option><option value="step">Step by step</option></select></label><button id="play">Start round</button><button id="restart">Restart</button>
+<details><summary>Round rules</summary><p>Each parcel falls six floors. Line up the cart before it lands. There are twelve parcels per round. Step mode waits for you to press Next floor. Switching modes pauses the clock.</p></details></section></main>
+<noscript>Enable JavaScript for the interactive controls.</noscript>
+</body>
+</html>

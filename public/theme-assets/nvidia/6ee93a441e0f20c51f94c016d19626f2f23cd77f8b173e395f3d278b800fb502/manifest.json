@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "id": "nvidia",
+  "title": "NVIDIA",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Drop Study",
+    "audience": "Physics students comparing small paper parachutes",
+    "purpose": "Explore the relationship between mass, canopy area and terminal speed for a toy parachute.",
+    "primaryAction": "Change the mass and area and keep a speed reading for comparison."
+  },
+  "design": {
+    "summary": "A bold white title and two sliders face a gridded cutaway of a paper canopy and a small cube. Green outlines identify the moving parts.",
+    "composition": [
+      "The dark workbench shows the estimated speed beside the model.",
+      "A white band compares two readings. A final dark section states the assumptions.",
+      "The host has a black navigation strip with a narrow signal edge. A split introduction opens onto a full-width index with a wide first record and three compact columns below it. Setup gets its own contrasting band."
+    ],
+    "typography": {
+      "body": "\"NVIDIA-EMEA\",Arial,Helvetica,sans-serif",
+      "display": "\"NVIDIA-EMEA\",Arial,Helvetica,sans-serif"
+    },
+    "palette": {
+      "background": "#fff",
+      "ink": "#000",
+      "surface": "#eee",
+      "muted": "#444",
+      "rule": "#777",
+      "action": "#345b00",
+      "actionInk": "#fff"
+    },
+    "materials": [
+      "Black plotting grid",
+      "Green contour lines",
+      "White comparison strip"
+    ],
+    "useCases": [
+      "Physics workshops",
+      "Toy model comparisons",
+      "Interactive engineering diagrams"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Drop Study | Paper parachutes"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 681,
+      "sha256": "08c25a45a4c1be74e058e41ec9c9acabee34dffc3496f21f9d5c9a8a5f491ad1",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1131,
+      "sha256": "a933d1b43dcf8231562e6053c3a662aad8bc476eb538cf2611b36f62719b56a9",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 508,
+      "sha256": "3e26067d562660135cb9c96c3e15e0082d4d452f6b7e9dcbbb455f0ea6a569a3",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 495,
+      "sha256": "0889b377212747dc3e8188ee44d0b91214d218deb2453dc231b5dd28c12382cb",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 6143,
+      "sha256": "260a04f2cccc6c9d8d6f8208c22ad37c815f3900a406290e0c8b020e5b738150",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 2730,
+      "sha256": "6c690c3b9f49c56e7cd8cfc0754d391da432569cb0b30f80a314af65c1dcd6bb",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3272,
+      "sha256": "31151f10963ac4aa760fba7409f083bd41f0368b6ee2faa940e425b27dced317",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 8772,
+      "sha256": "f52e339a6337ff4907f1e3a1b7b74679ce9b833d9c4b5ec347ba7d6574b7e820",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 1591,
+      "sha256": "d65abf10a48824fd5cc250587736c8ea9f3fdb88e556ca048ed593bee79251ef",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 2068,
+      "sha256": "c63b0a1bddfae3eed5e4d7855547aed4aba76d52602ab5f9f1742394bd4e9d68",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original writing, diagrams and code",
+    "license": "MIT for authored work, bundled terms for original/tokens.css",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "OpenDesign bundled NVIDIA system in content/eidova/design-systems/nvidia",
+        "license": "Apache-2.0-labelled bundled terms with modified sections 6 and 9",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "THIRD_PARTY_NOTICES.txt",
+          "original/LICENSE"
+        ],
+        "note": "The supplied NVIDIA system token sheet is retained byte for byte. Active declarations use matching signals and the documented local type fallback."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "original/LICENSE"
+    ],
+    "redistributionNotes": "Preserve the listed notices with Drop Study. The illustrations and interaction code are original to this edition."
+  },
+  "revision": "6ee93a441e0f20c51f94c016d19626f2f23cd77f8b173e395f3d278b800fb502",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 13219,
+    "sha256": "2d13751bc78ef8d7f7eba738d80e1e2f19eb6b3c5ea1e88d76fdcd60de2c9506",
+    "mimeType": "application/gzip"
+  }
+}

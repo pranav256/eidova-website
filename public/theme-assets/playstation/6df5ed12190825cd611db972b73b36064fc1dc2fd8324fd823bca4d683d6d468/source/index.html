@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Floe Shift | Ice puzzles</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+<header><strong>Floe Shift</strong><label>Course<select id="course"><option>1. Inlet</option><option>2. Channel</option><option>3. Basin</option></select></label></header>
+<main><section><h1>Land on gold</h1><p>Glide until a wall stops you. Stop on the gold circle to win.</p>
+<div class="moves"><label for="direction">Direction</label><select id="direction"><option value="6">Down</option><option value="-6">Up</option><option value="-1">Left</option><option value="1">Right</option></select><button id="go">Glide</button></div>
+<output id="status"></output><button id="reset">Reset course</button></section>
+<figure><div id="rink" role="application" tabindex="0" aria-label="Ice rink. Use arrow keys to glide." aria-describedby="map"><svg viewBox="0 0 360 360" aria-hidden="true"><defs><pattern id="ice" width="60" height="60" patternUnits="userSpaceOnUse"><path fill="var(--ice)" stroke="#7fb8dd" d="M0 0H60V60H0Z"/><path d="M3 21 20 4M9 25 30 4M37 55 55 37" stroke="var(--snow)" stroke-width="2" opacity=".6"/></pattern><g id="block"><path fill="var(--blue)" d="M-27 21V-15L-14-27H19L27-15V18L18 28H-18Z"/><path fill="#5287b8" d="M-27 14V-15L-14-27H19L27-15 17 14Z"/><path fill="#396b9f" d="M17 14 27-15V18L18 28Z"/><path fill="var(--snow)" d="M-27-15-14-27H19L27-15 11-18 3-12-12-17Z"/></g></defs>
+<rect width="360" height="360" fill="url(#ice)"/><g id="rocks"></g><g id="goal"><circle r="25" fill="var(--goal)" stroke="#754a13" stroke-width="2"/><circle r="17" stroke="#986324" fill="none" stroke-width="3"/></g>
+<g id="skater"><ellipse cy="19" rx="19" ry="5" fill="#6595b3"/><path d="M-14 17H3M9 16H17" stroke="#091632" stroke-width="4" stroke-linecap="round"/><path fill="#0a3665" d="M-12-4H10L18 14H8L1 8-4 16H-13Z"/><circle cy="-10" r="13" fill="#fbf1e6" stroke="#091632" stroke-width="2"/><path d="M-13-11Q-12-28 4-24Q13-22 14-11Z" fill="#18549a"/><path d="M-11 0 13 1M-7 0-21-7" stroke="#cd3c26" stroke-width="6" stroke-linecap="round"/><path d="M3-8v3M9-8v3" stroke="#111" stroke-width="2"/></g></svg></div><figcaption>Focus the rink and use the arrow keys.</figcaption><span id="map"></span></figure></main>
+</body>
+</html>

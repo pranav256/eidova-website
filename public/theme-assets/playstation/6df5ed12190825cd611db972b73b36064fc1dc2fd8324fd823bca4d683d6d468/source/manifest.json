@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "id": "playstation",
+  "title": "Eidova PlayStation",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Floe Shift",
+    "audience": "Players who enjoy short spatial puzzles",
+    "purpose": "Guide a skater to a gold landing circle on three frozen courses.",
+    "primaryAction": "Choose a direction and glide until the next wall."
+  },
+  "design": {
+    "summary": "A frost-blue rink with angular ice formations faces a black control console. Pick a direction and glide until the next wall stops you.",
+    "composition": [
+      "A gold double circle marks the finish and a scarf identifies the skater. The rink occupies six rows and six columns.",
+      "The player chooses a course and a direction or uses arrow keys on the rink. The move counter only advances for a successful glide.",
+      "The host sets a narrow dark rail alongside a broad selection stage. A second band pairs the catalog with a right-side console and stacked instructions."
+    ],
+    "typography": {
+      "body": "SST with Arial fallback",
+      "display": "SST bold with Arial fallback"
+    },
+    "palette": {
+      "background": "#000000",
+      "surface": "#101923",
+      "ink": "#ffffff",
+      "muted": "#cccccc",
+      "rule": "#4e6476",
+      "action": "#0070cc",
+      "action-ink": "#ffffff"
+    },
+    "materials": [
+      "Console black",
+      "Blue enamel",
+      "White ice"
+    ],
+    "useCases": [
+      "Puzzle clubs",
+      "Short breaks",
+      "Spatial reasoning"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Floe Shift | Ice puzzles"
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original work",
+    "license": "MIT for original work. Inter is OFL-1.1. All upstream notices are retained.",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "eidova.css",
+      "DESIGN.md",
+      "README.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/draft-baseline-playstation",
+        "license": "MIT baseline and Apache-2.0 catalog",
+        "files": [
+          "fonts.css",
+          "original/tokens.css"
+        ],
+        "notices": [
+          "LICENSE.txt",
+          "NOTICE.txt",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/Template-MIT.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/original/LICENSE",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt"
+        ],
+        "note": "The PlayStation system palette is retained at original/tokens.css. Its catalog includes the Apache-2.0 license in licenses/original/LICENSE. No affiliation with the named brand is implied."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "@fontsource/inter/files/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "@fontsource/inter/files/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "@fontsource/inter/files/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/Template-MIT.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt"
+    ],
+    "redistributionNotes": "Keep all included licenses, notices and credits with the source."
+  },
+  "files": [
+    "DESIGN.md",
+    "LICENSE.txt",
+    "NOTICE.txt",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "eidova.css",
+    "fonts.css",
+    "index.html",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/Template-MIT.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "original/tokens.css",
+    "script.js",
+    "styles.css"
+  ]
+}
