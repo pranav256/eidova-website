@@ -1,0 +1,20 @@
+{
+  "schemaVersion":1,"id":"recent-cv7a3zm","title":"Eidova Object Broadcast","classification":"website","status":"implemented",
+  "concept":{"name":"Night Disc","audience":"Beginning skywatchers and astronomy classes","purpose":"Connect the illuminated fraction of the Moon with its position in a mean lunar cycle.","primaryAction":"Move the dial through a lunar cycle and compare the quarter phases."},
+  "design":{
+    "summary":"A textured lunar disc sits in a black field between a phase name and an illuminated fraction. A calibrated ring and a short strip of controls give the viewer a way to explore the cycle.",
+    "composition":["A narrow station header","A central disc flanked by two readouts","A phase ruler above expandable observation notes","An alternating wide and narrow catalog sequence on Eidova"],
+    "typography":{"body":"Inter with Arial fallback","display":"Inter variable at weight 450","mono":"Space Mono"},
+    "palette":{"background":"#000000","surface":"#121212","foreground":"#eeeeee","secondaryText":"#bbbbbb","accent":"#eeeeee","accentText":"#000000","border":"#747474","focus":"#a4b8ff"},
+    "materials":["Black instrument panel","Grained moon surface","Graduated ring","Fine gray dividers"],"useCases":["Astronomy lessons","Interactive exhibits","Monochrome archives"]
+  },
+  "entrypoint":"index.html","pages":[{"path":"index.html","title":"Night Disc | Explore lunar phases"}],
+  "files":["index.html","styles.css","phase.js","eidova.css","README.md","DESIGN.md","NOTICE.txt","LICENSE","assets/LICENSE.Inter.txt","assets/LICENSE.SpaceMono.txt","assets/inter.woff2","assets/space-mono-latin-400-normal.woff2"],
+  "siteTheme":{"layout":"editorial","css":"eidova.css","fonts":["assets/inter.woff2","assets/space-mono-latin-400-normal.woff2"]},"documentation":{"setup":"README.md","design":"DESIGN.md"},
+  "provenance":{
+    "author":"Eidova contributors (AI-assisted)","license":"MIT","authored":["index.html","styles.css","phase.js","eidova.css","README.md","DESIGN.md","NOTICE.txt"],
+    "upstream":[{"source":"Eidova Object Broadcast. A prior palette and type study referencing Prekesh Chavda's portfolio.","url":"https://recent.design/i/cv7a3zm-prekesh-chavda-portfolio","license":"MIT for the supplied adaptation","files":[],"notices":["LICENSE","NOTICE.txt"]}],
+    "assets":[{"path":"assets/inter.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"assets/LICENSE.Inter.txt","source":"https://github.com/rsms/inter"},{"path":"assets/space-mono-latin-400-normal.woff2","author":"The Space Mono Project Authors","license":"OFL-1.1","notice":"assets/LICENSE.SpaceMono.txt","source":"https://github.com/googlefonts/spacemono"}],
+    "retainedNotices":["LICENSE","NOTICE.txt","assets/LICENSE.Inter.txt","assets/LICENSE.SpaceMono.txt"],"redistributionNotes":"Keep both font licenses and the original MIT notice with the viewer."
+  }
+}

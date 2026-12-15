@@ -1,0 +1,53 @@
+/* Hallmark · Stillwater · identification game · each fish is an answer. */
+/* Keep the marks crisp above the reflections. */
+:root { --face:Arial,Helvetica,sans-serif; --script:Georgia,serif; --fin:#c6e5f1; --milk:#fffef3; --coal:#1c2a3b; --red:#e64020; --gold:#f7b733; --glass:#062d6c87; --reflection:#85eafa62; --shade:#03266e88; --paper:#f0f8fb; --text:#102d4d; --clear:transparent }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0; background:radial-gradient(ellipse at 52% 34%,var(--blue),var(--deep) 68%); color:var(--ink); font:1.1rem/1.55 var(--face) }
+header,.question,.waterline,#log { margin:auto; width:min(90%,72rem) }
+header,.waterline { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:.5rem; padding:1.1rem 0 }
+header b { font-size:1.25rem; letter-spacing:-.04em }
+a,button { font:inherit; color:inherit; min-height:3rem; cursor:pointer }
+a { display:inline-flex; align-items:center; text-underline-offset:.3em }
+header a,#next { padding:.6rem 1.25rem; border-radius:3rem; background:var(--glass); border:.08rem solid var(--line); text-decoration:none }
+a:hover,#next:hover { text-decoration:underline }
+button:enabled:active { transform:scale(.98) }
+:focus-visible { outline:.2rem solid currentColor; outline-offset:.18rem }
+.question { text-align:center }
+h1,h2 { font:italic clamp(3.3rem,8vw,7rem)/1.08 var(--script); margin:.1em 0; letter-spacing:-.06em; min-width:0; overflow-wrap:break-word; text-wrap:balance }
+p { margin:0; text-wrap:balance }
+#clue { font-size:clamp(1.2rem,2.3vw,1.7rem) }
+.library { position:absolute }
+#pond { position:relative; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); align-items:center; padding-inline:4%; gap:1%; isolation:isolate; width:min(100%,88rem); margin:1rem auto; min-height:clamp(18rem,30vw,28rem); scroll-margin-top:13rem }
+#pond::before,#pond::after { content:''; position:absolute; inset:0 6%; border-radius:50%; z-index:-1; background:repeating-radial-gradient(ellipse at 27% 48%,var(--clear) 0 4rem,var(--line) 4.12rem,var(--clear) 4.32rem 5.6rem); transform:rotate(-6deg); opacity:.55 }
+#pond::after { transform:rotate(12deg) scaleX(-1); background:radial-gradient(ellipse at 30% 54%,var(--reflection),var(--clear) 46%),repeating-radial-gradient(ellipse at 42% 52%,var(--clear) 0 2.5rem,var(--reflection) 2.64rem,var(--clear) 2.8rem 6rem) }
+#pond button { padding:.6rem; border-radius:50%; background:none; border:.14rem solid var(--clear); display:grid; place-items:center; gap:.5rem }
+#pond button:enabled:hover,#pond .found { border-color:var(--cyan); background:var(--line) }
+#pond button:disabled { cursor:default; opacity:1 }
+#pond button:disabled:not(.found) { opacity:.57 }
+#pond svg { width:100%; display:block; filter:drop-shadow(0 1.6rem .6rem var(--shade)); transform:rotate(-15deg) }
+#pond button:nth-child(2) { margin-top:19% }
+#pond button:nth-child(2) svg { transform:rotate(16deg) scaleX(-1) }
+#pond button:last-child svg { transform:rotate(21deg) }
+#pond span { display:grid; place-items:center; width:2.9rem; height:2.9rem; background:var(--glass); border:.08rem solid var(--line); border-radius:50%; z-index:1 }
+.rays { stroke:var(--deep); stroke-width:1.6; opacity:.4; fill:none }
+.eyes,.coal { fill:var(--coal) }
+.red { fill:var(--red) }
+.gold { fill:var(--gold) }
+.waterline { border-top:.08rem solid var(--line); min-height:6rem; margin-bottom:2rem }
+#next { background:var(--ink); color:var(--deep) }
+#next:focus-visible { outline-color:var(--ink) }
+#log { padding:clamp(1.5rem,5vw,4rem); margin-bottom:4rem; display:grid; grid-template-columns:1fr 1.3fr; gap:2rem; background:var(--paper); color:var(--text); border-radius:2rem }
+h2 { font-size:clamp(2.45rem,5vw,4.6rem) }
+ol { margin-block:1rem; padding-left:1.3rem }
+li { margin-bottom:.75rem }
+@media(prefers-color-scheme:dark) { :root { --paper:#092e63; --text:#e9f5ff; --blue:#164da4; --deep:#082b67 } }
+@media(max-width:44rem) {
+  #pond,#log { grid-template-columns:minmax(0,1fr); gap:.55rem }
+  #pond::before,#pond::after { inset:0 15% }
+  #pond button { width:min(85%,20rem); grid-template-columns:minmax(0,1fr) auto; border-radius:5rem; padding:.35rem .75rem }
+  #pond button:nth-child(2) { margin:0; justify-self:end }
+  #pond button:nth-child(2) svg { transform:scaleX(-1) rotate(-6deg) }
+  #pond button:first-child svg,#pond button:last-child svg { transform:rotate(6deg) }
+  .waterline { justify-content:center; text-align:center; margin-bottom:.6rem }
+}

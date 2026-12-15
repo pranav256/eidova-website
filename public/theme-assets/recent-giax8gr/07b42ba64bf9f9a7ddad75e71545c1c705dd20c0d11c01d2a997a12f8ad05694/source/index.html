@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Enter a start time and interval to list each run in UTC, including the ones that fall after midnight."><title>Run sheet | Minute Relay</title>
+  <link rel="stylesheet" href="relay.css">
+</head>
+<body>
+  <header><strong>Minute Relay</strong><a href="#how">How it works ↓</a></header>
+  <main>
+    <h1>Run sheet<span>.</span></h1>
+    <p>Check when a repeating job crosses midnight.</p>
+    <div class="desk">
+      <form>
+        <h2>Set the interval</h2>
+        <label>First run (UTC)<input id="time" type="time" value="22:30" required></label>
+        <label>Minutes apart<input id="gap" type="number" min="1" max="1440" required value="30"></label>
+        <label>Total runs<input id="runs" type="number" min="2" max="24" required value="6"></label>
+        <div class="actions"><button type="submit">Calculate times</button><button type="button">Reset</button></div>
+      </form>
+      <section aria-labelledby="preview">
+        <h2 id="preview">Schedule preview</h2>
+        <output aria-live="polite"></output>
+        <ol></ol>
+      </section>
+    </div>
+    <section id="how">
+      <h2>How it works</h2>
+      <p>The first run counts toward the total. Use intervals from 1 to 1,440 minutes and choose 2 to 24 runs. A day starts at 00:00 UTC.</p>
+      <p>Try 23:50 with a 25-minute interval. The second run lands at 00:15 on day two. This calculator previews times locally. It schedules no jobs.</p>
+    </section>
+  </main>
+  <footer><span>Minute Relay</span><a href="#time">Edit first run ↑</a></footer>
+  <script>
+    const form = document.querySelector('form');
+    const output = document.querySelector('output');
+    const list = document.querySelector('ol');
+    const pad = n => String(n).padStart(2, '0');
+    function calculate() {
+      const first = form.elements.time.valueAsNumber / 60000;
+      const interval = form.elements.gap.valueAsNumber;
+      const runs = form.elements.runs.valueAsNumber;
+      list.replaceChildren();
+      for (let i = 0; i < runs; i++) {
+        const minutes = first + i * interval;
+        const row = document.createElement('li');
+        const clock = document.createElement('time');
+        clock.textContent = `${pad(Math.floor(minutes / 60) % 24)}:${pad(minutes % 60)}`;
+        row.append(`Day ${Math.floor(minutes / 1440) + 1}`, clock);
+        list.append(row);
+      }
+      output.value = `${runs} runs · ${interval * (runs - 1)} minutes elapsed`;
+    }
+    form.addEventListener('input', () => {
+      list.replaceChildren();
+      output.value = 'Calculate times to update this preview.';
+    });
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      calculate();
+    });
+    form.querySelector('button[type=button]').addEventListener('click', () => {
+      form.reset();
+      calculate();
+    });
+    calculate();
+  </script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>First stars | Hush Hill</title><link rel="stylesheet" href="sky.css"><meta name="description" content="Compare day, dusk and night above Hush Hill Observatory. Follow the observing notes to sketch the ridge and look for the first stars."></head>
+<body>
+<header><strong>Hush Hill Observatory</strong><a href="#visit">Your first visit ↓</a></header>
+<main>
+  <section>
+    <h1>First stars</h1>
+    <fieldset><legend>Choose a sky</legend>
+      <label><input type="radio" name="sky" id="day">Day</label>
+      <label><input type="radio" name="sky" id="dusk" checked>Dusk</label>
+      <label><input type="radio" name="sky" id="night">Night</label>
+    </fieldset>
+    <svg viewBox="0 0 1200 370" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A cream observatory at the crest of a wooded ridge beneath a changing sky">
+      <defs><pattern id="stars" width="183" height="103" patternUnits="userSpaceOnUse"><path fill="#fff" d="M40 14l2 4 4 2-4 1-2 5-1-5-5-1 5-2Z"/><circle cx="121" cy="63" r="2" fill="#fff"/></pattern><pattern id="trees" width="52" height="74" patternUnits="userSpaceOnUse"><path d="M0 74L11 21 22 74 34 0 52 74" fill="#33432f"/></pattern></defs>
+      <path class="stars" d="M0 0H1200V290H0Z" fill="url(#stars)"/>
+      <circle class="sun" cx="773" cy="176" r="70" fill="#ffe5a7"/>
+      <path class="moon" fill="#f2eee9" d="M436 28a55 55 0 1 0 58 76 58 58 0 0 1-58-76"/>
+      <path fill="#414f66" d="M0 75L170 148 330 84 694 249 1000 98 1200 36V370H0Z"/>
+      <path fill="#253948" d="M0 201L214 120 520 273 827 198 1200 119V370H0Z"/>
+      <g transform="translate(512 110)"><path fill="#efc993" d="M0 134V76a78 76 0 0 1 156 0v58Z"/><path fill="#b07a53" d="M92 1Q140 27 124 136H156V76Q156 12 92 1"/><path stroke="#101726" stroke-width="8" d="M-5 78H161M78 1Q130 25 112 78"/><path fill="#101726" d="M74 132V93H98V132M22 110V93H49V110Z"/><path stroke="#101726" stroke-width="16" d="M104 45L171 9"/></g>
+      <path fill="url(#trees)" d="M0 148H300V222H0ZM900 148H1200V222H900Z"/>
+      <path fill="#33432f" d="M0 220H300Q600 300 900 220H1200V370H0Z"/>
+      <path fill="#182921" d="M0 359Q610 111 1200 359V370H0Z"/>
+      <path fill="#997958" d="M588 236Q716 243 596 290T620 370H501Q403 334 565 285T588 236"/>
+    </svg>
+    <div class="notes" aria-live="polite">
+      <p class="day-note">Daylight · Find the dome and follow the bend in the path. Sketch the ridgeline while you can see the trees.</p>
+      <p class="dusk-note">Dusk · Look away from the sunset. The first bright points appear in the deeper blue above the ridge.</p>
+      <p class="night-note">Night · Give your eyes time to adjust. Compare the faint stars near the moon with those across the valley.</p>
+    </div>
+  </section>
+  <details id="visit"><summary>Your first visit</summary><p>Bring a warm layer, a pencil and a sheet of paper. Draw the same horizon three times. Add a dot for every new light and check again in ten minutes to see which ones moved.</p></details>
+</main><footer>Hush Hill is an illustrated observing exercise. The sky is fictional.</footer>
+</body></html>

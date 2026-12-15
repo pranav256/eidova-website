@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Reef Flip | Rock pool puzzles</title>
+  <meta name="description" content="Open all nine anemones in three rock pool puzzles. Each press flips one anemone and its neighbours above, below, left and right.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><strong>Reef Flip</strong><a href="#pool">Rock pool</a><a href="#rules">How to play</a></header>
+  <main>
+    <section id="pool">
+      <div class="lead"><h1>Open all nine</h1><p class="intro">Press an anemone to flip it and its neighbours above, below, left and right.</p></div>
+      <div id="shore">
+        <svg class="water" viewBox="0 0 600 600" aria-hidden="true">
+          <defs>
+            <path id="rim" d="M62 53C151-17 205 43 289 35S533-28 563 103Q583 186 561 244C534 334 642 427 552 538C494 609 394 549 319 568C163 610 12 577 29 452C42 356-17 347 27 261C63 191-2 112 62 53Z"/>
+            <pattern id="sand" width="53" height="63" patternUnits="userSpaceOnUse"><circle cx="13" cy="10" r="1.4"/><circle cx="21" cy="12" r="1"/><circle cx="44" cy="47" r="2"/></pattern>
+            <g id="bloom" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+              <path id="frond" d="M-10-11Q-18-23-13-42Q-8-53-4-42Q0-36-4-25Q2-42 10-39Q19-35 8-22L10-12Z" fill="var(--paper)"/>
+              <use href="#frond" transform="rotate(45)"/><use href="#frond" transform="rotate(90)"/><use href="#frond" transform="rotate(135)"/><use href="#frond" transform="rotate(180)"/><use href="#frond" transform="rotate(225)"/><use href="#frond" transform="rotate(270)"/><use href="#frond" transform="rotate(315)"/>
+              <circle r="19" fill="var(--coral)"/><circle r="9" fill="var(--paper)"/><path d="M-4 0Q0-6 4 0Q0 6-4 0Z" fill="currentColor"/>
+            </g>
+            <g id="bud" stroke="currentColor" stroke-width="2">
+              <path fill="var(--ink)" d="M-28 6Q-37-21-12-26Q12-37 26-15Q37 8 18 24Q-14 37-28 6Z"/>
+              <path d="M-21-9L-7-4M-15-18L-3-6M0-22L1-9M15-17L6-7M23-5L9-2M18 9L8 4M14 18L3 7M-1 22L-2 8M-16 15L-8 5M-21 5L-7 0" stroke="var(--paper)" fill="none" stroke-linecap="round"/>
+              <ellipse rx="6" ry="4" fill="var(--coral)"/>
+            </g>
+          </defs>
+          <use href="#rim" fill="var(--lagoon)"/><use href="#rim" fill="url(#sand)" opacity=".28"/>
+          <g stroke="var(--rock)" stroke-width="1.7" fill="none"><use href="#rim" transform="translate(20 20) scale(.93)"/><path d="M17 63Q49 7 111 11M488 579Q568 597 591 484M7 460Q-5 506 31 551M522 345Q484 358 461 365"/></g>
+        </svg>
+        <div id="grid" role="group" aria-label="Anemones by row and column"></div>
+      </div>
+      <div class="tools">
+        <label>Pool <select data-action="Choose pool"><option>Little Bay</option><option>Seal Rock</option><option>High Ledge</option></select></label>
+        <p id="count"></p><p role="status"></p>
+        <div><button id="hint" data-action>Show hint</button><button id="undo">Undo</button><button id="reset">Restart</button></div>
+      </div>
+    </section>
+    <section id="rules"><h2>How to play</h2><p>White arms mean open. Dark knots mean closed. A flip opens closed anemones and closes open ones. Try a corner first. Only the corner and its two neighbours flip. Open all nine at once to solve the pool.</p><a href="#pool">Back to the pool</a></section>
+  </main>
+</body>
+</html>

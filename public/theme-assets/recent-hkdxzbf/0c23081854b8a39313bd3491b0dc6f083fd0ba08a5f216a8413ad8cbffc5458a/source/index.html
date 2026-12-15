@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Missing Cases | Arrivals desk</title>
+  <meta name="description" content="Try matching an illustrated bag to a fictional airport's lost property records. Save a reference for the arrivals desk.">
+  <link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="belt.css"><script defer src="arrivals.js"></script>
+</head>
+<body>
+  <header><a href="#search" class="wordmark"><svg viewBox="0 0 48 44" aria-hidden="true"><path d="M1 21L18 17L29 1H34L29 15L45 11L47 16L28 23L25 41H20L18 26L6 30Z"/></svg>Missing Cases</a><nav aria-label="Arrivals"><a href="#board">Found bags</a><a href="#desk">Desk instructions</a></nav></header>
+  <main>
+    <section id="search">
+      <div class="finder">
+        <h1>Find your bag</h1><p class="intro">Match a bag at fictional Westmere Airport.</p>
+        <form>
+          <label>Bag type<select id="type"><option value="">Any type</option><option>Suitcase</option><option>Holdall</option><option>Backpack</option></select></label>
+          <label>Colour<select id="colour"><option value="">Any colour</option><option>Blue</option><option>Red</option><option>Green</option></select></label>
+          <button data-action>Show matches</button><button data-action type="reset">View all bags</button>
+        </form>
+      </div>
+      <figure>
+        <svg viewBox="0 0 560 450" role="img" aria-labelledby="bag-name" id="case" data-colour="Blue" data-type="Suitcase">
+          <title id="bag-name">Blue suitcase</title>
+          <defs>
+            <linearGradient id="shell" x1="0" x2="1" y1="0" y2=".7"><stop stop-color="var(--highlight)"/><stop offset=".34" stop-color="var(--case)"/><stop offset="1" stop-color="var(--low)"/></linearGradient>
+            <pattern id="slats" width="33" height="10" patternUnits="userSpaceOnUse" patternTransform="skewX(-31)"><path fill="var(--belt)" d="M0 0H29V10H0Z"/></pattern>
+            <g id="rib"><path d="M0 0V180" stroke="var(--low)" stroke-width="15"/><path d="M-5 0V180" stroke="var(--highlight)" stroke-width="6"/></g>
+            <g id="wheel"><rect x="-10" y="-12" width="20" height="32" rx="10"/><circle cy="9" r="4" fill="var(--steel)"/></g>
+          </defs>
+          <path d="M0 300H560V450H0Z" fill="url(#slats)"/>
+          <ellipse cx="283" cy="376" rx="202" ry="22" opacity=".45"/>
+          <g class="suitcase" transform="translate(257 224) rotate(10)" stroke-linecap="round">
+            <path d="M-46-122V-191H51V-122" stroke="var(--steel)" fill="none" stroke-width="13"/><path d="M-45-191H50" stroke="var(--charcoal)" stroke-width="22"/>
+            <use href="#wheel" x="-77" y="145"/><use href="#wheel" x="90" y="145"/>
+            <rect x="-79" y="-134" width="226" height="272" rx="36" fill="var(--low)"/><rect x="-106" y="-131" width="229" height="274" rx="31" fill="var(--charcoal)"/>
+            <rect x="-118" y="-128" width="230" height="274" rx="31" fill="url(#shell)"/>
+            <g transform="translate(0 -85)"><use href="#rib" x="-78"/><use href="#rib" x="-40"/><use href="#rib" x="-2"/><use href="#rib" x="36"/><use href="#rib" x="74"/></g>
+            <path d="M112-50H129V48H112Z" fill="var(--steel)"/>
+          </g>
+          <g class="holdall"><path d="M160 229Q220-24 342 210" stroke="var(--charcoal)" stroke-width="22" fill="none"/><path d="M78 346L99 210Q104 158 179 167H377Q444 155 469 210L495 346Q282 390 78 346" fill="url(#shell)"/><ellipse cx="410" cy="267" rx="72" ry="96" fill="var(--low)"/><path d="M159 169L155 354M300 169L298 359" stroke="var(--charcoal)" stroke-width="24"/><path d="M101 213H345" stroke="var(--highlight)" stroke-width="6"/></g>
+          <g class="pack"><path d="M229 113Q246 3 311 106" stroke="var(--charcoal)" stroke-width="21" fill="none"/><rect x="117" y="78" width="307" height="294" rx="108" fill="var(--low)"/><path d="M158 356V173Q157 77 272 76T391 173V356Q271 393 158 356" fill="url(#shell)"/><rect x="185" y="195" width="183" height="136" rx="32" fill="var(--low)"/><path d="M190 230H364" stroke="var(--steel)" stroke-width="8"/></g>
+          <g transform="translate(315 128) rotate(-19)"><path d="M0 0H84L99 18V55H0Z" fill="var(--paper)"/><path d="M9 7V46M18 7V46M34 7V46M46 7V46M51 7V46M63 7V46" stroke="var(--charcoal)" stroke-width="4"/><circle cx="84" cy="26" r="6" fill="var(--charcoal)"/></g>
+        </svg>
+        <figcaption id="selected" aria-live="polite">W17. Blue suitcase</figcaption>
+      </figure>
+    </section>
+    <section id="board" aria-labelledby="board-title" tabindex="-1">
+      <div class="line"><h2 id="board-title">Found bags</h2><span id="count" role="status"></span></div>
+      <div class="columns" aria-hidden="true"><span>Ref</span><span>Bag</span><span>Found near</span></div>
+      <div id="matches"></div>
+      <p id="none" hidden>No bags match both details. Try a different colour or view all bags.</p>
+      <noscript>Enable JavaScript to search the sample register.</noscript>
+      <a href="#search">Change search</a>
+    </section>
+    <aside id="ticket" aria-labelledby="ref" hidden>
+      <h2 id="ref"></h2><p id="detail"></p><a href="#search">See bag illustration</a><button id="keep">Keep this reference</button>
+    </aside>
+    <section id="desk"><h2>At the desk</h2>
+      <div><p id="saved" role="status">Choose a bag to keep its reference here.</p><button hidden id="clear">Remove reference</button>
+      <p>In this exercise, take the reference to the attendant beside Exit C. Describe something inside the bag to help identify it.</p><p>The sample desk keeps one reference until you reload. It sends no claim.</p></div>
+    </section>
+  </main>
+  <footer>Westmere Airport training desk<a href="#search">Return to search</a></footer>
+</body>
+</html>

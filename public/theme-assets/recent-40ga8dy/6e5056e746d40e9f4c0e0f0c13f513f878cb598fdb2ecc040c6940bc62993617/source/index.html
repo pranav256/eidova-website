@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Write a sentence containing every English letter and see which letters are missing as you type.">
+  <title>All Twenty-Six | Pangram workshop</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header><b>All Twenty-Six</b><a href="#rules">What counts?</a></header>
+<main>
+  <h1>Use every letter</h1>
+  <p id="intro">Write a sentence that uses the whole alphabet.</p>
+  <div id="alphabet" aria-hidden="true"></div>
+  <div class="work">
+    <div>
+      <label for="draft">Your sentence</label>
+      <textarea id="draft" rows="3" spellcheck="false">Six bright foxes jump by a quiet pond.</textarea>
+      <div class="tools"><button id="example" data-primary>Try a pangram</button><button id="clear">Clear</button><button id="undo" disabled>Undo replacement</button></div>
+    </div>
+    <section role="status" aria-label="Alphabet coverage"><h2 id="count"></h2><p id="missing"></p></section>
+  </div>
+  <aside id="rules"><h2>What counts?</h2><p>A pangram uses all 26 letters at least once. Only the letters A to Z count here. Uppercase and lowercase work equally well. Spaces and punctuation are yours to play with.</p></aside>
+</main>
+</body>
+</html>

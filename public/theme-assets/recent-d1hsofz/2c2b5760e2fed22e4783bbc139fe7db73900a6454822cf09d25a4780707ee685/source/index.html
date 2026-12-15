@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tooth &amp; Turn | Gear ratios</title>
+  <link rel="stylesheet" href="gears.css"><script defer src="gears.js"></script>
+<meta name="description" content="Choose tooth counts for two gears, turn the driver and see how far the follower turns in the opposite direction."></head><body id="top">
+<header><a href="#top" class="mark">Tooth &amp; Turn</a><a href="#notes">How gears work</a></header>
+<main>
+  <div class="intro"><h1>Turn a gear.</h1><p>Choose two tooth counts. Move the slider to see how far the second wheel turns.</p></div>
+  <section aria-label="Gear simulator" class="bench">
+    <div class="tools">
+      <label>Driver teeth<select id="driver"><option>12</option><option selected>18</option><option>24</option><option>36</option></select></label>
+      <button type="button" id="swap">Swap gears</button>
+      <label>Follower teeth<select id="follower"><option>12</option><option>18</option><option>24</option><option selected>36</option></select></label>
+    </div>
+    <figure>
+      <svg viewBox="0 0 680 360" role="img" aria-label="The violet driver on the left meshes with the silver follower on the right. A white dot marks each wheel’s position.">
+        <defs>
+          <linearGradient id="violet" x2=".82" y2="1"><stop stop-color="#f3dfff"/><stop offset=".24" stop-color="#b78cff"/><stop offset=".5" stop-color="#8051d3"/><stop offset=".72" stop-color="#573a88"/><stop offset="1" stop-color="#dec4ff"/></linearGradient>
+          <linearGradient id="silver" x2=".5" y2="1"><stop stop-color="#f2f3f4"/><stop offset=".4" stop-color="#9e9bb0"/><stop offset=".68" stop-color="#605d77"/><stop offset="1" stop-color="#c6c3ff"/></linearGradient>
+          <radialGradient id="disc"><stop stop-color="#56446d"/><stop offset=".54" stop-color="#171321"/><stop offset=".93" stop-color="#322942"/><stop offset="1" stop-color="#0b0a0f"/></radialGradient>
+          <g id="axle"><circle r="22" fill="url(#silver)"/><circle r="16" fill="#0b0a0f" stroke="#665580" stroke-width="3"/><path d="M-9 0H9" stroke="#c6c3ff" stroke-width="4"/></g>
+          <g id="body"><circle r="1" fill="url(#disc)"/><circle r=".89" fill="none" stroke="#e3d9ff" opacity=".4" stroke-width=".045" stroke-dasharray=".012 .075"/></g>
+        </defs>
+        <g id="left"><path fill="url(#violet)" stroke="#efdaff"/><use href="#body"/><use href="#axle"/><circle r="6" fill="white"/></g>
+        <g id="right"><path fill="url(#silver)" stroke="#dcdbff"/><use href="#body"/><use href="#axle"/><circle r="6" fill="white"/></g>
+      </svg>
+      <figcaption aria-live="polite"><span>Driver clockwise <b id="inputAngle">180°</b></span><span>Follower anticlockwise <b id="outputAngle">90°</b></span></figcaption>
+    </figure>
+    <div class="turn"><label for="angle">Turn the driver</label><input type="range" id="angle" min="0" max="720" value="180" step="1"><button type="button" id="reset">Reset</button></div>
+    <noscript>Enable JavaScript to turn the wheels.</noscript>
+  </section>
+  <section id="notes"><h2>How gears work</h2><div><p id="ratio">One turn of the driver gives the follower half a turn.</p><p>Divide the driver’s tooth count by the follower’s. Multiply by the driver angle to find the follower angle. The wheels turn in opposite directions because each tooth pushes its neighbour.</p><p>For a quick test, choose 12 and 36 teeth. Turn the driver through 360°. The follower should turn 120°.</p></div></section>
+</main><footer><a href="#top">Return to the gears</a><a href="NOTICE.txt">Credits</a></footer>
+</body></html>

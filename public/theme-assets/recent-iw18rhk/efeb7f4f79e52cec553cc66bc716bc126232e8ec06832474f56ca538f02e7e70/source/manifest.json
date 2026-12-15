@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-iw18rhk",
+  "title": "Eidova Restmode",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Rinse Key",
+    "audience": "People deciphering garment labels at home",
+    "purpose": "Explain a set of wash, dryer and iron symbols in plain language.",
+    "primaryAction": "Select three care marks to redraw a stitched label and read its instructions."
+  },
+  "design": {
+    "summary": "Mint radio selections change a drawn garment tag on a green cloth panel beside the controls.",
+    "composition": [
+      "Three ruled choice groups",
+      "Wide cloth field with an angled tag",
+      "Expandable symbol reference",
+      "Stitched preview beside a compact Eidova heading"
+    ],
+    "typography": {
+      "body": "Arial, sans-serif",
+      "display": "Arial Medium",
+      "mono": "System monospace"
+    },
+    "palette": {
+      "background": "#ffffff",
+      "surface": "#a8e0cd",
+      "foreground": "#222222",
+      "secondaryText": "#606060",
+      "accent": "#156c60",
+      "accentText": "#ffffff",
+      "border": "#dddddd"
+    },
+    "materials": [
+      "Green fabric",
+      "Mint double stitching",
+      "Paper care label"
+    ],
+    "useCases": [
+      "Laundry references",
+      "Household guides",
+      "Symbol readers"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Rinse Key | Read a laundry label"
+    }
+  ],
+  "files": [
+    "index.html",
+    "cotton.css",
+    "label.js",
+    "eidova.css",
+    "README.md",
+    "DESIGN.md",
+    "NOTICE.txt",
+    "LICENSE",
+    "original/tokens.css"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "cotton.css",
+      "label.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-templates/recent-iw18rhk",
+        "license": "MIT for the supplied adaptation",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "NOTICE.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Keep all license files and NOTICE.txt with the design source and artwork."
+  }
+}

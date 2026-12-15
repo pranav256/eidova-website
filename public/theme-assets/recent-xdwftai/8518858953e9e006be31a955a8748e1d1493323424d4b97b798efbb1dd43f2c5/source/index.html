@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sky Hours | How long is a day?</title>
+  <link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head>
+<body id="top">
+<header><b>◒ Sky Hours</b><a href="#notes">How it works ↓</a></header><main><figure><svg viewBox="0 0 500 500" role="img" aria-label="Daylight fills the blue arc, with noon at the top"><defs><clipPath id="face"><circle cx="250" cy="250" r="183"/></clipPath><pattern id="shade" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6L6 0" stroke="#3e53dd" stroke-width="1.6"/></pattern></defs>
+ <circle cx="250" cy="250" r="215" fill="none" stroke="#dedfe5" stroke-width="18"/><circle id="arc" cx="250" cy="250" r="215" pathLength="1440" fill="none" stroke="#3e53dd" stroke-width="18"/>
+ <circle cx="250" cy="250" r="194" fill="none" stroke="#111" stroke-width="7" pathLength="96" stroke-dasharray=".1 .9"/>
+ <g clip-path="url(#face)"><rect id="sky" width="500" height="500" fill="#f0f2ff"/><circle id="sun" cx="250" cy="160" r="44" fill="#ffbd49"/><path d="M48 299L121 214 154 249 212 196 317 287 396 201 458 261V470H48Z" fill="url(#shade)"/><path d="M50 262L133 311 209 255 253 297 303 269 439 327V452H50Z" fill="#3e53dd"/><path d="M57 357L162 317 259 370 410 284 473 343V455H57Z" fill="#141a3e"/></g>
+ <g text-anchor="middle" font-family="monospace" font-size="15" fill="currentColor"><text x="250" y="18">NOON</text><text x="250" y="494">MIDNIGHT</text></g></svg><figcaption>Blue arc · daylight over 24 hours. The top label marks noon (NOON), halfway between sunrise and sunset in this model.</figcaption></figure>
+ <div id="settings"><h1>How long is a day?</h1><p>Move north or south to see how many hours the sun spends above the horizon.</p><output id="day" for="lat"></output>
+ <label for="lat">Latitude <b id="place"></b></label><input type="range" id="lat" min="-80" max="80" value="45"><div class="dates" role="group" aria-label="Solar season"><button value="23.44">June solstice</button><button value="0">Equinox</button><button value="-23.44">Dec solstice</button></div><button id="reset">Reset</button></div></main>
+ <details id="notes"><summary>How the dial works</summary><p>Earth’s tilt points the northern hemisphere toward the sun in June and away in December. At an equinox, the sun sits over the equator. This simplified model uses a flat horizon and ignores atmospheric bending. It measures daylight, including days when the sun never sets.</p></details>
+<noscript>Enable JavaScript to use Sky Hours.</noscript>
+</body>
+</html>

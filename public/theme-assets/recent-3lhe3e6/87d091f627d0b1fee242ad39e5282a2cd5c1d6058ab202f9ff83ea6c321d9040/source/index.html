@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Build a dial from two finishes and three hour scales and compare it at different times.">
+  <title>Still Hour | Dial studio</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+<header><b>Still Hour</b><a href="#spec">Dial specification</a></header>
+<main>
+  <div class="lead"><h1>Dial studio</h1><p id="intro">Choose the marks and finish for your watch face.</p></div>
+  <svg viewBox="0 0 470 530" aria-hidden="true">
+    <defs><linearGradient id="metal"><stop stop-color="var(--edge)"/><stop offset=".3" stop-color="var(--white)"/><stop offset=".65" stop-color="var(--steel)"/><stop offset=".9" stop-color="var(--chrome)"/><stop offset="1" stop-color="var(--edge)"/></linearGradient></defs>
+    <g fill="url(#metal)" stroke="var(--edge)" stroke-width="1.5">
+      <path d="M87 87L112 5H136L130 65H330L324 5H348L373 87V443L348 525H324L330 465H130L136 525H112L87 443Z"/>
+      <rect x="425" y="241" width="40" height="48" rx="6"/><circle cx="230" cy="265" r="217"/>
+    </g>
+    <g transform="translate(230 265)" id="face">
+      <circle r="201" fill="var(--dial)" stroke="var(--edge)" stroke-width="5"/>
+      <g id="marks"></g><text y="75">Still Hour</text>
+      <g stroke="currentColor" stroke-linecap="round"><path id="hour" d="M0 14V-98" stroke-width="13"/><path id="minute" d="M0 19V-145" stroke-width="7"/></g>
+      <circle r="11" fill="var(--steel)"/><circle r="5"/>
+    </g>
+  </svg>
+  <section aria-label="Design options">
+    <h2>Hour marks</h2><div role="group" aria-label="Hour marks"><button data-primary>Bars</button><button>Dots</button><button>Numbers</button></div>
+    <h2>Finish</h2><div role="group" aria-label="Finish"><button>Porcelain</button><button>Ink</button></div>
+    <label for="time">Set the hands <span id="clock"></span></label>
+    <input id="time" type="range" min="0" max="719" value="610">
+    <button id="reset">Reset design</button>
+  </section>
+</main>
+<section id="spec" aria-labelledby="spec-title">
+  <h2 id="spec-title">Dial specification</h2>
+  <dl class="specification">
+    <div><dt>Hour marks</dt><dd id="spec-marks">Bars</dd></div>
+    <div><dt>Finish</dt><dd id="spec-finish">Porcelain</dd></div>
+    <div><dt>Displayed time</dt><dd id="spec-time">10:10</dd></div>
+  </dl>
+  <p role="status" aria-live="polite"></p>
+</section>
+<footer><b>Still Hour</b><a href="#top">Back to dial ↑</a></footer>
+</body>
+</html>

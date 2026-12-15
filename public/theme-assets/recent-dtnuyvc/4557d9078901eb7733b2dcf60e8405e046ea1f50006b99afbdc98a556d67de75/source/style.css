@@ -1,0 +1,23 @@
+/* Hallmark · theme: Eidova Midnight Club · shape: interactive site */
+/* Critique: keep controls in reading order and adapt the illustration to the available measure. */
+:root{--face:Arial,Helvetica,sans-serif;--gap:clamp(1rem,4vw,4rem);--clear:transparent}
+*{box-sizing:border-box}html,body{overflow-x:clip}
+body{margin:0 auto;background:var(--bg);color:var(--ink);font:400 1rem/1.55 var(--face)}
+h1,h2,h3,p,figure,dl,dd,ol,ul{margin:0;min-width:0;overflow-wrap:break-word}
+h1,h2,h3{line-height:1.07;letter-spacing:-.04em;font-weight:500;text-wrap:balance}
+button,input,select,textarea{font:inherit;color:inherit;min-width:0;max-width:100%}
+a,button,select,summary{cursor:pointer;color:inherit;text-underline-offset:.26rem}
+a,button,select,input{min-height:2.8rem}a,button{display:inline-flex;align-items:center;justify-content:center}
+button,select{border:.0625rem solid var(--sub);background:var(--paper);padding:.6rem 1rem}
+button:enabled:hover,button[aria-pressed=true],.primary{background:var(--action);color:var(--on);border-color:var(--action)}
+button:active:enabled{box-shadow:inset 0 0 0 .16rem var(--rule)}button:disabled{cursor:default;color:var(--sub);border-color:var(--rule)}
+:focus-visible{outline:.2rem solid var(--focus);outline-offset:.23rem}
+svg{display:block;max-width:100%}[hidden]{display:none!important}
+:root{color-scheme:dark;--bg:#09090b;--ink:#f0eceb;--paper:#121216;--sub:#c3babb;--rule:#615259;--action:#ff725f;--on:#09090b;--focus:#f0eceb;--violet:#564be6;--track:#292151;--numbers:ui-monospace,monospace}
+body{width:min(93%,80rem)}header,.status,#pad{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem 1.25rem}header{border-bottom:.0625rem solid var(--rule);padding-block:.85rem}header strong{margin-right:auto;color:var(--action);font-size:1.6rem;font-style:italic;font-weight:900;letter-spacing:-.065em}button{border-radius:.5rem}
+#lane{text-align:center;padding-block:1.25rem}h1{font-size:clamp(2.9rem,6vw,6rem);letter-spacing:-.065em;font-weight:800;font-style:italic}h2{font-size:clamp(1.7rem,3vw,3rem)}.intro{margin-block:.5rem;color:var(--sub)}
+.stage{max-width:63rem;margin:auto;display:grid;align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr) minmax(0,1fr);gap:1rem}.stage h2{font-weight:700;color:var(--action);font-size:clamp(1.7rem,3.2vw,3.4rem)}.stage svg{width:100%}#total{font-variant-numeric:tabular-nums}
+#pad{gap:.6rem;justify-content:center;margin-top:1rem}#pad button{padding:.3rem;min-width:clamp(2.9rem,5.8vw,4.9rem);min-height:3.4rem;font:600 1.4rem var(--numbers)}#pad button:disabled{color:var(--rule);border-color:var(--paper)}.status{justify-content:center;margin-top:1rem}.status p{color:var(--sub)}
+#card,#rules{border-top:.0625rem solid var(--rule);padding-block:1.4rem}ol{padding:0;list-style:none;display:grid;grid-template-columns:repeat(10,minmax(0,1fr));margin-top:1rem}li{padding:.6rem .15rem;border:.0625rem solid var(--rule);text-align:center;font-size:.95rem;overflow-wrap:anywhere}li[aria-current=step]{background:var(--track);border-bottom:.2rem solid var(--action)}li span,li b{display:block;min-height:1.5em;font:1.2rem/1.5 var(--numbers)}li b{color:var(--action);font-weight:600}#rules p{max-width:60ch;margin:1rem 0}
+@media(max-width:61rem){ol{grid-template-columns:repeat(5,minmax(0,1fr))}.stage{grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}.stage svg{grid-row:1;grid-column:1/-1;max-width:21rem;justify-self:center}#pad{max-width:24rem;margin-inline:auto;gap:.5rem}}
+@media(max-width:38rem){header{justify-content:space-between;gap:.5rem .8rem}header strong{flex-basis:100%}header button{padding-inline:.6rem}ol{grid-template-columns:repeat(auto-fit,minmax(min(100%,4.3rem),1fr))}.status{gap:.6rem}#pad button{min-height:2.9rem}}

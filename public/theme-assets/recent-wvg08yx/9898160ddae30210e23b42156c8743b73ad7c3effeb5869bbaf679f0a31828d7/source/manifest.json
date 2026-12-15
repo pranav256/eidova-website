@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-wvg08yx",
+  "title": "Eidova Fieldnotes",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Counterspace",
+    "audience": "Typography students learning to space letter pairs",
+    "purpose": "Practise kerning by eye and compare three personal adjustments.",
+    "primaryAction": "Select a letter pair and adjust its spacing before revealing a suggestion."
+  },
+  "design": {
+    "summary": "A large serif pair sits on a dotted baseline between a narrow index and a spacing control. The three personal proofs remain visible below.",
+    "composition": [
+      "A two-part introduction frames the exercise.",
+      "An oversized specimen sits above three smaller proofs.",
+      "Eidova pairs an editorial introduction with a full-width preview strip and a three-column proof index."
+    ],
+    "typography": {
+      "body": "System sans-serif and monospace readings",
+      "display": "Georgia with a Times New Roman fallback"
+    },
+    "palette": {
+      "ground": "#f7f6f2",
+      "surface": "#fffefa",
+      "ink": "#242420",
+      "muted": "#5d5c55",
+      "rule": "#b1afa3",
+      "action": "#415dd6",
+      "actionInk": "#ffffff"
+    },
+    "materials": [
+      "Warm paper",
+      "Blue selections",
+      "Dotted type guides"
+    ],
+    "useCases": [
+      "Type classes",
+      "Editorial training",
+      "Letterform comparison"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Counterspace | Kerning studies"
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "app.js",
+    "eidova.css",
+    "index.html",
+    "style.css",
+    "tokens.css"
+  ],
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted original site, artwork and structural adapter)",
+    "license": "MIT for original work. Retained files use MIT.",
+    "authored": [
+      "DESIGN.md",
+      "README.md",
+      "app.js",
+      "eidova.css",
+      "index.html",
+      "style.css"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-templates/recent-wvg08yx",
+        "license": "MIT",
+        "files": [
+          "tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "The original palette and type declarations from styles.css are retained as a reference in tokens.css. The active design uses relative lengths."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep all supplied license files and notices. Artwork is original. The original palette and type declarations from styles.css are retained as a reference in tokens.css. The active design uses relative lengths."
+  }
+}

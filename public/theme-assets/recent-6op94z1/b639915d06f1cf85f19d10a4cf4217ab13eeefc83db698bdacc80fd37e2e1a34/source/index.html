@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Chirp Watch | An evening field notebook</title>
+  <meta name="description" content="Turn a fourteen-second count of snowy tree cricket chirps into a rough temperature estimate and compare observations.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+<header><b>Chirp Watch</b><a href="#book">Field notes <span>(0)</span></a></header>
+<main><div class="page"><figure><svg viewBox="0 0 475 430" role="img" aria-label="A pale green snowy tree cricket on a leaf with long antennae and folded wings"><path fill="#d8e7a8" d="M25 385Q58 111 445 186Q399 374 25 385Z"/><path d="M25 385Q178 275 445 186M189 290L292 327M303 241L350 275M119 334L133 256" stroke="#76b89a" stroke-width="6" fill="none"/>
+<g stroke="#214a3c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M295 175Q350 53 455 50M293 169Q274 81 410 13M125 236L45 281M124 238L66 258" fill="none"/><path fill="#76b89a" d="M120 230Q184 164 279 166Q323 184 287 218Q201 265 120 230Z"/><path fill="#eef1c4" d="M114 236Q187 144 268 164Q251 219 114 236Z"/><path d="M175 218L252 169M208 201L199 180M225 194L248 197M255 213L278 275L313 269M284 211L328 243L357 230" fill="none"/><path fill="#d8e7a8" d="M268 177Q287 140 316 173L328 198Q296 223 272 208Z"/><circle cx="304" cy="179" r="6" fill="#214a3c"/><path d="M240 216L161 156L145 164L185 304L154 325" fill="none" stroke-width="10"/></g></svg><figcaption>Snowy tree cricket</figcaption></figure>
+<section><h1>How warm is it?</h1><p>Listen to one snowy tree cricket for 14 seconds. Enter the count or tap once per chirp.</p>
+<div class="counter"><label for="count">Chirps in 14 seconds</label><input id="count" type="number" min="0" max="99" value="26"></div>
+<div class="taps"><button id="tap">One chirp +</button><button id="zero">Zero</button></div><output for="count"></output><button id="save">Save observation</button><p role="status"></p></section></div>
+<section id="book"><div><h2>Field notes</h2><p>Keep up to six counts on this page. Add 40 to the count for a rough estimate in °F. Use this rule only for 10 to 40 chirps. Wind and other species can throw it off.</p></div><div><ol></ol><button id="clear">Clear notes</button></div></section></main>
+</body>
+</html>

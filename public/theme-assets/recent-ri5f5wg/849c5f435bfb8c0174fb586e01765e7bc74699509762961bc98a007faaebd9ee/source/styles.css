@@ -1,0 +1,27 @@
+/* Hallmark | Clipped Green | Topiary practice */
+/* A rounded garden illustration faces a slim instruction column. */
+:root {
+  color-scheme:light; --paper:#faf9f7; --ink:#191918; --panel:#ffffff; --sub:#4f5d49; --rule:#a7b99a; --action:#405f39; --on:#ffffff;
+  --type:Arial,sans-serif; --display:var(--type); --mono:ui-monospace,monospace;
+  --sage:#d9e5cc;--hedge:#56784e;--earth:#ab5535;--twig:#374527;
+}
+@media(prefers-color-scheme:dark) { :root { color-scheme:dark; --paper:#192117; --ink:#f0f4e9; --panel:#283324; --sub:#c6d7bc; --rule:#738a69; --action:#b6d9a3; --on:#182514; } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0 auto; background:var(--paper); color:var(--ink); font:1rem/1.55 var(--type); overflow-wrap:anywhere }
+[hidden] { display:none !important }
+svg { display:block; max-width:100% }
+h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset { margin:0 }
+h1,h2,h3 { font-family:var(--display); font-weight:500; line-height:1.09; text-wrap:balance; min-width:0; overflow-wrap:break-word }
+fieldset { padding:0; border:0; min-width:0 }
+legend { padding:0 }
+button,input,select,textarea { color:inherit; font:inherit; max-width:100%; min-width:0; accent-color:var(--action) }
+a,button,input,select,summary { min-height:2.8rem; cursor:pointer }
+a { display:inline-flex; align-items:center; color:inherit; text-underline-offset:.24em }
+button,select { background:var(--panel); border:.075rem solid var(--sub); padding:.55rem .95rem }
+button:enabled:hover,select:hover { outline:.08rem solid var(--ink); outline-offset:.1rem }
+button:enabled:active { transform:translateY(.06rem) }
+button:disabled { cursor:default; color:var(--sub); background:var(--paper); border-style:dashed }
+:focus-visible { outline:.18rem solid var(--ink); outline-offset:.23rem }
+body {max-width:90rem;padding:0 5%}header,footer,.tools {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.65rem}header,footer {padding:1.2rem 0}header b {letter-spacing:-.06em;font-size:1.55rem;color:var(--action)}#yard {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:5%;align-items:center;padding-block:2.5rem}h1 {font-size:clamp(3.3rem,7vw,7rem);letter-spacing:-.07em;line-height:.99}.guide p {font-size:1.18rem;margin:1.2rem 0 2rem}label {display:flex;align-items:center;gap:1rem;flex-wrap:wrap}select,button {border-radius:2rem}select {flex:auto}#score,#target {display:block;margin-top:1rem}#target {font-family:var(--mono)}.tools {justify-content:start;margin-top:1.25rem}.tools button {padding-inline:1.5rem}svg {width:100%}#cuts {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.65rem;margin-top:1.35rem}#cuts button {background:var(--action);color:var(--on);padding:.7rem 0;font-weight:600}#cuts button:disabled {background:var(--paper);color:var(--sub)}article {border-block:.07rem solid var(--rule);margin-top:2rem;padding:2rem 0;display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}h2 {letter-spacing:-.04em;font-size:2rem}
+@media(max-width:46rem){#yard,article {grid-template-columns:minmax(0,1fr);gap:1.25rem}#yard {padding:1rem 0}h1 {font-size:clamp(2rem,9vw,4rem)}.guide p,.tools {margin:.8rem 0}#target,#score {margin-top:.6rem}#plant {max-width:29rem;width:100%;justify-self:center}#cuts {gap:.3rem;margin-top:.65rem}#cuts button {font-size:.92rem}}

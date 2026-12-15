@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Leak Ledger | A sample home insurance claim</title>
+  <meta name="description" content="An illustrated water leak opens a practice claim. A segmented bar and a line-by-line receipt show what the renter pays and what the insurer contributes.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+<header><strong>Leak Ledger</strong><a href="#guide">How it works</a></header>
+<main><div class="lead"><div><h1>Who pays for the leak?</h1><p>Change a sample repair bill to see your share.</p></div>
+<svg viewBox="0 0 340 210" role="img" aria-label="A loose joint drips into a green pail"><ellipse cx="180" cy="188" rx="126" ry="13" fill="var(--mist)"/><g stroke="var(--pipe)" stroke-width="3" stroke-linejoin="round"><path d="M24 14H61V49H304V83H70Q24 83 24 46Z" fill="var(--mist)"/><path d="M17 8H68V22H17ZM146 43H169V90H146ZM276 43H295V90H276Z" fill="var(--out)"/>
+<path d="M155 97Q139 118 155 119Q170 118 155 97Z" fill="var(--water)"/><path d="M110 139L122 183Q163 196 200 182L211 139Z" fill="var(--bucket)"/><ellipse cx="160" cy="138" rx="51" ry="10" fill="var(--mist)"/><path d="M119 155C63 97 271 85 202 157" fill="none"/></g></svg></div>
+<section id="claim" aria-label="Practice claim"><div class="inputs">
+<label>Repair bill <output id="cost" for="bill"></output><input id="bill" type="range" min="0" max="6000" step="50" value="1800"></label>
+<label>Deductible<select id="deduct"><option value="0">$0</option><option value="250">$250</option><option value="500" selected>$500</option><option value="1000">$1,000</option></select></label>
+<label>Payment limit<select id="cap"><option value="1000">$1,000</option><option value="3000" selected>$3,000</option><option value="6000">$6,000</option></select></label></div>
+<div class="receipt" role="status"><div><h2>Your share</h2><strong id="you"></strong><div class="bar" aria-hidden="true"><div id="share"></div><div id="cover"></div></div><p id="detail"></p></div>
+<dl><div><dt>First part you pay</dt><dd id="first"></dd></div><div><dt>Above the limit</dt><dd id="extra"></dd></div><div><dt>Insurer pays</dt><dd id="insurer"></dd></div><div><dt>Repair total</dt><dd id="total"></dd></div></dl></div><button id="reset">Reset example</button></section>
+<article id="guide"><h2>How the split works</h2><p>The deductible is the first part you pay. If the bill is smaller than the deductible, you only pay the bill.</p><p>In this example the insurer pays the rest up to the payment limit. You pay any amount above that. The example assumes the leak is covered and uses US dollars.</p></article></main><footer><a href="#top">Sample claim</a></footer>
+</body>
+</html>

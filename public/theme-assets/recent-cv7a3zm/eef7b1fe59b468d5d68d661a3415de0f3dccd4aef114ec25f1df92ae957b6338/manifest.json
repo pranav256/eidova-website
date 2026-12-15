@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-cv7a3zm",
+  "title": "Eidova Object Broadcast",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Night Disc",
+    "audience": "Beginning skywatchers and astronomy classes",
+    "purpose": "Connect the illuminated fraction of the Moon with its position in a mean lunar cycle.",
+    "primaryAction": "Move the dial through a lunar cycle and compare the quarter phases."
+  },
+  "design": {
+    "summary": "A textured lunar disc sits in a black field between a phase name and an illuminated fraction. A calibrated ring and a short strip of controls give the viewer a way to explore the cycle.",
+    "composition": [
+      "A narrow station header",
+      "A central disc flanked by two readouts",
+      "A phase ruler above expandable observation notes",
+      "An alternating wide and narrow catalog sequence on Eidova"
+    ],
+    "typography": {
+      "body": "Inter with Arial fallback",
+      "display": "Inter variable at weight 450",
+      "mono": "Space Mono"
+    },
+    "palette": {
+      "background": "#000000",
+      "surface": "#121212",
+      "foreground": "#eeeeee",
+      "secondaryText": "#bbbbbb",
+      "accent": "#eeeeee",
+      "accentText": "#000000",
+      "border": "#747474",
+      "focus": "#a4b8ff"
+    },
+    "materials": [
+      "Black instrument panel",
+      "Grained moon surface",
+      "Graduated ring",
+      "Fine gray dividers"
+    ],
+    "useCases": [
+      "Astronomy lessons",
+      "Interactive exhibits",
+      "Monochrome archives"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Night Disc | Explore lunar phases"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 809,
+      "sha256": "4101a4edde82792d0600b599965a8f7220f944f504e3cb63fdc0f82ab186536f",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 622,
+      "sha256": "011ee26afd1eed67b6b3738ec70d2e067466d0a2d7635eca2e74dbe369931889",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 534,
+      "sha256": "a8ac62b3fa35cc9ad63d7d818db3ba03a724bce03c7ff82851c10f643267442d",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "assets/LICENSE.Inter.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "assets/LICENSE.SpaceMono.txt",
+      "bytes": 4726,
+      "sha256": "761663b7fb7667764f42243f9b1b2bcfccf41b158a7ab508bed4961dcf377eab",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "assets/inter.woff2",
+      "bytes": 48256,
+      "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/space-mono-latin-400-normal.woff2",
+      "bytes": 16520,
+      "sha256": "fb4a81a2d0a893e5c38c394a7e716a1cef0b24610a0af49c96f6d529bd66bf2b",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 5021,
+      "sha256": "8f27e7636c15cf93cb39a86b7e07c72c373993bb2d92b291df0118e7c43d8b40",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 5270,
+      "sha256": "2929846daacc2ca4150add7b86b28822c002b8f3b86486f66e890e9ebb7131d6",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2893,
+      "sha256": "0815d551a13cd30e3517d71de282b4786cb718f28d1ac7599bf59e382d86e9e4",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "phase.js",
+      "bytes": 2410,
+      "sha256": "cc3ab0fd45b3e68ea373ff2b9688edd5b50db4550c7ae7a83aa290d1dc3cdd8e",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 3316,
+      "sha256": "14327d44b6ffb2bb46641aa0326a46b7f5c3a4af1a94cb6fa417c45de85c910a",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter.woff2",
+      "assets/space-mono-latin-400-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "phase.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Eidova Object Broadcast. A prior palette and type study referencing Prekesh Chavda's portfolio.",
+        "url": "https://recent.design/i/cv7a3zm-prekesh-chavda-portfolio",
+        "license": "MIT for the supplied adaptation",
+        "files": [],
+        "notices": [
+          "LICENSE",
+          "NOTICE.txt"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "assets/LICENSE.Inter.txt",
+        "source": "https://github.com/rsms/inter"
+      },
+      {
+        "path": "assets/space-mono-latin-400-normal.woff2",
+        "author": "The Space Mono Project Authors",
+        "license": "OFL-1.1",
+        "notice": "assets/LICENSE.SpaceMono.txt",
+        "source": "https://github.com/googlefonts/spacemono"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "NOTICE.txt",
+      "assets/LICENSE.Inter.txt",
+      "assets/LICENSE.SpaceMono.txt"
+    ],
+    "redistributionNotes": "Keep both font licenses and the original MIT notice with the viewer."
+  },
+  "revision": "eef7b1fe59b468d5d68d661a3415de0f3dccd4aef114ec25f1df92ae957b6338",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 76551,
+    "sha256": "91582ad8eb7f68d5645ae35dae64b539abca149c2ee0da46ef6e7b1e82bd4940",
+    "mimeType": "application/gzip"
+  }
+}

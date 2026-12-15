@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Brineglass | Life below the surface</title>
+  <meta name="description" content="Explore three ocean zones in an illustrated dive from the surface to 3000 metres.">
+  <link rel="stylesheet" href="styles.css"><script defer src="script.js"></script>
+</head>
+<body>
+  <header><a href="#window" class="brand"><svg aria-hidden="true" viewBox="0 0 48 40"><path d="M3 12Q24 -5 45 12Q24 29 3 12ZM3 20Q24 37 45 20M3 28Q24 45 45 28"/></svg>Brineglass</a><a href="#log">Dive notes</a></header>
+  <main>
+    <section id="window" data-zone="1" aria-label="Ocean viewing window">
+      <div class="scene">
+        <div class="depth"><span id="zone">Twilight zone</span><h1><span id="metres">600</span> <small>m</small></h1></div>
+        <svg viewBox="0 0 580 440" role="img" aria-labelledby="animal">
+          <defs>
+            <radialGradient id="bell" cx="36%" cy="32%" r="68%"><stop stop-color="#edffff"/><stop offset=".32" stop-color="#62ede9" stop-opacity=".42"/><stop offset=".74" stop-color="#9b72ff" stop-opacity=".25"/><stop offset="1" stop-color="#ffd4fa" stop-opacity=".8"/></radialGradient>
+            <linearGradient id="fire" x2="0" y2="1"><stop stop-color="#fff1a8"/><stop offset=".45" stop-color="#ff8964"/><stop offset="1" stop-color="#9e386e"/></linearGradient>
+            <linearGradient id="silver" x2=".4" y2="1"><stop stop-color="#0c509f"/><stop offset=".5" stop-color="#69ebe3"/><stop offset="1" stop-color="#f7fcff"/></linearGradient>
+            <path id="rib" d="M279 68C107 107 153 324 264 333"/>
+          </defs>
+          <g id="fish" fill="url(#silver)" stroke="#e6feff" stroke-width="2" stroke-linejoin="round">
+            <path d="M123 233Q161 92 377 81L283 233Z"/><path d="M403 247L514 159L483 245L537 317L406 266Q210 317 57 247Q140 157 403 247Z"/>
+            <path d="M160 241Q252 178 440 102L308 234L224 257Z"/><path d="M160 241L425 110M175 247L371 172M241 265L343 331L284 267" fill="none"/><circle cx="107" cy="234" r="11" fill="#090a0c"/>
+          </g>
+          <g id="jelly" transform="rotate(24 290 220)" fill="none" stroke-linecap="round">
+            <path d="M274 285C90 403 451 336 410 434M305 291C423 387 137 343 226 458" stroke="#a8edf8" stroke-width="2"/>
+            <path d="M282 66C126 71 118 302 235 342Q290 363 345 342C462 302 454 71 298 66Z" fill="url(#bell)" stroke="#bffbff" stroke-width="3"/>
+            <path d="M287 73C269 147 311 187 270 251Q290 331 310 251C269 187 311 147 293 73" stroke="#fec0e8" stroke-width="10" opacity=".6"/>
+            <g stroke="#abfffc" stroke-dasharray="1 8" stroke-width="6"><use href="#rib"/><use href="#rib" transform="translate(580 0) scale(-1 1)"/><use href="#rib" transform="translate(143 0) scale(.5 1)"/><use href="#rib" transform="translate(437 0) scale(-.5 1)"/></g>
+            <path d="M284 72C163 165 296 234 281 339M296 72C417 165 284 234 299 339" stroke="#ffd1fc" stroke-width="4" stroke-dasharray="1 6"/>
+          </g>
+          <g id="octopus" fill="url(#fire)" stroke="#ffbd9f" stroke-width="3">
+            <path d="M246 170Q99 6 101 98Q107 163 230 191M334 170Q481 6 479 98Q473 163 350 191"/>
+            <path d="M190 235C132 13 450 13 390 235C373 307 497 338 502 302Q506 261 536 286C571 359 417 406 352 330Q348 410 292 363Q220 426 221 336C102 411 7 316 54 284Q86 269 90 305C133 336 212 292 190 235Z"/>
+            <path d="M194 252Q188 335 90 342M386 252Q392 335 490 342M254 261Q250 348 202 354M326 261Q330 348 378 354M290 281V361" fill="none"/>
+            <g fill="#13152d"><ellipse cx="210" cy="219" rx="21" ry="29"/><ellipse cx="370" cy="219" rx="21" ry="29"/></g>
+          </g>
+        </svg>
+        <div class="specimen" aria-live="polite"><h2 id="animal">Comb jelly</h2><p id="note">Moving hairs on its ribs split light into colours.</p></div>
+      </div>
+      <div class="console">
+        <label for="depth">Change depth</label><input id="depth" type="range" min="0" max="3000" step="10" value="600">
+        <div class="presets"><label for="preset">Jump to zone</label><select id="preset"><option value="30">Sunlight</option><option value="600" selected>Twilight</option><option value="2400">Midnight</option></select></div>
+      </div>
+    </section>
+    <noscript>Enable JavaScript to change depth.</noscript>
+    <section id="log"><h2>Dive notes</h2><div><p>These drawings show one example from each zone. The water darkens with depth. In the open ocean, the boundaries move with the clarity of the water.</p><details><summary>Where does the sunlight go?</summary><p>Water absorbs red light quickly. Blue travels farther. Below about 200 metres, little light remains for photosynthesis. By 1,000 metres the last trace of daylight is usually gone.</p></details><details><summary>Do the colours come from the animals?</summary><p>The flying fish reflects daylight. A comb jelly’s moving combs split light into colours. The dumbo octopus would look dark without a lamp. Our drawing shows it under white light.</p></details></div></section>
+  </main>
+  <footer>Illustrated dive · 0–3,000 metres<a href="#window">Return to the window</a></footer>
+</body>
+</html>

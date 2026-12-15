@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pocket Matinee | Four-frame animation studio</title>
+  <meta name="description" content="Direct a four-frame scene with Pipkin the badger. Choose poses, change the pace and save an original vector sprite strip.">
+  <link rel="stylesheet" href="styles.css"><script defer src="script.js"></script>
+</head>
+<body>
+  <div class="folio">
+    <header><a href="#studio" class="brand">Pocket Matinee</a><span>Animation room</span><a href="#notes">Director’s notes</a></header>
+    <main id="studio">
+      <div class="title"><h1>Four frames of Pipkin</h1><p>Pick a frame and change the badger’s pose.</p></div>
+      <div class="workbench">
+        <section class="strip" aria-label="Film strip"><h2>Frames</h2><div id="frames"></div></section>
+        <figure>
+          <svg id="stage" viewBox="0 0 120 90" role="img" aria-labelledby="scene" shape-rendering="crispEdges">
+            <title id="scene">Pipkin the badger on stage</title>
+            <defs>
+              <g id="face">
+                <path fill="#24251f" d="M-16 -12V-19H-13V-22H-7V-19H-4V-21H4V-19H7V-22H13V-19H16V-12H18V-2H15V2H10V5H-10V2H-15V-2H-18V-12Z"/>
+                <path fill="#9f9c89" d="M-14 -17V-20H-9V-17ZM9 -17V-20H14V-17Z"/>
+                <path fill="#faf2d9" d="M-12 -13V-16H-5V-18H5V-16H12V-13H5V-9H3V-3H8V2H-8V-3H-3V-9H-5V-13Z"/>
+                <path fill="#9f9c89" d="M-16 -9H-13V-3H-9V0H-13V-3H-16ZM16 -9H13V-3H9V0H13V-3H16Z"/>
+                <path fill="#fffdf3" d="M-10 -10H-7V-7H-10ZM7 -10H10V-7H7Z"/>
+                <path fill="#24251f" d="M-4 -4H4V-1H2V1H-2V-1H-4Z"/>
+                <path fill="#dc7960" d="M-14 -6H-10V-4H-14ZM10 -6H14V-4H10Z"/>
+              </g>
+              <g id="vest"><path fill="#24251f" d="M-10 0H10V4H13V19H10V22H-10V19H-13V4H-10Z"/><path fill="#be553e" d="M-10 4H10V18H-10Z"/><path fill="#f5c467" d="M-10 9H10V12H-10ZM-10 15H10V17H-10Z"/></g>
+              <path id="feet" fill="#24251f" d="M-9 20H-3V27H-14V24H-9ZM9 20H3V27H14V24H9Z"/>
+              <path id="paw" fill="#24251f" d="M11 4H15V7H18V16H12V12H10V6Z"/>
+              <g id="stand"><use href="#feet"/><use href="#paw"/><use href="#paw" transform="scale(-1 1)"/><use href="#vest"/><use href="#face"/></g>
+              <g id="wave"><use href="#feet"/><use href="#paw" transform="scale(-1 1)"/><path fill="#24251f" d="M11 4H16V1H19V-9H22V-12H25V-3H27V3H24V6H21V9H11Z"/><use href="#vest"/><use href="#face"/></g>
+              <g id="jump" transform="translate(0 -12)"><path fill="#24251f" d="M-10 16H10V20H16V16H20V25H9V22H-9V25H-20V16H-16V20H-10ZM-13 3H13V0H19V-5H25V2H21V6H16V9H-16V6H-21V2H-25V-5H-19V0H-13Z"/><use href="#vest"/><use href="#face"/></g>
+              <g id="bow"><use href="#feet"/><use href="#vest"/><path fill="#24251f" d="M-15 8H15V20H-15Z"/><use href="#face" transform="translate(0 11)"/></g>
+              <path id="glint" d="M0 -6H2V-2H6V0H2V4H0V0H-4V-2H0Z" fill="#ffe59c"/>
+            </defs>
+            <path fill="#809d91" d="M0 0H120V90H0Z"/>
+            <path fill="#a5b9a4" d="M48 0H72L102 72H18Z"/>
+            <path fill="#d8b787" d="M0 72H120V90H0Z"/><path fill="#9d6e51" d="M0 72H120V74H0ZM0 82H120V84H0ZM24 74H25V82H24ZM91 74H92V82H91ZM57 84H58V90H57Z"/>
+            <path fill="#8c423a" d="M0 0H120V69H103V51H101V36H98V26H92V16H28V26H22V36H19V51H17V69H0Z"/>
+            <path fill="#c55b48" d="M0 0H120V10H0ZM0 10H9V66H0ZM12 10H21V27H18V39H15V45H12ZM111 10H120V66H111ZM99 10H108V45H105V39H102V27H99Z"/>
+            <path fill="#eabb67" d="M0 43H19V48H0ZM101 43H120V48H101ZM0 8H120V10H0Z"/>
+            <path fill="#775744" d="M40 74H80V77H40Z"/>
+            <g id="sparkles"><use href="#glint" x="35" y="26"/><use href="#glint" x="87" y="48"/><use href="#glint" x="79" y="20"/></g>
+            <use id="actor" href="#wave" x="60" y="48"/>
+          </svg>
+          <figcaption><button id="play">Play loop</button><label>Speed <select id="speed"><option value="1">1 fps</option><option value="2" selected>2 fps</option><option value="4">4 fps</option></select></label></figcaption>
+        </figure>
+        <section class="panel" aria-label="Pose editor">
+          <h2 id="editing">Frame 1</h2>
+          <div id="poses" role="group" aria-label="Choose a pose"><button>Stand</button><button>Wave</button><button>Jump</button><button>Bow</button></div>
+          <label class="spark"><input type="checkbox" id="spark"> Stage sparks</label>
+          <a id="save" download="pipkin-strip.svg">Save sprite strip</a><button id="reset">Restore scene</button>
+        </section>
+      </div>
+      <noscript>Enable JavaScript to edit Pipkin’s scene.</noscript>
+      <section id="notes"><h2>Director’s notes</h2><div><p>Start with a wave. Hold a pose for two frames by repeating it. Try a jump followed by a bow and watch how the timing changes at four frames per second.</p><p>Pause the loop or choose a frame to edit it. Save sprite strip makes one Scalable Vector Graphics (SVG) file. It places all four pictures side by side, ready to cut into equal frames. Reloading restores the opening scene.</p></div></section>
+    </main>
+    <footer>Matinee No. 1 <a href="#studio">Back to the stage</a></footer>
+  </div>
+</body>
+</html>

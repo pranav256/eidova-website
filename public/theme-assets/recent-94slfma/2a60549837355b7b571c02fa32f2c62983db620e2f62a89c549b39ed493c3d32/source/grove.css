@@ -1,0 +1,37 @@
+@font-face { font-family:'Canopy Bend Nunito'; font-weight:200 1000; font-display:swap; src:url('assets/nunito.woff2') format('woff2') }
+:root {
+  --background:#dbe6e9;
+  --surface:#ffffff;
+  --foreground:#243c2a;
+  --secondaryText:#4d6049;
+  --accent:#4d6049;
+  --accentText:#ffffff;
+  --border:#71808a;
+  --focus:#633611;
+  --roof:#bc7851;
+}
+* { box-sizing:border-box }
+body { margin:0; background:var(--background); color:var(--foreground); font-family:'Canopy Bend Nunito',Arial, sans-serif; line-height:1.5 }
+button, select, input, textarea { color:inherit; font:inherit; max-width:100% }
+button, select, summary, input[type=range], input[type=checkbox] { cursor:pointer }
+button, select { min-height:2.75rem }
+:focus-visible { outline:.1875rem solid var(--focus); outline-offset:.25rem }
+a { display:inline-flex; align-items:center; min-height:2.75rem; color:inherit; text-underline-offset:.22em }
+svg { display:block; max-width:100%; height:auto }
+main { display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);width:min(94%,80rem);margin:auto;align-items:center;min-height:100svh;padding-block:2rem }
+figure { margin:0 }
+svg { width:100%;border-radius:45% 45% 1.5rem 1.5rem }
+.home { color:var(--roof) }
+.home.covered { color:var(--secondaryText) }
+.site:not(.planted) use { display:none }
+section { background:var(--surface);padding:clamp(1.4rem,3.5vw,3.8rem);border-radius:2rem;margin-inline-start:-2rem;position:relative }
+h1 { font:normal clamp(2.2rem,5vw,4.75rem)/1 Georgia,serif;letter-spacing:-.05em;margin:0 }
+p,output { font-size:1.15rem }
+.plots { display:grid;grid-template-columns:1fr 1fr;gap:.65rem;margin-block:1.75rem }
+button { background:var(--surface);border:.09rem solid var(--secondaryText);padding:.65rem;border-radius:1.8rem;font-weight:800 }
+button[aria-pressed=true] { background:var(--secondaryText);color:var(--surface) }
+output,small { display:block }
+output { min-height:3.5rem;font-weight:700 }
+#reset { background:none;border:none;text-decoration:underline;text-underline-offset:.25rem;padding-inline:0 }
+small { margin-top:1.25rem;color:var(--secondaryText);font-size:.95rem }
+@media(max-width:49rem){main{grid-template-columns:1fr;padding:1rem 0}section{margin:-1rem 0 0}svg{max-height:45vh}button{padding-inline:.4rem}}

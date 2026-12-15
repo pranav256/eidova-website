@@ -1,0 +1,13 @@
+:root{--bg:#0b0d0c;--surface:#101412;--ink:#eeefea;--muted:#b0bbb2;--accent:#86c99b;--on:#0b0d0c;--line:#46574c;--text:Inter,system-ui,sans-serif;--heading:Inter,system-ui,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 var(--text)}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+button,select,input{font:inherit;min-height:2.75rem;max-width:100%;accent-color:var(--accent)}
+button,select{background:var(--surface);color:var(--ink);border:.08rem solid var(--line);padding:.6rem 1rem;cursor:pointer}
+button:disabled{cursor:default}
+a{display:inline-flex;align-items:center;min-height:2.75rem;color:inherit;text-underline-offset:.25em}
+:focus-visible{outline:.19rem solid var(--ink);outline-offset:.21rem}
+svg{display:block;max-width:100%}
+[hidden]{display:none!important}
+@media(hover:hover) and (pointer:fine){button:enabled:hover,a:hover{text-decoration:underline;text-underline-offset:.25em}}
+body{width:min(92%,74rem);margin:auto}header,footer{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center;padding:1.25rem 0;border-block:.08rem solid var(--line)}header b{font-size:1.4rem;color:var(--accent)}h1{font-size:clamp(2.3rem,5.3vw,5rem);font-weight:500;line-height:1.04;letter-spacing:-.06em;margin:2.6rem 0 1rem}h2,label{font-size:1rem;font-weight:500;color:var(--muted)}section{display:grid;grid-template-columns:1fr 2.3fr;margin:2.4rem 0;align-items:center;gap:2rem}button,select{width:100%;margin-top:.65rem}button{text-align:left;font-size:1.12rem}small{display:block;margin-top:.3rem}button[aria-pressed=true]{background:var(--accent);color:var(--on)}label{display:block;margin-top:1.5rem}svg{width:100%}figcaption{background:var(--surface);border:.08rem solid var(--line);color:var(--accent);padding:1.4rem;font:1rem/1.6 monospace}footer p{max-width:54ch;color:var(--muted)}@media(max-width:46rem){section{grid-template-columns:1fr}button{display:flex;align-items:center;justify-content:space-between;font-size:1rem}small{margin:0}figcaption{padding:1rem}}

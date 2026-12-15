@@ -1,0 +1,30 @@
+/* Hallmark | Leak Ledger | A sample home insurance claim */
+/* A large question and an apartment vignette introduce the sample claim. */
+:root {
+  color-scheme:light; --paper:#eff1f2; --ink:#202326; --panel:#ffffff; --sub:#525e64; --rule:#8b999e; --action:#222629; --on:#ffffff;
+  --type:Arial,sans-serif; --display:var(--type); --mono:ui-monospace,monospace;
+  --mist:#e0eaf1;--pipe:#202326;--paid:#267552;--out:#697f91;--water:#5687ae;--bucket:#3a9b70;
+}
+@media(prefers-color-scheme:dark) { :root { color-scheme:dark; --paper:#162128; --ink:#f2f5f7; --panel:#24323a; --sub:#c2d1d9; --rule:#7a949f; --action:#e0eaf1; --on:#202326; } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0 auto; background:var(--paper); color:var(--ink); font:1rem/1.55 var(--type); overflow-wrap:anywhere }
+[hidden] { display:none !important }
+svg { display:block; max-width:100% }
+h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset { margin:0 }
+h1,h2,h3 { font-family:var(--display); font-weight:500; line-height:1.09; text-wrap:balance; min-width:0; overflow-wrap:break-word }
+fieldset { padding:0; border:0; min-width:0 }
+legend { padding:0 }
+button,input,select,textarea { color:inherit; font:inherit; max-width:100%; min-width:0; accent-color:var(--action) }
+a,button,input,select,summary { min-height:2.8rem; cursor:pointer }
+a { display:inline-flex; align-items:center; color:inherit; text-underline-offset:.24em }
+button,select { background:var(--panel); border:.075rem solid var(--sub); padding:.55rem .95rem }
+button:enabled:hover,select:hover { outline:.08rem solid var(--ink); outline-offset:.1rem }
+button:enabled:active { transform:translateY(.06rem) }
+button:disabled { cursor:default; color:var(--sub); background:var(--paper); border-style:dashed }
+:focus-visible { outline:.18rem solid var(--ink); outline-offset:.23rem }
+body {max-width:88rem;padding:0 5%;font-variant-numeric:tabular-nums}header,footer,dl div,.lead {display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}header,footer {border-bottom:.07rem solid var(--rule);padding:1.1rem 0}header strong {font-size:1.4rem;letter-spacing:-.055em}.lead {margin:2rem 0}.lead div {flex:1;min-width:min(100%,24rem)}h1 {font-size:clamp(2.7rem,6.5vw,6.5rem);line-height:1;max-width:14ch;letter-spacing:-.07em}.lead p {margin-top:1rem;font-size:1.15rem;color:var(--sub)}svg {width:30%;max-width:21rem}
+#claim {background:var(--mist);color:var(--pipe);border-radius:1.4rem;padding:clamp(1.1rem,3vw,2.8rem)}.inputs {display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);align-items:end;gap:2rem}label {display:block;font-weight:600}output {float:right}select,input {width:100%;margin:.6rem 0 0;display:block}select,button {border-radius:.55rem}select {color:var(--ink);border-color:var(--pipe)}input {accent-color:var(--pipe)}#claim :focus-visible {outline-color:var(--pipe)}
+.receipt {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7%;align-items:center;background:var(--panel);color:var(--ink);padding:clamp(1.1rem,3vw,2.5rem);margin:1.75rem 0 1rem;border-radius:.9rem}h2 {font-size:1.45rem;letter-spacing:-.04em}#you {display:block;font-size:clamp(3rem,5.2vw,5rem);line-height:1.3;letter-spacing:-.055em}.bar {display:flex;height:1rem;border-radius:.3rem;overflow:hidden;margin:1rem 0;background:var(--rule)}#share {background:var(--out)}#cover {background:var(--paid)}#detail {color:var(--sub)}dl div {padding:.75rem 0;border-bottom:.07rem solid var(--rule);gap:.4rem}dd {font-weight:600}dl div:last-child {font-weight:600;border-bottom:none}#reset {color:var(--pipe);background:transparent;border-color:var(--pipe)}
+article {display:grid;grid-template-columns:1fr 1.25fr 1.25fr;gap:2rem;padding:2.5rem 0;border-bottom:.07rem solid var(--rule)}
+@media(max-width:48rem){.lead {margin:1.5rem 0}.lead div {min-width:100%}svg {width:12rem;margin:auto}.inputs,.receipt,article {grid-template-columns:minmax(0,1fr);gap:1rem}.receipt {margin-top:1.15rem}#claim {border-radius:1rem}.lead p {font-size:1.05rem}}

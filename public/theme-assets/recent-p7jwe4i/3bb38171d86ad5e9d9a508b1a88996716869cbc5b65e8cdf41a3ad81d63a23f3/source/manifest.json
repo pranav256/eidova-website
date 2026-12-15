@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-p7jwe4i",
+  "title": "Pocket Pass · Return Slip",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Return Slip",
+    "audience": "New volunteers at a fictional lending library",
+    "purpose": "Work out when a library loan falls due after branch closures and one possible renewal.",
+    "primaryAction": "Choose a checkout date and loan type to preview the adjusted return date on a library slip."
+  },
+  "design": {
+    "summary": "A cobalt date slip overlaps a pale stack of book cards. A narrow date column and loan selector sit beside the illustration. The adjusted due date is the largest text on the card.",
+    "composition": [
+      "Loan form",
+      "Layered return slip",
+      "Branch rules",
+      "Featured gallery frames"
+    ],
+    "typography": {
+      "body": "Arial,Helvetica,sans-serif",
+      "display": "Arial,Helvetica,sans-serif",
+      "mono": "Consolas, Courier New and monospace"
+    },
+    "palette": {
+      "background": "#ffffff",
+      "foreground": "#151515",
+      "card": "#f3f4f8",
+      "primary": "#315eea",
+      "primary-foreground": "#ffffff",
+      "muted-foreground": "#56565e",
+      "border": "#a2a6b4"
+    },
+    "materials": [
+      "Cobalt card",
+      "Soft white paper",
+      "Blue shadow"
+    ],
+    "useCases": [
+      "Library orientation",
+      "Date arithmetic",
+      "Volunteer training"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Return Slip | Library due dates"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "LICENSE.txt",
+    "NOTICE.txt",
+    "README.md",
+    "app.js",
+    "eidova.css",
+    "index.html",
+    "style.css"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "README.md",
+      "app.js",
+      "eidova.css",
+      "index.html",
+      "style.css"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-templates/recent-p7jwe4i",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "LICENSE.txt",
+          "NOTICE.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Retain the MIT text for the Eidova package and the historical attribution in NOTICE.txt. The original external reference was for visual research only."
+  }
+}

@@ -1,0 +1,31 @@
+/* Hallmark | Span Five | Cable map puzzle */
+/* An open grid holds a large circuit drawing and a column of selectable links. */
+:root {
+  color-scheme:light; --paper:#ffffff; --ink:#242424; --panel:#f6fbfd; --sub:#485063; --rule:#c2d4da; --action:#83109c; --on:#ffffff;
+  --type:Arial,sans-serif; --display:var(--type); --mono:ui-monospace,monospace;
+  --pink:#bb13f2;--ice:#a3ecfa;--pale:#fce4ff;--dot:#8c889347;--map-ink:#242424;
+}
+@media(prefers-color-scheme:dark) { :root { color-scheme:dark; --paper:#17141d; --ink:#faf8ff; --panel:#25232e; --sub:#c5c4d2; --rule:#61586d; --action:#eda8ff; --on:#201426; } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0 auto; background:var(--paper); color:var(--ink); font:1rem/1.55 var(--type); overflow-wrap:anywhere }
+[hidden] { display:none !important }
+svg { display:block; max-width:100% }
+h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset { margin:0 }
+h1,h2,h3 { font-family:var(--display); font-weight:500; line-height:1.09; text-wrap:balance; min-width:0; overflow-wrap:break-word }
+fieldset { padding:0; border:0; min-width:0 }
+legend { padding:0 }
+button,input,select,textarea { color:inherit; font:inherit; max-width:100%; min-width:0; accent-color:var(--action) }
+a,button,input,select,summary { min-height:2.8rem; cursor:pointer }
+a { display:inline-flex; align-items:center; color:inherit; text-underline-offset:.24em }
+button,select { background:var(--panel); border:.075rem solid var(--sub); padding:.55rem .95rem }
+button:enabled:hover,select:hover { outline:.08rem solid var(--ink); outline-offset:.1rem }
+button:enabled:active { transform:translateY(.06rem) }
+button:disabled { cursor:default; color:var(--sub); background:var(--paper); border-style:dashed }
+:focus-visible { outline:.18rem solid var(--ink); outline-offset:.23rem }
+body {max-width:86rem;padding:0 clamp(1rem,4vw,4rem)}header,footer,.swap {display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem}header,footer {padding:1rem 0}header b {font-size:1.7rem;letter-spacing:-.06em}
+section {display:grid;grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);gap:2rem 5%;background:radial-gradient(var(--dot) .055rem,transparent .075rem) 0 0/1.35rem 1.35rem;border-block:.07rem solid var(--rule);padding:clamp(1.8rem,4vw,4rem) 0}.problem {grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap}h1 {font-size:clamp(3rem,6vw,6.5rem);letter-spacing:-.065em}.problem p {font-size:1.2rem;max-width:30ch}
+figure {align-self:center}svg {width:100%;font-weight:600}line {stroke:var(--sub);stroke-dasharray:7 8;stroke-width:2.5}line.used {stroke:var(--pink);stroke-width:6;stroke-dasharray:none}circle {stroke:var(--ink);stroke-width:2;fill:var(--paper)}.reached {fill:var(--ice);stroke:var(--map-ink)}
+text {fill:var(--ink);font-size:1.5rem;text-anchor:middle;dominant-baseline:middle}.reached+text {fill:var(--map-ink)}#links text {fill:var(--map-ink);font-size:1.3125rem}#links rect {fill:var(--pale)}
+.choices {background:var(--paper);padding:1.25rem;border:.08rem solid var(--rule);align-self:center}h2 {font-size:1.75rem;letter-spacing:-.04em}#routes {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;margin:1rem 0}button {border-radius:.45rem;font-size:.96rem}#routes button {text-align:left;padding:.6rem .72rem}button[aria-pressed=true] {background:var(--pale);color:var(--map-ink);box-shadow:inset 0 0 0 .13rem var(--pink);font-weight:600}#change {background:var(--action);color:var(--on)}figcaption {background:var(--panel);padding:1rem;font-weight:600;min-height:4.9rem;border-block:.075rem solid var(--rule)}article {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) minmax(0,1fr);gap:2rem;padding:3rem 0;border-bottom:.07rem solid var(--rule)}
+@media(max-width:60rem){section,article {grid-template-columns:minmax(0,1fr);gap:1.2rem}figure {max-width:37rem;width:100%;margin:auto}#routes {grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:36rem){#routes {grid-template-columns:repeat(2,minmax(0,1fr))}.choices {padding:.9rem}.problem {gap:.8rem}.swap {gap:.6rem}.swap button {padding-inline:.6rem}h1 {font-size:2.7rem}}

@@ -1,0 +1,37 @@
+:root { --paper:#faf9f7; --navy:#10233f; --mist:#f2efeb; --sky:#7cb8f2; --edge:#758095; --choice:#11233d; --surface:#fff; --haze:#d7eaff; --dusk:#f9e7e6; --focus:#135995; color-scheme:light }
+@media(prefers-color-scheme:dark){:root { --paper:#10233f; --navy:#faf9f7; --mist:#203858; --edge:#8faac8; --surface:#192f4a; --haze:#193a58; --dusk:#493843; --focus:#7cb8f2; color-scheme:dark }}
+* { box-sizing:border-box }
+body { margin:0; color:var(--navy); background:var(--paper); font:1rem/1.55 Arial,Helvetica,sans-serif }
+a { color:inherit; text-underline-offset:.25em; padding:.65rem 0 }
+header,header nav,footer,.location { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem }
+header,footer { padding:.5rem 5vw; background:var(--sky); color:var(--choice) }
+header>a { text-decoration:none }
+main { display:grid; grid-template-columns:minmax(0,5fr) minmax(0,3fr); padding:0 5vw 4rem; column-gap:5vw; max-width:105rem; margin:auto }
+.intro { grid-column:1/-1; text-align:center; margin:3rem 0 2rem }
+h1,h2 { margin:0; line-height:1.05; letter-spacing:-.045em; text-wrap:balance }
+h1 { font-size:clamp(2.35rem,4.5vw,5rem) }
+h2 { font-size:clamp(2rem,3vw,3rem) }
+.atlas { position:sticky; top:1rem; grid-row:2/4; align-self:start; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; align-items:center; border-radius:2rem; padding:clamp(1rem,2.4vw,2rem); background:linear-gradient(140deg,var(--haze),var(--dusk)) }
+.atlas[data-sky=cirrus] { background:linear-gradient(120deg,var(--mist),var(--haze)) }
+.atlas[data-sky=cumulus] { background:linear-gradient(40deg,var(--dusk),var(--mist)) }
+.location,svg,.switcher { grid-column:1/-1 }
+.location { font-size:.875rem; gap:.5rem }
+svg { display:block; width:100%; border-radius:1.25rem }
+[data-form=stratus] path:first-child { transform:scaleX(1.25) }
+.switcher { display:flex; gap:.4rem; flex-wrap:wrap }
+button { font:inherit; cursor:pointer; color:var(--navy); background:var(--surface); border:.0625rem solid var(--edge); padding:.75rem 1rem; border-radius:2rem }
+.switcher button { flex:1 0 auto }
+button[aria-pressed=true] { background:var(--choice); color:var(--sky); box-shadow:inset 0 0 0 .125rem var(--sky) }
+:focus-visible { outline:.2rem solid var(--focus); outline-offset:.2rem }
+header :focus-visible { outline-color:var(--choice) }
+.key { padding-top:1rem }
+.key>p { margin:0 0 1rem }
+article { margin:2rem 0; border-top:.0625rem solid var(--edge); padding-top:1.25rem }
+article b,.field b { font-size:.875rem }
+h3 { font-size:1.75rem; margin:.5rem 0 }
+article p { max-width:44ch; margin:0 }
+aside { font-style:italic }
+.field { grid-column:2; background:var(--mist); margin-top:2rem; padding:1.5rem; border-radius:1.25rem }
+footer { padding-block:1.5rem }
+@media(max-width:56rem),(max-height:48rem){main{grid-template-columns:minmax(0,1fr)}.field{grid-column:1}.atlas{position:static;grid-row:auto}.key{padding-top:3rem}.intro{margin:2rem 0 1rem}header{gap:0 1rem}.switcher button{padding:.65rem .75rem}.location{font-size:.8125rem}}
+@media(max-width:30rem){.atlas{grid-template-columns:minmax(0,1fr);border-radius:1.25rem}.switcher{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.switcher button{padding:.5rem;font-size:.9375rem;border-radius:1rem}#again{justify-self:start}.location{font-size:.75rem}}

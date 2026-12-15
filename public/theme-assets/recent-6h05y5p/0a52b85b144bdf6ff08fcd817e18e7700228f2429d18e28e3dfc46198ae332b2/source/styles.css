@@ -1,0 +1,65 @@
+@font-face { font-family: 'Space Grotesk'; src: url('assets/space-grotesk.woff2') format('woff2'); font-weight: 300 700; font-display: swap }
+:root { --paper: #fff; --ink: #151515; --line: #ddd; --soft: #f7f7f5; --secondary: #555; --rule: .0625rem solid var(--line) }
+* { box-sizing: border-box }
+body { margin: auto; max-width: 108rem; font: 1rem/1.45 'Space Grotesk',Arial,sans-serif; padding: 0 clamp(1.1rem,3vw,4rem); color: var(--ink); background: var(--paper); overflow-wrap: anywhere }
+header,nav,.brand,footer,figcaption,.lamp div,.intro { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: .65rem 1.5rem }
+header,footer { padding-block: 1rem }
+a,button,summary,fieldset label { color: inherit; display: inline-flex; min-height: 2.8rem; align-items: center; cursor: pointer; text-underline-offset: .24em }
+nav a,.brand { text-decoration: none }
+nav a:hover,summary:hover { text-decoration: underline }
+.brand { font-size: 1.4rem; font-weight: 600; letter-spacing: -.06em; gap: .55rem }
+:focus-visible { outline: .2rem solid var(--ink); outline-offset: .19rem }
+h1,h2,p,dl,dd,figure { margin: 0 }
+h1,h2 { font-weight: 500; line-height: 1; letter-spacing: -.068em; text-wrap: balance }
+h1 { font-size: clamp(2.6rem,5vw,5.5rem) }
+h2 { font-size: clamp(2rem,3vw,3.5rem) }
+#exhibit { display: grid; grid-template-columns: minmax(10rem,1fr) minmax(0,4.5fr) minmax(12rem,1fr); align-items: center; gap: clamp(1rem,2.5vw,3rem); padding: 1rem 0 clamp(2.2rem,5vw,6rem) }
+.intro { grid-column: 1/-1; border-top: .12rem solid var(--ink); padding-top: 1.6rem; align-items: end }
+.intro p { max-width: 26ch; font-size: 1.1rem }
+fieldset { display: grid; border: 0; margin: 0; padding: 0; min-width: 0 }
+legend,.lamp label { font-weight: 600; padding: 0; margin-bottom: .85rem }
+fieldset label { gap: .8rem; font-size: 1.2rem; padding: .5rem 0; border-bottom: var(--rule) }
+fieldset input { margin: 0; width: 1.05rem; height: 1.05rem }
+fieldset label:has(:checked) { font-weight: 700; border-color: var(--ink) }
+fieldset span,.lamp div,figcaption span,footer { color: var(--secondary); font-size: .92rem }
+input { accent-color: var(--ink); cursor: pointer }
+figure svg { display: block; width: 100%; background: radial-gradient(ellipse at center, #fff 24%,var(--soft) 78%); color-scheme: light }
+figcaption { padding-top: .85rem }
+figcaption strong { font-size: 1.3rem; font-weight: 500 }
+.lamp { display: grid; min-width: 0 }
+input[type=range] { min-height: 2.8rem; width: 100%; margin: 0 }
+output { margin-block: 1.6rem .7rem }
+button { border: .0625rem solid var(--ink); color: inherit; background: transparent; font: inherit; border-radius: .45rem; justify-content: center; padding: .55rem }
+button:hover { color: var(--paper); background: var(--ink) }
+#index,#class { display: grid; grid-template-columns: 1fr 2.7fr; align-items: start; gap: 2rem; border-top: .12rem solid var(--ink); padding-block: clamp(2rem,5vw,5rem) }
+dl div { display: grid; grid-template-columns: 1fr 1.4fr 2.2fr; gap: 1rem; padding-bottom: 1.4rem }
+dl div+div { border-top: var(--rule); padding-top: 1.4rem }
+dt { font-size: 1.35rem; font-weight: 600 }
+dd:first-of-type { color: var(--secondary) }
+#class p { font-size: clamp(1.2rem,2vw,2rem); max-width: 45ch; letter-spacing: -.025em }
+details { margin-top: 1rem }
+summary { display: list-item; padding-block: .75rem }
+details p { color: var(--secondary); margin-top: .75rem }
+footer { border-top: var(--rule) }
+@media(max-width:59rem){
+  #exhibit { grid-template-columns: minmax(0,1fr); gap: 1.4rem }
+  fieldset { grid-template-columns: repeat(3,minmax(0,1fr)); gap: .9rem }
+  fieldset label { font-size: 1rem; gap: .4rem }
+  fieldset span { display: none }
+  .intro p { max-width: none }
+  figure svg { max-height: 26rem }
+  .lamp { grid-template-columns: minmax(0,1fr) auto; gap: .5rem 1rem; align-items: center }
+  .lamp div,.lamp label { grid-column: 1/-1; margin: 0 }
+  .lamp input { grid-column: 1/-1 }
+  output { margin: 0 }
+  #index,#class { grid-template-columns: 1fr }
+  dl div { grid-template-columns: 1fr 1.5fr; gap: .5rem; align-items: center }
+  dd:last-child { grid-column: 1/-1 }
+}
+@media(max-width:37rem){
+  header,nav { gap: .25rem 1rem }
+  nav { font-size: .92rem; width: 100% }
+  #exhibit { padding-top: 0 }
+  figcaption { gap: .5rem }
+}
+@media(prefers-color-scheme:dark){:root{--paper:#191919;--ink:#f7f7f5;--line:#555;--secondary:#ccc;color-scheme:dark}}

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pond Census | Find the koi</title>
+  <link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header><b>Pond Census</b><a href="#log">Keeper’s log</a></header>
+  <main>
+    <div class="question" aria-live="polite" aria-atomic="true">
+      <h1>Find the koi</h1><p id="clue">Which fish wears a single round cap?</p>
+    </div>
+    <svg class="library" aria-hidden="true" width="0" height="0">
+      <defs>
+        <linearGradient id="pearl" x2="0" y2="1"><stop stop-color="var(--fin)"/><stop offset=".4" stop-color="var(--milk)"/><stop offset=".65" stop-color="var(--milk)"/><stop offset="1" stop-color="var(--fin)"/></linearGradient>
+        <pattern id="scales" width="15" height="12" patternUnits="userSpaceOnUse"><path d="M0 0Q11 6 0 12M7.5 -6Q18.5 0 7.5 6Q18.5 12 7.5 18" fill="none" stroke="var(--deep)" stroke-opacity=".14"/></pattern>
+        <path id="body" d="M17 88Q14 64 61 50C138 27 200 96 262 68Q270 71 267 79C197 129 156 107 92 122Q26 131 17 88Z"/>
+        <g id="koi">
+          <path fill="var(--fin)" d="M239 81Q263 65 273 35L314 11L296 57L336 77Q297 98 252 86ZM85 54Q104 14 161 15L131 65ZM79 115Q95 154 133 162L151 111ZM173 97L207 132L211 94Z"/>
+          <path class="rays" d="M98 52L148 20M108 53L144 32M99 119L128 154M113 117L136 147M258 77L303 24M261 78L294 47M264 80L321 77M262 82L310 83"/>
+          <use href="#body" fill="url(#pearl)"/>
+          <path class="rays" d="M27 78Q3 71 4 57M25 94Q5 97 4 111M68 54Q98 66 92 81M92 96Q88 113 67 122"/>
+          <g class="eyes"><circle cx="40" cy="63" r="5"/><circle cx="40" cy="111" r="5"/></g>
+        </g>
+      </defs>
+    </svg>
+    <div id="pond" role="group" aria-label="Choose a fish">
+      <button aria-label="A. Three dark bands across a silver back">
+        <svg viewBox="0 0 340 170" aria-hidden="true"><use href="#koi"/><path class="coal" d="M94 47Q110 66 90 87L97 121L127 116Q119 76 135 54ZM156 61L172 86L160 111L190 107L196 71ZM212 75L221 100L240 92L233 75Z"/><use href="#body" fill="url(#scales)"/></svg>
+        <span>A</span>
+      </button>
+      <button aria-label="B. A white body with one red circle on the forehead">
+        <svg viewBox="0 0 340 170" aria-hidden="true"><use href="#koi"/><circle cx="58" cy="86" r="21" class="red"/><use href="#body" fill="url(#scales)"/></svg>
+        <span>B</span>
+      </button>
+      <button aria-label="C. Two gold islands and a dark spot by the tail">
+        <svg viewBox="0 0 340 170" aria-hidden="true"><use href="#koi"/><path class="gold" d="M57 52Q78 78 55 99L70 122L113 118Q99 100 117 83L106 48Q82 43 57 52ZM143 57Q118 89 151 113L197 106Q185 87 198 72Z"/><ellipse class="coal" cx="230" cy="84" rx="11" ry="8"/><use href="#body" fill="url(#scales)"/></svg>
+        <span>C</span>
+      </button>
+    </div>
+    <div class="waterline"><p role="status" id="result">0 of 3 found. Select a fish to begin.</p><button id="next" hidden>Next clue</button></div>
+    <noscript>Compare the markings with the descriptions in the log.</noscript>
+    <section id="log">
+      <h2>Keeper’s log</h2>
+      <div><p>These three fish live in our imaginary courtyard pond. Follow the marks from head to tail.</p>
+        <ol><li><b>Ribbon</b> has three dark bands. The last is the narrowest.</li><li><b>Poppy</b> has a red circle between the eyes and a plain white back.</li><li><b>Pebble</b> has two golden patches. A dark spot sits just before the tail.</li></ol>
+        <a href="#pond">Back to the pond</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

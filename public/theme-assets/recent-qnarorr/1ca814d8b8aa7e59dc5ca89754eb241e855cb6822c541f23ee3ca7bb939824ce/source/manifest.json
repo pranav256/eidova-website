@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-qnarorr",
+  "title": "Eidova Claimdesk",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Leak Ledger",
+    "audience": "Renters learning to read an insurance example",
+    "purpose": "See how a deductible and payment limit divide a repair bill",
+    "primaryAction": "Choose a sample repair cost, change the terms and compare both shares"
+  },
+  "design": {
+    "summary": "An illustrated water leak opens a practice claim. A segmented bar and a line-by-line receipt show what the renter pays and what the insurer contributes.",
+    "composition": [
+      "A large question and an apartment vignette introduce the sample claim.",
+      "A control strip feeds a wide calculation with an itemised receipt.",
+      "Eidova uses a large atlas title over a pale blue workspace. The catalog has a wide featured entry followed by three columns. Docs has a narrow sticky guide on the left and the Playground puts the chooser on the right. A divided footer closes each page."
+    ],
+    "typography": {
+      "body": "Arial,sans-serif",
+      "display": "Arial,sans-serif",
+      "mono": "System monospace for values"
+    },
+    "palette": {
+      "paper": "#eff1f2",
+      "ink": "#202326",
+      "panel": "#ffffff",
+      "sub": "#525e64",
+      "rule": "#8b999e",
+      "action": "#222629",
+      "on": "#ffffff"
+    },
+    "materials": [
+      "Mist blue panel",
+      "White receipt",
+      "Green payment line"
+    ],
+    "useCases": [
+      "Financial literacy",
+      "Classroom demonstrations",
+      "Renter workshops"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Leak Ledger | A sample home insurance claim"
+    }
+  ],
+  "files": [
+    "index.html",
+    "styles.css",
+    "script.js",
+    "eidova.css",
+    "README.md",
+    "DESIGN.md",
+    "NOTICE.txt",
+    "LICENSE"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original Leak Ledger site and artwork",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/recent-qnarorr/styles.css",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "LICENSE",
+          "NOTICE.txt"
+        ],
+        "note": "The palette and font choices follow content/eidova/design-templates/recent-qnarorr/styles.css. The supplied MIT license is available at design://eidova/design-templates/recent-qnarorr/files/LICENSE. All fonts use installed faces."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Preserve the bundled notices. The dripping pipe, pail and allocation bar is original to Leak Ledger."
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-77bdpts",
+  "title": "Eidova Event Horizon",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Orbit Ink",
+    "audience": "Drawing students exploring rotational symmetry",
+    "purpose": "Draw a rosette by turning a single ellipse around a shared centre.",
+    "primaryAction": "Adjust the number and width of the ellipses and compare the printed curves."
+  },
+  "design": {
+    "summary": "A large line engraving sits between a small set of drawing controls and a register of measurements.",
+    "composition": [
+      "A fine square frame encloses the drawing. Three sliders change the geometry and the first ellipse can be isolated in a second ink.",
+      "The host centers the preview inside a ruled page with a narrow control register on the left. Five closely spaced columns form a contact sheet. Setup and guide pages have a generous outer margin, with controls along the lower edge."
+    ],
+    "typography": {
+      "body": "Courier New keeps all measurements aligned.",
+      "display": "Unembellished monospaced headings recall a plotter legend."
+    },
+    "palette": {
+      "background": "#f7f7ed",
+      "surface": "#fffff8",
+      "ink": "#383832",
+      "muted": "#555550",
+      "rule": "#77776c",
+      "action": "#383832",
+      "action-ink": "#f7f7ed"
+    },
+    "materials": [
+      "Ivory vellum",
+      "Graphite curves",
+      "Monospaced labels"
+    ],
+    "useCases": [
+      "Drawing lessons",
+      "Geometric printmaking",
+      "Symmetry exhibits"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Orbit Ink | Ellipse studies"
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "eidova.css"
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original Orbit Ink graphics, interaction, writing and website adapter",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "app.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/recent-77bdpts",
+        "license": "MIT",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Reference declarations from styles.css preserved separately. The active sheet names accessible companion colours."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep all licenses, font notices and attribution. The original drawings are embedded locally."
+  },
+  "files": [
+    "original/tokens.css",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.txt",
+    "index.html",
+    "styles.css",
+    "app.js",
+    "eidova.css",
+    "README.md",
+    "DESIGN.md"
+  ]
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Stone Cairn | A glacier in four surveys</title>
+  <meta name="description" content="Compare four fictional surveys from one fixed marker. Read how far the edge of Silt Glacier moved between two dates.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><strong>Stone Cairn</strong><a href="#survey">Survey plate</a><a href="#notes">Field book</a></header>
+  <main>
+    <section id="survey">
+      <h1>Silt Glacier</h1>
+      <p class="intro">Compare two survey dates to measure the ice retreat.</p>
+      <figure>
+        <svg viewBox="0 0 940 388" role="img" aria-labelledby="plate">
+          <title id="plate">Silt Glacier in profile</title>
+          <defs>
+            <pattern id="shale" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M-1 9L9-1" stroke="var(--sub)" stroke-width="2"/></pattern>
+            <pattern id="ticks" width="50" height="12" patternUnits="userSpaceOnUse" x="24"><path d="M0 0V12" stroke="currentColor" stroke-width="3"/></pattern>
+            <path id="ridge" d="M0 76L118 33L162 61L187 54L306 153L444 92L480 108L596 22L696 119L739 91L792 127L894 65L940 88V321H0Z"/>
+          </defs>
+          <rect width="940" height="320" fill="var(--sky)"/>
+          <use href="#ridge" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/>
+          <path fill="url(#shale)" d="M118 33L161 61L187 54L306 153L176 106L158 118ZM596 22L570 98L477 159L527 140L470 212L696 119ZM739 91L763 141L802 154L838 255L640 211ZM894 65L940 88V187L864 132Z"/>
+          <path fill="var(--stone)" d="M0 155L173 101L341 202L421 175L597 254L759 203L831 220L940 136V320H0Z"/>
+          <path d="M0 275L206 276L458 303L797 280L940 240V321H0Z" fill="url(#shale)"/>
+          <g id="ice"><path d="M0 62L125 81L211 139L318 156L409 209L547 219L618 243L680 249L724 281V321H0Z" fill="var(--snow)" stroke="currentColor" stroke-width="3"/>
+            <path d="M0 114L132 134L294 205L487 247L590 275L660 283L724 317V321H0Z" fill="var(--blue)"/>
+            <path d="M62 99L232 177L252 172M0 155L161 183L361 246L467 263M101 248L226 253L445 296M190 130L167 151M366 195L337 217M390 201L364 228M567 240L520 263M652 258L614 284" fill="none" stroke="var(--sub)" stroke-width="2"/>
+          </g>
+          <path id="earlier" d="M0 35V321" stroke="currentColor" stroke-width="3" stroke-dasharray="9 7"/>
+          <path d="M0 321H940M124 351H224M124 344V358M224 344V358" fill="none" stroke="currentColor" stroke-width="3"/>
+          <rect y="323" width="940" height="12" fill="url(#ticks)"/><text x="243" y="371" font-size="32" fill="currentColor">200 m</text>
+        </svg>
+        <figcaption>Dashed line at the earlier edge. Solid ice at the later date. Fictional survey.</figcaption>
+      </figure>
+      <div id="compare">
+        <label>From <select id="from" data-action="Earlier survey"><option>1965</option><option>1985</option><option>2005</option></select></label>
+        <label>To <select id="to" data-action="Later survey"><option>1985</option><option>2005</option><option selected>2025</option></select></label>
+        <output for="from to"></output>
+      </div>
+    </section>
+    <section id="notes"><h2>Field book</h2><p>Each August the team measured along the valley floor from the same marker. A shorter distance means the ice edge moved uphill. Subtract the later reading from the earlier one to find the retreat.</p>
+      <table><caption>Distance from marker</caption><tbody></tbody></table><a href="#survey">Return to the survey</a>
+    </section>
+  </main>
+</body>
+</html>

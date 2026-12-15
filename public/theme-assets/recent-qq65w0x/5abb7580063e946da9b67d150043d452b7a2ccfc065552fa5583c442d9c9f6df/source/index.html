@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sunday Post | A letter for later</title>
+<style>
+:root{--paper:#f0ede4;--ink:#332b25;--rust:#9d4b31;--quiet:#6f685d;--desk:#e9e1d0;--crease:#c5c0b2;--sheet:#fffdf7}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 Arial,sans-serif;overflow-wrap:anywhere}
+header,footer,.actions,nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem 1.5rem}header,footer,main{width:min(94%,80rem);margin:auto}header,footer{border-bottom:.0625rem solid var(--crease);padding:1rem 0}header strong{font:1.7rem Georgia,serif;color:var(--rust)}a{display:inline-block;min-height:2.75rem;color:inherit;text-underline-offset:.25rem;padding:.6rem 0}a:hover{color:var(--rust)}:focus-visible{outline:.18rem solid var(--rust);outline-offset:.2rem}
+.intro{text-align:center;padding:clamp(1.5rem,4vw,4rem) 0 1.4rem}h1,h2{font:normal clamp(2.6rem,6.7vw,6.6rem)/1.04 Georgia,serif;letter-spacing:-.055em;margin:0}em{color:var(--rust)}.intro p{max-width:44ch;margin:1rem auto}
+.desk{background:var(--desk);padding:clamp(1rem,5vw,4rem);position:relative;isolation:isolate}.desk>svg{position:absolute;inset:5% 0;width:100%;height:90%;z-index:-1}
+form,article{max-width:37rem;background:var(--sheet);margin:auto;padding:clamp(1.25rem,4vw,3.3rem);box-shadow:0 .8rem 2rem #332b2526;position:relative;border-top:.4rem solid var(--rust)}
+label{color:var(--quiet);display:block;margin:.7rem 0 .2rem}input,textarea{display:block;width:100%;font:1.25rem/2rem Georgia,serif;background:transparent;color:inherit;border:0;border-bottom:.0625rem solid var(--quiet);border-radius:0;padding:.4rem 0}textarea{resize:vertical;min-height:8rem;padding:0;background:repeating-linear-gradient(transparent 0 1.94rem,var(--crease) 1.94rem 2rem)}
+button{font:inherit;color:var(--rust);background:transparent;border:.08rem solid;padding:.6rem 1rem;border-radius:2rem;cursor:pointer;min-height:2.8rem}button:hover,button[type=submit]{color:var(--sheet);background:var(--rust)}button[type=submit]:hover{background:var(--ink)}.actions{margin-top:1.6rem}output{color:var(--quiet)}
+#prompt{font:italic 1.4rem/1.35 Georgia,serif;margin:0 0 .6rem;max-width:25ch}#another{padding:0;border:0;border-radius:0;text-decoration:underline;text-underline-offset:.25rem}#another:hover{background:transparent;color:var(--ink)}
+article{text-align:center;background:linear-gradient(150deg,var(--sheet) 49.8%,var(--paper) 50%);border:.0625rem solid var(--crease)}article svg{width:7rem}article h2{font-size:2.3rem}article p{max-width:32ch;margin:1rem auto}#guide{display:grid;grid-template-columns:1fr 2fr;gap:2rem;padding:3rem 0}h2{font-size:clamp(2rem,4vw,3.6rem)}ol{margin:0;padding-left:1.4rem;max-width:57ch}li{padding-bottom:.8rem}footer{border-top:.0625rem solid var(--crease)}
+@media(max-width:49rem){#guide{grid-template-columns:1fr;gap:1rem}.desk>svg{position:static;height:auto;margin-bottom:.5rem}.desk{padding:.8rem}.intro{padding-bottom:.5rem}header,footer,main{width:92%}}
+nav a{min-width:2.75rem}
+</style></head>
+<body id="top"><header><strong>Sunday Post</strong><nav><a href="#letter">Write</a><a href="#guide">Folding guide</a></nav></header>
+<main><div class="intro"><h1>A letter for <em>later.</em></h1><p>Write a note to someone you miss. Fold it here, then save a copy to share in your own time.</p></div>
+<div class="desk" id="letter">
+<svg viewBox="0 0 1100 460" role="img" aria-label="A folded paper swallow flies past a stamp of a hillside post office">
+<g transform="translate(28 32) rotate(-12 112 120)"><path fill="#fffdf7" d="M5 53 273 0 117 228 86 139Z"/><path fill="#c5c0b2" d="M5 53 273 0 86 139Z"/><path fill="#f0ede4" d="M86 139 273 0 42 187Z"/><path fill="#9d4b31" d="M42 187 86 139 117 228 88 167Z"/></g>
+<path d="M0 331Q118 400 168 351T119 309T40 415" fill="none" stroke="#9d4b31" stroke-width="3" stroke-dasharray="8 10"/>
+<g transform="translate(850 72) rotate(11 100 135)"><rect width="203" height="270" fill="#fffdf7" stroke="#e9e1d0" stroke-width="13" stroke-dasharray="8 7"/><path fill="#9d4b31" d="M20 20h163v230H20Z"/>
+<circle cx="129" cy="77" r="34" fill="#efc284"/><path d="M20 149 90 85l49 31 44-18v104H20Z" fill="#c67854"/><path d="M20 201v-35l64-29 99 33v31Z" fill="#332b25"/><path d="M65 166v-43h68v43Z" fill="#fffdf7"/><path d="M52 125 99 88l47 37ZM92 166v-32h14v32Z" fill="#332b25"/><text x="101" y="232" fill="#fffdf7" font-family="Georgia,serif" font-size="22" text-anchor="middle">Hill post</text></g>
+<g fill="none" stroke="#332b25" stroke-width="3"><circle cx="998" cy="323" r="60"/><circle cx="998" cy="323" r="52"/><path d="M837 302q34-15 67 0t70 0M837 320q34-15 67 0t70 0M837 338q34-15 67 0t70 0"/></g></svg>
+<form><p id="prompt">What small thing reminded you of them this week?</p><button id="another" type="button">Try another question</button>
+<label for="to">To</label><input id="to" maxlength="48" required autocomplete="off">
+<label for="words">Your note</label><textarea id="words" rows="4" maxlength="800" required></textarea>
+<label for="from">From</label><input id="from" maxlength="48" required autocomplete="off">
+<div class="actions"><output for="words" id="count">800 characters left</output><button type="submit">Fold letter</button></div></form>
+<article hidden><svg viewBox="0 0 160 120" aria-hidden="true"><path fill="#e9e1d0" stroke="#9d4b31" stroke-width="3" d="M5 10h150v100H5Z"/><path fill="#fffdf7" stroke="#9d4b31" stroke-width="3" d="M5 10 80 71 155 10Z"/><circle cx="80" cy="65" r="17" fill="#9d4b31"/></svg><h2 tabindex="-1" id="address"></h2><p>Your letter is folded. Save the text before closing this page. Nothing has been sent.</p><div class="actions"><button id="edit">Unfold to edit</button><button id="save">Save letter</button></div></article>
+</div><section id="guide"><h2>Fold it by hand</h2><ol><li>Copy your letter onto a sheet of writing paper. Leave a little space above the greeting.</li><li>With the writing facing you, lift the bottom edge two thirds of the way up. Run a thumbnail along the crease.</li><li>Bring the top third down over the first fold. Turn it over and write the name on the plain side.</li></ol></section></main>
+<footer><span>Your draft stays here until you reload.</span><a href="#top">Return to the desk</a></footer>
+<script>
+const find=id=>document.getElementById(id),form=document.querySelector('form'),envelope=document.querySelector('article');
+const questions=[find('prompt').textContent,'Which meal would you cook together again?','What would they recognise about your street today?','Where would you meet if you both had an afternoon free?'];
+let question=0;
+find('prompt').setAttribute('aria-live','polite');
+find('another').onclick=()=>{question=(question+1)%questions.length;find('prompt').textContent=questions[question]};
+form.oninput=e=>{e.target.setCustomValidity('');find('count').textContent=(800-find('words').value.length)+' characters left'};
+form.onsubmit=e=>{
+ e.preventDefault();
+ for(const input of form.querySelectorAll('input,textarea'))if(!input.value.trim()){input.setCustomValidity('Please add some text.');input.reportValidity();return}
+ find('address').textContent='For '+find('to').value.trim();form.hidden=true;envelope.hidden=false;find('address').focus();
+};
+find('edit').onclick=()=>{envelope.hidden=true;form.hidden=false;find('words').focus()};
+find('save').onclick=()=>{
+ const link=document.createElement('a');link.download='sunday-letter.txt';
+ const text=`Dear ${find('to').value.trim()},\n\n${find('words').value.trim()}\n\n${find('from').value.trim()}\n`;
+ link.href='data:text/plain;charset=utf-8,'+encodeURIComponent(text);link.click();
+};
+</script></body></html>

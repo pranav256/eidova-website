@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-7ajurjv",
+  "title": "Eidova Placebook",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Walls in June",
+    "audience": "Readers of illustrated travel diaries and collectors of architectural prints",
+    "purpose": "Trace an artist’s June walks through the courtyards of an imaginary town.",
+    "primaryAction": "Choose a courtyard, read its memory and enlarge the drawing."
+  },
+  "design": {
+    "summary": "A mounted drawing and a dated margin note form a sketchbook spread. A contact strip lets readers compare the colors of three courtyards and open each print at a larger scale.",
+    "composition": ["Artist’s masthead with a cutout arch", "Landscape plate beside a dated note and three miniature proofs", "Studio notes in a ruled colophon", "Staggered print rows and a broad left-hand wall on Eidova"],
+    "typography": {"display": "Georgia italic", "body": "Arial", "mono": "Courier New"},
+    "palette": {"background": "#f3f0eb", "surface": "#fffdf7", "foreground": "#17191b", "secondaryText": "#625345", "accent": "#b77c52", "accentText": "#17191b", "border": "#cbc4ba", "focus": "#824220"},
+    "materials": ["Warm mounting board", "Stenciled shadows", "Speckled ink", "Sepia binding rules"],
+    "useCases": ["Print portfolios", "Travel journals", "Architecture sketchbooks"]
+  },
+  "entrypoint": "index.html",
+  "pages": [{"path": "index.html", "title": "Walls in June | A courtyard sketchbook"}],
+  "files": ["index.html", "sketchbook.css", "album.js", "fig-steps.svg", "blue-court.svg", "glass-walk.svg", "eidova.css", "README.md", "DESIGN.md", "NOTICE.txt", "LICENSE"],
+  "siteTheme": {"layout": "atlas", "css": "eidova.css", "fonts": []},
+  "documentation": {"setup": "README.md", "design": "DESIGN.md"},
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)", "license": "MIT",
+    "authored": ["index.html", "sketchbook.css", "album.js", "fig-steps.svg", "blue-court.svg", "glass-walk.svg", "eidova.css", "README.md", "DESIGN.md", "NOTICE.txt"],
+    "upstream": [{"source": "Eidova Placebook palette and typography study", "url": "https://recent.design/i/7ajurjv-personal-site-photo-gallery", "license": "MIT for the supplied study", "files": [], "notices": ["LICENSE", "NOTICE.txt"]}],
+    "assets": [
+      {"path": "fig-steps.svg", "author": "Eidova contributors (AI-assisted)", "license": "MIT", "notice": "LICENSE"},
+      {"path": "blue-court.svg", "author": "Eidova contributors (AI-assisted)", "license": "MIT", "notice": "LICENSE"},
+      {"path": "glass-walk.svg", "author": "Eidova contributors (AI-assisted)", "license": "MIT", "notice": "LICENSE"}
+    ],
+    "retainedNotices": ["LICENSE", "NOTICE.txt"],
+    "redistributionNotes": "Keep the MIT notice with the digital plates and the position of the references in NOTICE.txt. Only system fonts are used."
+  }
+}

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Proof Relay | Print room practice</title>
+  <meta name="description" content="Learn to read a print queue by tracing three fictional jobs from intake to dispatch.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+  <header><a class="brand" href="#top"><svg viewBox="0 0 42 40" aria-hidden="true"><path d="M2 12 21 2 40 12 21 22ZM2 20 21 30 40 20M2 28 21 38 40 28"/></svg>Proof Relay</a><nav aria-label="Print room"><a href="#practice">Practice</a><a href="#guide">Field guide</a></nav></header>
+  <main>
+    <section id="practice" aria-labelledby="title">
+      <h1 id="title">Where did the job stall?</h1>
+      <p>Read the note and select one station.</p>
+      <div class="jobs" role="group" aria-label="Practice jobs">
+        <button aria-pressed="true">Playbills</button><button aria-pressed="false">Postcards</button><button aria-pressed="false">Menus</button>
+      </div>
+      <div class="ticket">
+        <strong id="job">#218 / 80 playbills</strong>
+        <p id="note">The file opened and all fonts are present. The image queue still says “0 of 12 pages”. The press has no pages to print.</p>
+      </div>
+      <div class="line" role="group" aria-label="Choose a station">
+        <button aria-pressed="false">
+          <svg aria-hidden="true" viewBox="0 0 200 155">
+            <path class="shade" d="M15 102 88 60 185 106 112 148Z"/>
+            <path d="M22 71 88 36 178 80V98L112 134 22 90Z"/><path class="side" d="M22 71 112 116V134L22 90Z"/><path class="blue" d="M112 116 178 80V98L112 134Z"/>
+            <path d="M22 56 88 21 178 65 112 101Z"/><path d="M22 42 88 7 178 51 112 87Z"/>
+            <path class="blue" d="M48 39 83 20 106 31 71 50Z"/><path d="M85 56 123 36M96 62 134 42M108 68 133 55"/>
+          </svg>Intake
+        </button>
+        <button aria-pressed="false">
+          <svg aria-hidden="true" viewBox="0 0 200 155">
+            <path class="shade" d="M29 115 111 72 180 106 97 149Z"/>
+            <path d="M71 115 113 92 145 108 102 131Z"/><path class="side" d="M84 78 104 88V119L84 109Z"/>
+            <path class="blue" d="M31 26 51 15 168 66V126L148 137 31 84Z"/><path d="M31 26 148 78V137L31 84Z"/>
+            <path class="side" d="M42 40 137 83V122L42 79Z"/><path class="blue" d="M48 77 72 64 85 85 104 78 131 115Z"/><ellipse cx="106" cy="81" rx="5" ry="6"/>
+            <path d="M148 78 168 66M156 89 161 86M156 98 161 95"/>
+          </svg>Imaging
+        </button>
+        <button aria-pressed="false">
+          <svg aria-hidden="true" viewBox="0 0 200 155">
+            <path class="shade" d="M12 99 87 59 190 105 114 149Z"/>
+            <path class="side" d="M22 55 99 17 177 55V100L99 138 22 101Z"/>
+            <path d="M22 55 99 17 177 55 99 93Z"/><path class="blue" d="M99 93 177 55V100L99 138Z"/>
+            <path d="M43 50 64 39 64 17 119 43V67L98 77Z"/><path class="side" d="M64 17 87 6 142 32 119 43Z"/>
+            <path d="M43 50 99 77 119 67M119 43 142 32V54L119 67Z"/><path class="blue" d="M34 72 87 97V106L34 81Z"/>
+            <path d="M35 78 87 103 62 119 10 94Z"/><path class="wire" d="M113 99 163 75M113 106 163 82M113 113 163 89"/>
+          </svg>Press
+        </button>
+        <button aria-pressed="false">
+          <svg aria-hidden="true" viewBox="0 0 200 155">
+            <path class="shade" d="M14 107 100 63 187 107 100 151Z"/>
+            <path class="side" d="M27 48 99 11 173 48V103L100 141 27 104Z"/><path class="blue" d="M100 85 173 48V103L100 141Z"/>
+            <path d="M27 48 99 11 173 48 100 85Z"/><path class="side" d="M56 33 72 25 146 62V81L130 90V70Z"/><path d="M42 73 77 90V111L42 94Z"/>
+            <path d="M50 84 70 94M50 90 62 96M64 66 136 30"/>
+          </svg>Dispatch
+        </button>
+      </div>
+      <div class="response">
+        <p id="feedback" role="status">Choose a station to check the evidence.</p>
+        <button id="next" hidden>Next job</button>
+      </div>
+      <noscript>Enable JavaScript to try each case. The field guide below explains the handoffs.</noscript>
+    </section>
+    <section id="guide">
+      <div><h2>Field guide</h2><p>Find the last successful handoff. The next station is the first place to look.</p></div>
+      <dl>
+        <dt>Intake</dt><dd>Opens the document and checks for missing fonts or linked files.</dd>
+        <dt>Imaging</dt><dd>Turns the accepted file into printable pages. Compare the page count with the job ticket.</dd>
+        <dt>Press</dt><dd>Prints those pages. Paper size and stock must match the order.</dd>
+        <dt>Dispatch</dt><dd>Checks the count, packs the order and confirms a delivery address.</dd>
+      </dl>
+    </section>
+  </main>
+  <footer>Fictional training cases for print room apprentices.<a href="#top">Back to practice</a></footer>
+</body>
+</html>

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-3lhe3e6",
+  "title": "Eidova Halo Studio",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Still Hour",
+    "audience": "Collectors comparing the legibility of watch faces",
+    "purpose": "Build a dial from two finishes and three hour scales and compare it at different times.",
+    "primaryAction": "Change the hour markers and set the hands to check their contrast."
+  },
+  "design": {
+    "summary": "A circular watch face floats between the large title and a column of workshop controls. Compare three hour scales and two finishes at different times of day.",
+    "composition": [
+      "Fine minute marks, machined lugs and a brushed steel rim frame a dial that changes independently of the page appearance. A specification line sits under the workbench.",
+      "Eidova puts navigation on the right of a wide workbench. A single centered introduction opens onto a grid with one tall preview beside two small ones. The guide runs down the left beside its narrow contents rail."
+    ],
+    "typography": {
+      "body": "The variable Inter face labels each control.",
+      "display": "Light Inter headings leave the dial numerals in focus."
+    },
+    "palette": {
+      "background": "#f3f3f3",
+      "surface": "#ffffff",
+      "ink": "#232320",
+      "muted": "#585854",
+      "rule": "#797975",
+      "action": "#232320",
+      "action-ink": "#f3f3f3"
+    },
+    "materials": [
+      "Satin steel",
+      "Porcelain white",
+      "Black enamel"
+    ],
+    "useCases": [
+      "Watchmaking workshops",
+      "Product configuration",
+      "Legibility studies"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Still Hour | Dial studio"
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original Still Hour graphics, interaction, writing and website adapter",
+    "license": "MIT for the new work. Bundled fonts use OFL-1.1.",
+    "authored": [
+      "index.html",
+      "app.js",
+      "styles.css",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/recent-3lhe3e6",
+        "license": "MIT",
+        "files": [
+          "original/tokens.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Reference declarations from styles.css preserved separately. The active sheet names the retained colours and accessible companion values."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "assets/LICENSE.Inter.txt", "source": "recent-3lhe3e6/assets/inter.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "assets/LICENSE.Inter.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep the included license and notices. All illustrations are original and embedded locally."
+  },
+  "files": [
+    "original/tokens.css",
+    "LICENSE",
+    "assets/LICENSE.Inter.txt",
+    "assets/inter.woff2",
+    "fonts.css",
+    "THIRD_PARTY_NOTICES.txt",
+    "index.html",
+    "styles.css",
+    "app.js",
+    "eidova.css",
+    "README.md",
+    "DESIGN.md"
+  ]
+}

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canopy Bend · Two trees for six homes</title>
+  <meta name="description" content="Find two places for trees that would shade all six homes in a model neighborhood.">
+  <link rel="stylesheet" href="grove.css">
+  <script defer src="grove.js"></script>
+</head>
+<body>
+<main><figure><svg viewBox="0 0 660 630" role="img" aria-label="Six numbered homes beside a river. The roofs turn green when a tree shades them.">
+<defs><pattern id="meadow" width="49" height="35" patternUnits="userSpaceOnUse"><rect width="50" height="36" fill="#d6dfbd"/><path stroke="#bbc99e" d="M3 7L7 12L9 6M31 27L35 29L37 24"/></pattern>
+<g id="house"><rect x="-41" y="-25" width="82" height="70" rx="5" fill="#fffaf0"/><path d="M-52 -12L0 -58L52 -12Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round" stroke-width="7"/><path fill="#a4c7cb" d="M-34 6H-22V24H-34ZM22 6H34V24H22Z"/></g>
+<g id="tree"><path fill="#785839" d="M-6 0H6V39H-6Z"/><circle r="37" fill="#486744"/><circle cx="-12" cy="-11" r="25" fill="#73914e"/></g></defs>
+<rect width="660" height="630" fill="url(#meadow)"/><path fill="none" stroke="#9ccbd8" stroke-width="92" d="M-20 60Q369 -5 570 55T661 460L476 674"/>
+<g stroke="#fff7e6" fill="none" stroke-width="39"><path d="M-15 333H644M222 41V660M456 0V621"/></g>
+<path d="M222 0V630M0 333H660M456 0V630" stroke="#b9b29e" stroke-width="3" stroke-dasharray="8 10"/>
+<g transform="translate(102 184)" class="home"><use href="#house"/><text y="29" text-anchor="middle" font-weight="800" font-size="40" fill="#243c2a">1</text></g><g transform="translate(335 167)" class="home"><use href="#house"/><text y="29" text-anchor="middle" font-weight="800" font-size="40" fill="#243c2a">2</text></g><g transform="translate(552 184)" class="home"><use href="#house"/><text y="29" text-anchor="middle" font-weight="800" font-size="40" fill="#243c2a">3</text></g><g transform="translate(97 457)" class="home"><use href="#house"/><text y="29" text-anchor="middle" font-weight="800" font-size="40" fill="#243c2a">4</text></g><g transform="translate(331 476)" class="home"><use href="#house"/><text y="29" text-anchor="middle" font-weight="800" font-size="40" fill="#243c2a">5</text></g><g transform="translate(538 437)" class="home"><use href="#house"/><text y="29" text-anchor="middle" font-weight="800" font-size="40" fill="#243c2a">6</text></g>
+<g class="site" transform="translate(188 275)"><use href="#tree"/><circle r="19" fill="#fff"/><text y="10" text-anchor="middle" font-size="27" font-weight="800" fill="#243c2a">A</text></g><g class="site" transform="translate(425 264)"><use href="#tree"/><circle r="19" fill="#fff"/><text y="10" text-anchor="middle" font-size="27" font-weight="800" fill="#243c2a">B</text></g><g class="site" transform="translate(255 394)"><use href="#tree"/><circle r="19" fill="#fff"/><text y="10" text-anchor="middle" font-size="27" font-weight="800" fill="#243c2a">C</text></g><g class="site" transform="translate(489 365)"><use href="#tree"/><circle r="19" fill="#fff"/><text y="10" text-anchor="middle" font-size="27" font-weight="800" fill="#243c2a">D</text></g></svg></figure>
+<section><h1>Canopy Bend</h1><p>Plant two trees to shade all six homes. Choose a tree again to remove it.</p>
+<div class="plots"><button>A · 1, 2, 4</button><button>B · 2, 3, 6</button><button>C · 1, 4, 5</button><button>D · 4, 5, 6</button></div>
+<output></output><button id="reset">Remove both trees</button><small>Each letter marks a planting site. The numbers show which homes it shades.</small></section></main>
+</body>
+</html>

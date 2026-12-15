@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 690" width="900" height="690">
+  <defs>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".58" numOctaves="3"/></filter>
+    <path id="tree" d="M-8 0v-33q-28-16-19-79l8-73 20-87q43 193 10 240V0Z"/>
+    <path id="bird" d="M0 0q46-6 72 22 25-45 69-49-42 14-61 58l14 19-21-12-15 15 7-21Q40 8 0 0"/>
+    <pattern id="tiles" width="44" height="20" patternUnits="userSpaceOnUse"><path fill="#fff0d6" d="M0 10 11 0l11 10-11 10zm22 0L33 0l11 10-11 10z"/></pattern>
+  </defs>
+  <path fill="#85b6c9" d="M0 0h900v690H0z"/>
+  <path fill="#f5bfaa" d="M0 185h510v-47h227v242H0Z"/>
+  <path fill="#ffe3c4" d="M488 130h240v12H488zM0 176h510v12H0Z"/>
+  <path fill="#a96564" d="M506 186l104 143H247l-39-142z"/>
+  <path fill="#ffead0" d="M343 344V252a69 69 0 0 1 138 0v92z"/>
+  <path fill="#293954" d="M359 344V252a53 53 0 0 1 106 0v92z"/>
+  <use href="#tree" transform="translate(597 338) scale(1.17)" fill="#204852"/>
+  <use href="#tree" transform="translate(232 338) scale(.82)" fill="#356263"/>
+  <path fill="#f5d8b4" d="M0 333h900v357H0z"/>
+  <path fill="#8f5659" d="M0 20l174 94v236L0 509Z"/>
+  <path fill="#e69784" d="M900 0 705 90v255l195 158Z"/>
+  <path fill="#2a4254" d="M194 367h491l215 262v61H0v-51Z"/>
+  <path fill="url(#tiles)" d="M194 367h491l19 21H177Z"/>
+  <path fill="#3c839d" d="M178 388h524l198 274v28H0v-31Z"/>
+  <g fill="#74bcbf"><path d="M200 400h488l161 236-77-54-130-24-101 11-179-56-210 28Z"/><use href="#tree" transform="translate(596 401) scale(1.2 -.86)" fill="#285975"/></g>
+  <path stroke="#b8d5c7" d="M502 445h134m-106 37h87m-16 16h85m-139 39h99m-99 55h83m-235-7h100m-144-77h90m-231 55h48m544 84h-91" stroke-width="6"/>
+  <g fill="#223145"><use href="#bird" transform="translate(111 52) rotate(10)"/><use href="#bird" transform="translate(319 134) rotate(-16) scale(.8)"/><use href="#bird" transform="translate(260 537) scale(1 -.6)"/><use href="#bird" transform="translate(358 516) scale(.85 -.63)"/></g>
+  <path filter="url(#grain)" opacity=".36" style="mix-blend-mode:multiply" d="M0 0h900v690H0z"/>
+</svg>

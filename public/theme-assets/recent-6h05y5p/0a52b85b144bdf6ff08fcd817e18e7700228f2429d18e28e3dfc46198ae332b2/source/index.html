@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Object Light | Three shadow studies</title>
+  <meta name="description" content="Choose a metal sculpture and move the light to see how the shadow changes. An interactive sketchbook for sculpture students.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+  <header><a href="#top" class="brand"><svg viewBox="0 0 64 34" width="57" height="31" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="currentColor"/><ellipse cx="43" cy="25" rx="20" ry="8" fill="currentColor" opacity=".4"/></svg>Object Light</a><nav aria-label="Exhibition"><a href="#exhibit">Exhibit</a><a href="#index">Object index</a><a href="#class">Class exercise</a></nav></header>
+  <main>
+    <section id="exhibit" aria-labelledby="title">
+      <div class="intro"><h1 id="title">Three shadow studies</h1><p>Pick a sculpture and slide the light across it.</p></div>
+      <fieldset><legend>Sculpture</legend>
+        <label><input type="radio" name="piece" value="orbit" checked><span>01</span>Orbit</label>
+        <label><input type="radio" name="piece" value="fold"><span>02</span>Fold</label>
+        <label><input type="radio" name="piece" value="array"><span>03</span>Array</label>
+      </fieldset>
+      <figure>
+        <svg id="study" viewBox="0 0 780 562" role="img" aria-labelledby="art-title art-desc">
+          <title id="art-title">Orbit</title><desc id="art-desc">A thick metal ring stands on its edge. The hole leaves a pool of light within the shadow.</desc>
+          <defs>
+            <linearGradient id="metal" x1="0" y1="0" x2="1" y2=".45">
+              <stop stop-color="#141414"/><stop offset=".09" stop-color="#999"/><stop offset=".24" stop-color="#fafafa"/><stop offset=".4" stop-color="#c6c6c3"/><stop offset=".66" stop-color="#4b4b4a"/><stop offset=".86" stop-color="#101010"/><stop offset="1" stop-color="#777"/>
+            </linearGradient>
+            <linearGradient id="edge" x1="0" y1="0" x2=".22" y2="1"><stop stop-color="#f4f4f2"/><stop offset=".15" stop-color="#81817d"/><stop offset=".49" stop-color="#111"/><stop offset=".84" stop-color="#60605f"/><stop offset="1" stop-color="#181818"/></linearGradient>
+            <linearGradient id="shine" x2=".96" y2=".08"><stop stop-color="#252525"/><stop offset=".23" stop-color="#efefec"/><stop offset=".29" stop-color="#838383"/><stop offset=".3" stop-color="#1a1a1a"/><stop offset=".67" stop-color="#3d3d3d"/><stop offset="1" stop-color="#d1d1ce"/></linearGradient>
+            <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+            <path id="ring" fill-rule="evenodd" d="M-145-191a145 191 0 1 1 290 0 145 191 0 1 1-290 0Zm63 0a82 119 0 1 0 164 0 82 119 0 1 0-164 0Z"/>
+            <path id="crease" d="M-147 0-95-325 0-379 119-270 147 0H68L47-225 0-272-37-235-70 0Z"/>
+            <path id="rods" d="M-139 0v-230h38V0Zm60 0v-335h38V0Zm60 0v-398h38V0Zm60 0v-335h38V0Zm60 0v-230h38V0Z"/>
+            <g id="orbit">
+              <use href="#ring" x="-31" fill="url(#edge)"/>
+              <path d="M-32-382H31Q-92-316-96-201T31 0H-32C-220-12-220-365-32-382Z" fill="url(#edge)"/>
+              <path d="M-31-310H31L113-213 80-90 21-72H-31C77-76 78-306-31-310Z" fill="url(#edge)"/>
+              <use href="#ring" x="31" fill="url(#metal)" stroke="#888" stroke-width=".6"/>
+              <ellipse cx="31" cy="-191" rx="83" ry="120" fill="none" stroke="#fff" opacity=".47" stroke-width="1.4"/>
+            </g>
+            <g id="fold">
+              <use href="#crease" fill="url(#metal)"/>
+              <path d="M0-379 119-270 147 0H68L47-225 0-272Z" fill="url(#edge)"/>
+              <path d="M-95-325 0-379 0-272-37-235Z" fill="url(#shine)"/>
+              <path d="M-70 0-37-235 0-272-19-219-47-16ZM68 0 47-225 0-272 34-209 45-16Z" fill="#242424"/>
+            </g>
+            <g id="column"><rect x="-19" width="38" height="400" fill="url(#shine)"/><ellipse rx="19" ry="8" fill="#b5b5b1" stroke="#eee"/></g>
+            <g id="array"><use href="#column" transform="translate(-120 -230) scale(1 .575)"/><use href="#column" transform="translate(-60 -335) scale(1 .8375)"/><use href="#column" y="-400"/><use href="#column" transform="translate(60 -335) scale(1 .8375)"/><use href="#column" transform="translate(120 -230) scale(1 .575)"/></g>
+          </defs>
+          <g transform="translate(390 416)">
+            <g filter="url(#blur)" fill="#161616" opacity=".35"><use id="shadow" href="#ring" transform="matrix(1 0 -.4 -.28 0 0)"/></g>
+            <use id="object" href="#orbit"/>
+          </g>
+        </svg>
+        <figcaption><span id="number">01 / 03</span><strong id="name">Orbit</strong><span id="material">Brushed steel</span></figcaption>
+      </figure>
+      <div class="lamp">
+        <label for="light">Light position</label>
+        <input id="light" type="range" min="-8" max="8" value="-6">
+        <div aria-hidden="true"><span>Left</span><span>Right</span></div>
+        <output for="light" id="readout">Shadow to the right</output>
+        <button type="button" id="centre">Centre light</button>
+      </div>
+    </section>
+    <section id="index" aria-labelledby="list-title">
+      <h2 id="list-title">Object index</h2>
+      <dl>
+        <div><dt>Orbit</dt><dd>Brushed steel</dd><dd>A thick ring stands on its edge. The opening leaves a pool of light inside its shadow.</dd></div>
+        <div><dt>Fold</dt><dd>Polished aluminium</dd><dd>A bent strip forms a gate. Watch the pointed gap between the two feet slide across the floor.</dd></div>
+        <div><dt>Array</dt><dd>Nickel-plated brass</dd><dd>Five rods rise in steps. Follow the end of each narrow shadow to find the tallest rod.</dd></div>
+      </dl>
+    </section>
+    <section id="class" aria-labelledby="exercise"><h2 id="exercise">Draw the space between</h2>
+      <div><p>Choose Array. Centre the light and trace only the white strips between the shadows. Move the light to the far left. Where do the strips end now?</p>
+        <details><summary>Compare your sketch</summary><p>The gaps lean right. Each strip stays equally wide from left to right, but the shorter rods limit its length. Try Fold next and look for the point of the arch.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer><span>Object Light uses simplified projections for drawing practice.</span><a href="#top">Back to the exhibition ↑</a></footer>
+</body>
+</html>

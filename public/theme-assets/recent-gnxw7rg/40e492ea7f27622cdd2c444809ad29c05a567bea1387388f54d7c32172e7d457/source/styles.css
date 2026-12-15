@@ -1,0 +1,23 @@
+/* Hallmark | Engineering Context | Proof Relay | The station diagram is the answer control. */
+/* Keep a single connected process on desktop and a two-by-two reading order on phones. */
+:root{--paper:#fff;--ink:#202431;--muted:#606675;--line:#e9ebef;--blue:#2865f5;--wash:#f5f6fb;--side:#dce8ff;--edge:#1647b7;--glow:#2865f51c;--font:Arial,sans-serif}
+*{box-sizing:border-box}html,body{overflow-x:clip}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 var(--font);overflow-wrap:anywhere}
+header,main,footer{width:min(74rem,92%);margin:auto}header,footer,nav,.brand,.jobs,.response{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between}
+header,footer{padding-block:1rem;border-bottom:.0625rem solid var(--line)}footer{border-top:.0625rem solid var(--line);border-bottom:0;color:var(--muted)}a{display:inline-flex;min-height:2.75rem;align-items:center;color:inherit;text-decoration:none;text-underline-offset:.3em}a:hover{text-decoration:underline}
+.brand{gap:.55rem;letter-spacing:-.04em;font-size:1.32rem;font-weight:700}.brand svg{width:2.15rem;fill:none;stroke:var(--blue);stroke-width:3.5;stroke-linejoin:round}nav{gap:1.5rem;font-size:.95rem}
+h1,h2,p,dl,dd{margin:0;min-width:0}h1,h2{line-height:1.06;letter-spacing:-.055em;overflow-wrap:break-word}h1{font-size:clamp(2.35rem,4.5vw,4.5rem)}h2{font-size:clamp(2rem,3vw,3.25rem)}p,dd{color:var(--muted)}
+#practice{padding:clamp(2rem,4vw,4rem) 0;text-align:center}#practice>p{margin-top:1rem;font-size:1.12rem}
+button{cursor:pointer;background:transparent;border:.0625rem solid transparent;color:var(--ink);font:inherit;font-weight:600;min-height:2.85rem;border-radius:.65rem;padding:.6rem 1.2rem}
+:focus-visible{outline:.2rem solid var(--edge);outline-offset:.25rem}button:hover{border-color:var(--blue)}
+.jobs{justify-content:center;gap:.25rem;margin:1.75rem auto;width:fit-content;background:var(--wash);border-radius:.9rem;padding:.3rem}
+.jobs button[aria-pressed=true],#next{background:var(--blue);color:var(--paper);box-shadow:0 .25rem .75rem var(--glow)}#next:hover{background:var(--edge)}
+.ticket,.response{max-width:56rem;margin:auto;text-align:left}
+.ticket{display:grid;grid-template-columns:1fr 3fr;gap:1.5rem;border-block:.0625rem solid var(--line);padding-block:1.4rem;align-items:start}.ticket strong{color:var(--edge)}.ticket p{color:var(--ink)}
+.line{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4%;margin:1.4rem 0 2rem;background:radial-gradient(ellipse at center,var(--glow),transparent 70%)}
+.line::before{content:'';position:absolute;top:44%;left:10%;right:10%;border-top:.125rem dashed var(--blue)}
+.line button{position:relative;padding:.65rem .35rem 1rem;font-size:1.08rem;border-radius:1.2rem}.line button[aria-pressed=true]{background:var(--wash);box-shadow:0 .6rem 1.7rem var(--glow);border-color:var(--blue);color:var(--edge)}
+.line svg{width:min(100%,13.5rem);display:block;margin:0 auto .6rem;fill:var(--paper);stroke:var(--edge);stroke-width:1.9;stroke-linejoin:round;stroke-linecap:round}.shade{fill:var(--glow);stroke:none}.blue{fill:var(--blue)}.side{fill:var(--side)}.wire{fill:none;stroke:var(--paper)}
+.response{background:var(--wash);border-radius:1rem;padding:1.3rem 1.6rem;gap:1rem}.response p{flex:1 1 19rem;color:var(--ink)}
+#guide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:4rem;border-top:.0625rem solid var(--line);padding:3rem 0 4rem}#guide p{margin-top:1rem;max-width:34ch}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:1.25rem 2rem}dt{font-weight:600}
+@media(max-width:48rem){.line{grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;margin:1rem 0}.line::before{display:none}.line svg{max-width:9rem}.line button{padding:.4rem;font-size:1rem}.jobs{gap:0}.jobs button{font-size:.9rem;padding:.5rem clamp(.42rem,2vw,.9rem)}.ticket,#guide{grid-template-columns:minmax(0,1fr);gap:.45rem}.ticket{padding:1rem .4rem}.response{padding:1rem}#guide{gap:2rem}dl{gap:1rem}header{gap:.25rem}nav{gap:1rem}.brand{font-size:1.15rem}#practice>p{font-size:1rem}}

@@ -1,0 +1,37 @@
+.site-theme-frame[data-site-theme='recent-7eq5d9w'] {
+  --site-background:#0a3c8b; --site-surface:#084699; --site-ink:#fff; --site-muted:#d3efff; --site-rule:#ffffff65; --site-action:#e7f8ff; --site-action-ink:#0a3c8b; --pool:#1462c5; --bank:#072d67;
+  --site-font:Arial,Helvetica,sans-serif; --site-display:Georgia,serif; --site-section-gap:clamp(1.7rem,4vw,4rem);
+  &[data-appearance='dark'] { --site-background:#051e49; --site-surface:#082c60; --site-action:#6dd8f6; --pool:#0b3e82; --bank:#031733 }
+  @media(prefers-color-scheme:dark) { &[data-appearance='system'] { --site-background:#051e49; --site-surface:#082c60; --site-action:#6dd8f6; --pool:#0b3e82; --bank:#031733 } }
+  & .site-theme-header > header { display:block; position:relative; top:auto; padding:1rem var(--site-gutter); border:none; background:var(--site-background) }
+  & .header-inner { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:1rem; margin:auto; max-width:80rem }
+  & .site-theme-header nav { margin:0; padding:.45rem 1rem; border:.08rem solid var(--site-rule); border-radius:3rem; background:var(--site-surface) }
+  & .site-theme-controls { background:var(--bank); display:flex; flex-wrap:wrap; gap:1rem; padding:1rem var(--site-gutter); justify-content:space-around }
+  & .site-theme-main { max-width:98rem; display:grid; grid-template-columns:minmax(0,1fr); align-items:center }
+  & .site-theme-main > :is(.site-theme-hero,.site-theme-secondary,.site-theme-primary) { grid-area:auto/1/auto/-1; padding:0; border:none; min-width:0 }
+  & .site-theme-main > .site-theme-secondary { padding:1.5rem; border:.08rem solid var(--site-rule); border-radius:2rem; background:var(--site-surface) }
+  & h1,& h2 { font-family:var(--site-display); font-style:italic; font-weight:400; letter-spacing:-.045em; line-height:1.08; overflow-wrap:anywhere }
+  & h1 { font-size:clamp(2.7rem,7vw,7rem) }
+  & .home-hero { display:grid; grid-template-columns:minmax(0,1fr); background:radial-gradient(ellipse at 60% 48%,var(--pool),var(--site-background)); padding:2rem 0; align-items:center; gap:2rem; min-height:0 }
+  & .home-hero-copy { text-align:left; margin:0; padding-inline:2% }
+  & .theme-wall { border-radius:4rem 1rem 4rem 1rem; padding:1.2rem; background:var(--bank); width:100% }
+  & :is(.docs-layout,.migration-playground,.resource-list,[aria-label='Theme catalog']>ul,.footer-top) { display:grid; grid-template-columns:minmax(0,1fr); gap:2rem }
+  & :is(.docs-navigation,.migration-playground-chooser) { display:flex; gap:1rem; flex-wrap:wrap; position:static; padding:1rem; border-block:.08rem solid var(--site-rule) }
+  & :is(.docs-section,.migration-setup) { max-width:49rem; margin:auto; padding-block:2rem }
+  & :is(.resource-list > li,[aria-label='Theme catalog']>ul>li) { min-width:0; padding:1.5rem; border-radius:1.7rem; background:var(--site-surface); border:.08rem solid var(--site-rule) }
+  & .site-theme-footer { background:var(--bank); padding:3rem var(--site-gutter) }
+  @media(min-width:56rem) {
+    & .site-theme-main:has(>.site-theme-secondary):has(>.site-theme-hero) { grid-template-columns:minmax(0,1.6fr) minmax(16rem,1fr) }
+    & .site-theme-main:has(>.site-theme-secondary)>.site-theme-hero { grid-area:1/1 }
+    & .site-theme-main:has(>.site-theme-hero)>.site-theme-secondary { grid-area:1/2 }
+    & .site-theme-main:not(:has(>.site-theme-secondary)) .home-hero { grid-template-columns:minmax(0,2fr) minmax(0,3fr) }
+    & [aria-label='Theme catalog']>ul { grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start }
+    & [aria-label='Theme catalog']>ul>:nth-child(even) { margin-top:3.5rem }
+    & .resource-list { display:grid; grid-template-columns:minmax(0,1fr); gap:0 }
+    & .resource-list > li { display:grid; grid-template-columns:minmax(0,2fr) minmax(10rem,1fr); align-items:center; border:0; border-top:.08rem solid var(--site-rule); border-radius:0 }
+    & .resource-list > li:nth-child(even) { grid-template-columns:minmax(10rem,1fr) minmax(0,2fr) }
+    & .resource-list > li:nth-child(even) > div:first-child { grid-column:2; grid-row:1 }
+    & .resource-list > li:nth-child(even) > .resource-links { grid-column:1; grid-row:1 }
+    & .footer-top { grid-template-columns:2fr 1fr 1fr }
+  }
+}

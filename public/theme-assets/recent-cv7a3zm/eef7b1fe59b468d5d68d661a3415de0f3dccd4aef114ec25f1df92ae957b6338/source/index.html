@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Night Disc | Explore lunar phases</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="phase.js" defer></script>
+<meta name="description" content="Move through a lunar cycle to see how the Moon changes shape and how much of its face is lit at each phase."></head>
+<body id="top">
+  <header><a class="mark" href="#top"><svg width="42" height="24" viewBox="0 0 42 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="11"/><circle cx="29" cy="12" r="11" fill="none" stroke="currentColor"/></svg>Night Disc</a><a href="#observing">Observer’s notes ↓</a></header>
+  <main>
+    <h1>Explore lunar phases</h1>
+    <section class="instrument" aria-label="Lunar phase viewer">
+      <div class="readout"><p>Phase</p><h2 id="phase">Waxing gibbous</h2><p id="age">11.1 days since new moon</p></div>
+      <svg class="moon" viewBox="0 0 520 520" role="img" aria-labelledby="moon-title">
+        <title id="moon-title">Waxing gibbous moon</title>
+        <defs>
+          <radialGradient id="stone" cx="62%" cy="38%" r="67%"><stop stop-color="#fff"/><stop offset=".68" stop-color="#cecece"/><stop offset="1" stop-color="#666"/></radialGradient>
+          <filter id="dust"><feTurbulence type="fractalNoise" baseFrequency=".042" numOctaves="5" seed="25"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="linear" slope="2.6" intercept="-.85"/><feFuncG type="linear" slope="2.6" intercept="-.85"/><feFuncB type="linear" slope="2.6" intercept="-.85"/></feComponentTransfer></filter>
+          <clipPath id="light"><path id="sunlit"/></clipPath>
+          <g id="crater"><circle r="14" fill="#555"/><circle r="11" cy="2" cx="2" fill="#a4a4a4"/><path d="M-13 5Q-4 20 12 8" fill="none" stroke="#f5f5f5" stroke-width="3"/></g>
+        </defs>
+        <g fill="none" stroke="#747474"><circle cx="260" cy="260" r="235"/><circle cx="260" cy="260" r="224" stroke-dasharray="1 5.283" stroke-width="6"/><path d="M260 4V40M260 480V516M4 260H40M480 260H516" stroke="#eee"/></g>
+        <circle id="pointer" cx="260" cy="25" r="7" fill="#eee"/>
+        <circle cx="260" cy="260" r="190" fill="#181818" stroke="#454545"/>
+        <g clip-path="url(#light)">
+          <circle cx="260" cy="260" r="190" fill="url(#stone)"/>
+          <g fill="#5a5a5a" opacity=".56">
+            <path d="M147 154Q181 101 239 130T260 225L231 235Q193 216 184 238T128 224Q120 191 147 154Z"/>
+            <path d="M274 179Q320 140 356 181L352 217Q384 235 355 267Q331 290 300 256Q257 248 274 179Z"/>
+            <path d="M189 280Q239 258 249 305T195 364L153 335L137 301Z"/>
+            <ellipse cx="381" cy="180" rx="16" ry="28" transform="rotate(-33 381 180)"/>
+          </g>
+          <g opacity=".67"><use href="#crater" transform="translate(287 352) scale(1.8)"/><use href="#crater" transform="translate(336 295) scale(.8)"/><use href="#crater" transform="translate(184 216) scale(1.4)"/><use href="#crater" transform="translate(247 136) scale(.85)"/><use href="#crater" transform="translate(330 133) scale(.6)"/><use href="#crater" transform="translate(401 244) scale(1.3)"/><use href="#crater" transform="translate(333 370) scale(.6)"/><use href="#crater" transform="translate(204 382)"/></g>
+          <path d="M286 350 158 183M287 352 385 226M286 350 240 440M287 352 406 322M285 352 159 352M286 350 320 147M286 350 380 405" stroke="#fff" opacity=".45" stroke-width="2"/>
+          <rect x="70" y="70" width="380" height="380" filter="url(#dust)" opacity=".65"/>
+        </g>
+      </svg>
+      <div class="readout"><p>Illuminated</p><strong id="percent">85%</strong><p id="trend">Growing brighter</p></div>
+    </section>
+    <div class="scrub">
+      <label for="cycle">Move through one lunar cycle</label>
+      <input id="cycle" type="range" min="0" max="32" value="12" step="1">
+      <div class="stops" role="group" aria-label="Jump to a phase">
+        <button type="button" value="0">New moon</button><button type="button" value="8">First quarter</button><button type="button" value="16">Full moon</button><button type="button" value="24">Last quarter</button>
+      </div>
+      <p id="description" role="status"></p>
+    </div>
+    <section id="observing" aria-labelledby="notes">
+      <h2 id="notes">Observer’s notes</h2>
+      <details open><summary>Why does the light change?</summary><p>Sunlight always reaches half the Moon. As the Moon circles Earth, we see a changing share of that bright half. The line dividing lunar day from night is the terminator.</p></details>
+      <details><summary>When can I see crater shadows?</summary><p>Try either quarter. Near the terminator, the low Sun casts long shadows across crater rims. At full moon, light falls almost straight onto the face we see.</p></details>
+      <details><summary>What does the dial measure?</summary><p>The dot tracks a 29.53-day mean cycle from one new moon to the next. The model shows a northern view with an illustrated surface. Actual orientation and timing vary.</p></details>
+    </section>
+  </main>
+  <footer>Night Disc · A study of reflected light<a href="#top">Return to dial ↑</a></footer>
+</body>
+</html>

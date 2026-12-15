@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Rule Garden | Cellular patterns</title>
+  <meta name="description" content="A wide pixel drawing grows from a short strip of switches. Each row follows the same rule as the last. Four examples compare branching, repetition and dense growth.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+<header><b>Rule Garden</b><a href="#guide">How it works</a></header>
+<main><section id="garden" aria-label="Pattern generator">
+<div class="top"><div><h1>Grow a pattern</h1><p>Switch the starting squares on or off.</p></div>
+<div id="seed" role="group" aria-label="Starting squares"><button aria-label="Far left"></button><button aria-label="Left"></button><button aria-label="Centre"></button><button aria-label="Right"></button><button aria-label="Far right"></button></div></div>
+<figure><svg viewBox="0 0 129 63" role="img" aria-labelledby="pattern" shape-rendering="crispEdges"><title id="pattern">Pattern grown from one square</title><path id="shade" fill="var(--lilac)"/><path id="dark" fill="var(--charcoal)"/></svg>
+<figcaption id="caption" role="status"></figcaption></figure>
+<div class="tools"><label>Rule <output id="number" for="rule"></output><input id="rule" type="range" min="0" max="255" value="90"></label><label>Rows <output id="height" for="rows"></output><input id="rows" type="range" min="1" max="63" value="63"></label><button id="reset">Start over</button></div>
+<div id="examples" role="group" aria-label="Choose a rule">
+<div><button aria-describedby="lace">90 / Lace</button><span id="lace">Open triangles within triangles.</span></div>
+<div><button aria-describedby="bramble">30 / Bramble</button><span id="bramble">One neat edge and a tangled centre.</span></div>
+<div><button aria-describedby="thicket">110 / Thicket</button><span id="thicket">A leaning cluster of narrow seams.</span></div>
+<div><button aria-describedby="branches">150 / Branches</button><span id="branches">Small forks grow in both directions.</span></div></div></section>
+<article id="guide"><h2>How a rule works</h2><p>A square looks at three places in the row above. It reads the square on the left, the one directly above and the one on the right.</p><p>Each group of three is a number from zero to seven in binary. That number selects a bit in the rule, counting from the right. A one fills the new square. An empty place beyond the edge counts as zero.</p></article>
+<details><summary>Try a single step</summary><p>Start over and set Rows to two. Under rule 90, a square fills when exactly one of its two outer neighbours is on. The lone starting square produces two lilac neighbours below it.</p></details></main><footer><a href="#top">Pattern controls</a></footer>
+</body>
+</html>

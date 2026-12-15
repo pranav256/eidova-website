@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pinround | Circular thread patterns</title>
+  <meta name="description" content="Draw a continuous thread around a circle of pins. Follow the winding order or save a diagram for the workshop.">
+  <link rel="stylesheet" href="styles.css"><script defer src="script.js"></script>
+</head>
+<body id="top">
+  <main>
+    <section id="loom" aria-labelledby="title">
+      <header><h1 id="title">Pinround</h1><p>Wind one thread around a circle of pins.</p><a href="#method">Winding guide</a></header>
+      <figure>
+        <svg id="ring" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="shape">
+          <title id="shape">A thread loop on a circular loom</title>
+          <circle cx="320" cy="320" r="278" fill="none" stroke="currentColor" stroke-opacity=".22"/>
+          <g id="strings" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          <g id="pins" fill="currentColor"/>
+        </svg>
+        <figcaption id="direction" role="status"></figcaption>
+      </figure>
+      <div id="tools">
+        <label>Pin count<select id="count"><option>24</option><option>36</option><option selected>60</option><option>96</option></select></label>
+        <label for="jump">Pin interval <output id="gap" for="jump">23</output></label><input type="range" id="jump" min="1" max="29" value="23">
+        <label for="progress">Thread segments <output id="total" for="progress"></output></label><input type="range" id="progress" min="1" max="60" value="60">
+      </div>
+      <div class="actions"><button id="rewind">First segment</button><button id="advance">Next segment</button><a id="save" download="pinround.svg">Save diagram</a></div>
+      <noscript>Enable JavaScript to generate a pattern.</noscript>
+    </section>
+    <section id="method"><h2>Follow the thread</h2>
+      <div><h3>Start at twelve</h3><p>Pin 1 sits at the top. Count clockwise by the selected interval. An interval of three takes you from pin 1 to pin 4.</p></div>
+      <div><h3>Stop at the join</h3><p>Follow the sequence below until you meet the starting pin. With 24 pins and an interval of six, the loop closes in four segments. Some pins stay empty.</p></div>
+      <div><h3>Keep the drawing</h3><p>Save diagram downloads the visible thread and pins as a vector drawing. To keep the whole pattern, move Thread segments to the end first.</p></div>
+      <div class="route"><h3>Complete winding order</h3><p id="order"></p></div>
+    </section>
+  </main>
+  <footer>Pinround<a href="#top">Back to loom</a></footer>
+</body>
+</html>

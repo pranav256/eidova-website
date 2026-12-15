@@ -1,0 +1,24 @@
+:root { --ink:#f2eee9; --paper:#101726; --gold:#e6b477; --sky:#1d315d; --horizon:#f3c58d; color-scheme:dark }
+body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.55 Arial,sans-serif }
+header,footer,details { padding:1rem 6vw }
+header { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap }
+a,summary { color:inherit; text-underline-offset:.3em; cursor:pointer; padding-block:.75rem }
+section { text-align:center; background:linear-gradient(var(--paper),var(--sky) 40%,var(--horizon) 75%) }
+h1 { font:400 clamp(3.75rem,9vw,8rem)/1 Georgia,serif; letter-spacing:-.05em; margin:0; padding:1.5rem 0 }
+fieldset { margin:auto; border:0; padding:0; font:1rem 'Courier New',monospace }
+legend { margin:0 auto .75rem }
+label { display:inline-flex; align-items:center; gap:.4rem; background:var(--paper); padding:.85rem; cursor:pointer; border-radius:2rem }
+label:has(:checked) { background:var(--gold); color:var(--paper) }
+input { margin:0; accent-color:var(--paper) }
+:focus-visible,label:has(:focus-visible) { outline:.18rem solid var(--ink); outline-offset:.25rem }
+svg { display:block; width:100%; height:clamp(16rem,31vw,34rem) }
+.notes { background:var(--paper); padding:2rem 6vw; font:1.35rem/1.45 Georgia,serif }
+p { max-width:52ch; margin:auto }
+.stars,.moon,.day-note,.night-note,section:has(#night:checked) :is(.sun,.dusk-note),section:has(#day:checked) .dusk-note { display:none }
+section:has(#night:checked) { --sky:#08132e; --horizon:#213d79 }
+section:has(#night:checked) :is(.moon,.stars,.night-note),section:has(#day:checked) .day-note { display:block }
+section:has(#day:checked) { --sky:#213d79; --horizon:#9dcde8 }
+section:has(#day:checked) .sun { transform:translate(-5rem,-5rem) }
+details { border-block:.0625rem solid var(--sky); text-align:center }
+details p { padding-bottom:1rem }
+footer { text-align:center; font-size:.875rem }

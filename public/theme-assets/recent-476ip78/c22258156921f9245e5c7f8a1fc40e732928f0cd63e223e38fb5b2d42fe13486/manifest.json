@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-476ip78",
+  "title": "Eidova Boarding Folio",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Whirligig",
+    "audience": "Families planning a visit to a small travelling fair",
+    "purpose": "Fit a sequence of fairground rides onto a twelve-credit practice pass.",
+    "primaryAction": "Punch the pass for a ride and undo the last punch if plans change."
+  },
+  "design": {
+    "summary": "A violet Ferris wheel shares a perforated pass with twelve punch marks. Choose rides within a twelve-credit allowance and undo the last punch if plans change.",
+    "composition": [
+      "Each ride has its price on the key. A printed itinerary records repeated rides in order.",
+      "Eidova uses a wide introduction with a perforated stub for supporting tools. A two-across catalog has a ticket edge and the guide opens with a horizontal index."
+    ],
+    "typography": {
+      "body": "Arial carries the ride names.",
+      "display": "Heavy tightly spaced figures show the balance."
+    },
+    "palette": {
+      "background": "#faf2f1",
+      "surface": "#fffffb",
+      "ink": "#242424",
+      "muted": "#625c64",
+      "rule": "#8a8287",
+      "action": "#5553b5",
+      "action-ink": "#fffffb"
+    },
+    "materials": [
+      "Blush card stock",
+      "Violet ticket ink",
+      "Die-cut holes"
+    ],
+    "useCases": [
+      "Fairground visits",
+      "Activity budgeting",
+      "Carnival programmes"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Whirligig | Ride pass"
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css"
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original Whirligig graphics, interaction, writing and website adapter",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "app.js",
+      "styles.css",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/recent-476ip78",
+        "license": "MIT",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Reference declarations from style.css preserved separately. The active sheet names the retained colours and accessible companion values."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep the included license and notices. All illustrations are original and embedded locally."
+  },
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 469,
+      "sha256": "e8637528baab6587f5004ec7292ef8d714924c990a3354421c5a17eb45114c71",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 739,
+      "sha256": "09de4cee574a3dbabca13e41fb50de4412b75fc72e8fa6dfa32a42ffeaea1dbe",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 514,
+      "sha256": "cdc3cf2f9e4ad2a5281b7b803d877383a881fc75f1928f77e00a7ee11f96fd02",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "app.js",
+      "bytes": 1156,
+      "sha256": "757e6d97df394177ab10e80328c37bb216011a789175b82fc9264e0361db6321",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 3864,
+      "sha256": "8cbc565692b1e6610a500c112614f2c72658bbc3c3c9b5474068eb5064749557",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 1947,
+      "sha256": "6a534b8c88831b8feccdb077937b2e427a8eb306621a0cbe539b5804c40d763b",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2958,
+      "sha256": "867096a9591dd03aa3d159ed5940ff2fbc7b67e5952f074447155c32aadcabd7",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 174,
+      "sha256": "130b50eb05e8f32c9ddbebdb8808635e78ee3720906c5db65a34ee7082fb3b55",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 3595,
+      "sha256": "f625a108437705f158ba7938fe7bcb6bcdab23eb1126f9ee323e4fa99d31a361",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "revision": "c22258156921f9245e5c7f8a1fc40e732928f0cd63e223e38fb5b2d42fe13486",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 6351,
+    "sha256": "a53c8533db73ea804359bf15d73408fc48433ae76e55ffba0c3717b971611cd5",
+    "mimeType": "application/gzip"
+  }
+}

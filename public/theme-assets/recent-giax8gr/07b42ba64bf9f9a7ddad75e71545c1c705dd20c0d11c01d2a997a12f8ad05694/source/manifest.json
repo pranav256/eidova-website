@@ -1,0 +1,21 @@
+{
+  "schemaVersion":1,"id":"recent-giax8gr","title":"Eidova Switchyard","classification":"website","status":"implemented",
+  "concept":{"name":"Minute Relay","audience":"Developers planning repeated jobs across UTC day boundaries","purpose":"Calculate a finite run list from a first time and an interval in minutes.","primaryAction":"Calculate times and check which runs fall on the following day."},
+  "design":{
+    "summary":"Minute Relay places three inputs beside a numbered terminal-style schedule. Day labels expose midnight crossings, while the summary shows the elapsed minutes between the first and last runs.",
+    "composition":["An oversized heading and one short serif sentence frame the timing problem.","A ruled form faces a monospace output panel. The preview follows the form on phones.","Eidova carries the paired arrangement through catalog entries and source panels."],
+    "typography":{"body":"System UI sans with Georgia for introductions","display":"System UI at medium weight with tight tracking","mono":"UI monospace, SFMono-Regular or Consolas for aligned schedule times"},
+    "palette":{"night":"#10100f","raised":"#191918","ivory":"#f2eee6","accent":"#d4aa69","muted":"#9b9991"},
+    "materials":["Fine rules separate minute values without boxing in each result.","An ochre edge distinguishes the preview against a raised neutral surface."],
+    "useCases":["Developer scheduling tools","Batch window calculators","Time-based classroom exercises"]
+  },
+  "entrypoint":"index.html","pages":[{"path":"index.html","title":"Run sheet | Minute Relay"}],
+  "files":["index.html","relay.css","eidova.css","DESIGN.md","SETUP.md","NOTICE.txt","LICENSE"],
+  "siteTheme":{"layout":"atlas","css":"eidova.css","fonts":[]},"documentation":{"setup":"SETUP.md","design":"DESIGN.md"},
+  "provenance":{
+    "author":"Eidova contributors, AI-assisted original schedule calculator and adapter","license":"MIT",
+    "authored":["index.html","relay.css","eidova.css","DESIGN.md","SETUP.md","NOTICE.txt"],
+    "upstream":[{"source":"content/eidova/design-templates/recent-giax8gr","license":"MIT","files":[],"notices":["LICENSE","NOTICE.txt"],"note":"Switchyard palette and system typography retained. The calculator, content and layout are original."}],
+    "assets":[],"retainedNotices":["NOTICE.txt","LICENSE"],"redistributionNotes":"Retain the MIT notice and attribution with all copies. Typography comes from installed system faces."
+  }
+}

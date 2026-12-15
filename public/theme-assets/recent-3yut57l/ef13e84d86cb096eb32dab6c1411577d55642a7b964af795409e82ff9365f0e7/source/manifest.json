@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-3yut57l",
+  "title": "Eidova Northline",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Whorl Index",
+    "audience": "Museum visitors learning to read a scale",
+    "purpose": "Measure three illustrated ammonite fossils using a millimetre ruler.",
+    "primaryAction": "Read both ends of a specimen and check the distance between them."
+  },
+  "design": {
+    "summary": "An engraved spiral shell and a blue field ruler fill a specimen sheet against pale grey paper.",
+    "composition": [
+      "A small collection label and a ruled step counter frame the illustration. Visitors enter the width in a matching field notebook and keep their three measurements below.",
+      "Eidova has a thin top navigation bar. A large serif label precedes a blue preview field across the page. Catalog rows alternate between a full plate and three smaller studies. A shaded inset follows the collection. Docs and setup sit inside wide margins with a table of contents to the left."
+    ],
+    "typography": {
+      "body": "Inter when installed, then Arial, sans-serif; no font file is bundled.",
+      "display": "Georgia for the title. Specimen readings use the body typeface."
+    },
+    "palette": {
+      "background": "#f5f5f2",
+      "surface": "#ffffff",
+      "ink": "#151719",
+      "muted": "#56606b",
+      "rule": "#728293",
+      "action": "#354f70",
+      "action-ink": "#ffffff"
+    },
+    "materials": [
+      "Blue field card",
+      "Lavender shell",
+      "Dark graphite rules"
+    ],
+    "useCases": [
+      "Museum activity desks",
+      "Science lessons",
+      "Scale reading"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Whorl Index | Fossil fieldwork"
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css"
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original Whorl Index graphics, interaction, writing and website adapter",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "app.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/recent-3yut57l",
+        "license": "MIT",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Reference declarations from style.css preserved separately. The active sheet names accessible companion colours."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep all licenses, font notices and attribution. The original drawings are embedded locally."
+  },
+  "files": [
+    "original/tokens.css",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.txt",
+    "index.html",
+    "styles.css",
+    "app.js",
+    "eidova.css",
+    "README.md",
+    "DESIGN.md"
+  ]
+}

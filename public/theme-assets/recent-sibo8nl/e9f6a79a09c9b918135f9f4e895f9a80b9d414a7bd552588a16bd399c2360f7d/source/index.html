@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roll Nine · Inside the tally counter</title>
+  <meta name="description" content="Watch a four-wheel counter carry a digit across the tens, hundreds and thousands places.">
+  <link rel="stylesheet" href="carry.css">
+  <script defer src="carry.js"></script>
+</head>
+<body>
+<header><h1>Roll Nine</h1><span>Counting mechanisms / 04</span></header>
+<main><p>Advance the counter. Which wheels turn when you pass 99?</p>
+<div class="machine"><svg viewBox="0 0 760 264" role="img" aria-label="Four number wheels showing 0098">
+<defs><linearGradient id="drum" x2="0" y2="1"><stop stop-color="#141512"/><stop offset=".4" stop-color="#41423b"/><stop offset=".54" stop-color="#262723"/><stop offset="1" stop-color="#0f100e"/></linearGradient></defs>
+<g transform="translate(95 0)" text-anchor="middle" font-family="monospace"><rect x="-88" y="8" width="176" height="232" rx="10" fill="url(#drum)"/><text y="42" font-size="32" fill="#abae9f"></text><text y="173" font-size="136" fill="#e9e8df"></text><text y="226" font-size="32" fill="#abae9f"></text><path stroke="#080907" d="M-88 125H88"/><rect class="bar" x="-52" y="251" width="104" height="7"/></g><g transform="translate(285 0)" text-anchor="middle" font-family="monospace"><rect x="-88" y="8" width="176" height="232" rx="10" fill="url(#drum)"/><text y="42" font-size="32" fill="#abae9f"></text><text y="173" font-size="136" fill="#e9e8df"></text><text y="226" font-size="32" fill="#abae9f"></text><path stroke="#080907" d="M-88 125H88"/><rect class="bar" x="-52" y="251" width="104" height="7"/></g><g transform="translate(475 0)" text-anchor="middle" font-family="monospace"><rect x="-88" y="8" width="176" height="232" rx="10" fill="url(#drum)"/><text y="42" font-size="32" fill="#abae9f"></text><text y="173" font-size="136" fill="#e9e8df"></text><text y="226" font-size="32" fill="#abae9f"></text><path stroke="#080907" d="M-88 125H88"/><rect class="bar" x="-52" y="251" width="104" height="7"/></g><g transform="translate(665 0)" text-anchor="middle" font-family="monospace"><rect x="-88" y="8" width="176" height="232" rx="10" fill="url(#drum)"/><text y="42" font-size="32" fill="#abae9f"></text><text y="173" font-size="136" fill="#e9e8df"></text><text y="226" font-size="32" fill="#abae9f"></text><path stroke="#080907" d="M-88 125H88"/><rect class="bar" x="-52" y="251" width="104" height="7"/></g></svg></div>
+<section aria-label="Counter controls"><div><button id="one">Add 1</button><button id="ten">Add 10</button></div><div><button id="last">Set 9999</button><button id="reset">Reset to 0098</button></div></section>
+<output></output><aside><h2>Last three moves</h2><ol></ol></aside></main>
+</body>
+</html>

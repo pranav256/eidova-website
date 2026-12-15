@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Volume Circle | The weight inside a sphere</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="main.js"></script>
+</head>
+<body>
+<header><b>Volume Circle</b><a href="#scale">Reading the scale</a></header><main><section class="stage"><h1>Same sphere.<br>Different weight.</h1><p>A sphere 4 cm across fits the same space. Choose its metal to estimate the mass.</p><svg viewBox="0 0 520 420" role="img" aria-label="Chrome silver sphere floating above a balanced laboratory scale"><defs><radialGradient id="steel" cx="34%" cy="29%"><stop stop-color="#fff"/><stop offset=".28" stop-color="#dce4ef"/><stop offset=".59" stop-color="#788998"/><stop offset=".8" stop-color="#edf2f4"/><stop offset="1" stop-color="#475661"/></radialGradient></defs><circle id="orb" cx="258" cy="162" r="92" fill="url(#steel)"/><ellipse cx="260" cy="364" rx="130" ry="8" fill="#09090918"/><path d="M260 261v79m-146-25h292m-260 0l-27 63m27-63l27 63m174-63l-27 63m27-63l27 63" stroke="#111" stroke-width="4"/><path d="M104 378h62a31 18 0 0 1-62 0m188 0h62a31 18 0 0 1-62 0" fill="#557fff"/><path d="M238 340h44l-22-22Z" fill="#111"/></svg></section>
+<section class="materials" aria-label="Choose a metal"><button data-metal="Aluminum" data-density="2.70" data-color="#aab8c0" aria-pressed="false"><span style="--metal:#aab8c0"></span>Aluminum<small>2.70 g/cm³</small></button><button data-metal="Iron" data-density="7.87" data-color="#788998" aria-pressed="true"><span style="--metal:#788998"></span>Iron<small>7.87 g/cm³</small></button><button data-metal="Copper" data-density="8.96" data-color="#bd724a" aria-pressed="false"><span style="--metal:#bd724a"></span>Copper<small>8.96 g/cm³</small></button></section>
+<section id="scale"><div><label>Diameter<output>4 cm</output></label><label>Volume<output>33.5 cm³</output></label></div><p><span id="picked">Iron sphere</span><output id="mass">263.6 g</output><small>estimated mass</small></p></section>
+<details><summary>How is the estimate made?</summary><p>Volume of a sphere = 4πr³ ÷ 3. At a diameter of 4 cm, volume rounds to 33.5 cm³. Multiply by each metal’s nominal density, then round mass to a tenth of a gram.</p></details></main>
+</body>
+</html>

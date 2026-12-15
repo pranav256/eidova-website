@@ -1,0 +1,36 @@
+:root {
+  --background:#181916;
+  --surface:#262723;
+  --foreground:#e9e8df;
+  --secondaryText:#c4c5bb;
+  --accent:#d7ac70;
+  --accentText:#181916;
+  --border:#71726c;
+  --focus:#f6da9a;
+}
+* { box-sizing:border-box }
+body { margin:0; background:var(--background); color:var(--foreground); font-family:system-ui,sans-serif; line-height:1.5 }
+button, select, input, textarea { color:inherit; font:inherit; max-width:100% }
+button, select, summary, input[type=range], input[type=checkbox] { cursor:pointer }
+button, select { min-height:2.75rem }
+:focus-visible { outline:.1875rem solid var(--focus); outline-offset:.25rem }
+a { display:inline-flex; align-items:center; min-height:2.75rem; color:inherit; text-underline-offset:.22em }
+svg { display:block; max-width:100%; height:auto }
+main,header { width:min(90%,62rem);margin:auto }
+header,section,section div { display:flex;align-items:center;justify-content:space-between;gap:.65rem;flex-wrap:wrap }
+header { border-bottom:.065rem solid var(--border);margin-bottom:2.5rem;padding-block:1.3rem }
+h1 { font-size:1.35rem;font-weight:500;margin:0 }
+header span,aside { color:var(--secondaryText) }
+p { font-size:clamp(1.35rem,3vw,2rem);max-width:34ch;letter-spacing:-.035em }
+.machine { padding:1rem;background:var(--surface);border-radius:.65rem;box-shadow:inset 0 .08rem var(--border) }
+svg { width:100% }
+.bar { fill:var(--border) }
+.turned .bar { fill:var(--accent) }
+section { padding:1.4rem 0 }
+button { border:.075rem solid var(--border);border-radius:.3rem;padding:.6rem 1rem;background:none }
+#one,#ten { background:var(--accent);color:var(--background);border-color:var(--accent);font-weight:600 }
+output { display:block;padding:1.25rem 0;border-block:.07rem solid var(--border);font:1.05rem/1.5 ui-monospace,monospace }
+aside { display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;margin:2rem auto }
+h2 { font-size:1rem;font-weight:400;margin:0 }
+ol { margin:0;font:1rem/1.7 ui-monospace,monospace;list-style-position:inside;padding:0 }
+@media(max-width:30rem){.machine{padding:.4rem}button{padding-inline:.75rem}}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-v4ggrgh",
+  "title": "Eidova Wildform",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Reef Flip",
+    "audience": "Puzzle players who enjoy hand-drawn nature games",
+    "purpose": "Solve three rock pool puzzles by opening all nine anemones at once.",
+    "primaryAction": "Press an anemone to flip it and its neighbours above, below, left and right."
+  },
+  "design": {
+    "summary": "An irregular pool of pale green water holds nine ink drawings. Closed black knots open into white fronds around salmon centres.",
+    "composition": [
+      "The title and moves flank a central tide pool.",
+      "A rule explains the four adjacent directions.",
+      "Eidova gives a broad organic frame to the preview, then weights the centre of every three-entry row."
+    ],
+    "typography": {
+      "body": "Arial and Helvetica",
+      "display": "Uppercase Impact with Haettenschweiler, Arial Black and system fallbacks. The score uses Consolas or another monospace face."
+    },
+    "palette": {
+      "ground": "#f8f8f5",
+      "surface": "#ffffff",
+      "ink": "#111111",
+      "muted": "#555555",
+      "rule": "#999998",
+      "action": "#111111",
+      "actionInk": "#ffffff"
+    },
+    "materials": [
+      "Pebbled pool outline",
+      "Coral centres",
+      "Black pen strokes"
+    ],
+    "useCases": [
+      "Spatial puzzles",
+      "Family games",
+      "Pattern practice"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Reef Flip | Rock pool puzzles"
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "app.js",
+    "eidova.css",
+    "index.html",
+    "style.css",
+    "tokens.css"
+  ],
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted original site, artwork and structural adapter)",
+    "license": "MIT for original work. Retained files use MIT.",
+    "authored": [
+      "DESIGN.md",
+      "README.md",
+      "app.js",
+      "eidova.css",
+      "index.html",
+      "style.css"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-templates/recent-v4ggrgh",
+        "license": "MIT",
+        "files": [
+          "tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "The original palette and type declarations from styles.css are retained as a reference in tokens.css. The active design uses relative lengths."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep all supplied license files and notices. Artwork is original. The original palette and type declarations from styles.css are retained as a reference in tokens.css. The active design uses relative lengths."
+  }
+}

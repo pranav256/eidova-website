@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drop Test · The shape of water on a surface</title>
+  <meta name="description" content="Compare the footprint and height of one water drop at different contact angles.">
+  <link rel="stylesheet" href="bead.css">
+  <script defer src="bead.js"></script>
+</head>
+<body>
+<main><header><h1>Drop <i>Test</i></h1><p>How does the same drop spread on different surfaces?</p></header>
+<figure><svg viewBox="0 0 610 278" role="img" aria-label="Side view of a water drop with the contact angle drawn inside its right edge">
+<defs><radialGradient id="water" cx="32%" cy="20%" r="84%"><stop stop-color="#f5f4f1"/><stop offset=".12" stop-color="#c8d7ff"/><stop offset=".29" stop-color="#89bce2"/><stop offset=".54" stop-color="#475062"/><stop offset=".75" stop-color="#222a39"/><stop offset=".91" stop-color="#9c8ebb"/><stop offset="1" stop-color="#85e1d9"/></radialGradient>
+<linearGradient id="plate" x2="0" y2="1"><stop stop-color="#69727b"/><stop offset=".09" stop-color="#252a37"/><stop offset="1" stop-color="#11131a"/></linearGradient>
+<radialGradient id="pool"><stop stop-color="#697eaa" stop-opacity=".6"/><stop offset="1" stop-color="#11131a" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="305" cy="145" rx="302" ry="148" fill="url(#pool)"/><rect x="6" y="207" width="598" height="70" fill="url(#plate)"/>
+<path d="M6 207H604" stroke="#c8d7ff" stroke-width="2"/><path id="drop" fill="url(#water)" stroke="#d7eaff" stroke-width="2"/>
+<path id="reference" fill="none" stroke="#ffffff" stroke-dasharray="5 6" stroke-width="2"/>
+<path id="tangent" fill="none" stroke="#ffda94" stroke-width="2.5"/><path id="arc" fill="none" stroke="#ffda94" stroke-width="3"/><path id="width" fill="none" stroke="#c8d7ff" stroke-width="2"/>
+<path d="M45 262v11" stroke="#8794ae"/><path d="M55 262v5" stroke="#8794ae"/><path d="M65 262v5" stroke="#8794ae"/><path d="M75 262v5" stroke="#8794ae"/><path d="M85 262v5" stroke="#8794ae"/><path d="M95 262v11" stroke="#8794ae"/><path d="M105 262v5" stroke="#8794ae"/><path d="M115 262v5" stroke="#8794ae"/><path d="M125 262v5" stroke="#8794ae"/><path d="M135 262v5" stroke="#8794ae"/><path d="M145 262v11" stroke="#8794ae"/><path d="M155 262v5" stroke="#8794ae"/><path d="M165 262v5" stroke="#8794ae"/><path d="M175 262v5" stroke="#8794ae"/><path d="M185 262v5" stroke="#8794ae"/><path d="M195 262v11" stroke="#8794ae"/><path d="M205 262v5" stroke="#8794ae"/><path d="M215 262v5" stroke="#8794ae"/><path d="M225 262v5" stroke="#8794ae"/><path d="M235 262v5" stroke="#8794ae"/><path d="M245 262v11" stroke="#8794ae"/><path d="M255 262v5" stroke="#8794ae"/><path d="M265 262v5" stroke="#8794ae"/><path d="M275 262v5" stroke="#8794ae"/><path d="M285 262v5" stroke="#8794ae"/><path d="M295 262v11" stroke="#8794ae"/><path d="M305 262v5" stroke="#8794ae"/><path d="M315 262v5" stroke="#8794ae"/><path d="M325 262v5" stroke="#8794ae"/><path d="M335 262v5" stroke="#8794ae"/><path d="M345 262v11" stroke="#8794ae"/><path d="M355 262v5" stroke="#8794ae"/><path d="M365 262v5" stroke="#8794ae"/><path d="M375 262v5" stroke="#8794ae"/><path d="M385 262v5" stroke="#8794ae"/><path d="M395 262v11" stroke="#8794ae"/><path d="M405 262v5" stroke="#8794ae"/><path d="M415 262v5" stroke="#8794ae"/><path d="M425 262v5" stroke="#8794ae"/><path d="M435 262v5" stroke="#8794ae"/><path d="M445 262v11" stroke="#8794ae"/><path d="M455 262v5" stroke="#8794ae"/><path d="M465 262v5" stroke="#8794ae"/><path d="M475 262v5" stroke="#8794ae"/><path d="M485 262v5" stroke="#8794ae"/><path d="M495 262v11" stroke="#8794ae"/><path d="M505 262v5" stroke="#8794ae"/><path d="M515 262v5" stroke="#8794ae"/><path d="M525 262v5" stroke="#8794ae"/><path d="M535 262v5" stroke="#8794ae"/><path d="M545 262v11" stroke="#8794ae"/><path d="M555 262v5" stroke="#8794ae"/><path d="M565 262v5" stroke="#8794ae"/></svg>
+<figcaption><label><input type="checkbox">Show the 90° outline</label><span>Gold marks the angle inside the water.</span></figcaption></figure>
+<section aria-label="Drop measurements"><div class="angle"><label for="angle">Contact angle</label><b></b><input id="angle" type="range" min="30" max="150" value="115"></div>
+<div class="values" aria-live="polite"><div>Base width<strong></strong></div><div>Height<strong></strong></div></div></section>
+<div class="samples"><button type="button" value="30">Clean glass · 30°</button><button type="button" value="90">Half sphere · 90°</button><button type="button" value="115">Wax · 115°</button></div>
+<footer><h2>Same volume, different shape</h2><p>A low contact angle lets water spread. A large angle makes it bead up. The model treats the drop as part of a sphere and ignores gravity. Width and height use the same drawing units. Real surfaces vary, so the examples are approximate.</p></footer></main>
+</body>
+</html>

@@ -1,0 +1,15 @@
+:root{--bg:#eeeae5;--surface:#dcc6bd;--ink:#181718;--muted:#514846;--accent:#181718;--on:#faf8f2;--line:#927d7b;--text:Arial,sans-serif;--heading:Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 var(--text)}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+button,select,input{font:inherit;min-height:2.75rem;max-width:100%;accent-color:var(--accent)}
+button,select{background:var(--surface);color:var(--ink);border:.08rem solid var(--line);padding:.6rem 1rem;cursor:pointer}
+button:disabled{cursor:default}
+a{display:inline-flex;align-items:center;min-height:2.75rem;color:inherit;text-underline-offset:.25em}
+:focus-visible{outline:.19rem solid var(--ink);outline-offset:.21rem}
+svg{display:block;max-width:100%}
+[hidden]{display:none!important}
+@media(hover:hover) and (pointer:fine){button:enabled:hover,a:hover{text-decoration:underline;text-underline-offset:.25em}}
+body{width:min(93%,78rem);margin:auto}header,section,#widths{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}header{font:1rem monospace;letter-spacing:.06em;padding:1rem 0;border-bottom:.08rem solid var(--line)}
+h1{font-size:clamp(2.85rem,7.6vw,6.8rem);font-weight:800;text-transform:uppercase;line-height:.98;letter-spacing:-.035em;margin:2rem 0 1rem}
+main>p{font-size:1.15rem}figure{margin:1.6rem 0;background:var(--surface);text-align:center;padding:1rem}svg{width:100%;max-height:23rem}figcaption,h2,label{font:1rem/1.5 monospace}section{padding:1rem 0 1.8rem;border-bottom:.08rem solid var(--line);align-items:start}section>div{flex:1 1 16rem}#widths{gap:.35rem;margin-top:.6rem}button{padding:.6rem;flex:auto;background:transparent;border-color:var(--ink)}[aria-pressed=true]{background:var(--ink);color:var(--bg)}input{display:block;width:100%;margin:.6rem 0 0}#fit{font-weight:bold;font-size:1.45rem;letter-spacing:-.04em;margin-top:.7rem}details{padding:1.4rem 0 3rem;max-width:62ch}summary{line-height:2.75rem;cursor:pointer}@media(max-width:38rem){header{letter-spacing:0}figure{padding:.75rem 0}section{gap:1.5rem}}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Interval | The theatre cloakroom</title>
+  <meta name="description" content="Three umbrellas were left after the matinee. Read the owners’ notes and match each one to its ticket at the theatre cloakroom.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><strong>Interval</strong><a href="#counter">Cloakroom</a><a href="#ledger">Returns book</a></header>
+  <main>
+    <section id="counter">
+      <h1>After the matinée</h1>
+      <p class="intro">Read the note and pick the matching umbrella.</p>
+      <blockquote aria-live="polite"></blockquote>
+      <div id="rack">
+        <button data-action="Ticket 12" aria-label="Ticket 12. Blue canopy with white dots and a curved handle.">
+          <svg viewBox="0 0 320 280" aria-hidden="true">
+            <defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="4" fill="var(--bg)"/></pattern>
+              <path id="canopy" d="M19 158C34 9 276 9 301 158Q267 134 234 158Q198 134 160 158Q121 134 86 158Q52 134 19 158Z"/>
+              <path id="ribs" d="M86 158Q86 67 160 46Q234 67 234 158M160 46V158" fill="none" stroke="var(--bg)" stroke-width="2"/>
+              <path id="hook" d="M160 30V220C160 262 103 262 103 221" stroke="var(--ink)" stroke-linecap="round" stroke-width="10" fill="none"/>
+            </defs>
+            <g transform="rotate(-12 160 140)"><use href="#hook"/><use href="#canopy" fill="var(--action)"/><use href="#canopy" fill="url(#dots)"/><use href="#ribs"/></g>
+          </svg>Ticket 12
+        </button>
+        <button data-action="Ticket 16" aria-label="Ticket 16. Black canopy with white dots and a straight handle.">
+          <svg viewBox="0 0 320 280" aria-hidden="true"><path d="M160 30V224" stroke="var(--ink)" stroke-width="9" stroke-linecap="round"/><rect x="147" y="209" width="26" height="50" rx="9" fill="var(--action)"/><use href="#canopy" fill="var(--ink)"/><use href="#canopy" fill="url(#dots)"/><use href="#ribs"/></svg>Ticket 16
+        </button>
+        <button data-action="Ticket 21" aria-label="Ticket 21. Plain blue canopy and a curved handle.">
+          <svg viewBox="0 0 320 280" aria-hidden="true"><g transform="rotate(12 160 140)"><use href="#hook"/><use href="#canopy" fill="var(--action)"/><use href="#ribs"/></g></svg>Ticket 21
+        </button>
+      </div>
+      <div class="response"><p role="status"></p><button id="next" hidden>Next note</button></div>
+    </section>
+    <section id="ledger"><h2>Returns book</h2><ol><li>No umbrellas returned yet.</li></ol><button id="restart">Start again</button><a href="#counter">Back to the counter</a></section>
+  </main>
+</body>
+</html>

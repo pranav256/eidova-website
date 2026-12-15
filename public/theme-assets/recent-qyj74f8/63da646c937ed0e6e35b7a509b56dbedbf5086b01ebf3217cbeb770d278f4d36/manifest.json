@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-qyj74f8",
+  "title": "Eidova Hidden Room",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Quiet Type",
+    "audience": "Copy editors comparing visually similar text",
+    "purpose": "Locate invisible spaces and separate combining marks in short strings.",
+    "primaryAction": "Enter text and step through its Unicode code points."
+  },
+  "design": {
+    "summary": "A single glyph and its Courier code sit between two arrows. A strip of selectable characters exposes hidden spaces.",
+    "composition": [
+      "The centred viewer shows one code point at a time.",
+      "Examples reveal two forms of an accent and three kinds of spaces.",
+      "Eidova keeps the main action above a monochrome strip and uses compact catalog rows."
+    ],
+    "typography": {
+      "body": "Arial, sans-serif",
+      "display": "Arial, sans-serif",
+      "mono": "Courier New, monospace"
+    },
+    "palette": {
+      "paper": "#ffffff",
+      "ink": "#36363d",
+      "grey": "#8c8b94",
+      "rule": "#cccccc"
+    },
+    "materials": [
+      "Unboxed type",
+      "Hairline dividers",
+      "Monospaced readout"
+    ],
+    "useCases": [
+      "Proofreading",
+      "Unicode lessons"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Quiet Type · Unicode inspector"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 594,
+      "sha256": "399a9240c49455d9c9f35b2d9e7b980254423d90f9d1d2afecaa4955e18e0019",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 430,
+      "sha256": "259a03e705bf1aceba89dba3b976c520a8cc4899cb824720aefeac4de99e2d39",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "SETUP.md",
+      "bytes": 932,
+      "sha256": "5af6e03ab1f2a431ba5cbf8b76e695f62f53b683a1270c9813dffc2db867e8e3",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 4129,
+      "sha256": "e5fa63ab50120b47138552253e18f24a1674d406fd45762316e9890f4c5c2736",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 1685,
+      "sha256": "9efe56c3610a808a28ff70ea3abad42a7187b3fce4fbab10a8a7a36e7f20ba88",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2465,
+      "sha256": "197557eea98159a768b7b57b7c1efa45f27208e726dd74d6338bc58b14a4d5ee",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 1549,
+      "sha256": "0218e6087b14bd1f599ad935559e04b7f21d8f28e11d8679b5650c79ec2cd9c5",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 1722,
+      "sha256": "74e5e24a8425e146bbdb8605d34a81ec851720f7f23e7db4a055cdac704aa7b5",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "LICENSE",
+      "NOTICE.txt",
+      "SETUP.md",
+      "eidova.css",
+      "index.html",
+      "script.js",
+      "styles.css"
+    ],
+    "upstream": [
+      {
+        "source": "Eidova Hidden Room design guidance",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "LICENSE",
+          "NOTICE.txt"
+        ],
+        "note": "Personal Site Easter Egg informed the small centered readout and monochrome type."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Keep the MIT license and reference notice with the website."
+  },
+  "revision": "63da646c937ed0e6e35b7a509b56dbedbf5086b01ebf3217cbeb770d278f4d36",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 5914,
+    "sha256": "2e4d8a7e375310540ee3a72e6201c593da61e002f117a42d328ae4d677b11cf2",
+    "mimeType": "application/gzip"
+  }
+}

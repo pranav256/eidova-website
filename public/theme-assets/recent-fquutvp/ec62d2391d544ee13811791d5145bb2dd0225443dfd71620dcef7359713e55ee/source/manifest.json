@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-fquutvp",
+  "title": "Eidova Hours",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Reply Window",
+    "audience": "Astronomy visitors exploring deep space communication",
+    "purpose": "Calculate when a radio reply reaches Earth from a distant spacecraft.",
+    "primaryAction": "Set a departure time and step through the outbound and return signals."
+  },
+  "design": {
+    "summary": "A cyan trail arcs from Earth to a distant probe. The launch clock stays above the horizon and two timestamps beneath it mark the trip out and back.",
+    "composition": [
+      "Departure clock",
+      "Three probe distances",
+      "Signal path",
+      "Return time and method"
+    ],
+    "typography": {
+      "display": "Bold Arial clock",
+      "body": "Arial body",
+      "mono": "Monospaced times"
+    },
+    "palette": {
+      "background": "#010303",
+      "surface": "#151b1d",
+      "foreground": "#f8ffff",
+      "secondaryText": "#b4cccf",
+      "accent": "#53e5ff",
+      "accentText": "#010303",
+      "border": "#69868a",
+      "focus": "#81efff"
+    },
+    "materials": [
+      "Cyan phosphor",
+      "Black sky",
+      "Blue atmospheric rim"
+    ],
+    "useCases": [
+      "Astronomy exhibits",
+      "Signal timing lessons",
+      "Science museums"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Reply Window · Radio travel time"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "NOTICE.txt",
+    "README.md",
+    "beam.css",
+    "beam.js",
+    "eidova.css",
+    "index.html"
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "NOTICE.txt",
+      "README.md",
+      "beam.css",
+      "beam.js",
+      "eidova.css",
+      "index.html"
+    ],
+    "upstream": [
+      {
+        "source": "Eidova Hours design study",
+        "url": "https://recent.design/i/fquutvp-hours-plans-page-hero",
+        "files": [],
+        "notices": [
+          "LICENSE",
+          "NOTICE.txt"
+        ],
+        "license": "MIT for the supplied study"
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "The diagram and fictional spacecraft are original. The Hours study supplied the dark and cyan palette. Retain the original notices with the website."
+  }
+}

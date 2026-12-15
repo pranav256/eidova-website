@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-hkdxzbf",
+  "title": "Eidova Moving Index",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Missing Cases",
+    "audience": "Travellers practising a lost property search at a fictional airport",
+    "purpose": "Match an item in an arrivals register using luggage shape, colour and a distinguishing feature.",
+    "primaryAction": "Filter the register, inspect a bag and keep its reference for the desk."
+  },
+  "design": {
+    "summary": "A cobalt airport register pairs a large, ribbed suitcase on a conveyor with a short search form. The selected item changes the illustration and inspection ticket.",
+    "composition": [
+      "A search counter and a slatted conveyor share the top of the page.",
+      "Full-width reference rows precede an inspection ticket and desk instructions.",
+      "Eidova uses a cobalt control rail, horizontal preview strip and indexed rows."
+    ],
+    "typography": {
+      "body": "Inter or Arial with tabular counts",
+      "display": "Large medium-weight titles with tight spacing"
+    },
+    "palette": {
+      "shell": "#244dff",
+      "paper": "#f0f0ee",
+      "ink": "#101418",
+      "steel": "#b8c6cc"
+    },
+    "materials": [
+      "Moulded shell ridges",
+      "Diagonal rubber belt slats",
+      "Pale paper baggage tag"
+    ],
+    "useCases": [
+      "Lost property registers",
+      "Airport training",
+      "Equipment recovery desks"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Missing Cases | Arrivals desk"
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 975,
+      "sha256": "af48031fae2cdb48093d9edce3c04c3a88ef65ba399a51bdedf990c66c7e15a6",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 563,
+      "sha256": "789d3178d957605401eaeb6ccff50e1db3bc77a5fd4e6ddd41c1e4775877cb96",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 467,
+      "sha256": "336eb287caff2756161324844593ebf404cf420b77dcaca663f9513d5bc1c152",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "arrivals.js",
+      "bytes": 3165,
+      "sha256": "b7b0216f3d4c69d1d69626aa232a4612f229ba1a132e61d7e90f22cebfc32a5f",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "belt.css",
+      "bytes": 4461,
+      "sha256": "f687bb81054dc2874dc556249f608eb791aff3601fb7632ab371f45080ba6678",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 4865,
+      "sha256": "48782752df5237c9c565b319ac2f63d8a95514b445b6130243f8c6356e02848c",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 5814,
+      "sha256": "8efe1570d4d370c18a6f0169d9a194ac52bcbe5d6eff5fd1656b10aaaf364063",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3190,
+      "sha256": "dfa7aafd0b2014efce97c58d7b28de4c28a602e00bb226d90e36de9005cabd4d",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "tokens.css",
+      "bytes": 151,
+      "sha256": "818cc92cc598ecbe6b78f606193e3fd192a1a0a743d4333b0a98278f5c7c9664",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted original site, vector illustrations and structural composition)",
+    "license": "MIT for original work. Retained sources use MIT.",
+    "authored": [
+      "DESIGN.md",
+      "README.md",
+      "THIRD_PARTY_NOTICES.txt",
+      "arrivals.js",
+      "belt.css",
+      "eidova.css",
+      "index.html"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-templates/recent-hkdxzbf",
+        "license": "MIT",
+        "files": [
+          "tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "The opening rule of style.css retains the original material tokens. Historical visual reference: Guillaume Portfolio. No reference artwork or portfolio content is included."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Distribute all notices with the source. All illustrations are original inline SVG. The opening rule of style.css retains the original material tokens. Historical visual reference: Guillaume Portfolio. No reference artwork or portfolio content is included."
+  },
+  "revision": "0c23081854b8a39313bd3491b0dc6f083fd0ba08a5f216a8413ad8cbffc5458a",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 9235,
+    "sha256": "752dc0f437ff1f69fbc071710dfa759672b4a65ce289e230444904d5f094e354",
+    "mimeType": "application/gzip"
+  }
+}

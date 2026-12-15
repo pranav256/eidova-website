@@ -1,0 +1,36 @@
+/* Hallmark · Eidova Event Horizon · Orbit Ink */
+/* Each path spans a half turn because an ellipse repeats after 180 degrees. */
+:root { --background:#f7f7ed; --surface:#fffff8; --ink:#383832; --muted:#555550; --rule:#77776c; --action:#383832; --action-ink:#f7f7ed; --face:"Courier New",monospace; --trace:#a23521; }
+@media(prefers-color-scheme:dark) { :root { --background:#1a1a18; --surface:#21211f; --ink:#efefe4; --muted:#c1c1b6; --rule:#929287; --action:#f7f7ed; --action-ink:#191917; color-scheme:dark; --trace:#ffab92; } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0; background:var(--background); color:var(--ink); font:1rem/1.5 var(--face) }
+h1,h2,p,figure { margin:0 }
+h1,h2 { line-height:1.08; text-wrap:balance; overflow-wrap:break-word; font-weight:600 }
+button,input,select { color:inherit; min-height:2.85rem; font:inherit }
+button,summary,select { cursor:pointer }
+button,select { background:var(--surface); border:.08rem solid var(--rule); padding:.55rem .9rem }
+button:disabled { background:var(--background); color:var(--muted); border-style:dashed; cursor:default }
+button:enabled:active { transform:translateY(.08rem) }
+button:enabled:hover,summary:hover { text-decoration:underline; text-underline-offset:.2em }
+a { color:inherit; text-underline-offset:.22em; display:inline-flex; align-items:center; min-height:2.85rem }
+:focus-visible { outline:.18rem solid var(--action); outline-offset:.18rem }
+svg { display:block; max-width:100% }
+[hidden] { display:none }
+body { max-width:96rem; margin:auto; padding:0 3% }
+header,label { display:flex; justify-content:space-between; align-items:center; gap:.75rem }
+header { padding-block:.6rem; border-bottom:.07rem solid var(--rule) }
+main { display:grid; grid-template-columns:minmax(14rem,1fr) minmax(0,2.6fr) minmax(11rem,.8fr); gap:3%; align-items:center; margin:1.5rem 0 }
+h1 { font-size:clamp(2rem,3vw,3.6rem); font-weight:400; letter-spacing:-.065em; margin-bottom:1rem }
+h2 { font-size:1.15rem; margin-bottom:1rem }
+figure { padding:1rem; border:.07rem solid var(--rule); text-align:center }
+svg { fill:none; stroke:currentColor; width:100%; max-height:73vh; stroke-width:.65 }
+g.marked ellipse:last-child { stroke:var(--trace); stroke-width:2.7 }
+figcaption { padding-block:.65rem; border-top:.07rem solid var(--rule) }
+label { margin-top:1.1rem }
+input { width:100%; margin:0; accent-color:var(--action) }
+button { margin-top:.7rem; width:100% }
+button[aria-pressed=true] { background:var(--action); color:var(--action-ink) }
+aside { align-self:end; padding:1rem 0; border-block:.07rem solid var(--rule) }
+@media(max-width:65rem) { main { grid-template-columns:minmax(14rem,1fr) minmax(0,1.8fr); gap:1.5rem } aside { grid-column:1/-1 } }
+@media(max-width:43rem) { main { grid-template-columns:1fr; gap:1rem; margin-top:1rem } figure { grid-row:1; padding:.5rem } svg { height:17rem } h1 { margin-bottom:.5rem } label { margin-top:.5rem } }

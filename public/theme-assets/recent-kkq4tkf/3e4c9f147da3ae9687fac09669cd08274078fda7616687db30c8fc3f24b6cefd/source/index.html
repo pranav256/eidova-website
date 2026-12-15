@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Enter six distinct end words to trace a sestina arrangement and its closing lines.">
+  <title>Six Returns | Sestina planner</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+<header><strong>Six Returns</strong><a href="#ending">Closing lines</a></header>
+<main><h1>Plan a sestina</h1><p>Type six different words. Watch them trade places at the ends of lines.</p>
+<section aria-label="End words"><label>Six end words<input id="words" type="text" value="snow brass river door salt night" maxlength="120" autocomplete="off" spellcheck="false"></label><label>Trace a word<select id="trace"></select></label></section>
+<output id="message"></output>
+<div id="plan"><figure><svg viewBox="0 0 640 210" role="img" aria-labelledby="description"><title id="description">Word positions in six stanzas</title><g id="paths"></g></svg><figcaption>Each column shows a stanza, from the first line to the sixth.</figcaption></figure>
+<div class="sheet"><h2>Stanza endings</h2><ol id="stanzas"></ol></div>
+<article id="ending"><h2>Closing lines</h2><div><p>Use all six words in three lines. Try the first word of each pair inside the line and the second at its end.</p><ol id="pairs"></ol></div></article></div></main>
+</body>
+</html>

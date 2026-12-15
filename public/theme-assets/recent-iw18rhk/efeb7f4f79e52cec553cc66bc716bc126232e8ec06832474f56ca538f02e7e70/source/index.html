@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Choose wash, drying and ironing settings to redraw a care label and read its instructions.">
+  <title>Rinse Key | Read a laundry label</title>
+  <link rel="stylesheet" href="cotton.css"><script defer src="label.js"></script>
+</head>
+<body id="top">
+  <header><a href="#top" class="brand"><svg width="32" viewBox="0 0 32 30" aria-hidden="true"><path d="M2 5Q9 0 16 5T30 5M2 14Q9 9 16 14T30 14M2 23Q9 18 16 23T30 23" stroke="currentColor" stroke-width="4" fill="none"/></svg>Rinse Key</a><a href="#guide">Symbol guide ↓</a></header>
+  <main>
+    <div class="reader">
+      <form>
+        <h1>Read a laundry label</h1>
+        <p>Pick the marks on your garment to see how to wash, dry and iron it.</p>
+        <fieldset><legend>Wash</legend>
+          <label><input type="radio" name="wash" value="cool" checked>30°C</label>
+          <label><input type="radio" name="wash" value="warm">40°C</label>
+          <label><input type="radio" name="wash" value="none">Crossed tub</label>
+        </fieldset>
+        <fieldset><legend>Tumble dry</legend>
+          <label><input type="radio" name="dry" value="low" checked>One dot</label>
+          <label><input type="radio" name="dry" value="normal">Two dots</label>
+          <label><input type="radio" name="dry" value="none">Crossed</label>
+        </fieldset>
+        <fieldset><legend>Iron</legend>
+          <label><input type="radio" name="iron" value="low">One dot</label>
+          <label><input type="radio" name="iron" value="medium" checked>Two dots</label>
+          <label><input type="radio" name="iron" value="none">Crossed</label>
+        </fieldset>
+        <button type="button" id="reset-label">Reset label</button>
+      </form>
+      <figure>
+        <svg viewBox="0 0 540 355" aria-hidden="true">
+          <g stroke="currentColor" fill="none" stroke-width="1.6" stroke-dasharray="7 6"><path d="M0 55Q270 78 540 55M0 64Q270 87 540 64"/></g>
+          <g transform="rotate(-5 270 120)">
+            <path d="M97 95H457V309L97 320Z" class="shade"/>
+            <path d="M88 80H452V300H88Z" class="cloth"/>
+            <path d="M90 93H450M90 102H450M90 285H450" fill="none" class="seam" stroke-dasharray="5 4"/>
+            <g stroke-width="5" class="marks" fill="none" stroke-linejoin="round">
+              <g transform="translate(124 157)"><path d="M0 0 11 66H72L83 0M4 15Q14 7 23 15T42 15 61 15 79 15"/><text id="temp" x="42" y="53" text-anchor="middle">30</text><path id="noWash" d="M0 -7 83 72M0 72 83 -7" hidden/></g>
+              <g transform="translate(236 155)"><path d="M0 0H70V70H0Z"/><circle cx="35" cy="35" r="34"/><path id="noDry" d="M-5 -5 75 75M-5 75 75 -5" hidden/><path id="dryDots"/></g>
+              <g transform="translate(338 155)"><path d="M1 68Q1 33 32 33H69M11 13H65L78 68H1"/><path id="noIron" d="M-2 0 82 79M-2 79 82 0" hidden/><path id="ironDots"/></g>
+            </g>
+          </g>
+          <g fill="currentColor"><path d="M42 110q0 29 22 29-22 0-22 29 0-29-22-29 22 0 22-29M468 243q0 40 31 40-31 0-31 40 0-40-31-40 31 0 31-40"/><circle cx="476" cy="103" r="6"/><circle cx="47" cy="254" r="5"/></g>
+        </svg>
+        <figcaption><h2>Care instructions</h2><p role="status" id="care"></p><noscript>Enable JavaScript to update the label.</noscript></figcaption>
+      </figure>
+    </div>
+    <section id="guide"><h2>Symbol guide</h2><details><summary>The wash tub</summary><p>The number gives the maximum water temperature in Celsius. A crossed tub rules out washing in water. A bar under a tub calls for a gentler cycle.</p></details>
+      <details><summary>The circle in a square</summary><p>This is the tumble dryer. One dot calls for low heat. Two dots allow normal heat. A cross rules out the tumble dryer. Look for a separate drying mark for instructions about hanging or laying flat.</p></details>
+      <details><summary>The iron</summary><p>Dots show the highest permitted heat setting. Match them to the dots on the iron dial. When the symbol is crossed, leave the iron switched off.</p></details>
+    </section>
+  </main>
+  <footer>Rinse Key · Household reference<a href="#top">Back to the label ↑</a></footer>
+</body>
+</html>

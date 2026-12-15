@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-zpouyfj",
+  "title": "Eidova Personal Objects",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Small Repairs",
+    "audience": "Short fiction readers and collectors of everyday objects",
+    "purpose": "Trace a fictional watchmaker’s working life through the four keepsakes left in a drawer.",
+    "primaryAction": "Pick an illustrated keepsake to read a chapter or follow the story in order."
+  },
+  "design": {
+    "summary": "Four small objects mark the years in a watchmaker’s life. A handwritten title and object index share the left side of a folded page with the story on the right.",
+    "composition": [
+      "Start with the shop key and follow each chapter link to the next memory.",
+      "On narrow screens place the four keepsakes above the current story and return focus to the chosen object from the footer.",
+      "The compact object index becomes a narrow lead column for the Eidova introduction. Its framed preview opens to the right. The catalog uses page-sized spreads with a small illustration beside each entry, an inset setup section and a signature footer."
+    ],
+    "typography": {
+      "body": "Space Grotesk,Arial,sans-serif",
+      "display": "Kalam,cursive"
+    },
+    "palette": {
+      "background": "#f2f2f1",
+      "ink": "#2d2d2c",
+      "surface": "#fff",
+      "muted": "#565655",
+      "rule": "#d4d4d1",
+      "action": "#252a2a",
+      "actionInk": "#fff"
+    },
+    "materials": [
+      "Folded paper",
+      "Wash drawings",
+      "Handwritten datelines"
+    ],
+    "useCases": [
+      "Fiction collections",
+      "Personal archives",
+      "Illustrated memoirs"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Small Repairs | A watchmaker’s memoir"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 880,
+      "sha256": "7e144423372e7b0cb37987d6b4bce719aa00ab79ec3e693de6451ed6cb9cba35",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1131,
+      "sha256": "a933d1b43dcf8231562e6053c3a662aad8bc476eb538cf2611b36f62719b56a9",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 493,
+      "sha256": "5f37defd4b9c168c35a9f2a463cfec28842201e2f462e934941b7f3866906ae3",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "assets/LICENSE.Kalam.txt",
+      "bytes": 4541,
+      "sha256": "b2028be7f17101212ece61b1204058e720514dadfec4d271c54503619a51fcf3",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "assets/LICENSE.SpaceGrotesk.txt",
+      "bytes": 4401,
+      "sha256": "18a4de52385f6b988782639d5d0cc1326e5a8c2de9a7f01d7b20d9aedcc60943",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "assets/kalam.woff2",
+      "bytes": 22336,
+      "sha256": "954410601a823f37e219f7930b7446f86afa15621326a7078d56fb9c910135cb",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/space-grotesk.woff2",
+      "bytes": 22288,
+      "sha256": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 4959,
+      "sha256": "f6d23b3f57200b6460533843e4d5fcaa701458d1f6c9287ce7d2c91675f29ebb",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 5915,
+      "sha256": "74b05593bd76d94cfc81d0359c5f4e220a830f064ef92a4a2cb9ebb02d95f43a",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 4015,
+      "sha256": "6e64582e4b597882283e5f6d707ae94781334ee65e2bbf317987c8d5b4ed7d56",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 997,
+      "sha256": "761891383d643009c2a4ca5d551b1dceeafa6c517a2bd4eee8e3f1846dcbcba7",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 3578,
+      "sha256": "222744c4a28aee33f360c7b51042a67d401521a680f582398e2bbc02b5a28b77",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/kalam.woff2",
+      "assets/space-grotesk.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original writing, diagrams and code",
+    "license": "MIT for authored work, OFL-1.1 for fonts",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-templates/recent-zpouyfj",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "LICENSE",
+          "assets/LICENSE.Kalam.txt",
+          "assets/LICENSE.SpaceGrotesk.txt"
+        ],
+        "note": "Personal Objects supplies the paper vocabulary and the two OFL font choices. The missing Space Grotesk file and license were restored from the byte-identical resources in recent-6h05y5p. All prose and drawings are original."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/kalam.woff2",
+        "author": "Indian Type Foundry",
+        "license": "OFL-1.1",
+        "notice": "assets/LICENSE.Kalam.txt",
+        "source": "recent-zpouyfj/assets/kalam.woff2"
+      },
+      {
+        "path": "assets/space-grotesk.woff2",
+        "author": "The Space Grotesk Project Authors",
+        "license": "OFL-1.1",
+        "notice": "assets/LICENSE.SpaceGrotesk.txt",
+        "source": "https://github.com/floriankarsten/space-grotesk"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "LICENSE.txt",
+      "assets/LICENSE.Kalam.txt",
+      "assets/LICENSE.SpaceGrotesk.txt"
+    ],
+    "redistributionNotes": "Preserve the listed notices with Small Repairs. The illustrations and interaction code are original to this edition."
+  },
+  "revision": "36e8ad42c5aa0989c047c50f54972cc7eddb3cb049a098df10fc7a06da6b3388",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 56253,
+    "sha256": "1a737b475ae6a6acde0168fea113b1e485909c70c70b03be9aa590391e2af221",
+    "mimeType": "application/gzip"
+  }
+}

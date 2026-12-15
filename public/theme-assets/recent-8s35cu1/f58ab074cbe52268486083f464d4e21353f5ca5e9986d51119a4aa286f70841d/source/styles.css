@@ -1,0 +1,26 @@
+/* Hallmark | After the Rain | A scent notebook */
+/* The bottle and first sentence share a broad lavender field. */
+:root {
+  color-scheme:light; --paper:#f8f8f6; --ink:#242334; --panel:#ffffff; --sub:#565461; --rule:#b9b5c6; --action:#353055; --on:#ffffff;
+  --type:Inter,Arial,sans-serif; --display:Georgia,serif; --mono:Courier New,monospace;
+  --lilac:#b5b5ff; --label:#242334;
+}
+@media(prefers-color-scheme:dark) { :root { color-scheme:dark; --paper:#22202b; --ink:#f7f3ff; --panel:#302c39; --sub:#d2ccec; --rule:#7c7690; --action:#b5b5ff; --on:#22202b; } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0 auto; background:var(--paper); color:var(--ink); font:1rem/1.55 var(--type); overflow-wrap:anywhere }
+[hidden] { display:none !important }
+svg { display:block; max-width:100% }
+h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset { margin:0 }
+h1,h2,h3 { font-family:var(--display); font-weight:500; line-height:1.09; text-wrap:balance; min-width:0; overflow-wrap:break-word }
+fieldset { padding:0; border:0; min-width:0 }
+legend { padding:0 }
+button,input,select,textarea { color:inherit; font:inherit; max-width:100%; min-width:0; accent-color:var(--action) }
+a,button,input,select,summary { min-height:2.8rem; cursor:pointer }
+a { display:inline-flex; align-items:center; color:inherit; text-underline-offset:.24em }
+button,select { background:var(--panel); border:.075rem solid var(--sub); padding:.55rem .95rem }
+button:enabled:hover,select:hover { outline:.08rem solid var(--ink); outline-offset:.1rem }
+button:enabled:active { transform:translateY(.06rem) }
+button:disabled { cursor:default; color:var(--sub); background:var(--paper); border-style:dashed }
+:focus-visible { outline:.18rem solid var(--ink); outline-offset:.23rem }
+body {max-width:90rem;padding:0 4%}header,footer,article,fieldset {display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}header,footer {padding:1.3rem 0}header a:first-child {font:italic 1.65rem var(--display);text-decoration:none}#journal {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.22fr);background:var(--lilac);color:var(--label)}.lead {padding:clamp(2rem,5vw,5rem);align-self:center}h1 {font-size:clamp(3.75rem,8vw,8.25rem);letter-spacing:-.065em;max-width:8ch}.lead p {margin-top:1.25rem;font-size:1.15rem}figure {align-self:center;max-width:32rem;width:100%;justify-self:center;padding:1rem}#notes {grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--panel);color:var(--ink)}fieldset {position:relative;display:grid;grid-template-columns:1fr 1fr;padding:3.65rem 1.25rem 1.4rem;gap:.6rem;border-bottom:.07rem solid var(--rule)}legend {position:absolute;top:1.3rem;font-family:var(--mono)}button {border-radius:2rem;font-size:.94rem;padding-inline:.4rem}button[aria-pressed=true] {background:var(--action);color:var(--on);text-decoration:underline;text-underline-offset:.24em}article {margin-block:2rem;padding:2rem 0;border-block:.06rem solid var(--rule)}h2 {font-size:clamp(2.2rem,3vw,3.25rem)}#reading {max-width:42ch}#save {padding:.55rem 1.5rem;background:var(--action);color:var(--on);border-radius:4rem;text-decoration:none}details p {max-width:58ch}footer {margin-top:2rem;border-top:.08rem solid var(--rule)}@media(max-width:60rem){#notes {grid-template-columns:1fr}fieldset {padding:1rem 1rem 1rem 9rem}legend {left:1rem;top:1.75rem}}@media(max-width:40rem){#journal {grid-template-columns:1fr}.lead {padding:1.4rem 1.3rem 0}h1 {font-size:clamp(2.5rem,11vw,4rem);max-width:none}.lead p {margin-top:.65rem}figure {max-width:19rem}fieldset {padding:.75rem .6rem .75rem 6.5rem}legend {left:.6rem;top:1.55rem;font-size:.85rem}header a:first-child {font-size:1.22rem}button {font-size:.85rem}}

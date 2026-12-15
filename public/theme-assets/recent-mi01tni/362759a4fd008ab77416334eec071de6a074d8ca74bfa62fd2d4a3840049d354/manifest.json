@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-mi01tni",
+  "title": "Eidova Glyphdesk",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Ink Reader",
+    "audience": "Print trainees learning to read retail labels",
+    "purpose": "Identify a digit from the width of the bars and spaces in a printed barcode.",
+    "primaryAction": "Match a magnified group of seven units to the digit key."
+  },
+  "design": {
+    "summary": "Black ink and a blue reading window fill a paper label. A row of enlarged marks separates the specimen from the reference key.",
+    "composition": [
+      "The print sample sits beside ten numbered keys. Each key shows the exact rhythm of bars and spaces for one right-hand digit. A new label follows a correct match.",
+      "Eidova uses monospaced headings, a left-aligned title and a full-width strip of controls. The preview sits beside a wide text column. A ruled pair of catalog rows alternates between three equal panels and two panels. A slim guide index moves to the right of the reading column. Setup puts its chooser below the preview."
+    ],
+    "typography": {
+      "body": "Inter sets the instructions and feedback.",
+      "display": "Paper Mono sets the label, digit keys and heading."
+    },
+    "palette": {
+      "background": "#f6f6f3",
+      "surface": "#ffffff",
+      "ink": "#222222",
+      "muted": "#545761",
+      "rule": "#737b87",
+      "action": "#235ba4",
+      "action-ink": "#ffffff"
+    },
+    "materials": [
+      "Paper Mono",
+      "Black press ink",
+      "Blue registration marks"
+    ],
+    "useCases": [
+      "Print education",
+      "Label reading",
+      "Retail training"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Ink Reader | Barcode workshop"
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/Inter.woff2",
+      "assets/PaperMono.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original Ink Reader graphics, interaction, writing and website adapter",
+    "license": "MIT for the new work. Bundled fonts use OFL-1.1.",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "app.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/recent-mi01tni",
+        "license": "MIT",
+        "files": [
+          "original/tokens.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Reference declarations from styles.css preserved separately. The active sheet names accessible companion colours."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/Inter.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "assets/LICENSE.Inter.txt",
+        "source": "https://github.com/rsms/inter"
+      },
+      {
+        "path": "assets/PaperMono.woff2",
+        "author": "The Paper-Mono.Git Project Authors",
+        "license": "OFL-1.1",
+        "notice": "assets/LICENSE.PaperMono.txt",
+        "source": "https://github.com/paper-design/paper-mono.git"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "assets/LICENSE.Inter.txt",
+      "assets/LICENSE.PaperMono.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep all licenses, font notices and attribution. The original drawings are embedded locally."
+  },
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 1017,
+      "sha256": "43633896437a043acc788db2af3aa1ad8fdaa05fad9d1bf576215e0c437406e2",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 604,
+      "sha256": "294518c10bc48f1ec61b014a7ba07f52659668926e69ab4142348df74c3c692b",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 577,
+      "sha256": "c05cac1884ecf3b73bb587900bdb309a3e298a9fa1f18ed48f5ba68b86fac5f9",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "app.js",
+      "bytes": 3731,
+      "sha256": "e06831893ab796b3975c999d7ccb8658233ca98c986878d9feb8ae814f1b6fc4",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "assets/Inter.woff2",
+      "bytes": 48256,
+      "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/LICENSE.Inter.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "assets/LICENSE.PaperMono.txt",
+      "bytes": 4401,
+      "sha256": "205c22ce5128f844498c0992f67fefd1d76869d694bf18f0601f55cd69042b60",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "assets/PaperMono.woff2",
+      "bytes": 53344,
+      "sha256": "34bf2cb064a77b2b966063b17887e50d71f9fb61481af67444eaf91561cf6327",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 3925,
+      "sha256": "3fbd69d9a4b27c18984f1ef3cf799836c4890bd87950177bcea21107c7fa605f",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "fonts.css",
+      "bytes": 235,
+      "sha256": "d4356c30a383fecdfd874e9488ab9a39fe7760ee31d95cfcced219c03ffee06f",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 1469,
+      "sha256": "9382ff70cd8cc9803ae3d929a068507832eba6d89341c000ff8ae352895d53b2",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3997,
+      "sha256": "ddbf68c2ab807b282cb8e69fbca06a92465d6a98c1a9c39cd7739429c2e33306",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 167,
+      "sha256": "556e3a046037d4c8e4b7848ad89870e698eb697cf5efce885d5530bd045a919f",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 4138,
+      "sha256": "d564cb6af6b3115aa345d5ce64fa2d89d45d9af8899dfa608fe8411088eaea97",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "revision": "362759a4fd008ab77416334eec071de6a074d8ca74bfa62fd2d4a3840049d354",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 114263,
+    "sha256": "59bd3e2c1407f5baf92a27e89afce4f6d725dc055e23faeafb08514f24ed7eec",
+    "mimeType": "application/gzip"
+  }
+}

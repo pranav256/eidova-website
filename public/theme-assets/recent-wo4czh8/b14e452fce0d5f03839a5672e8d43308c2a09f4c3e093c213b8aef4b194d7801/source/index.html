@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Market Day | Count the change</title>
+  <meta name="description" content="Practise making change at a fruit stall. Pick coins for three customers and check each handful against the receipt.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><strong>Market Day</strong><a href="#help">Counting tips</a><button id="restart">Start over</button></header>
+  <main>
+    <section id="stall" tabindex="-1" aria-label="Current order">
+      <div><h1>Count the change</h1><p class="intro">Choose coins to give the customer the right change.</p></div>
+      <figure>
+        <svg viewBox="0 0 450 205" role="img" aria-labelledby="produce">
+          <title id="produce">Two apples</title>
+          <defs>
+            <g id="apple"><path d="M0-39C-73-84-81 38-26 67Q-7 73 0 65Q7 73 26 67C81 38 73-84 0-39Z" fill="var(--red)"/><path d="M-39 10Q-40-19-24-21" stroke="var(--paper)" stroke-width="7" fill="none"/></g>
+            <path id="pear" d="M0-52C-33-53-25-19-48 5C-71 40-45 72 0 72S71 40 48 5C25-19 33-53 0-52" fill="var(--lime)"/>
+            <g id="orange"><circle cy="11" r="60" fill="var(--gold)"/><path d="M31 4V11M18 18V25M39 25V32" stroke="var(--ink)" stroke-width="4"/></g>
+            <g id="stem"><path d="M0-34Q-6-50 7-71" fill="none" stroke="var(--ink)" stroke-width="6"/><path d="M-1-57Q-2-86-48-85Q-31-54-1-57" fill="var(--leaf)"/></g>
+          </defs>
+          <ellipse cx="225" cy="180" rx="203" ry="14" fill="var(--shadow)"/>
+          <g id="fruit"></g>
+        </svg>
+        <figcaption><span id="order"></span><span id="price"></span></figcaption>
+      </figure>
+      <div class="receipt"><p id="round"></p><dl><div><dt>Bill</dt><dd id="bill"></dd></div><div><dt>Paid</dt><dd id="paid"></dd></div></dl></div>
+    </section>
+    <section id="till"><h2>Coin drawer</h2>
+      <div id="coins"><button value="100">£1</button><button value="50">50p</button><button value="20">20p</button><button value="10">10p</button><button value="5">5p</button></div>
+      <div id="hand"><div>In your hand <output>£0.00</output></div><button id="undo" disabled>Take one back</button></div>
+      <p id="list">No coins yet.</p><button id="check" data-action class="primary">Check change</button>
+      <p role="status" id="message"></p>
+    </section>
+    <section id="help"><h2>Count up from the bill</h2><p>Imagine a bill of £1.60 and a payment of £2. Add 20p to reach £1.80, then another 20p to reach £2. Any set of coins that makes 40p works.</p><a href="#stall">Back to the stall</a></section>
+  </main>
+</body>
+</html>

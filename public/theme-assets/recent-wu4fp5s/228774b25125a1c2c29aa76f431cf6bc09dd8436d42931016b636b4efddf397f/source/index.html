@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Shelf Route | Trace a library transfer</title>
+  <link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head>
+<body id="top">
+<header><b>Shelf Route</b><a href="#about">About the network ↓</a></header><main><h1>Trace a library transfer</h1><p>Pick a book and a branch to see how the book gets there.</p>
+ <section><div id="books"><h2>Available titles</h2><button>Salt Meadows<small>West End</small></button><button>Stone and Ivy<small>North Hill</small></button><button>City of Kites<small>East Bank</small></button>
+ <label for="pickup">Pickup branch</label><select id="pickup"><option>East Bank</option><option>West End</option><option>North Hill</option><option>Central</option></select></div>
+ <figure><svg viewBox="0 0 540 350" role="img" aria-label="West End, North Hill and East Bank connect through Central"><defs><pattern id="lines" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 0H24V24" stroke="#29322c" fill="none"/></pattern></defs><rect width="540" height="350" fill="url(#lines)"/>
+ <path d="M-12 79C134 96 149 354 330 310S438 160 562 164" fill="none" stroke="#253b3e" stroke-width="25"/><g fill="none" stroke-width="5"><path d="M74 206H460M270 206V62" stroke="#71817a" stroke-dasharray="6 6"/><path id="path" stroke="#86c99b"/></g><g id="stops"/><g fill="currentColor" text-anchor="middle" font-size="20"><text x="74" y="252">West End</text><text x="270" y="30">North Hill</text><text x="460" y="252">East Bank</text><text x="270" y="252">Central</text></g></svg><figcaption id="route" role="status"></figcaption></figure></section>
+ <footer id="about"><h2>About the network</h2><p>All transfers between outer branches pass through Central. Picking up at the holding branch avoids the courier run. This is a fictional network for practising route planning.</p><a href="#top">Back to titles ↑</a></footer></main>
+<noscript>Enable JavaScript to use Shelf Route.</noscript>
+</body>
+</html>
