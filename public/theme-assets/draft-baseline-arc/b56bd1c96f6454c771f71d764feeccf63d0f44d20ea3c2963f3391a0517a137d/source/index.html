@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Lay out a length of bunting with evenly spaced flags and enough cord to tie both ends.">
+  <title>Flag Day | Bunting planner</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header><b>Flag Day</b><a href="#cut">Cutting list</a></header>
+<main>
+  <h1>How much bunting?</h1>
+  <p id="intro">Set your cord length and choose a flag size.</p>
+  <div class="stage"><svg viewBox="0 0 300 58" aria-hidden="true"><g id="flags"></g><path id="line"/></svg></div>
+  <div class="workbench">
+    <div class="options">
+      <label for="cord">Cord length <b id="length"></b></label>
+      <input type="range" id="cord" min="150" max="600" step="10" value="300">
+      <div><label for="size">Flag width</label><select id="size"><option value="15">15 cm</option><option value="20" selected>20 cm</option><option value="25">25 cm</option></select></div>
+      <div class="shapes" role="group" aria-label="Flag shape"><button aria-pressed="true" data-primary>Triangle</button><button aria-pressed="false">Forked</button></div>
+    </div>
+    <section id="cut"><h2>Cutting list</h2><p role="status"><strong id="quantity"></strong><span id="ties"></span></p></section>
+  </div>
+</main>
+<footer>Space flags 10 cm apart. Save at least 25 cm of cord at each end for knots.</footer>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Fair Tab | Restaurant bill splitter</title>
+  <meta name="description" content="Split a restaurant bill and tip across a group in US dollars, accounting for every cent.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+<header><strong>Fair Tab</strong><span>Restaurant calculator · USD</span></header>
+<main><div class="work"><section><h1>Split the bill</h1><p>Enter the amount including tax. Choose a tip and the number of diners.</p>
+<form novalidate><label for="bill">Bill in dollars</label><input id="bill" inputmode="decimal" value="84.50" maxlength="8"><label for="tip">Tip percentage</label><input id="tip" type="number" min="0" max="100" value="18"><label for="seats">Diners</label><select id="seats"></select><button type="reset">Restore example</button><p role="alert"></p></form></section>
+<section class="receipt"><svg viewBox="0 0 320 210" role="img" aria-label="Seating plan"><ellipse cx="160" cy="105" rx="99" ry="59" fill="none" stroke="#828999" stroke-width="2"/><g></g><path d="M147 110h26M160 97v26" stroke="#f0b90b" stroke-width="5"/></svg><div aria-live="polite"><h2>Total with tip</h2><output></output><p id="detail"></p></div></section></div>
+<section id="shares"><div><h2>Each diner pays</h2><p id="note"></p></div><ol></ol><a download="fair-tab.txt">Save shares</a></section></main>
+</body>
+</html>

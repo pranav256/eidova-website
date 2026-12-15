@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bough &amp; Block | Willow Bend tree planner</title>
+  <meta name="description" content="Pick a tree in Willow Bend, plan three months of neighborhood care and take a checklist on your next walk.">
+  <link rel="stylesheet" href="original/tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="planner.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#map">Skip to tree map</a>
+  <header><div class="wrap">
+    <a class="brand" href="#top"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 43V24M24 33 12 21M24 27 34 17"/><path d="M17 39C1 40 0 19 12 16 10 0 35-1 36 15 50 17 46 41 31 39"/></svg>Bough &amp; Block</a>
+    <nav aria-label="Planner"><a href="#map">Tree map</a><a href="#guide">Field guide</a><a class="outline" href="#plan">My checklist</a></nav>
+  </div></header>
+  <main class="wrap">
+    <section id="map" aria-labelledby="title">
+      <div class="intro">
+        <h1 id="title">Tend a tree in Willow Bend.</h1>
+        <p>Pick a tree for your next three months of visits.</p>
+        <fieldset><legend>Choose a tree</legend>
+          <label><input type="radio" name="tree" value="0" checked><span>1</span>Red maple</label>
+          <label><input type="radio" name="tree" value="1"><span>2</span>White oak</label>
+          <label><input type="radio" name="tree" value="2"><span>3</span>River birch</label>
+        </fieldset>
+        <p class="location" id="location" aria-live="polite">By the west gate, beside the bicycle rack.</p>
+        <div class="start"><label for="season">Start in</label>
+          <select id="season"><option>Spring</option><option>Summer</option><option>Autumn</option><option>Winter</option></select>
+          <a class="action" href="#plan">Plan care</a>
+        </div>
+      </div>
+      <figure>
+        <div class="park">
+          <img src="willow-bend.svg" width="740" height="600" alt="A footpath runs from the maple at the west gate past the oak on the hill to a birch by the pond.">
+          <button aria-label="1 Red maple" aria-pressed="true">1</button>
+          <button aria-label="2 White oak" aria-pressed="false">2</button>
+          <button aria-label="3 River birch" aria-pressed="false">3</button>
+        </div>
+        <figcaption>Willow Bend Park <span>Illustrated neighborhood map</span></figcaption>
+      </figure>
+    </section>
+    <section id="plan" aria-labelledby="name" tabindex="-1">
+      <div class="row"><h2 id="name">Red maple in spring</h2><a href="#map">Change tree or season</a></div>
+      <p id="observations">Watch for red flowers before the first leaves appear.</p>
+      <noscript>Enable JavaScript for a seasonal checklist. The field guide below works offline.</noscript>
+      <ol id="months"></ol>
+      <div class="row progress"><output id="count" aria-live="polite"></output><a id="save" class="outline" download="willow-bend.txt" hidden>Download checklist</a></div>
+      <p class="small">Each tree and season keeps its own marks until you reload. Download a copy for your walk.</p>
+    </section>
+    <section id="guide" aria-labelledby="reading">
+      <h2 id="reading">Field guide</h2>
+      <div>
+        <details open><summary>Does the soil need water?</summary><p>Check under the mulch with your finger. If the soil feels cool and damp, leave it alone. If it feels dry, water slowly where the park permits it. Stop if water starts to pool.</p></details>
+        <details><summary>How close should mulch come?</summary><p>Leave a bare ring around the trunk. The place where the trunk flares into roots should stay visible. Tell the park crew if the base is buried.</p></details>
+        <details><summary>Who handles pruning?</summary><p>Leave cuts to the park crew. If you spot a split limb, keep clear of it and report the tree number, location and damage to the park office.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><p>Willow Bend is a fictional park with Northern Hemisphere seasons.</p><a href="#top">Back to tree map</a></div></footer>
+</body>
+</html>

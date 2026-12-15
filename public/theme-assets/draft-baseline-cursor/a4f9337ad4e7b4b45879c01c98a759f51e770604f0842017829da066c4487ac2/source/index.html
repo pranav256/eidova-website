@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Line up the sound of a clapperboard with the frame where it closes in three film takes.">
+  <title>Slate Room | Sound synchronization</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header><b>Slate Room</b><a href="#sheet">Sync sheet</a></header>
+<main><section><h1>Sync the clap</h1><p id="intro">Move the orange sound peak to the frame where the slate closes.</p>
+  <p id="frames"></p><label for="shift">Sound shift <b id="value"></b></label>
+  <input id="shift" type="range" min="-8" max="8" value="0" step="1">
+  <div class="keys"><button data-primary id="check">Check sync</button><button id="zero">Reset shift</button></div>
+  <p role="status"></p></section>
+  <figure><figcaption><b id="take"></b><span>24 frames per second</span></figcaption>
+    <svg viewBox="0 0 560 390" role="img" aria-labelledby="description"><title id="description"></title>
+      <defs><clipPath id="track"><rect x="36" y="224" width="488" height="122"/></clipPath><pattern id="stripe" width="48" height="26" patternUnits="userSpaceOnUse"><path d="M0 26L19 0H43L24 26Z"/></pattern></defs>
+      <g id="slate"><rect x="-94" y="26" width="188" height="112" rx="5"/><rect x="-89" y="31" width="178" height="47" fill="url(#stripe)"/><path class="line" d="M-94 54H94"/><text id="frame" y="115"></text><path d="M-10 137L0 150L10 137Z"/></g>
+      <g class="ruler"><path d="M40 177H520"/><path d="M40 177v13"/><text x="40" y="213">0</text><path d="M60 177v7"/><path d="M80 177v7"/><path d="M100 177v7"/><path d="M120 177v13"/><text x="120" y="213">4</text><path d="M140 177v7"/><path d="M160 177v7"/><path d="M180 177v7"/><path d="M200 177v13"/><text x="200" y="213">8</text><path d="M220 177v7"/><path d="M240 177v7"/><path d="M260 177v7"/><path d="M280 177v13"/><text x="280" y="213">12</text><path d="M300 177v7"/><path d="M320 177v7"/><path d="M340 177v7"/><path d="M360 177v13"/><text x="360" y="213">16</text><path d="M380 177v7"/><path d="M400 177v7"/><path d="M420 177v7"/><path d="M440 177v13"/><text x="440" y="213">20</text><path d="M460 177v7"/><path d="M480 177v7"/><path d="M500 177v7"/><path d="M520 177v13"/><text x="520" y="213">24</text></g>
+      <path class="base" d="M40 286H520"/><g clip-path="url(#track)"><path id="wave" d="M-240 -2v4.0M-236 -4.9v9.8M-232 -3.4v6.9M-228 -4.2v8.4M-224 -4.5v9.1M-220 -2.9v5.8M-216 -5v10.0M-212 -2.6v5.2M-208 -4.7v9.4M-204 -3.9v7.9M-200 -3.7v7.5M-196 -4.8v9.6M-192 -2.3v4.7M-188 -5v9.9M-184 -3.1v6.3M-180 -4.4v8.8M-176 -4.3v8.7M-172 -3.2v6.5M-168 -5v9.9M-164 -2.2v4.5M-160 -4.8v9.7M-156 -3.7v7.3M-152 -4v8.0M-148 -4.7v9.3M-144 -2.7v5.4M-140 -5v10.0M-136 -2.8v5.6M-132 -4.6v9.2M-128 -4.1v8.2M-124 -3.5v7.1M-120 -4.9v9.8M-116 -2.1v4.2M-112 -4.9v9.9M-108 -3.4v6.7M-104 -4.3v8.5M-100 -4.5v9.0M-96 -3v6.0M-92 -5v10.0M-88 -2.5v5.0M-84 -4.7v9.5M-80 -3.8v7.7M-76 -3.8v7.7M-72 -4.8v9.5M-68 -2.5v4.9M-64 -5v10.0M-60 -3v6.1M-56 -4.5v8.9M-52 -4.3v8.5M-48 -3.3v6.7M-44 -4.9v9.9M-40 -2.1v4.3M-36 -4.9v9.7M-32 -3.6v7.1M-28 -4.1v8.2M-24 -4.6v9.2M-20 -2.8v5.6M-16 -5v10.0M-12 -2.7v5.4M-8 -4.6v9.3M-4 -4v8.1M0 -54v108.0M4 -37.8v75.6M8 -30.8v61.5M12 -29.7v59.4M16 -24.7v49.4M20 -22.9v45.9M24 -20.5v41.1M28 -17.1v34.2M32 -17.1v34.2M36 -12.9v25.7M40 -13.9v27.8M44 -11.7v23.3M48 -10.8v21.5M52 -10.6v21.3M56 -7.7v15.4M60 -9.5v18.9M64 -6.8v13.6M68 -7.9v15.8M72 -7.1v14.2M76 -5.9v11.9M80 -7.1v14.2M84 -3.9v7.8M88 -6.5v13.1M92 -4.9v9.8M96 -5.4v10.8M100 -5.6v11.2M104 -3.8v7.6M108 -5.8v11.6M112 -3.3v6.6M116 -5.3v10.6M120 -4.5v8.9M124 -4.2v8.4M128 -5.2v10.4M132 -2.7v5.3M136 -5.3v10.5M140 -3.4v6.8M144 -4.6v9.2M148 -4.5v9.1M152 -3.4v6.8M156 -5.1v10.2M160 -2.4v4.8M164 -4.9v9.9M168 -3.8v7.5M172 -4.1v8.1M176 -4.7v9.5M180 -2.7v5.4M184 -5.1v10.1M188 -2.9v5.8M192 -4.6v9.2M196 -4.2v8.3M200 -3.6v7.1M204 -4.9v9.8M208 -2.1v4.2M212 -4.9v9.9M216 -3.4v6.8M220 -4.3v8.5M224 -4.5v9.0M228 -3v6.0M232 -5v10.0M236 -2.5v5.0M240 -4.7v9.5"/></g>
+      <path id="cue" d="M0 145V176M0 222V351"/>
+      <text x="280" y="375">Sound</text>
+    </svg>
+  </figure>
+  <aside id="sheet"><h2>Sync sheet</h2><ol><li>Take 1</li><li>Take 2</li><li>Take 3</li></ol></aside>
+</main>
+</body>
+</html>

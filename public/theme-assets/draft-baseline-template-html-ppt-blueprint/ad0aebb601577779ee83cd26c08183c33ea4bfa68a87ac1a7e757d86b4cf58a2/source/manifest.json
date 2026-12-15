@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-template-html-ppt-blueprint",
+  "title": "Eidova Blueprint",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Downpipe",
+    "audience": "Garden groups choosing a rainwater tank",
+    "purpose": "Estimate tank storage and overflow for a single storm.",
+    "primaryAction": "Enter the roof area, rainfall and tank size to change the measured water level."
+  },
+  "design": {
+    "summary": "A blue technical drawing links a pitched roof to a tank. A graduated line and three figures divide the rainfall into captured water, stored water and overflow.",
+    "composition": [
+      "A narrow form sits beside the tank elevation.",
+      "The water balance sits beneath the drawing.",
+      "Eidova takes the form of a bound drawing set with a ruled directory, gridded preview and contiguous catalog cells."
+    ],
+    "typography": {
+      "body": "JetBrains Mono with a monospace fallback",
+      "display": "JetBrains Mono with a monospace fallback"
+    },
+    "palette": {
+      "ground": "#0b3a6f",
+      "surface": "#154477",
+      "ink": "#e8f3ff",
+      "muted": "#c5e0fc",
+      "rule": "#7da8cf",
+      "action": "#ffffff",
+      "actionInk": "#0b3a6f"
+    },
+    "materials": [
+      "Blueprint grid",
+      "White drafting lines",
+      "Cyan water fill"
+    ],
+    "useCases": [
+      "Garden planning",
+      "School water lessons",
+      "Capacity estimates"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Downpipe | Rainwater estimate"
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "app.js",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "catalog-themes.json",
+    "eidova.css",
+    "fonts.css",
+    "index.html",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/original/design-templates/html-ppt/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "style.css",
+    "tokens.css"
+  ],
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted original site, artwork and structural adapter)",
+    "license": "MIT for original work. Retained files use MIT and OFL-1.1.",
+    "authored": [
+      "DESIGN.md",
+      "README.md",
+      "app.js",
+      "eidova.css",
+      "index.html",
+      "style.css"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-templates/draft-baseline-template-html-ppt-blueprint",
+        "license": "MIT and OFL-1.1",
+        "files": [
+          "fonts.css",
+          "assets/inter-latin-400-normal.woff2",
+          "assets/inter-latin-500-normal.woff2",
+          "assets/inter-latin-600-normal.woff2",
+          "catalog-themes.json",
+          "tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/original/LICENSE",
+          "licenses/original/design-templates/html-ppt/LICENSE",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt"
+        ],
+        "note": "The original catalog-themes.json and local Inter files are retained. Both palettes are transcribed into CSS with relative lengths. The declared type stack falls back to installed faces."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "@fontsource/inter 5.3.0",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "@fontsource/inter 5.3.0",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "@fontsource/inter 5.3.0",
+        "notice": "licenses/Inter-LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/original/design-templates/html-ppt/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt"
+    ],
+    "redistributionNotes": "Keep all supplied license files and notices. Artwork is original. The original catalog-themes.json and local Inter files are retained. Both palettes are transcribed into CSS with relative lengths. The declared type stack falls back to installed faces."
+  }
+}

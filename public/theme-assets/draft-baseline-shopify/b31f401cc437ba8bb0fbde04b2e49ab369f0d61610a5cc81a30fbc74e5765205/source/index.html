@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pitch Maths · Market break-even calculator</title>
+  <meta name="description" content="Calculate how many items would cover the stall fee and what a day of sales could earn.">
+  <link rel="stylesheet" href="takings.css">
+  <script defer src="takings.js"></script>
+</head>
+<body>
+<header><b>Pitch Maths</b><a href="#basis">What counts?</a></header>
+<main><h1>Will the stall pay for itself?</h1><p>Enter your costs and price to find how many items you need to sell.</p>
+<div class="sheet"><section aria-label="Market day costs"><h2>Market day</h2>
+<label>Stall fee ($)<input type="number" min="0" max="100000" step="0.01" required value="75"></label><label>Cost per item ($)<input type="number" min="0" max="100000" step="0.01" required value="3.5"></label><label>Selling price ($)<input type="number" min="0" max="100000" step="0.01" required value="8"></label><label>Items sold<input type="number" min="0" max="100000" step="1" required value="24"></label>
+<button>Restore example</button></section>
+<article><h2>Sales to break even</h2><div role="status"><strong></strong><p id="net"></p></div><figure><svg viewBox="0 0 400 96" aria-hidden="true"><defs><pattern id="lines" width="9" height="9" patternUnits="userSpaceOnUse"><path stroke="#b9c5c3" stroke-width="5" d="M0 9L9 0"/></pattern></defs><rect y="7" height="32" fill="#36f4a4"/><rect y="58" height="32" fill="url(#lines)"/></svg><figcaption></figcaption></figure></article></div>
+<aside id="basis"><h2>What counts?</h2><p>The first bar shows sales. The striped bar includes the stall fee and the cost of each item sold. Include packaging and payment fees in your unit cost. Allow separately for your time, taxes and unsold goods.</p></aside></main>
+</body>
+</html>

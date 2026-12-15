@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Blackout Nine | Circuit notebook</title>
+  <meta name="description" content="Read a circuit's recorded signals, identify its rule and predict an unseen probe. Three untimed cases in an original circuit notebook.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#cabinet">Skip to the circuit notebook</a>
+<header><b>Blackout Nine</b><a href="#guide">Circuit notes</a></header>
+<main>
+  <section id="cabinet" aria-labelledby="title">
+    <div class="intro"><p class="eyebrow">Field bench / Three cases</p><h1 id="title">Read the<br>hidden rule.</h1><p>Find the rule. Predict the missing output.</p>
+      <label for="case">Circuit case</label><select id="case"><option value="0">01 / Paired contacts</option><option value="1">02 / Shared beacon</option><option value="2">03 / Difference relay</option></select>
+      <p id="progress">0 of 3 cases recorded</p>
+    </div>
+    <div class="instrument">
+      <div class="wiring" aria-hidden="true"><span>A</span><span class="wire">→</span><strong>?</strong><span class="wire">→</span><span>OUT</span><span>B</span></div>
+      <table><caption>Recorded probes · 1 = on, 0 = off</caption><thead><tr><th scope="col">Probe</th><th scope="col">Input A</th><th scope="col">Input B</th><th scope="col">Output</th></tr></thead><tbody id="observations"></tbody></table>
+      <p class="probe" id="probe"></p>
+    </div>
+    <form id="diagnosis">
+      <fieldset><legend>1. Which rule fits every recorded probe?</legend>
+        <label><input type="radio" name="rule" value="both" required> Both inputs on</label>
+        <label><input type="radio" name="rule" value="either"> At least one input on</label>
+        <label><input type="radio" name="rule" value="different"> Exactly one input on</label>
+      </fieldset>
+      <fieldset><legend>2. Predict the unseen probe</legend><label><input type="radio" name="prediction" value="0" required> Output off (0)</label><label><input type="radio" name="prediction" value="1"> Output on (1)</label></fieldset>
+      <button type="submit">Record diagnosis</button><button type="reset">Reset this case</button>
+      <p id="feedback" role="status" aria-live="polite" aria-atomic="true">Choose a rule and a prediction. Nothing is timed.</p>
+    </form>
+  </section>
+  <section id="guide" aria-labelledby="guide-title"><div><p class="eyebrow">Reading the bench</p><h2 id="guide-title">A rule, not a sequence of moves.</h2></div><div><h3>Compare the rows</h3><p>The same rule governs every probe in a case. “Both” needs two on inputs. “At least one” also accepts two. “Exactly one” rejects two.</p></div><div><h3>Test your explanation</h3><p>Find the rule that agrees with all three observations. Use it to predict the unseen probe. Changing a choice clears that case's recorded diagnosis; the other cases stay saved until you close or reload this page.</p></div></section>
+</main><footer><span>Original learning exercise by Eidova contributors · No real equipment connected</span><a href="#top">Back to the bench ↑</a></footer>
+<noscript><p>JavaScript is needed to load the recorded probes and check a diagnosis. The circuit notes above explain the three rules.</p></noscript>
+</body>
+</html>

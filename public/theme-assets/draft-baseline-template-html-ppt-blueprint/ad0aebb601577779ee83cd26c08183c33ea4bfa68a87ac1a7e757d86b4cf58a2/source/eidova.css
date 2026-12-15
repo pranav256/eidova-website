@@ -1,0 +1,47 @@
+/* Hallmark · theme: Eidova Blueprint · scope: Eidova */
+/* Critique: preserve the content order and the keyboard path on narrow screens. */
+@font-face{font-family:Inter16;src:url('assets/inter-latin-400-normal.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Inter16;src:url('assets/inter-latin-500-normal.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:Inter16;src:url('assets/inter-latin-600-normal.woff2') format('woff2');font-weight:600;font-display:swap}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-blueprint']{
+  --site-background:#0b3a6f;--site-surface:#154477;--site-ink:#e8f3ff;--site-muted:#c5e0fc;--site-rule:#7da8cf;--site-action:#ffffff;--site-action-ink:#0b3a6f;color-scheme:dark;
+  --site-font:Inter16,system-ui,sans-serif;--site-display:ui-monospace,SFMono-Regular,Menlo,monospace;--font-sans:var(--site-font);--font-display:var(--site-display);
+  --background:var(--site-background);--foreground:var(--site-ink);--card:var(--site-surface);--card-foreground:var(--site-ink);--primary:var(--site-action);--primary-foreground:var(--site-action-ink);--muted:var(--site-background);--muted-foreground:var(--site-muted);--border:var(--site-rule);--input:var(--site-surface);--ring:var(--site-action);
+  font:1rem/1.55 var(--site-font);color:var(--site-ink);background:var(--site-background);overflow-wrap:anywhere
+}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-blueprint'][data-appearance='light']{--site-background:#f2f7fc;--site-surface:#ffffff;--site-ink:#0b3a6f;--site-muted:#314f70;--site-rule:#7da8cf;--site-action:#0b3a6f;--site-action-ink:#ffffff;color-scheme:light}
+@media(prefers-color-scheme:light){.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-blueprint'][data-appearance='system']{--site-background:#f2f7fc;--site-surface:#ffffff;--site-ink:#0b3a6f;--site-muted:#314f70;--site-rule:#7da8cf;--site-action:#0b3a6f;--site-action-ink:#ffffff;color-scheme:light}}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-blueprint']{
+  & :focus-visible{outline:.2rem solid var(--site-ink);outline-offset:.22rem}
+  & .site-theme-main :is(h1,h2,h3){min-width:0;overflow-wrap:break-word}
+  @media(prefers-reduced-motion:reduce){& .theme-wall-track{animation:none}}
+  --site-section-gap:2rem;--site-gutter:clamp(1rem,3vw,3rem);--grid:color-mix(in srgb,var(--site-ink) 9%,transparent);
+  & .site-theme-header{border-right:.12rem solid var(--site-ink)} & .desktop-navigation{display:grid;gap:0} & .desktop-navigation a{border-block-end:.0625rem solid var(--site-rule);padding:.8rem 0}
+  & .site-theme-main{grid-template-columns:minmax(0,1fr);max-width:92rem}
+  & .site-theme-main h1{font:500 clamp(2.2rem,3.85vw,4.5rem)/1.12 var(--site-display);max-width:19ch}
+  & .home-hero{display:grid;grid-template-columns:minmax(0,1fr);padding:0;min-height:auto;border:.12rem solid var(--site-ink);gap:1rem}
+  & .home-hero-copy{padding:1.4rem} & .theme-wall{position:relative;inset:auto;width:100%;height:clamp(16rem,32vw,34rem);margin:0;background:linear-gradient(var(--grid) .06rem,transparent .06rem),linear-gradient(90deg,var(--grid) .06rem,transparent .06rem);background-size:1.4rem 1.4rem}
+  & :is(.site-theme-controls,.site-theme-secondary,.docs-navigation){border:.08rem solid var(--site-rule);padding:1rem}
+  & [aria-label='Theme catalog']>ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:0} & [aria-label='Theme catalog']>ul>li{padding:1rem;border:.0625rem solid var(--site-rule);border-radius:0}
+  & .footer-top{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:1rem} & .footer-top>*{border-top:.0625rem solid var(--site-rule);padding-top:.9rem}
+  @media(min-width:78rem){& .home-hero{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center} & .site-theme-secondary{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1.5rem}}
+}
+
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-blueprint'] .docs-layout {display:grid;grid-template-columns:11rem minmax(0,1fr);gap:2rem}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-blueprint'] .docs-layout > .docs-navigation {position:static;align-content:start;min-width:0;overflow-wrap:anywhere;grid-area:auto}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-blueprint'] .docs-layout > .docs-content {min-width:0;grid-area:auto}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-blueprint'] .migration-playground {display:grid;grid-template-columns:minmax(16rem,1fr) minmax(0,2.5fr);gap:1.25rem;align-items:start}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-blueprint'] .migration-playground > .migration-playground-chooser {grid-area:auto;grid-template-columns:minmax(0,1fr);overflow-wrap:anywhere}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-blueprint'] .migration-playground > .migration-playground-detail {grid-area:auto;grid-template-columns:minmax(0,1fr)}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-blueprint'] .migration-playground-list {display:grid;grid-template-columns:minmax(0,1fr);gap:.4rem}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-blueprint'] .migration-playground-chooser :is(.migration-filters,label,input,button,li,a) {min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-blueprint'] .migration-filters label {grid-template-columns:minmax(0,1fr)}
+@media (max-width:60rem) {
+  .site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-blueprint'] :is(.docs-layout,.migration-playground) {grid-template-columns:minmax(0,1fr)}
+  .site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-blueprint'] .docs-layout > :is(.docs-navigation,.docs-content),
+  .site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-blueprint'] .migration-playground > :is(.migration-playground-chooser,.migration-playground-detail) {grid-area:auto}
+}
+@media (max-width:32rem) {
+  .site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-blueprint'] .docs-layout > .docs-navigation,
+  .site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-blueprint'] .migration-playground-list {grid-template-columns:minmax(0,1fr)}
+}

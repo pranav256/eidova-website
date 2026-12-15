@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Operand Desk | Postfix arithmetic</title>
+  <meta name="description" content="Step through a postfix arithmetic expression and inspect each intermediate stack state.">
+  <link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head><body id="top">
+<header><strong><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="var(--accent)"/><path d="M8 10H28M8 18H28M8 26H28" stroke="white" stroke-width="4"/></svg>Operand Desk</strong><a href="#rules">Notation guide</a></header>
+<main><div class="desk"><section><h1>Postfix arithmetic</h1><p>Step through one calculation at a time.</p><label for="expression">Expression</label><input id="expression" maxlength="140" value="8 3 - 4 * 2 /" autocomplete="off" spellcheck="false" aria-describedby="feedback"><div id="tape" aria-label="Instructions"></div><div class="buttons"><button id="step">Step forward</button><button id="back">Back</button><button id="reset">Reset</button></div><p role="status" id="feedback"></p><h2>History</h2><ol id="history"></ol></section>
+<aside><h2>Number stack</h2><p>Top first</p><ol id="stack"></ol></aside></div>
+<article id="rules"><h2>Notation guide</h2><p>Separate numbers and operators with spaces. A number goes on the stack. An operator takes the last two values, calculates a result and puts it back on top.</p><p>Try 8 3 − written with a keyboard minus sign. The result is 5. Use +, -, * or / and leave one value at the end. Edit the expression to start a new trace.</p></article></main>
+<noscript>Enable JavaScript to trace an expression.</noscript>
+<footer><a href="#top">Back to top</a><a href="NOTICE.txt">Credits</a></footer></body></html>

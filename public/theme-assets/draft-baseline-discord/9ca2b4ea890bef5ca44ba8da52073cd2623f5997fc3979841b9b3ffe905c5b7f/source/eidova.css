@@ -1,0 +1,31 @@
+@font-face{font-family:Eidova31;src:url('assets/inter-latin-400-normal.woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Eidova31;src:url('assets/inter-latin-600-normal.woff2');font-weight:600;font-display:swap}
+.site-theme-frame[data-site-theme='draft-baseline-discord']{
+  --site-background:#f5f6f8;--site-ink:#25272c;--site-surface:#ffffff;--site-action:#4752c4;--site-action-ink:#ffffff;--site-muted:#494f58;--site-rule:#b9bbc0;--site-font:Eidova31,Arial,sans-serif;--site-display:Eidova31,Arial,sans-serif;--site-gutter:clamp(1rem,4vw,4rem);--site-section-gap:clamp(2rem,4vw,4rem);color-scheme:light;
+  & .site-theme-header>header{position:static;display:block;min-height:0;padding:0}
+  & .header-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding:0}
+  & .header-inner .desktop-navigation{display:flex;flex-wrap:wrap;gap:.5rem;margin:0}
+  & .mobile-menu{display:none}
+  & .desktop-navigation a{display:inline-flex;align-items:center;min-height:2.8rem;padding:.5rem .75rem}
+  & .desktop-navigation a[aria-current='page']{text-decoration:underline;text-underline-offset:.28rem}
+  & :is(.site-theme-control-actions,.site-theme-appearance,.migration-filters,.home-actions){display:flex;align-items:center;flex-wrap:wrap;gap:.75rem}
+  & :is(.site-theme-button,.connect-link,.home-actions a){white-space:normal;min-height:2.8rem;height:auto;padding:.6rem 1rem;background:var(--site-action);color:var(--site-action-ink)}
+  & .home-hero{min-height:0;padding:0}
+  & .theme-wall{position:relative;inset:auto;width:100%;overflow:hidden}
+  & section[aria-label='Theme catalog']>ul{list-style:none;padding:0}
+  & section[aria-label='Theme catalog']>ul>li{min-width:0}
+  & .site-theme-header{padding:1.5rem;background:var(--site-surface)}& .site-theme-header .header-inner{display:grid;justify-content:stretch;gap:1.5rem}& .site-theme-header .desktop-navigation{display:grid;width:100%;gap:.45rem}& .desktop-navigation a{border-radius:.6rem;background:var(--site-background)}& .desktop-navigation a[aria-current]{background:var(--site-action);color:var(--site-action-ink)}& .site-theme-controls{display:grid;gap:1rem;padding-top:2rem;margin-top:1.5rem;border-top:.08rem solid var(--site-rule)}
+  & .home-hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:center;gap:2rem;text-align:left}& .theme-wall{height:28rem;border-radius:1.2rem}& .site-theme-hero h1{font-size:clamp(2.8rem,5vw,5.4rem);letter-spacing:-.06em;font-weight:600}
+  & section[aria-label='Theme catalog']>ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}& section[aria-label='Theme catalog']>ul>li{display:grid;gap:1rem;align-content:start;padding:1.5rem;background:var(--site-surface);border-radius:.75rem}& section[aria-label='Theme catalog']>ul img{aspect-ratio:2.25/1;object-fit:cover;border-radius:.6rem}
+  & .docs-layout{display:grid;grid-template-columns:minmax(11rem,1fr) minmax(0,3fr);gap:1.25rem}& .docs-navigation{display:grid;align-content:start;gap:.5rem;background:var(--site-surface);padding:1rem;border-radius:.7rem}& .migration-playground{grid-template-columns:minmax(0,1fr);gap:1.25rem}& .migration-playground-list{display:flex;gap:1rem;overflow:auto;max-height:12rem}
+  & .footer-top{display:flex;justify-content:space-between;gap:1.25rem;flex-wrap:wrap;background:var(--site-surface);padding:1.5rem;border-radius:1rem}& .footer-statement{flex-basis:100%}
+}
+.site-theme-frame[data-site-theme='draft-baseline-discord'][data-appearance='dark']{--site-background:#313338;--site-ink:#f2f3f5;--site-surface:#2b2d31;--site-action:#4752c4;--site-action-ink:#ffffff;--site-muted:#c9cdd3;--site-rule:#676b72;color-scheme:dark}
+@media(prefers-color-scheme:dark){.site-theme-frame[data-site-theme='draft-baseline-discord'][data-appearance='system']{--site-background:#313338;--site-ink:#f2f3f5;--site-surface:#2b2d31;--site-action:#4752c4;--site-action-ink:#ffffff;--site-muted:#c9cdd3;--site-rule:#676b72;color-scheme:dark}}
+@media(max-width:60rem){.site-theme-frame[data-site-theme='draft-baseline-discord']{
+  & :is(.site-theme-header,.site-theme-main,.home-hero,.docs-layout,.migration-playground,.footer-top){grid-template-columns:minmax(0,1fr);gap:1.5rem}
+  & .theme-wall{grid-area:auto;height:16rem}
+  & .docs-navigation{position:static}
+  & .migration-playground-list{max-height:15rem;overflow:auto}
+  & .site-theme-header .desktop-navigation{display:flex}& section[aria-label='Theme catalog']>ul{grid-template-columns:1fr}
+}}

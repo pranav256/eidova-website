@@ -1,0 +1,53 @@
+/* Hallmark · Apple · stopwatch, split log and practice guide */
+/* The numbers remain readable without the progress ring. */
+:root{--action:#0066cc;--dim:#656569;--empty:transparent;--tick:#ababaf;--dial:var(--bg);--lit:var(--accent);--gutter:clamp(1rem,4vw,4rem);--seconds:0deg}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#101012;--surface:#1d1d1f;--fg:#f5f5f7;--fg-2:#d2d2d7;--border:#525256;--dim:#bcbcc1;--tick:#686870;--action:#82c0ff;--accent-on:#101012;--lit:#64afff}}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.5 var(--font-body);overflow-wrap:anywhere}
+header,footer,nav,.controls,.heading{display:flex;align-items:center;flex-wrap:wrap;gap:.75rem 1.25rem}
+header,footer,section{width:min(100%,72rem);margin:auto;padding-inline:var(--gutter)}
+header,footer{justify-content:space-between;padding-block:.8rem}
+header{border-bottom:.0625rem solid var(--border)}
+.brand,footer span{font-weight:600;font-size:1.3rem;letter-spacing:-.04em;color:var(--fg);text-decoration:none}
+a,summary{color:var(--action);min-height:2.75rem;text-underline-offset:.2em}
+a{display:inline-flex;align-items:center}
+nav a{text-decoration:none;color:var(--fg-2)}
+a:hover{text-decoration:underline}
+button,summary{cursor:pointer}
+button{font:inherit;font-weight:600;background:var(--surface);color:var(--action);border:0;border-radius:var(--radius-pill);min-height:3rem;padding:.8rem 1.45rem;max-width:100%}
+button:hover:not(:disabled){box-shadow:0 0 0 .125rem var(--action)}
+button:disabled{color:var(--dim);cursor:default}
+:focus-visible{outline:.1875rem solid var(--action);outline-offset:.25rem}
+[hidden]{display:none}
+h1,h2{font:600 clamp(2rem,4vw,3.75rem)/1.08 var(--font-display);letter-spacing:-.05em;text-wrap:balance;margin:0;min-width:0;overflow-wrap:break-word}
+h2{font-size:clamp(1.8rem,3vw,2.8rem)}
+section{padding-block:clamp(2.5rem,5vw,4rem)}
+#timer{text-align:center;padding-top:2.2rem}
+#timer>p{margin:.8rem auto 1.5rem;color:var(--fg-2);max-width:48ch;font-size:1.1rem}
+.watch{position:relative;display:grid;place-content:center;width:min(100%,46vh,26rem);aspect-ratio:1;margin:auto;container-type:inline-size}
+.track,.track:before,.track:after{position:absolute;inset:0;border-radius:50%;content:''}
+.track{background:conic-gradient(var(--lit) var(--seconds),var(--surface) 0)}
+.track:before{inset:2%;background:repeating-conic-gradient(var(--tick) 0 .45deg,var(--empty) .45deg 6deg),var(--dial)}
+.track:after{inset:5.5%;background:var(--dial)}
+#elapsed,#status{position:relative;margin:0;font-variant-numeric:tabular-nums}
+#elapsed{font:500 17cqw/1.1 var(--font-display);font-variant-numeric:tabular-nums;letter-spacing:-.055em}
+#elapsed span{font-size:.61em;color:var(--action)}
+#status{color:var(--fg-2);margin-top:.6rem;font-size:min(1.05rem,5cqw)}
+.controls{justify-content:center;margin-top:1.6rem;gap:.75rem}
+.primary{background:var(--action);color:var(--accent-on);min-width:8rem}
+#confirm{margin-top:1rem}
+#splits{background:var(--surface);border-radius:var(--radius-lg)}
+.heading{justify-content:space-between}
+#export{background:var(--bg)}
+table{font-variant-numeric:tabular-nums;text-align:right;border-collapse:collapse;width:100%;margin-block:1.5rem}
+th,td{padding-block:.85rem;border-bottom:.0625rem solid var(--border)}
+th:first-child,td:first-child{text-align:left}
+#guide{max-width:54rem}
+#guide h2{margin-bottom:2rem}
+details{border-top:.0625rem solid var(--border);padding-block:.5rem}
+summary{font-weight:600;padding-block:.7rem;color:var(--fg)}
+details p{color:var(--fg-2);max-width:60ch;margin-top:0}
+footer{border-top:.0625rem solid var(--border)}
+@media(max-width:28rem){.controls{gap:.5rem}.controls button{padding:.7rem .95rem;min-width:0}header,nav{gap:.5rem .8rem}table{font-size:.9rem}}
+@media(prefers-reduced-motion:reduce){.track{background:var(--surface)}}

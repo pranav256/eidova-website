@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-openai",
+  "title": "Eidova OpenAI",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Time in Line",
+    "audience": "Service design students and front desk teams",
+    "purpose": "Compare how long people wait at two counters with separate lines and a shared line.",
+    "primaryAction": "Change the first service time and read both schedules and the six individual waits."
+  },
+  "design": {
+    "summary": "An editorial question opens a schedule drawn in green ink. Two sets of horizontal strips locate each ticket in time and a ledger below explains the difference.",
+    "composition": [
+      "Essay title",
+      "Six service tickets",
+      "Two parallel schedules",
+      "Waiting time ledger",
+      "Model assumptions"
+    ],
+    "typography": {
+      "display": "Georgia editorial",
+      "body": "Inter regular",
+      "mono": "Monospaced minutes"
+    },
+    "palette": {
+      "background": "#ffffff",
+      "surface": "#f5f5f5",
+      "foreground": "#0d0d0d",
+      "secondaryText": "#505050",
+      "accent": "#0a7a5e",
+      "accentText": "#ffffff",
+      "border": "#767676",
+      "focus": "#0a7a5e"
+    },
+    "materials": [
+      "White paper",
+      "Green service bands",
+      "Monospaced timings"
+    ],
+    "useCases": [
+      "Operations classes",
+      "Queue modelling",
+      "Library desk planning"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Time in Line · One line or two?"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "NOTICE.txt",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "catalog-themes.json",
+    "component-sources.json",
+    "counters.css",
+    "counters.js",
+    "eidova.css",
+    "index.html",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/Template-MIT.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "original/tokens.css"
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "NOTICE.txt",
+      "README.md",
+      "counters.css",
+      "counters.js",
+      "eidova.css",
+      "index.html"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-templates/draft-baseline-openai",
+        "license": "MIT for the supplied adaptation",
+        "files": [
+          "catalog-themes.json",
+          "component-sources.json"
+        ],
+        "notices": [
+          "licenses/Template-MIT.txt",
+          "THIRD_PARTY_NOTICES.txt"
+        ]
+      },
+      {
+        "source": "design://eidova/design-systems/openai",
+        "license": "Supplied Open Design terms including modified Apache-2.0 sections 6 and 9",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "licenses/original/LICENSE"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "NOTICE.txt",
+      "licenses/Template-MIT.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "The two service schedules, numerical examples and narrative are original. The supplied study informs the editorial serif and Inter type pairing. Retain the original notices with the website."
+  }
+}

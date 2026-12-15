@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-pacman",
+  "title": "Eidova Pacman",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Blackout Nine",
+    "audience": "Curious beginners learning to reason from circuit observations",
+    "purpose": "Infer a hidden binary circuit rule from recorded probes and test an unseen input",
+    "primaryAction": "Identify the rule and predict an unseen probe to record a supported diagnosis"
+  },
+  "design": {
+    "summary": "A black field bench separates a case selector, blue-framed evidence table and yellow diagnosis controls. Read recorded signals, infer a rule and predict an unseen output.",
+    "composition": [
+      "A three-column bench separates the case brief, recorded probes and native diagnosis form.",
+      "Circuit notes explain the three rules below the cabinet; narrow screens stack evidence before choices.",
+      "Eidova uses a short dark masthead with yellow navigation and a blue framed wall above its centered headline. The catalog is a grid of three equal bays. Docs places its index to the right, while the Playground holds controls on the left."
+    ],
+    "typography": {
+      "body": "Inter,Arial,sans-serif",
+      "display": "\"Press Start 2P\",\"Arial Black\",system-ui,sans-serif",
+      "mono": "\"Press Start 2P\",ui-monospace,monospace"
+    },
+    "palette": {
+      "paper": "#fff7d6",
+      "ink": "#050505",
+      "panel": "#ffffff",
+      "sub": "#50482d",
+      "rule": "#968543",
+      "action": "#17218a",
+      "on": "#ffffff"
+    },
+    "materials": [
+      "Black cabinet",
+      "Yellow signal lamps",
+      "Blue tracks"
+    ],
+    "useCases": [
+      "Introductory circuit reasoning",
+      "Evidence-based learning",
+      "Untimed logic exercises"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Blackout Nine | Circuit notebook"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 1199,
+      "sha256": "4472f333a12e5c50e1d0eac9b90066ec16ef427b5a74a245ea0ace2aa974a92b",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 567,
+      "sha256": "89ff32b5551e9fff9eb7b641d0656b5d9cf4f8c061383fec83f17eeec8516d15",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 1115,
+      "sha256": "fd498054f12774646ecfce4df4bc84eaf6ca1564c03755200fd96b1a621f54d8",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 786,
+      "sha256": "8aa2535b39bc588f2f68f67ddfa8cc14c2611d880eef3b474dae08dc546160cd",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "assets/inter-latin-400-normal.woff2",
+      "bytes": 23664,
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-500-normal.woff2",
+      "bytes": 24272,
+      "sha256": "f3779f1efccc4bdcdf9c0a02ab95bf6bd092ed09c48c08cedc725889edd1d19f",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-600-normal.woff2",
+      "bytes": 24452,
+      "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 9181,
+      "sha256": "f8392fab6dd575c82eed8ff6ae261dac6064b561771ad065bd21fdffc6322d4d",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "fonts.css",
+      "bytes": 578,
+      "sha256": "2291d6113784959a00f858197dd0ee1b8de147e7396f8507f59385c746576a18",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 3462,
+      "sha256": "6194ce3194e8a267090418b75f75c1a1a05f7b5153328185c78f6961b40e90d0",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/Inter-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/lucide-react-LICENSE.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-dom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 5507,
+      "sha256": "8c07e4d2b5174d2659cc9b7c9971c72eab62974472a32e01d380360f4406c13e",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 1755,
+      "sha256": "505ac5c6a2c097b97322db5ea516597087b7f6c57cb3aa2ee7b252026c261ff4",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 3618,
+      "sha256": "b1147e2f1dece93f35b1ed1d52db5cda98a63580e70154658c40da237d1d6e8c",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 4909,
+      "sha256": "6ec486288c39f7b710fa422d9d0e4228dd3668a8972d7d26caa52fa51a785ede",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "task.test.cjs",
+      "bytes": 3610,
+      "sha256": "adc95e4129e3f8a2339e411fc19d24c664fcb47722adc4f5611ade91c794f92a",
+      "mimeType": "application/octet-stream",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original Blackout Nine site and artwork",
+    "license": "MIT for new work, OFL-1.1 for Inter and original token terms in licenses/original/LICENSE",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt",
+      "task.test.cjs"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/draft-baseline-pacman",
+        "license": "Retained Open Design token terms in licenses/original/LICENSE. MIT for font declarations.",
+        "files": [
+          "original/tokens.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/original/LICENSE",
+          "NOTICE.txt"
+        ],
+        "note": "The retained original/tokens.css, fonts.css, Inter Latin font files, LICENSE, THIRD_PARTY_NOTICES.txt and licenses directory come from content/eidova/design-templates/draft-baseline-pacman. Keep the original catalog terms including sections 6 and 9 of licenses/original/LICENSE and the OFL in licenses/Inter-LICENSE.txt. Historical runtime notices describe the source preview."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Preserve the bundled notices. The circuit notebook, observations, inference task and feedback are original Blackout Nine work by Eidova contributors. Historical retained notices describe upstream source previews."
+  },
+  "revision": "7d9ffb5eb2c1b58a9fbe890bc1083fa00e79e9677d5c7a5ad351046ce9eaa612",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 93542,
+    "sha256": "a456a3a3c52620b1738f250a2491d15a85a037d9b632a5c9361c6d821299813b",
+    "mimeType": "application/gzip"
+  }
+}

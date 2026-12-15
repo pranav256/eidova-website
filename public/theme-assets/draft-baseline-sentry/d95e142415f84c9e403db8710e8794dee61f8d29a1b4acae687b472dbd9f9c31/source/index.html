@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="baseline-sentry" data-mode="dark">
+<head>
+  <title>Violet Ridge | Sky club timetable</title>
+  <meta name="description" content="Choose satellite viewing windows in a fictional evening sky. Check overlapping passes and leave time to reset the club telescope.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><strong>Violet Ridge Sky Club</strong><a href="#plan">Passes</a><a href="#notes">Field notes</a><button id="day" aria-pressed="false">Daylight</button></header>
+  <main>
+    <section id="sky">
+      <div><h1>One telescope, five passes</h1><p class="intro">Choose satellite passes for a practice evening. Leave time to reset the telescope between sightings.</p></div>
+      <svg viewBox="0 0 530 245" role="img" aria-label="Five paths across the sky above a hilltop observatory">
+        <defs><pattern id="stars" width="124" height="79" patternUnits="userSpaceOnUse"><circle cx="12" cy="19" r="1.7"/><circle cx="90" cy="51" r="1"/><path d="M43 59H53M48 54V64" stroke="currentColor"/></pattern></defs>
+        <path d="M0 0H530V240H0Z" fill="url(#stars)" opacity=".6"/>
+        <g id="paths" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="5 6"><path d="M0 164Q133 6 300 0"/><path d="M12 50Q209 9 494 173"/><path d="M240 201Q342 80 530 70"/><path d="M56 184Q238 35 499 28"/><path d="M249 36Q364 56 514 219"/></g>
+        <path d="M0 194L100 167L170 204L280 162L391 152L530 201V245H0Z" fill="var(--ridge)"/>
+        <path d="M0 236L97 191L185 225L329 186H398L530 229V245H0Z" fill="var(--paper)"/>
+        <path d="M310 186V154H392V186M310 149A41 41 0 0 1 392 149ZM331 132L289 91L299 81L340 122" fill="var(--paper)" stroke="currentColor" stroke-width="3"/><circle cx="257" cy="64" r="12"/>
+      </svg>
+    </section>
+    <section id="plan"><div class="tools"><h2>Evening schedule</h2><label>Reset time <select data-action="Set reset time"><option value="0">None</option><option value="3" selected>3 minutes</option><option value="6">6 minutes</option></select></label><button id="clear">Clear plan</button></div>
+      <div id="timeline" role="group" aria-label="Pick passes from 20:00 to 21:00"></div>
+      <div id="reading" role="status"><h3></h3><p></p></div>
+    </section>
+    <section id="notes"><h2>Field notes</h2><p>Bars show the minutes when each object is visible. Choose a pass to trace its path above the observatory. Select it again to remove it. Even a short overlap costs part of a sighting.</p><p>All names, times and paths are invented for this planning exercise.</p><a href="#sky">See the sky</a></section>
+  </main>
+</body>
+</html>

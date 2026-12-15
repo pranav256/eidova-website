@@ -1,0 +1,48 @@
+/* Hallmark · theme: Eidova Sentry · scope: Eidova */
+/* Critique: preserve the content order and the keyboard path on narrow screens. */
+@font-face{font-family:Inter21;src:url('assets/inter-latin-400-normal.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Inter21;src:url('assets/inter-latin-500-normal.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:Inter21;src:url('assets/inter-latin-600-normal.woff2') format('woff2');font-weight:600;font-display:swap}
+.site-theme-frame[data-site-theme='draft-baseline-sentry']{
+  --site-background:#1f1633;--site-surface:#150f23;--site-ink:#ffffff;--site-muted:#beb6d0;--site-rule:#675787;--site-action:#6a5fc1;--site-action-ink:#ffffff;color-scheme:dark;
+  --site-font:Inter21,system-ui,sans-serif;--site-display:var(--site-font);--font-sans:var(--site-font);--font-display:var(--site-display);
+  --background:var(--site-background);--foreground:var(--site-ink);--card:var(--site-surface);--card-foreground:var(--site-ink);--primary:var(--site-action);--primary-foreground:var(--site-action-ink);--muted:var(--site-background);--muted-foreground:var(--site-muted);--border:var(--site-rule);--input:var(--site-surface);--ring:var(--site-action);
+  font:1rem/1.55 var(--site-font);color:var(--site-ink);background:var(--site-background);overflow-wrap:anywhere
+}
+.site-theme-frame[data-site-theme='draft-baseline-sentry'][data-appearance='light']{--site-background:#f8f6ff;--site-surface:#ffffff;--site-ink:#1f1633;--site-muted:#544771;--site-rule:#998cb4;--site-action:#5645ad;--site-action-ink:#ffffff;color-scheme:light}
+@media(prefers-color-scheme:light){.site-theme-frame[data-site-theme='draft-baseline-sentry'][data-appearance='system']{--site-background:#f8f6ff;--site-surface:#ffffff;--site-ink:#1f1633;--site-muted:#544771;--site-rule:#998cb4;--site-action:#5645ad;--site-action-ink:#ffffff;color-scheme:light}}
+.site-theme-frame[data-site-theme='draft-baseline-sentry']{
+  & :focus-visible{outline:.2rem solid var(--site-ink);outline-offset:.22rem}
+  & .site-theme-main :is(h1,h2,h3){min-width:0;overflow-wrap:break-word}
+  @media(prefers-reduced-motion:reduce){& .theme-wall-track{animation:none}}
+  --site-section-gap:clamp(1.5rem,3.4vw,3.5rem);--site-gutter:clamp(1rem,3.5vw,3.5rem);
+  & .header-inner{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;border-bottom:.0625rem solid var(--site-rule);padding-block:1rem}
+  & .site-theme-main{max-width:85rem;display:flex;flex-direction:column}
+  & .site-theme-main h1{font:600 clamp(2.7rem,5.2vw,5.5rem)/1.02 var(--site-display);letter-spacing:-.05em;max-width:16ch}
+  & .home-hero{display:grid;grid-template-columns:minmax(0,1fr);align-items:center;gap:1.5rem;min-height:auto;padding:0} & .theme-wall{position:relative;inset:auto;width:100%;height:clamp(14rem,29vw,26rem);margin:0;transform:rotate(-2deg) scale(.95)}
+  & .site-theme-secondary{padding:1.5rem;background:var(--site-surface);display:flex;flex-wrap:wrap;gap:1.5rem} & .site-theme-secondary>*{flex:1 1 16rem;min-width:0}
+  & :is(.docs-navigation,.site-theme-controls){border-block:.0625rem solid var(--site-rule);padding-block:1rem}
+  & [aria-label='Theme catalog']>ul{display:grid;grid-template-columns:minmax(0,1fr);gap:.7rem}
+  & [aria-label='Theme catalog']>ul>li{padding:1rem;background:var(--site-surface);border-radius:.5rem}
+  & .footer-top{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));gap:2rem} & .footer-statement{grid-column:1/-1;font-size:clamp(2rem,4vw,4rem);max-width:25ch}
+  @media(min-width:62rem){& .home-hero{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)} & [aria-label='Theme catalog']>ul{grid-template-columns:repeat(5,minmax(0,1fr))} & [aria-label='Theme catalog']>ul>li{grid-column:span 2} & [aria-label='Theme catalog']>ul>li:is(:nth-child(4n+1),:nth-child(4n+4)){grid-column:span 3}}
+}
+
+.site-theme-frame[data-site-theme='draft-baseline-sentry'] .docs-layout {display:grid;grid-template-columns:minmax(0,1fr);gap:2rem}
+.site-theme-frame[data-site-theme='draft-baseline-sentry'] .docs-layout > .docs-navigation {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));position:static;align-content:start;min-width:0;overflow-wrap:anywhere;grid-area:auto}
+.site-theme-frame[data-site-theme='draft-baseline-sentry'] .docs-layout > .docs-content {min-width:0;grid-area:auto}
+.site-theme-frame[data-site-theme='draft-baseline-sentry'] .migration-playground {display:grid;grid-template-columns:minmax(0,1fr);gap:1.25rem;align-items:start}
+.site-theme-frame[data-site-theme='draft-baseline-sentry'] .migration-playground > .migration-playground-chooser {grid-area:auto;grid-template-columns:minmax(0,1fr);overflow-wrap:anywhere}
+.site-theme-frame[data-site-theme='draft-baseline-sentry'] .migration-playground > .migration-playground-detail {grid-area:auto;grid-template-columns:minmax(0,1fr)}
+.site-theme-frame[data-site-theme='draft-baseline-sentry'] .migration-playground-list {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,max(10rem,calc((100% - 4rem) / 5))),1fr));gap:.4rem}
+.site-theme-frame[data-site-theme='draft-baseline-sentry'] .migration-playground-chooser :is(.migration-filters,label,input,button,li,a) {min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.site-theme-frame[data-site-theme='draft-baseline-sentry'] .migration-filters label {grid-template-columns:minmax(0,1fr)}
+@media (max-width:60rem) {
+  .site-theme-frame[data-site-theme='draft-baseline-sentry'] :is(.docs-layout,.migration-playground) {grid-template-columns:minmax(0,1fr)}
+  .site-theme-frame[data-site-theme='draft-baseline-sentry'] .docs-layout > :is(.docs-navigation,.docs-content),
+  .site-theme-frame[data-site-theme='draft-baseline-sentry'] .migration-playground > :is(.migration-playground-chooser,.migration-playground-detail) {grid-area:auto}
+}
+@media (max-width:32rem) {
+  .site-theme-frame[data-site-theme='draft-baseline-sentry'] .docs-layout > .docs-navigation,
+  .site-theme-frame[data-site-theme='draft-baseline-sentry'] .migration-playground-list {grid-template-columns:minmax(0,1fr)}
+}

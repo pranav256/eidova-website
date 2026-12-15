@@ -1,0 +1,165 @@
+{
+  "id": "draft-baseline-resend",
+  "title": "Eidova Resend",
+  "classification": "website",
+  "status": "implemented",
+  "revision": "ea7b5fc5e78db256a025823dfef9a2f1134c7e0e97f1a724d10d702b9968af8e",
+  "concept": {
+    "name": "Spine Check",
+    "audience": "Booksellers and press assistants checking a print proof",
+    "purpose": "Reconstruct the final digit of an ISBN from the other twelve digits.",
+    "primaryAction": "Enter a book number to see the alternating weights and compare the last digit."
+  },
+  "design": {
+    "summary": "A white proof slip cuts through a black worktable. Twelve ruled columns alternate between single and triple weights before the missing digit appears in orange.",
+    "composition": [
+      "Press room heading",
+      "Editable book number",
+      "Calculation slip",
+      "Worked explanation"
+    ],
+    "typography": {
+      "display": "Inter semibold",
+      "body": "Inter regular",
+      "mono": "Tabular monospace"
+    },
+    "palette": {
+      "background": "#000000",
+      "surface": "#181818",
+      "foreground": "#f0f0f0",
+      "secondaryText": "#a1a4a5",
+      "accent": "#ff801f",
+      "accentText": "#000000",
+      "border": "#888888",
+      "focus": "#ffc53d"
+    },
+    "materials": [
+      "Black bench",
+      "White proof paper",
+      "Orange correction ink"
+    ],
+    "useCases": [
+      "Press training",
+      "Library intake",
+      "Publishing workshops"
+    ]
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "NOTICE.txt",
+      "README.md",
+      "eidova.css",
+      "index.html",
+      "spine.css",
+      "spine.js"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-templates/draft-baseline-resend",
+        "license": "MIT for the supplied adaptation",
+        "files": [
+          "catalog-themes.json",
+          "component-sources.json"
+        ],
+        "notices": [
+          "licenses/Template-MIT.txt",
+          "THIRD_PARTY_NOTICES.txt"
+        ]
+      },
+      {
+        "source": "design://eidova/design-systems/resend",
+        "license": "Supplied Open Design terms including modified Apache-2.0 sections 6 and 9",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "licenses/original/LICENSE"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "NOTICE.txt",
+      "licenses/Template-MIT.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "The workbook, example calculation and ruled label are original. The palette and Inter stack follow the Resend study. Retain the original notices with the website."
+  },
+  "inherited": {
+    "kind": "design-templates",
+    "sourcePath": "content/eidova/design-templates/draft-baseline-resend",
+    "origin": "theme-lab-draft",
+    "revision": null,
+    "fileCount": 39,
+    "bytes": 1323808,
+    "license": "MIT",
+    "licensePaths": [
+      "design-templates/draft-baseline-resend/LICENSE",
+      "design-templates/draft-baseline-resend/licenses/Inter-LICENSE.txt",
+      "design-templates/draft-baseline-resend/licenses/lucide-react-LICENSE.txt",
+      "design-templates/draft-baseline-resend/licenses/original/LICENSE",
+      "design-templates/draft-baseline-resend/licenses/react-dom-LICENSE.txt",
+      "design-templates/draft-baseline-resend/licenses/react-LICENSE.txt"
+    ],
+    "entrypoint": "SKILL.md",
+    "preview": {
+      "type": "html",
+      "path": "preview.html"
+    }
+  },
+  "manifestPath": "content/website-artifacts/ea7b5fc5e78db256a025823dfef9a2f1134c7e0e97f1a724d10d702b9968af8e/manifest.json",
+  "manifestUrl": "/theme-assets/draft-baseline-resend/ea7b5fc5e78db256a025823dfef9a2f1134c7e0e97f1a724d10d702b9968af8e/manifest.json",
+  "previewUrl": "/theme-assets/draft-baseline-resend/ea7b5fc5e78db256a025823dfef9a2f1134c7e0e97f1a724d10d702b9968af8e/source/index.html",
+  "downloadUrl": "/theme-assets/draft-baseline-resend/ea7b5fc5e78db256a025823dfef9a2f1134c7e0e97f1a724d10d702b9968af8e/source.tar.gz",
+  "siteTheme": {
+    "id": "draft-baseline-resend",
+    "title": "Eidova Resend",
+    "revision": "ea7b5fc5e78db256a025823dfef9a2f1134c7e0e97f1a724d10d702b9968af8e",
+    "layout": "atlas",
+    "css": "/theme-assets/draft-baseline-resend/ea7b5fc5e78db256a025823dfef9a2f1134c7e0e97f1a724d10d702b9968af8e/source/eidova.css",
+    "fonts": [
+      "/theme-assets/draft-baseline-resend/ea7b5fc5e78db256a025823dfef9a2f1134c7e0e97f1a724d10d702b9968af8e/source/assets/inter-latin-400-normal.woff2",
+      "/theme-assets/draft-baseline-resend/ea7b5fc5e78db256a025823dfef9a2f1134c7e0e97f1a724d10d702b9968af8e/source/assets/inter-latin-500-normal.woff2",
+      "/theme-assets/draft-baseline-resend/ea7b5fc5e78db256a025823dfef9a2f1134c7e0e97f1a724d10d702b9968af8e/source/assets/inter-latin-600-normal.woff2"
+    ],
+    "status": "original"
+  },
+  "screenshots": [],
+  "verification": {
+    "integrity": "passed",
+    "standalone": "unreviewed",
+    "eidova": "unreviewed",
+    "humanApproved": false
+  }
+}

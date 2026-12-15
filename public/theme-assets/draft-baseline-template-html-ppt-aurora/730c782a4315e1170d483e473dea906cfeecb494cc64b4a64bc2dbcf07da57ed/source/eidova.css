@@ -1,0 +1,61 @@
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-aurora'] .site-theme-header nav a[aria-current='page'] { color:var(--site-action-ink); background:var(--site-action); }
+/* Hallmark · theme: Eidova Aurora · signature: geological section */
+/* Critique: let the product routes share one type scale and reflow each section within its own measure. */
+@font-face{font-family:Local11Inter;src:url('assets/inter-latin-400-normal.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Local11Inter;src:url('assets/inter-latin-500-normal.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:Local11Inter;src:url('assets/inter-latin-600-normal.woff2') format('woff2');font-weight:600;font-display:swap}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-aurora']{
+  --site-background:#06091c;--site-surface:#101732;--site-ink:#e8f0ff;--site-muted:#a3b5da;--site-rule:#485477;--site-action:#5ef2c6;--site-action-ink:#06091c;color-scheme:dark;
+  --site-font:Local11Inter,Arial,sans-serif;--site-display:var(--site-font);
+  --background:var(--site-background);--foreground:var(--site-ink);--card:var(--site-surface);--card-foreground:var(--site-ink);--muted:var(--site-background);--muted-foreground:var(--site-muted);--primary:var(--site-action);--primary-foreground:var(--site-action-ink);--ring:var(--site-action);--border:var(--site-rule);--input:var(--site-surface);--font-sans:var(--site-font);--font-display:var(--site-display);
+  color:var(--site-ink);background:var(--site-background);font:1rem/1.55 var(--site-font);overflow-wrap:anywhere
+}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-aurora'][data-appearance='light']{--site-background:#f4f6ff;--site-surface:#ffffff;--site-ink:#141723;--site-muted:#444d6b;--site-rule:#a5b0d5;--site-action:#13554b;--site-action-ink:#ffffff;color-scheme:light}
+@media(prefers-color-scheme:light){.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-aurora'][data-appearance='system']{--site-background:#f4f6ff;--site-surface:#ffffff;--site-ink:#141723;--site-muted:#444d6b;--site-rule:#a5b0d5;--site-action:#13554b;--site-action-ink:#ffffff;color-scheme:light}}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-aurora']{
+  & :focus-visible{outline:.19rem solid var(--site-action);outline-offset:.22rem}
+  & :where(h1,h2,h3){min-width:0;overflow-wrap:break-word}
+  @media(prefers-reduced-motion:reduce){& .theme-wall-track{animation:none}}
+  --site-section-gap:clamp(1.6rem,4vw,4.5rem);--site-gutter:clamp(1rem,3.4vw,3.5rem);
+  --glow:color-mix(in srgb,var(--site-action) 13%,var(--site-background));--glass:color-mix(in srgb,var(--site-surface) 72%,transparent);
+  background:radial-gradient(ellipse at 75% 0,var(--glow),var(--site-background) 50rem);
+  & .site-theme-header{background:var(--glass);border-block-end:.0625rem solid var(--site-rule)}
+  & .site-theme-main{max-width:92rem;grid-template-columns:minmax(0,1fr)}
+  & .site-theme-hero{grid-column:1/-1}
+  & .home-hero{display:grid;grid-template-columns:minmax(0,1fr);align-items:center;gap:2rem;padding:0;min-height:auto}
+  & .site-theme-main h1{font:500 clamp(2.5rem,4.5vw,5.25rem)/1.09 var(--site-display);letter-spacing:-.045em;max-width:18ch}
+  & .theme-wall{position:relative;inset:auto;width:100%;height:clamp(19rem,34vw,33rem);margin:0;background:var(--glass);border:.0625rem solid var(--site-rule);border-radius:1.25rem;overflow:clip}
+  & :is(.migration-link,.site-theme-button,select){border-radius:1.6rem}
+  & :is(.site-theme-controls,.site-theme-secondary){background:var(--glass);border:.0625rem solid var(--site-rule);border-radius:1.25rem;padding:clamp(1rem,3vw,2rem)}
+  & [aria-label='Theme catalog']>ul{display:grid;gap:2rem;grid-template-columns:minmax(0,1fr)}
+  & .docs-navigation{padding:1rem;border-radius:1rem;background:var(--site-surface)}
+  & .footer-top{display:flex;gap:2rem;flex-wrap:wrap;align-items:start;justify-content:space-between}
+  & .footer-statement{flex:1 1 100%;max-width:100%;font-size:1.65rem}
+  @media(min-width:68rem){
+    & .site-theme-header .desktop-navigation a{border-radius:.55rem 1.8rem 1.8rem .55rem;background:var(--site-surface);padding:.75rem 1.2rem}
+    & .home-hero{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+    & [aria-label='Theme catalog']>ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+    & [aria-label='Theme catalog']>ul>li:nth-child(3n+1){grid-column:1/-1}
+    &:is([data-page='detail'],[data-page='setup']) .site-theme-main:has(.site-theme-secondary){grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);align-items:start}
+    & .docs-layout{display:grid;grid-template-columns:minmax(11rem,.6fr) minmax(0,2fr);gap:2rem}
+  }
+}
+
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-aurora'] .docs-layout {display:grid;grid-template-columns:minmax(0,1fr);gap:2rem}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-aurora'] .docs-layout > .docs-navigation {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));position:static;align-content:start;min-width:0;overflow-wrap:anywhere;grid-area:auto}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-aurora'] .docs-layout > .docs-content {min-width:0;grid-area:auto}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-aurora'] .migration-playground {display:grid;grid-template-columns:minmax(0,1fr);gap:1.25rem;align-items:start}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-aurora'] .migration-playground > .migration-playground-chooser {grid-area:auto;grid-template-columns:minmax(0,1fr);overflow-wrap:anywhere}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-aurora'] .migration-playground > .migration-playground-detail {grid-area:auto;grid-template-columns:minmax(0,1fr)}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-aurora'] .migration-playground-list {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,max(10rem,calc((100% - 2rem) / 3))),1fr));gap:.4rem}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-aurora'] .migration-playground-chooser :is(.migration-filters,label,input,button,li,a) {min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-aurora'] .migration-filters label {grid-template-columns:minmax(0,1fr)}
+@media (max-width:60rem) {
+  .site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-aurora'] :is(.docs-layout,.migration-playground) {grid-template-columns:minmax(0,1fr)}
+  .site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-aurora'] .docs-layout > :is(.docs-navigation,.docs-content),
+  .site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-aurora'] .migration-playground > :is(.migration-playground-chooser,.migration-playground-detail) {grid-area:auto}
+}
+@media (max-width:32rem) {
+  .site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-aurora'] .docs-layout > .docs-navigation,
+  .site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-aurora'] .migration-playground-list {grid-template-columns:minmax(0,1fr)}
+}

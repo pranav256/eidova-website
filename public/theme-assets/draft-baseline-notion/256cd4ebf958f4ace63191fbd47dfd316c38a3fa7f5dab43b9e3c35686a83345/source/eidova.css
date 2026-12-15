@@ -1,0 +1,46 @@
+.site-theme-frame[data-site-theme='draft-baseline-notion'] {
+  --site-background:#fff; --site-surface:#f6f5f4; --site-ink:#31302e; --site-muted:#615d59; --site-rule:#cbc9c6;
+  --site-action:#005bab; --site-action-ink:#fff; --site-font:system-ui,'Segoe UI',Arial,sans-serif; --site-display:var(--site-font);
+  --site-section-gap:3rem; --site-gutter:clamp(1rem,4vw,4rem); color-scheme:light;
+}
+.site-theme-frame[data-site-theme='draft-baseline-notion'][data-appearance=dark] {
+  --site-background:#191919; --site-surface:#252525; --site-ink:#f6f5f4; --site-muted:#c3c0bc; --site-rule:#585654; --site-action:#91caff; --site-action-ink:#171717; color-scheme:dark;
+}
+@media(prefers-color-scheme:dark){
+  .site-theme-frame[data-site-theme='draft-baseline-notion'][data-appearance=system] { --site-background:#191919; --site-surface:#252525; --site-ink:#f6f5f4; --site-muted:#c3c0bc; --site-rule:#585654; --site-action:#91caff; --site-action-ink:#171717; color-scheme:dark }
+}
+.site-theme-frame[data-site-theme='draft-baseline-notion'] .site-theme-header { display:grid; align-items:center; gap:1rem; padding-block:1rem }
+.site-theme-frame[data-site-theme='draft-baseline-notion'] .header-inner { display:flex; flex-wrap:wrap; align-items:center; gap:1.25rem; min-height:auto }
+.site-theme-frame[data-site-theme='draft-baseline-notion'] .site-theme-controls { display:grid; padding:.75rem 1rem; gap:.5rem; background:var(--site-surface) }
+.site-theme-frame[data-site-theme='draft-baseline-notion'] :is(button,select,.migration-link,.connect-link) { min-height:2.8rem; height:auto; border-radius:.2rem; white-space:normal; max-width:100% }
+.site-theme-frame[data-site-theme='draft-baseline-notion'] :is(.home-hero,.docs-layout,.migration-playground,.footer-top) { display:grid; grid-template-columns:minmax(0,1fr); min-height:auto; gap:1.75rem; align-items:start }
+.site-theme-frame[data-site-theme='draft-baseline-notion'] .theme-wall { position:relative; grid-row:1; width:100%; height:clamp(11rem,16vw,17rem); overflow:hidden; border-bottom:.0625rem solid var(--site-rule) }
+.site-theme-frame[data-site-theme='draft-baseline-notion'] .home-hero h1 { font:720 clamp(2.55rem,4.6vw,5.25rem)/1.08 var(--site-display); letter-spacing:-.05em; max-width:25ch }
+.site-theme-frame[data-site-theme='draft-baseline-notion'] .home-stats { display:flex; flex-wrap:wrap; gap:1.25rem 3rem; border-block:.0625rem solid var(--site-rule); padding:1rem 0 }
+.site-theme-frame[data-site-theme='draft-baseline-notion'] [aria-label='Theme catalog'] > ul { display:grid; grid-template-columns:minmax(0,1fr); gap:0 }
+.site-theme-frame[data-site-theme='draft-baseline-notion'] [aria-label='Theme catalog'] > ul > li { display:grid; gap:1rem; grid-template-columns:minmax(0,1fr); align-items:center; border:0; border-top:.0625rem solid var(--site-rule); border-radius:0; padding:1.5rem .5rem; background:transparent }
+.site-theme-frame[data-site-theme='draft-baseline-notion'] [aria-label='Theme catalog'] > ul > li:hover { background:var(--site-surface) }
+.site-theme-frame[data-site-theme='draft-baseline-notion'] [aria-labelledby='theme-preview-heading'] figure { margin:1.5rem 0; padding:1rem; background:var(--site-surface) }
+.site-theme-frame[data-site-theme='draft-baseline-notion'] :is(.docs-navigation,.resource-card,.migration-setup) { position:static; border:0; border-radius:0; background:var(--site-surface); padding:1.25rem }
+.site-theme-frame[data-site-theme='draft-baseline-notion'] .site-theme-footer { padding-block:1.5rem; border-top:.0625rem solid var(--site-rule) }
+@media(min-width:72rem){
+  .site-theme-frame[data-site-theme='draft-baseline-notion'] .site-theme-header { grid-template-columns:minmax(0,1fr) minmax(19rem,.55fr) }
+  .site-theme-frame[data-site-theme='draft-baseline-notion'] .site-theme-main { grid-template-columns:minmax(0,1fr); max-width:82rem }
+  .site-theme-frame[data-site-theme='draft-baseline-notion'] .site-theme-main:has(.site-theme-secondary) { grid-template-columns:minmax(0,2.7fr) minmax(16rem,1fr) }
+  .site-theme-frame[data-site-theme='draft-baseline-notion'] .site-theme-hero { grid-column:1/-1 }
+  .site-theme-frame[data-site-theme='draft-baseline-notion'] .site-theme-secondary { align-self:start; padding:1.5rem; background:var(--site-surface) }
+  .site-theme-frame[data-site-theme='draft-baseline-notion'] [aria-label='Theme catalog'] > ul > li { grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,2fr) }
+  .site-theme-frame[data-site-theme='draft-baseline-notion'] [aria-label='Theme catalog'] > ul > li > :first-child { grid-row:span 3 }
+  .site-theme-frame[data-site-theme='draft-baseline-notion'] :is(.docs-layout,.migration-playground,.footer-top) { grid-template-columns:minmax(0,1fr) minmax(0,2.7fr); gap:3rem }
+}
+
+.site-theme-frame[data-site-theme='draft-baseline-notion'][data-page='detail'] > .site-theme-main { grid-template-columns:minmax(0,1fr); align-items:start }
+.site-theme-frame[data-site-theme='draft-baseline-notion'][data-page='detail'] > .site-theme-main:has(> .site-theme-secondary) > .site-theme-hero { padding-bottom:1.5rem; border-bottom:.0625rem solid var(--site-rule) }
+.site-theme-frame[data-site-theme='draft-baseline-notion'][data-page='detail'] > .site-theme-main:has(> .site-theme-secondary) > .site-theme-primary { max-width:68ch }
+.site-theme-frame[data-site-theme='draft-baseline-notion'][data-page='detail'] > .site-theme-main:has(> .site-theme-secondary) > .site-theme-secondary { padding:1.5rem; background:var(--site-surface); border-left:.1rem solid var(--site-rule) }
+@media (min-width:72rem) {
+  .site-theme-frame[data-site-theme='draft-baseline-notion'][data-page='detail'] > .site-theme-main:has(> .site-theme-secondary) { grid-template-columns:minmax(0,2.7fr) minmax(16rem,1fr) }
+  .site-theme-frame[data-site-theme='draft-baseline-notion'][data-page='detail'] > .site-theme-main:has(> .site-theme-secondary) > .site-theme-hero { grid-column:1/-1; grid-row:1 }
+  .site-theme-frame[data-site-theme='draft-baseline-notion'][data-page='detail'] > .site-theme-main:has(> .site-theme-secondary) > .site-theme-primary { grid-column:1; grid-row:2 }
+  .site-theme-frame[data-site-theme='draft-baseline-notion'][data-page='detail'] > .site-theme-main:has(> .site-theme-secondary) > .site-theme-secondary { grid-column:2; grid-row:2 }
+}

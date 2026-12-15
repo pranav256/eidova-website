@@ -1,0 +1,43 @@
+* { box-sizing:border-box }
+@media(prefers-color-scheme:dark) { :root { --bg:#191b20; --surface:#23262c; --surface-warm:#3b2428; --fg:#fafafa; --fg-2:#c7ccd6; --border:#535965; --accent:#ff8b90; --accent-on:#310a0c; color-scheme:dark } }
+body { margin:auto; width:min(92%,74rem); color:var(--fg); background:var(--bg); font:1rem/1.52 var(--font-body) }
+h1,h2,h3,p,ul { margin:0 }
+header,nav,footer,.actions,.concert,li,.total { display:flex; align-items:center; flex-wrap:wrap; justify-content:space-between; gap:.65rem 1rem }
+header,footer { padding-block:1rem; border-bottom:.0625rem solid var(--border) }
+header strong { font-size:1.45rem; font-weight:600; letter-spacing:-.04em; color:var(--accent) }
+a,button,select { font:inherit; color:inherit; cursor:pointer; min-height:2.75rem }
+a { display:inline-flex; align-items:center; text-underline-offset:.22em }
+:focus-visible { outline:.18rem solid var(--fg); outline-offset:.2rem }
+.concert { padding-block:clamp(1.5rem,3vw,3rem) }
+.concert svg { width:min(40%,23rem) }
+.concert p:first-child { color:var(--accent); font-weight:500 }
+h1 { font:600 clamp(2.25rem,4vw,4.15rem)/1.1 var(--font-display); margin:.5rem 0; letter-spacing:-.04em }
+h2 { font-size:1.4rem; font-weight:600; letter-spacing:-.025em }
+h3 { font-size:1.08rem; font-weight:600 }
+#tickets,#programme { display:grid; grid-template-columns:minmax(0,1.4fr) minmax(19rem,1fr) }
+#tickets { border:.0625rem solid var(--border); border-radius:var(--radius-md); overflow:hidden }
+.map,.receipt { padding:clamp(1rem,2.5vw,2.5rem) }
+.receipt { background:var(--surface); border-inline-start:.0625rem solid var(--border) }
+.stage { max-width:22rem; padding:.5rem; text-align:center; margin:1.35rem auto; background:var(--surface-warm); border-top:.22rem solid var(--accent); color:var(--accent); border-radius:50% 50% 0 0; font-weight:600 }
+.rows { width:min(100%,19rem); margin:auto; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)) .75rem repeat(2,minmax(0,1fr)); gap:.65rem .45rem }
+.rows button:nth-child(4n+3) { grid-column:4 }
+button,select { border:.0625rem solid var(--border); background:var(--bg); padding:.55rem .85rem; border-radius:var(--radius-sm); font-weight:500 }
+.rows button { border-radius:var(--radius-md) var(--radius-md) .22rem .22rem; border-bottom-width:.25rem; padding:.5rem .15rem; font-variant-numeric:tabular-nums }
+button:enabled:hover { border-color:var(--accent) }
+.rows button[aria-pressed=true],#review:enabled { background:var(--accent); color:var(--accent-on); border-color:var(--accent) }
+button:disabled { cursor:default; color:var(--fg-2); background:var(--surface); border-style:dashed }
+.rows button:disabled { text-decoration:line-through; text-decoration-thickness:.15rem }
+.key { margin-top:1.35rem; color:var(--fg-2); font-size:.93rem }
+.map .key { max-width:31rem; margin-inline:auto; text-align:center }
+label { font-weight:500 }
+select { display:block; width:100%; margin:.5rem 0 1.4rem }
+ul { padding:0; list-style:none; font-variant-numeric:tabular-nums }
+li { margin-top:.65rem }
+.total,#summary { margin-top:1.25rem; padding-top:1rem; border-top:.0625rem solid var(--border) }
+output { font-size:1.7rem; font-weight:600 }
+.actions { justify-content:flex-start; margin-top:1rem }
+#download { color:var(--accent); font-weight:500 }
+#programme { padding-block:3rem; gap:1.25rem; grid-template-columns:1fr 2fr }
+#programme p { margin-top:.75rem; max-width:64ch }
+footer { border-top:.0625rem solid var(--border) }
+@media(max-width:49rem) { #tickets,#programme { grid-template-columns:minmax(0,1fr) } .receipt { border:0; border-top:.0625rem solid var(--border) } .concert svg { width:min(75%,16rem) } }

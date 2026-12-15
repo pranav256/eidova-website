@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Margin Delta | Compare two drafts</title>
+  <meta name="description" content="Two writing surfaces share a compact comparison toolbar. A single reading column underneath marks insertions and removals with words and line numbers.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+<header><span>Margin Delta</span><a href="#guide">Reading guide</a></header>
+<main><div class="heading"><h1>Compare two drafts</h1><p>Your text stays in this browser tab.</p></div>
+<section id="editor" aria-label="Draft comparison"><div id="texts"><label>Before<textarea maxlength="2000" id="before">The stacks open at nine.
+Bring a reader card.
+Collect holds upstairs.</textarea></label><label>After<textarea maxlength="2000" id="after">The stacks open at ten.
+Bring a reader card.
+Collect holds at the desk.
+Returns go outside.</textarea></label></div>
+<div class="tools"><button id="swap">Swap drafts</button><label><input type="checkbox" id="all" style="min-width:2.8rem"> Show unchanged</label></div>
+<h2 id="count" role="status">Changes</h2><ol id="changes"></ol>
+<div class="bottom"><button id="example">Load example</button><button id="clear">Clear</button><button id="undo" disabled>Undo</button></div></section>
+<details id="guide"><summary>Reading the changes</summary><p>Removed lines show the old number. Added lines show the new one. A rewritten line appears as a removal followed by an addition. Spaces count, and a blank line gets its own marker.</p><p>Use up to 2,000 characters on each side. Undo restores the last toolbar change. Use your usual text editing shortcuts inside either draft.</p></details></main><footer><a href="#top">Back to drafts</a></footer>
+</body>
+</html>

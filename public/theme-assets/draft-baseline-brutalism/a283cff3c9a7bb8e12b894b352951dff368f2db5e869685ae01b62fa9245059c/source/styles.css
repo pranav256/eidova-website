@@ -1,0 +1,18 @@
+*{box-sizing:border-box}body{margin:auto;max-width:100rem;font:1.1rem/1.45 var(--font-body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere}
+header,footer,form,.banner{display:flex;align-items:center;flex-wrap:wrap;gap:1rem;padding:1.5rem 4vw;border-bottom:.22rem solid}
+header a:first-child{font:900 1.6rem var(--font-display);margin-right:auto;text-decoration:none}
+a,button,summary,input{color:inherit;font:inherit;min-height:2.75rem;max-width:100%;cursor:pointer}a{display:inline-flex;align-items:center}a:hover,summary:hover{background:var(--accent)}:focus-visible{outline:.25rem dashed;outline-offset:.2rem}
+.banner{justify-content:space-between;align-items:end;background:var(--accent);padding-block:clamp(2rem,5vw,6rem)}h1{margin:0;font:900 clamp(2.6rem,9vw,9rem)/.92 var(--font-display);letter-spacing:-.065em}.banner p{font:700 1.1rem/1.4 var(--font-mono);max-width:26ch}
+form{background:var(--fg);color:var(--bg)}[hidden]{display:none}input,button{padding:.5rem .8rem;background:var(--surface);color:var(--fg);border:.15rem solid var(--surface)}input{width:7rem;cursor:text}button:first-of-type{background:var(--accent)}button:hover{outline:.15rem solid var(--accent);outline-offset:.18rem}form :focus-visible{outline-color:var(--surface)}output{font:1rem var(--font-mono)}
+#stock,#pickup{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.22rem;background:var(--fg);border-bottom:.22rem solid}article,#pickup>*{background:var(--bg);padding:clamp(1rem,3vw,3rem)}svg{width:100%;fill:var(--surface);stroke:var(--fg);stroke-width:6}article:nth-child(2) svg{fill:var(--accent)}h2{font:900 clamp(1.4rem,2.2vw,2.25rem) var(--font-display);margin:0}strong{background:var(--accent);font-family:var(--font-mono)}#pickup h2{background:var(--accent)}#pickup div{grid-column:span 2}footer{font-size:1rem}
+@media(max-width:49rem){#pickup,#stock{display:block}article{border-bottom:.2rem solid}header{gap:.5rem}header a:first-child{width:100%}}
+output:not(:empty){flex-basis:100%}
+@media(prefers-color-scheme:dark){
+  body{--bg:#24231f;--fg:#f5f1e8;--surface:#36352e;color-scheme:dark}
+  .banner,#pickup h2,strong,a:hover,summary:hover,button:first-of-type{color:var(--accent-on)}
+  article:nth-child(2) svg{stroke:var(--accent-on)}
+  article:nth-child(2) svg path:nth-child(2){stroke:var(--fg)}
+  form{background:var(--accent-on);color:var(--fg)}
+  input,button{border-color:var(--fg)}
+  form :focus-visible{outline-color:var(--fg)}
+}

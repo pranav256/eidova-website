@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-tetris",
+  "title": "Eidova Tetris",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Square Clue",
+    "audience": "Newcomers to picture logic puzzles",
+    "purpose": "Solve three small nonograms by reasoning about connected runs of squares.",
+    "primaryAction": "Light cells until every row and column matches its numeric clue."
+  },
+  "design": {
+    "summary": "Cyan cells glow against a navy puzzle board with numbers on two edges. Light the cells until every row and column matches its clues.",
+    "composition": [
+      "Small arcade marquee",
+      "Five-by-five puzzle board",
+      "Counter and check strip",
+      "Clue guide"
+    ],
+    "typography": {
+      "body": "Inter,system-ui,sans-serif",
+      "display": "Arial Black, system-ui, sans-serif",
+      "mono": "System monospace"
+    },
+    "palette": {
+      "background": "#050816",
+      "surface": "#10162a",
+      "foreground": "#f8fafc",
+      "secondaryText": "#cbd5e1",
+      "accent": "#00f0f0",
+      "accentText": "#061018",
+      "border": "#607394"
+    },
+    "materials": [
+      "Navy grid",
+      "Cyan keys",
+      "Lime completion marks"
+    ],
+    "useCases": [
+      "Logic lessons",
+      "Puzzle clubs",
+      "Short screen breaks"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Square Clue | Find the hidden picture"
+    }
+  ],
+  "files": [
+    "LICENSE",
+    "original/tokens.css",
+    "licenses/Template-MIT.txt",
+    "THIRD_PARTY_NOTICES.txt",
+    "fonts.css",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "licenses/react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "component-sources.json",
+    "catalog-themes.json",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "NOTICE.txt",
+    "index.html",
+    "style.css",
+    "app.js",
+    "eidova.css",
+    "README.md",
+    "DESIGN.md"
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "NOTICE.txt",
+      "index.html",
+      "style.css",
+      "app.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "Open Design original catalog",
+        "license": "Apache-2.0-labelled terms with modified sections 6 and 9",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "licenses/original/LICENSE"
+        ]
+      },
+      {
+        "source": "design://eidova/design-templates/draft-baseline-tetris",
+        "license": "MIT",
+        "files": [
+          "fonts.css",
+          "component-sources.json",
+          "catalog-themes.json"
+        ],
+        "notices": [
+          "LICENSE",
+          "licenses/Template-MIT.txt",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt",
+          "licenses/react-LICENSE.txt",
+          "NOTICE.txt"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "licenses/Template-MIT.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Retain NOTICE.txt, the original license files and source credits."
+  }
+}

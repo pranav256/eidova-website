@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-resend",
+  "title": "Eidova Resend",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Spine Check",
+    "audience": "Booksellers and press assistants checking a print proof",
+    "purpose": "Reconstruct the final digit of an ISBN from the other twelve digits.",
+    "primaryAction": "Enter a book number to see the alternating weights and compare the last digit."
+  },
+  "design": {
+    "summary": "A white proof slip cuts through a black worktable. Twelve ruled columns alternate between single and triple weights before the missing digit appears in orange.",
+    "composition": [
+      "Press room heading",
+      "Editable book number",
+      "Calculation slip",
+      "Worked explanation"
+    ],
+    "typography": {
+      "display": "Inter semibold",
+      "body": "Inter regular",
+      "mono": "Tabular monospace"
+    },
+    "palette": {
+      "background": "#000000",
+      "surface": "#181818",
+      "foreground": "#f0f0f0",
+      "secondaryText": "#a1a4a5",
+      "accent": "#ff801f",
+      "accentText": "#000000",
+      "border": "#888888",
+      "focus": "#ffc53d"
+    },
+    "materials": [
+      "Black bench",
+      "White proof paper",
+      "Orange correction ink"
+    ],
+    "useCases": [
+      "Press training",
+      "Library intake",
+      "Publishing workshops"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Spine Check · ISBN check digit workbook"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 515,
+      "sha256": "93dc584c1d7123e98fd1a2a717200091939310e3e2c9a0dd10fde13e08e4bfd8",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 568,
+      "sha256": "664ac2a6d58cbe8916b9a79f6c85cf92f804721e0d0728857740321e37db99f1",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 585,
+      "sha256": "22d401731f09863ce1fa07c5128632e7fa52be60f82573db2062af2a700b7c7f",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 786,
+      "sha256": "8aa2535b39bc588f2f68f67ddfa8cc14c2611d880eef3b474dae08dc546160cd",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "assets/inter-latin-400-normal.woff2",
+      "bytes": 23664,
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-500-normal.woff2",
+      "bytes": 24272,
+      "sha256": "f3779f1efccc4bdcdf9c0a02ab95bf6bd092ed09c48c08cedc725889edd1d19f",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-600-normal.woff2",
+      "bytes": 24452,
+      "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "catalog-themes.json",
+      "bytes": 3752,
+      "sha256": "4d536cd83c87c05f076d3715b0bda5db5a67e4b54e575ecbe7daeb02d702f33a",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "component-sources.json",
+      "bytes": 7520,
+      "sha256": "40e90986d0121f0bffaf7aabe9864f02955aaa6f83eeb663c4d93075d9aba28e",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 5561,
+      "sha256": "571ee4029ec8e26d554f7e6cc8f90c930ed8e06272b10ce0df5ea61b78f0b71d",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 1381,
+      "sha256": "569fc781a258c5f61940dd7d4eed8c24fd15febcfae5cec54fb9eb48693a367e",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/Inter-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/Template-MIT.txt",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/lucide-react-LICENSE.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-dom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 4654,
+      "sha256": "92147efb47f24bd27864f0c2427dcfb48da284a93c1829862f2e20a0a73cb470",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 21097,
+      "sha256": "49f2690555286d8864e8d881f41b2cff818db7c26a7f9d3a75be92e105fbf7e1",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "spine.css",
+      "bytes": 3109,
+      "sha256": "95e555c0467140ee56b92fce16be5327bf622b1cf0207a452e6bd2aa747be0aa",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "spine.js",
+      "bytes": 1158,
+      "sha256": "97da096481d83b62513bdf6aae872b373ddc95e6510ef0c9a2efff3b69338962",
+      "mimeType": "text/javascript",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "NOTICE.txt",
+      "README.md",
+      "eidova.css",
+      "index.html",
+      "spine.css",
+      "spine.js"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-templates/draft-baseline-resend",
+        "license": "MIT for the supplied adaptation",
+        "files": [
+          "catalog-themes.json",
+          "component-sources.json"
+        ],
+        "notices": [
+          "licenses/Template-MIT.txt",
+          "THIRD_PARTY_NOTICES.txt"
+        ]
+      },
+      {
+        "source": "design://eidova/design-systems/resend",
+        "license": "Supplied Open Design terms including modified Apache-2.0 sections 6 and 9",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "licenses/original/LICENSE"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "NOTICE.txt",
+      "licenses/Template-MIT.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "The workbook, example calculation and ruled label are original. The palette and Inter stack follow the Resend study. Retain the original notices with the website."
+  },
+  "revision": "ea7b5fc5e78db256a025823dfef9a2f1134c7e0e97f1a724d10d702b9968af8e",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 97245,
+    "sha256": "0b3fe428a6276a45e387f19960664e1df93af3d877f98041c54378ac7a234d4f",
+    "mimeType": "application/gzip"
+  }
+}

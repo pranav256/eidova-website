@@ -1,0 +1,47 @@
+/* Hallmark · theme: Eidova Spotify · shape: interactive site */
+/* Critique: preserve the reading order and all controls on small screens. */
+@font-face{font-family:Inter31;font-style:normal;font-display:swap;font-weight:400;src:url('./assets/inter-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:Inter31;font-style:normal;font-display:swap;font-weight:500;src:url('./assets/inter-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:Inter31;font-style:normal;font-display:swap;font-weight:600;src:url('./assets/inter-latin-600-normal.woff2') format('woff2')}
+
+.site-theme-frame[data-site-theme='draft-baseline-spotify']{
+  --site-background:#121212;--site-surface:#181818;--site-ink:#ffffff;--site-muted:#b3b3b3;--site-rule:#4d4d4d;--site-action:#1ed760;--site-action-ink:#000000;color-scheme:dark;
+  --site-font:"Helvetica Neue",Helvetica,Arial,Inter31,sans-serif;--site-display:var(--site-font);--font-sans:var(--site-font);--font-display:var(--site-display);
+  --background:var(--site-background);--foreground:var(--site-ink);--card:var(--site-surface);--card-foreground:var(--site-ink);--primary:var(--site-action);--primary-foreground:var(--site-action-ink);--muted:var(--site-background);--muted-foreground:var(--site-muted);--border:var(--site-rule);--input:var(--site-surface);--ring:var(--site-ink);
+  font:1rem/1.55 var(--site-font);color:var(--site-ink);background:var(--site-background);overflow-wrap:anywhere
+}
+.site-theme-frame[data-site-theme='draft-baseline-spotify'][data-appearance='light']{--site-background:#fafafa;--site-surface:#ffffff;--site-ink:#121212;--site-muted:#555555;--site-rule:#777777;--site-action:#1ed760;--site-action-ink:#000000;color-scheme:light}
+@media(prefers-color-scheme:light){.site-theme-frame[data-site-theme='draft-baseline-spotify'][data-appearance='system']{--site-background:#fafafa;--site-surface:#ffffff;--site-ink:#121212;--site-muted:#555555;--site-rule:#777777;--site-action:#1ed760;--site-action-ink:#000000;color-scheme:light}}
+.site-theme-frame[data-site-theme='draft-baseline-spotify']{
+  & :focus-visible{outline:.2rem solid var(--site-ink);outline-offset:.22rem}
+  & .site-theme-main :is(h1,h2,h3){min-width:0;overflow-wrap:break-word}
+  @media(prefers-reduced-motion:reduce){& .theme-wall-track{animation:none}}
+  --site-gutter:clamp(1rem,2.6vw,2.8rem);--site-section-gap:1.6rem;
+  & .site-theme-header{background:var(--site-surface)} & .desktop-navigation{display:flex;flex-wrap:wrap;gap:.6rem} & .desktop-navigation a{padding:.65rem 1rem;border-radius:1.7rem;background:var(--site-background);font-weight:700}
+  & .site-theme-main{max-width:94rem;display:flex;flex-direction:column} & .site-theme-main h1{font:800 clamp(2.45rem,4.9vw,5.8rem)/1 var(--site-display);letter-spacing:-.045em}
+  & .home-hero{display:grid;min-height:auto;align-items:center;padding:0;background:var(--site-surface);border-radius:1.1rem;overflow:hidden} & .home-hero-copy{padding:1.5rem;max-width:none}
+  & .theme-wall{position:relative;margin:0;inset:auto;width:100%;height:clamp(14rem,35vw,34rem);background:color-mix(in srgb,var(--site-action) 20%,var(--site-background))}
+  & [aria-label='Theme catalog']>ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.8rem} & [aria-label='Theme catalog']>ul>li{padding:.8rem;border-radius:.6rem;background:var(--site-surface)}
+  & :is(.site-theme-controls,.docs-navigation){display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;padding:.8rem 0} & .site-theme-secondary{padding:1.5rem;background:var(--site-surface);border-radius:.8rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem}
+  & .footer-top{display:flex;flex-wrap:wrap;gap:1.6rem;align-items:start} & .footer-statement{flex:1 1 18rem;font-weight:800}
+  @media(min-width:68rem){& .home-hero{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)} & .theme-wall{grid-column:1;grid-row:1} & .home-hero-copy{grid-column:2;grid-row:1} & [aria-label='Theme catalog']>ul{grid-template-columns:repeat(4,minmax(0,1fr))} & [aria-label='Theme catalog']>ul>li:nth-child(7n+1){grid-column:span 2}}
+}
+
+.site-theme-frame[data-site-theme='draft-baseline-spotify'] .docs-layout {display:grid;grid-template-columns:minmax(0,1fr);gap:2rem}
+.site-theme-frame[data-site-theme='draft-baseline-spotify'] .docs-layout > .docs-navigation {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));position:static;align-content:start;min-width:0;overflow-wrap:anywhere;grid-area:auto}
+.site-theme-frame[data-site-theme='draft-baseline-spotify'] .docs-layout > .docs-content {min-width:0;grid-area:auto}
+.site-theme-frame[data-site-theme='draft-baseline-spotify'] .migration-playground {display:grid;grid-template-columns:18rem minmax(0,1fr);gap:1.25rem;align-items:start}
+.site-theme-frame[data-site-theme='draft-baseline-spotify'] .migration-playground > .migration-playground-chooser {grid-area:auto;grid-template-columns:minmax(0,1fr);overflow-wrap:anywhere}
+.site-theme-frame[data-site-theme='draft-baseline-spotify'] .migration-playground > .migration-playground-detail {grid-area:auto;grid-template-columns:minmax(0,1fr)}
+.site-theme-frame[data-site-theme='draft-baseline-spotify'] .migration-playground-list {display:grid;grid-template-columns:minmax(0,1fr);gap:.4rem}
+.site-theme-frame[data-site-theme='draft-baseline-spotify'] .migration-playground-chooser :is(.migration-filters,label,input,button,li,a) {min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.site-theme-frame[data-site-theme='draft-baseline-spotify'] .migration-filters label {grid-template-columns:minmax(0,1fr)}
+@media (max-width:60rem) {
+  .site-theme-frame[data-site-theme='draft-baseline-spotify'] :is(.docs-layout,.migration-playground) {grid-template-columns:minmax(0,1fr)}
+  .site-theme-frame[data-site-theme='draft-baseline-spotify'] .docs-layout > :is(.docs-navigation,.docs-content),
+  .site-theme-frame[data-site-theme='draft-baseline-spotify'] .migration-playground > :is(.migration-playground-chooser,.migration-playground-detail) {grid-area:auto}
+}
+@media (max-width:32rem) {
+  .site-theme-frame[data-site-theme='draft-baseline-spotify'] .docs-layout > .docs-navigation,
+  .site-theme-frame[data-site-theme='draft-baseline-spotify'] .migration-playground-list {grid-template-columns:minmax(0,1fr)}
+}

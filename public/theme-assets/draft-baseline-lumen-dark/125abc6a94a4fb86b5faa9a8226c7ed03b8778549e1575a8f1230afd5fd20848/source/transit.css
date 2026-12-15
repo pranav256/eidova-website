@@ -1,0 +1,39 @@
+@font-face { font-family:'Small Eclipse Inter'; font-weight:400; font-display:swap; src:url('assets/inter-latin-400-normal.woff2') format('woff2') }
+@font-face { font-family:'Small Eclipse Inter'; font-weight:500; font-display:swap; src:url('assets/inter-latin-500-normal.woff2') format('woff2') }
+@font-face { font-family:'Small Eclipse Inter'; font-weight:600; font-display:swap; src:url('assets/inter-latin-600-normal.woff2') format('woff2') }
+:root {
+  --background:#0a0a0a;
+  --surface:#191919;
+  --foreground:#f8f6ef;
+  --secondaryText:#bcb9ad;
+  --accent:#e9b844;
+  --accentText:#201b0e;
+  --border:#625a43;
+  --focus:#ffe6a1;
+}
+* { box-sizing:border-box }
+body { margin:0; background:var(--background); color:var(--foreground); font-family:'Small Eclipse Inter',Arial, sans-serif; line-height:1.5 }
+button, select, input, textarea { color:inherit; font:inherit; max-width:100% }
+button, select, summary, input[type=range], input[type=checkbox] { cursor:pointer }
+button, select { min-height:2.75rem }
+:focus-visible { outline:.1875rem solid var(--focus); outline-offset:.25rem }
+a { display:inline-flex; align-items:center; min-height:2.75rem; color:inherit; text-underline-offset:.22em }
+svg { display:block; max-width:100%; height:auto }
+body { color-scheme:dark }
+header,main { width:min(92%,72rem);margin:auto }
+header { display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1rem 0;border-bottom:.0625rem solid var(--border) }
+header b,strong { color:var(--accent) }
+h1 { font:600 clamp(2rem,5vw,4.75rem)/1.05 system-ui,sans-serif;letter-spacing:-.055em;margin:2.5rem 0 1rem }
+p,figcaption { color:var(--secondaryText);max-width:62ch }
+.lab { display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);margin:2rem 0;gap:1rem }
+figure,section { margin:0;border-radius:.6rem;background:var(--surface);box-shadow:inset 0 .08rem var(--border);padding:clamp(1rem,3vw,2.5rem) }
+svg { max-height:24rem;width:100% }
+figcaption { font-size:.9rem;text-align:center;margin-top:.6rem }
+section { display:grid;align-content:center;gap:1rem;font-variant-numeric:tabular-nums }
+h2 { font-size:1.1rem;margin:0 }
+strong { font-size:clamp(1.7rem,3vw,2.6rem) }
+input { width:100%;height:2.75rem;accent-color:var(--accent) }
+button { border:0;border-radius:.5rem;padding:1rem;background:var(--accent);color:var(--accentText);font-weight:600 }
+button:disabled { background:var(--background);color:var(--secondaryText);cursor:default }
+aside { margin-bottom:4rem }
+@media(max-width:47rem){.lab{grid-template-columns:1fr}}

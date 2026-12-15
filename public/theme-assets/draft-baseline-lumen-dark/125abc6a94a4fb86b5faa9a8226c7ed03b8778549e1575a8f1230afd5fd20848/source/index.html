@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Small Eclipse · A planet in transit</title>
+  <meta name="description" content="Measure how much starlight a passing planet blocks at the middle of a transit.">
+  <link rel="stylesheet" href="transit.css">
+  <script defer src="transit.js"></script>
+</head>
+<body>
+<header><b>Small Eclipse</b><a href="#model">How it works</a></header>
+<main><h1>Find the planet’s size</h1><p>Match the dip in starlight by changing the planet’s radius.</p>
+<div class="lab"><figure><svg viewBox="0 0 460 355" role="img" aria-label="A dark planet crossing a gold star above a graph of the resulting dip in brightness">
+<defs><radialGradient id="halo"><stop stop-color="#e9b844"/><stop offset="1" stop-color="#e9b844" stop-opacity="0"/></radialGradient></defs>
+<circle cx="230" cy="119" r="145" fill="url(#halo)"/><circle cx="230" cy="119" r="100" fill="#ffd278"/>
+<path stroke="#faf0cc" stroke-dasharray="4 6" d="M24 119H436"/><circle id="planet" cx="230" cy="119" r="10" fill="#131313"/>
+<path d="M20 250H440M20 290H440M20 330H440M230 245V341" stroke="#5c564a"/><path id="target" stroke-dasharray="5 6" stroke="#fff" stroke-width="2"/><path id="trace" fill="none" stroke="#e9b844" stroke-width="4"/></svg>
+<figcaption>Gold shows your model. The dashed line marks the observation.</figcaption></figure>
+<section><h2>Observation <span>1</span></h2><strong></strong>
+<label for="radius">Planet radius as a share of the star’s radius</label><input id="radius" type="range" min="1" max="25" value="10"><output></output>
+<button disabled>Next observation</button></section></div>
+<aside id="model"><h2>How it works</h2><p>At the midpoint, the whole planet crosses the bright disc. A radius of 10% hides 1% of the star’s area. This model assumes an evenly lit star and a central crossing.</p></aside></main>
+</body>
+</html>

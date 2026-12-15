@@ -1,0 +1,61 @@
+.site-theme-frame[data-site-theme='draft-baseline-apple']{
+  --site-background:#fff;--site-surface:#f5f5f7;--site-ink:#1d1d1f;--site-muted:#424245;--site-rule:#d2d2d7;--site-action:#0066cc;--site-action-ink:#fff;
+  --site-font:'SF Pro Text','Helvetica Neue',Helvetica,Arial,sans-serif;--site-display:'SF Pro Display',var(--site-font);--site-gutter:clamp(1rem,4vw,4rem);--site-section-gap:clamp(2.5rem,5vw,5rem);color-scheme:light
+}
+.site-theme-frame[data-site-theme='draft-baseline-apple'][data-appearance='dark']{--site-background:#101012;--site-surface:#1d1d1f;--site-ink:#f5f5f7;--site-muted:#d2d2d7;--site-rule:#525256;--site-action:#82c0ff;--site-action-ink:#101012;color-scheme:dark}
+@media(prefers-color-scheme:dark){.site-theme-frame[data-site-theme='draft-baseline-apple'][data-appearance='system']{--site-background:#101012;--site-surface:#1d1d1f;--site-ink:#f5f5f7;--site-muted:#d2d2d7;--site-rule:#525256;--site-action:#82c0ff;--site-action-ink:#101012;color-scheme:dark}}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .site-theme-header{padding:0;border:0;background:var(--site-surface)}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .site-theme-header>header{background:var(--site-background);padding:.75rem var(--site-gutter);min-height:0;max-width:none}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .header-inner{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:1.5rem;max-width:72rem;margin:auto;padding:0;min-height:0}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .desktop-navigation{display:flex;justify-content:space-evenly;align-items:center;gap:.6rem 1rem;flex-wrap:wrap;width:100%;margin:0}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .mobile-menu{display:none}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .header-actions{margin:0;display:flex;max-width:100%}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .site-theme-header a{display:inline-flex;min-height:2.75rem;align-items:center;white-space:normal;max-width:100%;height:auto;color:var(--site-ink);text-decoration:none}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .desktop-navigation a[aria-current='page']{color:var(--site-action);text-decoration:underline;text-underline-offset:.4rem}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .site-theme-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 2rem;justify-content:center;padding:1rem var(--site-gutter);font-size:.875rem}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .site-theme-current{margin:0}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .site-theme-control-actions{align-items:center;justify-content:center;gap:.5rem 1rem}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .site-theme-appearance{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center;min-width:0}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] :is(.site-theme-button,.site-theme-appearance select){max-width:100%;height:auto;min-height:2.75rem;border-radius:50rem;background:var(--site-background);color:var(--site-action);padding:.6rem 1rem;white-space:normal}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .site-theme-header .connect-link,.site-theme-frame[data-site-theme='draft-baseline-apple'] .home-actions a:first-child,.site-theme-frame[data-site-theme='draft-baseline-apple'] form button[type='submit']{border-radius:50rem;color:var(--site-action-ink);background:var(--site-action);padding:.65rem 1.3rem}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .site-theme-main{grid-template-columns:minmax(0,1fr);max-width:92rem;align-items:start;padding-top:clamp(2rem,4vw,4rem)}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .site-theme-hero{text-align:center;grid-column:1/-1;padding:0;border:0;max-width:none}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .site-theme-hero :is(.home-hero,.migration-heading,.docs-heading){display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem;min-height:0;margin:auto;padding:0;max-width:none}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .site-theme-hero h1{font:600 clamp(2.4rem,5.8vw,6rem)/1.04 var(--site-display);max-width:20ch;margin:0 auto;letter-spacing:-.055em;overflow-wrap:anywhere}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .site-theme-hero p{margin:.8rem auto;max-width:46ch;color:var(--site-muted)}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .home-hero-copy{max-width:none;display:grid;justify-items:center;gap:1rem;min-width:0}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .home-actions{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .theme-wall{position:relative;inset:auto;width:100%;height:clamp(16rem,32vw,28rem);min-height:0;overflow:hidden;margin:0;border-radius:1.5rem}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .site-theme-primary,.site-theme-frame[data-site-theme='draft-baseline-apple'] .site-theme-secondary{grid-column:1/-1;min-width:0}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .site-theme-secondary{padding:var(--site-gutter);background:var(--site-surface);border-radius:1.5rem}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .migration-filters{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;align-items:end}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .migration-filters>*{max-width:100%;min-width:0}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] section[aria-label='Theme catalog']{max-width:66rem;margin-inline:auto}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] section[aria-label='Theme catalog']>ul{display:grid;grid-template-columns:minmax(0,1fr);padding:0;list-style:none;gap:0}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] section[aria-label='Theme catalog']>ul>li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:1.5rem;align-items:center;padding:1.6rem 0;border-top:.0625rem solid var(--site-rule)}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] section[aria-label='Theme catalog']>ul>li>*{grid-column:auto;min-width:0;border:0;padding:0;margin:0}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .docs-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:2rem;max-width:60rem;margin:auto}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .docs-navigation{position:static;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:1rem;padding:1.25rem;border-radius:1.25rem;background:var(--site-surface)}
+.site-theme-frame[data-site-theme='draft-baseline-apple'][data-page='setup'] .site-theme-primary{width:100%;max-width:55rem;justify-self:center}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .migration-playground{grid-template-columns:minmax(14rem,18rem) minmax(0,1fr)}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .migration-playground-chooser{border-radius:1.25rem;background:var(--site-surface);padding:1rem}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .site-theme-footer{background:var(--site-surface);border:0}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .footer-top{display:grid;grid-template-columns:minmax(0,1fr);max-width:72rem;margin:auto;gap:1.5rem}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .footer-statement{margin:auto;text-align:center;font-size:1.5rem}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .footer-top nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;border-top:.0625rem solid var(--site-rule);padding-top:.75rem}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .footer-top ul{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;list-style:none;padding:0;margin:0}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .footer-top nav h2{font:600 1rem var(--site-font);margin:0}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] .footer-top a{display:inline-flex;align-items:center;min-height:2.75rem}
+.site-theme-frame[data-site-theme='draft-baseline-apple'] :focus-visible{outline:.1875rem solid var(--site-action);outline-offset:.2rem}
+@media(max-width:76rem){.site-theme-frame[data-site-theme='draft-baseline-apple'] .migration-playground{grid-template-columns:minmax(0,1fr)}.site-theme-frame[data-site-theme='draft-baseline-apple'] .migration-playground-list{max-height:15rem;overflow:auto;padding:.35rem}}
+@media(max-width:58rem){.site-theme-frame[data-site-theme='draft-baseline-apple'] .header-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem}.site-theme-frame[data-site-theme='draft-baseline-apple'] .desktop-navigation{order:2}.site-theme-frame[data-site-theme='draft-baseline-apple'] section[aria-label='Theme catalog']>ul>li{grid-template-columns:minmax(0,1fr);gap:.5rem}}
+@media(min-width:64rem){
+  .site-theme-frame[data-site-theme='draft-baseline-apple'][data-page='docs'] .site-theme-primary{width:100%;max-width:84rem;margin-inline:auto}
+  .site-theme-frame[data-site-theme='draft-baseline-apple'][data-page='docs'] .docs-layout{display:grid;max-width:none;margin:0;grid-template-columns:minmax(0,1fr) minmax(14rem,18rem);grid-template-areas:'content index';gap:3rem;align-items:start}
+  .site-theme-frame[data-site-theme='draft-baseline-apple'][data-page='docs'] .docs-content{grid-area:content;min-width:0}
+  .site-theme-frame[data-site-theme='draft-baseline-apple'][data-page='docs'] .docs-navigation{grid-area:index;grid-template-columns:minmax(0,1fr);position:sticky;top:1rem;max-height:calc(100vh - 2rem);overflow:auto;border-left:.0625rem solid var(--site-rule);padding-left:1rem}
+  .site-theme-frame[data-site-theme='draft-baseline-apple'][data-page='setup'] .site-theme-main{grid-template-columns:minmax(0,1fr) minmax(18rem,.7fr);align-items:start}
+  .site-theme-frame[data-site-theme='draft-baseline-apple'][data-page='setup'] .site-theme-hero{grid-column:1/-1}
+  .site-theme-frame[data-site-theme='draft-baseline-apple'][data-page='setup'] .site-theme-primary{grid-column:1}
+  .site-theme-frame[data-site-theme='draft-baseline-apple'][data-page='setup'] .site-theme-secondary{grid-column:2;position:sticky;top:1rem}
+}

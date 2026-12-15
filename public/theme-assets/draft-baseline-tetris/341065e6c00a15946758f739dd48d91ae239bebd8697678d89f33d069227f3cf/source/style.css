@@ -1,0 +1,13 @@
+:root{--bg:#050816;--surface:#10162a;--ink:#f8fafc;--muted:#cbd5e1;--accent:#00f0f0;--on:#061018;--line:#607394;--text:Inter,system-ui,sans-serif;--heading:"Arial Black",system-ui,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 var(--text)}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+button,select,input{font:inherit;min-height:2.75rem;max-width:100%;accent-color:var(--accent)}
+button,select{background:var(--surface);color:var(--ink);border:.08rem solid var(--line);padding:.6rem 1rem;cursor:pointer}
+button:disabled{cursor:default}
+a{display:inline-flex;align-items:center;min-height:2.75rem;color:inherit;text-underline-offset:.25em}
+:focus-visible{outline:.19rem solid var(--ink);outline-offset:.21rem}
+svg{display:block;max-width:100%}
+[hidden]{display:none!important}
+@media(hover:hover) and (pointer:fine){button:enabled:hover,a:hover{text-decoration:underline;text-underline-offset:.25em}}
+body{width:min(92%,65rem);margin:auto}header,.actions{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between}header{padding:1rem 0;border-bottom:.15rem solid var(--line)}header b{font:700 1.3rem var(--heading);color:var(--accent)}main{padding:3rem 0}h1{font:800 clamp(2rem,4.5vw,4rem)/1.05 var(--heading);letter-spacing:-.045em;margin-bottom:1rem}section{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:3rem;align-items:center;margin:2.5rem 0}#board{display:grid;grid-template-columns:repeat(6,1fr);gap:.3rem;align-items:center;text-align:center;font:600 clamp(.88rem,1.8vw,1.25rem) monospace}#board button{padding:0;aspect-ratio:1;min-height:0;box-shadow:inset 0 -.32rem #26324f}#board [aria-pressed=true],#check{background:var(--accent);color:var(--on);box-shadow:none}#board [aria-pressed=true]:after{content:'◆'}#board .done{color:#a5f48f}.done:after{content:'✓';display:block}h2{font-size:1.3rem}#number{color:var(--accent)}.panel p{margin:.85rem 0;color:var(--muted)}.actions{justify-content:start;margin:1.4rem 0}.actions button{font-weight:600}aside{padding-top:1.4rem;border-top:.1rem dashed var(--line)}@media(max-width:47rem){main{padding:1.5rem 0}section{grid-template-columns:1fr;gap:1.5rem;margin:1rem 0}#board{width:min(100%,28rem);margin:auto}#board span{min-height:2.7rem;display:grid;align-content:center}}

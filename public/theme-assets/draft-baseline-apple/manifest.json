@@ -1,0 +1,143 @@
+{
+  "id": "draft-baseline-apple",
+  "title": "Eidova Apple",
+  "classification": "website",
+  "status": "implemented",
+  "revision": "51dbdb58c0e7e8fde7b686eee9e8abefab23f8c1eea25fd0ec2db2619a863334",
+  "concept": {
+    "name": "Paceglass",
+    "audience": "Runners, swimmers and coaches timing repeated practice intervals",
+    "purpose": "Time an exercise session, compare marked laps and keep a local record of the results",
+    "primaryAction": "Start the stopwatch, mark laps and export a CSV of the split times"
+  },
+  "design": {
+    "summary": "A centered stopwatch gives the largest type to elapsed time. A blue minute track surrounds the digits, with lap controls below and a pale session log for review.",
+    "composition": [
+      "A centered timing instrument and three physical control positions",
+      "Latest lap first in a separate numerical log",
+      "A narrow expandable practice guide",
+      "Eidova uses centered introductions, a separate appearance band and wide horizontal catalog records"
+    ],
+    "typography": {
+      "body": "SF Pro Text with Helvetica and Arial fallbacks",
+      "display": "SF Pro Display with tabular numerals and local sans fallbacks"
+    },
+    "palette": {
+      "background": "#ffffff",
+      "surface": "#f5f5f7",
+      "foreground": "#1d1d1f",
+      "secondaryText": "#424245",
+      "accent": "#0071e3",
+      "accentText": "#ffffff",
+      "border": "#d2d2d7",
+      "action": "#0066cc"
+    },
+    "materials": [
+      "White dial",
+      "Thin minute ticks",
+      "Blue controls",
+      "Pale gray split sheet"
+    ],
+    "useCases": [
+      "Training timers",
+      "Small browser utilities",
+      "Practice logs",
+      "Performance review tools"
+    ]
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted original showcase)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "clock.css",
+      "clock.js",
+      "eidova.css",
+      "SETUP.md",
+      "DESIGN.md",
+      "NOTICE.txt",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-templates/draft-baseline-apple",
+        "license": "MIT",
+        "files": [
+          "component-sources.json"
+        ],
+        "notices": [
+          "licenses/retained-MIT.txt",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Historical component provenance supplied by the prior adaptation."
+      },
+      {
+        "source": "design://eidova/design-systems/apple/files/tokens.css",
+        "license": "Apache-2.0-labelled bundled terms with modified sections 6 and 9",
+        "files": [
+          "tokens.css"
+        ],
+        "notices": [
+          "licenses/original/LICENSE",
+          "NOTICE.txt"
+        ],
+        "note": "The retained original/tokens.css is distributed byte for byte with its supplied license."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/retained-MIT.txt",
+      "licenses/original/LICENSE",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt"
+    ],
+    "redistributionNotes": "Keep the MIT notice for the original stopwatch, the historical adaptation records and the supplied license for the retained token sheet. No third-party media or font binaries are included."
+  },
+  "inherited": {
+    "kind": "design-templates",
+    "sourcePath": "content/eidova/design-templates/draft-baseline-apple",
+    "origin": "theme-lab-draft",
+    "revision": null,
+    "fileCount": 39,
+    "bytes": 1475109,
+    "license": "MIT",
+    "licensePaths": [
+      "design-templates/draft-baseline-apple/LICENSE",
+      "design-templates/draft-baseline-apple/licenses/Inter-LICENSE.txt",
+      "design-templates/draft-baseline-apple/licenses/lucide-react-LICENSE.txt",
+      "design-templates/draft-baseline-apple/licenses/original/LICENSE",
+      "design-templates/draft-baseline-apple/licenses/react-dom-LICENSE.txt",
+      "design-templates/draft-baseline-apple/licenses/react-LICENSE.txt"
+    ],
+    "entrypoint": "SKILL.md",
+    "preview": {
+      "type": "html",
+      "path": "preview.html"
+    }
+  },
+  "manifestPath": "content/website-artifacts/51dbdb58c0e7e8fde7b686eee9e8abefab23f8c1eea25fd0ec2db2619a863334/manifest.json",
+  "manifestUrl": "/theme-assets/draft-baseline-apple/51dbdb58c0e7e8fde7b686eee9e8abefab23f8c1eea25fd0ec2db2619a863334/manifest.json",
+  "previewUrl": "/theme-assets/draft-baseline-apple/51dbdb58c0e7e8fde7b686eee9e8abefab23f8c1eea25fd0ec2db2619a863334/source/index.html",
+  "downloadUrl": "/theme-assets/draft-baseline-apple/51dbdb58c0e7e8fde7b686eee9e8abefab23f8c1eea25fd0ec2db2619a863334/source.tar.gz",
+  "siteTheme": {
+    "id": "draft-baseline-apple",
+    "title": "Eidova Apple",
+    "revision": "51dbdb58c0e7e8fde7b686eee9e8abefab23f8c1eea25fd0ec2db2619a863334",
+    "layout": "atlas",
+    "css": "/theme-assets/draft-baseline-apple/51dbdb58c0e7e8fde7b686eee9e8abefab23f8c1eea25fd0ec2db2619a863334/source/eidova.css",
+    "fonts": [],
+    "status": "original"
+  },
+  "screenshots": [],
+  "verification": {
+    "integrity": "passed",
+    "standalone": "unreviewed",
+    "eidova": "unreviewed",
+    "humanApproved": false
+  }
+}
