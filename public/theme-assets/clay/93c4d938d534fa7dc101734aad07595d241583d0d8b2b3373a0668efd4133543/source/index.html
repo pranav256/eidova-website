@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Arrange twelve ceramic beads, count your glazes and take a stringing pattern to the worktable.">
+  <title>Loop &amp; Kiln | Bracelet studio</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="studio.css">
+  <script src="studio.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#studio">Skip to the studio</a>
+  <header>
+    <a class="brand" href="#studio"><span aria-hidden="true"></span>Loop &amp; Kiln</a>
+    <nav aria-label="Studio"><a href="#recipe">Bead list</a><a href="#guide">Stringing guide</a></nav>
+  </header>
+  <main>
+    <h1>Make a bracelet</h1>
+    <p class="intro">Pick a glaze, then tap a bead to change its colour.</p>
+    <noscript>Enable JavaScript to edit the bracelet. You can also string the starter pattern in the bead list below.</noscript>
+    <div id="studio" hidden>
+      <fieldset>
+        <legend>Glazes</legend>
+        <label><input type="radio" name="glaze" value="brick" checked><span class="brick"></span>Brick</label>
+        <label><input type="radio" name="glaze" value="milk"><span class="milk"></span>Milk</label>
+        <label><input type="radio" name="glaze" value="pine"><span class="pine"></span>Pine</label>
+        <label><input type="radio" name="glaze" value="honey"><span class="honey"></span>Honey</label>
+        <label><input type="radio" name="glaze" value="plum"><span class="plum"></span>Plum</label>
+      </fieldset>
+      <div class="tray">
+        <div class="ring" role="group" aria-label="Bracelet, numbered clockwise from the top"></div>
+        <div class="hub"><strong id="chosen">Brick</strong>Selected glaze</div>
+      </div>
+      <section class="tools" aria-labelledby="pattern-heading">
+        <h2 id="pattern-heading">Try a pattern</h2>
+        <button type="button" data-pattern="orchard">Orchard</button>
+        <button type="button" data-pattern="dune">Sand dune</button>
+        <button type="button" data-pattern="tide">Rock pool</button>
+        <button type="button" id="undo" disabled>Undo</button>
+        <button type="button" id="export">Save pattern file</button>
+        <p role="status" id="feedback">Your changes last until you reload. Save a copy to keep them.</p>
+      </section>
+    </div>
+    <section id="recipe">
+      <div><h2>Bead list</h2><p>Start at the top and follow the numbers clockwise.</p></div>
+      <div><ol id="order"><li>Milk</li><li>Pine</li><li>Brick</li><li>Honey</li><li>Milk</li><li>Pine</li><li>Brick</li><li>Honey</li><li>Milk</li><li>Pine</li><li>Brick</li><li>Honey</li></ol>
+      <p id="counts">3 Milk, 3 Pine, 3 Brick, 3 Honey</p></div>
+    </section>
+    <section id="guide">
+      <h2>Stringing guide</h2>
+      <div>
+        <details open><summary>Will twelve beads fit?</summary><p>This circle is a colour study. Wrap string around your wrist, mark a comfortable fit and lay it flat beside your beads. Adjust the spacing or add small spacers before cutting the cord.</p></details>
+        <details><summary>How do I keep the order?</summary><p>Lay out all twelve beads on a towel. Tape one end of your cord to the table. Pick up bead one first, then check each group of four against your saved list.</p></details>
+        <details><summary>Where does the knot go?</summary><p>Join the cord between beads twelve and one. Use the knot recommended for your cord and test the fit before trimming the ends.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer>Loop &amp; Kiln <a href="#studio">Return to your bracelet</a></footer>
+</body>
+</html>
