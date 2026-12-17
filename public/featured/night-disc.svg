@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+  <title>Night Disc</title>
+  <defs>
+    <radialGradient id="moon" cx="75%" cy="30%" r="76%"><stop stop-color="#faf9f2"/><stop offset=".7" stop-color="#c6cbd5"/><stop offset="1" stop-color="#787e8b"/></radialGradient>
+    <filter id="rock" x="0%" y="0%" width="100%" height="100%"><feTurbulence baseFrequency=".045" numOctaves="5" seed="17"/><feColorMatrix type="saturate" values="0"/></filter>
+    <clipPath id="disc"><circle cx="662" cy="291" r="215"/></clipPath>
+  </defs>
+  <rect width="960" height="600" fill="#080a0e"/>
+  <g fill="none" stroke="#363b49"><circle cx="662" cy="291" r="254"/><circle cx="662" cy="291" r="300"/><path d="M58 506H914M662 0v600"/></g>
+  <g clip-path="url(#disc)">
+    <circle cx="662" cy="291" r="215" fill="url(#moon)"/>
+    <path fill="#7a818f" opacity=".42" d="M590 153q43-92 113-20t89 28q58 75-7 101t-132-7q-33 32-59 5t-4-107M545 314q11-71 56-37t15 77q-51 32-71-40"/>
+    <path d="M440 70h440v440H440Z" filter="url(#rock)" opacity=".47"/>
+    <path d="M662 76a215 215 0 0 0 0 430c-169-23-169-406 0-430" fill="#171a21"/>
+  </g>
+  <g fill="#edf0fa" font-family="Arial,sans-serif"><text x="53" y="98" font-size="44" letter-spacing="-2">Night Disc</text><text x="48" y="381" font-size="140" letter-spacing="-8">85%</text></g>
+  <g fill="#abb9dc" font-family="monospace" font-size="20" letter-spacing="3"><text x="58" y="430">WAXING GIBBOUS</text><text x="58" y="550">11.1 DAYS</text></g>
+  <g fill="#f1f1e8"><circle cx="332" cy="166" r="3"/><circle cx="91" cy="197" r="2"/><circle cx="378" cy="90" r="2"/><circle cx="828" cy="535" r="4"/></g>
+</svg>
