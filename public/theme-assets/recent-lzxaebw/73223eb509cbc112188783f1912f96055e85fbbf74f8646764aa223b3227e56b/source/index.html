@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Measure exactly nine minutes using four-minute and seven-minute sandglasses.">
+  <title>Sand Logic | Nine minutes</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header><b>Sand Logic</b><a href="#moves">Move history</a></header>
+<main><section class="clock"><h1>Nine minutes</h1><p id="intro">Turn the glasses to measure exactly nine minutes.</p>
+  <div role="status"><strong id="elapsed">0 min</strong><p id="hint"></p></div>
+  <div class="actions"><button type="button" id="advance" disabled>Advance time</button><button type="button" id="reset">Restart</button></div>
+</section>
+<div class="glass">
+    <svg viewBox="0 0 160 220" aria-hidden="true"><defs><clipPath id="vessel0"><path d="M24 20H136L81 110L136 200H24L79 110Z"/></clipPath></defs>
+      <g clip-path="url(#vessel0)"><rect class="top" width="160"/><rect class="bottom" width="160"/></g>
+      <path d="M24 20H136L81 110L136 200H24L79 110ZM12 10H148M12 210H148M16 10V210M144 10V210"/>
+    </svg><p></p><button type="button" data-primary aria-label="Turn 4 min glass">Turn 4 min</button></div>
+<div class="glass">
+    <svg viewBox="0 0 160 220" aria-hidden="true"><defs><clipPath id="vessel1"><path d="M24 20H136L81 110L136 200H24L79 110Z"/></clipPath></defs>
+      <g clip-path="url(#vessel1)"><rect class="top" width="160"/><rect class="bottom" width="160"/></g>
+      <path d="M24 20H136L81 110L136 200H24L79 110ZM12 10H148M12 210H148M16 10V210M144 10V210"/>
+    </svg><p></p><button type="button"  aria-label="Turn 7 min glass">Turn 7 min</button></div>
+<section id="moves"><h2>Move history</h2><p>Advance to the next empty glass. Turn a running glass to put the sand from the bottom on top.</p><ol></ol></section></main>
+</body>
+</html>

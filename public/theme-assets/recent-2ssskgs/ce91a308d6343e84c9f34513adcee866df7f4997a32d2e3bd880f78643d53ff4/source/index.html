@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loop & Tuft · Make a tassel</title>
+  <meta name="description" content="Estimate the yarn for one tassel and preview its length, fullness and thread colours.">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#bench">Skip to the winding controls</a><header><a class="brand" href="#top">Loop &amp; Tuft <span>Small textile projects, planned by hand</span></a><nav aria-label="Page navigation"><a href="#bench">Winding bench</a><a href="#method">Winding guide ↓</a></nav></header>
+<main><section><div><p class="eyebrow">Project calculator · 01</p><h1>Make a tassel</h1><p>Choose a winding length, turn count and thread pair. The estimate includes the tassel, hanging loop and neck tie.</p><div class="estimate" aria-live="polite"><small>Yarn to cut</small><output id="yarn" aria-label="Estimated yarn"></output><span id="ends"></span><span id="length-summary"></span></div></div>
+<figure><svg viewBox="0 0 400 430" role="img" aria-label="A tassel with a hanging loop, a bound neck and loose strands of yarn">
+<defs><radialGradient id="shadow"><stop stop-color="#8b385c" stop-opacity=".28"/><stop offset="1" stop-color="#8b385c" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="202" cy="404" rx="165" ry="20" fill="url(#shadow)"/>
+<path d="M200 96C90 -16 310 -16 200 96" fill="none" stroke="var(--tie)" stroke-width="12"/>
+<path d="M200 96C90 -16 310 -16 200 96" fill="none" stroke="#fff6" stroke-width="8" stroke-dasharray="2 5"/>
+<g id="fringe" stroke-linecap="round" fill="none"></g>
+<g stroke="var(--tie)" stroke-width="11" stroke-linecap="round"><path d="M166 123Q202 130 234 123M165 133Q204 141 235 133M166 143Q200 151 234 143"/></g>
+<path d="M167 120Q202 127 233 120M165 130Q204 138 234 130M166 140Q200 148 234 140" fill="none" stroke="#fff6" stroke-width="3"/></svg></figure></section>
+<div class="bench" id="bench"><label for="winding-length">Winding length <output></output><input id="winding-length" type="range" min="6" max="18" value="12"></label><label for="turn-count">Turns <output></output><input id="turn-count" type="range" min="8" max="50" value="28"></label>
+<label for="thread-colours">Thread colours<select id="thread-colours"><option>Berry and peach</option><option>Ink and lilac</option><option>Pine and honey</option></select></label><button type="button" aria-pressed="false">Trim ends</button><p id="trim-status" class="trim-status" role="status" aria-live="polite"></p></div>
+<article id="method"><h2>Once around the card</h2><p>Each turn takes twice the winding length. Wind around a flat card, tie the loops together at the top and cut through the bottom. Every turn gives you two ends.</p><p>Allow another 40 cm for the loop and neck tie. Trim the ends after tying the neck. The estimate covers the full winding length, including the offcuts.</p><a href="#top">Back to the tassel ↑</a></article></main>
+</body>
+</html>

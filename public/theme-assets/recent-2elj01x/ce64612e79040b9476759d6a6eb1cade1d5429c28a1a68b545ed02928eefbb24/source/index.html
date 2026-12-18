@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Punch Line | Tram fare practice</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+<header><strong>Punch Line</strong><span>Tram 6</span></header>
+<main><div class="route"><div><h1>Punch a tram ticket</h1><p>Pick two stops. Count every zone you visit, including your first.</p></div>
+<svg viewBox="0 0 320 130" role="img" aria-label="Side elevation of a green tram with four wheels and a roof collector"><path d="M0 4H320M0 122H320M120 30 157 5 200 30M148 4H168" stroke="currentColor" stroke-width="3" fill="none"/><path d="M29 49Q29 29 51 29H269Q291 29 291 49V100H29Z" fill="var(--key)"/><path d="M30 70H291V82H30Z" fill="currentColor"/><g fill="var(--paper)"><rect x="43" y="40" width="30" height="55"/><rect x="247" y="40" width="30" height="55"/><path d="M82 40h32v24H82zm41 0h32v24h-32zm41 0h32v24h-32zm41 0h32v24h-32z"/></g><g fill="var(--paper)" stroke="currentColor" stroke-width="5"><circle cx="58" cy="109" r="10"/><circle cx="98" cy="109" r="10"/><circle cx="222" cy="109" r="10"/><circle cx="262" cy="109" r="10"/></g></svg></div>
+<section aria-label="Practice ticket"><div class="journey"><div id="stops"></div><div class="pick"><label>From<select id="from"></select></label><label>To<select id="to"></select></label></div></div>
+<div class="stub"><h2>Zones visited</h2><div id="punches"><button aria-label="Punch 1 zone">1</button><button aria-label="Punch 2 zones">2</button><button aria-label="Punch 3 zones">3</button></div><output id="status"></output></div></section>
+<article><h2>Fare rules</h2><p>One zone costs one coin. A ride from Mill to Quay crosses the middle zone, so it costs three coins in either direction. Change a stop to try again.</p></article></main>
+</body>
+</html>

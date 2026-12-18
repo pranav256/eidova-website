@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "shopify",
+  "title": "Shopify",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Loose Loop",
+    "audience": "First-time yo-yo players and gift buyers",
+    "purpose": "Compare three responsive yo-yos and put together a priced kit of yo-yos and spare strings.",
+    "primaryAction": "Choose a model and save an itemised kit list"
+  },
+  "design": {
+    "summary": "A large mint yo-yo floats on a black field beside an editorial product selector. A running kit list shows every quantity and price before export.",
+    "composition": [
+      "Shop wordmark",
+      "Product illustration",
+      "Model selector",
+      "Itemised kit",
+      "Buyer notes"
+    ],
+    "typography": {
+      "body": "\"Inter Variable\",Inter,\"Helvetica Neue\",Helvetica,Arial,sans-serif",
+      "display": "NeueHaasGrotesk,\"Helvetica Neue\",Helvetica,Arial,sans-serif"
+    },
+    "palette": {
+      "paper": "#f7f7f7",
+      "ink": "#1b1b1b",
+      "surface": "#ffffff",
+      "rule": "#cccccc",
+      "muted": "#545454",
+      "action": "#36f4a4",
+      "on": "#000000"
+    },
+    "materials": [
+      "Mint resin",
+      "Dark teal rubber",
+      "Bright string",
+      "Capsule controls"
+    ],
+    "useCases": [
+      "Yo-yo shop",
+      "Equipment comparisons",
+      "Gift planning"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Loose Loop | Yo-yo shop"
+    }
+  ],
+  "files": [
+    "index.html",
+    "styles.css",
+    "script.js",
+    "eidova.css",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE.txt",
+    "NOTICE.txt",
+    "CATALOG.txt"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md",
+      "LICENSE.txt",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Open Design contributors, bundled Shopify design system. Adapted palette and typography.",
+        "license": "Apache-2.0 per bundled catalog, supplied terms retained",
+        "files": [],
+        "notices": [
+          "CATALOG.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "CATALOG.txt",
+      "LICENSE.txt",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Retain CATALOG.txt, LICENSE.txt, NOTICE.txt with the source and its assets."
+  }
+}

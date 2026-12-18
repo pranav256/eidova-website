@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-myd098z",
+  "title": "Eidova Decision Desk",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Second Choice",
+    "audience": "Students testing a probability puzzle",
+    "purpose": "Play the three-door problem and compare the results of sticking with a first guess and switching.",
+    "primaryAction": "Pick a door, watch the host reveal an empty one and decide whether to switch."
+  },
+  "design": {
+    "summary": "Three arched doors with silver handles stand on a dark stage. A pale blue star marks the prize.",
+    "composition": [
+      "The doors take centre stage. After the host opens a door the decision appears below them. The footer compares wins and attempts for each strategy.",
+      "Eidova has a centered title and a raised three-panel preview. Primary content sits above a pair of side-by-side support panels. The catalog gives its middle column extra width and its outer columns rounded arch tops. The guide has a narrow text column and a right-hand index."
+    ],
+    "typography": {
+      "body": "Arial labels the score and controls.",
+      "display": "Regular-weight Arial sets the question above oversized door numbers."
+    },
+    "palette": {
+      "background": "#f3f5f5",
+      "surface": "#ffffff",
+      "ink": "#0d0e0e",
+      "muted": "#47504e",
+      "rule": "#737a78",
+      "action": "#254b7b",
+      "action-ink": "#ffffff"
+    },
+    "materials": [
+      "Graphite stage",
+      "Silver fittings",
+      "Blue starlight"
+    ],
+    "useCases": [
+      "Probability lessons",
+      "Classroom games",
+      "Statistics clubs"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Second Choice | The three-door problem"
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css"
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original Second Choice graphics, interaction, writing and website adapter",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "app.js",
+      "styles.css",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/recent-myd098z",
+        "license": "MIT",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Reference declarations from styles.css preserved separately. The active sheet names the retained colours and accessible companion values."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep the included license and notices. All illustrations are original and embedded locally."
+  },
+  "files": [
+    "original/tokens.css",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.txt",
+    "index.html",
+    "styles.css",
+    "app.js",
+    "eidova.css",
+    "README.md",
+    "DESIGN.md"
+  ]
+}

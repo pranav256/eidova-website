@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Octet House | The letter machine</title>
+  <link rel="stylesheet" href="desk.css"><script defer src="bits.js"></script>
+  <meta name="description" content="Show how binary switches turn into uppercase ASCII letters. Switch bits and enter four matching letters to spell CODE.">
+</head>
+<body id="top">
+  <header><a href="#top" class="mark"><svg width="44" height="32" viewBox="0 0 44 32" aria-hidden="true" fill="currentColor"><path d="M0 0h8v12H0zm12 0h8v12h-8zm12 0h8v12h-8zm12 0h8v12h-8zM0 20h8v12H0zm24 0h8v12h-8z"/></svg>Octet House</a><a href="#key">Alphabet key ↓</a></header>
+  <main>
+    <section class="desk" aria-labelledby="machine">
+      <h1 id="machine">The letter machine</h1>
+      <p>Flip the switches to spell the word <b>code (CODE)</b> in capital letters. Each switch adds its number.</p>
+      <div class="panel">
+        <div class="readout">
+          <div><span>Next letter</span><strong id="target">C</strong><span id="goal">Aim for 67</span></div>
+          <svg id="screen" viewBox="0 0 225 86" role="img" aria-label="Letter A on the display"></svg>
+          <div><span>Switch total</span><strong id="value">65</strong><span id="binary">01000001</span></div>
+        </div>
+        <div id="switches" role="group" aria-label="Eight binary switches"></div>
+        <div class="controls"><p id="hint" role="status"></p><button id="enter" type="button">Enter letter</button><button id="restart" type="button">Start over</button></div>
+      </div>
+      <noscript>Enable JavaScript to operate the eight switches.</noscript>
+    </section>
+    <section id="key" aria-labelledby="reference"><div><h2 id="reference">Alphabet key</h2><p>The American Standard Code for Information Interchange (ASCII) assigns a number to each letter. Uppercase A is 65, the sum of 64 and 1. Switch on 2 as well and you get C. Read the switches from left to right for the binary code.</p></div><dl></dl></section>
+  </main>
+  <footer>Octet House · Computing exhibits<a href="#top">Return to switches ↑</a></footer>
+</body>
+</html>

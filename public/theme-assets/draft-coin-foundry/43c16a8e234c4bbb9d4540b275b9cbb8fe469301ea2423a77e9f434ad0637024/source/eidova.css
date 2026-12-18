@@ -1,0 +1,44 @@
+@font-face{font-family:'Rally Inter';font-style:normal;font-display:swap;font-weight:400;src:url('./assets/inter-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Rally Inter';font-style:normal;font-display:swap;font-weight:500;src:url('./assets/inter-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Rally Inter';font-style:normal;font-display:swap;font-weight:600;src:url('./assets/inter-latin-600-normal.woff2') format('woff2')}
+.site-theme-frame[data-site-theme='draft-coin-foundry'] {
+  --site-background:#f3f9f2; --site-ink:#17352d; --site-muted:#526354; --site-action:#236546; --site-action-ink:#fff;
+  --site-rule:#9baa96; --site-surface:#fbfdf9; --site-font:'Rally Inter',sans-serif; --site-display:var(--site-font);
+  --cf-edge:#b8c8ac; --cf-well:#e9e0f6; --cf-wash:#c8f3d0; --cf-light:#fff; --cf-violet:#5c477a;
+  --cf-mint-metal:linear-gradient(135deg,#daffd7,#36ac76,#b6a9f8); --cf-mint-rim:#399567; --cf-lilac:#c6a5f4; --cf-lilac-rim:#8c6cb7;
+  --site-section-gap:clamp(1.5rem,4vw,3rem); overflow-wrap:anywhere;
+  background:radial-gradient(ellipse at top,var(--cf-wash),transparent 48rem),var(--site-background);
+}
+.site-theme-frame[data-site-theme='draft-coin-foundry'][data-appearance=dark] {
+  --site-background:#10221b; --site-ink:#eef5e9; --site-muted:#b7c6b2; --site-action:#c4edc6; --site-action-ink:#193825; --site-rule:#7d947b; --site-surface:#1b3025;
+  --cf-edge:#08180e; --cf-well:#3c304d; --cf-wash:#294d33; --cf-light:#77947b24; --cf-violet:#d6c2ef;
+}
+@media (prefers-color-scheme:dark) {
+  .site-theme-frame[data-site-theme='draft-coin-foundry'][data-appearance=system] {
+    --site-background:#10221b; --site-ink:#eef5e9; --site-muted:#b7c6b2; --site-action:#c4edc6; --site-action-ink:#193825; --site-rule:#7d947b; --site-surface:#1b3025;
+    --cf-edge:#08180e; --cf-well:#3c304d; --cf-wash:#294d33; --cf-light:#77947b24; --cf-violet:#d6c2ef;
+  }
+}
+.site-theme-frame[data-site-theme='draft-coin-foundry'] .site-theme-header { border:0; margin-top:1rem }
+.site-theme-frame[data-site-theme='draft-coin-foundry'] .header-inner { border-bottom:.125rem solid var(--cf-edge); gap:1rem }
+.site-theme-frame[data-site-theme='draft-coin-foundry'] :is(.site-theme-button,.desktop-navigation a[aria-current=page]) { border-radius:4rem; padding-inline:1rem; box-shadow:0 .2rem var(--cf-edge) }
+.site-theme-frame[data-site-theme='draft-coin-foundry'] .site-theme-main { grid-template-columns:minmax(0,1fr); align-items:start; max-width:96rem }
+.site-theme-frame[data-site-theme='draft-coin-foundry'] .site-theme-hero { padding-block:1rem; text-align:center; justify-items:center }
+.site-theme-frame[data-site-theme='draft-coin-foundry'] .site-theme-hero h1 { font-weight:500; letter-spacing:-.065em; max-width:20ch; margin-inline:auto }
+.site-theme-frame[data-site-theme='draft-coin-foundry'] .site-theme-hero h1::before {
+  content:''; display:block; width:.68em; height:.68em; margin:0 auto .44em; border-radius:50%; transform:translateX(-.38em);
+  background:var(--cf-mint-metal); box-shadow:0 .055em var(--cf-mint-rim),.76em 0 var(--cf-lilac),.76em .055em var(--cf-lilac-rim);
+}
+.site-theme-frame[data-site-theme='draft-coin-foundry'] .site-theme-primary { border-top:.35rem solid var(--site-action); padding-top:1.5rem }
+.site-theme-frame[data-site-theme='draft-coin-foundry'] .site-theme-secondary { padding:clamp(1rem,2vw,2rem); background:var(--cf-well); border-radius:1.5rem; box-shadow:inset 0 .125rem var(--cf-light),0 .3rem var(--cf-edge) }
+.site-theme-frame[data-site-theme='draft-coin-foundry'] .site-theme-secondary h2 { color:var(--cf-violet) }
+.site-theme-frame[data-site-theme='draft-coin-foundry'] .site-theme-controls { display:flex; flex-wrap:wrap; gap:1.25rem; justify-content:center }
+.site-theme-frame[data-site-theme='draft-coin-foundry'] .site-theme-footer { border:0; border-radius:2.5rem 2.5rem 0 0; background:var(--site-surface); box-shadow:inset 0 .3rem var(--cf-edge) }
+.site-theme-frame[data-site-theme='draft-coin-foundry'] .footer-top { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr)); gap:2rem }
+@media(min-width:70rem) {
+  .site-theme-frame[data-site-theme='draft-coin-foundry'] .header-inner { display:grid; grid-template-columns:auto minmax(0,1fr) auto }
+  .site-theme-frame[data-site-theme='draft-coin-foundry'] .desktop-navigation { justify-content:center; margin:0 }
+  .site-theme-frame[data-site-theme='draft-coin-foundry']:is([data-page='docs'],[data-page='setup'],[data-page='detail']) .site-theme-main:has(.site-theme-secondary) { grid-template-columns:minmax(0,1.7fr) minmax(0,1fr) }
+  .site-theme-frame[data-site-theme='draft-coin-foundry'] .site-theme-hero { grid-column:1/-1 }
+  .site-theme-frame[data-site-theme='draft-coin-foundry'][data-page='home'] .site-theme-secondary { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,23rem),1fr)); gap:2rem }
+}

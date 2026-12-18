@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "artistic",
+  "title": "Artistic",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Marlow Works",
+    "audience": "Curious adults and families looking for welcoming printmaking workshops",
+    "purpose": "Introduce an independent community print studio through its materials, programme and visiting information",
+    "primaryAction": "Choose a printmaking session and save a demonstration place"
+  },
+  "design": {
+    "summary": "A tactile studio programme on warm uncoated paper: generous Georgia headlines, burnt-umber ink, original cut-paper illustrations and a working workshop calendar.",
+    "composition": ["A wide studio masthead anchors a two-column opening: large left-aligned type beside an original print collage.", "An offset three-piece work table uses different image proportions and handwritten-style captions without copying an existing gallery.", "Workshop dates form a ruled programme with medium filters and an attached reservation action.", "A full-width umber visit band leads into a compact, readable studio FAQ."],
+    "typography": { "body": "Arial, Helvetica, system-ui, sans-serif", "display": "Georgia, Times New Roman, serif", "mono": "ui-monospace, monospace" },
+    "palette": { "paper": "#fbf6ee", "surface": "#fffdf8", "warm": "#f1e3cf", "ink": "#201914", "support": "#4c4037", "accent": "#9b5b32", "rule": "#ded2c3" },
+    "materials": ["Uncoated paper surfaces", "Flat, imperfect cut-paper forms", "Thin warm rules", "Softly rounded print and control corners"],
+    "useCases": ["Independent cultural studios", "Community workshop programmes", "Small galleries", "Craft education"]
+  },
+  "entrypoint": "index.html",
+  "pages": [{ "path": "index.html", "title": "Marlow Works — room to make" }],
+  "files": ["index.html", "styles.css", "script.js", "eidova.css", "SETUP.md", "DESIGN.md", "LICENSE", "UPSTREAM-LICENSE"],
+  "siteTheme": { "layout": "editorial", "css": "eidova.css", "fonts": [] },
+  "documentation": { "setup": "SETUP.md", "design": "DESIGN.md" },
+  "provenance": {
+    "author": "Eidova contributors",
+    "license": "MIT for original website code, copy and illustrations; Apache-2.0 notice retained for Artistic token lineage",
+    "authored": ["index.html", "styles.css", "script.js", "eidova.css", "SETUP.md", "DESIGN.md", "LICENSE"],
+    "upstream": [{ "source": "Artistic palette and typography guidance from the retained Open Design catalog", "url": "https://github.com/nexu-io/open-design/tree/b4ec310921f49ae512de1f0a1f3a4e7ce3d05f2f/design-systems/artistic", "license": "Apache-2.0", "files": [], "notices": ["UPSTREAM-LICENSE"], "note": "Retains factual Artistic identity, warm palette and Georgia display character. Layout, product, copy, programme, SVG illustrations and interaction code are newly authored. No upstream showcase HTML or component code is copied." }],
+    "assets": [],
+    "retainedNotices": ["UPSTREAM-LICENSE", "LICENSE"],
+    "redistributionNotes": "System fonts require no bundled font files. All SVG illustrations are authored inline in index.html. No photographs, third-party brands, testimonials, external services or proprietary assets are included. Marlow Works is a fictional demonstration; saving a place never sends a booking or payment."
+  }
+}

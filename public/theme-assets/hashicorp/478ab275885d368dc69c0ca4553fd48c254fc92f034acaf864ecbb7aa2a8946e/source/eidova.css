@@ -1,0 +1,21 @@
+.site-theme-frame[data-site-theme='hashicorp']{--site-background:#fff;--site-surface:#efeff1;--site-ink:#15181e;--site-muted:#515966;--site-rule:#8c939f;--site-action:#1054db;--site-action-ink:#fff;--site-font:system-ui,-apple-system,'Segoe UI',sans-serif;--site-display:'HashiCorp Sans',Inter,var(--site-font);--site-gutter:clamp(1rem,5vw,5rem);--signal:#1060ff;--display-face:#0d0e12;overflow-wrap:anywhere;color-scheme:light}
+.site-theme-frame[data-site-theme='hashicorp'][data-appearance=dark]{--site-background:#0d0e12;--site-surface:#15181e;--site-ink:#efeff1;--site-muted:#b2b6bd;--site-action:#1060ff;--site-rule:#606670;color-scheme:dark}
+@media(prefers-color-scheme:dark){.site-theme-frame[data-site-theme='hashicorp'][data-appearance=system]{--site-background:#0d0e12;--site-surface:#15181e;--site-ink:#efeff1;--site-muted:#b2b6bd;--site-action:#1060ff;--site-rule:#606670;color-scheme:dark}}
+.site-theme-frame[data-site-theme='hashicorp'] .site-theme-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;padding-block:1.25rem;border-bottom:.0625rem solid var(--site-rule)}
+.site-theme-frame[data-site-theme='hashicorp'] .site-theme-header>header{flex:1 1 40rem;min-width:0}
+.site-theme-frame[data-site-theme='hashicorp'] .header-inner{display:flex;flex-wrap:wrap;gap:1rem;width:100%;justify-content:space-between}
+.site-theme-frame[data-site-theme='hashicorp'] .site-theme-controls{display:flex;flex-wrap:wrap;gap:.75rem;background:var(--site-surface);padding:.8rem;border-radius:.5rem}
+.site-theme-frame[data-site-theme='hashicorp'] :is(button,select,.connect-link,.migration-link){height:auto;max-width:100%;min-height:2.75rem;white-space:normal;border-radius:.3125rem}
+.site-theme-frame[data-site-theme='hashicorp'] .home-hero{display:flex;flex-direction:column;align-items:center;text-align:center;gap:1.75rem;min-height:auto}
+.site-theme-frame[data-site-theme='hashicorp'] .home-hero h1{font:500 clamp(2.6rem,5.4vw,6rem)/1.06 var(--site-display);letter-spacing:-.055em;margin-inline:auto;max-width:19ch}
+.site-theme-frame[data-site-theme='hashicorp'] .home-hero p{margin-inline:auto;max-width:54ch}
+.site-theme-frame[data-site-theme='hashicorp'] .theme-wall{position:relative;width:min(100%,72rem);height:clamp(16rem,32vw,31rem);overflow:hidden;margin:0}
+.site-theme-frame[data-site-theme='hashicorp'] :is(.theme-wall,[aria-labelledby='theme-preview-heading'] figure){border:.75rem solid var(--display-face);border-radius:.5rem;outline:.0625rem solid var(--site-rule);box-sizing:border-box}
+.site-theme-frame[data-site-theme='hashicorp'] .home-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(9rem,100%),1fr));gap:1rem;text-align:center;font-family:ui-monospace,monospace;padding:1.25rem;background:var(--site-surface)}
+.site-theme-frame[data-site-theme='hashicorp'] [aria-label='Theme catalog']>ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(16rem,100%),1fr));gap:1rem}
+.site-theme-frame[data-site-theme='hashicorp'] [aria-label='Theme catalog']>ul>li{background:var(--site-surface);border:.0625rem solid var(--site-rule);border-radius:.5rem;padding:1rem}
+.site-theme-frame[data-site-theme='hashicorp'] :is(.docs-layout,.migration-playground,.footer-top){display:grid;grid-template-columns:minmax(0,1fr);gap:2rem;align-items:start}
+.site-theme-frame[data-site-theme='hashicorp'] .docs-navigation{position:static;display:flex;flex-wrap:wrap;gap:1rem;padding:1rem;background:var(--site-surface);font-family:ui-monospace,monospace}
+.site-theme-frame[data-site-theme='hashicorp'] :is(.migration-setup,.resource-card){padding:1.4rem;border-radius:.5rem;border:.0625rem solid var(--site-rule)}
+.site-theme-frame[data-site-theme='hashicorp'] .site-theme-footer{border-top:.25rem dotted var(--signal);padding-block:2.5rem}
+@media(min-width:68rem){.site-theme-frame[data-site-theme='hashicorp'] .migration-playground{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}.site-theme-frame[data-site-theme='hashicorp'] .footer-top{grid-template-columns:minmax(0,1fr) minmax(0,3fr)}}

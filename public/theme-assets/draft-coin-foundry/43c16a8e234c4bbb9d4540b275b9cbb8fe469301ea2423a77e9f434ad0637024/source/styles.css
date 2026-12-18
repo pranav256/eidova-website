@@ -1,0 +1,96 @@
+/* Hallmark | Coin Foundry | Two-player tabletop | The engraved animals are the scoring controls. */
+/* Keep the numerals still as the tokens tilt, and place the readout above both on narrow screens. */
+:root {
+  --background:#f3f9f2; --foreground:#17352d; --card:#fbfdf9; --primary:#236546; --primary-foreground:#fff;
+  --secondary:#e4eadd; --muted-foreground:#526354; --border:#9baa96; --ring:#387c52; --radius:1.5rem;
+  --cf-edge:#b8c8ac; --cf-toplight:#fff; --cf-shadow:#3b55331a; --cf-inset:#354a2821;
+  --cf-purple:#5c477a; --cf-purple-soft:#e9e0f6; --cf-wash:radial-gradient(ellipse at 50% 0%,#c8f3d0,transparent 65%);
+  --cf-panel:linear-gradient(145deg,#fff,#f0f5e9);
+  --cf-raised:inset 0 .125rem .125rem var(--cf-toplight),0 .25rem 0 var(--cf-edge),0 .75rem 1.5rem var(--cf-shadow);
+  --cf-mint-metal:linear-gradient(135deg,#daffd7 1%,#69dca0 28%,#36ac76 48%,#b6a9f8 78%,#e2d9ff);
+  --cf-mint-rim:#399567; --cf-mint-ink:#153a2b;
+  --cf-lilac-metal:linear-gradient(135deg,#f0e9ff,#c6a5f4 35%,#9374d1 60%,#a3d9cb 90%);
+  --cf-lilac-rim:#8c6cb7; --cf-lilac-ink:#312044; --cf-coin-highlight:#ffffff9c; --cf-coin-shade:#2338233b;
+}
+:root[data-mode=dark] {
+  color-scheme:dark; --background:#10221b; --foreground:#eef5e9; --card:#1b3025; --primary:#c4edc6; --primary-foreground:#193825;
+  --secondary:#314638; --muted-foreground:#b7c6b2; --border:#7d947b; --ring:#b2dfb0;
+  --cf-edge:#08180e; --cf-toplight:#77947b24; --cf-shadow:#00000038; --cf-inset:#00000047;
+  --cf-purple:#d6c2ef; --cf-purple-soft:#3c304d; --cf-wash:radial-gradient(ellipse at 50% 0%,#294d33,transparent 65%);
+  --cf-panel:linear-gradient(145deg,#284032,#1c3025);
+}
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { color:var(--foreground); background:var(--cf-wash),var(--background); min-height:100vh; line-height:1.55; overflow-wrap:anywhere }
+header,main,footer { width:min(76rem,92%); margin-inline:auto }
+header,footer,.intro,nav,.mark,.actions,.name,label { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem }
+header,footer { padding-block:1.15rem; border-bottom:.0625rem solid var(--border) }
+footer { border-top:.0625rem solid var(--border); border-bottom:none; color:var(--muted-foreground) }
+a { color:inherit; display:inline-flex; min-height:2.75rem; align-items:center; text-decoration:none; text-underline-offset:.3em }
+a:hover { text-decoration:underline }
+.skip { position:absolute; transform:translateY(-150%); background:var(--card); padding:.75rem; z-index:1 }
+.skip:focus { transform:none }
+:focus-visible { outline:.2rem solid var(--ring); outline-offset:.3rem }
+.mark { gap:.6rem; font-size:1.45rem; font-weight:600; letter-spacing:-.065em }
+.mark svg { width:2.6rem; fill:var(--primary) }
+.mark circle+circle { fill:var(--cf-purple) }
+.mark path { fill:var(--background) }
+nav { gap:clamp(1rem,4vw,3rem); font-size:.95rem }
+h1,h2,p { margin:0; min-width:0; overflow-wrap:break-word }
+h1,h2 { line-height:1.05; font-weight:500; letter-spacing:-.06em }
+h1 { font-size:clamp(2.5rem,5.1vw,4.75rem) }
+h2 { font-size:clamp(1.7rem,3vw,2.3rem) }
+p { margin-top:.7rem; color:var(--muted-foreground) }
+.intro { padding-block:clamp(1.8rem,4vw,4rem) 1.2rem }
+button,select { font:inherit; font-weight:500; cursor:pointer; color:inherit; touch-action:manipulation }
+label { font-size:.95rem }
+select,.actions button { border-radius:3rem; min-height:3rem; padding:.7rem 1.3rem; box-shadow:var(--cf-raised); background:var(--card); border:.0625rem solid var(--border) }
+select { min-width:5rem; font-size:1rem }
+.arena { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr); align-items:center; padding-block:1.6rem }
+.token { min-width:0; display:grid; gap:2rem; justify-items:center; background:none; border:none; padding:.5rem; perspective:50rem; border-radius:var(--radius) }
+.disc { display:grid; width:min(100%,21rem); aspect-ratio:1; border-radius:50%; background:var(--metal); color:var(--ink); transform:rotateX(9deg) rotateY(var(--turn)); transition:transform .22s ease-out;
+  box-shadow:inset 0 .22rem .18rem var(--cf-coin-highlight), inset 0 -.28rem .35rem var(--cf-coin-shade),0 .6rem var(--rim),0 .75rem .15rem var(--cf-coin-shade),0 1.45rem 1.45rem -.5rem var(--cf-coin-shade) }
+.hare { --metal:var(--cf-mint-metal); --rim:var(--cf-mint-rim); --ink:var(--cf-mint-ink); --turn:10deg; --glint:var(--secondary) }
+.heron { --metal:var(--cf-lilac-metal); --rim:var(--cf-lilac-rim); --ink:var(--cf-lilac-ink); --turn:-10deg; --glint:var(--cf-purple-soft) }
+.disc svg { width:100%; fill:none; stroke:currentColor; stroke-width:3; stroke-linecap:round; stroke-linejoin:round; filter:drop-shadow(0 .12rem var(--cf-coin-highlight)) }
+.silhouette { fill:currentColor }
+.cut { stroke:var(--rim); stroke-width:4 }
+.token:is(:hover,:focus-visible):enabled .disc { transform:rotateX(2deg) rotateY(calc(-1 * var(--turn))) translateY(-.35rem) }
+.token:active:enabled .disc { transform:translateY(.42rem) scale(.98) }
+.name { gap:.65rem; font-size:1.25rem; letter-spacing:-.04em }
+.name span { background:var(--glint); border-radius:2rem; padding:.22rem .72rem; font-size:1rem }
+.score { text-align:center; padding-bottom:3rem }
+.score p { margin:0 }
+#result { color:var(--foreground); font-weight:500 }
+.tally { display:flex; justify-content:center; align-items:center; gap:.12em; font-size:clamp(3.3rem,7.2vw,7rem); letter-spacing:-.065em; font-variant-numeric:tabular-nums; font-weight:600; line-height:1.42 }
+#hare { color:var(--primary) }
+#heron { color:var(--cf-purple) }
+.dash { font-size:.65em; font-weight:400; color:var(--muted-foreground) }
+.actions { justify-content:center; margin-block:.6rem 3.6rem }
+#next:enabled { background:var(--primary); color:var(--primary-foreground) }
+.actions button:enabled:hover,select:enabled:hover { border-color:var(--ring); text-decoration:underline; text-underline-offset:.2em }
+:disabled { cursor:default }
+.actions button:disabled,select:disabled { background:var(--secondary); color:var(--muted-foreground); box-shadow:inset 0 .15rem .4rem var(--cf-inset); opacity:1 }
+.notes { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(1.5rem,6vw,6rem); padding-block:2rem 3rem; border-top:.0625rem solid var(--border) }
+#scorebook { background:var(--cf-panel); border-radius:var(--radius); padding:1.5rem; box-shadow:var(--cf-raised) }
+#rules { padding-block:1.5rem }
+#history { padding-left:1.5rem; font-variant-numeric:tabular-nums }
+#history:empty { display:none }
+#history li { padding-block:.45rem; border-top:.0625rem solid var(--border) }
+@media (max-width:48rem) {
+  header { gap:.3rem; padding-block:.6rem }
+  .arena,.notes { grid-template-columns:repeat(2,minmax(0,1fr)); gap:.7rem }
+  .score { grid-row:1; grid-column:1/-1; padding:0 }
+  .tally { font-size:clamp(3rem,12vw,5rem); line-height:1.16 }
+  .intro { gap:.8rem; padding-block:1.2rem 0 }
+  .intro p { margin-top:.35rem }
+  .arena { padding-block:1rem }
+  .token { gap:1.4rem; padding:.25rem }
+  .name { gap:.4rem; font-size:1.1rem; justify-content:center }
+  .actions { margin-block:1.3rem 2rem; gap:.65rem }
+  .actions button { padding:.65rem .9rem; font-size:.93rem }
+  .notes { grid-template-columns:minmax(0,1fr); padding-bottom:.9rem }
+}
+@media (prefers-reduced-motion:reduce) {
+  .token .disc,.token:is(:hover,:focus-visible,:active):enabled .disc { transform:none; transition:none }
+}

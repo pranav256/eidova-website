@@ -1,0 +1,39 @@
+/* Hallmark · Eidova Meterbook · Sand Logic */
+/* Each glass conserves its sand when flipped part way through a run. */
+:root { --background:#ffffff; --surface:#f5f5f5; --ink:#141414; --muted:#515151; --rule:#757575; --action:#2a2a2a; --action-ink:#ffffff; --face:Arial,Helvetica,sans-serif; --sand:#ce8633; --mono:"Courier New",monospace; }
+@media(prefers-color-scheme:dark) { :root { --background:#141414; --surface:#1f1f1f; --ink:#ffffff; --muted:#b8b8b8; --rule:#888888; --action:#ffffff; --action-ink:#141414; color-scheme:dark;  } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0; background:var(--background); color:var(--ink); font:1rem/1.5 var(--face) }
+h1,h2,p,figure { margin:0 }
+h1,h2 { line-height:1.08; text-wrap:balance; overflow-wrap:break-word; font-weight:600 }
+button,input,select { color:inherit; min-height:2.85rem; font:inherit }
+button,summary,select { cursor:pointer }
+button,select { background:var(--surface); border:.08rem solid var(--rule); padding:.55rem .9rem }
+button:disabled { background:var(--background); color:var(--muted); border-style:dashed; cursor:default }
+button:enabled:active { transform:translateY(.08rem) }
+button:enabled:hover,summary:hover { text-decoration:underline; text-underline-offset:.2em }
+a { color:inherit; text-underline-offset:.22em; display:inline-flex; align-items:center; min-height:2.85rem }
+:focus-visible { outline:.18rem solid var(--action); outline-offset:.18rem }
+svg { display:block; max-width:100% }
+[hidden] { display:none }
+body { max-width:80rem; margin:auto; padding:0 5% }
+header { display:flex; justify-content:space-between; align-items:center; border-bottom:.08rem solid var(--rule); padding:1rem 0 }
+header b { font-size:1.5rem; letter-spacing:-.055em }
+main { display:grid; grid-template-columns:minmax(0,1.6fr) repeat(2,minmax(0,1fr)); gap:2rem; padding-block:3rem; align-items:center }
+h1 { font-weight:400; font-size:clamp(2.8rem,5.6vw,5.4rem); line-height:1; letter-spacing:-.055em; margin-bottom:1rem }
+#intro,#hint { max-width:33ch }
+#elapsed { font:600 clamp(2.5rem,5vw,5rem)/1.1 var(--mono); display:block; margin:2rem 0 .5rem; letter-spacing:-.075em }
+#hint { min-height:3.2rem }
+.actions { display:flex; gap:.75rem; flex-wrap:wrap; margin-top:1rem }
+button { border-radius:.35rem }
+#advance:enabled { background:var(--action); color:var(--action-ink) }
+.glass { text-align:center; padding:1rem 0; border-block:.08rem solid var(--rule) }
+svg { height:clamp(11rem,22vw,21rem); margin:auto; fill:var(--sand) }
+svg>path { fill:none; stroke:var(--ink); stroke-linecap:round; stroke-width:3 }
+.glass p { font-family:var(--mono); margin-block:1rem }
+#moves { grid-column:1/-1; display:grid; grid-template-columns:1fr 2fr; gap:1.25rem; padding:1.5rem 0; border-top:.08rem solid var(--rule) }
+ol { grid-column:1/-1; padding:0; list-style-position:inside; font-family:var(--mono); margin:0 }
+li { padding:.65rem; border-bottom:.08rem solid var(--rule) }
+@media(max-width:54rem) { main { grid-template-columns:repeat(2,minmax(0,1fr)); padding:1.25rem 0; gap:1.25rem } .clock { grid-column:1/-1 } #elapsed { margin-top:1rem } #hint { min-height:0 } #moves { grid-template-columns:1fr } .glass button { padding:.5rem; width:100% } }
+@media(max-width:31rem) { .glass button { font-size:.94rem } }
