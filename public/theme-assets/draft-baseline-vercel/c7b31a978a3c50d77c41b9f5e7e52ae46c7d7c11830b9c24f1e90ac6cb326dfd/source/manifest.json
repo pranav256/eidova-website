@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-vercel",
+  "title": "Eidova Vercel",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Parcel Desk",
+    "audience": "Museum registrars planning specimen storage",
+    "purpose": "Estimate the number of standard storage trays for a batch of rectangular boxes.",
+    "primaryAction": "Enter outside measurements and compare uniform packing orientations."
+  },
+  "design": {
+    "summary": "A ruled packing diagram fills one side of a black and white work surface. Each rectangle represents one physical specimen box.",
+    "composition": [
+      "Enter the box dimensions on the left and compare the two rotations below the drawing.",
+      "Read capacity, tray count and last tray use in a single line beneath both panels.",
+      "The host pairs its preview with an inset action panel, uses squared controls and a tightly ruled catalog grid, and lays out related details as an inventory strip."
+    ],
+    "typography": {
+      "body": "Geist,system-ui,sans-serif",
+      "display": "Geist,system-ui,sans-serif"
+    },
+    "palette": {
+      "background": "#fafafa",
+      "ink": "#171717",
+      "surface": "#fff",
+      "muted": "#404040",
+      "rule": "#d5d5d5",
+      "action": "#171717",
+      "actionInk": "#fff"
+    },
+    "materials": [
+      "Fine ruled grid",
+      "Outlined cartons",
+      "Ink and white paper"
+    ],
+    "useCases": [
+      "Museum registries",
+      "Collection storage",
+      "Simple packing calculators"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Parcel Desk | Museum tray planner"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "LICENSE.txt",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/geist-latin-400-normal.woff2",
+    "assets/geist-latin-500-normal.woff2",
+    "assets/geist-latin-600-normal.woff2",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "appearance.js",
+    "eidova.css",
+    "fonts.css",
+    "index.html",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/fontsource-geist-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "script.js",
+    "styles.css",
+    "tokens.css"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/geist-latin-400-normal.woff2",
+      "assets/geist-latin-500-normal.woff2",
+      "assets/geist-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original writing, diagrams and code",
+    "license": "MIT for authored work, OFL-1.1 for fonts",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "appearance.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-templates/draft-baseline-vercel",
+        "license": "MIT for the draft with original terms retained in licenses/original",
+        "files": [
+          "fonts.css",
+          "tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/fontsource-geist-LICENSE.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/original/LICENSE",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt"
+        ],
+        "note": "Vercel draft modes extracted from src/catalog-themes.json. Retained Inter assets and notices accompany the loaded Geist faces."
+      },
+      {
+        "source": "@fontsource/geist 5.3.0",
+        "license": "OFL-1.1",
+        "files": [
+          "assets/geist-latin-400-normal.woff2",
+          "assets/geist-latin-500-normal.woff2",
+          "assets/geist-latin-600-normal.woff2"
+        ],
+        "notices": [
+          "licenses/fontsource-geist-LICENSE.txt"
+        ],
+        "note": "Latin weights from the matching local dependency."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/geist-latin-400-normal.woff2",
+        "author": "The Geist Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/fontsource-geist-LICENSE.txt", "source": "@fontsource/geist/files/geist-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/geist-latin-500-normal.woff2",
+        "author": "The Geist Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/fontsource-geist-LICENSE.txt", "source": "@fontsource/geist/files/geist-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/geist-latin-600-normal.woff2",
+        "author": "The Geist Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/fontsource-geist-LICENSE.txt", "source": "@fontsource/geist/files/geist-latin-600-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-baseline-vercel/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-baseline-vercel/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-baseline-vercel/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/fontsource-geist-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt"
+    ],
+    "redistributionNotes": "Preserve the listed notices with Parcel Desk. The illustrations and interaction code are original to this edition."
+  }
+}
