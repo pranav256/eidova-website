@@ -1,0 +1,46 @@
+.site-theme-frame[data-site-theme='spotify'] {
+  --site-background:#f5f5f5; --site-surface:#fff; --site-ink:#121212; --site-muted:#4d4d4d; --site-rule:#a5a5a5; --site-action:#1ed760; --site-action-ink:#000; --rail:#e6e6e6; --highlight:#09632a;
+  --site-font:'SpotifyMixUI','CircularSp','Helvetica Neue',Helvetica,Arial,sans-serif; --site-display:'SpotifyMixUITitle',var(--site-font); --font-sans:var(--site-font); --font-display:var(--site-display);
+  --background:var(--site-background); --foreground:var(--site-ink); --card:var(--site-surface); --muted-foreground:var(--site-muted); --border:var(--site-rule); --primary:var(--site-action); --primary-foreground:var(--site-action-ink); --ring:var(--site-ink);
+  --site-section-gap:clamp(1.125rem,2.5vw,2.5rem); --site-gutter:clamp(1rem,2.75vw,3rem);
+}
+.site-theme-frame[data-site-theme='spotify'][data-appearance='dark'] { --site-background:#121212; --site-surface:#181818; --site-ink:#fff; --site-muted:#b3b3b3; --site-rule:#4d4d4d; --rail:#1f1f1f; --highlight:#1ed760 }
+@media(prefers-color-scheme:dark) {
+  .site-theme-frame[data-site-theme='spotify'][data-appearance='system'] { --site-background:#121212; --site-surface:#181818; --site-ink:#fff; --site-muted:#b3b3b3; --site-rule:#4d4d4d; --rail:#1f1f1f; --highlight:#1ed760 }
+}
+.site-theme-frame[data-site-theme='spotify'] .site-theme-header { background:var(--rail); border:0 }
+.site-theme-frame[data-site-theme='spotify'] .site-theme-header > header { position:static; padding:1rem 0 }
+.site-theme-frame[data-site-theme='spotify'] .header-inner { gap:1rem; flex-wrap:wrap }
+.site-theme-frame[data-site-theme='spotify'] .desktop-navigation a { font-weight:700; border-radius:2rem; padding:.5rem .875rem }
+.site-theme-frame[data-site-theme='spotify'] .desktop-navigation a[aria-current='page'] { color:var(--site-action-ink); background:var(--site-action); text-decoration:none }
+.site-theme-frame[data-site-theme='spotify'] .site-theme-controls { border-top:.0625rem solid var(--site-rule); padding:1rem 0 }
+.site-theme-frame[data-site-theme='spotify'] .site-theme-control-actions { display:flex; align-items:start; flex-wrap:wrap; gap:.75rem }
+.site-theme-frame[data-site-theme='spotify'] .site-theme-main { max-width:95rem; margin-inline:auto; padding:var(--site-section-gap) var(--site-gutter); display:grid; grid-template-columns:minmax(0,1fr); gap:var(--site-section-gap); align-items:start }
+.site-theme-frame[data-site-theme='spotify'] .site-theme-hero { max-width:none; border:0; background:var(--site-surface); padding:var(--site-section-gap); border-radius:.5rem }
+.site-theme-frame[data-site-theme='spotify'] h1 { font:700 clamp(2.25rem,4.5vw,4.5rem)/1 var(--site-display); letter-spacing:-.055em }
+.site-theme-frame[data-site-theme='spotify'] .home-hero { padding:0; min-height:0; grid-template-columns:minmax(0,1fr); gap:var(--site-section-gap) }
+.site-theme-frame[data-site-theme='spotify'] .theme-wall { margin:0; height:20rem; min-height:0; overflow:clip; border-radius:.375rem }
+.site-theme-frame[data-site-theme='spotify'] .home-stats { grid-template-columns:repeat(auto-fit,minmax(min(10rem,100%),1fr)); gap:.5rem; padding:0; border:0 }
+.site-theme-frame[data-site-theme='spotify'] .home-stats > div { padding:1rem; background:var(--rail); border:0; border-radius:.375rem }
+.site-theme-frame[data-site-theme='spotify'] .home-stats dd { font-size:clamp(1.625rem,3vw,3rem); color:var(--highlight) }
+.site-theme-frame[data-site-theme='spotify'] :is(.lustre-editions,[aria-label='Theme catalog'] > ul) { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(16rem,100%),1fr)); gap:1rem }
+.site-theme-frame[data-site-theme='spotify'] :is(.lustre-edition,[aria-label='Theme catalog'] > ul > li) { background:var(--site-surface); padding:1rem; border-radius:.375rem }
+.site-theme-frame[data-site-theme='spotify'] [aria-label='Theme catalog'] figure { margin:0; border-radius:.375rem; overflow:clip }
+.site-theme-frame[data-site-theme='spotify'] .site-theme-secondary { padding:var(--site-section-gap); background:var(--rail); border-radius:.5rem }
+.site-theme-frame[data-site-theme='spotify'] .docs-layout { display:grid; grid-template-columns:minmax(0,1fr); gap:2rem }
+.site-theme-frame[data-site-theme='spotify'] .docs-navigation { display:flex; flex-wrap:wrap; gap:.75rem; border:0; padding:0; position:static }
+.site-theme-frame[data-site-theme='spotify'] .site-theme-footer { background:var(--site-surface); border-top:0; padding:var(--site-section-gap) var(--site-gutter) }
+.site-theme-frame[data-site-theme='spotify'] .footer-top { grid-template-columns:repeat(auto-fit,minmax(min(12rem,100%),1fr)); gap:1.5rem }
+.site-theme-frame[data-site-theme='spotify'] .footer-statement { grid-column:1 / -1; font-weight:700; font-size:1.5rem }
+@media(min-width:68rem) {
+  .site-theme-frame[data-site-theme='spotify'] { grid-template-columns:16rem minmax(0,1fr); align-items:stretch }
+  .site-theme-frame[data-site-theme='spotify'] .site-theme-header { padding:1.25rem }
+  .site-theme-frame[data-site-theme='spotify'] .site-theme-control-actions { flex-direction:column }
+  .site-theme-frame[data-site-theme='spotify'] .home-hero { grid-template-columns:minmax(0,.8fr) minmax(0,1.15fr); align-items:center }
+  .site-theme-frame[data-site-theme='spotify'] .home-hero-copy { grid-column:2; grid-row:1 }
+  .site-theme-frame[data-site-theme='spotify'] .theme-wall { grid-column:1; grid-row:1; height:auto; aspect-ratio:1 }
+}
+@media(min-width:83rem) {
+  .site-theme-frame[data-site-theme='spotify']:is([data-page='detail'],[data-page='setup']) .site-theme-main:has(.site-theme-secondary) { grid-template-columns:minmax(0,1.75fr) minmax(18rem,1fr) }
+  .site-theme-frame[data-site-theme='spotify']:is([data-page='detail'],[data-page='setup']) .site-theme-hero { grid-column:1 / -1 }
+}

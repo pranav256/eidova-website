@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-veil-reveal",
+  "title": "Eidova Veil Reveal",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Reedwatch",
+    "audience": "New coastal birdwatchers and families learning shorebird identification",
+    "purpose": "Compare shorebird feeding places as a tidal channel fills and record a tally for a single visit.",
+    "primaryAction": "Move the water level slider to reveal the feeding grounds, then count the species you see."
+  },
+  "design": {
+    "summary": "A frosted observation panel overlooks Saltwick Sound. The water rises across a drawn mudflat while three shorebirds return as identification plates below the scene.",
+    "composition": [
+      "A centered field guide title opens onto a single estuary scene.",
+      "At narrow widths the tide controls sit beneath the view.",
+      "Three bird plates lead to an independent tally with one row per species.",
+      "Eidova pairs a glazed introduction with a wall of previews and sets the Docs directory above the reading column."
+    ],
+    "typography": {
+      "body": "Inter regular with medium controls",
+      "display": "Quiet Inter headings with close tracking"
+    },
+    "palette": {
+      "paper": "#eef0e9",
+      "reed": "#23322e",
+      "mist": "#d8e1d3",
+      "action": "#203e34",
+      "dusk": "#10191a"
+    },
+    "materials": [
+      "Soft raised rim",
+      "Frosted reading surface",
+      "Diagonal grooves on field plates"
+    ],
+    "useCases": [
+      "Coastal interpretation guides",
+      "Interactive habitat lessons",
+      "Nature reserve sighting books"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Reedwatch | Birds of Saltwick Sound"
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "eidova.css",
+    "fonts.css",
+    "index.html",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "sound.css",
+    "tokens.css",
+    "watch.js"
+  ],
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted original website, illustrations and structural adapter)",
+    "license": "MIT for original work, OFL-1.1 for Inter and separate retained notices",
+    "authored": [
+      "DESIGN.md",
+      "README.md",
+      "eidova.css",
+      "index.html",
+      "sound.css",
+      "watch.js"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-templates/draft-veil-reveal",
+        "license": "MIT and SIL Open Font License 1.1",
+        "files": [
+          "assets/inter-latin-400-normal.woff2",
+          "assets/inter-latin-500-normal.woff2",
+          "assets/inter-latin-600-normal.woff2",
+          "fonts.css",
+          "tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/original/LICENSE",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt"
+        ],
+        "note": "The initial light and dark token blocks from theme-lab/kit/veil-reveal.css are preserved alongside the bundled Inter files and historical notices."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "@fontsource/inter 5.3.0",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "@fontsource/inter 5.3.0",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "@fontsource/inter 5.3.0",
+        "notice": "licenses/Inter-LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt"
+    ],
+    "redistributionNotes": "Keep the supplied license files and attribution with the source. All artwork is original inline vector art."
+  }
+}

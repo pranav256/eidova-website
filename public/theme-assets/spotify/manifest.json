@@ -1,0 +1,113 @@
+{
+  "id": "spotify",
+  "title": "Spotify",
+  "classification": "system",
+  "status": "implemented",
+  "revision": "10cd692e7fbd7ee74d4965b3a59851c73b38e1a6b621f7cf3508f5f7b2b2ca9d",
+  "concept": {
+    "name": "Beat Orchard",
+    "audience": "Musicians sketching a percussion loop in the browser",
+    "purpose": "Build short beats, hear edits in real time and compare rhythmic patterns.",
+    "primaryAction": "Edit a step and play the loop."
+  },
+  "design": {
+    "summary": "The record sleeve doubles as a circular score. Green steps on charcoal keep the music controls distinct from the bright artwork.",
+    "composition": [
+      "A generative cover faces an eight-step instrument, tempo slider and playback controls.",
+      "The pattern rack keeps three tracks within reach above a compact playing guide.",
+      "Eidova uses a side navigation rail, a square theme wall, compact edition shelves and a separate action column on wide detail pages."
+    ],
+    "typography": {
+      "body": "System sans-serif fallbacks from the supplied music kit",
+      "display": "Bold compact pattern titles with tight tracking"
+    },
+    "palette": {
+      "ground": "#121212",
+      "panel": "#181818",
+      "control": "#1f1f1f",
+      "active": "#1ed760",
+      "secondary": "#b3b3b3"
+    },
+    "materials": [
+      "Charcoal control surface",
+      "Printed record sleeves",
+      "Green sequencer pads"
+    ],
+    "useCases": [
+      "Music workshops",
+      "Interactive record catalogs",
+      "Loop creation tools"
+    ]
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted instrument, cover artwork and adapter",
+    "license": "MIT for authored work. Retained token source carries the supplied OpenDesign terms.",
+    "authored": [
+      "index.html",
+      "script.js",
+      "styles.css",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "OpenDesign curated Spotify design-system tokens",
+        "license": "Apache-2.0-labelled catalog terms with modified sections 6 and 9",
+        "files": [
+          "original/spotify-tokens.css"
+        ],
+        "notices": [
+          "licenses/Catalog-Apache.txt",
+          "NOTICE.txt"
+        ],
+        "note": "Exact source tokens retained. Live sizes use relative units. Font family names use local fallbacks. No commercial recordings or proprietary font files are included."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "licenses/Catalog-Apache.txt"
+    ],
+    "redistributionNotes": "Preserve the supplied catalog license and token attribution alongside the original instrument license."
+  },
+  "inherited": {
+    "kind": "design-systems",
+    "sourcePath": "content/eidova/design-systems/spotify",
+    "sourceUri": "design://eidova/design-systems/spotify",
+    "sourceTokenUri": "design://eidova/design-systems/spotify/files/tokens.css",
+    "origin": "bundled",
+    "revision": null,
+    "fileCount": 41,
+    "bytes": 430269,
+    "license": "Apache-2.0",
+    "licensePaths": [
+      "LICENSE"
+    ],
+    "componentSource": "minimal-light",
+    "sourcePalettePath": "../eidova-website/src/catalog-themes.json#/spotify",
+    "baselineDraftId": "draft-baseline-spotify"
+  },
+  "manifestPath": "content/website-artifacts/10cd692e7fbd7ee74d4965b3a59851c73b38e1a6b621f7cf3508f5f7b2b2ca9d/manifest.json",
+  "manifestUrl": "/theme-assets/spotify/10cd692e7fbd7ee74d4965b3a59851c73b38e1a6b621f7cf3508f5f7b2b2ca9d/manifest.json",
+  "previewUrl": "/theme-assets/spotify/10cd692e7fbd7ee74d4965b3a59851c73b38e1a6b621f7cf3508f5f7b2b2ca9d/source/index.html",
+  "downloadUrl": "/theme-assets/spotify/10cd692e7fbd7ee74d4965b3a59851c73b38e1a6b621f7cf3508f5f7b2b2ca9d/source.tar.gz",
+  "siteTheme": {
+    "id": "spotify",
+    "title": "Spotify",
+    "revision": "10cd692e7fbd7ee74d4965b3a59851c73b38e1a6b621f7cf3508f5f7b2b2ca9d",
+    "layout": "studio",
+    "css": "/theme-assets/spotify/10cd692e7fbd7ee74d4965b3a59851c73b38e1a6b621f7cf3508f5f7b2b2ca9d/source/eidova.css",
+    "fonts": [],
+    "status": "original"
+  },
+  "screenshots": [],
+  "verification": {
+    "integrity": "passed",
+    "standalone": "unreviewed",
+    "eidova": "unreviewed",
+    "humanApproved": false
+  }
+}

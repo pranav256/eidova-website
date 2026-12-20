@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>Beat Orchard | Percussion loops</title>
+   <meta name="description" content="Build and play short percussion loops, compare three patterns and tune each step in Beat Orchard.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+  <header><a href="#top" class="brand"><svg viewBox="0 0 38 38" width="38" height="38" aria-hidden="true" fill="currentColor"><circle cx="12" cy="25" r="11"/><circle cx="29" cy="24" r="8"/><path d="M21 18Q2 18 5 2q16-1 16 16ZM23 17Q21 5 36 4q0 13-13 13Z"/></svg>Beat Orchard</a><nav aria-label="Studio"><a href="#patterns">Patterns</a><a href="#guide">How to play</a></nav></header>
+  <main>
+    <section class="player" aria-labelledby="name">
+      <svg id="sleeve" viewBox="0 0 400 400" role="img" aria-label="An orange record inside a square print. Three rings mark the active drum hits.">
+        <defs>
+          <pattern id="rays" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-38)"><path d="M0 0v12" stroke="#281633" stroke-width="4"/></pattern>
+          <clipPath id="disc"><circle cx="200" cy="200" r="178"/></clipPath>
+        </defs>
+        <path fill="#ffbc8d" d="M0 0h400v400H0z"/><path fill="url(#rays)" d="M0 0h400v400H0z"/>
+        <g clip-path="url(#disc)"><path fill="#fa582b" d="M0 0h400v400H0z"/><path fill="#ed396d" d="M-50 0h190q0 260 305 243v180H-50Z"/><path fill="#281633" d="M62 46q188 70 289 341H0Z"/><path fill="#ffe2bf" d="M0 164q131 9 176 87t224 63v86H0z"/></g>
+        <g fill="none" stroke="#ffe9d4" opacity=".55"><circle cx="200" cy="200" r="136"/><circle cx="200" cy="200" r="102"/><circle cx="200" cy="200" r="68"/></g>
+        <g id="hits" stroke="#281633" stroke-width="3"></g>
+        <circle cx="200" cy="200" r="38" fill="#e8fa81"/><circle cx="200" cy="200" r="8" fill="#281633"/>
+      </svg>
+      <div class="desk">
+        <h1 id="name">Sidewalk</h1>
+        <p>Tap the squares to write a beat.</p>
+        <div id="pads" role="group" aria-label="Eight steps per drum"></div>
+        <div class="transport">
+          <button id="play" type="button" disabled>Play loop</button>
+          <label for="tempo">Tempo <output id="speed" for="tempo">96 bpm</output></label>
+          <input id="tempo" type="range" min="60" max="160" value="96" step="1">
+          <button id="reset" type="button">Reset beat</button>
+        </div>
+        <p id="status" role="status">Playback starts when you press play.</p>
+        <noscript>Enable JavaScript to edit and play this loop.</noscript>
+      </div>
+    </section>
+    <section id="patterns" aria-labelledby="library"><h2 id="library">Patterns</h2>
+      <div class="crate">
+        <button type="button" aria-pressed="true"><svg viewBox="0 0 60 60" aria-hidden="true"><path fill="#fa582b" d="M0 0h60v60H0z"/><path fill="#281633" d="M0 0q60 0 60 60H0Z"/><circle fill="#e8fa81" cx="21" cy="38" r="12"/></svg>Sidewalk <span>96 bpm</span></button>
+        <button type="button" aria-pressed="false"><svg viewBox="0 0 60 60" aria-hidden="true"><path fill="#a58afa" d="M0 0h60v60H0z"/><path fill="#302462" d="M0 24h60v12H0zm0 23h60v13H0Z"/><circle fill="#f9c768" cx="36" cy="23" r="15"/></svg>Low tide <span>72 bpm</span></button>
+        <button type="button" aria-pressed="false"><svg viewBox="0 0 60 60" aria-hidden="true"><path fill="#1f5253" d="M0 0h60v60H0z"/><path fill="#f8b6c9" d="M0 60 30 2l30 58Z"/><circle fill="#ff592c" cx="31" cy="42" r="13"/></svg>Rush hour <span>132 bpm</span></button>
+      </div>
+    </section>
+    <section id="guide"><h2>How to play</h2><div><p>Each row plays a different sound. Lit squares play from left to right, then the loop repeats. Change the tempo while you listen.</p><p>Switch patterns to keep separate edits during this visit. Reset beat restores the selected pattern. Reloading clears all edits.</p></div></section>
+  </main>
+  <footer><span>Beat Orchard percussion room</span><a href="#top">Back to player</a></footer>
+</body>
+</html>
