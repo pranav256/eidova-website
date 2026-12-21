@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cutline | Drum loop cutter</title>
+  <meta name="description" content="Trim a synthesized drum break one step at a time and keep a WAV copy of your loop.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header>
+    <a class="brand" href="#top"><svg viewBox="0 0 50 32" aria-hidden="true"><path d="M3 12v8m7-15v22M17 1v30M24 8v16m7-21v26m7-18v10m7-13v16"/></svg>Cutline</a>
+    <nav aria-label="Workspace"><a href="#cutter">Cutter</a><a href="#notes">Sound notes</a></nav>
+  </header>
+  <main>
+    <section id="cutter" aria-labelledby="title">
+      <div class="headline">
+        <div><h1 id="title">Cut a drum loop</h1><p>Choose a break and trim it to the beat.</p></div>
+        <label>Source break<select id="track"><option value="dock">Dock knock</option><option value="glass">Glass alley</option><option value="tilt">Tilt shift</option></select></label>
+      </div>
+      <noscript>Enable JavaScript to synthesize, trim and download the drums.</noscript>
+      <div class="deck">
+        <div class="readout"><span id="bpm">120 beats per minute</span><output id="range" for="start end"></output><span id="duration"></span></div>
+        <svg id="scope" viewBox="0 0 1024 240" preserveAspectRatio="none" role="img" aria-label="Waveform of the whole break. The bright region is the selected loop.">
+          <defs>
+            <pattern id="ticks" width="64" height="240" patternUnits="userSpaceOnUse"><path d="M.5 0v240M0 120h64M0 60h64M0 180h64"/></pattern>
+            <clipPath id="selection"><rect id="crop" width="768" height="240"/></clipPath>
+          </defs>
+          <rect width="1024" height="240" fill="url(#ticks)"/>
+          <path id="wave"/><g clip-path="url(#selection)"><rect width="1024" height="240" class="wash"/><use href="#wave"/></g>
+          <path id="pins"/>
+        </svg>
+        <div class="ruler" aria-hidden="true"><span>01</span><span>05</span><span>09</span><span>13</span></div>
+        <div class="markers">
+          <label>First step <output id="first" for="start"></output><input id="start" type="range" min="1" max="16" value="1"></label>
+          <label>Last step <output id="last" for="end"></output><input id="end" type="range" min="1" max="16" value="12"></label>
+        </div>
+      </div>
+      <div class="transport">
+        <button id="play" type="button">Play loop</button>
+        <button id="whole" type="button">Use all 16 steps</button>
+        <a id="save" download="cutline.wav">Save audio</a>
+      </div>
+      <p id="status" role="status"></p>
+      <audio loop preload="auto"></audio>
+    </section>
+    <section id="notes">
+      <h2>Sound notes</h2>
+      <div><h3>Three breaks</h3><p>Dock knock leaves space around the kick. Glass alley puts a high bell on the offbeat. Tilt shift packs the last beat with short taps.</p></div>
+      <div><h3>Finding the cut</h3><p>Each step lasts a sixteenth note. Use the arrow keys on either slider to change one step. Trimming stops playback so you can hear the new start.</p></div>
+      <div><h3>Take the sound</h3><p>The drums are synthesized here. Tempo is shown in beats per minute (BPM). Save one pass as mono, 16-bit Waveform Audio (WAV) at 24 kHz. You can use the sounds in your own music.</p></div>
+    </section>
+  </main>
+  <footer><span>Cutline / Rhythm workshop</span><a href="#top">Back to cutter</a></footer>
+</body>
+</html>

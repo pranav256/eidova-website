@@ -1,0 +1,28 @@
+{
+  "schemaVersion":1,
+  "id":"plugin-examples-html-ppt-hermes-cyber-terminal",
+  "title":"Hermes Cyber Terminal",
+  "classification":"system",
+  "status":"implemented",
+  "concept":{"name":"Cutline","purpose":"Trim original synthesized drum breaks and save the selected sound as a WAV file.","audience":"Beat makers and students learning to edit samples","primaryAction":"Set first and last steps, audition a loop and save the audio"},
+  "design":{
+    "summary":"A full-width mint waveform doubles as a cutting guide. Amber markers show the selected interval while two native sliders keep every edit on a sixteenth note.",
+    "composition":["Source selector at the end of the title row","Full-width signal and beat ruler","Paired trim sliders","Playback and export strip","Sound notes and a Studio navigation rail on Eidova"],
+    "typography":{"body":"Geist, Helvetica and system sans-serif","display":"JetBrains Mono, SFMono-Regular and Menlo for timing and controls"},
+    "palette":{"ground":"#0a0c10","surface":"#12141a","ink":"#e4e2d8","active":"#7ed3a4","save":"#64dfdf","marker":"#e9c58a"},
+    "materials":["Matte black console","Fine divisions","Mint signal trace and amber trim marks"],
+    "useCases":["Music education","Sample editors","Linear signal inspection"]
+  },
+  "entrypoint":"index.html",
+  "pages":[{"path":"index.html","title":"Cutline | Drum loop cutter"}],
+  "files":["index.html","styles.css","script.js","eidova.css","README.md","DESIGN.md","LICENSE.txt","CATALOG.txt","open-design.json"],
+  "siteTheme":{"layout":"studio","css":"eidova.css","fonts":[]},
+  "documentation":{"setup":"README.md","design":"DESIGN.md"},
+  "provenance":{
+    "author":"Eidova contributors (AI-assisted)","license":"MIT",
+    "authored":["index.html","styles.css","script.js","eidova.css","README.md","DESIGN.md","LICENSE.txt"],
+    "upstream":[{"source":"OpenDesign Hermes Cyber Terminal plugin, retained system palette, typography and geometry","url":"https://github.com/nexu-io/open-design/tree/b4ec310921f49ae512de1f0a1f3a4e7ce3d05f2f/plugins/_official/examples/html-ppt-hermes-cyber-terminal","license":"MIT per plugin descriptor","files":["open-design.json"],"notices":["open-design.json","CATALOG.txt"],"note":"The catalog license is preserved separately with its supplied terms. The original presentation and components are excluded."}],
+    "assets":[],"retainedNotices":["open-design.json","CATALOG.txt","LICENSE.txt"],
+    "redistributionNotes":"Keep the plugin descriptor, catalog terms and MIT license. All percussion, waveform drawing and editing code are original."
+  }
+}

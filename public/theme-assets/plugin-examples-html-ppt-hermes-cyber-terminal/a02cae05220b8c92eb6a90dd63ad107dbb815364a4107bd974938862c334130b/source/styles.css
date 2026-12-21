@@ -1,0 +1,23 @@
+/* Hallmark | Hermes Cyber Terminal | Cutline | Live PCM waveform */
+/* Reserve the full width for the signal and keep the trim markers on its beat grid. */
+:root{color-scheme:dark;--bg:#0a0c10;--surface:#12141a;--text:#e4e2d8;--muted:#a8a6ae;--line:rgba(126,211,164,.32);--guide:rgba(126,211,164,.18);--tint:#7ed3a411;--mint:#7ed3a4;--cyan:#64dfdf;--amber:#e9c58a;--sans:'Geist',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;--mono:'JetBrains Mono',SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box}html,body{overflow-x:clip}body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.5 var(--sans);overflow-wrap:anywhere}
+header,main,footer{width:min(88rem,91%);margin:auto}
+header,footer,.headline,.readout,.transport,nav,.brand{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+header,footer{padding-block:1.1rem;border-bottom:.0625rem solid var(--line)}footer{border-top:.0625rem solid var(--line);border-bottom:0;color:var(--muted);font:.875rem var(--mono)}
+a{color:inherit;min-height:2.75rem;display:inline-flex;align-items:center;text-underline-offset:.32em}header a{text-decoration:none}a:hover{text-decoration:underline}
+.brand{font-size:1.4rem;letter-spacing:-.045em;font-weight:600;gap:.65rem}.brand svg{width:2.5rem;stroke-width:4;stroke:var(--mint)}nav{gap:2rem;font:.9rem var(--mono)}
+h1,h2,h3,p{margin:0;min-width:0}h1,h2{font-weight:500;line-height:1.04;letter-spacing:-.055em;overflow-wrap:break-word}h1{font-size:clamp(2.6rem,5.4vw,5.4rem)}h2{font-size:2rem}h3{font:1rem var(--mono);color:var(--mint)}p{color:var(--muted);margin-top:.6rem}
+.headline{margin:clamp(2rem,4vw,4rem) 0 1.8rem;align-items:end}.headline label{display:grid;gap:.4rem;font:.92rem var(--mono);color:var(--muted)}
+button,select,#save{font:1rem var(--mono);border:.0625rem solid var(--line);background:var(--surface);color:var(--text);border-radius:.25rem;min-height:3rem;padding:.8rem 1.2rem;cursor:pointer;text-decoration:none}
+button:hover,select:hover,#save:hover{border-color:var(--cyan);text-decoration:underline;text-underline-offset:.3em}:focus-visible{outline:.1875rem solid var(--amber);outline-offset:.25rem}
+.deck{border: .0625rem solid var(--line);background:var(--surface);border-radius:.375rem;padding:1rem clamp(.75rem,2vw,2rem);font:1rem var(--mono)}
+.readout{color:var(--mint);margin-bottom:1rem;gap:.5rem}#duration{color:var(--amber)}
+#scope{width:100%;height:clamp(10rem,21vw,18rem);display:block;background:var(--bg);color:var(--muted)}
+#ticks path{fill:none;stroke:var(--guide)}#wave{stroke:currentColor;stroke-width:2.6}#scope use{color:var(--mint)}.wash{fill:var(--tint)}#pins{stroke:var(--amber);stroke-width:2}
+.ruler{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));font-size:.82rem;color:var(--muted);padding-top:.5rem}
+.markers{display:grid;gap:clamp(1.2rem,5vw,5rem);grid-template-columns:repeat(2,minmax(0,1fr));margin-top:1.6rem}.markers label{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.25rem}.markers output{color:var(--amber)}input{accent-color:var(--mint);width:100%;margin:0;min-height:2.75rem;grid-column:1/-1;cursor:pointer}
+.transport{margin-top:1.5rem;justify-content:start}#save{margin-left:auto;color:var(--cyan)}#play{background:var(--mint);color:var(--bg);font-weight:600;min-width:10rem}
+#notes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2rem;margin-top:clamp(3rem,6vw,6rem);padding:2.5rem 0 4rem;border-top:.0625rem solid var(--line)}
+@media(max-width:54rem){#notes{grid-template-columns:repeat(2,minmax(0,1fr))}.transport{gap:.6rem}.readout{font-size:.875rem}}
+@media(max-width:38rem){header{gap:.1rem}nav{gap:1.25rem}.headline label{display:flex;align-items:center;justify-content:space-between;width:100%}select{padding:.55rem}#notes{grid-template-columns:minmax(0,1fr)}.markers{font-size:.9rem;gap:.8rem}.transport{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}#play,#save{min-width:0;width:100%;justify-content:center;padding:.8rem .4rem}.transport button:nth-child(2){grid-row:2;grid-column:1/-1}}
