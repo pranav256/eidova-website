@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-jesper-portfolio",
+  "title": "Eidova Field / Form",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "South Wall",
+    "audience": "Architects and courtyard designers",
+    "purpose": "Estimate the part of a paved yard shaded by a wall at a chosen sun elevation.",
+    "primaryAction": "Change wall height or sun angle to trace and quantify the shadow."
+  },
+  "design": {
+    "summary": "An architectural section pairs two measured inputs with a shadow diagram. Change the wall height or sun angle to see the shadow length and the percentage of courtyard paving in shade.",
+    "composition": [
+      "One large question introduces a measured garden cross-section.",
+      "Wall and sun sliders change a capped ten-metre ground shadow.",
+      "Eidova widens selected catalog entries and carries thin editorial rules through the docs and footer."
+    ],
+    "typography": {
+      "body": "Local Inter 400",
+      "display": "Local Inter 500 and 600"
+    },
+    "palette": {
+      "paper": "#f2f0e9",
+      "ink": "#202321",
+      "clay": "#8d4c27"
+    },
+    "materials": [
+      "Soft warm paper",
+      "Olive vegetation",
+      "Terracotta masonry"
+    ],
+    "useCases": [
+      "Courtyard planning",
+      "Passive solar lessons"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "South Wall · Courtyard study"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "NOTICE.txt",
+    "SETUP.md",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "eidova.css",
+    "fonts.css",
+    "index.html",
+    "licenses/Catalog.txt",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/Template-MIT.txt",
+    "script.js",
+    "styles.css"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "LICENSE",
+      "NOTICE.txt",
+      "SETUP.md",
+      "eidova.css",
+      "fonts.css",
+      "index.html",
+      "script.js",
+      "styles.css"
+    ],
+    "upstream": [
+      {
+        "source": "Eidova Field / Form design guidance by Pranav",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "licenses/Template-MIT.txt",
+          "NOTICE.txt"
+        ],
+        "note": "The standalone composition is new and does not use the photographed reference.",
+        "url": "https://recent.design/i/yr4qskh-jesper-landberg-portfolio"
+      },
+      {
+        "source": "Open Design catalog lineage",
+        "license": "Apache-2.0 as supplied in licenses/Catalog.txt",
+        "files": [],
+        "notices": [
+          "licenses/Catalog.txt"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "NOTICE.txt",
+      "licenses/Catalog.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/Template-MIT.txt",
+      "LICENSE"
+    ],
+    "redistributionNotes": "Keep the MIT notices, catalog terms and Inter license with the source and fonts."
+  }
+}

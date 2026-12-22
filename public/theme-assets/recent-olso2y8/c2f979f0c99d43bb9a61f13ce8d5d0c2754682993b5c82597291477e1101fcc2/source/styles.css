@@ -1,0 +1,36 @@
+:root { --night:#10151e; --ink:#edf1f7; --soft:#b9c0ce; --edge:#8797aa; --ice:#cbd7e6; --halo:#2a4e78; --mid:#1a324f; font:100%/1.55 Arial,sans-serif; color:var(--ink); background:var(--night); color-scheme:dark }
+* { box-sizing:border-box }
+[hidden] { display:none }
+body,figure,h1,h2,p,dl,dd { margin:0 }
+header,#browse:not([hidden]),#answers:not([hidden]) { display:flex; flex-wrap:wrap; gap:.75rem 1rem; justify-content:center; align-items:center }
+header { padding:1rem 5vw; border-bottom:.0625rem solid var(--mid) }
+header strong { margin-right:auto; font-size:1.375rem; letter-spacing:-.04em }
+button,a { display:inline-flex; align-items:center; justify-content:center; min-height:2.875rem; color:inherit; font:inherit; cursor:pointer }
+button { padding:.5rem 1.25rem; border:.0625rem solid var(--edge); border-radius:2rem; background:var(--night) }
+button:enabled:hover,#practice,#advance { background:var(--ice); color:var(--night) }
+button:disabled { cursor:default; color:var(--soft) }
+a { text-underline-offset:.25rem }
+:focus-visible { outline:.1875rem solid var(--ink); outline-offset:.25rem }
+#plate { padding:2rem 4vw 3rem; text-align:center; background:radial-gradient(ellipse at 50% 37%,var(--halo),var(--mid) 38%,var(--night) 75%) }
+h1,#count { font:1rem/1.5 'Courier New',monospace; color:var(--ice) }
+figure { --body:#ffd88a }
+figure[data-species=luna] { --body:#f2f3ce }
+figure[data-species=maple] { --body:#ffe983 }
+figure:not([data-species=io]) .io,figure:not([data-species=luna]) .luna,figure:not([data-species=maple]) .maple { display:none }
+svg { display:block; margin:1rem auto; width:min(100%,49rem); max-height:43vh }
+#name { margin:.5rem auto 1rem; font-size:clamp(2.625rem,6.2vw,6.375rem); font-weight:500; line-height:1.04; letter-spacing:-.065em }
+#clue { color:var(--soft); max-width:48ch; margin:0 auto 1.5rem; font-size:1.0625rem }
+#feedback:not(:empty) { margin:1rem auto }
+#key { width:min(90%,74rem); margin:auto; padding:3rem 0; border-top:.0625rem solid var(--edge) }
+#key h2 { font-size:clamp(2rem,3.5vw,3.125rem); font-weight:500; letter-spacing:-.045em }
+dl { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(16rem,100%),1fr)); gap:2rem; margin:1.5rem 0 }
+dt { font-weight:bold; border-top:.0625rem solid var(--edge); padding-top:1rem }
+dd { margin-top:.5rem; color:var(--soft); max-width:42ch }
+@media(max-width:34rem) {
+  header { gap:.25rem .875rem }
+  header strong { width:100%; text-align:center }
+  button { padding-inline:.875rem }
+  #plate { padding-top:1.5rem }
+  #name { font-size:clamp(2.25rem,10vw,3rem) }
+  #browse,#answers { gap:.625rem }
+}

@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-a85mqyr",
+  "title": "Eidova Cartridge Archive",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Parcel Byte",
+    "audience": "Beginning programmers learning sequences",
+    "purpose": "Program a cart to cross three crate-filled loading bays.",
+    "primaryAction": "Queue moves and run the cart to the striped depot."
+  },
+  "design": {
+    "summary": "Three tactile cartridge switches select a delivery puzzle on a four-by-four display. Queue moves and send the cart to the striped depot.",
+    "composition": [
+      "The cartridge bank changes level without discarding another route.",
+      "A green screen and command pad flank the puzzle.",
+      "Eidova pairs a Studio rail with framed preview and paired cartridge housings."
+    ],
+    "typography": {
+      "body": "Inter and system UI",
+      "display": "Bold system UI and monospace"
+    },
+    "palette": {
+      "paper": "#f3f1ec",
+      "ink": "#1b1d1a",
+      "lcd": "#d4dfa0"
+    },
+    "materials": [
+      "Chamfered plastic switches",
+      "Crossed crates",
+      "Striped depot"
+    ],
+    "useCases": [
+      "Logic puzzles",
+      "Introductory programming"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Parcel Byte · Cart puzzles"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "NOTICE.txt",
+    "SETUP.md",
+    "eidova.css",
+    "index.html",
+    "script.js",
+    "styles.css"
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "LICENSE",
+      "NOTICE.txt",
+      "SETUP.md",
+      "eidova.css",
+      "index.html",
+      "script.js",
+      "styles.css"
+    ],
+    "upstream": [
+      {
+        "source": "Eidova Cartridge Archive design guidance",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "LICENSE",
+          "NOTICE.txt"
+        ],
+        "note": "Cartridge Timeline inspired the tactile housings and warm neutral paper.",
+        "url": "https://recent.design/i/a85mqyr-mobile-portfolio-with-cartridge-timeline"
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Keep the MIT license and reference notice with the website."
+  }
+}

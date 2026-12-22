@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Parcel Byte · Cart puzzles</title><link rel="stylesheet" href="styles.css"><script defer src="script.js"></script></head>
+<body><header><strong>Parcel Byte</strong><details><summary>How to play</summary><p>Start at the bottom left. Add directions to reach the striped depot at the top right. A crate or a wall stops the run. Edit your sequence and try again.</p></details></header>
+<main><nav aria-label="Choose a cartridge"><button type="button" aria-pressed="true">01<br>Dock</button><button type="button" aria-pressed="false">02<br>Yard</button><button type="button" aria-pressed="false">03<br>Loft</button></nav>
+<section><h1>Deliver the parcel</h1><div id="board" role="img"></div><p>Striped square = depot · Brown = crate</p></section>
+<section class="pad"><h2>Route memory</h2><p>Choose up to 12 moves. Run starts from home.</p><div id="queue" aria-live="polite">Empty</div>
+<div class="arrows"><button type="button" aria-label="Up">↑</button><button type="button" aria-label="Left">←</button><button type="button" aria-label="Down">↓</button><button type="button" aria-label="Right">→</button></div>
+<div class="edit"><button type="button" id="undo">Undo</button><button type="button" id="clear">Clear</button><button type="button" id="run">Run</button></div><output aria-live="polite" aria-atomic="true"></output></section></main>
+<footer>Three cartridge puzzles · <a href="NOTICE.txt">Attribution and licenses</a></footer></body></html>

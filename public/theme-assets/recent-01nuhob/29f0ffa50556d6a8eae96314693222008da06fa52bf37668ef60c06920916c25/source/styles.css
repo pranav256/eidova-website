@@ -1,0 +1,48 @@
+:root {
+  --paper: #f4f3ef; --ink: #181817; --sheet: #fff; --soft: #64645f; --line: #91918e; --shade: #12120c12;
+  --font: Arial, Helvetica, sans-serif; --gutter: clamp(1rem, 5vw, 4rem);
+  font: 100%/1.45 var(--font); color: var(--ink); background: var(--paper);
+}
+* { box-sizing: border-box }
+html, body { overflow-x: clip }
+body { max-width: 83rem; margin: auto; padding-inline: var(--gutter) }
+header, footer, .mark, nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap }
+header, footer { padding-block: 1.5rem }
+button, a { color: inherit; font: inherit; cursor: pointer; min-height: 2.75rem; text-underline-offset: .25rem }
+a { display: inline-flex; align-items: center }
+.mark { font-size: 1.25rem; font-weight: bold; gap: .5rem; text-decoration: none; letter-spacing: -.05em }
+button { border: none; background: none }
+a:hover, nav button:hover { color: var(--soft) }
+:focus-visible { outline: .1875rem solid var(--ink); outline-offset: .375rem }
+.prints { position: absolute }
+section:first-of-type { text-align: center; min-height: 76svh; padding-block: clamp(2rem, 5vw, 4rem) 3rem }
+p,h1,h2 { margin: 0 }
+h1,h2 { min-width: 0; overflow-wrap: break-word; line-height: 1.05; letter-spacing: -.055em; font-weight: 400 }
+h1 { font-size: clamp(2.75rem, 6.25vw, 5.4rem); margin-block: .875rem; text-wrap: balance }
+h2 { font-size: 2rem }
+#step, #hint, footer { color: var(--soft) }
+#hint { font-size: clamp(1rem, 1.6vw, 1.25rem) }
+#choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.125rem, 6vw, 5rem); max-width: 51rem; margin: clamp(2rem, 5vw, 4rem) auto 1.75rem }
+#choices[hidden] { display: none }
+#choices button { padding: clamp(.5rem, 1.2vw, 1rem); background: var(--sheet); border-radius: .25rem; box-shadow: 0 1.5rem 3rem var(--shade), 0 .125rem .25rem var(--shade); transform: rotate(-4deg) }
+#choices button + button { transform: rotate(4deg) }
+#choices button:is(:hover,:focus-visible) { transform: rotate(0); outline: .125rem solid var(--ink); outline-offset: .25rem }
+#choices span { display: block; padding: 1rem 0 .5rem; font-size: clamp(1rem, 2vw, 1.375rem); letter-spacing: -.03em }
+svg { display: block }
+#choices svg, li svg { width: 100% }
+nav { justify-content: center }
+nav button { text-decoration: underline; padding-inline: 1rem }
+ol { max-width: 38rem; list-style: none; text-align: start; padding: 0; margin: 2rem auto 1rem }
+li { display: grid; grid-template-columns: min(25%,8rem) minmax(0, 1fr); align-items: center; gap: .375rem 1.25rem; padding-block: 1rem; border-top: .0625rem solid var(--line) }
+li svg { grid-row: 1 / 3 }
+li h2 { font-size: 1.5rem }
+#guide { padding-block: 2rem; display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit,minmax(min(19rem,100%),1fr)); border-block: .0625rem solid var(--line) }
+#guide p + p { margin-top: .875rem }
+@media(max-width:38rem) {
+  header, footer { padding-block: .75rem; gap: .5rem }
+  section:first-of-type { min-height: 0 }
+  #choices { max-width: 16rem; grid-template-columns: minmax(0,1fr); gap: 1.375rem }
+  #choices span { padding-block: .625rem .25rem }
+  #choices button:first-child { margin-right: 2rem }
+  #choices button + button { margin-left: 2rem }
+}

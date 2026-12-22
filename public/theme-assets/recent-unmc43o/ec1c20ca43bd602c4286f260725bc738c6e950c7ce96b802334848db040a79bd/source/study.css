@@ -1,0 +1,34 @@
+:root { --red:#f21e17; --ink:#181817; --paper:#f7f7f5; --line:#d8d8d4; --black:#090908; color-scheme:light }
+@media(prefers-color-scheme:dark) { :root { --paper:#171716; --ink:#f7f7f5; --line:#777773; color-scheme:dark } }
+* { box-sizing:border-box }
+body { background:var(--paper); color:var(--ink); margin:0; font:1rem/1.45 Arial,Helvetica,sans-serif }
+header,figcaption,footer { display:flex; gap:1rem; justify-content:space-between; align-items:center; flex-wrap:wrap; padding:1rem 5vw }
+header,output { font-size:.875rem; font-variant-numeric:tabular-nums }
+a { color:inherit; text-underline-offset:.3em; display:inline-flex; align-items:center; min-height:2.75rem }
+h1 { margin:1.25rem 0 0; line-height:.82; font-weight:500; text-align:center; font-size:clamp(3.5rem,20vw,22rem); letter-spacing:-.09em; padding-right:.08em; color:var(--red) }
+figure { margin:0; color:var(--black); background:var(--red) }
+svg { width:100%; display:block; fill:var(--black) }
+figcaption { background:var(--paper); color:var(--ink); border-bottom:.0625rem solid var(--line) }
+figcaption div { display:flex; align-items:center; gap:1rem; width:min(100%,40rem) }
+button,input { cursor:pointer; font:inherit; accent-color:var(--ink); min-height:2.75rem }
+button { color:inherit; border:0; padding:0; background:none }
+figcaption button { font-size:1.75rem; min-width:2.75rem; border:.0625rem solid currentColor }
+button:disabled { opacity:.4; cursor:default }
+button:enabled:hover { background:var(--ink); color:var(--paper) }
+input { flex:1; min-width:0; width:100%; margin:0 }
+:focus-visible { outline:.1875rem solid currentColor; outline-offset:.25rem }
+section { padding:4rem 5vw; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:2rem }
+h2 { margin:0; grid-column:1/-1; font:400 clamp(2.25rem,4vw,4rem)/1.15 Georgia,serif; letter-spacing:-.045em }
+article { border-top:.0625rem solid currentColor; padding-top:.75rem }
+article button { font-weight:bold; text-decoration:underline; text-underline-offset:.25em }
+p { margin:1rem 0 0; max-width:40ch }
+footer { padding-block:3rem; background:var(--red); color:var(--black) }
+footer p { margin:0; font:clamp(1.4rem,2.5vw,2.5rem)/1.15 Georgia,serif }
+footer a { font-weight:bold }
+@media(max-width:48rem) {
+  header span { display:none }
+  header { font-size:.75rem; gap:.25rem }
+  section { grid-template-columns:1fr; padding-block:2.5rem }
+  figure { padding-top:2rem }
+  figcaption div { gap:.65rem }
+}

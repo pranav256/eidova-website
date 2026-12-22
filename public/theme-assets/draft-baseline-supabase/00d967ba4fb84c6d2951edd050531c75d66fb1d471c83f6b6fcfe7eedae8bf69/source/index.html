@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Quiet Hour | Recurring job planner</title>
+  <meta name="description" content="Plan a daily report export around two recurring jobs. See overlapping start times and find the quietest hour in this local schedule simulator.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+  <header>
+    <a href="#top" class="logo"><svg aria-hidden="true" viewBox="0 0 48 44" width="40" height="38" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"><path d="M0 24h9l6-19 9 35 8-27 5 11h11"/></svg>Quiet Hour</a>
+    <nav aria-label="Schedule"><a href="#planner">Planner</a><a href="#runs">Run list</a><a href="#model">How it works</a></nav>
+    <button type="button" id="appearance" aria-pressed="false">Light mode</button>
+  </header>
+  <main>
+    <section id="planner" aria-labelledby="heading">
+      <div class="intro"><div><p class="meta">Recurring job planner</p><h1 id="heading">Find a quiet hour<br>for your <em>export.</em></h1></div>
+        <svg class="signal" aria-hidden="true" viewBox="0 0 420 180" fill="none">
+          <defs>
+            <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="currentColor" opacity=".48"/></pattern>
+            <path id="wave" d="M0 102H52L75 83 88 102H122L175 12 196 102 243 63 269 102H297L330 47 354 102H420"/>
+          </defs>
+          <path fill="url(#dots)" d="M0 0h420v180H0z"/>
+          <g stroke="currentColor" stroke-width="1.7"><use href="#wave" y="65" opacity=".16"/><use href="#wave" y="52" opacity=".3"/><use href="#wave" y="39" opacity=".48"/><use href="#wave" y="26" opacity=".62"/><use href="#wave" y="13" opacity=".8"/><use href="#wave"/></g>
+          <g fill="currentColor"><circle cx="175" cy="12" r="6"/><circle cx="330" cy="47" r="5"/></g>
+        </svg>
+      </div>
+      <p class="lead">Check for clashes with backups and indexing.</p>
+      <div class="console">
+        <div class="controls">
+          <label>Export interval<select id="interval"><option value="3">Every 3 hours</option><option value="4">Every 4 hours</option><option value="6" selected>Every 6 hours</option><option value="8">Every 8 hours</option><option value="12">Every 12 hours</option><option value="24">Once a day</option></select></label>
+          <label>First run (UTC)<select id="start"></select></label>
+          <button id="suggest" type="button">Find quietest start</button>
+        </div>
+        <div class="timeline">
+          <div class="report" role="status" aria-atomic="true"><strong id="total"></strong><p id="detail"></p></div>
+          <div class="key"><h2>Daily schedule</h2><span>One block per hour · UTC</span></div>
+          <div id="chart" aria-hidden="true"></div>
+          <noscript>Enable JavaScript to compare job times.</noscript>
+        </div>
+      </div>
+      <p class="scope">Local simulation. Your changes stay on this page.</p>
+    </section>
+    <section id="runs" aria-labelledby="list-title">
+      <div><h2 id="list-title">Run list</h2><p>Every start time in a 24-hour cycle.</p><button id="reset" type="button">Reset schedule</button></div>
+      <dl>
+        <div><dt>Backup</dt><dd id="backup"></dd></div>
+        <div><dt>Index</dt><dd id="index"></dd></div>
+        <div><dt>Export</dt><dd id="export"></dd></div>
+        <div><dt>Clashes</dt><dd id="clashes"></dd></div>
+      </dl>
+    </section>
+    <section id="model" aria-labelledby="explain">
+      <h2 id="explain">How it works</h2>
+      <div>
+        <details open><summary>What counts as a clash?</summary><p>Each job occupies one hour. Backups start at midnight and repeat every six hours. Indexing starts at 01:00 and repeats every eight hours. A clash occurs when an export starts in an occupied hour.</p></details>
+        <details><summary>How does the planner choose a time?</summary><p>It tries every possible first hour within the interval and counts clashes over the full day. The earliest hour wins a tie. With a three-hour interval, every option meets another job at least once.</p></details>
+        <details><summary>Why use UTC?</summary><p>Coordinated Universal Time gives the model 24 equal hours each day. Convert the result to your own time zone before using it elsewhere.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer><span>Quiet Hour · Sample workloads</span><a href="#top">Back to planner ↑</a></footer>
+</body>
+</html>

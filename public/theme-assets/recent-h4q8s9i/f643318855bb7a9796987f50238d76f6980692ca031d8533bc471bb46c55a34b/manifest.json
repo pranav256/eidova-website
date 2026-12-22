@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-h4q8s9i",
+  "title": "Eidova Playform Studio",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Mosslight Reading Room",
+    "audience": "Readers browsing a small poetry imprint",
+    "purpose": "Read three poems and write a private note for each in this page until reload.",
+    "primaryAction": "Open a poem and write a note. Notes stay with each poem while you switch between them and disappear on reload."
+  },
+  "design": {
+    "summary": "A forest-framed poetry reading room pairs one leaf-shaped folio with short poems and a reader's response slips.",
+    "composition": [
+      "A large poem and discrete author note occupy the paper center inside a pale forest surround.",
+      "Previous and next page controls move the reading sequence. Each poem keeps its own note in this page until reload.",
+      "Eidova reads as one centered page set in a moss frame. Catalog entries are quiet folios in two offset reading columns."
+    ],
+    "typography": {
+      "body": "Arial for marginalia",
+      "display": "Georgia for long-line verse"
+    },
+    "palette": {
+      "Forest": "#e7ebe7",
+      "Paper": "#ffffff",
+      "Ink": "#171a18",
+      "Muted": "#7f8580",
+      "Line": "#dedfdc"
+    },
+    "materials": [
+      "Layered green edges frame uncoated white paper.",
+      "A hairline border separates poem from field notes."
+    ],
+    "useCases": [
+      "Poetry journals",
+      "Writing workshops",
+      "Literary archives"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Mosslight Reading Room | Small Hours"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 944,
+      "sha256": "83c7bdba7f26c55aa148254b814c5aeb6dd2e98fb513af78640f6d6fd49aecb5",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "SETUP.md",
+      "bytes": 433,
+      "sha256": "cd3c87df04a587adf66e4c04e4109e24fb5ec69d4810a64a6feafc4cd46850a2",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 6108,
+      "sha256": "225822cb16ca2a5bc6e9b0e24f5b0eaefb0e8d001f296274070cb610de6ebd3b",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 6029,
+      "sha256": "21c4dc14271184839ac7984ff65bd1392e33b28d27a4035f4c4af72f656154b0",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2693,
+      "sha256": "6595306a1181f383838442f7ec84666f1d50cd93c6b72cf19c76b792b69ae08c",
+      "mimeType": "application/json",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original artwork, site and adapter",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "eidova.css",
+      "SETUP.md",
+      "DESIGN.md",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/recent-h4q8s9i",
+        "license": "MIT",
+        "files": [],
+        "notices": [],
+        "note": "Retained palette and type direction. Original composition, artwork, interactions and writing."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE.txt"
+    ],
+    "redistributionNotes": "Original work under MIT. Keep LICENSE.txt with the package; retained material remains under its own terms."
+  },
+  "revision": "f643318855bb7a9796987f50238d76f6980692ca031d8533bc471bb46c55a34b",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 6410,
+    "sha256": "2ea009569e9619fa223cda30a74d61f3eb8f17d0fee66ee77b1e6d45c0fcc46a",
+    "mimeType": "application/gzip"
+  }
+}

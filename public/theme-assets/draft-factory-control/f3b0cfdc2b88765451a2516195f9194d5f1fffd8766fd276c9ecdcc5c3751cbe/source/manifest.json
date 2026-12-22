@@ -1,0 +1,36 @@
+{
+  "schemaVersion":1,
+  "id":"draft-factory-control",
+  "title":"Eidova Factory Control",
+  "classification":"website",
+  "status":"implemented",
+  "concept":{"name":"Selvedge Works","purpose":"Show how a punched repeat controls a woven surface and let learners save a cloth design.","audience":"Textile students and workshop visitors","primaryAction":"Edit a six-by-six punch card and save the resulting pattern"},
+  "design":{
+    "summary":"A steel loom feeds patterned cloth over a roller beside a working punch card. Every hole changes the thread direction across the full width of the cloth.",
+    "composition":["Workshop heading and instruction","Front elevation on a drawing grid","Punch card and thread controls","Textile notes","Joined workbench and controls on Eidova"],
+    "typography":{"body":"Inter 400 and 500","display":"Inter 500 headings and 600 actions"},
+    "palette":{"paper":"#f5f3ee","surface":"#fffefa","ink":"#202328","orange":"#b64a1d","violet":"#8e72d4","blue":"#427c9d"},
+    "materials":["Polished rollers","Warp threads","Perforated switches","Gridded drafting surface"],
+    "useCases":["Textile workshops","Museum interactives","Pattern design tools"]
+  },
+  "entrypoint":"index.html",
+  "pages":[{"path":"index.html","title":"Selvedge Works | Pattern loom"}],
+  "files":["index.html","styles.css","script.js","eidova.css","README.md","DESIGN.md","NOTICE.txt","LICENSE.txt","licenses/Template-MIT.txt","licenses/Catalog-Apache.txt","fonts.css","licenses/Inter-LICENSE.txt","assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2"],
+  "siteTheme":{"layout":"atlas","css":"eidova.css","fonts":["assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2"]},
+  "documentation":{"setup":"README.md","design":"DESIGN.md"},
+  "provenance":{
+    "author":"Eidova contributors (AI-assisted)","license":"MIT",
+    "authored":["index.html","styles.css","script.js","eidova.css","README.md","DESIGN.md","NOTICE.txt","LICENSE.txt"],
+    "upstream":[
+      {"source":"Pranav, Factory Control materials. Recorded visual reference by Hugo Juteau.","url":"https://recent.design/i/ghuhuwu-factory-automation-interface","license":"MIT","files":["fonts.css"],"notices":["licenses/Template-MIT.txt"],"note":"Light and dark palette roles adapted in styles.css and eidova.css."},
+      {"source":"Open Design catalog lineage","license":"Apache-2.0-labelled supplied terms with modified sections 6 and 9","files":[],"notices":["licenses/Catalog-Apache.txt","NOTICE.txt"]}
+    ],
+    "assets":[
+      {"path":"assets/inter-latin-400-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt","source":"https://github.com/rsms/inter"},
+      {"path":"assets/inter-latin-500-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt","source":"https://github.com/rsms/inter"},
+      {"path":"assets/inter-latin-600-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt","source":"https://github.com/rsms/inter"}
+    ],
+    "retainedNotices":["licenses/Catalog-Apache.txt","licenses/Template-MIT.txt","NOTICE.txt","licenses/Inter-LICENSE.txt", "LICENSE.txt"],
+    "redistributionNotes":"Preserve the MIT, supplied catalog and Inter licenses. The inline machine artwork and exported thread pattern are original MIT work."
+  }
+}

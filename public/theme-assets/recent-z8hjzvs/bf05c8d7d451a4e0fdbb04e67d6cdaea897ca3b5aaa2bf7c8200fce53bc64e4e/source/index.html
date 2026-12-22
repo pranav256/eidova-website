@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Dig Below | Match the field note</title>
+    <meta name="description" content="Match a loose excavation note to its recorded context using an observation from the Mill Lane field notebook.">
+  <link rel="stylesheet" href="ledger.css"><script defer src="strata.js"></script>
+</head>
+<body id="top">
+  <header>
+    <a class="brand" href="#top"><svg viewBox="0 0 44 39" width="42" aria-hidden="true"><path d="m1 11 21-10 21 10-21 10zM1 19l21 10 21-10M1 27l21 10 21-10" fill="none" stroke="currentColor" stroke-width="2"/></svg>Dig Below</a>
+    <p>Field notebook<br>Mill Lane · Trench 04</p>
+    <nav aria-label="Notebook"><a href="#case">01 / Case note</a><a href="#records">02 / Context records</a><a href="#conclusion">03 / Recorded conclusion</a></nav>
+    <p class="credit">A fictional excavation for students of archaeology.</p>
+  </header>
+  <main>
+    <section id="case" aria-labelledby="case-title">
+      <h1 id="case-title">Match the field note.</h1>
+      <p>Which context does this note belong to? Use a recorded observation to support your choice.</p>
+      <blockquote><p>“A roof-tile fragment lay among brick and mortar.”</p><footer>Loose note · Mill Lane, Trench 04</footer></blockquote>
+      <form id="match-form">
+        <fieldset><legend>1 / Choose the recorded context</legend>
+          <label><input type="radio" name="context" value="garden" required> Garden soil</label>
+          <label><input type="radio" name="context" value="rubble"> Rubble</label>
+          <label><input type="radio" name="context" value="silt"> Stream silt</label>
+          <label><input type="radio" name="context" value="gravel"> Gravel</label>
+        </fieldset>
+        <fieldset><legend>2 / Choose the supporting observation</legend>
+          <label><input type="radio" name="evidence" value="roots" required> Roots surrounded a glass bottle.</label>
+          <label><input type="radio" name="evidence" value="mortar"> Brick and mortar fragments accompanied a roof tile.</label>
+          <label><input type="radio" name="evidence" value="depth"> The object was below the surface.</label>
+        </fieldset>
+        <p class="form-help">Read the <a href="#records">context records</a>. Depth alone cannot identify this note.</p>
+        <div class="edit"><button type="submit">Record this match</button><button type="reset">Reset case</button></div>
+      </form>
+      <p id="feedback" role="status" aria-atomic="true">Choose a context and the observation that connects it to the note.</p>
+      <noscript>This matching exercise needs JavaScript. You can still read the note and context records.</noscript>
+    </section>
+    <section id="records" aria-labelledby="records-title"><h2 id="records-title">Context records</h2>
+      <dl>
+        <dt>Garden soil</dt><dd>A glass bottle lay below the roots. The soil held the remains of a garden planted over a levelled building.</dd>
+        <dt>Rubble</dt><dd>The broken roof tile sat among fragments of brick and mortar spread over a dry stream bed.</dd>
+        <dt>Stream silt</dt><dd>The little rectangular buckle turned up in the fine sediment left when the stream slowed down.</dd>
+        <dt>Gravel</dt><dd>A blue bead rested between rounded stones in the old channel. No later pit cuts through these layers.</dd>
+      </dl>
+      <p>Match the material and its surroundings. A location in the section is a useful reference, but it does not replace an observation.</p>
+    </section>
+    <section id="section" aria-labelledby="reference-title">
+      <h2 id="reference-title">Section reference</h2>
+      <p>The drawing locates the recorded contexts. Use the written observations to decide where the loose note belongs.</p>
+      <figure>
+        <svg role="img" aria-label="A section through the ground. From the surface down there is a bottle in garden soil, a tile in rubble, a buckle in silt and a bead in gravel." viewBox="0 0 760 420">
+          <defs>
+            <pattern id="specks" width="32" height="22" patternUnits="userSpaceOnUse"><path d="M5 7h2m10 10h3m10-13h1" stroke="currentColor" stroke-width="2"/></pattern>
+            <pattern id="stones" width="66" height="42" patternUnits="userSpaceOnUse"><path d="m6 13 7-7 17 6-4 7-19-1zM32 36l3-11 15-3 8 9-8 5zM53 6l9 4-7 3z"/></pattern>
+            <pattern id="lines" width="34" height="14" patternUnits="userSpaceOnUse"><path d="M0 5h14m8 5h9"/></pattern>
+          </defs>
+          <g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6">
+            <path d="M45 59 104 23H719L659 59Z" class="light"/>
+            <path d="M659 59 719 23V342L659 379Z" class="side"/>
+            <path d="M45 59H659V130Q478 118 319 143T45 130Z" fill="url(#specks)"/>
+            <path d="M45 130Q160 168 319 143T659 130V209Q572 240 385 215T45 203Z" fill="url(#stones)"/>
+            <path d="M45 203Q198 190 385 215T659 209V288L45 308Z" fill="url(#lines)"/>
+            <path d="M45 308 659 288V379H45Z" fill="url(#stones)"/>
+            <path d="M659 130 719 94M659 209 719 173M659 288 719 252M17 59V379M10 59H29M10 139H29M10 219H29M10 299H29M10 379H29"/>
+            <path d="M125 50 138 26M127 50 114 24M126 49 125 18M535 43 552 19M535 43 516 20M535 43 537 12M338 47 333 34M338 47 352 30"/>
+          </g>
+          <g class="finds" stroke-width="3" stroke-linejoin="round">
+            <g id="bottle" transform="translate(490 94)"><rect x="-73" y="-30" width="146" height="60" rx="30"/><path d="M-42 -9H-18L-8 -19H41V19H-8L-18 9H-42ZM-35 -9V9M4 -19V19M29 -19V19"/></g>
+            <g id="tile" transform="translate(196 177)"><rect x="-71" y="-29" width="142" height="58" rx="29"/><path d="M-43 5 -4 -20 41 -6 4 19ZM-16 -12 28 1M-30 -4 15 10"/></g>
+            <g id="buckle" transform="translate(416 257)"><rect x="-66" y="-28" width="132" height="56" rx="28"/><rect x="-31" y="-17" width="62" height="34" rx="11"/><path d="M-13 -17V17M-13 0H35"/></g>
+            <g id="bead" transform="translate(295 341)"><rect x="-56" y="-29" width="112" height="58" rx="29"/><circle r="21"/><circle r="8"/><path d="M-14 -15 -8 -6M14 -15 8 -6M-14 15 -8 6M14 15 8 6"/></g>
+          </g>
+        </svg>
+        <figcaption>West section <span>Surface at the top · Drawing to illustrate the layers</span></figcaption>
+      </figure>
+    </section>
+    <section id="conclusion" aria-labelledby="conclusion-title"><h2 id="conclusion-title">Recorded conclusion</h2>
+<p id="record" role="status" aria-atomic="true">No match recorded. A context and supporting observation are needed.</p>
+      <p class="form-help">This exercise keeps the conclusion in this page only. Reloading or resetting clears it.</p>
+    </section>
+    <footer>End of field notes<a href="#top">Return to section ↑</a></footer>
+  </main>
+</body>
+</html>

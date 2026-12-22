@@ -1,0 +1,49 @@
+/* Hallmark | Raycast | Overlap Lab | An additive colour experiment */
+/* Keep dark glass behind the spectrum and repeat colour feedback in text. */
+@font-face{font-family:Inter;font-weight:500;font-display:swap;src:url('assets/inter-latin-500-normal.woff2')}
+@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url('assets/inter-latin-600-normal.woff2')}
+:root{color-scheme:dark;--link:#57c0ff;--ruler:#393b41;--key:#222428;--edge:#ffffff24;--field:#040506;--label:#f9f9f9;--red:#ff6363;--green:#59d998;--blue:#57c0ff}
+@media(prefers-color-scheme:light){:root{color-scheme:light;--bg:#f5f5f7;--surface:#fff;--fg:#17181b;--fg-2:#36383c;--muted:#555861;--link:#005c9a;--ruler:#c6c8cd;--edge:#0002;--key:#f1f2f4;--red:#b82b36;--green:#117742;--blue:#005c9a}}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+body{max-width:80rem;margin:auto;padding:0 clamp(1rem,5vw,4rem);background:var(--bg);color:var(--fg);font:500 1rem/1.6 var(--font-body);letter-spacing:.0125rem;font-feature-settings:'calt','kern','liga','ss03'}
+header,footer,nav,.brand,.buttons,figcaption,fieldset label,.target{display:flex;align-items:center;flex-wrap:wrap;gap:.75rem 1.5rem;justify-content:space-between}
+header,footer{padding:1.2rem 0;border-bottom:.0625rem solid var(--ruler)}
+a{display:inline-flex;align-items:center;min-height:2.75rem;color:inherit;text-decoration:none}
+nav a{min-width:2.875rem;justify-content:center}
+a:hover{text-decoration:underline;text-underline-offset:.3rem}
+.brand{gap:.65rem;font-size:1.15rem;font-weight:600;letter-spacing:-.035rem}
+.brand svg{width:1.9rem;color:var(--accent)}
+:focus-visible{outline:.1875rem solid var(--link);outline-offset:.2rem;box-shadow:var(--focus-ring)}
+#mix{display:grid;grid-template-columns:minmax(0,1.52fr) minmax(0,1fr);align-items:center;gap:1.75rem clamp(2rem,5vw,5rem);padding-block:clamp(2rem,4vw,3.5rem)}
+.intro{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;gap:.5rem 2rem}
+h1,h2{margin:0;font:600 clamp(2.8rem,5vw,4.5rem)/1.08 var(--font-display);letter-spacing:-.055em;min-width:0;overflow-wrap:break-word}
+p{margin:0;color:var(--fg-2)}
+figure{margin:0;padding:1.25rem;background:var(--field);border-radius:var(--radius-lg);color:var(--label);box-shadow:var(--elev-ring)}
+.scope{display:block;width:100%;max-height:30rem}
+.discs{isolation:isolate}
+.discs circle{mix-blend-mode:screen}
+figcaption{margin-top:1rem;font:1rem/1.5 var(--font-mono);padding:.8rem .5rem 0;border-top:.0625rem solid var(--edge)}
+.target{justify-content:start;gap:1.25rem}
+.target>div{flex:1;min-width:9rem}
+.target label,legend{font-size:.9375rem;color:var(--muted)}
+#sample{display:block;width:5rem;aspect-ratio:1;border-radius:var(--radius-md);box-shadow:inset 0 0 0 .1rem var(--edge)}
+button,select{background:var(--key);color:var(--fg);border:.0625rem solid var(--edge);box-shadow:inset 0 .0625rem var(--edge);font:inherit;border-radius:var(--radius-sm);min-height:2.85rem;cursor:pointer;padding:.5rem .9rem}
+select{display:block;width:100%;margin-top:.25rem}
+fieldset{margin:1.5rem 0 1rem;border:0;border-top:.0625rem solid var(--ruler);padding:1rem 0 0;min-width:0}
+legend{padding:0 .75rem 0 0}
+output,#answer{font:1rem/1.5 var(--font-mono)}
+input{display:block;width:100%;height:2.75rem;margin:0;cursor:pointer}
+#red{accent-color:var(--red)}#green{accent-color:var(--green)}#blue{accent-color:var(--blue)}
+.buttons{gap:.75rem}
+.buttons button{flex:1 1 auto}
+#check{background:var(--fg);color:var(--bg)}
+button:hover{border-color:var(--link);text-decoration:underline;text-underline-offset:.2rem}
+#feedback{margin:1rem 0 .5rem;min-height:3.2em}
+summary{cursor:pointer;color:var(--link);padding-block:.65rem;min-height:2.75rem}
+#theory{border-block:.0625rem solid var(--ruler);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem;padding:clamp(2rem,5vw,5rem) 0}
+h2{font-size:clamp(2rem,3.7vw,3.25rem);max-width:14ch}
+#theory p+p{margin-top:1.25rem}
+@media(max-width:50rem){#mix,#theory{grid-template-columns:minmax(0,1fr);max-width:33rem;margin:auto;gap:1.5rem}figure{padding:.75rem}.scope{max-height:17rem}figcaption{margin-top:.4rem}header{padding:.65rem 0;gap:.25rem 1rem}nav{gap:.9rem}#sample{width:4rem}}
+
+:root, :root[data-mode] {--font-mono:ui-monospace,SFMono-Regular,Menlo,monospace}

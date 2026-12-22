@@ -1,0 +1,47 @@
+/* Hallmark · Frostbreak · exhibit with a six-part ice study */
+/* Leave space around the detached arms. */
+:root { --type:Inter,Arial,sans-serif; --halo:#26323a; --rule:.0625rem solid var(--line) }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:auto; max-width:98rem; background:var(--bg); color:var(--text); padding-inline:clamp(1.1rem,5vw,5rem); font:1rem/1.55 var(--type) }
+a,button,label { color:inherit; cursor:pointer; min-height:2.75rem; display:inline-flex; align-items:center; gap:.75rem }
+a { text-underline-offset:.25em }
+a:hover { text-decoration-thickness:.15rem }
+header,footer { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.5rem; padding:1rem 0; font-size:.95rem }
+header { border-bottom:var(--rule) }
+.mark { font-weight:600; text-decoration:none; letter-spacing:-.035em; font-size:1.1rem }
+h1,h2,h3,p,figure { margin:0; min-width:0; overflow-wrap:break-word }
+h1,h2,h3 { line-height:1; font-weight:400; letter-spacing:-.045em }
+h1 { font-size:clamp(3.2rem,8.5vw,8.5rem); letter-spacing:-.075em; text-align:center }
+.exhibit { padding-block:clamp(2.5rem,4vw,4rem) }
+.exhibit > p { margin:.8rem auto 1rem; color:var(--ice); text-align:center; text-wrap:balance; font-size:clamp(1rem,1.3vw,1.2rem) }
+.bench { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2.15fr) minmax(0,1fr); align-items:center; gap:1.2rem }
+fieldset { min-width:0; border:0; margin:0; padding:0; max-width:14rem }
+legend { color:var(--muted); font-size:.92rem; padding:0 0 1rem }
+label { width:100%; font-size:1.2rem; padding:.72rem 0; border-top:var(--rule); color:var(--muted) }
+label:last-child { border-bottom:var(--rule) }
+label:has(:checked),label:hover { color:var(--text) }
+input { margin:0; accent-color:var(--ice); cursor:pointer; width:1rem; height:1rem }
+figure { text-align:center }
+#crystal { display:block; margin:auto; width:min(100%,55svh,36rem); background:radial-gradient(ellipse,var(--halo),transparent 69%) }
+.apart .rays use { transform:translateY(-1.95rem) }
+button { background:var(--ice); color:var(--bg); font:500 1rem var(--type); border:0; border-radius:2rem; padding:.9rem 1.75rem; margin-top:.6rem }
+button:hover { background:var(--text); box-shadow:0 0 1.75rem var(--halo) }
+:focus-visible,label:focus-within { outline:.15rem solid var(--ice); outline-offset:.3rem }
+.caption { max-width:25ch; justify-self:end }
+h2 { font-size:clamp(2rem,3.4vw,3.5rem) }
+h3 { font-size:1.45rem }
+.caption p,#notes p { margin-top:1rem; color:var(--muted) }
+#notes { padding-block:clamp(2.8rem,5vw,5rem); border-block:var(--rule); display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(1.8rem,5vw,5rem) }
+#notes h2 { grid-column:1/-1 }
+@media(prefers-reduced-motion:no-preference) { .rays use { transition:transform .52s cubic-bezier(.25,.7,.25,1) } }
+@media(max-width:48rem) {
+  .bench,#notes { grid-template-columns:minmax(0,1fr) }
+  fieldset { display:flex; max-width:none; align-items:center; margin-top:.8rem }
+  legend { margin:auto; padding-bottom:.4rem }
+  label { justify-content:center; gap:.5rem; font-size:1rem; border-block:var(--rule) }
+  .caption { justify-self:center; max-width:38ch; text-align:center; margin:1rem 0 }
+  .caption p { margin-top:.65rem }
+  .mark { font-size:1rem; gap:.42rem }
+  #crystal { width:min(100%,23rem) }
+}

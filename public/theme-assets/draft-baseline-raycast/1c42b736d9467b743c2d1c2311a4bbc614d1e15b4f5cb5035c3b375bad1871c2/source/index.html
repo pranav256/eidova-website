@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Overlap Lab | Mix light</title>
+  <link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="light.css"><script src="rgb.js" defer></script><script src="light.js" defer></script>
+</head>
+<body id="top">
+  <header><a class="brand" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M3 9 10 2h5L3 14zm0 10L20 2h6L3 25zm5 10L29 8v6L14 29zm11 0 10-10v5l-5 5z"/></svg>Overlap Lab</a><nav><a href="#mix">Mixer</a><a href="#theory">Light guide</a></nav></header>
+  <main>
+    <section id="mix" aria-labelledby="heading">
+      <div class="intro"><h1 id="heading">Mix light</h1><p>Match the centre of the circles to the target colour.</p></div>
+      <figure>
+        <svg class="scope" viewBox="0 0 560 480" role="img" aria-label="Red light above green and blue discs. Their central overlap shows the combined colour.">
+          <defs>
+            <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 12v4m-2-2h4" stroke="#242729"/></pattern>
+            <path id="corner" d="M0 24V0h24" stroke="#6b727b" stroke-width="2" fill="none"/>
+            <radialGradient id="lens"><stop offset=".73" stop-color="#000" stop-opacity="0"/><stop offset=".94" stop-color="#000" stop-opacity=".12"/><stop offset="1" stop-color="#000" stop-opacity=".4"/></radialGradient>
+          </defs>
+          <rect width="560" height="480" fill="url(#grid)"/>
+          <use href="#corner" x="14" y="14"/><use href="#corner" transform="translate(546 14) rotate(90)"/>
+          <use href="#corner" transform="translate(14 466) rotate(-90)"/><use href="#corner" transform="translate(546 466) rotate(180)"/>
+          <g class="discs">
+            <circle id="r" cx="280" cy="168" r="142" fill="#cc0000"/>
+            <circle id="g" cx="193" cy="310" r="142" fill="#009900"/>
+            <circle id="b" cx="367" cy="310" r="142" fill="#0000ff"/>
+          </g>
+          <g fill="url(#lens)" stroke="#ffffff36"><circle cx="280" cy="168" r="142"/><circle cx="193" cy="310" r="142"/><circle cx="367" cy="310" r="142"/></g>
+          <circle cx="280" cy="262" r="19" fill="none" stroke="#111" stroke-width="3"/><circle cx="280" cy="262" r="19" fill="none" stroke="#fff" stroke-width="1.5"/>
+        </svg>
+        <figcaption><span>Your mix</span><span id="hex">#CC99FF</span></figcaption>
+      </figure>
+      <form hidden>
+        <div class="target"><span id="sample" aria-hidden="true"></span><div><label for="goal">Target colour</label>
+          <select id="goal"><option value="255,153,102">Apricot</option><option value="51,204,204">Lagoon</option><option value="204,102,255">Orchid</option></select>
+        </div></div>
+        <fieldset><legend>Channel levels</legend>
+          <label for="red">Red <output for="red">204</output></label><input id="red" type="range" min="0" max="255" step="1" value="204">
+          <label for="green">Green <output for="green">153</output></label><input id="green" type="range" min="0" max="255" step="1" value="153">
+          <label for="blue">Blue <output for="blue">255</output></label><input id="blue" type="range" min="0" max="255" step="1" value="255">
+        </fieldset>
+        <div class="buttons"><button type="button" id="check">Check mix</button><button type="reset">Reset levels</button></div>
+        <p role="status" id="feedback">Check your mix for a hint.</p>
+        <details><summary>Show target values</summary><p id="answer"></p></details>
+      </form>
+      <noscript>The sample combines red 204, green 153 and blue 255. Enable JavaScript to change these levels.</noscript>
+    </section>
+    <section id="theory" aria-labelledby="guide">
+      <h2 id="guide">Why the centre changes</h2>
+      <div><p>Each disc adds one channel of light. With red and green turned fully up and blue at zero, the centre looks yellow. Add the same amount of blue and the centre turns white.</p>
+      <p>Try moving each slider with the arrow keys. A single press changes the value by one. Home sets a channel to zero and End takes it to 255.</p>
+      <p>The code under the diagram gives the same three values in hexadecimal. The first pair represents red, the next green and the last blue.</p></div>
+    </section>
+  </main>
+  <footer><a href="#mix">Back to the mixer</a><a href="NOTICE.txt">Credits</a></footer>
+</body>
+</html>

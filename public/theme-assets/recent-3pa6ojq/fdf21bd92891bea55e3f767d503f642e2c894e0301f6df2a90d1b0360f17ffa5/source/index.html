@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Larch Air | Valley balloon flights</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header><a class="mark" href="#top">Larch Air</a><nav aria-label="Flight information"><a href="#plan">Plan a flight</a><a href="#field">Field notes</a></nav></header>
+  <main>
+    <div class="title"><h1>Above the valley</h1><p>See the Larch Valley by balloon. Compare morning and evening flights for up to six people.</p></div>
+    <figure>
+      <svg viewBox="0 0 1440 545" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="view">
+        <title id="view">Striped balloons float over a green valley at sunrise.</title>
+        <defs>
+          <linearGradient id="sky" x2="0" y2="1"><stop stop-color="var(--high)"/><stop offset=".55" stop-color="var(--low)"/><stop offset="1" stop-color="#efbd93"/></linearGradient>
+          <linearGradient id="balloon"><stop stop-color="#963e2b"/><stop offset=".74" stop-color="#dd6f48"/><stop offset="1" stop-color="#ffc883"/></linearGradient>
+          <g id="airship">
+            <path fill="url(#balloon)" d="M-20 121C-44 80-111 38-110-34c2-139 218-139 220 0 1 72-66 114-90 155Z"/>
+            <path fill="#fff3ce" d="M-15 121C-44 60-156-116-10-136-131-100-27 70-9 121Zm30 0C44 60 156-116 10-136 131-100 27 70 9 121ZM0-137C-42-129-18 56 0 121 18 56 42-129 0-137Z"/>
+            <path fill="#482c25" d="M-22 116h44l-4 9h-36Zm10 25h24l-3 14H-9Z"/><path stroke="#482c25" stroke-width="2" d="m-17 123 6 18m28-18-6 18M0 123v18"/>
+          </g>
+          <path id="pine" d="M0 0-20 3-10-25-17-22-8-48-13-43 0-91 10-46 7-49 15-23 9-25 21 5Z"/>
+        </defs>
+        <path fill="url(#sky)" d="M0 0h1440v545H0z"/>
+        <circle cx="882" cy="152" r="78" fill="#fff3ca"/>
+        <path fill="#fcf6dc" opacity=".6" d="M35 104q108-22 180-5 57 7 112 20l-302 3Zm860 10q107-35 171-8l123 12Zm215-44 208-6-142-9Z"/>
+        <path fill="#98a298" d="M0 160 89 185 228 134 362 208 430 173 616 282 725 241 813 270 960 167 1020 196 1188 87 1320 165 1440 105V545H0Z"/>
+        <path fill="#fdf3d5" opacity=".72" d="m1150 112 38-25 68 40-47-12-1 22-20-28-59 45Zm-229 82 39-27 46 22-38-7-15 21-1-15ZM159 159l69-25 61 34-64-17-6 12-15-9Z"/>
+        <path fill="#667e73" d="M0 113 124 240 261 213 422 260 537 330 859 349 1032 247 1118 265 1310 179 1440 151V545H0Z"/>
+        <path fill="#bcc79e" d="M276 352Q556 313 790 342T1181 282L1440 545H0Z"/>
+        <path fill="#f5ddac" d="M704 336Q1010 365 668 407T700 545H525Q318 424 656 399T704 336Z"/>
+        <path fill="#344f48" d="M0 162Q329 236 569 374 351 374 118 545H0ZM1440 207Q1214 307 908 386L731 545h709Z"/>
+        <path fill="#173a34" d="M0 314q311 87 560 231H0Zm1440 13q-424 44-654 218h654Z"/>
+        <g fill="#173a34"><use href="#pine" transform="translate(1020 452) scale(1.3)"/><use href="#pine" transform="translate(1093 454) scale(1.9)"/><use href="#pine" transform="translate(1160 427) scale(1.25)"/><use href="#pine" transform="translate(1300 411) scale(2.3)"/><use href="#pine" x="405" y="495"/><use href="#pine" transform="translate(349 495) scale(1.5)"/><use href="#pine" transform="translate(246 456) scale(2.1)"/></g>
+        <g id="fleet"><use href="#airship" transform="translate(600 192) scale(1.1)"/><use href="#airship" transform="translate(980 204) scale(.36)"/><use href="#airship" transform="translate(1055 154) scale(.18)"/></g>
+      </svg>
+      <figcaption><span id="caption">First light over the river</span><button id="preview" type="button">See evening sky</button></figcaption>
+    </figure>
+    <section id="plan"><h2>Plan a flight</h2>
+      <div class="choices"><label for="time">Departure</label><select id="time"><option value="dawn">Dawn · £165 per person</option><option value="dusk">Dusk · £195 per person</option></select>
+        <label for="party">Passengers</label><select id="party"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
+      <div class="ticket" aria-live="polite"><h3 id="total"></h3><p id="itinerary"></p><p>Illustrative fares. No reservation is made.</p></div>
+    </section>
+    <section id="field"><h2>Field notes</h2><div><details open><summary>Where do we meet?</summary><p>Both trips start at the red gate of Alder Farm. The morning crew brings tea. At dusk we set out lanterns along the lane.</p></details><details><summary>How long are we out?</summary><p>Allow three hours in total, including setup, about an hour in the air and the drive back. Morning trips meet at 5 am and return by 8 am. Evening trips meet at 5 pm and return by 8 pm. The wind sets the route.</p></details></div></section>
+  </main>
+  <footer><span>Larch Air · Alder Farm</span><a href="#top">Return to the valley</a></footer>
+</body>
+</html>

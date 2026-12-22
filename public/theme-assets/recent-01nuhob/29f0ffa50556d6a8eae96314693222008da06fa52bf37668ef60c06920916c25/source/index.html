@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pocket Paths | Make a walk</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header><a href="#walk" class="mark"><svg width="41" height="32" viewBox="0 0 41 32" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M1 28 15 5l9 16 6-10 10 17H1Zm14-23 14 23M8 17l7 2 5-4"/></svg>Pocket Paths</a><a href="#guide">Walking notes</a></header>
+  <main id="walk">
+    <svg class="prints" aria-hidden="true" width="0" height="0">
+      <defs>
+        <path id="fir" d="M0 0-13 28h6l-13 21h15v15H5V49h15L7 28h6Z"/>
+        <path id="bird" d="M0 0q9 0 13 7 3-9 14-11" fill="none" stroke="currentColor" stroke-width="3"/>
+        <symbol id="wood" viewBox="0 0 320 230">
+          <path fill="#f5da9b" d="M0 0h320v230H0z"/><circle fill="#d37c4b" cx="211" cy="78" r="49"/>
+          <path fill="#b98554" d="M0 40 170 170 320 75v155H0Z"/>
+          <path fill="#607276" d="M0 82q140 130 320 15v133H0Z"/>
+          <g fill="#262b32"><use href="#fir" transform="translate(48 12) scale(3.2)"/><use href="#fir" transform="translate(119 84) scale(1.8)"/><use href="#fir" transform="translate(295 30) scale(3.3)"/><use href="#fir" transform="translate(228 111) scale(1.5)"/><path d="M0 140q142 72 320 12v78H0Z"/></g>
+          <path fill="#f5e7cb" d="M92 230q140-41 59-68 120 22 11 68Z"/>
+        </symbol>
+        <symbol id="dunes" viewBox="0 0 320 230">
+          <path fill="#a8c1d5" d="M0 0h320v230H0z"/><circle cx="98" cy="86" r="56" fill="#fbfaf5"/>
+          <use href="#bird" x="205" y="46"/><use href="#bird" x="235" y="66"/>
+          <path fill="#315989" d="M0 110h320v120H0z"/><path fill="#fff" d="M38 123h104v3H38zm49 10h40v3H87z"/>
+          <path fill="#e3d1ad" d="M0 193Q201 92 320 141v89H0Z"/><path fill="#d37c4b" d="M0 130q130 2 320 100H0Z"/>
+          <path fill="none" stroke="#262b32" stroke-width="4" d="m225 169 13-50m-13 50-3-24m32 30 11-36m-56 41-10-29m-89 40-22-54m22 54 4-42"/>
+        </symbol>
+        <symbol id="stream" viewBox="0 0 320 230"><path fill="#607276" d="M0 0h320v230H0z"/><path fill="#b8e6ec" d="M130 0C253 55-7 107 268 122Q331 129 320 230H0c40-84 213-64 88-90S165 43 95 0Z"/><g fill="#262b32"><ellipse cx="95" cy="185" rx="22" ry="12"/><ellipse cx="159" cy="168" rx="18" ry="12"/><ellipse cx="211" cy="150" rx="20" ry="9"/></g><path stroke="#fff" stroke-width="3" fill="none" d="M69 194q21 16 48 5m17-22q20 16 46 4M85 102q-10 11 17 19"/></symbol>
+        <symbol id="field" viewBox="0 0 320 230"><path fill="#f6caa5" d="M0 0h320v230H0z"/><path fill="#607276" d="M0 107q147-69 320 6v117H0Z"/><path fill="#d8c79d" d="M0 141q152 39 320-38v127H0Z"/><path stroke="#262b32" stroke-width="5" fill="none" d="m70 230-27-111m117 111 19-155m57 155 40-120M68 215q28-25 42-58"/><g fill="#d37c4b"><circle cx="43" cy="119" r="19"/><circle cx="179" cy="75" r="27"/><circle cx="276" cy="110" r="23"/><circle cx="110" cy="157" r="12"/></g></symbol>
+        <symbol id="tower" viewBox="0 0 320 230"><path fill="#ccd3e6" d="M0 0h320v230H0z"/><path fill="#315989" d="M0 139h320v91H0z"/><path fill="#262b32" d="m0 142 65-12 80 35 37 65H0Zm129-88h61V43l-30-32-31 32Z"/><path fill="#fff" d="M141 54h37l17 176h-71Z"/><path fill="#d37c4b" d="M138 93h44l4 35h-52zm-8 76h60l4 35h-67z"/><use href="#bird" x="225" y="93"/><use href="#bird" x="254" y="66"/></symbol>
+        <symbol id="pond" viewBox="0 0 320 230"><path fill="#f5dfad" d="M0 0h320v230H0z"/><circle cx="156" cy="80" r="43" fill="#d37c4b"/><path fill="#607276" d="M0 96h320v134H0z"/><path stroke="#f5dfad" stroke-width="5" d="M119 117h70m-57 11h67m-88 15h61m-29 17h42m-66 16h41"/><path fill="none" stroke="#262b32" stroke-width="8" d="M20 230V96m36 134L39 123m247 107V48m-34 182 19-110"/><use href="#bird" x="78" y="53"/></symbol>
+      </defs>
+    </svg>
+    <section aria-labelledby="question">
+      <p id="step">Choice 1 of 3</p>
+      <h1 id="question" tabindex="-1">Where shall we start?</h1>
+      <p id="hint">Pick a landscape for your walk around Little Bay.</p>
+      <div id="choices">
+        <button type="button"><svg viewBox="0 0 320 230" aria-hidden="true"><use href="#wood"/></svg><span>Pine woods</span></button>
+        <button type="button"><svg viewBox="0 0 320 230" aria-hidden="true"><use href="#dunes"/></svg><span>High dunes</span></button>
+      </div>
+      <ol id="route" hidden></ol>
+      <nav aria-label="Edit walk"><button type="button" id="back" hidden>Go back</button><button type="button" id="restart" hidden>Start again</button></nav>
+      <noscript>Turn on JavaScript to make your walk.</noscript>
+    </section>
+    <section id="guide" aria-labelledby="guide-title">
+      <h2 id="guide-title">Walking notes</h2>
+      <div><p>Little Bay is an imaginary nature reserve. Each walk starts at the ferry hut and ends back at the jetty.</p><p>Pick a path at each fork. Times include the walk back. Add a few minutes for sketching or a picnic.</p></div>
+    </section>
+  </main>
+  <footer><span>Little Bay walking club</span><a href="#walk">Back to choices</a></footer>
+</body>
+</html>
