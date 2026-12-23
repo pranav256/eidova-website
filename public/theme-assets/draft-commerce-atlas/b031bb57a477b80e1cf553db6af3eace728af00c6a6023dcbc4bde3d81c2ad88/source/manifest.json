@@ -1,0 +1,29 @@
+{
+  "schemaVersion":1,"id":"draft-commerce-atlas","title":"Eidova Shopify Expo Mode · Ochre Yard","classification":"website","status":"implemented",
+  "concept":{"name":"Ochre Yard","audience":"Pottery market visitors comparing a set of handmade dishes","purpose":"Plan a stoneware table setting and carry a priced list to the market.","primaryAction":"Choose quantities and print the packing list."},
+  "design":{
+    "summary":"Four glazed vessels sit on mineral shelves beside a running packing list. A moss green print control becomes available when the first piece is added.",
+    "composition":["Maker's stamp beside the collection links","Two shelves of vessels and tactile quantity controls","A paper slip with item totals and print treatment","A rail and two wide catalog columns on Eidova"],
+    "typography":{"body":"Inter and local system sans fallbacks","display":"Inter Medium with compact titles and tabular counts"},
+    "palette":{"background":"#e9e8df","surface":"#f5f4eb","foreground":"#202823","secondaryText":"#566157","accent":"#3e634c","accentText":"#f6f3e7","border":"#a8aea1","recess":"#d5d8cd","focus":"#97462f"},
+    "materials":["Speckled stoneware","Mineral paper","Recessed quantity strips","Raised olive controls"],"useCases":["Studio markets","Tableware collections","Craft order planning","Printable shopping lists"]
+  },
+  "entrypoint":"index.html","pages":[{"path":"index.html","title":"Ochre Yard | Build a table setting"}],
+  "files":["index.html","yard.css","order.js","eidova.css","README.md","DESIGN.md","NOTICE.txt","LICENSE","original/tokens.css","fonts.css","THIRD_PARTY_NOTICES.txt","licenses/Template-MIT.txt","licenses/original/LICENSE","licenses/Inter-LICENSE.txt","licenses/lucide-react-LICENSE.txt","licenses/react-LICENSE.txt","licenses/react-dom-LICENSE.txt","assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2"],
+  "siteTheme":{"layout":"studio","css":"eidova.css","fonts":["assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2"]},
+  "documentation":{"setup":"README.md","design":"DESIGN.md"},
+  "provenance":{
+    "author":"Eidova contributors (AI-assisted)","license":"MIT","authored":["index.html","yard.css","order.js","eidova.css","README.md","DESIGN.md","NOTICE.txt","LICENSE"],
+    "upstream":[
+      {"source":"Pranav, Meridian Route Atlas. The prior design study references Shopify Expo Mode by Tobi Lütke.","url":"https://recent.design/i/0l89gp5-shopify-expo-mode","license":"MIT for the supplied adaptation","files":["original/tokens.css","fonts.css"],"notices":["licenses/Template-MIT.txt","THIRD_PARTY_NOTICES.txt","NOTICE.txt"]},
+      {"source":"Open Design catalog","license":"Apache-2.0-labelled terms with modified sections 6 and 9","files":[],"notices":["licenses/original/LICENSE"]}
+    ],
+    "assets":[
+      {"path":"assets/inter-latin-400-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt","source":"https://github.com/rsms/inter"},
+      {"path":"assets/inter-latin-500-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt","source":"https://github.com/rsms/inter"},
+      {"path":"assets/inter-latin-600-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt","source":"https://github.com/rsms/inter"}
+    ],
+    "retainedNotices":["LICENSE","NOTICE.txt","THIRD_PARTY_NOTICES.txt","licenses/Template-MIT.txt","licenses/original/LICENSE","licenses/Inter-LICENSE.txt","licenses/lucide-react-LICENSE.txt","licenses/react-LICENSE.txt","licenses/react-dom-LICENSE.txt"],
+    "redistributionNotes":"Preserve the original template, catalog and font notices alongside the MIT market and pottery illustrations."
+  }
+}

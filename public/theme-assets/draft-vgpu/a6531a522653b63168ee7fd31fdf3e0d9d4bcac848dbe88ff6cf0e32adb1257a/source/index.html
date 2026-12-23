@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="vgpu" data-mode="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Line Drift | Measure a galaxy’s redshift</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+  <meta name="description" content="Measure the redshift of three simulated galaxies using four hydrogen emission lines. Stretch the reference spectrum until its four lines match the observation.">
+</head>
+<body>
+  <header>
+    <strong class="brand"><svg viewBox="0 0 36 28" aria-hidden="true"><path d="M1 20h7l3-12 4 18 5-24 4 18h11" fill="none" stroke="currentColor" stroke-width="2"/></svg>Line Drift</strong>
+    <a href="#guide">Field notes</a>
+    <button id="mode">Light mode</button>
+  </header>
+  <main>
+    <section class="intro">
+      <div>
+        <p class="eyebrow">Astronomy club / Spectroscopy</p>
+        <h1>How far has the light shifted?</h1>
+        <p>Stretch the lower spectrum until its four bright lines sit directly below the lines from a distant galaxy.</p>
+      </div>
+      <svg viewBox="0 0 560 260" aria-hidden="true">
+        <defs>
+          <linearGradient id="edge" x2=".8" y2="1"><stop stop-color="#62ecff"/><stop offset=".5" stop-color="#e8ffff"/><stop offset="1" stop-color="#ff67d5"/></linearGradient>
+          <linearGradient id="facet" x2=".8" y2=".5"><stop stop-color="#72ddff" stop-opacity=".45"/><stop offset=".62" stop-color="#6851e7" stop-opacity=".1"/><stop offset="1" stop-color="#ff67d5" stop-opacity=".46"/></linearGradient>
+          <linearGradient id="fan" x1="0" x2="0" y2="1"><stop stop-color="#ff6682"/><stop offset=".25" stop-color="#ffae62"/><stop offset=".42" stop-color="#fff89c"/><stop offset=".58" stop-color="#40ffe2"/><stop offset=".75" stop-color="#34adff"/><stop offset="1" stop-color="#bf5bff"/></linearGradient>
+          <filter id="bloom" x="-40%" y="-60%" width="180%" height="220%"><feGaussianBlur stdDeviation="7"/></filter>
+          <g id="prism"><path d="M124 212 250 14 400 210 215 245Z M250 14 215 245 124 212 400 210" fill="url(#facet)" stroke="url(#edge)" stroke-width="1.5"/>
+            <path d="M1 119H184L324 143" fill="none" stroke="url(#edge)" stroke-width="3"/>
+            <path d="M320 142 555 52V222Z" fill="url(#fan)" opacity=".72"/>
+            <path d="M320 142 555 52M320 142 555 88M320 142 555 121M320 142 555 153M320 142 555 185M320 142 555 222" stroke="url(#fan)" stroke-width="2"/>
+          </g>
+        </defs>
+        <use href="#prism" filter="url(#bloom)"/><use href="#prism"/>
+      </svg>
+    </section>
+    <section class="instrument" aria-label="Spectrum comparison">
+      <div class="readout">
+        <div class="row"><label for="sample">Simulated galaxy</label><select id="sample"><option>Alto</option><option>Belis</option><option>Corin</option></select></div>
+        <div class="row"><span>Observed</span><span id="observed"></span></div>
+        <div class="pane">
+          <svg viewBox="0 0 800 182" preserveAspectRatio="none" role="img" aria-label="Hydrogen lines of the galaxy above the adjustable reference">
+            <defs>
+              <pattern id="ticks" width="100" height="182" patternUnits="userSpaceOnUse"><path d="M0 0V182M20 86v10m20-10v10m20-10v10m20-10v10" stroke="#687381" stroke-width="1"/></pattern>
+              <linearGradient id="range"><stop stop-color="#5b44ff"/><stop offset=".25" stop-color="#14bfff"/><stop offset=".42" stop-color="#6cff7b"/><stop offset=".55" stop-color="#ffbf3a"/><stop offset=".7" stop-color="#ff3758"/><stop offset="1" stop-color="#681330"/></linearGradient>
+            </defs>
+            <rect width="800" height="182" fill="url(#ticks)"/>
+            <path d="M0 90H800" stroke="url(#range)" stroke-width="3"/>
+            <g id="fixed"></g><g id="trial" transform="translate(0 102)"></g>
+          </svg>
+        </div>
+        <div class="row"><span>Reference</span><span id="reference"></span></div>
+      </div>
+      <div class="adjust">
+        <label for="stretch">Wavelength increase</label>
+        <output id="amount" for="stretch">0%</output>
+        <input id="stretch" type="range" min="0" max="16" value="0" step="1" aria-describedby="hint">
+        <button id="check">Check alignment</button>
+        <p id="hint" role="status">Compare the rightmost line in each row.</p>
+      </div>
+    </section>
+    <section id="guide">
+      <h2>Field notes</h2>
+      <div><details open><summary>What do the numbers mean?</summary><p>Each label gives the wavelength of the rightmost line in nanometres (nm). Hydrogen gives off this line at 656.3 nm in the lab. A higher observed value means the light has shifted towards red.</p></details>
+      <details><summary>How do I calculate redshift?</summary><p>Divide the observed wavelength by the lab wavelength and subtract one. If every wavelength has grown by 5%, the redshift, written as z, is 0.05.</p></details>
+      <details><summary>Why use four lines?</summary><p>One line can be hard to identify. Finding the same fractional shift for four hydrogen lines gives us a pattern to check. The colours here help you follow each line between rows.</p></details></div>
+    </section>
+  </main>
+  <footer><span>Line Drift / Three simulated spectra</span><span id="progress">0 of 3 measured</span></footer>
+</body>
+</html>

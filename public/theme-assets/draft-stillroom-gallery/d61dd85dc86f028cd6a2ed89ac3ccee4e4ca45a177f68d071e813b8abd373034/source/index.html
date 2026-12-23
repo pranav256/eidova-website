@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pairing Room | A frame mirror</title>
+  <meta name="description" content="A portrait fills a softly rounded mirror. A charcoal dock lets the visitor remove the glasses and compare the brow line before choosing another frame.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+<header><a href="#top">Pairing Room</a><a href="#notes">Frame notes</a></header>
+<main>
+<h1>Try a different frame</h1><p>Choose a shape and see it on the same face.</p>
+<section aria-label="Frame mirror">
+  <div class="rack" role="group" aria-label="Frame shape">
+    <button aria-pressed="true" data-frame="round"><svg aria-hidden="true" viewBox="0 0 108 48"><circle cx="29" cy="24" r="20"/><circle cx="79" cy="24" r="20"/><path d="M49 23Q54 19 59 23"/></svg>Round</button>
+    <button aria-pressed="false" data-frame="kite"><svg aria-hidden="true" viewBox="0 0 108 48"><path d="M5 7Q49 7 49 20Q48 41 29 41Q11 41 5 7ZM103 7Q59 7 59 20Q60 41 79 41Q97 41 103 7ZM49 22Q54 18 59 22"/></svg>Kite</button>
+    <button aria-pressed="false" data-frame="square"><svg aria-hidden="true" viewBox="0 0 108 48"><rect x="7" y="7" width="42" height="34" rx="7"/><rect x="59" y="7" width="42" height="34" rx="7"/><path d="M49 21H59"/></svg>Square</button>
+  </div>
+  <figure><svg id="face" viewBox="0 0 520 510" role="img" aria-labelledby="portrait"><title id="portrait">Illustrated portrait with round glasses</title>
+    <path fill="#e9dbbf" d="M0 0H520V510H0z"/><circle fill="#f9eddb" cx="261" cy="249" r="218"/>
+    <path fill="#303534" d="M175 55Q285-26 383 75T421 287Q472 387 370 441H128Q49 349 102 277Q42 128 175 55"/>
+    <path fill="#4a6f60" d="M25 510Q39 416 170 398L348 399Q467 398 503 510Z"/>
+    <path fill="#b66d4e" d="M209 313L193 403Q252 490 328 404L310 304"/><path fill="#804630" d="M207 332L205 365Q251 414 318 360L314 316"/>
+    <g fill="#d98d63"><ellipse cx="139" cy="231" rx="21" ry="39"/><ellipse cx="381" cy="231" rx="21" ry="39"/><path d="M131 177Q143 58 258 65Q387 88 385 184L368 266Q354 348 266 373Q196 366 157 289Z"/></g>
+    <path fill="#303534" d="M102 182Q114 40 254 39T404 189Q300 188 295 78Q237 178 102 182"/>
+    <g fill="none" stroke="#603b31" stroke-width="7" stroke-linecap="round"><path d="M167 191q32-19 62-4m63 0q29-15 62 4M226 310q34 18 65-1"/><path stroke-width="4" d="M261 228l-12 44 19 3"/></g>
+    <g fill="#fff6e2"><path d="M165 224Q196 198 227 224Q196 246 165 224M293 224Q324 198 355 224Q324 246 293 224"/></g>
+    <g fill="#262522"><circle cx="196" cy="223" r="11"/><circle cx="324" cy="223" r="11"/></g>
+    <g fill="none" stroke="#f5cc70" stroke-width="6"><circle cx="135" cy="276" r="16"/><circle cx="385" cy="276" r="16"/></g>
+    <path fill="#eff1dd" d="M177 377 255 442 198 483 143 401M339 375 255 442 324 483 375 400"/>
+    <g id="frame" fill="none" stroke="#212427" stroke-linejoin="round" stroke-width="10">
+      <g id="round"><circle cx="196" cy="223" r="54"/><circle cx="324" cy="223" r="54"/></g>
+      <path id="kite" display="none" d="M125 169Q231 163 250 204Q250 277 194 274Q143 273 125 169ZM395 169Q289 163 270 204Q270 277 326 274Q377 273 395 169Z"/>
+      <g id="square" display="none"><rect x="137" y="180" width="113" height="90" rx="18"/><rect x="270" y="180" width="113" height="90" rx="18"/></g>
+      <path d="M248 215q12-11 24 0M119 204l28 4m254-4-28 4"/>
+    </g>
+  </svg><button id="toggle">Remove glasses</button></figure>
+  <div class="fit"><label>Finish<select id="tone"><option value="#212427">Ink</option><option value="#813136">Cherry</option><option value="#255542">Pine</option></select></label><label>Bridge height<input id="lift" type="range" min="-12" max="12" value="0"></label><output id="result">Round in Ink</output></div>
+</section>
+<article id="notes"><h2>Frame notes</h2><p>Round rims echo the curve of the cheek. Kite lifts the outer corners towards the temples. Square puts a steady line just beneath the brow.</p><p>Try the same shape in all three finishes. Raise the bridge until the top rim sits over the eyebrows, then compare the bare portrait.</p></article>
+</main><footer>Illustrated fitting room<a href="#top">Mirror</a></footer>
+</body>
+</html>

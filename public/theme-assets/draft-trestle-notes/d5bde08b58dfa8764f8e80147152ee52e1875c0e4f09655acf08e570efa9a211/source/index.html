@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Little Fold | One-sheet zine maker</title>
+  <meta name="description" content="Write an illustrated eight-page pocket book and print it on one landscape sheet. Includes a folding guide.">
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="theme-lab/kit/trestle-notes.css"><link rel="stylesheet" href="styles.css"><script defer src="script.js"></script>
+</head>
+<body class="theme-kit" data-design="trestle-notes" id="desk">
+  <svg class="blocks" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <g id="art1"><path d="M14 68Q51 40 106 68M30 60V28l22-16 23 16v30M25 32l27-20 30 20M43 56V40h13v15m8-22h5v7h-5zM89 60V34m-6 9q-6-23 6-23t6 23z"/><circle cx="21" cy="17" r="7"/></g>
+      <g id="art2"><path d="M20 65H97M40 64Q22 38 32 34Q36 30 53 38L75 34 87 18 98 30 89 31Q98 61 78 64M61 60q-24-5-10-18M78 39l-4 12M49 37Q13 7 24 27"/><circle cx="87" cy="26" r="1"/></g>
+      <g id="art3"><path d="M8 62H112M20 61V19h70v42M15 18l9-9h62l10 9zM30 61V32H44v29M53 32h27v17H53zM68 32v17M96 62V37h13v25M96 44h13M12 22q9 19 17 0 9 19 17 0 9 19 17 0 9 19 17 0 9 19 17 0"/></g>
+      <g id="art4"><path d="M15 55Q7 30 64 14T99 42Q39 83 15 55ZM25 29l13 7M42 21l16 8M64 14l15 8M53 64l6-2m10-2 8-3m9 8 6-3"/></g>
+      <g id="art5"><path d="M13 42H109M20 42Q31 21 43 42Q61 12 81 42Q91 29 103 42M18 54h29m20 0h31M40 65h27M55 17q9-8 17 0 5-12 15-10"/></g>
+      <g id="art6"><path d="M21 30h59v21q-30 21-59 0ZM80 37q29-8 9 11l-9 3M14 61q38 12 78 0M46 23q-11-7-2-15m15 14q-9-6-3-13"/></g>
+      <g id="art7"><path d="M16 62H104M36 62V28h48v34M25 34l35-24 36 24M49 60V37h18v23M52 37l-7 24m27-45V8h9v13M67 45l19-12m-19 20 19-11"/></g>
+      <g id="art8"><path d="M61 65Q56 42 59 12M57 48Q22 44 19 18Q51 21 57 48ZM60 40Q69 7 98 16Q87 39 60 40ZM45 68Q60 61 79 68"/></g>
+    </defs>
+  </svg>
+  <header><a href="#desk" class="mast">Little Fold</a><nav aria-label="Book tools"><a href="#edition">Edit</a><a href="#fold">Folding guide</a></nav><button id="print">Print sheet</button></header>
+  <main>
+    <div class="heading"><h1>One sheet, eight pages</h1><p>Write your own pocket book.</p></div>
+    <section id="edition" aria-label="Book editor">
+      <div class="write"><label for="caption" id="page">Page 1 caption</label><input id="caption" maxlength="32" autocomplete="off" aria-describedby="limit"><span id="limit">32 characters per page</span></div>
+      <div class="turn"><button id="back">Previous</button><button id="next">Next page</button></div>
+      <div id="pages" aria-label="Pages in reading order" role="group"></div>
+      <p id="readout" role="status"></p>
+      <noscript>Turn on JavaScript to edit and arrange the eight pages.</noscript>
+    </section>
+    <section id="fold"><h2>From sheet to book</h2>
+      <ol><li><h3>Make the creases</h3>Print one side in landscape. Fold the long edges together, open the sheet, then fold it into four equal columns.</li>
+      <li><h3>Open the centre</h3>Unfold the sheet. Cut only the solid line along the middle crease, across the two inner columns.</li>
+      <li><h3>Bring the ends in</h3>Fold lengthwise with the print outside. Push the short ends together until the slit makes a diamond. Close the diamond and fold the cover around page two.</li></ol>
+      <details><summary>Where did the pages go?</summary><p>The screen reads from one to eight. Printing turns the first row upside down and puts the cover at the lower right. Choose A4 or Letter and switch off browser headers and footers.</p></details>
+    </section>
+  </main>
+  <footer><span>Little Fold</span><a href="#edition">Back to your pages</a></footer>
+  <section id="sheet" aria-label="Print layout"></section>
+</body>
+</html>

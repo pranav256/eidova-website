@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sieve Report | Sediment fractions</title>
+  <meta name="description" content="Enter three dry sediment masses to compare their percentages and see each fraction in a stippled sample column.">
+  <link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head><body id="top">
+<header><strong>Sieve Report</strong><a href="#guide">Grain guide</a></header><main><h1>Sediment by weight</h1><p>Enter the dry mass of each fraction.</p><div class="report"><figure><div id="column" aria-hidden="true"><i></i><i></i><i></i></div><figcaption>Mass distribution</figcaption></figure><section><div class="row"><b>Fraction</b><b>Grams</b><b>Share</b></div><div class="row"><label for="m0">Gravel</label><input id="m0" type="number" required min="0" max="9999" step="0.1" value="40"><output for="m0"></output></div><div class="row"><label for="m1">Sand</label><input id="m1" type="number" required min="0" max="9999" step="0.1" value="135"><output for="m1"></output></div><div class="row"><label for="m2">Fines</label><input id="m2" type="number" required min="0" max="9999" step="0.1" value="25"><output for="m2"></output></div><div class="result"><p id="total" role="status"></p><button>Reset</button></div></section></div><article id="guide"><h2>Grain guide</h2><p>Use the mass caught on each sieve. In this exercise, gravel stays above 2 mm, sand passes through to the 0.063 mm sieve and fines collect below it.</p><p>The column shows weight, so a tall layer indicates a heavier share. Percentages round to one decimal place.</p></article></main>
+<noscript>Enable JavaScript for the interactive sediment fractions.</noscript>
+<footer><a href="#top">Back to top</a><a href="NOTICE.txt">Credits</a></footer>
+</body></html>

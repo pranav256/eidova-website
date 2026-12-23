@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Floe Line | Floating ice</title>
+<link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="style.css"><style>#tank .scale text:first-of-type{transform:translateY(-12px)}</style><script defer src="app.js"></script>
+</head><body id="top">
+<header><strong><svg viewBox="0 0 36 32" aria-hidden="true"><path fill="currentColor" d="M0 0H34L12 13ZM0 3L11 16L10 30H0ZM14 15L36 3V30H13Z"/></svg>Floe Line</strong><a href="#why">Why ice floats</a></header>
+<main><div class="intro"><h1>Floating ice</h1><p>Change the water and watch the ice rise or sink.</p></div>
+<div class="lab"><figure><svg id="tank" viewBox="0 0 810 435" role="img" aria-label="A floating ice block">
+<defs><linearGradient id="sea" x2="0" y2="1"><stop stop-color="#317891"/><stop offset="1" stop-color="#123140"/></linearGradient><linearGradient id="ice-fill" x2=".9" y2=".78"><stop stop-color="#f5ffff"/><stop offset=".34" stop-color="#badaea"/><stop offset="1" stop-color="#5e9cb8"/></linearGradient></defs>
+<rect width="810" height="435" fill="var(--frc-stage)"/><path fill="url(#sea)" d="M0 110H810V435H0Z"/>
+<path d="M112 160H770M112 210H770M112 260H770M112 310H770M112 360H770M112 410H770" stroke="#fff" stroke-dasharray="2 8" opacity=".35"/>
+<g class="scale" stroke="#fff" fill="#fff" text-anchor="end"><path d="M80 110h22"/><text x="68" y="116">0</text><path d="M80 120h10"/><path d="M80 130h10"/><path d="M80 140h10"/><path d="M80 150h10"/><path d="M80 160h22"/><text x="68" y="166">50</text><path d="M80 170h10"/><path d="M80 180h10"/><path d="M80 190h10"/><path d="M80 200h10"/><path d="M80 210h22"/><text x="68" y="216">100</text><path d="M80 220h10"/><path d="M80 230h10"/><path d="M80 240h10"/><path d="M80 250h10"/><path d="M80 260h22"/><text x="68" y="266">150</text><path d="M80 270h10"/><path d="M80 280h10"/><path d="M80 290h10"/><path d="M80 300h10"/><path d="M80 310h22"/><text x="68" y="316">200</text><path d="M80 320h10"/><path d="M80 330h10"/><path d="M80 340h10"/><path d="M80 350h10"/><path d="M80 360h22"/><text x="68" y="366">250</text><path d="M80 370h10"/><path d="M80 380h10"/><path d="M80 390h10"/><path d="M80 400h10"/><path d="M80 410h22"/><text x="68" y="416">300</text></g><text x="32" y="62" fill="var(--frc-stage-ink)">cm</text>
+<g id="block"><path fill="url(#ice-fill)" d="M184 0H607V200H184Z"/><path fill="#b7e0ee" d="M184 0H336L279 123ZM321 133L420 36L560 200H452ZM554 0L607 154L607 8Z"/>
+<path fill="#5f99ae" opacity=".68" d="M184 0L276 126L184 199ZM317 134L452 200H279ZM421 40L486 83L593 0ZM490 86L607 32V200Z"/>
+<path fill="#f1ffff" opacity=".72" d="M184 0L322 0L278 103ZM356 0H562L419 37L322 127ZM377 113L423 48L491 127ZM525 173L607 112V200ZM185 200L236 160L279 191Z"/>
+<path fill="none" stroke="#fff" stroke-width="2" opacity=".7" d="M185 1H606V199H185ZM341 0L280 121L315 139L274 200M580 0L421 39L398 94L342 136L386 200M427 43L514 137L607 96"/></g>
+<g fill="none" stroke="#d9faff" stroke-width="2.5"><path d="M0 110H810"/><path id="measure"/></g><text id="below" x="725" y="192" text-anchor="middle" fill="#fff"></text></svg>
+<figcaption><span id="percent"></span><span>Depth below the waterline</span></figcaption></figure>
+<section class="settings"><div class="meter" role="status"><h2>Above water</h2><strong id="height"></strong><span id="depth"></span></div>
+<div><label for="size">Ice thickness <output for="size" id="sizeLabel"></output></label><input id="size" type="range" min="50" max="300" step="10" value="200"></div>
+<div><label for="water">Water density</label><select id="water"><option value="1000">Fresh · 1000 kg/m³</option><option value="1025" selected>Sea · 1025 kg/m³</option><option value="1150">Brine · 1150 kg/m³</option></select></div>
+<div><label for="ice">Ice density</label><select id="ice"><option value="917">Solid · 917 kg/m³</option><option value="850">Porous · 850 kg/m³</option></select></div><button>Reset experiment</button></section></div>
+<article id="why"><h2>Why ice floats</h2><p>Ice is less dense than water. It floats when the weight of the water it pushes aside equals the weight of the block. Denser water supports the same weight with less ice submerged.</p><p>This model uses a rectangular block with uniform density. Divide ice density by water density to find the fraction below the surface. The example densities are rounded. Try a thicker block in the same water and compare the percentages.</p></article></main>
+<noscript>Enable JavaScript to change the ice and water.</noscript>
+<footer><a href="#top">Back to top</a><a href="NOTICE.txt">Credits</a></footer>
+</body></html>

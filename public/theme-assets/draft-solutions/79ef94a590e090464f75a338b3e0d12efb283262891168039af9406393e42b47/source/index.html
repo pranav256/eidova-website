@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dotproof | Blind spot experiment</title>
+  <meta name="description" content="Explore the visual blind spot with a movable dot, adjustable spacing, eye-side reversal and a screen-size-aware measurement record.">
+  <link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head><body id="top">
+<header><strong>Dotproof</strong><a href="#why">How it works</a></header>
+<main><section><div class="intro"><h1>Find your blind spot</h1><p id="cue" role="status">Cover your left eye. Look at the cross and move the dot.</p></div>
+<figure><div id="field" role="img" aria-label="Cross at left and movable dot at right"><span>+</span><i></i></div>
+<figcaption><label for="gap">Gap between marks</label><input id="gap" type="range" min="14" max="80" value="45"><output for="gap" id="reading" aria-live="off"></output></figcaption></figure>
+<div class="actions"><button id="mark">Record gap</button><button id="swap">Switch eyes</button><p role="status" id="record">No gaps recorded.</p></div></section>
+<section id="why"><h2>How it works</h2><div><p>The optic nerve leaves the back of each eye through a small area without light receptors. The dot can disappear when its image falls there.</p><p>Keep looking at the cross. If you still see the dot, move a little closer and try again. Phone screens may need a shorter viewing distance. Adjust the gap with the slider or its arrow keys, then choose Record gap when the dot disappears.</p><p>The gap is measured in browser pixels, not a physical distance. Resizing the window changes the readout but leaves your records alone. Recording the same eye replaces its value. Reloading clears both records. This is a perception demonstration, not an eye-health test.</p></div></section></main>
+<noscript>Enable JavaScript for the interactive blind spot experiment.</noscript>
+<footer><a href="#top">Back to top</a><a href="NOTICE.txt">Credits</a></footer>
+</body></html>

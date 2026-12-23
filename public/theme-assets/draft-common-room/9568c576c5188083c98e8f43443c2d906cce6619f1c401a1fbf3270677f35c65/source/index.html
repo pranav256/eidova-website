@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="common-room">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>First Hand | Oral history interview planner</title>
+  <meta name="description" content="Plan an oral history interview by choosing and ordering prompts, then copy a timed outline for the conversation.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+  <header><strong>First Hand</strong><nav aria-label="Interview tools"><a href="#outline">Your outline</a><a href="#advice">Recording tips</a></nav></header>
+  <main>
+    <div class="intro"><h1>Plan an oral history interview</h1><p>Choose questions from three folders to build a timed outline for your conversation.</p></div>
+    <div class="desk">
+      <section id="bank" aria-label="Question folders">
+        <div class="folders" role="radiogroup" aria-label="Interview topic">
+          <label><input type="radio" name="topic" value="Home" checked>
+            <svg viewBox="0 0 172 110" aria-hidden="true">
+              <path d="M31 99V45L84 10l55 35v54Z" fill="var(--cr-paper)"/>
+              <path d="M116 33V14h12v27M18 51 84 7l68 44-7 9-61-40-59 40Z" fill="var(--cr-ochre)"/>
+              <path d="M72 99V66h27v33M40 62h18v19H40zm72 0h18v19h-18z" fill="var(--cr-plum)"/>
+              <circle cx="84" cy="43" r="10" fill="var(--cr-sage)"/><path d="M11 99h151M82 42l5 4m-5-4v-5"/>
+            </svg>Home
+          </label>
+          <label><input type="radio" name="topic" value="Work">
+            <svg viewBox="0 0 172 110" aria-hidden="true">
+              <path d="M17 98V44l35-18v17l37-17v17l39-17v72Z" fill="var(--cr-paper)"/>
+              <path d="M126 98l5-84h15l5 84ZM25 98V69h35v29" fill="var(--cr-ochre)"/>
+              <path d="M27 51h15v10H27zm25 0h15v10H52zm26 0h15v10H78zm24 0h15v10h-15zM75 72h42v15H75z" fill="var(--cr-sage)"/>
+              <path d="M8 98h155M131 23h15M34 70v27m14-27v27"/>
+            </svg>Work
+          </label>
+          <label><input type="radio" name="topic" value="Places">
+            <svg viewBox="0 0 172 110" aria-hidden="true">
+              <path d="M33 95 21 19q1-8 12-8h93q13 0 14 11l-12 73Z" fill="var(--cr-paper)"/>
+              <path d="M27 49h107l-5 32H32Z" fill="var(--cr-ochre)"/>
+              <path d="M36 82q34-55 89-5l-5 6Z" fill="var(--cr-sage)"/>
+              <path d="M38 94V65h21v29m27-45 6-13 7 13m-51 0V27h24v22" fill="var(--cr-plum)"/>
+              <path d="M18 96h131m-54-16q23-1 50-20m-31 12-6-23m13 19 16-26"/>
+            </svg>Places
+          </label>
+        </div>
+        <fieldset><legend>Home questions</legend><div id="prompts"></div></fieldset>
+      </section>
+      <section id="outline" aria-labelledby="heading">
+        <h2 id="heading">Your outline</h2><p role="status" id="duration"></p><ol></ol>
+        <button type="button" id="select">Select outline</button>
+        <div id="copy" hidden><label for="text">Copy this text to keep your plan</label><textarea rows="6" readonly id="text"></textarea></div>
+      </section>
+    </div>
+    <section id="advice"><h2>Recording tips</h2><p>Before you start, explain where the recording will go and ask permission. Leave space for silence after each answer.</p><p>Ask what the speaker would like to add. Agree on how they can review the recording and request changes.</p></section>
+  </main>
+  <footer>First Hand oral history club <a href="#top">Back to folders</a></footer>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Colour six wards so that neighbours across every border use different inks.">
+  <title>Ward Ink | Map puzzle</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header><b>Ward Ink</b><a href="#guide">Map rules</a></header>
+<main><div class="head"><h1>Four inks</h1><p id="intro">Give neighbouring wards different colours.</p></div>
+  <div class="map" role="group" aria-label="Paint a ward">
+    <svg viewBox="0 0 600 480" aria-hidden="true"><path d="M110 12H490L390 145H210Z" data-ward="0"/><path d="M490 12H588V334L426 280L390 145Z" data-ward="1"/><path d="M588 334V468H300V356L426 280Z" data-ward="2"/><path d="M300 468H12V334L174 280L300 356Z" data-ward="3"/><path d="M12 334V12H110L210 145L174 280Z" data-ward="4"/><path d="M210 145H390L426 280L300 356L174 280Z" data-ward="5"/></svg>
+    <button style="left:50%;top:15.625%">Hill <b></b></button>
+<button style="left:82.33333333333333%;top:40.625%">Port <b></b></button>
+<button style="left:71.5%;top:76.04166666666667%">Mill <b></b></button>
+<button style="left:28.5%;top:76.04166666666667%">Park <b></b></button>
+<button style="left:17.666666666666668%;top:40.625%">Vale <b></b></button>
+<button style="left:50%;top:49.375%">Hall <b></b></button>
+  </div>
+  <section><h2>Choose an ink</h2>
+    <div class="inks" role="group" aria-label="Ink selection"><button data-primary data-ink="1">1 Blue</button><button data-ink="2">2 Yellow</button><button data-ink="3">3 Red</button><button data-ink="4">4 Mint</button></div>
+    <div role="status"><b id="count"></b><p id="hint"></p></div>
+    <div class="actions"><button id="undo" disabled>Undo</button><button id="clear" disabled>Clear map</button></div>
+  </section>
+  <aside id="guide"><h2>Map rules</h2><p>Choose an ink and tap a ward to paint it. You can use an ink again in any ward that shares no border with that colour. Hill, Port, Mill, Park and Vale form a ring in that order. Hall touches all five.</p></aside>
+</main>
+</body>
+</html>

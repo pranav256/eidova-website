@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="obsidian-seal" data-mode="light">
+<head>
+  <title>Laurel Court | Knight puzzles</title>
+  <meta name="description" content="Learn how a knight moves. Find a short route to the seal on two small chessboards and read back each move.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><strong>Laurel Court</strong><a href="#rules">How to play</a><button id="night" aria-pressed="false">Dark board</button></header>
+  <main>
+    <section>
+      <h1>Reach the seal</h1>
+      <p class="intro">Move the knight to the flower in as few jumps as you can.</p>
+      <label>Course <select data-action="Choose a course"><option>Corner to corner</option><option>North gate</option></select></label>
+      <p id="result" role="status"></p>
+      <div class="actions"><button data-action id="undo">Undo jump</button><button id="reset">Start over</button></div>
+    </section>
+    <figure>
+       <p id="board-help">Select an outlined square to make a knight jump. The route list records each landing square.</p>
+       <div id="board" role="group" aria-label="Knight puzzle" aria-describedby="board-help">
+        <svg id="horse" viewBox="0 0 80 80" aria-hidden="true"><path d="M12 69H70L66 62H23C23 48 40 48 40 31L21 43L10 38L22 17L15 6L32 13Q66 15 64 58H54Q59 29 40 21Q57 36 36 58H66L68 62H14Z" fill="currentColor"/><circle cx="28" cy="23" r="2.7" fill="var(--paper)"/></svg>
+        <svg id="seal" viewBox="0 0 80 80" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3"><circle cx="40" cy="40" r="34"/><path d="M40 39C4 3 76 3 40 39C76 3 76 76 40 39C76 76 4 76 40 39C4 76 4 3 40 39Z"/></svg>
+      </div>
+      <figcaption>Outlined squares show the next possible jumps.</figcaption>
+    </figure>
+    <aside><h2>Your route</h2><ol></ol></aside>
+    <section id="rules"><h2>How to play</h2><p>Choose a dot or an outlined flower. A knight moves two squares in one direction and one at a right angle. You can jump over an earlier step, but you cannot land on it again. Use Undo jump to try a different route.</p><a href="#board">Return to the court</a></section>
+  </main>
+</body>
+</html>

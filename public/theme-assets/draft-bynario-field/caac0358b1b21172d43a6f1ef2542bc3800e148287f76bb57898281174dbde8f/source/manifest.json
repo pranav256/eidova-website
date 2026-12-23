@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-bynario-field",
+  "title": "Eidova Boundary Field",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Choral Arc",
+    "audience": "Choir directors and volunteer section leaders preparing a rehearsal",
+    "purpose": "Arrange singers by voice part, compare a mixed formation and take a row sheet to rehearsal.",
+    "primaryAction": "Enter voice counts, switch formations and download the exact row order."
+  },
+  "design": {
+    "summary": "A pearl glass stage turns a field of points into a readable seating plan. Each curved row uses colored, lettered seats. A matching row sheet follows the conductor’s reading direction.",
+    "composition": [
+      "A centered point field sits below two formation controls.",
+      "Voice counts share a glass editing surface beside a short instruction.",
+      "A row ledger and rehearsal notes continue in aligned columns.",
+      "Eidova uses a vertical navigation rail, a centered point field and broad catalog leads followed by paired entries."
+    ],
+    "typography": {
+      "body": "Inter regular with medium action labels",
+      "display": "Inter medium with soft, close-set headings"
+    },
+    "palette": {
+      "fog": "#f0f1f7",
+      "ink": "#202337",
+      "indigo": "#353b80",
+      "surface": "#fcfcff",
+      "night": "#0b0d16"
+    },
+    "materials": [
+      "Curved rows of lettered circles",
+      "Faint dotted acoustic waves",
+      "Inset fields and pearl glass with a softened upper corner"
+    ],
+    "useCases": [
+      "Choir rehearsal tools",
+      "Community ensemble directories",
+      "Seating and formation planners"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Choral Arc | Choir seating planner"
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "eidova.css",
+    "fonts.css",
+    "index.html",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "stage.css",
+    "tokens.css",
+    "voices.js"
+  ],
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted original website, illustrations and structural adapter)",
+    "license": "MIT for original work, OFL-1.1 for Inter and separate retained notices",
+    "authored": [
+      "DESIGN.md",
+      "README.md",
+      "eidova.css",
+      "index.html",
+      "stage.css",
+      "voices.js"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-templates/draft-bynario-field",
+        "license": "MIT and SIL Open Font License 1.1",
+        "files": [
+          "assets/inter-latin-400-normal.woff2",
+          "assets/inter-latin-500-normal.woff2",
+          "assets/inter-latin-600-normal.woff2",
+          "fonts.css",
+          "tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/original/LICENSE",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt"
+        ],
+        "note": "The two original theme token rules from theme-lab/kit/bynario-field.css are retained alongside Inter and the supplied licenses. The historic visual reference is BynarIO Website by Kuba."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "@fontsource/inter 5.3.0",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "@fontsource/inter 5.3.0",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "@fontsource/inter 5.3.0",
+        "notice": "licenses/Inter-LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt"
+    ],
+    "redistributionNotes": "Keep the supplied license files and attribution with the source. All artwork is original inline vector art."
+  }
+}

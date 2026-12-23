@@ -1,0 +1,99 @@
+/* Luma Kiln · Plans Hero · a glass study with a live comparison sheet */
+:root {
+  --page: min(85rem, 92%);
+  --gap: clamp(1rem, 2.5vw, 2.5rem);
+  --clear: transparent;
+  --lagoon: #53dae9; --lagoon-edge: #087890;
+  --amber: #f5b040; --amber-edge: #8c4f15;
+  --rose: #f6a4b5; --rose-edge: #8a455f;
+}
+* { box-sizing: border-box }
+[hidden] { display: none }
+html, body { overflow-x: clip }
+html.theme-kit { background-size: 100% 56rem; background-repeat: no-repeat }
+body { color: var(--foreground); line-height: 1.5 }
+header, main, footer { width: var(--page); margin-inline: auto }
+h1, h2, h3, p, figure, dl, dd { margin: 0 }
+h1, h2, h3 { min-width: 0; line-height: 1.07; font-weight: 500; letter-spacing: -.052em; overflow-wrap: break-word }
+h1 { font-size: clamp(2.625rem, 5.75vw, 5.375rem); text-wrap: balance }
+h2 { font-size: clamp(2rem, 3.5vw, 3rem) }
+a, button, label { font: inherit; color: inherit; cursor: pointer; min-height: 2.75rem; font-weight: 500 }
+a { display: inline-flex; align-items: center; text-underline-offset: .32em }
+nav a, .mark { text-decoration: none }
+nav a:hover { text-decoration: underline }
+button { background: var(--clear); border: .0625rem solid var(--border); border-radius: 3rem; padding: .75rem 1.25rem }
+button:hover { background: var(--ph-glass) }
+:focus-visible, label:has(:focus-visible) { outline: .1875rem solid var(--ring); outline-offset: .25rem }
+.skip { position: absolute; top: -8rem; padding: 1rem; background: var(--card); z-index: 1 }
+.skip:focus { top: .5rem }
+header, nav, footer, .selection, .tools { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .75rem var(--gap) }
+header { padding-block: 1.125rem }
+.mark { font-size: 1.375rem; font-weight: 600; gap: .5rem; letter-spacing: -.05em }
+.mark svg { color: var(--ph-active) }
+#studio { text-align: center; padding-block: clamp(1rem, 2.5vw, 2.5rem) 3rem }
+#studio > p, #measure, dd, footer p { color: var(--muted-foreground) }
+#studio > p { margin: .75rem auto 0; max-width: 45ch }
+#workbench { display: grid; grid-template-columns: minmax(10rem, 1fr) minmax(0, 3fr) minmax(10rem, 1fr); align-items: center; gap: var(--gap); max-width: 68rem; margin: 1.5rem auto .75rem; text-align: start }
+fieldset { margin: 0; min-width: 0; border: none; padding: 0 }
+legend { font-weight: 600; padding: 0 .875rem .625rem }
+label { display: flex; align-items: center; gap: .875rem; position: relative; padding: .625rem .875rem; border: .0625rem solid var(--clear); border-radius: var(--radius) }
+label + label { margin-top: .375rem }
+label:hover { background: var(--ph-glass) }
+label:has(:checked) { background: linear-gradient(135deg, var(--ph-glass), var(--ph-glass-deep)); border-color: var(--ph-edge); box-shadow: inset 0 .0625rem var(--ph-sheen), 0 .5rem 1.75rem var(--ph-glow) }
+label:has(:checked)::after { content: ''; width: .35rem; height: .7rem; border: solid var(--ph-active); border-width: 0 .125rem .125rem 0; transform: rotate(45deg); margin: -.2rem 0 0 auto }
+input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; margin: 0; cursor: pointer }
+label svg { width: 2rem; height: 1.75rem; fill: none; stroke: currentColor; stroke-width: 2.5 }
+[data-glass="Lagoon"] { --tone: var(--lagoon); --edge: var(--lagoon-edge) }
+[data-glass="Amber"] { --tone: var(--amber); --edge: var(--amber-edge) }
+[data-glass="Rose"] { --tone: var(--rose); --edge: var(--rose-edge) }
+label span { display: block; width: 1.75rem; aspect-ratio: 1; background: radial-gradient(circle at 30% 20%, var(--ph-edge-bright), var(--tone) 44%, var(--edge)); border-radius: 50%; box-shadow: inset 0 0 0 .0625rem var(--ph-sheen) }
+#fixture svg { display: block; width: 100%; max-height: 27rem }
+.orbit { color: var(--ph-edge); opacity: .36 }
+.selection { justify-content: center; gap: 1rem 1.75rem; margin-inline: auto }
+.selection > div { text-align: start }
+#chosen { font-size: 1.5rem; letter-spacing: -.035em }
+#measure { margin-top: .25rem; font-variant-numeric: tabular-nums }
+#pin { background: var(--primary); color: var(--primary-foreground); padding-inline: 1.625rem; border-color: var(--primary); box-shadow: 0 .5rem 2rem var(--ph-glow) }
+#pin:hover { box-shadow: 0 0 0 .25rem var(--ph-glow) }
+#pin:active { box-shadow: none }
+#status { min-height: 1.5em }
+#sheet, #glass { border-top: .0625rem solid var(--border); padding: clamp(2rem, 4vw, 4rem) 0 }
+.pair { margin-block: 2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(28rem, 100%), 1fr)); gap: var(--gap) }
+.pair article:not([hidden]) { display: flex; align-items: center; gap: var(--gap); background: linear-gradient(120deg, var(--ph-glass), var(--ph-glass-deep)); padding: clamp(1.25rem, 3vw, 2.75rem); border-radius: 1.5rem; box-shadow: inset 0 .0625rem var(--ph-sheen) }
+.pair svg { flex: 0 0 32%; width: 32%; max-width: 13rem; fill: var(--tone); stroke: var(--edge); stroke-width: 3 }
+h3 { color: var(--muted-foreground); font-size: 1rem; letter-spacing: 0; margin-bottom: .75rem }
+.pair strong { font-size: clamp(1.35rem, 2.5vw, 2rem); letter-spacing: -.04em; font-weight: 500 }
+.tools { justify-content: start }
+#glass { display: grid; grid-template-columns: minmax(0, .75fr) minmax(0, 2fr); gap: var(--gap) }
+dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(13rem, 100%), 1fr)); gap: var(--gap) }
+dt { margin-block: .375rem .75rem; font-size: 1.125rem; font-weight: 600 }
+footer { border-top: .0625rem solid var(--border); padding-block: 1.75rem }
+footer span { font-size: 1.25rem; letter-spacing: -.05em; font-weight: 600 }
+@media (max-width: 54rem) {
+  #workbench { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 31rem; margin: 1rem auto 1.5rem; gap: 1rem }
+  #fixture { grid-column: 1 / -1; grid-row: 1 }
+  #fixture svg { max-height: 20rem }
+  #glass { grid-template-columns: minmax(0, 1fr) }
+  #studio { padding-bottom: 1.5rem }
+}
+@media (max-width: 30rem) {
+  header { gap: .25rem .75rem; padding-block: .75rem }
+  .mark { font-size: 1.125rem; gap: .25rem }
+  .mark svg { width: 1.5rem }
+  nav { font-size: .875rem; gap: .875rem }
+  label { gap: .625rem; padding: .5rem .625rem }
+  label + label { margin-top: .125rem }
+  legend { padding: 0 .625rem .25rem }
+  .selection { gap: .875rem }
+  #chosen { font-size: 1.25rem }
+  #measure { font-size: .875rem }
+  #pin { padding-inline: 1rem }
+  .pair article { gap: .875rem; padding: 1rem }
+  .pair svg { flex-basis: 24%; width: 24% }
+  .pair strong { font-size: 1.25rem }
+}
+@media (max-width: 22rem) {
+  label { gap: .375rem; padding-inline: .375rem }
+  label svg { width: 1.625rem }
+  .selection > div { width: 100%; text-align: center }
+}

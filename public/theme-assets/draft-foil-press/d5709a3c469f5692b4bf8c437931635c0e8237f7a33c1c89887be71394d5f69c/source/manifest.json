@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-foil-press",
+  "title": "Eidova Foil Press",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Understamp",
+    "audience": "Collection volunteers and museum visitors learning to interpret embossed makers’ marks",
+    "purpose": "Reveal the marks on three fictional metal objects with raking light and connect them to a workshop using a reference drawer.",
+    "primaryAction": "Inspect an embossed mark, choose a workshop and supporting clue, then record the attribution."
+  },
+  "design": {
+    "summary": "An archival inventory rail frames a recessed iridescent inspection tray and an attribution worksheet. Raking light reveals original embossed marks on three fictional metal objects.",
+    "composition": [
+      "A compact inventory rail selects the object while a central light study exposes its shallow impression.",
+      "A separate evidence worksheet connects maker and clue; a reference drawer supports each attribution.",
+      "Eidova tools form a left archive rail beside the hero and paired collection cards."
+    ],
+    "typography": { "body": "Local Inter regular and medium for labels and print advice", "display": "Inter semibold with tight spacing and a compact line height" },
+    "palette": { "paper": "#f4f5f6", "enamel": "#20252d", "rose": "#e5cfde", "green": "#cbdedb", "silver": "#dae4f0" },
+    "materials": ["Interference foil", "Engraved enamel", "Recessed silver tray"],
+    "useCases": ["Museum learning exercises", "Collection research desks", "Material study archives"]
+  },
+  "entrypoint": "index.html",
+  "pages": [{ "path": "index.html", "title": "Understamp — A study in reflected light" }],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "eidova.css",
+    "fonts": ["assets/inter-latin-400-normal.woff2", "assets/inter-latin-500-normal.woff2", "assets/inter-latin-600-normal.woff2"]
+  },
+  "documentation": { "setup": "README.md", "design": "DESIGN.md" },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original Understamp site, fictional collection, SVG study drawings and structural adapter",
+    "license": "MIT for new source and graphics. Inter is licensed under OFL-1.1.",
+    "authored": ["index.html", "studio.js", "styles.css", "eidova.css", "README.md", "DESIGN.md"],
+    "upstream": [{
+      "source": "content/eidova/design-templates/draft-foil-press",
+      "license": "MIT for the Foil Press adaptation. Apache-2.0 catalog notice retained.",
+      "files": ["tokens.css", "fonts.css"],
+      "notices": ["LICENSE", "THIRD_PARTY_NOTICES.txt", "licenses/original/LICENSE"],
+      "note": "The first two declaration blocks of theme-lab/kit/foil-press.css supply the light and dark tokens."
+    }],
+    "assets": [
+      { "path": "assets/inter-latin-400-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "notice": "licenses/Inter-LICENSE.txt", "source": "draft-foil-press/assets/inter-latin-400-normal.woff2" },
+      { "path": "assets/inter-latin-500-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "notice": "licenses/Inter-LICENSE.txt", "source": "draft-foil-press/assets/inter-latin-500-normal.woff2" },
+      { "path": "assets/inter-latin-600-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "notice": "licenses/Inter-LICENSE.txt", "source": "draft-foil-press/assets/inter-latin-600-normal.woff2" }
+    ],
+    "retainedNotices": ["LICENSE", "THIRD_PARTY_NOTICES.txt", "licenses/Inter-LICENSE.txt", "licenses/lucide-react-LICENSE.txt", "licenses/react-dom-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/original/LICENSE"],
+    "redistributionNotes": "Keep the Inter license and all original kit notices with the package. No reference media or preview runtime is included."
+  },
+  "files": [
+    "index.html", "studio.js", "styles.css", "eidova.css", "README.md", "DESIGN.md", "tokens.css", "fonts.css",
+    "assets/inter-latin-400-normal.woff2", "assets/inter-latin-500-normal.woff2", "assets/inter-latin-600-normal.woff2",
+    "LICENSE", "THIRD_PARTY_NOTICES.txt", "licenses/Inter-LICENSE.txt", "licenses/lucide-react-LICENSE.txt", "licenses/react-dom-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/original/LICENSE"
+  ]
+}

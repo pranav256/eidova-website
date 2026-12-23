@@ -1,0 +1,87 @@
+/* Neon glass app-world material adapted into reusable workspace components.
+   Import components.css first; typography is owned by the host. */
+.theme-kit[data-design="plans-hero"] {
+  color-scheme: light;
+  --background: #dcebf0;
+  --foreground: #132c36;
+  --card: #f2fbfd;
+  --card-foreground: #132c36;
+  --popover: #f5fcfe;
+  --popover-foreground: #132c36;
+  --primary: #08738a;
+  --primary-foreground: #f4fdff;
+  --secondary: #d6e8ed;
+  --secondary-foreground: #183944;
+  --muted: #d3e2e6;
+  --muted-foreground: #405c66;
+  --accent: #bcebf3;
+  --accent-foreground: #103944;
+  --border: #688690;
+  --input: #f7fdfe;
+  --ring: #006d87;
+  --destructive: #a73040;
+  --destructive-foreground: #fff8f8;
+  --radius: .75rem;
+  --ph-glass: #e8fbffcc;
+  --ph-glass-deep: #c6eaf1e8;
+  --ph-glass-solid: #f0fafc;
+  --ph-edge: #39889a;
+  --ph-edge-bright: #ffffff;
+  --ph-sheen: #ffffffa8;
+  --ph-shadow: #173b482e;
+  --ph-glow: #24bad52b;
+  --ph-orbit: #087f9712;
+  --ph-nav: #d7e9ed;
+  --ph-active: #08738a;
+  --ph-review: #315f9c;
+  --ph-hold: #7b5638;
+  background-color: var(--background);
+  background-image:
+    radial-gradient(ellipse at 50% 10%, #83ddeb62, transparent 48%),
+    radial-gradient(ellipse at 100% 88%, #75b9d522, transparent 38%),
+    radial-gradient(ellipse at 50% 48%, transparent 42%, var(--ph-orbit) 42.2%, transparent 42.7%),
+    radial-gradient(ellipse at 50% 48%, transparent 54%, var(--ph-orbit) 54.2%, transparent 54.6%);
+  color: var(--foreground);
+}
+
+.theme-kit[data-design="plans-hero"][data-mode="dark"] {
+  color-scheme: dark;
+  --background: #040a11;
+  --foreground: #e9f9ff;
+  --card: #0d1a25;
+  --card-foreground: #e9f9ff;
+  --popover: #0e1b27;
+  --popover-foreground: #e9f9ff;
+  --primary: #83f1ff;
+  --primary-foreground: #06212a;
+  --secondary: #132833;
+  --secondary-foreground: #dff8ff;
+  --muted: #14232d;
+  --muted-foreground: #b2cbd4;
+  --accent: #123c49;
+  --accent-foreground: #d5faff;
+  --border: #537985;
+  --input: #0b1821;
+  --ring: #a0f7ff;
+  --destructive: #ff9cac;
+  --destructive-foreground: #35111c;
+  --ph-glass: #102b38dd;
+  --ph-glass-deep: #0a1824f2;
+  --ph-glass-solid: #0e1b27;
+  --ph-edge: #39cde2;
+  --ph-edge-bright: #c3fbff;
+  --ph-sheen: #b9f8ff36;
+  --ph-shadow: #000a;
+  --ph-glow: #21d8ef35;
+  --ph-orbit: #43dced15;
+  --ph-nav: #091720;
+  --ph-active: #9affff;
+  --ph-review: #b6dcff;
+  --ph-hold: #f3d59d;
+  background-color: var(--background);
+  background-image:
+    radial-gradient(ellipse at 50% 8%, #087b9450, transparent 43%),
+    radial-gradient(ellipse at 50% 42%, #04141e88, transparent 48%),
+    radial-gradient(ellipse at 50% 48%, transparent 42%, var(--ph-orbit) 42.2%, transparent 42.7%),
+    radial-gradient(ellipse at 50% 48%, transparent 54%, var(--ph-orbit) 54.2%, transparent 54.6%);
+}

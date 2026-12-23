@@ -1,0 +1,54 @@
+/* Hallmark | Lustre Practice | light table | the leaded arch and its reflected channel */
+/* Critique: hold the controls still while the light moves. */
+:root { --lead:#243935; --sky:#c6dfdd; --mist:#eff0c6; --sun:#ffbf56; --ray:#ffe2a7; --water:#84d5cc; --far:#5b9e94; --near:#396e67 }
+:root[data-glass=rose] { --sky:#f0c2c0; --mist:#f9ddbc; --sun:#ffde81; --ray:#f6a27a; --water:#eba698; --far:#c36b59; --near:#854956 }
+:root[data-glass=slate] { --sky:#aabada; --mist:#e2dbef; --sun:#f9ecd0; --ray:#bdcdec; --water:#88a3cc; --far:#6077a1; --near:#434e73 }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:auto; max-width:88rem; background:var(--background); color:var(--foreground); padding:0 clamp(1rem,5vw,5rem); line-height:1.6; overflow-wrap:anywhere }
+header,footer,nav,.brand,.hour { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.5rem 2rem }
+header,footer { padding-block:1.2rem }
+header { border-bottom:.0625rem solid var(--lsp-rule) }
+.brand { gap:.6rem; font-size:1.45rem; letter-spacing:-.045em; font-weight:600 }
+a,button { display:inline-flex; min-height:2.8rem; align-items:center; font:inherit; color:inherit; text-decoration:none }
+a:hover { text-decoration:underline; text-underline-offset:.3em }
+button,input,.samples label { cursor:pointer }
+button { border:.0625rem solid var(--border); border-radius:6rem; padding:.5rem 1.2rem; background:var(--card) }
+button:hover,.samples label:hover span { box-shadow:var(--lsp-inset) }
+button:active { background:var(--muted) }
+:focus-visible,.samples label:has(:focus-visible) { outline:.2rem solid var(--ring); outline-offset:.24rem }
+#window { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); grid-template-rows:auto auto; column-gap:5%; padding-block:clamp(2rem,4vw,4rem); align-items:center }
+h1,h2,h3,p,figure,fieldset { margin:0; min-width:0 }
+h1,h2,h3 { font-weight:500; letter-spacing:-.055em; line-height:1.03; overflow-wrap:break-word; text-wrap:balance }
+h1 { font-size:clamp(3rem,6.45vw,6.6rem); max-width:11ch }
+.intro { align-self:end }
+.intro p { font-size:clamp(1.1rem,1.5vw,1.4rem); max-width:32ch; margin-top:1.45rem }
+figure { --rim:.48rem; container-type:inline-size; grid-column:2; grid-row:1/3; border-radius:24rem 24rem 2.5rem 2.5rem; background:var(--lsp-spectral); box-shadow:var(--lsp-elevation); padding:var(--rim); text-align:center }
+#light { display:block; width:100%; padding:4% 1% 0; border-radius:inherit; background:var(--card); box-shadow:var(--lsp-inset) }
+/* The arch scales all four corners until each top radius spans half the frame. */
+figcaption { padding:.9rem .65rem; color:var(--primary-foreground); background:var(--primary); border-radius:calc((50cqi + var(--rim)) * 2.5 / 24 - var(--rim)); margin:.45rem 0 0; font-size:.93rem }
+.choices { max-width:27rem; align-self:start; margin-top:2.5rem }
+fieldset { border:0; padding:0 }
+legend,.hour { font-weight:500; padding:0 }
+.samples { display:flex; margin:.6rem 0 1.7rem; border-radius:5rem; background:var(--muted); padding:.32rem; box-shadow:var(--lsp-inset) }
+.samples label { flex:1; position:relative; border-radius:4rem }
+.samples input { position:absolute; inset:0; width:100%; height:100%; margin:0; opacity:0 }
+.samples span { display:block; padding:.72rem .25rem; text-align:center; border-radius:inherit }
+.samples :checked + span { background:var(--primary); color:var(--primary-foreground) }
+#hour { margin:0; width:100%; height:2.8rem; accent-color:var(--primary) }
+#note,p { color:var(--muted-foreground) }
+#note { min-height:3.3em }
+#bench { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:2rem 5%; padding:3rem 0 5rem; border-block:.0625rem solid var(--lsp-rule) }
+h2 { grid-column:1/-1; font-size:clamp(2rem,4vw,4rem) }
+h3 { font-size:1.35rem; margin-bottom:.8rem; letter-spacing:-.025em }
+@media(max-width:46rem) {
+  header { gap:.5rem }
+  nav { order:3; width:100% }
+  .brand { font-size:1.15rem }
+  button { padding-inline:.75rem }
+  #window,#bench { grid-template-columns:minmax(0,1fr); gap:1.65rem }
+  .intro p { margin-top:.8rem }
+  h1 { font-size:clamp(2.5rem,9.4vw,4.5rem); max-width:100% }
+  figure { grid-area:auto; width:min(90%,21rem); justify-self:center }
+  .choices { margin:0; width:100%; justify-self:center }
+}

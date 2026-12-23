@@ -1,0 +1,32 @@
+:root { --paper:var(--background); --panel:var(--card); --ink:var(--foreground); --quiet:var(--muted-foreground); --line:var(--border); --key:var(--primary); --on:var(--primary-foreground);  }
+* { box-sizing:border-box }
+html { font:100%/1.55 Inter,system-ui,sans-serif; background:var(--paper); color:var(--ink); color-scheme:light }
+html[data-mode=dark] { color-scheme:dark }
+html[data-mode=light] { color-scheme:light }
+body,h1,h2,h3,p,figure,fieldset,dl,dd { margin:0 }
+button,select,input,textarea,a { color:inherit; font:inherit; min-height:2.875rem }
+button,label,a { display:inline-flex; align-items:center; gap:.625rem; min-height:2.875rem }
+button,a,select,input,label { cursor:pointer }
+button { justify-content:center }
+button:disabled { opacity:.55; cursor:default }
+a,button { text-underline-offset:.25rem }
+button:enabled:hover,a:hover { text-decoration:underline }
+:focus-visible { outline:.1875rem solid var(--key); outline-offset:.25rem }
+[hidden] { display:none }
+body { width:min(92%,76rem); margin:auto }
+header,section,article { display:flex; align-items:center; gap:1rem 2rem; flex-wrap:wrap; justify-content:space-between }
+header { padding:1rem 0; border-bottom:.125rem solid var(--ink) }
+strong { font-size:1.5rem; font-weight:600; color:var(--key) }
+h1 { margin:1.75rem 0 .625rem; font-size:clamp(2.375rem,5vw,5.5rem); letter-spacing:-.055em; line-height:1.05 }
+p { max-width:53ch; color:var(--quiet); font-size:1.125rem }
+figure { margin-top:1.625rem; border:.125rem solid var(--ink) }
+svg { display:block; width:100% }
+section { background:var(--panel); padding:1.25rem; border:.125rem solid var(--ink); border-top:0 }
+label { display:grid; grid-template-columns:1fr auto; gap:.375rem 1rem }
+label:first-child { flex:1 1 12rem; min-width:0 }
+select,input { grid-column:1/-1; margin:0; min-width:0; width:100%; accent-color:var(--key) }
+select { background:var(--input); padding:.375rem .75rem; border:.0625rem solid var(--line) }
+output { display:block; width:20ch; font-weight:500 }
+button { background:var(--key); color:var(--on); border:0; padding:.875rem 1.375rem; font-weight:600 }
+article { border-top:.0625rem solid var(--line); padding:2rem 0; margin-top:3rem; align-items:start }
+@media(max-width:48rem) { section { display:grid; grid-template-columns:minmax(0,1fr) auto; padding:1rem; gap:1rem } output,button { grid-column:1/-1; width:100% } label { gap:.25rem } header { padding:.625rem 0 } h1 { margin-top:1.25rem } }

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Endleaf · Build a bibliography</title>
+  <meta name="description" content="Assemble an alphabetical bibliography from a shelf of four fictional books.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="theme-lab/kit/press-shelf.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="top" class="theme-kit" data-design="press-shelf">
+<header><b>Endleaf</b><a href="#notes">Citation notes ↓</a></header>
+<main><h1>Build a bibliography</h1><p>Choose books from the shelf. The list follows the authors’ surnames.</p>
+<figure aria-label="Bookshelf">
+<button aria-pressed="false"><strong>Field of Clay</strong><svg viewBox="0 0 150 100" aria-hidden="true"><path d="M52 8H98V26C98 40 125 43 125 62Q125 94 75 94Q25 94 25 62C25 43 52 40 52 26ZM31 52H119M28 71H122M43 54L55 69L69 54L83 69L98 54L110 69"/></svg><span>Mira Venn</span></button>
+<button aria-pressed="true"><strong>Seven Quays</strong><svg viewBox="0 0 150 100" aria-hidden="true"><path d="M21 62H129L110 79H40ZM73 62V8L32 51H73M83 16L112 51H83ZM12 89Q20 80 31 89T50 89T69 89T88 89T107 89T126 89T145 89"/></svg><span>Jo Bell</span></button>
+<button aria-pressed="false"><strong>Ferry Lights</strong><svg viewBox="0 0 150 100" aria-hidden="true"><circle cx="75" cy="40" r="30"/><path d="M12 40H138M11 49H139M21 58H129M30 67H120M44 76H106M61 85H89"/></svg><span>Eli Noor</span></button>
+<button aria-pressed="true"><strong>Bird Census</strong><svg viewBox="0 0 150 100" aria-hidden="true"><path d="M8 86L63 53Q16 44 18 9Q61 11 80 45L103 28Q124 17 128 31L143 33L127 40Q101 87 53 75ZM77 42Q73 10 108 5M18 9L59 43"/><circle cx="117" cy="32" r="2"/></svg><span>Rae Lin</span></button>
+</figure>
+<section><div><h2>References</h2><label for="format">Format</label><select id="format"><option>Author and year</option><option>Author and title</option></select><p role="status"></p></div>
+<div><ol></ol><button id="select">Select text</button><textarea aria-label="Plain text references" rows="5" readonly hidden></textarea></div></section>
+<article id="notes"><h2>Where the year goes</h2><p>In the first format, the year comes immediately after the author. In the second, it follows the publisher. Both styles put the surname first and indent the second line of a long reference.</p><p>These four fictional books are for practising the two patterns. Choose Select text and use your browser’s copy command to take the list with you.</p><a href="#top">Return to the shelf ↑</a></article></main>
+</body>
+</html>

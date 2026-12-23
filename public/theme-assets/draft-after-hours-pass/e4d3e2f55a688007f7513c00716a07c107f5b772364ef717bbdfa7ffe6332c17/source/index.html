@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Night Circuit | Fellbank Observatory</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="theme-kit" data-design="after-hours-pass">
+  <header><a href="#programme" class="identity"><span aria-hidden="true">✳</span> Fellbank Observatory</a><nav aria-label="Visit"><a href="#pass">My pass</a><a href="#visit">Access guide</a></nav></header>
+  <main>
+    <section id="programme" aria-labelledby="heading">
+      <div class="dial">
+        <svg viewBox="0 0 440 440" aria-hidden="true" fill="none">
+          <defs>
+            <radialGradient id="sky" cx="40%" cy="75%" r="80%"><stop stop-color="#526751"/><stop offset="1" stop-color="#121c1e"/></radialGradient>
+            <pattern id="stars" width="91" height="83" patternUnits="userSpaceOnUse"><path stroke="#d6e7be" stroke-width="2" stroke-linecap="round" d="M16 18h0M60 8h0M81 45h0M37 61h0M8 75h0"/><path stroke="#c6d7ac" d="M40 23h4m-2-2v4M55 54h2m23 18h2M7 41h2"/></pattern>
+            <clipPath id="glass"><circle cx="220" cy="220" r="180"/></clipPath>
+          </defs>
+          <circle cx="220" cy="220" r="216" fill="#d0d6c8" stroke="#7d8973" stroke-width="2"/>
+          <circle cx="220" cy="220" r="202" stroke="#46573b" stroke-width="12" stroke-dasharray="1 5.61"/>
+          <circle cx="220" cy="220" r="185" fill="url(#sky)" stroke="#242b25" stroke-width="6"/>
+          <g clip-path="url(#glass)">
+            <g id="wheel">
+              <circle cx="220" cy="220" r="180" fill="url(#stars)"/>
+              <g stroke="#ecf0ce" opacity=".3"><ellipse cx="220" cy="220" rx="190" ry="75" transform="rotate(-35 220 220)"/><circle cx="220" cy="220" r="135"/><circle cx="220" cy="220" r="78"/><path d="M220 40v360M40 220h360"/></g>
+              <path d="m88 199 55-51 42 23 23-65 65 37 37-38" stroke="#e9e4b2" stroke-width="1.5"/>
+              <path d="M88 199h0M143 148h0M185 171h0M208 106h0M273 143h0M310 105h0" stroke="#fffbd7" stroke-width="7" stroke-linecap="round"/>
+            </g>
+            <path fill="#e9e4b2" d="M329 154a33 33 0 1 0 33 50 36 36 0 0 1-33-50Z"/>
+            <path d="M0 300 112 252l26 15 55-25 73 41 62-41 112 63v135H0Z" fill="#324336"/>
+            <path d="M0 278 150 328l153-38 137-19v169H0Z" fill="#15211c"/>
+            <path d="M160 336v-53a59 59 0 0 1 118 0v53Z" fill="#f0eedc"/>
+            <path stroke="#17221f" stroke-width="7" d="M155 285h130M224 219q-24 24-24 66M177 300v15m14-15v15m14-15v15m14-15v15m14-15v15m14-15v15m14-15v15"/>
+            <path stroke="#d1ac64" stroke-width="7" d="m202 242-40-40"/><path stroke="#d1ac64" stroke-width="14" d="m164 204-8-8"/>
+          </g>
+          <path d="m209 9 11 22 11-22Z" fill="#805520"/>
+        </svg>
+        <div class="dial-label">North dome &nbsp; / &nbsp; <span id="time">19:00</span></div>
+      </div>
+      <div class="schedule">
+        <p class="eyebrow">Open evening &nbsp; · &nbsp; 16 October 2027</p>
+        <h1 id="heading">Night Circuit</h1>
+        <p>Pick a stop for each hour. Your pass is a personal plan for this fictional event.</p>
+        <form>
+          <fieldset><legend>19:00 <span>First light</span></legend>
+            <label><input type="radio" name="19" value="Ridge walk" checked> Ridge walk <small>West gate</small></label>
+            <label><input type="radio" name="19" value="Lens workshop"> Lens workshop <small>Studio</small></label>
+          </fieldset>
+          <fieldset><legend>20:00 <span>Under the dome</span></legend>
+            <label><input type="radio" name="20" value="Moon atlas" checked> Moon atlas <small>Map room</small></label>
+            <label><input type="radio" name="20" value="Telescope tour"> Telescope tour <small>North dome</small></label>
+          </fieldset>
+          <fieldset><legend>21:00 <span>Last look</span></legend>
+            <label><input type="radio" name="21" value="Meteor watch" checked> Meteor watch <small>Terrace</small></label>
+            <label><input type="radio" name="21" value="Sky stories"> Sky stories <small>Library</small></label>
+          </fieldset>
+          <button>Make my pass ↓</button>
+        </form>
+        <noscript>Enable JavaScript to prepare a pass or note your choices from the programme.</noscript>
+      </div>
+    </section>
+    <section id="pass" tabindex="-1" aria-labelledby="ticket-title">
+      <div><p class="eyebrow">Fellbank / 16 Oct 2027</p><h2 id="ticket-title">My night pass</h2><p id="status" role="status">Choose your stops above to prepare a pass.</p></div>
+      <ol id="route"></ol>
+      <div class="stub"><a id="save" download="night-circuit.txt" hidden>Save itinerary (.txt)</a><a href="#programme">Edit choices ↑</a></div>
+    </section>
+    <section id="visit"><h2>Access guide</h2>
+      <details><summary>Which route is step-free?</summary><p>Choose the lens workshop, Moon atlas and Sky stories. The studio, map room and library share a level corridor. The ridge trail is uneven. The north dome and terrace have stairs.</p></details>
+      <details><summary>How long do I have between stops?</summary><p>Each activity lasts 40 minutes. Allow 15 minutes to cross the grounds and five to settle in. The last activity ends at 21:40.</p></details>
+      <details><summary>What if it rains?</summary><p>The lens workshop, Moon atlas and Sky stories run indoors. Change your route above and save a fresh itinerary. The sky dial illustrates the programme, so use a local forecast for real observing.</p></details>
+    </section>
+  </main>
+  <footer>Fellbank Observatory · Fictional programme <a href="NOTICE.txt">Credits and licenses</a></footer>
+</body>
+</html>

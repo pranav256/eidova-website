@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pressbed · Sheet planner</title>
+  <meta name="description" content="Compare sheet sizes for a small print edition. See the layout, bleed allowance and number of sheets to order.">
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="theme-lab/kit/signal-foundry.css"><link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="theme-kit" data-design="signal-foundry">
+  <header id="top"><strong><svg width="38" height="34" viewBox="0 0 38 34" aria-hidden="true"><path fill="currentColor" d="M0 0H29V6H6V28H0ZM38 34H9V28H32V6H38Z"/><circle cx="19" cy="17" r="8" fill="var(--primary)"/></svg>Pressbed</strong><a href="#method">How we count sheets</a></header>
+  <main>
+    <div class="bench">
+      <section class="settings">
+        <p class="plate">Studio tool 01 / Imposition</p>
+        <h1>Plan a print run</h1>
+        <p>Choose a sheet, a print size and an edition.</p>
+        <form hidden>
+          <label>Paper size<select id="paper"><option value="210,297">A4 · 210 × 297 mm</option><option value="320,450" selected>SRA3 · 320 × 450 mm</option><option value="450,640">SRA2 · 450 × 640 mm</option></select></label>
+          <label>Print size<select id="print"><option value="90,55">Card · 90 × 55 mm</option><option value="100,148" selected>Postcard · 100 × 148 mm</option><option value="210,297">Poster · 210 × 297 mm</option></select></label>
+          <label>Copies <output for="copies" id="amount">50</output><input id="copies" type="range" min="1" max="250" value="50"></label>
+          <button class="tk-button" type="reset">Reset print run</button>
+        </form>
+        <noscript>Enable JavaScript to calculate a layout. See the method below for the paper allowances.</noscript>
+      </section>
+      <figure>
+        <figcaption><span>Sheet proof</span><span id="scale">Millimetres</span></figcaption>
+        <svg viewBox="0 0 450 320" role="img" aria-labelledby="proof-title"><title id="proof-title">Trim and bleed layout</title>
+          <defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="6" height="6"><path d="M0 6 6 0" stroke="var(--sf-grid)"/></pattern>
+            <symbol id="art" viewBox="0 0 100 148" preserveAspectRatio="none">
+              <rect width="100" height="148" fill="#f8f0d7"/>
+              <circle cx="64" cy="47" r="29" fill="#cf512a"/>
+              <path d="M0 99 49 39 100 98V148H0Z" fill="#2a5046"/>
+              <path d="M0 146Q0 89 100 77V148H0Z" fill="#d6b26d"/>
+              <path d="M4 143Q14 106 96 89M22 145Q36 115 96 102M47 145Q57 127 96 116M71 145Q86 131 96 131" fill="none" stroke="#345749" stroke-width="3"/>
+            </symbol>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#hatch)"/><g id="pieces"></g>
+        </svg>
+        <p id="fit"></p>
+      </figure>
+      <div class="readout" role="status"><div>Prints per sheet<b id="yield">8</b></div><div>Sheets needed<b id="sheets">7</b></div><div>Unused positions<b id="spare">6</b></div></div>
+    </div>
+    <section id="method"><h2>How we count sheets</h2><div><p>Leave 5 mm clear around the sheet. Each print gets 3 mm of bleed on all four sides. The picture shows the trimmed area inside the rust outline.</p><p>We try two uniform grids and keep the one that fits more prints. The hatched area is offcut. Unused positions are the empty spaces on your last sheet.</p><p>Mixed rotations, test pulls and spoilage are outside this estimate. Check gripper margins with your print shop before buying paper.</p></div></section>
+  </main>
+  <footer>Pressbed / Small edition tools <a href="#top">Return to planner</a></footer>
+</body>
+</html>

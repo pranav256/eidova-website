@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Quiet Lines | Standing wave patterns</title>
+  <meta name="description" content="Explore the lines where a vibrating square plate stands still and save a drawing of the pattern.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+<header><strong>Quiet Lines</strong><a href="#notes">About the plate</a></header>
+<main><section class="intro"><h1>Shape the sand.</h1><p>Move a slider to reshape the grains.</p></section>
+<figure><svg id="plate" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-label="A simulated sand pattern on a square plate"><rect width="500" height="500" rx="16" fill="#231d32"/><path id="grain" stroke="#f4e7b9" stroke-width="2.6" stroke-linecap="round"/><circle cx="250" cy="250" r="9" fill="#9c7ad4" stroke="#f4e7b9" stroke-width="2"/></svg><figcaption>Simulated plate <span id="pair"></span></figcaption></figure>
+<section class="panel" aria-label="Wave controls"><label class="studies">Study <select id="study"><option>Petals</option><option>Knots</option><option>Tiles</option><option disabled>Custom</option></select></label>
+<label>First wave <output for="first">2</output><input id="first" type="range" min="1" max="5" value="2"></label>
+<label>Second wave <output for="second">7</output><input id="second" type="range" min="6" max="12" value="7"></label>
+<div class="actions"><a id="save" download="quiet-lines.svg">Save drawing</a><button id="reset">Reset</button></div></section>
+<section id="notes"><h2>Why grains move</h2><p>A bowed metal plate shakes hardest between its still lines. Loose sand bounces away from those moving areas and gathers along the lines. These drawings combine two ideal standing waves. They show a simplified pattern without playing audio.</p></section></main>
+<noscript>Enable JavaScript to use the interactive controls.</noscript>
+</body>
+</html>

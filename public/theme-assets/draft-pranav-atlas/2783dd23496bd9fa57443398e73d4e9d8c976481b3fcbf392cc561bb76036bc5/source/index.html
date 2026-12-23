@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Button Bend | Curling practice</title>
+  <meta name="description" content="Send three stones down a curling sheet. Adjust aim, weight and turn to finish as close as possible to the centre.">
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="styles.css"><script defer src="script.js"></script>
+</head>
+<body>
+  <header><a class="mark" href="#rink"><svg viewBox="0 0 52 36" aria-hidden="true"><path d="M18 12V5H35V12"/><rect x="3" y="13" width="46" height="20" rx="10"/><path d="M5 22H47"/></svg>Button Bend</a><a href="#guide">Read the ice</a></header>
+  <main>
+    <section id="rink" aria-label="Curling practice sheet">
+      <div class="title"><h1>Draw to the button</h1><p>Slide three stones as close to the centre as you can.</p></div>
+      <div class="sheet">
+        <div class="strip"><span id="turn">Stone 1 of 3</span><span id="best">Best finish pending</span></div>
+        <svg id="ice" viewBox="0 0 800 360" role="img" aria-label="Curling sheet with a starting mark at left and a three-ring target at right">
+          <defs>
+            <pattern id="ticks" width="20" height="16" patternUnits="userSpaceOnUse"><path d="M0 0V16" stroke="#171916" stroke-width="2"/></pattern>
+            <g id="stone" stroke="#171916" stroke-width="3" fill="#c8f03b"><circle r="17"/><circle r="11" fill="#f2f0e6"/><path d="M-10 -4H7V4H-10Z"/></g>
+          </defs>
+          <rect width="800" height="360" fill="#f2f0e6"/>
+          <rect width="800" height="11" fill="url(#ticks)"/><rect y="349" width="800" height="11" fill="url(#ticks)"/>
+          <path d="M84 14V346M388 14V346M749 14V346" stroke="#fa543c" stroke-width="4"/>
+          <circle cx="617" cy="180" r="122" fill="#4439d6"/><circle cx="617" cy="180" r="89" fill="#f2f0e6"/><circle cx="617" cy="180" r="57" fill="#fa543c"/><circle cx="617" cy="180" r="22" fill="#fff"/>
+          <path d="M617 12V348M16 180H784" stroke="#171916" stroke-width="1.4" stroke-dasharray="8 5"/>
+          <path d="M31 151L48 180L31 209M130 164L148 180L130 196M160 164L178 180L160 196" fill="none" stroke="#171916" stroke-width="3"/>
+          <path id="route" d="M84 180Q310 180 572 216" stroke="#171916" stroke-width="3.5" stroke-dasharray="4 8" fill="none"/>
+          <g id="marks"></g><use id="runner" href="#stone" transform="translate(84 180)"/>
+        </svg>
+        <form>
+          <label>Aim <output id="offset" for="aim">Centre</output><input type="range" id="aim" min="-90" max="90" step="3" value="0"></label>
+          <label>Weight <output id="power" for="weight">55</output><input type="range" id="weight" min="15" max="100" value="55"></label>
+          <label>Turn<select id="curl"><option value="36">Curl down</option><option value="-36">Curl up</option></select></label>
+          <button id="slide">Slide stone</button>
+        </form>
+      </div>
+      <div class="result"><p role="status" id="message">The dotted path shows where your stone will stop.</p><button id="again">Restart end</button></div>
+      <noscript>Enable JavaScript to play.</noscript>
+    </section>
+    <div class="notes"><section><h2>Your end</h2><p id="empty">Each stone leaves a numbered mark on the ice.</p><ol></ol></section>
+      <section id="guide"><h2>Read the ice</h2><p>The button is the small white circle in the middle. More weight sends the stone farther. Aim slightly against the curl to bring the stone back towards the centre.</p><p>This practice sheet measures distance in diagram units. The numbered marks record earlier finishes and let the next stone slide through. The shortest distance wins the end.</p></section>
+    </div>
+  </main>
+  <footer>Button Bend curling room<a href="#rink">Back to the sheet</a></footer>
+</body>
+</html>

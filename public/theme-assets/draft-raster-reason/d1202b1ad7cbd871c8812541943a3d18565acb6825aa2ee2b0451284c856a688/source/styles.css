@@ -1,0 +1,48 @@
+/* Hallmark · Eidova Raster & Reason · Ward Ink */
+/* Every ink has a number. Both the map label and its accessible name include the assigned ink. */
+:root { --background:#fafaf7; --surface:#ffffff; --ink:#1b1d22; --muted:#575961; --rule:#71737b; --action:#2543ad; --action-ink:#ffffff; --face:Inter,sans-serif; --blue:#345ce0; --yellow:#f3d94e; --red:#db5142; --mint:#7bcdb1; --paper:#f4f1e5; --line:#1b1d22; }
+@media(prefers-color-scheme:dark) { :root { --background:#171a1f; --surface:#20242b; --ink:#f2f2e9; --muted:#b9bdc6; --rule:#888f9f; --action:#c5d1ff; --action-ink:#172552; color-scheme:dark;  } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0; background:var(--background); color:var(--ink); font:1rem/1.5 var(--face) }
+h1,h2,p,figure { margin:0 }
+h1,h2 { line-height:1.08; text-wrap:balance; overflow-wrap:break-word; font-weight:600 }
+button,input,select { color:inherit; min-height:2.85rem; font:inherit }
+button,summary,select { cursor:pointer }
+button,select { background:var(--surface); border:.08rem solid var(--rule); padding:.55rem .9rem }
+button:disabled { background:var(--background); color:var(--muted); border-style:dashed; cursor:default }
+button:enabled:active { transform:translateY(.08rem) }
+button:enabled:hover,summary:hover { text-decoration:underline; text-underline-offset:.2em }
+a { color:inherit; text-underline-offset:.22em; display:inline-flex; align-items:center; min-height:2.85rem }
+:focus-visible { outline:.18rem solid var(--action); outline-offset:.18rem }
+svg { display:block; max-width:100% }
+[hidden] { display:none }
+body { max-width:80rem; padding-inline:5%; margin:auto }
+header,.head,aside,.actions { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap }
+header { padding:.6rem 0; border-bottom:.16rem solid var(--ink) }
+header b { letter-spacing:-.06em; font-size:1.55rem }
+main { display:grid; grid-template-columns:minmax(0,1.45fr) minmax(16rem,1fr); margin:2rem 0; gap:2rem 6%; align-items:center }
+.head,aside { grid-column:1/-1 }
+h1 { font-size:clamp(3rem,7vw,7.25rem); line-height:1; letter-spacing:-.085em }
+#intro { font-size:1.18rem; max-width:26ch }
+.map { position:relative; isolation:isolate }
+svg { width:100%; stroke:var(--line); stroke-width:5; stroke-linejoin:round; fill:var(--paper) }
+path { cursor:pointer; fill:var(--paint,var(--paper)) }
+[data-ink='1'] { --paint:var(--blue) }
+[data-ink='2'] { --paint:var(--yellow) }
+[data-ink='3'] { --paint:var(--red) }
+[data-ink='4'] { --paint:var(--mint) }
+.map button { position:absolute; translate:-50% -50%; color:var(--line); background:var(--paper); border:.11rem solid var(--line); font-weight:600; min-width:4.2rem; padding:.45rem }
+.map button:focus-visible { outline:.3rem double var(--line); outline-offset:.12rem; box-shadow:0 0 0 .5rem var(--paper) }
+.inks { display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-top:1.25rem }
+.inks button { display:flex; align-items:center; justify-content:flex-start; gap:.65rem; padding:.85rem; font-weight:600 }
+.inks button::before { content:''; display:block; width:1.85rem; aspect-ratio:1; border:.1rem solid var(--line); background:var(--paint) }
+.inks button[aria-pressed=true] { color:var(--action-ink); background:var(--action) }
+.inks button[aria-pressed=true]::before { border-color:currentColor }
+[role=status] { border-top:.12rem solid var(--ink); padding-top:1rem; margin:1.5rem 0 1rem; min-height:7.3rem }
+#hint { margin-top:.4rem; max-width:36ch }
+.actions { justify-content:flex-start }
+aside { border-block:.13rem solid var(--ink); padding-block:1.25rem }
+aside p { max-width:54ch }
+@media(max-width:52rem) { main { grid-template-columns:minmax(0,1fr); margin:1rem 0; gap:1.2rem } .head { gap:.5rem } #intro { font-size:1rem; max-width:none } .map { width:min(100%,29rem); margin:auto } .inks { gap:.65rem; margin-top:.85rem } .inks button { padding:.55rem } [role=status] { margin:1rem 0; min-height:6.6rem } }
+@media(max-width:27rem) { .map button { padding:.2rem; min-width:3.7rem; font-size:.9rem } }

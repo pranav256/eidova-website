@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-press-shelf",
+  "classification": "website",
+  "status": "implemented",
+  "title": "Eidova Press Shelf",
+  "concept": {
+    "name": "Endleaf",
+    "audience": "Students practising the order and punctuation of book references",
+    "purpose": "Assemble an alphabetical bibliography from a shelf of four fictional books.",
+    "primaryAction": "Choose books, compare two reference formats and select the resulting text for copying."
+  },
+  "design": {
+    "summary": "The shelf displays four illustrated covers with gilt decoration. A paper slip collects the selected references in surname order.",
+    "composition": [
+      "A horizontal shelf leads into a sheet with a format selector beside a hanging bibliography. The phone layout keeps the books in pairs.",
+      "The product sets an olive masthead over a two-column spread. Four covers sit on each shelf, while setup instructions use an index along the outer margin."
+    ],
+    "typography": {
+      "body": "Inter,ui-sans-serif,system-ui,sans-serif",
+      "display": "Inter,ui-sans-serif,system-ui,sans-serif"
+    },
+    "palette": {
+      "background": "#eae6d8",
+      "ink": "#23271d",
+      "surface": "#f7f2e4",
+      "muted": "#5d604e",
+      "rule": "#9e9a83",
+      "action": "#3e4932",
+      "action-ink": "#fff2c9"
+    },
+    "materials": [
+      "Olive book cloth",
+      "Gold foil",
+      "Deckled paper"
+    ],
+    "useCases": [
+      "Library exercises",
+      "Writing workshops"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Endleaf · Build a bibliography"
+    }
+  ],
+  "files": [
+    "index.html",
+    "style.css",
+    "app.js",
+    "eidova.css",
+    "README.md",
+    "DESIGN.md",
+    "NOTICE.txt",
+    "fonts.css",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "licenses/react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "theme-lab/kit/press-shelf.css"
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted original work)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/draft-press-shelf",
+        "license": "MIT",
+        "files": [
+          "fonts.css",
+          "theme-lab/kit/press-shelf.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "NOTICE.txt",
+          "THIRD_PARTY_NOTICES.txt"
+        ]
+      },
+      {
+        "source": "Open Design catalog",
+        "license": "Apache-2.0 label with supplied wording",
+        "files": [],
+        "notices": [
+          "licenses/original/LICENSE"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "https://github.com/rsms/inter",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "https://github.com/rsms/inter",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "https://github.com/rsms/inter",
+        "notice": "licenses/Inter-LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "NOTICE.txt",
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "licenses/original/LICENSE"
+    ],
+    "redistributionNotes": "Keep all supplied licenses and notices with the source. The bundled fonts retain their SIL Open Font License."
+  }
+}

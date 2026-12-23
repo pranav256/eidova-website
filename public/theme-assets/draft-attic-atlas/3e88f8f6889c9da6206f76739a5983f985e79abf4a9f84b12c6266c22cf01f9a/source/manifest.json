@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-attic-atlas",
+  "title": "Eidova Attic Atlas",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Fold Street",
+    "audience": "First-time printmakers and teachers introducing two-color printing",
+    "purpose": "Explore a small print workshop and make a landscape proof with two inks",
+    "primaryAction": "Choose inks, place the sun, name the print and save the SVG"
+  },
+  "design": {
+    "summary": "A cutaway print shop sits between a short invitation and a numbered tour. A working print desk pairs ink controls with an editable paper proof.",
+    "composition": ["Three-part workshop spread with an original isometric drawing", "Two-column print desk and a numbered field guide", "Narrow anchored introductions beside colored index sheets on Eidova"],
+    "typography": { "body": "Inter Latin 400", "display": "Inter Latin 600" },
+    "palette": { "background": "#f5f2e9", "surface": "#fcfbf7", "foreground": "#242b31", "secondaryText": "#545c5a", "accent": "#303d4c", "accentText": "#fffefa", "border": "#aaa99f", "ink": "#df7653" },
+    "materials": ["Cream drawing paper", "Graphite outlines", "Flat ink plates and tinted index sheets"],
+    "useCases": ["Maker workshops", "Illustrated studio tours", "Museum learning activities"]
+  },
+  "entrypoint": "index.html",
+  "pages": [{ "path": "index.html", "title": "Fold Street | The print workshop" }],
+  "files": ["index.html", "workshop.css", "workshop.svg", "press.js", "tokens.css", "eidova.css", "SETUP.md", "DESIGN.md", "NOTICE.txt", "LICENSE.txt", "THIRD_PARTY_NOTICES.txt", "assets/inter-latin-400-normal.woff2", "assets/inter-latin-600-normal.woff2", "licenses/Inter-LICENSE.txt", "licenses/retained-MIT.txt", "licenses/original/LICENSE", "licenses/react-LICENSE.txt", "licenses/react-dom-LICENSE.txt", "licenses/lucide-react-LICENSE.txt"],
+  "siteTheme": { "layout": "editorial", "css": "eidova.css", "fonts": ["assets/inter-latin-400-normal.woff2", "assets/inter-latin-600-normal.woff2"] },
+  "documentation": { "setup": "SETUP.md", "design": "DESIGN.md" },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted original showcase)",
+    "license": "MIT",
+    "authored": ["index.html", "workshop.css", "workshop.svg", "press.js", "eidova.css", "SETUP.md", "DESIGN.md", "NOTICE.txt", "LICENSE.txt"],
+    "upstream": [
+      { "source": "design://eidova/design-templates/draft-attic-atlas", "url": "https://recent.design/i/z8hjzvs-interactive-personal-portfolio-site", "license": "MIT", "files": ["tokens.css"], "notices": ["licenses/retained-MIT.txt", "THIRD_PARTY_NOTICES.txt", "NOTICE.txt"], "note": "Palette rules extracted from the retained adaptation. The prior recording credits Noman. No reference media is distributed." },
+      { "source": "Inter Latin from @fontsource/inter 5.3.0 in the retained Attic Atlas package", "license": "OFL-1.1", "files": ["assets/inter-latin-400-normal.woff2", "assets/inter-latin-600-normal.woff2"], "notices": ["licenses/Inter-LICENSE.txt"] }
+    ],
+    "assets": [
+      { "path": "workshop.svg", "author": "Eidova contributors", "license": "MIT", "source": "Original vector drawing of the Fold Street print workshop", "notice": "LICENSE.txt" },
+      { "path": "assets/inter-latin-400-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "source": "Retained Attic Atlas package", "notice": "licenses/Inter-LICENSE.txt" },
+      { "path": "assets/inter-latin-600-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "source": "Retained Attic Atlas package", "notice": "licenses/Inter-LICENSE.txt" }
+    ],
+    "retainedNotices": ["LICENSE.txt", "NOTICE.txt", "THIRD_PARTY_NOTICES.txt", "licenses/retained-MIT.txt", "licenses/original/LICENSE", "licenses/Inter-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/react-dom-LICENSE.txt", "licenses/lucide-react-LICENSE.txt"],
+    "redistributionNotes": "Preserve the original illustration and site MIT notice, the prior adaptation MIT notice, the Inter license and the historical notices supplied with Attic Atlas."
+  }
+}

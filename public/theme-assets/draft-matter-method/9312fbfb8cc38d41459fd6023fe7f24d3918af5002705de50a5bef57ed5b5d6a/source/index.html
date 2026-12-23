@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grain Bench · A veneer bending bench</title>
+  <meta name="description" content="Compare the bend of two thin wood samples under the same load.">
+  <link rel="stylesheet" href="grain.css">
+  <script defer src="grain.js"></script>
+</head>
+<body>
+<main><header><div><h1>Grain Bench</h1><p>How does grain direction change the way a strip of wood bends?</p></div>
+<div class="plan"><svg viewBox="0 0 224 70" aria-label="Wood grain in plan view" role="img"><defs><pattern id="grain" width="118" height="36" patternUnits="userSpaceOnUse"><rect width="118" height="36" fill="#e2bd85"/><path d="M0 3 Q40 -3 56 3 T118 3" stroke="#a67445" opacity=".75" fill="none"/><path d="M0 8 Q40 3 56 8 T118 8" stroke="#a67445" opacity=".75" fill="none"/><path d="M0 13 Q40 9 56 13 T118 13" stroke="#a67445" opacity=".75" fill="none"/><path d="M0 19 Q40 16 56 19 T118 19" stroke="#a67445" opacity=".75" fill="none"/><path d="M0 26 Q40 24 56 26 T118 26" stroke="#a67445" opacity=".75" fill="none"/><path d="M0 31 Q40 30 56 31 T118 31" stroke="#a67445" opacity=".75" fill="none"/><ellipse cx="55" cy="16" rx="21" ry="4" stroke="#825330" fill="#d89e64"/></pattern></defs><rect width="224" height="70" fill="url(#grain)"/></svg><b></b></div></header>
+<figure><svg viewBox="0 0 940 348" role="img" aria-label="A weighted wooden strip rests on two metal supports. The dashed line shows the other cut.">
+<defs><linearGradient id="metal"><stop stop-color="#6a746c"/><stop offset=".33" stop-color="#f9faf5"/><stop offset="1" stop-color="#879289"/></linearGradient></defs>
+<path d="M37 285H902M37 144H902" stroke="#8c948a" stroke-dasharray="3 6"/>
+<g transform="translate(115 174)"><path d="M-23 0H23L51 105H-51Z" stroke="#6a746c" fill="url(#metal)"/><circle r="21" fill="url(#metal)" stroke="#6a746c"/><circle r="6" fill="#394237"/></g><g transform="translate(825 174)"><path d="M-23 0H23L51 105H-51Z" stroke="#6a746c" fill="url(#metal)"/><circle r="21" fill="url(#metal)" stroke="#6a746c"/><circle r="6" fill="#394237"/></g>
+<rect x="43" y="279" width="853" height="24" rx="4" fill="#525c53"/><rect x="43" y="279" width="853" height="6" fill="#b7bfb8"/>
+<g fill="none"><path id="edge" stroke="#704428" stroke-width="19"/><path id="strip" stroke="#deb57b" stroke-width="14"/><path id="other" stroke="#24392e" stroke-dasharray="10 8" stroke-width="4"/></g>
+<g id="mass"><g transform="translate(0 -29)"><rect width="124" height="28" rx="4" stroke="#454c43" fill="url(#metal)"/><path d="M10 14H30M94 14H114" stroke="#6a746c" stroke-width="4"/></g><g transform="translate(0 -58)"><rect width="124" height="28" rx="4" stroke="#454c43" fill="url(#metal)"/><path d="M10 14H30M94 14H114" stroke="#6a746c" stroke-width="4"/></g><g transform="translate(0 -87)"><rect width="124" height="28" rx="4" stroke="#454c43" fill="url(#metal)"/><path d="M10 14H30M94 14H114" stroke="#6a746c" stroke-width="4"/></g><g transform="translate(0 -116)"><rect width="124" height="28" rx="4" stroke="#454c43" fill="url(#metal)"/><path d="M10 14H30M94 14H114" stroke="#6a746c" stroke-width="4"/></g></g></svg>
+<figcaption>Solid wood shows the selected cut. Dashes show the other cut with the same load.</figcaption></figure>
+<section aria-label="Bench controls"><button id="turn">Turn grain</button><div class="scale"><button id="less" aria-label="Remove weight">−</button><span></span><button id="more" aria-label="Add weight">+</button></div><output></output></section>
+<footer><h2>Reading the bench</h2><p>Wood is stiffer along its fibres. Here, a strip cut across the grain bends three times as far as one cut along it. This teaching model uses imaginary units. Real movement varies with species, thickness and moisture.</p></footer></main>
+</body>
+</html>

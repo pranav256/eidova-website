@@ -1,0 +1,27 @@
+.theme-kit[data-design="igochi-studio"]{--background:#f0f1e9;--foreground:#252d28;--card:#fffef8;--card-foreground:#252d28;--popover:#fffef8;--popover-foreground:#252d28;--primary:#455e3b;--primary-foreground:#fffef8;--secondary:#e6e9dd;--secondary-foreground:#252d28;--muted:#e8ebe2;--muted-foreground:#525d51;--accent:#dce1d3;--accent-foreground:#252d28;--border:#929e8b;--input:#fffef8;--ring:#4c623d;--destructive:#8c3a2e;--destructive-foreground:#fffef8;--radius:.125rem;--os-forest:#cbd3ca;--os-forest-far:#8b9b8e;--os-forest-near:#4a6356;--os-tree:#344e41;--os-shadow:#24392924;--os-art-a:#e0dcc5;--os-art-b:#a8b290;--os-art-c:#718362;--os-art-ink:#47563f;--os-art-shade:#68765a2e;--os-rope:#a08965;--os-rope-edge:#594f3c;--os-glass:#5c756b;--os-dialog-backdrop:#14251dbb;font-family:var(--font-sans,Inter,ui-sans-serif,system-ui,sans-serif)}
+.theme-kit[data-design="igochi-studio"][data-mode="dark"]{--background:#202b25;--foreground:#eceee3;--card:#28362d;--card-foreground:#eceee3;--popover:#28362d;--popover-foreground:#eceee3;--primary:#ccd6b2;--primary-foreground:#24351e;--secondary:#354737;--secondary-foreground:#eceee3;--muted:#314034;--muted-foreground:#bec9b8;--accent:#40563f;--accent-foreground:#eceee3;--border:#82957a;--input:#223026;--ring:#d0dcbb;--destructive:#efb0a1;--destructive-foreground:#42261e;--os-forest:#2c3c32;--os-forest-far:#24372c;--os-forest-near:#18291f;--os-tree:#102019;--os-shadow:#08150e55;--os-art-a:#e3dec9;--os-art-b:#a8b996;--os-art-c:#75876b;--os-art-ink:#b7c5a7;--os-art-shade:#08150e55;--os-rope:#c5ad84;--os-rope-edge:#564d3c;--os-glass:#b2cebf}
+.theme-kit[data-design="igochi-studio"] .tk-button{min-height:2.75rem;height:auto;padding:.625rem .875rem;border:.0625rem solid var(--border);border-radius:.125rem;font:inherit;font-size:.875rem;line-height:1.4;white-space:normal;box-shadow:0 .125rem 0 var(--os-shadow)}
+.theme-kit[data-design="igochi-studio"] .tk-button[data-variant="quiet"]{background:transparent;color:var(--foreground);border-color:transparent;box-shadow:none}
+.theme-kit[data-design="igochi-studio"] .tk-button[data-variant="secondary"]{background:var(--secondary);color:var(--secondary-foreground)}
+.theme-kit[data-design="igochi-studio"] .tk-card{border:.0625rem solid var(--border);border-radius:.125rem;background:var(--card);box-shadow:.25rem .25rem 0 var(--os-shadow)}
+.theme-kit[data-design="igochi-studio"] .tk-card-header{border-bottom:.0625rem dashed var(--border)}
+.theme-kit[data-design="igochi-studio"] :is(.tk-input,.tk-textarea,.tk-select){height:auto;min-height:2.75rem;border:.0625rem solid var(--border);border-radius:.125rem;background:var(--input);color:var(--foreground);box-shadow:inset .125rem .125rem 0 var(--os-shadow)}
+.theme-kit[data-design="igochi-studio"] .tk-tabs{gap:.25rem;border:0;background:var(--muted);padding:.25rem}
+.theme-kit[data-design="igochi-studio"] .tk-tabs>[role="tab"]{min-width:0;flex:1;border-radius:.125rem;white-space:normal;border:.0625rem solid transparent}
+.theme-kit[data-design="igochi-studio"] .tk-tabs>[aria-selected="true"]{background:var(--card);color:var(--foreground);border-color:var(--border);box-shadow:0 .125rem 0 var(--os-shadow)}
+.theme-kit[data-design="igochi-studio"] .tk-sidebar{background:var(--muted);border-right:.0625rem dashed var(--border)}
+.theme-kit[data-design="igochi-studio"] .tk-sidebar nav button[aria-current="page"]{background:var(--card);color:var(--foreground);box-shadow:inset .1875rem 0 var(--primary)}
+.theme-kit[data-design="igochi-studio"] :is(.tk-check>span:first-of-type,.tk-switch>span:first-of-type){border-radius:.125rem;box-shadow:inset .125rem .125rem 0 var(--os-shadow)}
+.theme-kit[data-design="igochi-studio"] .tk-badge{border:.0625rem solid var(--border);border-radius:.125rem;background:var(--card);color:var(--foreground)}
+.theme-kit[data-design="igochi-studio"] .tk-badge[data-status="review"]{border-style:dashed}.theme-kit[data-design="igochi-studio"] .tk-badge[data-status="hold"]{border-style:double}
+.theme-kit[data-design="igochi-studio"] .tk-table th{background:var(--muted);color:var(--foreground);border-bottom:.0625rem dashed var(--border)}
+.theme-kit[data-design="igochi-studio"] .tk-dialog{max-height:calc(100dvh - 2rem);overflow:auto;border:.0625rem solid var(--border);border-radius:.125rem;background:var(--card);color:var(--card-foreground);box-shadow:.5rem .5rem 0 var(--os-shadow)}
+.theme-kit[data-design="igochi-studio"] .tk-dialog::backdrop{background:var(--os-dialog-backdrop)}
+.theme-kit[data-design="igochi-studio"] .sp-stat-strip strong{flex-wrap:wrap}.theme-kit[data-design="igochi-studio"] .sp-search .tk-input{padding-left:2.125rem}
+.theme-kit[data-design="igochi-studio"] .sp-stat-note{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+@media(max-width:40rem){.theme-kit[data-design="igochi-studio"] .sp-sidebar nav{grid-template-columns:repeat(2,minmax(0,1fr))}.theme-kit[data-design="igochi-studio"] .sp-sidebar nav button{min-width:0;white-space:normal;overflow-wrap:anywhere}}
+@media(hover:hover) and (pointer:fine){.theme-kit[data-design="igochi-studio"] .tk-button:hover:not(:disabled):not([aria-pressed="true"]){filter:brightness(.96)}}
+
+.theme-kit[data-design="igochi-studio"] :is(.tk-check,.tk-switch){min-height:2.75rem}
+.theme-kit[data-design="igochi-studio"] :is(.tk-check,.tk-switch) input{width:100%;height:100%}
+.theme-kit[data-design="igochi-studio"] .sp-details summary{min-height:2.75rem}

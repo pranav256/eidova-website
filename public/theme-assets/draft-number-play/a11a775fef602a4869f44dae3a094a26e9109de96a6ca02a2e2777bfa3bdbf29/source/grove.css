@@ -1,0 +1,42 @@
+:root{--ground:#f8f9f4;--ink:#20231d;--muted:#5a6251;--rule:#b9c1ae;--leaf:#ddf76a;--orange:#f5a781;--page:#edf0e7;--field:#dce7d6;--line:#354332;--focus:#426408;--blue:#d8dff0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font:1rem/1.55 Inter,sans-serif}
+header,footer,.brand,.opening,.seeds,.controls,.history,#pairs{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+header,footer{padding:1.2rem 5vw;font-size:.9rem;border-block:.0625rem solid var(--rule)}
+a{color:inherit;text-underline-offset:.3em;display:inline-flex;align-items:center;min-height:2.75rem}
+.brand{gap:.45rem;font-size:1.25rem;text-decoration:none;letter-spacing:-.055em;font-weight:600}
+main{width:min(90%,74rem);margin:auto}
+h1,h2,p,figure{margin:0}
+h1,h2{font-weight:500;letter-spacing:-.055em;line-height:1.05}
+h1{font-size:clamp(2.65rem,5vw,5.4rem)}h2{font-size:clamp(1.4rem,2.3vw,2.4rem)}
+.opening{padding:2.8rem 0}.opening p{max-width:24rem;color:var(--muted)}
+section{border:.1rem solid var(--line)}
+.seeds{gap:0;border-bottom:.1rem solid var(--line);background:var(--ink);color:var(--ground)}
+.seeds span{padding:.65rem 1.5rem;font-weight:500}
+button{min-width:2.8rem;min-height:2.9rem;padding:.65rem .9rem;background:var(--ground);color:var(--ink);border:.09rem solid var(--line);cursor:pointer;font:500 1rem Inter,sans-serif}
+.seeds button{font-size:1.35rem;flex:1;background:transparent;border:0;color:inherit;min-height:3.75rem;border-left:.0625rem solid var(--rule)}
+.seeds [aria-pressed=true]{background:var(--leaf);color:var(--ink);text-decoration:underline;text-underline-offset:.25em}
+figure{background:var(--field);text-align:center;padding:2rem 0 1.5rem}
+#tree{--unit:clamp(2.55rem,9vw,5.5rem);--branch:clamp(1.5rem,3.5vw,2.7rem);display:flex;justify-content:center;min-height:calc(var(--unit) * 2 + var(--branch));align-items:flex-start}
+.node{position:relative;display:flex;flex-direction:column;align-items:center;min-width:clamp(3.1rem,12vw,11rem)}
+.node span{width:var(--unit);height:var(--unit);display:grid;place-items:center;border:.12rem solid var(--line);background:var(--ground);font-size:clamp(1.25rem,3vw,2.6rem);letter-spacing:-.06em;line-height:1}
+.node .active{background:var(--orange);box-shadow:.22rem .22rem var(--line)}
+.node .prime{border-radius:65% 0 65% 0;background:var(--leaf)}
+.forks{display:flex;position:relative;padding-top:calc(var(--branch)/2)}
+.forks:before{content:'';position:absolute;top:0;left:50%;height:calc(var(--branch)/2);border-left:.12rem solid var(--line)}
+.forks>.node{padding-top:calc(var(--branch)/2)}
+.forks>.node:before{content:'';position:absolute;top:0;width:50%;height:calc(var(--branch)/2);border-top:.12rem solid var(--line)}
+.forks>.node:first-child:before{right:0;border-left:.12rem solid var(--line)}
+.forks>.node:last-child:before{left:0;border-right:.12rem solid var(--line)}
+figcaption{margin:1.6rem auto 0;font-size:clamp(1rem,1.8vw,1.45rem);font-variant-numeric:tabular-nums}
+.controls{padding:1.3rem;border-top:.1rem solid var(--line);justify-content:flex-start}
+.history{margin-left:auto;gap:.5rem}
+#pairs{justify-content:flex-start;gap:.5rem}
+#pairs button{background:var(--blue)}button:disabled{cursor:default;color:var(--muted);border-color:var(--rule)}
+:focus-visible{outline:.18rem solid var(--focus);outline-offset:.2rem}
+.seeds button:focus-visible{outline-color:var(--orange);outline-offset:-.28rem}
+.seeds button[aria-pressed=true]:focus-visible{outline-color:var(--ink)}
+@media(hover:hover) and (pointer:fine){.seeds button:hover:focus-visible{outline-color:var(--ink)}}
+@media(hover:hover) and (pointer:fine){button:enabled:hover,#pairs button:hover{color:var(--ink);background:var(--orange)}a:hover{color:var(--focus)}}
+aside{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:2rem;padding:3.25rem 0}
+@media(max-width:48rem){header,footer{gap:.5rem}.brand{font-size:1rem}.brand svg{width:1.8rem}.opening{padding:1.6rem 0}.seeds span{width:100%;padding:.55rem 1rem;border-bottom:.0625rem solid var(--rule)}.seeds button{padding:.5rem .3rem;min-height:2.9rem;font-size:1rem}.controls{padding:1rem;gap:.8rem}.history{width:100%;justify-content:flex-start}aside{grid-template-columns:1fr;padding:2rem 0;gap:1rem}.node{min-width:clamp(2.7rem,15vw,6rem)}}

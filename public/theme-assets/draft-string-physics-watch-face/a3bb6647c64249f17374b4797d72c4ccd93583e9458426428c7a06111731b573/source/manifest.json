@@ -1,0 +1,22 @@
+{
+  "schemaVersion":1,"id":"draft-string-physics-watch-face","title":"Eidova Loom Time","classification":"website","status":"implemented",
+  "concept":{"name":"Cruxline","audience":"Puzzle solvers who like spatial reasoning and indoor climbing","purpose":"Find a short traverse through two checkpoints on a twelve-hold wall.","primaryAction":"Connect adjacent holds, undo a dead end and trace the finished line from A to L."},
+  "design":{
+    "summary":"A bowed coral strand connects sculpted holds inside a calibrated dial. Beside it a small route register spells out every move and the next required checkpoint.","composition":["Short route brief","Central circular wall with twelve lettered holds","Raised move register","Three-column dial and staggered catalog on Eidova"],
+    "typography":{"display":"Inter semibold","body":"Inter with Arial fallback","mono":"Inter medium for the route"},
+    "palette":{"background":"#202322","surface":"#292d2b","foreground":"#eeeee7","secondaryText":"#b0b6ae","accent":"#ff967c","accentText":"#1b1e1c","border":"#626b62","focus":"#ff967c"},
+    "materials":["Graphite relief","Faceted rock","Coral cord","Chalk holds"],"useCases":["Climbing puzzles","Spatial reasoning tools","Interactive exhibits"]
+  },
+  "entrypoint":"index.html","pages":[{"path":"index.html","title":"Cruxline | The twelve-hold traverse"}],
+  "files":["index.html","wall.css","rope.js","eidova.css","README.md","DESIGN.md","NOTICE.txt","LICENSE","original/tokens.css","catalog-themes.json","THIRD_PARTY_NOTICES.txt","licenses/Template-MIT.txt","licenses/original/LICENSE","licenses/Inter-LICENSE.txt","licenses/lucide-react-LICENSE.txt","licenses/react-LICENSE.txt","licenses/react-dom-LICENSE.txt","assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2"],
+  "siteTheme":{"layout":"atlas","css":"eidova.css","fonts":["assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2"]},"documentation":{"setup":"README.md","design":"DESIGN.md"},
+  "provenance":{
+    "author":"Eidova contributors (AI-assisted)","license":"MIT","authored":["index.html","wall.css","rope.js","eidova.css","README.md","DESIGN.md","NOTICE.txt"],
+    "upstream":[{"source":"design://eidova/design-templates/draft-string-physics-watch-face","license":"MIT for the supplied adaptation","files":["catalog-themes.json","original/tokens.css"],"notices":["licenses/Template-MIT.txt","licenses/original/LICENSE","THIRD_PARTY_NOTICES.txt"]}],
+    "assets":[{"path":"assets/inter-latin-400-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt","source":"https://github.com/rsms/inter"},
+      {"path":"assets/inter-latin-500-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt","source":"https://github.com/rsms/inter"},
+      {"path":"assets/inter-latin-600-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt","source":"https://github.com/rsms/inter"}],
+    "retainedNotices":["LICENSE","NOTICE.txt","THIRD_PARTY_NOTICES.txt","licenses/Template-MIT.txt","licenses/original/LICENSE","licenses/Inter-LICENSE.txt","licenses/lucide-react-LICENSE.txt","licenses/react-LICENSE.txt","licenses/react-dom-LICENSE.txt"],
+    "redistributionNotes":"Keep all supplied notices and the three Inter weights with the MIT puzzle and inline artwork."
+  }
+}

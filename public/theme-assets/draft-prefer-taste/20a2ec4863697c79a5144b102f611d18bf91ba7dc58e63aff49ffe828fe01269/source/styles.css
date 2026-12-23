@@ -1,0 +1,29 @@
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+body { margin:0; overflow-wrap:anywhere }
+h1,h2,h3,p,figure,dl,dd { margin:0 }
+a,button,select,input,summary { min-height:2.75rem; color:inherit; font:inherit; cursor:pointer; text-underline-offset:.24em }
+a { display:inline-flex; align-items:center }
+button:disabled { cursor:default }
+:focus-visible { outline:.1875rem solid currentColor; outline-offset:.24rem }
+svg { display:block; max-width:100% }
+body.theme-kit { background:var(--background); color:var(--foreground); font:1rem/1.55 Inter,ui-sans-serif,system-ui,sans-serif; width:min(92%,74rem); margin:auto }
+header,section,figcaption,.tray,label { display:flex; align-items:center; gap:1rem; justify-content:space-between; flex-wrap:wrap }
+header { padding:1.1rem 0; border-bottom:0.0625rem solid var(--border) }
+b { letter-spacing:-.055em; font-size:1.35rem }
+section { margin:clamp(1.5rem,5vw,4rem) 0 2rem }
+h1 { font-size:clamp(2.4rem,5vw,5rem); letter-spacing:-.07em; font-weight:500; line-height:1.1; margin-bottom:.35rem }
+h2 { font-size:1.45rem; font-weight:500; letter-spacing:-.045em }
+select,button { background:var(--card); border:0.0625rem solid var(--border); border-radius:var(--radius); padding:.74rem 1rem }
+button:disabled { color:var(--muted-foreground) }
+.stage { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.25rem; padding:1.25rem; background:var(--pt-wall); border-radius:var(--radius) }
+.stage.done { grid-template-columns:minmax(0,34rem); justify-content:center }
+svg { width:100%; filter:drop-shadow(0 .6rem .4rem var(--pt-contact)) }
+.pull { filter:drop-shadow(0 .32rem .16rem var(--pt-shadow)) }
+figcaption { margin:1rem .75rem .5rem }
+.keep { background:var(--primary); color:var(--primary-foreground) }
+.tray { padding:1.4rem 0; border-bottom:0.0625rem solid var(--border) }
+.tray p { margin-right:auto }
+article { padding:3rem 0; max-width:50ch }
+article p { margin:1rem 0 }
+@media(max-width:45rem){ .stage { grid-template-columns:minmax(0,1fr); padding:.7rem; gap:1rem } figcaption { margin:.25rem } .tray p { width:100% } .tray { gap:.4rem } section { margin-block:1.15rem } }

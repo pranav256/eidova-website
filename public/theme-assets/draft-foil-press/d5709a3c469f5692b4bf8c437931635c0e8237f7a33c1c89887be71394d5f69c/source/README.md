@@ -1,0 +1,9 @@
+# Understamp
+
+Open `index.html` directly in a modern browser with JavaScript enabled. Keep the extracted folder together. All resources are local.
+
+Choose one of three fictional objects. Move Light direction to catch the faint embossed mark; the clearest readings occur at 58°, 124° and 88° respectively. Show text transcription offers the same information without relying on vision or precise slider input. Compare the reference drawer, select a workshop and observed clue, then Check attribution. Wrong readings explain what to reconsider without clearing inputs. Correct readings enter the notebook. Light, transcription and unfinished choices survive object switching within the page; reloading clears the exercise. Clear study notebook resets all three cases. No information is transmitted or stored outside the page.
+
+The cases are invented teaching material, not historical hallmarks. Do not use them for valuation or authentication. The static reference drawer and method remain readable without JavaScript. Adapt the explicit `cases` records in `studio.js` together with object buttons and reference cards in `index.html`. Keep the original SVG outline, mark, text transcription, workshop, clue and light bearing aligned. Feedback checks both maker and clue. `eidova.css` styles the host independently: an archive rail, main inspection field and paired collection cards on desktop, stacked regions on mobile. It retains real Eidova content rather than injecting the fictional collection.
+
+Original Understamp artwork, copy and interaction code are authored by Eidova contributors with AI assistance under MIT. The retained Foil Press token declarations and local Inter fonts have their own notices. Distribute `LICENSE`, `THIRD_PARTY_NOTICES.txt` and `licenses/` unchanged. The historical preview libraries named in retained notices are not runtime dependencies.

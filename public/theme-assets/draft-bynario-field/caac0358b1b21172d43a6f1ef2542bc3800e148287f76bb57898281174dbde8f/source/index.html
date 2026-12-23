@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="bynario-field" data-mode="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Choral Arc | Choir seating planner</title>
+  <meta name="description" content="Arrange up to 72 singers in curved rows. Compare grouped and mixed voice parts and take a text seating plan to rehearsal.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="stage.css">
+  <script defer src="voices.js"></script>
+</head>
+<body id="top">
+  <header>
+    <a href="#top" class="brand"><svg aria-hidden="true" viewBox="0 0 50 44"><path d="M3 24Q25-8 47 24M8 31Q25 6 42 31M15 37Q25 22 35 37"/></svg>Choral Arc</a>
+    <nav aria-label="Rehearsal"><a href="#parts">Voice parts</a><a href="#sheet">Row sheet</a><a href="#notes">Rehearsal notes</a></nav>
+    <button id="lights" aria-pressed="false">Dim lights</button>
+  </header>
+  <main>
+    <section aria-labelledby="heading" class="house">
+      <h1 id="heading">Arrange your choir</h1>
+      <p>Enter the singers in each part, then compare two seating plans.</p>
+      <div class="mode" role="group" aria-label="Seating plan">
+        <button aria-pressed="true">Group by part</button><button aria-pressed="false">Mix voices</button>
+      </div>
+      <figure>
+        <svg viewBox="0 0 960 348" role="img" aria-labelledby="description" id="stage">
+          <title id="description">Choir seating seen from the conductor’s position</title>
+          <defs>
+            <pattern id="dust" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.1" fill="currentColor"/></pattern>
+            <path id="wave" d="M-54 232C54 22 151 4 272 121S433 293 605 167 845-80 1002 232"/>
+            <g id="bank" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-dasharray=".2 11">
+              <use href="#wave"/><use href="#wave" y="8"/><use href="#wave" y="16"/><use href="#wave" y="24"/><use href="#wave" y="32"/>
+            </g>
+            <g id="voice"><circle r="18.5" class="rim"/><circle r="15"/></g>
+          </defs>
+          <g class="echo"><use href="#bank"/><use href="#bank" transform="translate(960 38) scale(-1 1)"/><use href="#bank" transform="translate(0 100) scale(1 .6)"/></g>
+          <path d="M36 234Q480-165 924 234Q480 416 36 234" fill="url(#dust)" class="wash"/>
+          <path d="M106 304Q480 346 854 304" class="lip"/>
+          <g id="singers"></g>
+          <g class="podium"><path d="M453 310Q480 305 507 310L503 337H457Z"/><path d="M464 316h32m-32 7h32"/></g>
+        </svg>
+        <figcaption><span id="total" role="status"></span><span>Conductor’s view</span></figcaption>
+      </figure>
+    </section>
+    <section id="parts" aria-labelledby="voice-title">
+      <div><h2 id="voice-title">Voice parts</h2><p id="guide">Enter 0 to 18 singers per part. Each row holds up to 12.</p></div>
+      <div class="desk">
+        <div class="counts" role="group" aria-describedby="guide" aria-labelledby="voice-title">
+          <label><span>Soprano</span><input type="number" value="12" min="0" max="18" required></label>
+          <label><span>Alto</span><input type="number" value="10" min="0" max="18" required></label>
+          <label><span>Tenor</span><input type="number" value="8" min="0" max="18" required></label>
+          <label><span>Bass</span><input type="number" value="6" min="0" max="18" required></label>
+        </div>
+        <div class="tools"><button id="restore">Restore sample choir</button><a href="#top">View seating</a></div>
+        <p id="problem" role="alert"></p>
+      </div>
+    </section>
+    <section id="sheet" aria-labelledby="list-title">
+      <div><h2 id="list-title">Row sheet</h2><p>Start in front. Read left to right from the conductor’s position.</p></div>
+      <div><ol id="rows"></ol><a class="download" id="download" hidden download="choral-arc.txt">Download row sheet</a>
+        <noscript>Enable JavaScript to draw the seating plan and generate your row sheet.</noscript>
+      </div>
+    </section>
+    <section id="notes" aria-labelledby="rehearsal"><h2 id="rehearsal">Rehearsal notes</h2>
+      <div>
+        <details open><summary>How are the rows filled?</summary><p>The planner uses the fewest rows that fit and spreads singers evenly. Extra seats go in the back rows. Each letter stands for the first letter of a voice part.</p></details>
+        <details><summary>When should we group singers?</summary><p>Try grouping when a section is learning an entrance. The order runs from soprano to bass across the rows. A section can continue onto the next row.</p></details>
+        <details><summary>What changes when we mix voices?</summary><p>The planner takes one singer from each part in turn, skipping empty sections. Try a familiar passage this way and listen for the parts that need a clearer cue.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer><span>Choral Arc</span><a href="#top">Return to the stage</a></footer>
+</body>
+</html>

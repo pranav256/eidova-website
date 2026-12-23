@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hollow Reed · Tune a panpipe</title>
+  <meta name="description" content="Learn how the length of a closed pipe sets its lowest pitch.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="theme-lab/kit/reed-stories.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="top" class="theme-kit" data-design="reed-stories">
+<header><b>Hollow Reed</b><a href="#model">How pitch works ↓</a></header>
+<main><h1>Tune a panpipe</h1><p>Change the length of the red pipe to match the target.</p>
+<section><div><small>Target note</small><strong id="target"></strong><span id="goal"></span></div>
+<svg viewBox="0 0 400 330" role="img" aria-label="A row of five cane pipes with an adjustable red pipe in the middle">
+<defs><linearGradient id="cane"><stop stop-color="#977442"/><stop offset=".28" stop-color="#ffecad"/><stop offset=".78" stop-color="#d7aa5f"/><stop offset="1" stop-color="#805635"/></linearGradient><linearGradient id="red"><stop stop-color="#983c20"/><stop offset=".4" stop-color="#ffac70"/><stop offset="1" stop-color="#b13e1f"/></linearGradient>
+<g id="mouth"><ellipse rx="30" ry="9" fill="#f7dd98"/><ellipse rx="24" ry="6" fill="#45291c"/></g></defs>
+<g fill="url(#cane)"><rect x="30" y="22" width="60" height="286" rx="6"/><rect x="100" y="22" width="60" height="250" rx="6"/><rect x="170" y="22" width="60" height="180" rx="6" fill="url(#red)" id="tube"/><rect x="240" y="22" width="60" height="153" rx="6"/><rect x="310" y="22" width="60" height="130" rx="6"/></g>
+<use href="#mouth" x="60" y="22"/><use href="#mouth" x="130" y="22"/><use href="#mouth" x="200" y="22"/><use href="#mouth" x="270" y="22"/><use href="#mouth" x="340" y="22"/>
+<path d="M24 78H376M24 96H376" stroke="#784027" stroke-width="14"/><path d="M24 78H376M24 96H376" stroke="#f2d288" stroke-width="8" stroke-dasharray="2 4"/><path d="M165 119H235" stroke="#7b2818" stroke-width="9"/></svg>
+<div><small>Your pitch</small><strong id="pitch"></strong><span>Hertz</span></div></section>
+<form><label for="length">Pipe length <output for="length"></output></label><input id="length" type="range" min="13" max="35" step="0.1" value="24"><p role="status"></p><button type="button">Next note</button></form>
+<article id="model"><h2>Why shorter pipes sound higher</h2><p>In a pipe closed at one end, the lowest standing wave fits a quarter of its wavelength into the air column. Halving that length doubles the pitch frequency.</p><p>This visual tuner divides 343 metres per second by four times the pipe length in metres. Real pipes also need a correction for the open end. Here a match is within one hertz.</p><a href="#top">Back to the pipes ↑</a></article></main>
+</body>
+</html>

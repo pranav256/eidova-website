@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-radius-workspace",
+  "title": "Eidova Fieldroom Workspace",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Frame Run",
+    "audience": "Photographers preparing a time-lapse sequence",
+    "purpose": "Estimate the photo count, final shutter time and playback length before setting up a camera.",
+    "primaryAction": "Adjust the interval between photos and compare the resulting clip durations."
+  },
+  "design": {
+    "summary": "A mint ruler connects five illustrations of dusk passing over a row of roofs. Adjust the interval between photos to compare time-lapse clip lengths.",
+    "composition": [
+      "A left column holds the shooting settings. The monitor maps five points in the sequence to actual shutter times and gives the projected clip length.",
+      "The host uses a compact top navigation bar and a narrow control column spanning the height of the feature and catalog. The main area holds a two-column monitor with inline metadata. The guide separates its index and reading pane with a rule."
+    ],
+    "typography": {
+      "body": "Inter labels the controls and monitor.",
+      "display": "Tabular figures keep the frame counter aligned."
+    },
+    "palette": {
+      "background": "#f3f4f1",
+      "surface": "#ffffff",
+      "ink": "#202321",
+      "muted": "#555c58",
+      "rule": "#717874",
+      "action": "#215d3b",
+      "action-ink": "#ffffff"
+    },
+    "materials": [
+      "Charcoal workspace",
+      "Mint ticks",
+      "Inset monitor"
+    ],
+    "useCases": [
+      "Photography courses",
+      "Outdoor filming",
+      "Clip planning"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Frame Run | Time-lapse planner"
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original Frame Run graphics, interaction, writing and website adapter",
+    "license": "MIT for the new work. Bundled fonts use OFL-1.1.",
+    "authored": [
+      "index.html",
+      "app.js",
+      "styles.css",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/draft-radius-workspace",
+        "license": "MIT adaptation. Apache-2.0 catalog notice retained.",
+        "files": [
+          "original/tokens.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "licenses/original/LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Reference declarations from theme-lab/kit/radius-workspace-page.css preserved separately. The active sheet names the retained colours and accessible companion values."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-radius-workspace/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-radius-workspace/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-radius-workspace/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep the included license and notices. All illustrations are original and embedded locally."
+  },
+  "files": [
+    "original/tokens.css",
+    "LICENSE",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-dom-LICENSE.txt",
+    "licenses/react-LICENSE.txt",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "fonts.css",
+    "index.html",
+    "styles.css",
+    "app.js",
+    "eidova.css",
+    "README.md",
+    "DESIGN.md"
+  ]
+}

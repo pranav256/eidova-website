@@ -1,0 +1,32 @@
+/* Hallmark | Pairing Room | A frame mirror */
+/* The portrait sits between a vertical rack of silhouettes and a small finishing desk. */
+:root {
+  color-scheme:light; --paper:#fcfcfb; --ink:#282b2a; --panel:#ffffff; --sub:#60665f; --rule:#d9ddd5; --action:#292e2b; --on:#ffffff;
+  --type:Inter,Arial,sans-serif; --display:var(--type); --mono:ui-monospace,monospace;
+  
+}
+@media(prefers-color-scheme:dark) { :root { color-scheme:dark; --paper:#181d1a; --ink:#e9eee7; --panel:#242b25; --sub:#b7c1b2; --rule:#586653; --action:#d7e7ce; --on:#233021; } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0 auto; background:var(--paper); color:var(--ink); font:1rem/1.55 var(--type); overflow-wrap:anywhere }
+[hidden] { display:none !important }
+svg { display:block; max-width:100% }
+h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset { margin:0 }
+h1,h2,h3 { font-family:var(--display); font-weight:500; line-height:1.09; text-wrap:balance; min-width:0; overflow-wrap:break-word }
+fieldset { padding:0; border:0; min-width:0 }
+legend { padding:0 }
+button,input,select,textarea { color:inherit; font:inherit; max-width:100%; min-width:0; accent-color:var(--action) }
+a,button,input,select,summary { min-height:2.8rem; cursor:pointer }
+a { display:inline-flex; align-items:center; color:inherit; text-underline-offset:.24em }
+button,select { background:var(--panel); border:.075rem solid var(--sub); padding:.55rem .95rem }
+button:enabled:hover,select:hover { outline:.08rem solid var(--ink); outline-offset:.1rem }
+button:enabled:active { transform:translateY(.06rem) }
+button:disabled { cursor:default; color:var(--sub); background:var(--paper); border-style:dashed }
+:focus-visible { outline:.18rem solid var(--ink); outline-offset:.23rem }
+body {max-width:88rem;padding:0 5%} header,footer {display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 0;border-bottom:.0625rem solid var(--rule)} header a:first-child {font-size:1.45rem;font-weight:600;text-decoration:none;letter-spacing:-.045em}
+h1 {margin:2.2rem auto .75rem;font-size:clamp(2.5rem,5vw,5rem);letter-spacing:-.055em}h1,main>p {text-align:center} main>p,article p {color:var(--sub)}
+section {display:grid;grid-template-columns:minmax(9rem,1fr) minmax(0,2.8fr) minmax(10rem,1fr);gap:5%;align-items:center;margin:2.3rem auto 4rem;max-width:72rem}
+.rack,.fit,label {display:grid;gap:1rem} .rack button,select {border-radius:1.2rem;border-color:var(--rule)}.rack button {padding:1rem}.rack button[aria-pressed=true] {border-color:var(--action);box-shadow:inset 0 0 0 .1rem var(--action);font-weight:600}.rack svg {fill:none;stroke:currentColor;stroke-width:3;width:6rem;margin:0 auto .45rem}
+figure {position:relative}#face {border-radius:2rem;width:100%}#toggle {position:absolute;bottom:3%;left:50%;transform:translateX(-50%);white-space:nowrap;border-radius:6rem;background:var(--action);color:var(--on);padding-inline:1.4rem;border:0}#toggle:enabled:active {transform:translateX(-50%)}
+select,input {width:100%;margin:0}.fit select {border-color:var(--ink)}.fit {gap:2rem}.fit label {gap:.45rem}output {font-weight:600}article {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem;padding-block:3rem;border-block:.0625rem solid var(--rule)}h2 {font-size:2rem}
+@media(max-width:49rem){header a:first-child{font-size:1.1rem}section,article {grid-template-columns:minmax(0,1fr);gap:1.25rem}figure {grid-row:1;width:min(100%,24rem);justify-self:center}.rack {grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}.rack button {padding:.7rem .4rem}.fit {grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}output{grid-column:1/-1}h1 {margin-top:1.6rem}}

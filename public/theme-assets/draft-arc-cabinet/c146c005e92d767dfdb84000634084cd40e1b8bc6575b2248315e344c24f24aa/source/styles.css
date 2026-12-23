@@ -1,0 +1,32 @@
+/* Hallmark · theme: Arc Cabinet · genre: editorial · shape: exhibition · nav: index · footer: colophon · signature: five river prints on an arc */
+/* Critique: keep the mounted prints individually reachable even when the hanging line folds. */
+:root{color-scheme:dark;--bg:#111312;--face:#202320;--ink:#f2f1e9;--soft:#b9c3b5;--line:#73816e;--ring:#e0c57c;--paper:#e8e7dc;--print:#22271f;--font:Inter,system-ui,sans-serif;--space:clamp(1rem,4vw,4rem)}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+body{max-width:94rem;margin:auto;padding:0 var(--space);background:var(--bg);color:var(--ink);font:400 1rem/1.6 var(--font)}
+a{color:inherit;text-underline-offset:.3em;display:inline-flex;align-items:center;min-height:2.75rem}
+a:hover,summary:hover{color:var(--ring)}
+:focus-visible{outline:.2rem solid var(--ring);outline-offset:.3rem}
+header,footer,header nav{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.5rem}
+header,footer{padding-block:1rem;justify-content:space-between;border-block-end:.0625rem solid var(--line)}
+header a{text-decoration:none}.name{font-weight:600;font-size:1.3rem;letter-spacing:-.05em}
+h1,h2,h3{min-width:0;overflow-wrap:break-word;letter-spacing:-.065em;line-height:1.05;font-weight:500;margin:0}
+h1{font-size:clamp(3rem,10vw,10rem);color:var(--soft)}h2,h3{font-size:clamp(2rem,5vw,5rem)}
+.gallery{text-align:center;padding:var(--space) 0 3rem}.gallery p{margin:.75rem auto 0}
+.arc{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;gap:1%;padding:3rem 3% clamp(6rem,10vw,10rem)}
+.arc a{display:grid;gap:.5rem;padding:5%;background:var(--paper);color:var(--print);transform:translateY(var(--drop,0)) rotate(var(--turn,0deg));text-decoration:none;font-size:.875rem;text-align:left;font-weight:500}
+.arc a:first-child{--turn:-14deg;--drop:22%}.arc a:nth-child(2){--turn:-7deg;--drop:5%}
+.arc a:nth-child(4){--turn:7deg;--drop:5%}.arc a:last-child{--turn:14deg;--drop:22%}
+.arc a:is(:focus-visible,:hover){position:relative;z-index:1;outline:.25rem solid var(--ring);outline-offset:.25rem}
+img{display:block;width:100%;aspect-ratio:3/4}
+.enter,article a[download]{padding:.75rem 1.25rem;border:.0625rem solid var(--ring);color:var(--ring);text-decoration:none}
+.enter:hover,article a[download]:hover{background:var(--ring);color:var(--bg)}
+#prints>h2{padding-block:var(--space)}
+article,#making{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:var(--space);padding:var(--space);border-top:.0625rem solid var(--line);scroll-margin-block:1rem}
+article:target{background:var(--face);border-color:var(--ring)}
+article img{max-width:26rem;justify-self:center;border:clamp(.5rem,1vw,1rem) solid var(--paper)}
+article small{color:var(--ring);font-variant-numeric:tabular-nums}h3{margin-block:.35em}
+article p,#making p{max-width:42ch;color:var(--soft)}article a{margin:.5rem 1rem .5rem 0}
+summary{cursor:pointer;padding-block:.75rem}footer{border-top:.0625rem solid var(--line)}
+@media(max-width:44rem){.arc{grid-template-columns:repeat(6,minmax(0,1fr));gap:1rem .5rem;padding:2rem 0}.arc a{grid-column:span 2;transform:none}.arc a:nth-child(4){grid-column:2/span 2}.arc span{overflow-wrap:anywhere}article,#making{grid-template-columns:minmax(0,1fr);padding:2rem 0}article img{max-width:17rem}}
+@media(max-width:22rem){.arc{grid-template-columns:repeat(2,minmax(0,1fr))}.arc a,.arc a:nth-child(4){grid-column:auto}}

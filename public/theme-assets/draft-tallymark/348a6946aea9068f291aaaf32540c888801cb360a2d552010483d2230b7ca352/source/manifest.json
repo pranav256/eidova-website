@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-tallymark",
+  "title": "Eidova Tallymark · Metering Field Guide",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Ninth Drop",
+    "audience": "Students comparing averages in a delivery log",
+    "purpose": "See how a single long trip changes the mean and median of nine delivery times.",
+    "primaryAction": "Delay the ninth rider, then read the sorted times and compare both averages."
+  },
+  "design": {
+    "summary": "Nine vertical marks stand on the same baseline. The variable trip glows yellow beside a two-part calculation sheet.",
+    "composition": [
+      "Delivery register",
+      "Nine measured bars",
+      "Delay dial",
+      "Sorted working and the middle value"
+    ],
+    "typography": {
+      "display": "Inter semibold",
+      "body": "Inter regular",
+      "mono": "Tabular Inter"
+    },
+    "palette": {
+      "background": "#efeee7",
+      "surface": "#f9f8f1",
+      "foreground": "#242822",
+      "secondaryText": "#505748",
+      "accent": "#d7ed42",
+      "accentText": "#242822",
+      "border": "#818875",
+      "focus": "#28321d"
+    },
+    "materials": [
+      "Lime tape",
+      "Warm ledger paper",
+      "Dark numbered marks"
+    ],
+    "useCases": [
+      "Statistics teaching",
+      "Dispatch training",
+      "Data literacy"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Ninth Drop · A delivery statistics lesson"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "NOTICE.txt",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "catalog-themes.json",
+    "eidova.css",
+    "index.html",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/Template-MIT.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "original/tokens.css",
+    "outlier.css",
+    "outlier.js"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "NOTICE.txt",
+      "README.md",
+      "eidova.css",
+      "index.html",
+      "outlier.css",
+      "outlier.js"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-templates/draft-tallymark",
+        "license": "MIT for the supplied adaptation",
+        "files": [
+          "catalog-themes.json",
+          "original/tokens.css"
+        ],
+        "notices": [
+          "licenses/Template-MIT.txt",
+          "THIRD_PARTY_NOTICES.txt"
+        ]
+      },
+      {
+        "source": "Open Design catalog",
+        "license": "Supplied Open Design terms including modified Apache-2.0 sections 6 and 9",
+        "files": [],
+        "notices": [
+          "licenses/original/LICENSE"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "NOTICE.txt",
+      "licenses/Template-MIT.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "The delivery data, bar chart and lesson are original. The paper and lime inks follow Tallymark. Retain the original notices with the website."
+  }
+}

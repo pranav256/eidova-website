@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ninth Drop · A delivery statistics lesson</title>
+  <meta name="description" content="See how a single long trip changes the mean and median of nine delivery times.">
+  <link rel="stylesheet" href="outlier.css">
+  <script defer src="outlier.js"></script>
+</head>
+<body>
+<header><b>Ninth Drop</b><span>Courier records / Tuesday</span></header><main><h1>One late delivery</h1><p>Change the ninth delivery time. Which average moves further?</p>
+<div class="sheet"><section aria-label="Delivery times in minutes"><div class="bars" aria-label="Trips one to nine"></div>
+<div class="tools"><label for="minutes">Trip 9</label><input id="minutes" type="range" min="1" max="60" value="32"><b id="time"></b><button>Reset trip</button></div></section>
+<aside aria-live="polite" aria-atomic="true"><h2>Mean</h2><strong></strong><h2>Median</h2><strong></strong><p id="gap"></p></aside></div>
+<details open><summary>Show the working</summary><p id="order"></p><p id="sum"></p></details></main>
+</body>
+</html>

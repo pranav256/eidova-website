@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Soft Corner · Letters for public places</title>
+  <meta name="description" content="Two lettering studies for a ferry pier and a neighbourhood pool. Try a sign of your own and save a short lettering brief.">
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="theme-lab/kit/quiet-cursor.css"><link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="theme-kit" data-design="quiet-cursor" id="top">
+  <header><a class="name" href="#top">Soft Corner</a><nav aria-label="Studio"><a href="#work">Studies</a><a href="#proof">Try a sign</a></nav></header>
+  <main>
+    <section class="intro">
+      <h1>Letters for<br>public places<span aria-hidden="true">.</span></h1>
+      <div><p>An independent lettering studio for the places people pass through every day.</p><a href="#proof" class="tk-button">Try your own words <span aria-hidden="true">↘</span></a></div>
+    </section>
+    <section id="work" aria-label="Lettering studies">
+      <article>
+        <svg viewBox="0 0 660 430" role="img" aria-labelledby="pier-title">
+          <title id="pier-title">Pier lettering on an enamel ferry sign beside the sea</title>
+          <rect width="660" height="430" fill="#bed1ce"/>
+          <circle cx="520" cy="160" r="100" fill="#faf4de"/>
+          <path fill="#426556" d="M0 266 106 213 198 235 289 213 386 264 567 222 660 252V300H0Z"/>
+          <path fill="#659498" d="M0 270H660V430H0Z"/>
+          <g stroke="#e1ecdc" stroke-width="3"><path d="M0 296H191M232 290H359M427 307H660M46 338H159M219 329H454M544 359H660M12 400H246M291 387H478M453 415H659"/></g>
+          <path d="M166 170V430M486 170V430" stroke="#19352f" stroke-width="23"/>
+          <rect x="67" y="112" width="526" height="184" rx="18" fill="#19352f"/>
+          <rect x="77" y="122" width="506" height="164" rx="12" fill="none" stroke="#f8f3d9" stroke-width="3"/>
+          <g stroke="#f8f3d9" fill="none" stroke-width="17" stroke-linejoin="round">
+            <path d="M140 254V161H178Q224 161 214 191Q210 212 183 212H140M248 152V254M350 161H288V245H350M288 203H342M385 254V161H425Q467 161 454 190Q449 204 426 204H385M417 204 461 249"/>
+          </g>
+          <path d="M490 203H557M527 174 557 203 527 232" fill="none" stroke="#d5e63d" stroke-width="11"/>
+          <g fill="#f8f3d9"><circle cx="99" cy="204" r="5"/><circle cx="566" cy="204" r="5"/></g>
+        </svg>
+        <h2>01 / Tide Pier</h2>
+        <details><summary>Reading from the water</summary><p>People arriving by boat see the sign from an angle. The broad P and open R keep the word legible when it narrows in perspective. A yellow arrow stands apart from the cream letters.</p></details>
+      </article>
+      <article>
+        <svg viewBox="0 0 540 540" role="img" aria-labelledby="pool-title">
+          <title id="pool-title">Round blue pool lettering set into a tiled wall</title>
+          <defs><pattern id="tiles" width="54" height="54" patternUnits="userSpaceOnUse"><rect width="54" height="54" fill="#f8f0d1" stroke="#d4cdaa" stroke-width="3"/></pattern></defs>
+          <rect width="540" height="540" fill="url(#tiles)"/>
+          <path d="M0 375Q45 330 90 375T180 375T270 375T360 375T450 375T540 375V540H0Z" fill="#719fc7"/>
+          <path d="M0 429Q45 384 90 429T180 429T270 429T360 429T450 429T540 429M0 483Q45 438 90 483T180 483T270 483T360 483T450 483T540 483" fill="none" stroke="#f8f0d1" stroke-width="8"/>
+          <g fill="none" stroke="#213e80" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M65 287V167H107C171 167 171 247 107 247H65M403 167V287H483"/>
+            <rect x="182" y="167" width="76" height="120" rx="38"/><rect x="292" y="167" width="76" height="120" rx="38"/>
+          </g>
+          <path d="M388 325V86Q388 47 425 47T462 86V325M388 114H462M388 313H462" fill="none" stroke="#cb523d" stroke-width="9"/>
+        </svg>
+        <h2>02 / East Pool</h2>
+        <details><summary>Letters on a tile grid</summary><p>Two rounded O shapes borrow their proportions from the deep end of the pool. The counter inside each O stays wide enough to read through a misted window.</p></details>
+      </article>
+    </section>
+    <section id="proof">
+      <div class="description"><h2>Try your own words</h2><p>Compare the space between letters. Both studies are concepts. The preview uses Inter.</p></div>
+      <div class="sample"><span id="result">West Gate</span><svg viewBox="0 0 100 100" aria-hidden="true"><path fill="var(--qc-marker)" d="M12 17Q28-7 47 15Q76-6 86 28Q111 57 82 66Q83 103 44 88Q15 104 17 68Q-14 45 12 17Z"/><path d="M28 49H72M52 29 72 49 52 69" stroke="#202515" stroke-width="6" fill="none"/></svg></div>
+      <form hidden>
+        <div><label for="words">Preview text</label><input id="words" type="text" value="West Gate" required maxlength="32" aria-describedby="hint"><p id="hint">Up to 32 characters.</p></div>
+        <div><label for="tracking">Letter spacing <output for="tracking">0%</output></label><input id="tracking" type="range" min="-5" max="20" value="0"></div>
+        <div><label for="place">Sign location</label><select id="place"><option>Outside entrance</option><option>Interior wall</option><option>Hanging sign</option></select></div>
+        <button class="tk-button" type="submit">Save brief</button>
+        <p id="notice" role="status">Save the words, spacing and location as a text file on your device.</p>
+      </form>
+      <noscript>Enable JavaScript for the live lettering preview and brief.</noscript>
+    </section>
+  </main>
+  <footer>Soft Corner / Lettering studies <a href="#top">Back to top</a></footer>
+</body>
+</html>
