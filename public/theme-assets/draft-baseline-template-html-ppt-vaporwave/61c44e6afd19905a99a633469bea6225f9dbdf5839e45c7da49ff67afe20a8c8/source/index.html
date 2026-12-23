@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en" data-mode="dark">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Night Ferry | Four views from the rail</title>
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+  <header><h1>Night Ferry</h1><p>Four views from the rail</p><a href="#log">Voyage notes</a></header>
+  <main>
+    <section class="story" aria-label="Illustrated crossing">
+       <article id="scene-slipway">
+        <svg viewBox="0 0 1000 560" role="img" aria-label="A ferry passes a striped pink sun and two jagged islands">
+          <defs>
+            <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#270a58"/><stop offset=".68" stop-color="#bc46a4"/><stop offset="1" stop-color="#ffbc98"/></linearGradient>
+            <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffd59a"/><stop offset="1" stop-color="#ff5eb8"/></linearGradient>
+            <pattern id="slots" width="500" height="19" patternUnits="userSpaceOnUse"><path d="M0 0H500V15H0Z" fill="white"/></pattern>
+            <mask id="mask"><path d="M0 0H1000V560H0Z" fill="url(#slots)"/></mask>
+          </defs>
+          <path fill="url(#sky)" d="M0 0H1000V400H0Z"/>
+          <circle cx="652" cy="237" r="202" fill="url(#sun)" mask="url(#mask)"/>
+          <path fill="#662279" d="M0 203L100 142 144 200 171 178 260 275 374 298 450 377 580 371 655 350 718 362 860 284 898 300 1000 203V400H0Z"/>
+          <path fill="#210c4d" d="M0 240L140 259 160 310 245 318 320 370 487 399 860 332 1000 270V560H0Z"/>
+          <path d="M0 398H1000M0 407H1000M0 425H1000M0 455H1000M0 507H1000M0 560L502 397 180 560M425 560L502 397 692 560M848 560L502 397 1000 525" stroke="#5ffbff" stroke-width="2" opacity=".7" fill="none"/>
+          <g fill="#170934" stroke="#ffb0e2" stroke-width="3"><path d="M260 354H645L607 398H313Z"/><path d="M325 354V292H542L588 354M383 292V253H484L506 292M422 253V199"/></g>
+          <path d="M350 322H550M400 273H480" stroke="#5ffbff" stroke-width="14" stroke-dasharray="17 10"/>
+        </svg>
+        <div><time>19:42</time><h2>Slipway</h2><p>The last car backs up the ramp. A deckhand folds the chain into a bucket. We leave before the sun touches the far hill.</p></div>
+      </article>
+       <article id="scene-window-seat" hidden>
+        <svg viewBox="0 0 1000 560" role="img" aria-label="A cabin window frames bright hills above a violet sea">
+          <rect width="1000" height="560" fill="#521e85"/>
+          <path d="M0 0L430 280 0 560M1000 0L570 280 1000 560" fill="#291358"/>
+          <rect x="155" y="55" width="690" height="450" rx="162" fill="#1a0938" stroke="#ff6ec7" stroke-width="14"/>
+          <clipPath id="window"><rect x="195" y="96" width="610" height="368" rx="124"/></clipPath>
+          <g clip-path="url(#window)"><rect width="1000" height="560" fill="#ff7db4"/><path d="M150 343L251 205 350 300 478 194 552 272 580 241 700 335 840 211V505H150Z" fill="#9633ab"/><path d="M100 325H900V520H100Z" fill="#372177"/><path d="M220 362H546M600 391H810M292 424H455M583 348H734" stroke="#79f5ff" stroke-width="6"/><path d="M275 472L496 69M345 465L554 75" stroke="white" stroke-width="24" opacity=".25"/></g>
+          <path d="M0 515H1000" stroke="#86ffff" stroke-width="8"/>
+        </svg>
+        <div><time>20:08</time><h2>Window seat</h2><p>Downstairs, the glass holds two sunsets. One sinks behind the island. The other shivers in the tea on my tray.</p></div>
+      </article>
+       <article id="scene-open-water" hidden>
+        <svg viewBox="0 0 1000 560" role="img" aria-label="Twin ribbons of foam trail away beneath a small moon">
+          <rect width="1000" height="560" fill="#1a0938"/><circle cx="488" cy="100" r="56" fill="#fff3ce"/>
+          <path d="M104 58h24m-12 -12v24M810 115h40m-20 -20v40M398 127h18m-9 -9v18M655 36h14m-7 -7v14" stroke="#ff6ec7" stroke-width="5"/>
+          <path d="M0 197H1000V560H0Z" fill="#3b2381"/><path d="M0 197H1000M200 560Q550 335 473 197M800 560Q459 328 506 197" stroke="#72f9ff" stroke-width="9" fill="none"/>
+          <path d="M0 492Q309 382 444 220M1000 492Q691 382 556 220M60 560Q386 334 456 228M940 560Q614 334 544 228" stroke="#ff6ec7" stroke-width="18" stroke-dasharray="37 20 4 5" fill="none"/>
+          <path d="M440 235H542M416 292H601M342 355H678M237 458H770" stroke="#ffcbeb" stroke-width="4" opacity=".63"/>
+        </svg>
+        <div><time>20:37</time><h2>Open water</h2><p>I lean over the stern. The wake unrolls like a pair of white shoelaces, all the way back to the moon.</p></div>
+      </article>
+       <article id="scene-east-pier" hidden>
+        <svg viewBox="0 0 1000 560" role="img" aria-label="The harbor lighthouse sweeps a fan of light across the pier">
+          <rect width="1000" height="560" fill="#2e105e"/><path d="M652 119L0 31V368Z" fill="#ffc9f5" opacity=".85"/>
+          <path d="M640 115L573 377H750L681 115Z" fill="#ff6ec7"/><path d="M619 193H703M596 283H727" stroke="#2e105e" stroke-width="35"/>
+          <path d="M607 132V64H717V132Z" fill="#ffffae"/><path d="M581 64L662 12 743 64Z" fill="#76f6ff"/>
+          <path d="M0 380H470L510 344H831V309H1000V560H0Z" fill="#160a35"/><path d="M95 405H885M606 442H783M260 469H512M495 514H715" stroke="#ff6ec7" stroke-width="8" stroke-dasharray="51 10"/><path d="M0 380H470L510 344H831V309H1000" stroke="#76f6ff" stroke-width="7" fill="none"/>
+        </svg>
+        <div><time>21:16</time><h2>East pier</h2><p>A beam slides across the benches. The woman beside me wakes up, ties her scarf and hands me the book I left on deck.</p></div>
+      </article>
+       <div class="transport"><button type="button" id="before" disabled>Previous view</button><span role="status" aria-live="polite" id="place">1 of 4 · Slipway</span><button type="button" id="after">Next view</button></div>
+    </section>
+     <nav aria-label="Chapter index"><button type="button" aria-controls="scene-slipway" aria-current="step">01 &nbsp; Slipway</button><button type="button" aria-controls="scene-window-seat">02 &nbsp; Window seat</button><button type="button" aria-controls="scene-open-water">03 &nbsp; Open water</button><button type="button" aria-controls="scene-east-pier">04 &nbsp; East pier</button></nav>
+    <section id="log"><h2>Voyage notes</h2><p>On a ninety-four minute crossing, I set myself one rule. Each time the light changed, I had to move seats and draw the view from there.</p><p>Read the illustrated diary in order or jump to a scene above. The left and right arrow keys also turn the pages.</p></section>
+  </main>
+  <footer>Small crossings &nbsp; / &nbsp; Issue 07 <a href="#top">Return to the deck</a></footer>
+</body>
+</html>

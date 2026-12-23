@@ -1,0 +1,636 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-glassmorphic-dark",
+  "title": "Eidova Glassmorphic Dark",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "The Night Ferry",
+    "audience": "Readers and families who enjoy illustrated short fiction",
+    "purpose": "Discover three island stories through an invented night sky.",
+    "primaryAction": "Choose a constellation, trace its outline and read the ending."
+  },
+  "design": {
+    "summary": "An interactive constellation map floats over an illustrated sea crossing. A translucent reading pane pairs each traced figure with a short story. The Eidova appearance frames its own previews with the same glass surfaces.",
+    "composition": [
+      "A moonlit panorama holds the map and an adjacent story pane.",
+      "A three-way selector changes the drawing, opening passage and destination together.",
+      "Readers follow the stars at their own pace before moving into a narrow reading column.",
+      "Eidova layers its introduction over the theme wall, overlaps captions with illustrations and pairs a title rail with detail content."
+    ],
+    "typography": {
+      "body": "Geist when installed, then ui-sans-serif and system-ui at 1rem with 1.65 line height",
+      "display": "The local sans-serif stack in medium weight with compact tracking",
+      "mono": "JetBrains Mono Variable or monospace for star counts"
+    },
+    "palette": {
+      "night": "oklch(0.14 0 0)",
+      "glass": "oklch(1 0 0 / 0.06)",
+      "ink": "oklch(1 0 0)",
+      "blue": "oklch(0.65 0.19 250)",
+      "rim": "oklch(1 0 0 / 0.12)"
+    },
+    "materials": [
+      "Translucent reading surface with a dark backing and fine rim",
+      "Original vector seascape, blue star halos and progressively traced lines",
+      "Rounded 1.25rem panels, with light and dark reading appearances"
+    ],
+    "useCases": [
+      "Short fiction collections",
+      "Interactive folklore exhibits",
+      "Illustrated learning activities for families"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "The Night Ferry · A story atlas"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 1783,
+      "sha256": "6f0e6f956bac50c2716abd1c75a83fcdf1b4d24b945e756abf7ae10867002a5c",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "SETUP.md",
+      "bytes": 1100,
+      "sha256": "d8f27785882b9d3f88590f3954b02079463b9ac693de3c4a4cca50492d7e26f0",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 5268,
+      "sha256": "4d0ff1caa0556e6ccdb9e6a9a8dd92274e634bc83839cb7ab17e7d6836c41a0d",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "assets/crossing.svg",
+      "bytes": 2570,
+      "sha256": "8d127f51f794d5110bfa3198f0e23bef25610a10c740e4048d21278852a834e6",
+      "mimeType": "image/svg+xml",
+      "binary": false
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 14891,
+      "sha256": "065c13ec5aaacabed601362d2b1335c2e37e96cf2fc2bf01daacd0d37d23831e",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 3796,
+      "sha256": "da455aac9a67f0836bf42b092bf166826a2464ceac00fdf66d890a33a81092fd",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/Inter-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/class-variance-authority-LICENSE.txt",
+      "bytes": 10753,
+      "sha256": "0ccbf956cffc8dcf515809433cb5242ee67c94513d46e48c261d68d0880de406",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/clsx-LICENSE.txt",
+      "bytes": 1104,
+      "sha256": "9a9edad7baae52622bddf3c15b2ef8a33d2c89f2d25408ad13e8a7481c6b0c97",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/fontsource-geist-LICENSE.txt",
+      "bytes": 4486,
+      "sha256": "71609cbb5c78b5870d712eab73a31d76622635c6ed034ab5cee3b9ecbda8685f",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/lucide-react-LICENSE.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/original/registry-MIT.txt",
+      "bytes": 1070,
+      "sha256": "5546dea80062ab23224f8f2dcc84792f9a584998763b66f487cf3904ee249777",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/radix-ui-react-dialog-LICENSE.txt",
+      "bytes": 1063,
+      "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/radix-ui-react-slot-LICENSE.txt",
+      "bytes": 1063,
+      "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-dom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/NOTICE-react-remove-scroll-bar-2.3.8-README-md.txt",
+      "bytes": 1716,
+      "sha256": "486442209236ffa3893312e508694699a6b8834d30a2f9c083c1f3379983e4f9",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/NOTICE-react-remove-scroll-bar-2.3.8-package-json.txt",
+      "bytes": 2221,
+      "sha256": "e372f857ce05f266137c65293436b5380fec42ac311e6acb9378ed78b98d75d0",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/aria-hidden-1.2.6-LICENSE-LICENSE.txt",
+      "bytes": 1071,
+      "sha256": "30f0cfddf483d1128e3610205020f2041a6c5e837aa999e0aa82e5576187d4a9",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/class-variance-authority-0.7.1-LICENSE-LICENSE.txt",
+      "bytes": 10753,
+      "sha256": "0ccbf956cffc8dcf515809433cb5242ee67c94513d46e48c261d68d0880de406",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/clsx-2.1.1-license-LICENSE.txt",
+      "bytes": 1104,
+      "sha256": "9a9edad7baae52622bddf3c15b2ef8a33d2c89f2d25408ad13e8a7481c6b0c97",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/fontsource-geist-5.3.0-LICENSE-LICENSE.txt",
+      "bytes": 4486,
+      "sha256": "71609cbb5c78b5870d712eab73a31d76622635c6ed034ab5cee3b9ecbda8685f",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/fontsource-inter-5.3.0-LICENSE-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/get-nonce-1.0.1-LICENSE-LICENSE.txt",
+      "bytes": 1071,
+      "sha256": "acf3b087b348d2f2e731b9d4131af185aad694c1204ce14a46909483fd42da05",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/radix-ui-primitive-1.2.0-LICENSE-LICENSE.txt",
+      "bytes": 1063,
+      "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/radix-ui-react-compose-refs-1.1.5-LICENSE-LICENSE.txt",
+      "bytes": 1063,
+      "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/radix-ui-react-context-1.3.0-LICENSE-LICENSE.txt",
+      "bytes": 1063,
+      "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/radix-ui-react-dialog-1.3.1-LICENSE-LICENSE.txt",
+      "bytes": 1063,
+      "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/radix-ui-react-dismissable-layer-1.2.1-LICENSE-LICENSE.txt",
+      "bytes": 1063,
+      "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/radix-ui-react-focus-guards-1.2.0-LICENSE-LICENSE.txt",
+      "bytes": 1063,
+      "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/radix-ui-react-focus-scope-1.3.1-LICENSE-LICENSE.txt",
+      "bytes": 1063,
+      "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/radix-ui-react-id-1.1.4-LICENSE-LICENSE.txt",
+      "bytes": 1063,
+      "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/radix-ui-react-portal-1.2.0-LICENSE-LICENSE.txt",
+      "bytes": 1063,
+      "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/radix-ui-react-presence-1.1.11-LICENSE-LICENSE.txt",
+      "bytes": 1063,
+      "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/radix-ui-react-primitive-2.2.0-LICENSE-LICENSE.txt",
+      "bytes": 1063,
+      "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/radix-ui-react-slot-1.5.0-LICENSE-LICENSE.txt",
+      "bytes": 1063,
+      "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/radix-ui-react-use-callback-ref-1.1.5-LICENSE-LICENSE.txt",
+      "bytes": 1063,
+      "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/radix-ui-react-use-controllable-state-1.3.0-LICENSE-LICENSE.txt",
+      "bytes": 1063,
+      "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/radix-ui-react-use-effect-event-0.0.5-LICENSE-LICENSE.txt",
+      "bytes": 1063,
+      "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/radix-ui-react-use-layout-effect-1.1.4-LICENSE-LICENSE.txt",
+      "bytes": 1063,
+      "sha256": "0e80a2d229d2fd4fc7e8636142ec5d0ff0bc031f14c15b682e2ac01dfd5b5138",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/react-19.2.0-LICENSE-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/react-dom-19.2.0-LICENSE-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/react-remove-scroll-2.7.2-LICENSE-LICENSE.txt",
+      "bytes": 1071,
+      "sha256": "30f0cfddf483d1128e3610205020f2041a6c5e837aa999e0aa82e5576187d4a9",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/react-style-singleton-2.2.3-LICENSE-LICENSE.txt",
+      "bytes": 1071,
+      "sha256": "30f0cfddf483d1128e3610205020f2041a6c5e837aa999e0aa82e5576187d4a9",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/scheduler-0.27.0-LICENSE-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/tailwind-merge-3.7.0-LICENSE-md-LICENSE.txt",
+      "bytes": 1070,
+      "sha256": "d4c70c7ce38cea8778f0aed3fc0bef0a9dbd27f13bd8b6773cbd6d37941971e5",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/tslib-2.9.1-LICENSE-txt-LICENSE.txt",
+      "bytes": 655,
+      "sha256": "210b19e543130388c68654b7497e967119ce17145f66ab7d85688fbd70f08751",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/use-callback-ref-1.3.3-LICENSE-LICENSE.txt",
+      "bytes": 1071,
+      "sha256": "30f0cfddf483d1128e3610205020f2041a6c5e837aa999e0aa82e5576187d4a9",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/registry/use-sidecar-1.1.3-LICENSE-LICENSE.txt",
+      "bytes": 1071,
+      "sha256": "30f0cfddf483d1128e3610205020f2041a6c5e837aa999e0aa82e5576187d4a9",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/retained-MIT.txt",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/runtime/react-remove-scroll-bar-upstream-MIT.source.json",
+      "bytes": 9235,
+      "sha256": "7234e906ccfc4a42e1c03b54a3912f6a1cb5db7608109e8e50026002a68cec22",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "licenses/runtime/react-remove-scroll-bar-upstream-MIT.txt",
+      "bytes": 1093,
+      "sha256": "a79aae0c0f21990d9d963bb3c5a79cdcea9a46f8523ba55c58d7fe776b6ebc84",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/tailwind-merge-LICENSE.txt",
+      "bytes": 1070,
+      "sha256": "d4c70c7ce38cea8778f0aed3fc0bef0a9dbd27f13bd8b6773cbd6d37941971e5",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/tailwindcss-LICENSE.txt",
+      "bytes": 1071,
+      "sha256": "60e0b68c0f35c078eef3a5d29419d0b03ff84ec1df9c3f9d6e39a519a5ae7985",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/tailwindcss-vite-LICENSE.txt",
+      "bytes": 1071,
+      "sha256": "60e0b68c0f35c078eef3a5d29419d0b03ff84ec1df9c3f9d6e39a519a5ae7985",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/tw-animate-css-LICENSE.txt",
+      "bytes": 1068,
+      "sha256": "039184dfa0a822397b3f45a435b5b1e538721587fbade96b9fa80f86cb354109",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 14050,
+      "sha256": "85eaa6ef3af7e273ba9584642325d9c75d7f663542a10ad2149eb385b7dcca9c",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 2454,
+      "sha256": "03c470370dee5d028d5f2e5935e10335e01061cbf08b619feab0126c4695c4cb",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 5453,
+      "sha256": "fca1c587155f7117414be4189985a3f94ef2360cec584c1b26ca9a99f38350d7",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "LICENSE.txt",
+      "SETUP.md",
+      "assets/crossing.svg",
+      "eidova.css",
+      "index.html",
+      "script.js",
+      "styles.css"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-templates/draft-baseline-glassmorphic-dark",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/class-variance-authority-LICENSE.txt",
+          "licenses/clsx-LICENSE.txt",
+          "licenses/fontsource-geist-LICENSE.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/radix-ui-react-dialog-LICENSE.txt",
+          "licenses/radix-ui-react-slot-LICENSE.txt",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt",
+          "licenses/registry/NOTICE-react-remove-scroll-bar-2.3.8-README-md.txt",
+          "licenses/registry/NOTICE-react-remove-scroll-bar-2.3.8-package-json.txt",
+          "licenses/registry/aria-hidden-1.2.6-LICENSE-LICENSE.txt",
+          "licenses/registry/class-variance-authority-0.7.1-LICENSE-LICENSE.txt",
+          "licenses/registry/clsx-2.1.1-license-LICENSE.txt",
+          "licenses/registry/fontsource-geist-5.3.0-LICENSE-LICENSE.txt",
+          "licenses/registry/fontsource-inter-5.3.0-LICENSE-LICENSE.txt",
+          "licenses/registry/get-nonce-1.0.1-LICENSE-LICENSE.txt",
+          "licenses/registry/radix-ui-primitive-1.2.0-LICENSE-LICENSE.txt",
+          "licenses/registry/radix-ui-react-compose-refs-1.1.5-LICENSE-LICENSE.txt",
+          "licenses/registry/radix-ui-react-context-1.3.0-LICENSE-LICENSE.txt",
+          "licenses/registry/radix-ui-react-dialog-1.3.1-LICENSE-LICENSE.txt",
+          "licenses/registry/radix-ui-react-dismissable-layer-1.2.1-LICENSE-LICENSE.txt",
+          "licenses/registry/radix-ui-react-focus-guards-1.2.0-LICENSE-LICENSE.txt",
+          "licenses/registry/radix-ui-react-focus-scope-1.3.1-LICENSE-LICENSE.txt",
+          "licenses/registry/radix-ui-react-id-1.1.4-LICENSE-LICENSE.txt",
+          "licenses/registry/radix-ui-react-portal-1.2.0-LICENSE-LICENSE.txt",
+          "licenses/registry/radix-ui-react-presence-1.1.11-LICENSE-LICENSE.txt",
+          "licenses/registry/radix-ui-react-primitive-2.2.0-LICENSE-LICENSE.txt",
+          "licenses/registry/radix-ui-react-slot-1.5.0-LICENSE-LICENSE.txt",
+          "licenses/registry/radix-ui-react-use-callback-ref-1.1.5-LICENSE-LICENSE.txt",
+          "licenses/registry/radix-ui-react-use-controllable-state-1.3.0-LICENSE-LICENSE.txt",
+          "licenses/registry/radix-ui-react-use-effect-event-0.0.5-LICENSE-LICENSE.txt",
+          "licenses/registry/radix-ui-react-use-layout-effect-1.1.4-LICENSE-LICENSE.txt",
+          "licenses/registry/react-19.2.0-LICENSE-LICENSE.txt",
+          "licenses/registry/react-dom-19.2.0-LICENSE-LICENSE.txt",
+          "licenses/registry/react-remove-scroll-2.7.2-LICENSE-LICENSE.txt",
+          "licenses/registry/react-style-singleton-2.2.3-LICENSE-LICENSE.txt",
+          "licenses/registry/scheduler-0.27.0-LICENSE-LICENSE.txt",
+          "licenses/registry/tailwind-merge-3.7.0-LICENSE-md-LICENSE.txt",
+          "licenses/registry/tslib-2.9.1-LICENSE-txt-LICENSE.txt",
+          "licenses/registry/use-callback-ref-1.3.3-LICENSE-LICENSE.txt",
+          "licenses/registry/use-sidecar-1.1.3-LICENSE-LICENSE.txt",
+          "licenses/retained-MIT.txt",
+          "licenses/runtime/react-remove-scroll-bar-upstream-MIT.source.json",
+          "licenses/runtime/react-remove-scroll-bar-upstream-MIT.txt",
+          "licenses/tailwind-merge-LICENSE.txt",
+          "licenses/tailwindcss-LICENSE.txt",
+          "licenses/tailwindcss-vite-LICENSE.txt",
+          "licenses/tw-animate-css-LICENSE.txt"
+        ],
+        "note": "Retained baseline theme direction, appearance tokens and typography. Dependency notices describe that upstream package. The new standalone uses native browser controls and no third-party JavaScript."
+      },
+      {
+        "source": "Marvin Kaunda, original Glassmorphic Dark registry kit, theme-lab/native-kits/glassmorphic-dark/globals.css",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "licenses/original/registry-MIT.txt"
+        ],
+        "note": "Palette and surface values from the retained native registry stylesheet. Its original copyright and permission notice are included."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/crossing.svg",
+        "author": "Eidova contributors",
+        "license": "MIT",
+        "source": "Original vector artwork depicting the ferry, island silhouettes, moon and lighthouse",
+        "notice": "LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/class-variance-authority-LICENSE.txt",
+      "licenses/clsx-LICENSE.txt",
+      "licenses/fontsource-geist-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/registry-MIT.txt",
+      "licenses/radix-ui-react-dialog-LICENSE.txt",
+      "licenses/radix-ui-react-slot-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/registry/NOTICE-react-remove-scroll-bar-2.3.8-README-md.txt",
+      "licenses/registry/NOTICE-react-remove-scroll-bar-2.3.8-package-json.txt",
+      "licenses/registry/aria-hidden-1.2.6-LICENSE-LICENSE.txt",
+      "licenses/registry/class-variance-authority-0.7.1-LICENSE-LICENSE.txt",
+      "licenses/registry/clsx-2.1.1-license-LICENSE.txt",
+      "licenses/registry/fontsource-geist-5.3.0-LICENSE-LICENSE.txt",
+      "licenses/registry/fontsource-inter-5.3.0-LICENSE-LICENSE.txt",
+      "licenses/registry/get-nonce-1.0.1-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-primitive-1.2.0-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-compose-refs-1.1.5-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-context-1.3.0-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-dialog-1.3.1-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-dismissable-layer-1.2.1-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-focus-guards-1.2.0-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-focus-scope-1.3.1-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-id-1.1.4-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-portal-1.2.0-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-presence-1.1.11-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-primitive-2.2.0-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-slot-1.5.0-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-use-callback-ref-1.1.5-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-use-controllable-state-1.3.0-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-use-effect-event-0.0.5-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-use-layout-effect-1.1.4-LICENSE-LICENSE.txt",
+      "licenses/registry/react-19.2.0-LICENSE-LICENSE.txt",
+      "licenses/registry/react-dom-19.2.0-LICENSE-LICENSE.txt",
+      "licenses/registry/react-remove-scroll-2.7.2-LICENSE-LICENSE.txt",
+      "licenses/registry/react-style-singleton-2.2.3-LICENSE-LICENSE.txt",
+      "licenses/registry/scheduler-0.27.0-LICENSE-LICENSE.txt",
+      "licenses/registry/tailwind-merge-3.7.0-LICENSE-md-LICENSE.txt",
+      "licenses/registry/tslib-2.9.1-LICENSE-txt-LICENSE.txt",
+      "licenses/registry/use-callback-ref-1.3.3-LICENSE-LICENSE.txt",
+      "licenses/registry/use-sidecar-1.1.3-LICENSE-LICENSE.txt",
+      "licenses/retained-MIT.txt",
+      "licenses/runtime/react-remove-scroll-bar-upstream-MIT.source.json",
+      "licenses/runtime/react-remove-scroll-bar-upstream-MIT.txt",
+      "licenses/tailwind-merge-LICENSE.txt",
+      "licenses/tailwindcss-LICENSE.txt",
+      "licenses/tailwindcss-vite-LICENSE.txt",
+      "licenses/tw-animate-css-LICENSE.txt"
+    ],
+    "redistributionNotes": "Keep the MIT license for this original implementation and the separate upstream notices. The type stacks use locally installed fonts and system fallbacks. No proprietary font files or reference images are included."
+  },
+  "revision": "0e1321da637bb2fbbb7e9fd75d97e9196dc9896769430078bf9e646ca465e4ff",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 31963,
+    "sha256": "76beb8237ee1b5b944d011ca3bd7d660cb8d13643377028b5e93503632469811",
+    "mimeType": "application/gzip"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-glassmorphism",
+  "classification": "website",
+  "title": "Eidova Glassmorphism",
+  "status": "implemented",
+  "concept": {
+    "name": "High Arc Observatory",
+    "audience": "Beginning stargazers and educators introducing the northern summer sky",
+    "purpose": "Learn to locate a familiar pattern by watching its brightest stars emerge above a mountain observatory",
+    "primaryAction": "Change the sky from dusk to night, then hide the labels and identify Deneb"
+  },
+  "design": {
+    "summary": "A translucent viewing panel looks across a mountain ridge toward three stars. The changing light makes the panel depth visible while the stars stay in place.",
+    "composition": ["A frosted observing deck shares the skyline with the Summer Triangle.", "A field guide pairs a short orientation with a ruled list of three constellations.", "A practice pane reveals the answer and links back to the unlabeled exercise.", "Eidova overlaps its hero with a theme wall and docks filters beside paired search results."],
+    "typography": {"body": "Inter 400 and 500", "display": "Inter 600 with close spacing", "mono": "SF Mono, Menlo or system monospace"},
+    "palette": {"daylight": "#eef6ff", "ink": "#102033", "accent": "#4f8cff", "selection": "#174da1", "night": "#112347", "horizon": "#609dd1"},
+    "materials": ["Frosted translucent panes", "White inset edges", "Layered vector mountains and luminous stars"],
+    "useCases": ["Observatory learning guides", "Museum science exhibits", "Illustrated outdoor lessons"]
+  },
+  "entrypoint": "index.html",
+  "pages": [{"path": "index.html", "title": "The Summer Triangle | High Arc Observatory"}],
+  "files": ["index.html", "styles.css", "eidova.css", "README.md", "DESIGN.md", "NOTICE.txt", "LICENSE", "THIRD_PARTY_NOTICES.txt", "original/tokens.css", "fonts.css", "assets/inter-latin-400-normal.woff2", "assets/inter-latin-500-normal.woff2", "assets/inter-latin-600-normal.woff2", "licenses/Inter-LICENSE.txt", "licenses/original/LICENSE", "licenses/lucide-react-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/react-dom-LICENSE.txt"],
+  "siteTheme": {"layout": "atlas", "css": "eidova.css", "fonts": ["assets/inter-latin-400-normal.woff2", "assets/inter-latin-500-normal.woff2", "assets/inter-latin-600-normal.woff2"]},
+  "documentation": {"setup": "README.md", "design": "DESIGN.md"},
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original astronomy lesson, illustration and adapter",
+    "license": "MIT for new work, OFL-1.1 for Inter, retained Open Design terms for the Glassmorphism tokens",
+    "authored": ["index.html", "styles.css", "eidova.css", "README.md", "DESIGN.md", "NOTICE.txt"],
+    "upstream": [
+      {"source": "content/eidova/design-templates/draft-baseline-glassmorphism/original/tokens.css", "license": "Open Design contributors' retained terms recorded as Apache-2.0. See the supplied sections 6 and 9.", "files": ["original/tokens.css"], "notices": ["licenses/original/LICENSE", "THIRD_PARTY_NOTICES.txt", "NOTICE.txt"]},
+      {"source": "content/eidova/design-templates/draft-baseline-glassmorphism/fonts.css", "license": "MIT", "files": ["fonts.css"], "notices": ["LICENSE", "THIRD_PARTY_NOTICES.txt"]}
+    ],
+    "assets": [
+      {"path": "assets/inter-latin-400-normal.woff2", "author": "The Inter Project Authors", "source": "https://github.com/rsms/inter", "license": "OFL-1.1", "notice": "licenses/Inter-LICENSE.txt"},
+      {"path": "assets/inter-latin-500-normal.woff2", "author": "The Inter Project Authors", "source": "https://github.com/rsms/inter", "license": "OFL-1.1", "notice": "licenses/Inter-LICENSE.txt"},
+      {"path": "assets/inter-latin-600-normal.woff2", "author": "The Inter Project Authors", "source": "https://github.com/rsms/inter", "license": "OFL-1.1", "notice": "licenses/Inter-LICENSE.txt"}
+    ],
+    "retainedNotices": ["LICENSE", "NOTICE.txt", "THIRD_PARTY_NOTICES.txt", "licenses/Inter-LICENSE.txt", "licenses/original/LICENSE", "licenses/lucide-react-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/react-dom-LICENSE.txt"],
+    "redistributionNotes": "Retain the original license, package notices and Inter license. The sky, mountain silhouettes and observatory mark are original inline SVG."
+  }
+}

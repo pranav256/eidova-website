@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Framevault · Video archive capacity</title>
+  <meta name="description" content="Plan video archive storage by comparing bitrate, retention days and redundant copies.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#plan">Skip to inputs</a>
+  <header>
+    <strong><svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true"><path fill="currentColor" d="M1 5h34v6H1zm0 10h23v6H1zm0 10h12v6H1z"/></svg>Framevault</strong>
+    <nav aria-label="Archive tools"><a href="#plan">Calculator</a><a href="#copies">Copy options</a><a href="#method">Method</a></nav>
+  </header>
+  <main>
+    <p class="eyebrow">Post-production / Storage planning</p>
+    <h1>Archive capacity</h1>
+    <p>Will the footage fit? Enter a typical day and compare the space needed for each copy.</p>
+    <noscript>Enable JavaScript to calculate a plan. The example below uses the initial values.</noscript>
+    <div class="bench">
+      <form id="plan">
+        <h2>Recording inputs</h2>
+        <label for="rate">Video bitrate (Mb/s)</label><input type="number" id="rate" min="1" max="10000" required value="100">
+        <label for="hours">Hours per day</label><input type="number" id="hours" min="0.25" max="24" step="0.25" required value="4">
+        <label for="days">Days to retain</label><input type="number" id="days" min="1" max="3650" required value="30">
+        <label for="count">Copies including the original</label><select id="count"><option>1</option><option selected>2</option><option>3</option></select>
+        <label for="space">Available storage (TB)</label><input type="number" id="space" min="0.01" max="100000" step="0.01" required value="12">
+        <div class="actions"><button type="submit">Calculate storage</button><button type="reset">Reset</button></div>
+      </form>
+      <section class="report" aria-labelledby="required">
+        <h2 id="required">Storage required</h2>
+        <p id="stale" role="status" hidden>Previous calculation shown. Choose Calculate storage to update these figures.</p>
+        <div role="status"><strong id="total">10.8 TB</strong><p id="fit">1.2 TB free after 30 days</p></div>
+        <div class="rack" aria-hidden="true"><div></div></div>
+        <dl>
+          <div><dt>Daily footage</dt><dd id="daily">180 GB</dd></div>
+          <div><dt>Longest retention</dt><dd id="max">33 days</dd></div>
+          <div><dt>Capacity used</dt><dd id="share">90%</dd></div>
+        </dl>
+        <section id="copies" aria-labelledby="options"><h2 id="options">Copy options</h2>
+          <table><caption>Storage for the same footage</caption><thead><tr><th scope="col">Copies</th><th scope="col">Needed</th><th scope="col">Fits</th></tr></thead>
+            <tbody><tr><th scope="row">1</th><td>5.4 TB</td><td>Yes</td></tr><tr><th scope="row">2</th><td>10.8 TB</td><td>Yes</td></tr><tr><th scope="row">3</th><td>16.2 TB</td><td>No</td></tr></tbody>
+          </table>
+        </section>
+      </section>
+    </div>
+    <section id="method"><h2>How the estimate works</h2>
+      <p>Enter the combined average bitrate of all cameras recording together. One hour at 100 megabits per second (Mb/s) produces 45 gigabytes (GB). Four hours a day for 30 days produces 5.4 terabytes (TB) per copy.</p>
+      <details><summary>Formula and limits</summary><p>Multiply megabits per second by 3,600 seconds per hour, divide by eight bits per byte, then divide by 1,000,000 to get decimal TB per hour. Multiply by hours, days and copies. The retention limit counts complete days.</p><p>Allow additional space for audio, proxies, project files and filesystem overhead. Enter usable capacity after redundancy. The calculation assumes a constant average bitrate.</p></details>
+    </section>
+  </main>
+</body>
+</html>

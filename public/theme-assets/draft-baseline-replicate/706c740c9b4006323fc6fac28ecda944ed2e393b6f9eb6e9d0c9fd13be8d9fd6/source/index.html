@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tilewright | Repeat workshop</title>
+<style>
+@font-face{font-family:Inter;src:url('inter-400.woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url('inter-600.woff2');font-weight:600;font-display:swap}
+:root{--ink:#202020;--sheet:#fff;--grid:#e6e6e6;--panel:#f8f8f8;--print:#ea2804;--guide:#243b9b;--muted:#646464}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--sheet);font:1rem/1.5 Inter,Arial,sans-serif;overflow-wrap:anywhere}
+header,main,footer{max-width:94rem;margin:auto;padding:1rem clamp(1rem,3vw,3rem)}header,footer,nav,.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.75rem 1.25rem}
+header{border-bottom:.13rem solid}strong{font-size:1.55rem;letter-spacing:-.055em}strong:before{content:'';display:inline-block;background:var(--print);width:1.2rem;height:1.2rem;border-radius:100% 0 0;margin-right:.5rem}
+a{display:inline-block;min-height:2.8rem;padding:.65rem 0;color:inherit;text-underline-offset:.25em}a:hover{color:var(--guide)}:focus-visible{outline:.2rem solid var(--guide);outline-offset:.2rem}
+h1,h2,p{margin:0}h1{letter-spacing:-.075em;font-size:clamp(2.8rem,6vw,6rem);line-height:1.05}h2{font-size:1.45rem;letter-spacing:-.04em}p{max-width:43ch;color:var(--muted)}.intro{padding:1.2rem 0 2rem}
+.bench{display:grid;grid-template-columns:minmax(14rem,1fr) minmax(0,1.95fr) minmax(13rem,.9fr);border:.1rem solid;align-items:stretch}section,figure{margin:0;padding:clamp(1rem,1.8vw,2rem);min-width:0}section{display:grid;align-content:start;gap:1.2rem}
+figure{background:linear-gradient(var(--grid) .0625rem,transparent .0625rem),linear-gradient(90deg,var(--grid) .0625rem,transparent .0625rem),var(--panel);background-size:1.25rem 1.25rem;border-inline:.1rem solid;display:grid;align-content:center;gap:1rem}
+svg{display:block;width:100%}#unit{max-width:11rem;margin:auto;border:.12rem dashed var(--guide)}#swatch{max-width:33rem;margin:auto;background:var(--sheet);box-shadow:.4rem .4rem var(--ink)}figcaption{text-align:center;font:.95rem/1.5 monospace;color:var(--guide);background:var(--sheet)}
+label{display:grid;gap:.4rem}select,button{background:var(--sheet);border:.1rem solid var(--ink);border-radius:0;font:inherit;color:inherit;min-height:2.9rem;padding:.65rem;cursor:pointer;min-width:0;width:100%}button:hover,select:hover{color:var(--guide);border-color:var(--guide)}#save{background:var(--ink);color:var(--sheet)}#save:hover{background:var(--guide)}
+output{font-size:1.1rem;color:var(--guide)}#plan{font:clamp(.95rem,1.3vw,1.3rem)/1.65 monospace;white-space:pre;letter-spacing:.12em;margin:0}#guide{display:flex;align-items:stretch;justify-content:space-between;flex-wrap:wrap;border-bottom:.1rem solid}#guide p{max-width:44ch}
+@media(max-width:62rem){.bench{grid-template-columns:minmax(12rem,1fr) minmax(0,1.7fr)}#cut{grid-column:1/-1;grid-template-columns:1fr 1fr;align-items:center;border-top:.1rem solid}figure{border-right:0}}
+@media(max-width:40rem){.bench,#cut{grid-template-columns:minmax(0,1fr)}#design{grid-template-columns:1fr 1fr;gap:.8rem}#design h2,#reset{grid-column:1/-1}#unit{grid-row:2/4;align-self:center}figure{border:0;border-top:.1rem solid}#cut{gap:.8rem}.intro{padding:.4rem 0 1rem}}
+</style></head>
+<body id="top"><header><strong>Tilewright</strong><nav><a href="#cut">Cut plan</a><a href="#guide">Assembly</a></nav></header>
+<main><div class="row intro"><h1>Repeat workshop</h1><p>Turn a single square into a patchwork panel. Choose a motif, then test how its edges meet.</p></div>
+<div class="bench"><section id="design"><h2>01 / Unit tile</h2>
+<svg id="unit" viewBox="0 0 100 100" role="img" aria-label="Single tile at its original angle">
+<defs><g id="arch"><path fill="var(--print)" d="M0 100V0a100 100 0 0 1 100 100Z"/><path fill="white" d="M0 100V25a75 75 0 0 1 75 75Z"/><path fill="var(--guide)" d="M0 100V46a54 54 0 0 1 54 54Z"/><circle cx="81" cy="19" r="12" fill="var(--ink)"/></g>
+<g id="sail"><path fill="var(--guide)" d="M0 0h100L0 100Z"/><path fill="var(--print)" d="M100 100H22l78-78Z"/><path fill="white" d="M15 15h35L15 50Z"/></g>
+<g id="bud"><path d="M0 100Q0 0 100 0Q100 100 0 100" fill="var(--print)"/><path d="M0 100Q0 48 52 48Q52 100 0 100" fill="var(--guide)"/><path fill="var(--ink)" d="M0 0h38Q38 38 0 38Z"/></g></defs>
+<use id="sample" href="#arch"/></svg>
+<label>Motif<select id="motif"><option value="arch">Arc</option><option value="sail">Sail</option><option value="bud">Bud</option></select></label>
+<label>Arrangement<select id="rule"><option value="spin">Pinwheel</option><option value="stripe">Stripes</option><option value="same">Straight</option></select></label>
+<label>Grid size<select id="size"><option value="4">4 × 4</option><option value="6">6 × 6</option><option value="8">8 × 8</option></select></label><button id="reset">Reset sample</button></section>
+<figure><svg id="swatch" viewBox="0 0 400 400" role="img" aria-labelledby="caption"></svg><figcaption id="caption"></figcaption></figure>
+<section id="cut"><h2>02 / Cut plan</h2><output id="quantity"></output><p>Cut 12 cm squares. A 1 cm seam on each edge leaves 10 cm visible.</p><pre id="plan" aria-label="Tile orientation by row"></pre><p>Each arrow points to the original top edge of the tile.</p><button id="save">Save cut plan</button></section></div>
+<section id="guide"><h2>03 / Assembly</h2><p>Mark the top of each square on the reverse. Lay out the first row from left to right, using the arrows to turn each piece.</p><p>Check the joins against the sample. Stitch the squares into rows and press the seams before joining the rows.</p></section></main><footer>Tilewright / Paper studies<a href="#top">Return to workshop</a></footer>
+<script>
+const el=id=>document.getElementById(id),motif=el('motif'),rule=el('rule'),size=el('size'),swatch=el('swatch');
+function draw(){
+ const count=Number(size.value),rows=[];
+ el('sample').setAttribute('href','#'+motif.value);swatch.replaceChildren();swatch.setAttribute('viewBox',`0 0 ${100*count} ${100*count}`);
+ for(let y=0;y<count;y++){
+  const row=[];
+  for(let x=0;x<count;x++){
+   const turn=rule.value==='spin'?[[0,1],[3,2]][y%2][x%2]:rule.value==='stripe'?2*(y%2):0;
+   const tile=document.createElementNS('http://www.w3.org/2000/svg','use');tile.setAttribute('href','#'+motif.value);
+   tile.setAttribute('transform',`translate(${100*x} ${100*y}) rotate(${turn*90} 50 50)`);swatch.append(tile);row.push('↑→↓←'[turn]);
+  }
+  rows.push(row.join(' '));
+ }
+ el('plan').textContent=rows.join('\n');el('quantity').textContent=`${count*count} squares · ${count*10} × ${count*10} cm finished`;
+ el('caption').textContent=`${motif.selectedOptions[0].text} / ${rule.selectedOptions[0].text} / ${size.selectedOptions[0].text}`;
+}
+for(const field of [motif,rule,size])field.onchange=draw;
+el('reset').onclick=()=>{for(const field of [motif,rule,size])field.selectedIndex=0;draw()};
+el('save').onclick=()=>{const text=[el('caption').textContent,el('quantity').textContent,'Cut 12 cm squares with 1 cm seams. Arrows point to the original top edge.',el('plan').textContent].join('\n\n');const link=document.createElement('a');link.download='tilewright.txt';link.href='data:text/plain;charset=utf-8,'+encodeURIComponent(text);link.click()};draw();
+</script></body></html>

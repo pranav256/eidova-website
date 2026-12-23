@@ -1,0 +1,20 @@
+{
+  "schemaVersion":1,"id":"draft-baseline-nvidia","title":"Eidova NVIDIA","classification":"website","status":"implemented",
+  "concept":{"name":"Pierwise","audience":"Students exploring static equilibrium for the first time","purpose":"Show how moving a load across a bridge changes the force at each support.","primaryAction":"Transfer crates between five bays until the reactions are equal."},
+  "design":{
+    "summary":"The two support readings bookend a panoramic truss drawing. The diagram changes with each transfer, and a short calculation explains the relationship between position and force.",
+    "composition":["Mechanics lab masthead","Bridge drawing under opposing force readouts","Five capacity controls with a live explanation","Worked principle beneath the model","Broad preview wall and alternating catalog spans on Eidova"],
+    "typography":{"display":"NVIDIA-EMEA if installed, Arial or Helvetica bold","body":"Arial and Helvetica sans serif fallbacks","mono":"Consolas or Courier New for forces and counts"},
+    "palette":{"background":"#000000","surface":"#1a1a1a","foreground":"#ffffff","secondaryText":"#bdbdbd","accent":"#76b900","accentText":"#000000","border":"#5e5e5e","focus":"#1eaedb"},
+    "materials":["Black drafting grid","Green cargo outlines","Gray truss sections","Technical numerals"],"useCases":["Engineering lessons","Interactive physics exhibits","Mechanics workbooks"]
+  },
+  "entrypoint":"index.html","pages":[{"path":"index.html","title":"Pierwise | Balance the span"}],
+  "files":["index.html","span.css","balance.js","eidova.css","README.md","DESIGN.md","NOTICE.txt","LICENSE","original/tokens.css","component-sources.json","catalog-themes.json","THIRD_PARTY_NOTICES.txt","licenses/Template-MIT.txt","licenses/original/LICENSE","licenses/Inter-LICENSE.txt","licenses/lucide-react-LICENSE.txt","licenses/react-LICENSE.txt","licenses/react-dom-LICENSE.txt"],
+  "siteTheme":{"layout":"atlas","css":"eidova.css","fonts":[]},"documentation":{"setup":"README.md","design":"DESIGN.md"},
+  "provenance":{
+    "author":"Eidova contributors (AI-assisted)","license":"MIT","authored":["index.html","span.css","balance.js","eidova.css","README.md","DESIGN.md","NOTICE.txt"],
+    "upstream":[{"source":"design://eidova/design-systems/nvidia","license":"Supplied Open Design Apache-2.0 terms with modified sections 6 and 9","files":["original/tokens.css"],"notices":["licenses/original/LICENSE"]},{"source":"design://eidova/design-templates/draft-baseline-nvidia","license":"MIT","files":["catalog-themes.json","component-sources.json"],"notices":["licenses/Template-MIT.txt","THIRD_PARTY_NOTICES.txt"]}],
+    "assets":[],"retainedNotices":["LICENSE","NOTICE.txt","THIRD_PARTY_NOTICES.txt","licenses/Template-MIT.txt","licenses/original/LICENSE","licenses/Inter-LICENSE.txt","licenses/lucide-react-LICENSE.txt","licenses/react-LICENSE.txt","licenses/react-dom-LICENSE.txt"],
+    "redistributionNotes":"Keep the Open Design records and inherited notices with the original MIT lesson. The inline diagram is part of the page. No proprietary fonts are bundled."
+  }
+}

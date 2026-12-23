@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-replicate",
+  "title": "Eidova Replicate",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Tilewright",
+    "audience": "Textile designers making a repeatable paper-tile pattern",
+    "purpose": "Test the symmetry and motif count of a tile before cutting fabric",
+    "primaryAction": "Change the tile and export a cut plan"
+  },
+  "design": {
+    "summary": "A paper tile-pattern workshop makes each motif visible as it repeats across a fabric sample.",
+    "composition": [
+      "One oversized tile previews its seams while a repeated sheet shows the finished repeat.",
+      "Symmetry and row count controls change the repeat map; the cut plan follows the swatches.",
+      "Eidova uses a broad pattern sample as its Home title, then arranges the catalog in a compact swatch index."
+    ],
+    "typography": {
+      "body": "Local Inter Latin for workshop instructions",
+      "display": "Bold geometric sans with cobalt measuring labels"
+    },
+    "palette": {
+      "White": "#ffffff",
+      "Ink": "#202020",
+      "Cobalt": "#243b9b",
+      "Orange": "#ea2804",
+      "Sample": "#f8f8f8"
+    },
+    "materials": [
+      "Paper swatches sit above a faint measurement grid.",
+      "Cobalt cut guides contrast with the orange motif."
+    ],
+    "useCases": [
+      "Textile studios",
+      "Print design",
+      "Craft classrooms"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Tilewright | Repeat workshop"
+    }
+  ],
+  "files": [
+    "index.html",
+    "eidova.css",
+    "SETUP.md",
+    "DESIGN.md",
+    "LICENSE.txt",
+    "inter-400.woff2",
+    "inter-600.woff2",
+    "REFERENCE.txt",
+    "APACHE.txt",
+    "FONT.txt"
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "eidova.css",
+    "fonts": [
+      "inter-400.woff2",
+      "inter-600.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original artwork, site and adapter",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "eidova.css",
+      "SETUP.md",
+      "DESIGN.md",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Inter Latin",
+        "license": "OFL-1.1",
+        "files": [
+          "inter-400.woff2",
+          "inter-600.woff2"
+        ],
+        "notices": [
+          "FONT.txt"
+        ]
+      },
+      {
+        "source": "content/eidova/design-templates/draft-baseline-replicate/licenses/original/LICENSE",
+        "license": "Apache-2.0",
+        "files": [
+          "APACHE.txt"
+        ],
+        "notices": [
+          "APACHE.txt"
+        ]
+      },
+      {
+        "source": "content/eidova/design-templates/draft-baseline-replicate",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "REFERENCE.txt"
+        ],
+        "note": "Retained palette and type direction. Original composition, artwork, interactions and writing."
+      }
+    ],
+    "assets": [
+      {
+        "path": "inter-400.woff2",
+        "author": "Inter project authors",
+        "source": "draft-baseline-replicate/assets/inter-latin-400-normal.woff2",
+        "license": "OFL-1.1",
+        "notice": "FONT.txt"
+      },
+      {
+        "path": "inter-600.woff2",
+        "author": "Inter project authors",
+        "source": "draft-baseline-replicate/assets/inter-latin-600-normal.woff2",
+        "license": "OFL-1.1",
+        "notice": "FONT.txt"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "REFERENCE.txt",
+      "APACHE.txt",
+      "FONT.txt"
+    ],
+    "redistributionNotes": "Original work under MIT. Keep LICENSE.txt, REFERENCE.txt, APACHE.txt, FONT.txt with the package; retained material remains under its own terms."
+  }
+}

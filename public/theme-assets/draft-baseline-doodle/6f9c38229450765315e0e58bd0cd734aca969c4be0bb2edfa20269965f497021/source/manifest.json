@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-doodle",
+  "title": "Eidova Doodle",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Critter Post",
+    "audience": "Families and primary school classes making a personal paper greeting",
+    "purpose": "Turn a short note into a postcard delivered by a woodland animal.",
+    "primaryAction": "Choose a messenger, write a note and print the illustrated postcard."
+  },
+  "design": {
+    "summary": "A fox, rabbit or bear peeks over a sealed letter on a sheet taped to yellow paper. The handwritten note changes as the sender types. Print view keeps just the trimmed card.",
+    "composition": ["A compact writing desk faces a larger tilted postcard", "A dashed fold separates the card from expandable paper and trimming tips", "Eidova places navigation on the spine of a notebook, with a horizontal preview strip and a separate margin for setup and theme notes"],
+    "typography": {"display": "Comic Sans MS, Trebuchet MS, sans-serif", "body": "Comic Sans MS, Trebuchet MS, sans-serif", "mono": "SF Mono, ui-monospace, Menlo, monospace"},
+    "palette": {"paper": "#fff8d7", "ink": "#1d1836", "tape": "#ffef9f", "sheet": "#ffffff", "seal": "#ff6b00"},
+    "materials": ["Broad rounded ink outlines", "An offset paper edge with a translucent-looking yellow tab", "A wavy orange underline repeated in the seal color"],
+    "useCases": ["Classroom correspondence", "Family craft activities", "Printable invitations and thank-you notes"]
+  },
+  "entrypoint": "index.html",
+  "pages": [{"path": "index.html", "title": "Critter Post | Make a postcard"}],
+  "files": ["index.html", "style.css", "main.js", "eidova.css", "DESIGN.md", "SETUP.md", "LICENSE.txt", "THIRD_PARTY_NOTICES.txt", "original/tokens.css", "licenses/retained-MIT.txt", "licenses/original/LICENSE", "licenses/Inter-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/react-dom-LICENSE.txt", "licenses/lucide-react-LICENSE.txt"],
+  "siteTheme": {"layout": "studio", "css": "eidova.css", "fonts": []},
+  "documentation": {"setup": "SETUP.md", "design": "DESIGN.md"},
+  "provenance": {
+    "author": "Eidova contributors",
+    "license": "MIT",
+    "authored": ["index.html", "style.css", "main.js", "eidova.css", "DESIGN.md", "SETUP.md", "LICENSE.txt"],
+    "upstream": [
+      {"source": "design://eidova/design-templates/draft-baseline-doodle", "license": "MIT", "files": [], "notices": ["licenses/retained-MIT.txt", "THIRD_PARTY_NOTICES.txt", "licenses/Inter-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/react-dom-LICENSE.txt", "licenses/lucide-react-LICENSE.txt"], "note": "Preserved template and dependency notices. The postcard tool uses local fonts and native controls."},
+      {"source": "design://eidova/design-systems/doodle", "license": "Apache-2.0", "files": ["original/tokens.css"], "notices": ["licenses/original/LICENSE"], "note": "Original Doodle token bindings retained unchanged with the supplied Open Design license."}
+    ],
+    "assets": [{"path": "index.html", "author": "Eidova contributors", "source": "Original inline vector portraits of Fennel, Clover and Pip", "license": "MIT", "notice": "LICENSE.txt"}],
+    "retainedNotices": ["LICENSE.txt", "THIRD_PARTY_NOTICES.txt", "licenses/retained-MIT.txt", "licenses/original/LICENSE", "licenses/Inter-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/react-dom-LICENSE.txt", "licenses/lucide-react-LICENSE.txt"],
+    "redistributionNotes": "Include the Critter Post license, original token source and retained notices together. No font binaries or third-party application code are needed."
+  }
+}

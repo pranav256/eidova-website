@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-claude",
+  "title": "Eidova Claude (Anthropic)",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Quire",
+    "audience": "Book conservators, collections trainees and readers studying material bibliography",
+    "purpose": "Locate a missing leaf from surviving physical and textual traces in a fictional book gathering.",
+    "primaryAction": "Examine three observations, test a reconstruction and save an evidence-led case note."
+  },
+  "design": {
+    "summary": "Quire is a conservation study room: an accession card introduces a fictional damaged book, an observation ledger leads to a nested collation diagram, and a reconstruction produces a cautious case note. Parchment, restrained serif typography and terracotta annotations keep the retained Claude character.",
+    "composition": ["Asymmetric opening beside a quiet accession card", "Numbered observation ledger separates traces from inference", "Leaf selection and documentation action sit beside an original nested-sheet diagram", "Eidova becomes a reading dossier with a left reference rail, full-width opening and row-based source index"],
+    "typography": {"display": "Anthropic Serif, Georgia, Times New Roman, serif", "body": "Anthropic Sans, Arial, system-ui, sans-serif", "mono": "Anthropic Mono, ui-monospace, monospace"},
+    "palette": {"parchment": "#f5f4ed", "ivory": "#faf9f5", "sand": "#e8e6dc", "ink": "#141413", "terracotta": "#c96442", "button": "#923f27"},
+    "materials": ["Ivory case paper on parchment", "Dashed loss line within a nested collation drawing", "Terracotta annotations and hairline ledger rules", "Warm charcoal surfaces in the Eidova dark appearance"],
+    "useCases": ["Conservation teaching exercises", "Material bibliography study rooms", "Collection research dossiers"]
+  },
+  "entrypoint": "index.html",
+  "pages": [{"path": "index.html", "title": "Quire | The missing leaf"}],
+  "files": ["index.html", "styles.css", "script.js", "eidova.css", "SETUP.md", "DESIGN.md", "LICENSE.txt", "original/tokens.css", "THIRD_PARTY_NOTICES.txt", "licenses/retained-MIT.txt", "licenses/original/LICENSE", "licenses/Inter-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/react-dom-LICENSE.txt", "licenses/lucide-react-LICENSE.txt"],
+  "siteTheme": {"layout": "editorial", "css": "eidova.css", "fonts": []},
+  "documentation": {"setup": "SETUP.md", "design": "DESIGN.md"},
+  "provenance": {
+    "author": "Eidova contributors",
+    "license": "MIT",
+    "authored": ["index.html", "styles.css", "script.js", "eidova.css", "SETUP.md", "DESIGN.md", "LICENSE.txt"],
+    "upstream": [
+      {"source": "design://eidova/design-templates/draft-baseline-claude", "license": "MIT", "files": [], "notices": ["licenses/retained-MIT.txt", "THIRD_PARTY_NOTICES.txt", "licenses/Inter-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/react-dom-LICENSE.txt", "licenses/lucide-react-LICENSE.txt"], "note": "Retained template attribution and dependency notices. No earlier application code or font binaries are bundled."},
+      {"source": "design://eidova/design-systems/claude", "license": "Apache-2.0", "files": ["original/tokens.css"], "notices": ["licenses/original/LICENSE"], "note": "Unmodified Open Design Claude tokens and their supplied license text. Keep the exact terms in the included notice."}
+    ],
+    "assets": [],
+    "retainedNotices": ["LICENSE.txt", "THIRD_PARTY_NOTICES.txt", "licenses/retained-MIT.txt", "licenses/original/LICENSE", "licenses/Inter-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/react-dom-LICENSE.txt", "licenses/lucide-react-LICENSE.txt"],
+    "redistributionNotes": "Keep the original license bytes and palette notices with the source. The fictional teaching case, collation drawing, copy and interactions are original Eidova work. No real collection, historic object or conservation treatment is represented. The site uses installed system fonts and includes no font binaries. No rights to proprietary typefaces or trademarks are granted."
+  }
+}

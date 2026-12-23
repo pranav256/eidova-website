@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Summer Triangle | High Arc Observatory</title>
+  <meta name="description" content="Watch three stars emerge over an illustrated mountain ridge. Learn to pick out Vega, Deneb and Altair with the naked eye.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="original/tokens.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip" href="#viewer">Skip to sky viewer</a>
+  <header>
+    <a class="brand" href="#top">
+      <svg aria-hidden="true" viewBox="0 0 48 44" width="44" height="40" fill="none" stroke="currentColor" stroke-width="2.5">
+        <path d="M3 36a21 21 0 0 1 42 0M1 36h46M10 36l14-18 14 18M24 0v12M18 6h12"/>
+      </svg>High Arc
+    </a>
+    <nav aria-label="Observatory"><a href="#viewer">Sky viewer</a><a href="#guide">Field guide</a><a href="#practice">Practice</a></nav>
+  </header>
+  <main>
+    <section id="viewer" aria-labelledby="title">
+      <div class="sky">
+        <svg viewBox="0 0 820 640" preserveAspectRatio="none" role="img" aria-labelledby="sky-title sky-description">
+          <title id="sky-title">The Summer Triangle over High Arc Observatory</title>
+          <desc id="sky-description">In this simplified view, Vega shines at upper right, Deneb at upper left and Altair near the ridge. More stars appear as the sky darkens.</desc>
+          <defs>
+            <pattern id="dust" width="163" height="121" patternUnits="userSpaceOnUse" fill="white">
+              <circle cx="2" cy="28" r="1"/><circle cx="91" cy="71" r="1.5"/><circle cx="133" cy="83" r=".9"/><circle cx="115" cy="54" r=".8"/><circle cx="140" cy="101" r="1"/><circle cx="145" cy="62" r=".7"/><circle cx="51" cy="40" r="1.4"/><circle cx="72" cy="96" r=".8"/><circle cx="20" cy="112" r=".6"/><circle cx="55" cy="9" r="1"/>
+            </pattern>
+            <radialGradient id="halo"><stop stop-color="white"/><stop offset=".12" stop-color="#ddf6ff"/><stop offset=".23" stop-color="#a5e4ff" stop-opacity=".45"/><stop offset="1" stop-color="#99d6ff" stop-opacity="0"/></radialGradient>
+            <linearGradient id="hills" x2="0" y2="1"><stop stop-color="#607aa5"/><stop offset="1" stop-color="#233658"/></linearGradient>
+            <linearGradient id="roof"><stop stop-color="#acc8e6"/><stop offset=".5" stop-color="#6981ab"/><stop offset="1" stop-color="#28395c"/></linearGradient>
+            <g id="star"><circle r="47" fill="url(#halo)"/><path d="M0-25 2-3 22 0 2 3 0 25-2 3-22 0-2-3Z" fill="white"/></g>
+            <path id="pine" d="M0 0-8 24-4 22-12 38-6 36-16 54-2 50-2 63H2V50L16 54 6 36 12 38 4 22 8 24Z"/>
+          </defs>
+          <path class="stars" fill="url(#dust)" d="M0 0h820v470H0z"/>
+          <g class="guide-lines" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="6 8"><path d="M202 160 544 93 475 335Z"/></g>
+          <use href="#star" x="544" y="93"/>
+          <use class="second" href="#star" transform="translate(475 335) scale(.76)"/>
+          <use class="third" href="#star" transform="translate(202 160) scale(.62)"/>
+          <g class="labels" fill="white" font-size="27" font-weight="500" stroke="#223963" stroke-width="5" paint-order="stroke" stroke-linejoin="round">
+            <text x="580" y="103">Vega</text><text class="second" x="507" y="344">Altair</text><text class="third" x="158" y="121">Deneb</text>
+          </g>
+          <path fill="#d5c5e4" opacity=".55" d="m0 389 129-31 58 29 84-29 81 51 71-30 78 48 146-86 91 72 82-30v257H0Z"/>
+          <path fill="url(#hills)" d="m0 427 88-45 44 11 108-61 49 38 31 10 70 67 55-21 50 25 87-60 23-6 86-66 69 43 60-9v287H0Z"/>
+          <path fill="#c7d7ea" d="m88 382 44 11 108-61-18 37-22-1-46 37-4-9-19 12Zm152-50 49 38 31 10 24 23-55-22 3 10-38-26Zm342 59 23-6 86-66-28 41-19 3-27 27-9-1-46 19Zm109-72 69 43 60-9-41 24-38-4 4 8-42-31Z"/>
+          <path fill="#334d77" d="m0 449 97-19 47 17 60-18 100 42 45-10 105 33 67-23 64 2 130-71 105 8v230H0Z"/>
+          <path fill="#1d3658" d="m0 516 201-22 142 47 166-25 104-34 87-8 120-52v218H0Z"/>
+          <g transform="translate(568 408)">
+            <path fill="#132844" d="M-78 99h166v51H-78z"/>
+            <path fill="#89a3c5" d="M-77 91h106v59H-77z"/>
+            <path fill="url(#roof)" d="M-73 86a74 74 0 0 1 148 0Z"/>
+            <path fill="#182e51" d="M-32 86Q-29 32 0 12l17 2Q-2 36-1 86Z"/>
+            <path fill="none" stroke="#b6d7ed" stroke-width="2" d="M-61 86Q-51 22-6 13M41 86Q42 35 16 14M-73 75H-2M4 75h70"/>
+            <path fill="#122640" d="M-85 85H84v12H-85zM-13 68-60 29l10-14L-5 54Z"/>
+            <path fill="#a6bacd" d="m-65 31 15-21 6 5-15 21Z"/>
+            <path fill="#ffc899" d="M-60 109h13v18h-13zM-36 109h13v18h-13zM-12 109H1v18h-13zM45 109h13v18H45z"/>
+          </g>
+          <g fill="#102039">
+            <path d="m0 524 120 16 95-7 115 30 144-15 89 4 115-12 142-64v164H0Z"/>
+            <use href="#pine" transform="translate(235 458) scale(1.5)"/><use href="#pine" x="270" y="498"/><use href="#pine" x="308" y="502"/><use href="#pine" transform="translate(348 459) scale(1.8)"/><use href="#pine" x="385" y="504"/><use href="#pine" x="421" y="497"/><use href="#pine" x="693" y="482"/><use href="#pine" transform="translate(730 407) scale(2)"/><use href="#pine" transform="translate(783 371) scale(2.5)"/>
+          </g>
+          <path d="M585 552q84 18-29 36t-40 52h-95q-24-31 88-52t61-36" fill="#405879"/>
+        </svg>
+      </div>
+      <div class="deck glass">
+        <p class="eyebrow">High Arc Observatory</p>
+        <h1 id="title">The Summer Triangle</h1>
+        <p>Watch stars from three constellations appear as daylight fades.</p>
+        <fieldset>
+          <legend>Choose a sky</legend>
+          <div class="switch">
+            <label><input type="radio" name="phase" value="dusk">Dusk</label>
+            <label><input type="radio" name="phase" value="twilight">Twilight</label>
+            <label><input type="radio" name="phase" value="night" checked>Night</label>
+          </div>
+        </fieldset>
+        <label class="trace"><input type="checkbox" checked>Show names and lines</label>
+        <div class="hint" aria-live="polite">
+          <p class="dusk">Vega appears first. Look high to the right, well above the dome.</p>
+          <p class="twilight">Altair comes into view below Vega. Look just above the mountains.</p>
+          <p class="night">Deneb completes the triangle. Hide the names to test yourself.</p>
+        </div>
+      </div>
+    </section>
+    <section id="guide" aria-labelledby="guide-title">
+      <div><p class="eyebrow">Field guide</p><h2 id="guide-title">One star at a time</h2><p>On a clear summer evening in the northern hemisphere, face east. Start with the brightest point in this group.</p></div>
+      <dl>
+        <div><dt>Vega <span>Lyra</span></dt><dd>Once you find Vega, look nearby for four faint stars that form a small, slanted box. That’s the body of the lyre.</dd></div>
+        <div><dt>Altair <span>Aquila</span></dt><dd>Two dimmer stars sit either side of Altair. The three lights form a short line across the eagle.</dd></div>
+        <div><dt>Deneb <span>Cygnus</span></dt><dd>Trace the long arm of the Northern Cross from Deneb toward the middle of the triangle. It follows the swan’s neck.</dd></div>
+      </dl>
+    </section>
+    <section class="glass" id="practice" aria-labelledby="challenge">
+      <div><p class="eyebrow">Practice</p><h2 id="challenge">Can you spot the swan?</h2></div>
+      <div><p>Return to the night view, hide the names, then point to the star at the swan’s tail.</p>
+        <details><summary>Check your answer</summary><p>It’s Deneb, the left corner of our triangle. The name comes from the Arabic word for tail.</p></details>
+        <a href="#viewer">Try the sky viewer ↑</a>
+      </div>
+    </section>
+  </main>
+  <footer><span>High Arc is a fictional observatory. The drawing simplifies star positions and visibility.</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

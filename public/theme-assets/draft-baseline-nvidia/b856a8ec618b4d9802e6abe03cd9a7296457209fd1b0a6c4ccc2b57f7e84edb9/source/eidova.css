@@ -1,0 +1,50 @@
+.site-theme-frame[data-site-theme='draft-baseline-nvidia'] {
+  --site-background:#fafafa; --site-surface:#fff; --site-ink:#191919; --site-muted:#4f4f4f; --site-rule:#8b8b8b;
+  --site-action:#315a00; --site-action-ink:#fff; --indicator:#538500; --site-font:'NVIDIA-EMEA',Arial,Helvetica,sans-serif; --site-display:var(--site-font);
+  --instrument:Consolas,'Courier New',monospace; --site-gutter:clamp(1.15rem,4vw,5rem); --site-section-gap:clamp(2.75rem,5vw,6rem); color-scheme:light;
+}
+.site-theme-frame[data-site-theme='draft-baseline-nvidia'][data-appearance=dark] { --site-background:#000; --site-surface:#1a1a1a; --site-ink:#fff; --site-muted:#bdbdbd; --site-rule:#5e5e5e; --site-action:#90d51a; --site-action-ink:#000; --indicator:#76b900; color-scheme:dark }
+@media(prefers-color-scheme:dark){
+  .site-theme-frame[data-site-theme='draft-baseline-nvidia'][data-appearance=system] { --site-background:#000; --site-surface:#1a1a1a; --site-ink:#fff; --site-muted:#bdbdbd; --site-rule:#5e5e5e; --site-action:#90d51a; --site-action-ink:#000; --indicator:#76b900; color-scheme:dark }
+}
+.site-theme-frame[data-site-theme='draft-baseline-nvidia'] .site-theme-header { display:grid; align-items:center; gap:1.5rem; border-bottom:.2rem solid var(--indicator); padding-block:1rem }
+.site-theme-frame[data-site-theme='draft-baseline-nvidia'] .header-inner { display:flex; align-items:center; gap:1.2rem; flex-wrap:wrap; width:100%; min-height:auto }
+.site-theme-frame[data-site-theme='draft-baseline-nvidia'] .site-theme-controls { display:grid; gap:.75rem; padding:1rem; background:var(--site-surface) }
+.site-theme-frame[data-site-theme='draft-baseline-nvidia'] :is(button,select,.migration-link,.connect-link) { border-radius:.125rem; min-height:2.9rem; height:auto; max-width:100%; white-space:normal; font-weight:700 }
+.site-theme-frame[data-site-theme='draft-baseline-nvidia'] :is(.migration-link-primary,.connect-link) { border:.125rem solid var(--indicator); background:var(--site-surface); color:var(--site-ink) }
+.site-theme-frame[data-site-theme='draft-baseline-nvidia'] :is(.site-theme-current,.home-stats,.footer-meta) { font-family:var(--instrument) }
+.site-theme-frame[data-site-theme='draft-baseline-nvidia'] .site-theme-main { grid-template-columns:minmax(0,1fr); gap:var(--site-section-gap); max-width:100rem }
+.site-theme-frame[data-site-theme='draft-baseline-nvidia'] :is(.home-hero,.home-hero-copy,.footer-top,.docs-layout,.migration-playground) { display:grid; grid-template-columns:minmax(0,1fr); align-items:start; min-height:auto; gap:1.75rem }
+.site-theme-frame[data-site-theme='draft-baseline-nvidia'] .home-hero { padding-block:1.5rem }
+.site-theme-frame[data-site-theme='draft-baseline-nvidia'] .home-hero h1 { font:700 clamp(2.7rem,5.5vw,6.2rem)/1.01 var(--site-display); margin:0; max-width:18ch; letter-spacing:-.05em }
+.site-theme-frame[data-site-theme='draft-baseline-nvidia'] :is(.home-lead,.home-actions) { margin:0 }
+.site-theme-frame[data-site-theme='draft-baseline-nvidia'] .theme-wall { width:100%; height:clamp(15rem,24vw,25rem); position:relative; overflow:hidden; border-block:.125rem solid var(--indicator) }
+.site-theme-frame[data-site-theme='draft-baseline-nvidia'] .home-stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr)); padding:1.8rem; gap:1.25rem; background:var(--site-surface) }
+.site-theme-frame[data-site-theme='draft-baseline-nvidia'] [aria-label='Theme catalog'] > ul { display:grid; grid-template-columns:minmax(0,1fr); gap:1rem; align-items:stretch }
+.site-theme-frame[data-site-theme='draft-baseline-nvidia'] [aria-label='Theme catalog'] > ul > li { padding:1.25rem; border:0; border-top:.125rem solid var(--indicator); border-radius:0; background:var(--site-surface) }
+.site-theme-frame[data-site-theme='draft-baseline-nvidia'] [aria-labelledby='theme-preview-heading'] figure { padding:1rem; background:var(--site-surface); margin:1.5rem 0; border-top:.2rem solid var(--indicator) }
+.site-theme-frame[data-site-theme='draft-baseline-nvidia'] :is(.migration-setup,.docs-navigation,.resource-card) { border:0; border-radius:0; padding:1.4rem; background:var(--site-surface) }
+.site-theme-frame[data-site-theme='draft-baseline-nvidia'] .docs-navigation { display:flex; position:static; flex-wrap:wrap; gap:1rem }
+.site-theme-frame[data-site-theme='draft-baseline-nvidia'] .site-theme-footer { padding-block:2.25rem; border-top:.2rem solid var(--indicator) }
+@media(min-width:64rem){
+  .site-theme-frame[data-site-theme='draft-baseline-nvidia'] .site-theme-header { grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) }
+  .site-theme-frame[data-site-theme='draft-baseline-nvidia'] .home-hero-copy { grid-template-columns:minmax(0,1.6fr) minmax(0,1fr); align-items:center; gap:1.2rem 3rem }
+  .site-theme-frame[data-site-theme='draft-baseline-nvidia'] .home-hero-copy h1 { grid-row:span 2 }
+  .site-theme-frame[data-site-theme='draft-baseline-nvidia'] .home-lead { align-self:end }
+  .site-theme-frame[data-site-theme='draft-baseline-nvidia'] .home-actions { align-self:start }
+  .site-theme-frame[data-site-theme='draft-baseline-nvidia'] [aria-label='Theme catalog'] > ul { grid-template-columns:repeat(3,minmax(0,1fr)) }
+  .site-theme-frame[data-site-theme='draft-baseline-nvidia'] [aria-label='Theme catalog'] > ul > li:nth-child(5n+1) { grid-column:span 2 }
+  .site-theme-frame[data-site-theme='draft-baseline-nvidia'] .docs-layout { grid-template-columns:minmax(14rem,1fr) minmax(0,3fr) }
+  .site-theme-frame[data-site-theme='draft-baseline-nvidia'] .docs-navigation { flex-direction:column }
+  .site-theme-frame[data-site-theme='draft-baseline-nvidia'] :is(.footer-top,.migration-playground) { grid-template-columns:minmax(0,1fr) minmax(0,1.65fr); gap:3rem }
+}
+
+.site-theme-frame[data-site-theme='draft-baseline-nvidia'][data-page='detail'] > .site-theme-main { grid-template-columns:minmax(0,1fr); align-items:start }
+.site-theme-frame[data-site-theme='draft-baseline-nvidia'][data-page='detail'] > .site-theme-main:has(> .site-theme-secondary) > .site-theme-hero { padding:1.25rem; border-bottom:.2rem solid var(--indicator) }
+.site-theme-frame[data-site-theme='draft-baseline-nvidia'][data-page='detail'] > .site-theme-main:has(> .site-theme-secondary) > .site-theme-secondary { padding:1.25rem; background:var(--site-surface); border-top:.2rem solid var(--indicator) }
+@media (min-width:52rem) {
+  .site-theme-frame[data-site-theme='draft-baseline-nvidia'][data-page='detail'] > .site-theme-main:has(> .site-theme-secondary) { grid-template-columns:minmax(0,1.8fr) minmax(17rem,.8fr) }
+  .site-theme-frame[data-site-theme='draft-baseline-nvidia'][data-page='detail'] > .site-theme-main:has(> .site-theme-secondary) > .site-theme-hero { grid-column:1/-1; grid-row:1 }
+  .site-theme-frame[data-site-theme='draft-baseline-nvidia'][data-page='detail'] > .site-theme-main:has(> .site-theme-secondary) > .site-theme-primary { grid-column:1; grid-row:2 }
+  .site-theme-frame[data-site-theme='draft-baseline-nvidia'][data-page='detail'] > .site-theme-main:has(> .site-theme-secondary) > .site-theme-secondary { grid-column:2; grid-row:2 }
+}

@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-plugin-examples-html-ppt-hermes-cyber-terminal",
+  "title": "Eidova Hermes Cyber Terminal",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Zenith Desk",
+    "audience": "First-time observers planning a winter outing",
+    "purpose": "Rehearse three sky observations and budget time outside",
+    "primaryAction": "Assemble a timed field list from a schematic sky chart"
+  },
+  "design": {
+    "summary": "A mint sight ring moves across a dark winter sky as the observer builds a short practice session. A separate field list adds up observing time.",
+    "composition": [
+      "A circular chart shares the top row with a target selector and one observation exercise. The ring and the adjacent exercise always show the same target.",
+      "A ruled list keeps planned minutes separate from the chart. Fieldcraft notes explain the limits of this schematic.",
+      "On Eidova the main task occupies the left column. A framed secondary console spans the heading and main content on wide screens."
+    ],
+    "typography": {
+      "body": "Geist with system and Helvetica fallbacks",
+      "display": "JetBrains Mono, SFMono-Regular, Menlo and monospace for targets and readouts"
+    },
+    "palette": {
+      "Space": "#0a0c10",
+      "Console": "#12141a",
+      "Text": "#e4e2d8",
+      "Sight": "#7ed3a4"
+    },
+    "materials": [
+      "Mint strokes mark a sight on a concentric SVG chart.",
+      "A subtle square grid and double rules distinguish the host controls."
+    ],
+    "useCases": [
+      "Astronomy workshops",
+      "Observation checklists",
+      "Exhibit guides"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Zenith Desk | First night outside"
+    }
+  ],
+  "files": [
+    {
+      "path": "APACHE.txt",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "DESIGN.md",
+      "bytes": 1477,
+      "sha256": "d68f68ab950f667502f19b0c2cb483e2e8e79939ff547f8adcbaeeaa073b2dd9",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "REFERENCE.txt",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "SETUP.md",
+      "bytes": 670,
+      "sha256": "9d48fd9f1285b7f5d2126ca91c8e4b930082ce1764c887f4cc663543c82ad66d",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 10088,
+      "sha256": "6cd154dd2fd4d357969437a8e7cba64383be7ba2ebbd85ce8e74bbd72caad926",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 7241,
+      "sha256": "48b81d07460fffbc61b488152992ac43116e14b408c1f9a64692d11253c804fa",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3499,
+      "sha256": "372978a73897de7832eba82988e6e2ab5aa72d5326a5a75f01fa2a6d876c20f6",
+      "mimeType": "application/json",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "eidova.css",
+      "SETUP.md",
+      "DESIGN.md",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Underlying Hermes Cyber Terminal palette and native Geist and JetBrains Mono stacks catalog reference",
+        "license": "Apache-2.0",
+        "files": [
+          "APACHE.txt"
+        ],
+        "notices": [
+          "APACHE.txt"
+        ],
+        "note": "Reference license retained separately. No original component implementation is shipped."
+      },
+      {
+        "source": "design://eidova/design-templates/draft-baseline-plugin-examples-html-ppt-hermes-cyber-terminal",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "REFERENCE.txt"
+        ],
+        "note": "Hermes Cyber Terminal palette and native Geist and JetBrains Mono stacks. Only design characteristics inform this original site. The catalog identifies the reference as MIT."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "REFERENCE.txt",
+      "APACHE.txt"
+    ],
+    "redistributionNotes": "Original Zenith Desk website and Eidova presentation released under MIT. Preserve LICENSE.txt, REFERENCE.txt, APACHE.txt when redistributing. No upstream demo code or imagery is included."
+  },
+  "revision": "ea81145c600db6ba5780e15134466e34318c7517e80c83579067b6d405cf51e1",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 11176,
+    "sha256": "f14093a0ab26b5f2ec8b674c03f49e42db277bf82577e0fb4b07959a7d677a9d",
+    "mimeType": "application/gzip"
+  }
+}

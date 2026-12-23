@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-nvidia",
+  "title": "Eidova NVIDIA",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Pierwise",
+    "audience": "Students exploring static equilibrium for the first time",
+    "purpose": "Show how moving a load across a bridge changes the force at each support.",
+    "primaryAction": "Transfer crates between five bays until the reactions are equal."
+  },
+  "design": {
+    "summary": "The two support readings bookend a panoramic truss drawing. The diagram changes with each transfer, and a short calculation explains the relationship between position and force.",
+    "composition": [
+      "Mechanics lab masthead",
+      "Bridge drawing under opposing force readouts",
+      "Five capacity controls with a live explanation",
+      "Worked principle beneath the model",
+      "Broad preview wall and alternating catalog spans on Eidova"
+    ],
+    "typography": {
+      "display": "NVIDIA-EMEA if installed, Arial or Helvetica bold",
+      "body": "Arial and Helvetica sans serif fallbacks",
+      "mono": "Consolas or Courier New for forces and counts"
+    },
+    "palette": {
+      "background": "#000000",
+      "surface": "#1a1a1a",
+      "foreground": "#ffffff",
+      "secondaryText": "#bdbdbd",
+      "accent": "#76b900",
+      "accentText": "#000000",
+      "border": "#5e5e5e",
+      "focus": "#1eaedb"
+    },
+    "materials": [
+      "Black drafting grid",
+      "Green cargo outlines",
+      "Gray truss sections",
+      "Technical numerals"
+    ],
+    "useCases": [
+      "Engineering lessons",
+      "Interactive physics exhibits",
+      "Mechanics workbooks"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Pierwise | Balance the span"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 1016,
+      "sha256": "597ab0aef67a2b25f294db19cce1df345c3d60a99315ee5a03c653bb49f02a2f",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 533,
+      "sha256": "6426bfd8eba9a22852105d117c4b450fed09366ee3b800e90e7db7f3bcda731f",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 660,
+      "sha256": "cf31851e7eba4414f6ba0b4498047a161d7672d3066496cafe25fe1a892cb59d",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 786,
+      "sha256": "8aa2535b39bc588f2f68f67ddfa8cc14c2611d880eef3b474dae08dc546160cd",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "balance.js",
+      "bytes": 2017,
+      "sha256": "f10ac21f26848e01cf7a7097ddc6304184cb395a8b55ea50e73479e40ab59645",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "catalog-themes.json",
+      "bytes": 3494,
+      "sha256": "cf71536d562529d6e42363940300c3562f89cef3727e6a47e67643ad8311c292",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "component-sources.json",
+      "bytes": 11882,
+      "sha256": "a42649df0065947cdf8bfdd347df4d649c74dd26411610ab4ad54777156c6fab",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 7130,
+      "sha256": "a1db54c6f6e699b2bffa7971d4ce367e6681c394f66ff7b95624d52fe792c360",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 4363,
+      "sha256": "78b92f621e41a242c6bb1708660ca38cc496ff0d2acbc0477b8cf0b01e2e5078",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/Inter-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/Template-MIT.txt",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/lucide-react-LICENSE.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-dom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3100,
+      "sha256": "8fca09c6f0e8552e291a3c35255540b1f79efcbba8ecf1ace8b0e2f6cf3798c1",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 8772,
+      "sha256": "f52e339a6337ff4907f1e3a1b7b74679ce9b833d9c4b5ec347ba7d6574b7e820",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "span.css",
+      "bytes": 3357,
+      "sha256": "ab78521fcce9fad0d329e7f091ecd305e346e91eb68fb795220503d9fdd3d837",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "span.css",
+      "balance.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-systems/nvidia",
+        "license": "Supplied Open Design Apache-2.0 terms with modified sections 6 and 9",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "licenses/original/LICENSE"
+        ]
+      },
+      {
+        "source": "design://eidova/design-templates/draft-baseline-nvidia",
+        "license": "MIT",
+        "files": [
+          "catalog-themes.json",
+          "component-sources.json"
+        ],
+        "notices": [
+          "licenses/Template-MIT.txt",
+          "THIRD_PARTY_NOTICES.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "NOTICE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Template-MIT.txt",
+      "licenses/original/LICENSE",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt"
+    ],
+    "redistributionNotes": "Keep the Open Design records and inherited notices with the original MIT lesson. The inline diagram is part of the page. No proprietary fonts are bundled."
+  },
+  "revision": "b856a8ec618b4d9802e6abe03cd9a7296457209fd1b0a6c4ccc2b57f7e84edb9",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 21928,
+    "sha256": "c0b1f2cd19edddb0b718d576c8b53ff016f9ce1c3a23b948fa194b0912f61506",
+    "mimeType": "application/gzip"
+  }
+}

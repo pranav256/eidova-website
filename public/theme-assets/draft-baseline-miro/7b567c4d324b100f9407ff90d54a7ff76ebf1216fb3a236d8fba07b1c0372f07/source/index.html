@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Repair round | Fixing Friday</title><meta name="description" content="Collect repair ideas and move a manageable set onto a one-hour neighbourhood workshop agenda."><link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="round.css"></head>
+<body>
+<header><strong>Fixing Friday</strong><a href="#rules">Workshop rules ↓</a></header>
+<main>
+  <div class="intro">
+    <h1>What can we mend?</h1>
+    <form><label for="idea">Suggest a repair</label><div><input id="idea" required maxlength="80" pattern=".*\S.*"><button>Add note</button></div></form>
+  </div>
+  <div class="board">
+    <section><h2>Ideas</h2><ul id="ideas"></ul></section>
+    <section><h2>Next workshop</h2><ul id="chosen"></ul></section>
+  </div>
+  <output aria-live="polite"></output>
+</main>
+<footer id="rules"><h2>Workshop rules</h2><p>Pick jobs the group can finish in an hour. Choose a note to put it on the agenda. Return it to Ideas if you need more time.</p><p>This board lasts until you reload the page.</p></footer>
+<script>
+  const ideas = document.querySelector('#ideas');
+  const chosen = document.querySelector('#chosen');
+  const field = document.querySelector('#idea');
+  function report() {
+    document.querySelector('output').value = `${chosen.children.length} selected for Friday`;
+  }
+  function addNote(text, column) {
+    const note = document.createElement('li');
+    const title = document.createElement('p');
+    title.textContent = text;
+    const move = document.createElement('button');
+    const remove = document.createElement('button');
+    function place(list) {
+      list.append(note);
+      move.textContent = list === chosen ? 'Return' : 'Choose';
+      move.setAttribute('aria-label', `${move.textContent} ${text}`);
+      report();
+    }
+    move.onclick = () => {
+      place(note.parentNode === ideas ? chosen : ideas);
+      move.focus();
+    };
+    remove.textContent = 'Remove';
+    remove.setAttribute('aria-label', `Remove ${text}`);
+    remove.onclick = () => { note.remove(); report(); field.focus(); };
+    note.append(title, move, remove);
+    place(column);
+  }
+  addNote('Replace a missing shirt button', ideas);
+  addNote('Patch a bicycle tube', ideas);
+  addNote('Stitch a torn tote strap', ideas);
+  addNote('Tighten a wobbly stool', chosen);
+  document.querySelector('form').onsubmit = event => {
+    event.preventDefault();
+    const text = field.value.trim();
+    if (!text) return;
+    addNote(text, ideas);
+    field.value = '';
+    field.focus();
+  };
+</script>
+</body></html>

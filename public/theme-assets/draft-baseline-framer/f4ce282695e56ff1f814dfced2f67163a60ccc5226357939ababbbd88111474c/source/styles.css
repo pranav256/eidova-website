@@ -1,0 +1,29 @@
+/* Hallmark | Screen Pair | Moiré studies */
+/* The overlapping screens span the bench, with a tall readout at the left. */
+:root {
+  color-scheme:light; --paper:#ffffff; --ink:#090909; --panel:#f4f4f4; --sub:#535353; --rule:#a6a6a6; --action:#005e9d; --on:#ffffff;
+  --type:Inter,Arial,sans-serif; --display:"GT Walsheim Framer Medium","GT Walsheim Medium","GT Walsheim",var(--type, var(--site-font,Arial)),sans-serif; --mono:ui-monospace,monospace;
+  --plate:#090909;--blue:#0099ff;--line:#ffffff;
+}
+@media(prefers-color-scheme:dark) { :root { color-scheme:dark; --paper:#000000; --ink:#ffffff; --panel:#0a0a0a; --sub:#a6a6a6; --rule:#626262; --action:#0099ff; --on:#000000; } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0 auto; background:var(--paper); color:var(--ink); font:1rem/1.55 var(--type); overflow-wrap:anywhere }
+[hidden] { display:none !important }
+svg { display:block; max-width:100% }
+h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset { margin:0 }
+h1,h2,h3 { font-family:var(--display); font-weight:500; line-height:1.09; text-wrap:balance; min-width:0; overflow-wrap:break-word }
+fieldset { padding:0; border:0; min-width:0 }
+legend { padding:0 }
+button,input,select,textarea { color:inherit; font:inherit; max-width:100%; min-width:0; accent-color:var(--action) }
+a,button,input,select,summary { min-height:2.8rem; cursor:pointer }
+a { display:inline-flex; align-items:center; color:inherit; text-underline-offset:.24em }
+button,select { background:var(--panel); border:.075rem solid var(--sub); padding:.55rem .95rem }
+button:enabled:hover,select:hover { outline:.08rem solid var(--ink); outline-offset:.1rem }
+button:enabled:active { transform:translateY(.06rem) }
+button:disabled { cursor:default; color:var(--sub); background:var(--paper); border-style:dashed }
+:focus-visible { outline:.18rem solid var(--ink); outline-offset:.23rem }
+body {max-width:94rem;padding:0 4%}header,#controls,.range {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.75rem}header,footer {padding:1.25rem 0;border-bottom:.07rem solid var(--rule)}header strong {letter-spacing:-.05em;font-size:1.45rem}header strong::before {content:'';display:inline-block;margin-right:.65rem;border-radius:.2rem;width:1.3rem;height:1.3rem;vertical-align:middle;background:repeating-linear-gradient(65deg,var(--blue) 0 .2rem,transparent .2rem .35rem)}
+#bench {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:2rem;align-items:center;padding:3rem 0}h1 {font-size:clamp(3.1rem,6vw,6rem);letter-spacing:-.065em;line-height:1}.lead p {margin-top:1rem;max-width:31ch}p,.lead span {color:var(--sub)}.lead div {margin-top:2.25rem}#distance {display:block;font-weight:500;font-size:clamp(1.55rem,2.8vw,3rem);font-variant-numeric:tabular-nums;color:var(--action);letter-spacing:-.055em}
+figure {background:var(--plate);color:var(--line);padding:1rem;border-radius:1.25rem}svg {width:100%}figcaption {text-align:center;padding-top:.8rem;font: .95rem var(--mono)}#controls {grid-column:1/-1;gap:1.5rem;border-block:.07rem solid var(--rule);padding:1.4rem 0}.range {flex:1;gap:.3rem}input {width:100%;margin:0}output {font-variant-numeric:tabular-nums}button {border-radius:2rem}#lift {background:var(--action);color:var(--on);min-width:10rem}article {display:grid;grid-template-columns:1fr 1.25fr 1.25fr;gap:2rem}h2 {letter-spacing:-.04em;font-size:2rem}
+@media(max-width:48rem){#bench,article {grid-template-columns:minmax(0,1fr);gap:1.3rem}#bench {padding:1.75rem 0}.lead div {display:flex;justify-content:space-between;align-items:center;gap:.8rem;margin-top:1rem}.lead p {max-width:none}h1 {font-size:clamp(2.4rem,10vw,4rem)}#controls {display:grid;grid-template-columns:1fr 1fr;gap:.5rem}.range {grid-column:1/-1}#lift {min-width:0}figure {padding:.65rem}}

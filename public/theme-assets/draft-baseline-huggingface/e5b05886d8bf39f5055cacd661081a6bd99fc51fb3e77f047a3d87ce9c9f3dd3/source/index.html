@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Fair Slice | Sharing fractions</title>
+  <meta name="description" content="Learn fraction sharing by dividing flatbreads between people and highlighting each equal portion.">
+  <link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="loaf.css"><script defer src="loaf.js"></script>
+</head><body id="top">
+<header><a class="brand" href="#top">Fair Slice</a><nav aria-label="Lesson"><a href="#share">Share</a><a href="#why">Explanation</a></nav></header>
+<main>
+  <div class="title"><h1>Share the flatbreads</h1><p>How much does each person get?</p></div>
+  <section id="share" aria-label="Equal shares">
+    <div class="choices">
+      <label>Flatbreads<select id="breadCount"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option></select></label>
+      <label>People<select id="people"><option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+      <button id="reset">Reset</button>
+    </div>
+    <div class="board">
+      <div id="rounds" aria-hidden="true"></div>
+      <p id="pieces">Each person gets one slice from each of three flatbreads.</p>
+      <button id="next">Next person</button>
+    </div>
+    <div class="answer">
+      <h2>One person gets</h2>
+      <output id="portion" for="breadCount people">3/4</output>
+      <p id="unit">of a flatbread</p>
+      <p id="equation">3 ÷ 4 = 3/4</p>
+      <p id="person" role="status">Blue shows person 1 of 4.</p>
+    </div>
+    <noscript>Enable JavaScript to change the shares and see each person’s slices.</noscript>
+  </section>
+  <section id="why" aria-labelledby="reason">
+    <figure>
+      <svg viewBox="0 0 500 370" role="img" aria-label="A stack of blistered golden flatbreads on a blue plate">
+        <defs>
+          <pattern id="stripe" width="30" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(26)"><rect width="30" height="30" fill="#fafafa"/><rect width="10" height="30" fill="#d6e2f0"/></pattern>
+          <path id="bread" d="M-166 0c-4-31 24-44 64-56 30-11 48-7 79-15 39-5 89 2 123 12 36 7 73 28 69 57-2 25-40 45-69 50-27 15-69 14-101 14-28 6-69 2-94-11-42-9-67-27-71-51Z"/>
+          <g id="layer" stroke="#362222" stroke-width="3" stroke-linejoin="round"><use href="#bread" y="13" fill="#c47b39"/><use href="#bread" fill="#f4b852"/></g>
+        </defs>
+        <path d="M0 176 297 81l203 114v114L246 370H0Z" fill="url(#stripe)"/>
+        <ellipse cx="252" cy="250" rx="223" ry="96" fill="#131c29" opacity=".18"/>
+        <g stroke="#172236" stroke-width="4"><ellipse cx="250" cy="230" rx="219" ry="100" fill="#4464a1"/><ellipse cx="250" cy="216" rx="222" ry="97" fill="#94c8ec"/><ellipse cx="250" cy="216" rx="199" ry="81" fill="#6096c1"/></g>
+        <use href="#layer" transform="translate(246 200) rotate(-2)"/><use href="#layer" transform="translate(255 175) rotate(3)"/><use href="#layer" transform="translate(242 151) rotate(-5)"/><use href="#layer" transform="translate(250 127)"/>
+        <use href="#bread" transform="translate(250 127) scale(.96 .92)" fill="#ffdf91"/>
+        <g fill="#a55524"><ellipse cx="159" cy="138" rx="21" ry="8"/><ellipse cx="255" cy="111" rx="16" ry="6"/><ellipse cx="346" cy="144" rx="19" ry="7"/><ellipse cx="336" cy="100" rx="12" ry="5"/><ellipse cx="242" cy="160" rx="12" ry="5"/><ellipse cx="179" cy="93" rx="10" ry="5"/><ellipse cx="267" cy="81" rx="6" ry="3"/><circle cx="137" cy="116" r="4"/><circle cx="289" cy="149" r="5"/><circle cx="381" cy="123" r="5"/><circle cx="214" cy="118" r="4"/></g>
+        <path d="M182 151q25-27 57-9m40-20q20-26 45-3m-116-27q14-15 28-3" fill="none" stroke="#fff2c5" stroke-width="8" stroke-linecap="round"/>
+        <path d="M182 52c-18-22 13-24 0-44m61 29c-18-15 10-21 1-31m58 43c-13-16 11-26 0-37" stroke="#74623f" stroke-width="4" stroke-linecap="round" fill="none"/>
+      </svg>
+      <figcaption>Four flatbreads to share</figcaption>
+    </figure>
+    <div>
+      <h2 id="reason">Why it works</h2>
+      <p>Cut every flatbread into as many equal slices as there are people. Each person takes one slice from every bread.</p>
+      <p>With four breads and six people, each person gets four sixths of a bread. Pair up the sixths and you get two thirds.</p>
+      <button id="example">Try the example</button>
+    </div>
+  </section>
+</main><footer><a href="#top">Back to the lesson</a><a href="NOTICE.txt">Credits</a></footer>
+</body></html>

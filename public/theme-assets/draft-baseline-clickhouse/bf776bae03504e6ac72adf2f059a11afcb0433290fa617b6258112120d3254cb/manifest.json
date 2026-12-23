@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-clickhouse",
+  "title": "Eidova ClickHouse",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Bay Twelve",
+    "audience": "Attendants practising parking counts",
+    "purpose": "Keep a running count of available spaces across a twelve-bay practice lot.",
+    "primaryAction": "Select a bay to log a vehicle arriving or leaving."
+  },
+  "design": {
+    "summary": "A marked central aisle separates two rows of cars seen from above. Log arrivals and departures to track vacancies across twelve parking bays.",
+    "composition": [
+      "A live vacancy count leads into the plan. The shift log runs down the right side and records the most recent move first.",
+      "Eidova uses a slim left navigation rail, a full-width instrument strip and a three-column catalog with contiguous edges. The guide index runs along the top."
+    ],
+    "typography": {
+      "body": "Inter sets the key labels and guidance.",
+      "display": "Tabular Inter figures hold the vacancy count steady."
+    },
+    "palette": {
+      "background": "#f2f3ea",
+      "surface": "#fffffb",
+      "ink": "#141414",
+      "muted": "#4d5047",
+      "rule": "#767969",
+      "action": "#30380a",
+      "action-ink": "#f7ff92"
+    },
+    "materials": [
+      "Acid paint",
+      "Asphalt",
+      "Inset lane markings"
+    ],
+    "useCases": [
+      "Parking training",
+      "Venue management",
+      "Occupancy displays"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Bay Twelve | Parking shift"
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original Bay Twelve graphics, interaction, writing and website adapter",
+    "license": "MIT for the new work. Bundled fonts use OFL-1.1.",
+    "authored": [
+      "index.html",
+      "app.js",
+      "styles.css",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/draft-baseline-clickhouse",
+        "license": "MIT adaptation. Apache-2.0 catalog notice retained.",
+        "files": [
+          "original/tokens.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "licenses/original/LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Reference declarations from original/tokens.css preserved separately. The active sheet names the retained colours and accessible companion values."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-baseline-clickhouse/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-baseline-clickhouse/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-baseline-clickhouse/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep the included license and notices. All illustrations are original and embedded locally."
+  },
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 680,
+      "sha256": "6f67294c15ef6e103a7abfa12610ebd75c7611c1bf2f3b4b79e82d519f025c40",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 741,
+      "sha256": "7d9964bfe872722a47b78494caf24d5d5850b5057b3a9961a82511cf80e3fc8f",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 786,
+      "sha256": "8aa2535b39bc588f2f68f67ddfa8cc14c2611d880eef3b474dae08dc546160cd",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "app.js",
+      "bytes": 1357,
+      "sha256": "14fbc3096e408498e0b2e070b7696ee36138d9b34de64d285c5a231e26bccb78",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "assets/inter-latin-400-normal.woff2",
+      "bytes": 23664,
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-500-normal.woff2",
+      "bytes": 24272,
+      "sha256": "f3779f1efccc4bdcdf9c0a02ab95bf6bd092ed09c48c08cedc725889edd1d19f",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-600-normal.woff2",
+      "bytes": 24452,
+      "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 3840,
+      "sha256": "8567d80bf6dd996be982ce9db76c499b98003fa9b14365e4d5bae3ee982109e5",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "fonts.css",
+      "bytes": 578,
+      "sha256": "2291d6113784959a00f858197dd0ee1b8de147e7396f8507f59385c746576a18",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 3072,
+      "sha256": "0a9f3e02fee440a251101a699af334fc9bec0c0b5bdc4079e08666305f31943c",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/Inter-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/lucide-react-LICENSE.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-dom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 4590,
+      "sha256": "63bd52473c5aea1da3b36b882cc5acc47b920c5a39a3dbe01810c5fa92a4aa60",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 8999,
+      "sha256": "194bef152cbac70ee0ce7f51e8f54c9594285fa520bd2b098020f8555e236581",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 3826,
+      "sha256": "9e97aba77d52e05d7ea8f217db09b04c8dfc759333581daba35781e43fa7470a",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "revision": "bf776bae03504e6ac72adf2f059a11afcb0433290fa617b6258112120d3254cb",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 91532,
+    "sha256": "0524134daa57520eaa11cb7e9348d20bad169fe5c5d6acc061164ef9ff7c4d97",
+    "mimeType": "application/gzip"
+  }
+}

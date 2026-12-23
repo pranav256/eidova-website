@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-framer",
+  "title": "Eidova Framer",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Screen Pair",
+    "audience": "Printmakers exploring interference patterns",
+    "purpose": "Compare two line screens and measure the distance between dark bands",
+    "primaryAction": "Change the angle between the screens and inspect the band spacing"
+  },
+  "design": {
+    "summary": "A black optical bench holds two superimposed line screens. Turning the upper layer brings out broad bands of light and dark, with a scale reading in drawing units.",
+    "composition": [
+      "The overlapping screens span the bench, with a tall readout at the left.",
+      "Two continuous controls sit under the drawing alongside the option to lift a screen.",
+      "Eidova uses a studio layout with a black toolbar, a panoramic preview and a short caption split across two columns. Four compact catalog entries share each row. Docs floats a slim right index and the Playground gives three quarters of its width to the preview."
+    ],
+    "typography": {
+      "body": "Inter,Arial,sans-serif",
+      "display": "\"GT Walsheim Framer Medium\",\"GT Walsheim Medium\",\"GT Walsheim\",var(--type, var(--site-font,Arial)),sans-serif",
+      "mono": "System monospace for values"
+    },
+    "palette": {
+      "paper": "#ffffff",
+      "ink": "#090909",
+      "panel": "#f4f4f4",
+      "sub": "#535353",
+      "rule": "#a6a6a6",
+      "action": "#005e9d",
+      "on": "#ffffff"
+    },
+    "materials": [
+      "Black ink",
+      "Blue focus",
+      "Rounded plates"
+    ],
+    "useCases": [
+      "Print workshops",
+      "Optics lessons",
+      "Graphic design classes"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Screen Pair | Moiré studies"
+    }
+  ],
+  "files": [
+    "index.html",
+    "styles.css",
+    "script.js",
+    "eidova.css",
+    "README.md",
+    "DESIGN.md",
+    "NOTICE.txt",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.txt",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "original/tokens.css",
+    "fonts.css"
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original Screen Pair site and artwork",
+    "license": "MIT for new work, OFL-1.1 for Inter and original token terms in licenses/original/LICENSE",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/draft-baseline-framer",
+        "license": "Retained Open Design token terms in licenses/original/LICENSE. MIT for font declarations.",
+        "files": [
+          "original/tokens.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/original/LICENSE",
+          "NOTICE.txt"
+        ],
+        "note": "The retained original/tokens.css, fonts.css, Inter Latin font files, LICENSE, THIRD_PARTY_NOTICES.txt and licenses directory come from content/eidova/design-templates/draft-baseline-framer. Keep the original catalog terms including sections 6 and 9 of licenses/original/LICENSE and the OFL in licenses/Inter-LICENSE.txt. Historical runtime notices describe the source preview."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Preserve the bundled notices. The adjustable line screens and edge measure is original to Screen Pair."
+  }
+}

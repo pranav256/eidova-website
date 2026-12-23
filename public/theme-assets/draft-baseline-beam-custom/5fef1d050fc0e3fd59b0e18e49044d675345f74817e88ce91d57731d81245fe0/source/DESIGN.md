@@ -1,0 +1,9 @@
+# Stagehand / See the crossing
+
+An original theatre blocking exercise replaces the former speaking countdown. A wide plan-view stage and a narrow decision column form the main work surface. The two labelled performers use solid pink and dashed cyan paths; color is never the only identifier. A static spectrum rim contains the board. Quiet neutral controls preserve readable contrast. Local Inter, the original dark materials and the Beam identity remain.
+
+The complete sequence is context → stage and routing controls → copyable rehearsal note → practical method. At 800px the map precedes the controls and the note becomes one column. There is no autoplay or timed cycling. Keyboard users can choose a route, stagger an entrance, check blocking, scrub beats and select their note without dragging.
+
+The drawing is original inline SVG, with no remote assets. Coordinates use 100 units per metre. Both performers take four beats per route; the check computes minimum distance analytically over every shared linear time interval, including stationary starts and ends. A segment/rectangle intersection check catches routes through the marked desk. The direct Mara path intersects it; outer lanes clear it. The 0.45m performer spacing threshold is a sketch constraint, not a real-world safety guarantee. If changing the desk, update its SVG rectangle and the matching bounds in `crossesDesk` together. Prop checks concern route centre lines, not costume or body clearance.
+
+For Eidova, the Studio adapter uses a side control rail, a spectrum-rimmed opening task, full-width catalog rows and a Docs navigation grid. Detail and setup secondary panels form a companion column at desktop widths. Narrow screens return to document order. Shared content, navigation and saved state stay owned by the host; fictional rehearsal copy belongs only to this standalone website. Both appearance variants are supported.

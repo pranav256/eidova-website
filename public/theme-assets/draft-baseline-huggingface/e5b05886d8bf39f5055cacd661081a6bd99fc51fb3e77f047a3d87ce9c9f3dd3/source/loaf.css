@@ -1,0 +1,24 @@
+@font-face{font-family:Inter;src:url('assets/inter-latin-400-normal.woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url('assets/inter-latin-600-normal.woff2');font-weight:600;font-display:swap}
+:root{color-scheme:light;--line:.0625rem solid var(--border);--focus:#2056a1;--selected:#3167ba;--crust:#c37b2a;--bread:#f7c467;--toast:#ac5d248c}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0d1117;--surface:#171e28;--fg:#fafafa;--fg-2:#d3dae3;--border:#455264;--focus:#91c5ff}}
+*{box-sizing:border-box}body{margin:auto;max-width:80rem;padding:0 clamp(1rem,5vw,5rem);font:1rem/1.55 var(--font-body);color:var(--fg);background:var(--bg)}
+header,footer,nav,.title,.choices{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}header,footer{padding:1rem 0;border-bottom:var(--line)}
+a{display:inline-flex;align-items:center;min-height:2.75rem;color:inherit;text-underline-offset:.3rem}.brand{font:600 1.2rem var(--font-display);text-decoration:none;padding:.45rem .7rem;background:var(--accent);color:var(--accent-on);border-radius:var(--radius-sm)}
+nav a{min-width:2.875rem;justify-content:center}
+h1,h2,p,figure{margin:0}h1,h2{font:600 clamp(2rem,4.3vw,3.7rem)/1.13 var(--font-display);letter-spacing:-.065em}h2{font-size:clamp(1.45rem,2.5vw,2rem)}
+.title{padding:clamp(2rem,4vw,4rem) 0}.title p{color:var(--fg-2);max-width:33ch}
+#share,#why{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}#share{border:var(--line);border-radius:var(--radius-lg);overflow:hidden;background:var(--surface)}
+.choices{grid-column:1/-1;padding:1.25rem 1.5rem;border-bottom:var(--line);justify-content:flex-start;gap:1.5rem}.choices label{display:flex;gap:.85rem;align-items:center;font-weight:600}
+button,select{cursor:pointer;min-height:2.9rem;padding:.6rem 1rem;border-radius:var(--radius-sm);font:600 1rem/1.35 var(--font-mono);color:var(--accent-on);background:var(--accent);border:.0625rem solid var(--accent-on)}
+select,#reset{background:var(--surface);color:var(--fg);border-color:var(--fg-2)}select{min-width:5rem}#reset{margin-left:auto}
+button:hover{text-decoration:underline;text-underline-offset:.24rem}:focus-visible{outline:.19rem solid var(--focus);outline-offset:.18rem}
+.board,.answer{padding:clamp(1.5rem,3vw,3rem);display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;gap:1.35rem}
+.board{background:var(--surface-warm);color:var(--accent-on);min-height:24rem}
+#rounds{display:flex;flex-wrap:wrap;width:100%;justify-content:center;gap:1rem}
+#rounds>div{width:min(10rem,30%);aspect-ratio:1;border-radius:50%;border:.14rem solid var(--accent-on);box-shadow:0 .24rem var(--crust);background:repeating-conic-gradient(var(--accent-on) 0deg 1.2deg,transparent 1.2deg var(--slice)),conic-gradient(from var(--start),var(--selected) 0deg var(--slice),transparent var(--slice)),radial-gradient(ellipse at 30% 35%,var(--toast) 0 5%,transparent 6%),radial-gradient(ellipse at 61% 72%,var(--toast) 0 6%,transparent 7%),radial-gradient(ellipse at 75% 32%,var(--toast) 0 3%,transparent 4%),var(--bread)}
+#rounds>div:only-child{width:min(12rem,70%)}
+.answer{gap:.75rem}output{font:600 clamp(3.5rem,7.5vw,7rem)/1.2 var(--font-mono);letter-spacing:-.08em}#equation{font:600 clamp(1rem,1.6vw,1.3rem)/1.4 var(--font-mono);padding:1rem 0;border-block:var(--line)}#person{color:var(--fg-2)}
+#why{grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(2rem,6vw,6rem);align-items:center;padding:clamp(2rem,5vw,5rem) 0;border-bottom:var(--line)}#why p{margin:1rem 0;max-width:46ch}
+svg{display:block;width:100%;max-height:18rem}figcaption{text-align:center;font:1rem/1.4 var(--font-mono);margin-top:.75rem}
+@media(max-width:48rem){#share,#why{grid-template-columns:minmax(0,1fr)}header{gap:.6rem}nav{gap:.65rem;font-size:.92rem}.brand{font-size:1.05rem}.title{padding:1.75rem 0}.choices{display:grid;grid-template-columns:1fr 1fr;padding:1rem;gap:.8rem}.choices label{display:grid;gap:.3rem}#reset{grid-column:1/-1;width:100%}.board{min-height:0;padding:1.5rem .9rem;gap:1rem}#rounds{gap:.6rem}.answer{padding:1.25rem}#why svg{max-height:12rem}}

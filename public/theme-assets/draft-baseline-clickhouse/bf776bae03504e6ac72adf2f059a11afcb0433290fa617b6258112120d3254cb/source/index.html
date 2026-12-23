@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bay Twelve | Parking shift</title>
+  <meta name="description" content="Practice arrivals and departures across a twelve-bay parking lot, with an undoable shift log.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header><b>Bay Twelve</b><a href="#shift">Shift log</a></header>
+<main>
+  <div class="overview"><div><h1>Practice lot</h1><p id="intro">Select a bay to record an arrival or departure.</p></div><p role="status"><strong id="free">7</strong> of 12 free</p></div>
+  <svg width="0" height="0" aria-hidden="true" class="library"><defs><g id="car"><rect x="8" y="3" width="44" height="94" rx="13"/><path d="M13 23Q30 17 47 23L44 36H16ZM16 67H44L47 81Q30 86 13 81ZM12 30L15 40V62L12 72ZM48 30L45 40V62L48 72Z"/><path d="M13 11H21M39 11H47M14 91H21M39 91H46" fill="none" stroke="var(--glass)" stroke-width="3"/></g></defs></svg>
+  <div class="lot" role="group" aria-label="Occupied bays">
+    <button data-primary aria-pressed="true" aria-label="Bay 01 occupied"><svg viewBox="0 0 60 100" aria-hidden="true"><use href="#car"/></svg>01</button>
+    <button aria-pressed="false" aria-label="Bay 02 free"><svg viewBox="0 0 60 100" aria-hidden="true"><use href="#car"/></svg>02</button>
+    <button aria-pressed="true" aria-label="Bay 03 occupied"><svg viewBox="0 0 60 100" aria-hidden="true"><use href="#car"/></svg>03</button>
+    <button aria-pressed="false" aria-label="Bay 04 free"><svg viewBox="0 0 60 100" aria-hidden="true"><use href="#car"/></svg>04</button>
+    <button aria-pressed="false" aria-label="Bay 05 free"><svg viewBox="0 0 60 100" aria-hidden="true"><use href="#car"/></svg>05</button>
+    <button aria-pressed="true" aria-label="Bay 06 occupied"><svg viewBox="0 0 60 100" aria-hidden="true"><use href="#car"/></svg>06</button>
+    <button aria-pressed="false" aria-label="Bay 07 free"><svg viewBox="0 0 60 100" aria-hidden="true"><use href="#car"/></svg>07</button>
+    <button aria-pressed="true" aria-label="Bay 08 occupied"><svg viewBox="0 0 60 100" aria-hidden="true"><use href="#car"/></svg>08</button>
+    <button aria-pressed="false" aria-label="Bay 09 free"><svg viewBox="0 0 60 100" aria-hidden="true"><use href="#car"/></svg>09</button>
+    <button aria-pressed="false" aria-label="Bay 10 free"><svg viewBox="0 0 60 100" aria-hidden="true"><use href="#car"/></svg>10</button>
+    <button aria-pressed="true" aria-label="Bay 11 occupied"><svg viewBox="0 0 60 100" aria-hidden="true"><use href="#car"/></svg>11</button>
+    <button aria-pressed="false" aria-label="Bay 12 free"><svg viewBox="0 0 60 100" aria-hidden="true"><use href="#car"/></svg>12</button>
+  </div>
+  <section id="shift"><h2>Shift log</h2><p id="empty">Five cars at opening.</p><ol></ol><button id="undo" disabled>Undo last move</button></section>
+</main><footer>Practice only. Reload to start a fresh shift.</footer>
+</body>
+</html>

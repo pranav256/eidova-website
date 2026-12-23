@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-clickhouse",
+  "title": "Eidova ClickHouse",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Bay Twelve",
+    "audience": "Attendants practising parking counts",
+    "purpose": "Keep a running count of available spaces across a twelve-bay practice lot.",
+    "primaryAction": "Select a bay to log a vehicle arriving or leaving."
+  },
+  "design": {
+    "summary": "A marked central aisle separates two rows of cars seen from above. Log arrivals and departures to track vacancies across twelve parking bays.",
+    "composition": [
+      "A live vacancy count leads into the plan. The shift log runs down the right side and records the most recent move first.",
+      "Eidova uses a slim left navigation rail, a full-width instrument strip and a three-column catalog with contiguous edges. The guide index runs along the top."
+    ],
+    "typography": {
+      "body": "Inter sets the key labels and guidance.",
+      "display": "Tabular Inter figures hold the vacancy count steady."
+    },
+    "palette": {
+      "background": "#f2f3ea",
+      "surface": "#fffffb",
+      "ink": "#141414",
+      "muted": "#4d5047",
+      "rule": "#767969",
+      "action": "#30380a",
+      "action-ink": "#f7ff92"
+    },
+    "materials": [
+      "Acid paint",
+      "Asphalt",
+      "Inset lane markings"
+    ],
+    "useCases": [
+      "Parking training",
+      "Venue management",
+      "Occupancy displays"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Bay Twelve | Parking shift"
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "eidova.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original Bay Twelve graphics, interaction, writing and website adapter",
+    "license": "MIT for the new work. Bundled fonts use OFL-1.1.",
+    "authored": [
+      "index.html",
+      "app.js",
+      "styles.css",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/draft-baseline-clickhouse",
+        "license": "MIT adaptation. Apache-2.0 catalog notice retained.",
+        "files": [
+          "original/tokens.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "licenses/original/LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Reference declarations from original/tokens.css preserved separately. The active sheet names the retained colours and accessible companion values."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-baseline-clickhouse/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-baseline-clickhouse/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-baseline-clickhouse/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep the included license and notices. All illustrations are original and embedded locally."
+  },
+  "files": [
+    "original/tokens.css",
+    "LICENSE",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-dom-LICENSE.txt",
+    "licenses/react-LICENSE.txt",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "fonts.css",
+    "index.html",
+    "styles.css",
+    "app.js",
+    "eidova.css",
+    "README.md",
+    "DESIGN.md"
+  ]
+}

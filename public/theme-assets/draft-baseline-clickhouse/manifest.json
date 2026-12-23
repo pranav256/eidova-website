@@ -1,0 +1,150 @@
+{
+  "id": "draft-baseline-clickhouse",
+  "title": "Eidova ClickHouse",
+  "classification": "website",
+  "status": "implemented",
+  "revision": "bf776bae03504e6ac72adf2f059a11afcb0433290fa617b6258112120d3254cb",
+  "concept": {
+    "name": "Bay Twelve",
+    "audience": "Attendants practising parking counts",
+    "purpose": "Keep a running count of available spaces across a twelve-bay practice lot.",
+    "primaryAction": "Select a bay to log a vehicle arriving or leaving."
+  },
+  "design": {
+    "summary": "A marked central aisle separates two rows of cars seen from above. Log arrivals and departures to track vacancies across twelve parking bays.",
+    "composition": [
+      "A live vacancy count leads into the plan. The shift log runs down the right side and records the most recent move first.",
+      "Eidova uses a slim left navigation rail, a full-width instrument strip and a three-column catalog with contiguous edges. The guide index runs along the top."
+    ],
+    "typography": {
+      "body": "Inter sets the key labels and guidance.",
+      "display": "Tabular Inter figures hold the vacancy count steady."
+    },
+    "palette": {
+      "background": "#f2f3ea",
+      "surface": "#fffffb",
+      "ink": "#141414",
+      "muted": "#4d5047",
+      "rule": "#767969",
+      "action": "#30380a",
+      "action-ink": "#f7ff92"
+    },
+    "materials": [
+      "Acid paint",
+      "Asphalt",
+      "Inset lane markings"
+    ],
+    "useCases": [
+      "Parking training",
+      "Venue management",
+      "Occupancy displays"
+    ]
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original Bay Twelve graphics, interaction, writing and website adapter",
+    "license": "MIT for the new work. Bundled fonts use OFL-1.1.",
+    "authored": [
+      "index.html",
+      "app.js",
+      "styles.css",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/draft-baseline-clickhouse",
+        "license": "MIT adaptation. Apache-2.0 catalog notice retained.",
+        "files": [
+          "original/tokens.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "licenses/original/LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Reference declarations from original/tokens.css preserved separately. The active sheet names the retained colours and accessible companion values."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-baseline-clickhouse/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-baseline-clickhouse/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-baseline-clickhouse/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep the included license and notices. All illustrations are original and embedded locally."
+  },
+  "inherited": {
+    "kind": "design-templates",
+    "sourcePath": "content/eidova/design-templates/draft-baseline-clickhouse",
+    "origin": "theme-lab-draft",
+    "revision": null,
+    "fileCount": 39,
+    "bytes": 1716395,
+    "license": "MIT",
+    "licensePaths": [
+      "design-templates/draft-baseline-clickhouse/LICENSE",
+      "design-templates/draft-baseline-clickhouse/licenses/Inter-LICENSE.txt",
+      "design-templates/draft-baseline-clickhouse/licenses/lucide-react-LICENSE.txt",
+      "design-templates/draft-baseline-clickhouse/licenses/original/LICENSE",
+      "design-templates/draft-baseline-clickhouse/licenses/react-dom-LICENSE.txt",
+      "design-templates/draft-baseline-clickhouse/licenses/react-LICENSE.txt"
+    ],
+    "entrypoint": "SKILL.md",
+    "preview": {
+      "type": "html",
+      "path": "preview.html"
+    }
+  },
+  "manifestPath": "content/website-artifacts/bf776bae03504e6ac72adf2f059a11afcb0433290fa617b6258112120d3254cb/manifest.json",
+  "manifestUrl": "/theme-assets/draft-baseline-clickhouse/bf776bae03504e6ac72adf2f059a11afcb0433290fa617b6258112120d3254cb/manifest.json",
+  "previewUrl": "/theme-assets/draft-baseline-clickhouse/bf776bae03504e6ac72adf2f059a11afcb0433290fa617b6258112120d3254cb/source/index.html",
+  "downloadUrl": "/theme-assets/draft-baseline-clickhouse/bf776bae03504e6ac72adf2f059a11afcb0433290fa617b6258112120d3254cb/source.tar.gz",
+  "siteTheme": {
+    "id": "draft-baseline-clickhouse",
+    "title": "Eidova ClickHouse",
+    "revision": "bf776bae03504e6ac72adf2f059a11afcb0433290fa617b6258112120d3254cb",
+    "layout": "studio",
+    "css": "/theme-assets/draft-baseline-clickhouse/bf776bae03504e6ac72adf2f059a11afcb0433290fa617b6258112120d3254cb/source/eidova.css",
+    "fonts": [
+      "/theme-assets/draft-baseline-clickhouse/bf776bae03504e6ac72adf2f059a11afcb0433290fa617b6258112120d3254cb/source/assets/inter-latin-400-normal.woff2",
+      "/theme-assets/draft-baseline-clickhouse/bf776bae03504e6ac72adf2f059a11afcb0433290fa617b6258112120d3254cb/source/assets/inter-latin-500-normal.woff2",
+      "/theme-assets/draft-baseline-clickhouse/bf776bae03504e6ac72adf2f059a11afcb0433290fa617b6258112120d3254cb/source/assets/inter-latin-600-normal.woff2"
+    ],
+    "status": "original"
+  },
+  "screenshots": [],
+  "verification": {
+    "integrity": "passed",
+    "standalone": "unreviewed",
+    "eidova": "unreviewed",
+    "humanApproved": false
+  }
+}
