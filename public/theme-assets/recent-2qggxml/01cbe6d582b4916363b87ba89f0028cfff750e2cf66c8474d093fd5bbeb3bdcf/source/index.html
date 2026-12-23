@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Glass Path · Dispersion lab</title>
+  <meta name="description" content="Compare the spread of six colours through two illustrated glass prisms.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+<header><b>△ Glass Path</b><a href="#physics">How it works ↓</a></header>
+<main><section><h1>Split a beam of light</h1><div class="switches"><label>Glass<select><option>Crown</option><option>Flint</option></select></label><label>Beam tilt<input type="range" min="-8" max="8" value="0"></label></div></section>
+<svg viewBox="0 0 960 315" role="img" aria-label="White light entering a triangular prism and emerging as six colour bands">
+<defs><linearGradient id="glass" x2=".9" y2="1"><stop stop-color="#8ee8ff" stop-opacity=".42"/><stop offset=".5" stop-color="#8ee8ff" stop-opacity=".03"/><stop offset="1" stop-color="#8ee8ff" stop-opacity=".18"/></linearGradient></defs>
+<path d="M24 150H928M422 11V300" stroke="#38404c" stroke-dasharray="4 6"/>
+<path d="M269 289L422 24 575 289Z" fill="url(#glass)" stroke="#8ee8ff" stroke-width="2"/>
+<path d="M422 24L452 15 604 279 575 289M452 15L422 24M604 279H278" fill="none" stroke="#617d94" stroke-width="2"/>
+<path id="entry" stroke="white" stroke-width="4"/><g fill="none" stroke-width="4" stroke-linejoin="round"><path class="ray" stroke="#ff655d"><title>Red</title></path><path class="ray" stroke="#ff9b50"><title>Orange</title></path><path class="ray" stroke="#fff779"><title>Yellow</title></path><path class="ray" stroke="#5defa5"><title>Green</title></path><path class="ray" stroke="#54acff"><title>Blue</title></path><path class="ray" stroke="#cd91ff"><title>Violet</title></path></g></svg>
+<div class="filters"><button>All colours</button><button>Red</button><button>Orange</button><button>Yellow</button><button>Green</button><button>Blue</button><button>Violet</button></div><p role="status"></p>
+<article id="physics"><h2>Why the beam spreads</h2><p>Light changes direction at the surface of the glass. In these materials violet bends more than red. Switch to flint glass to see a wider spread.</p><p>The angles in this diagram are exaggerated. The tilt control changes the orientation of the incoming beam relative to the horizontal.</p><a href="#top">Return to prism ↑</a></article></main>
+</body>
+</html>

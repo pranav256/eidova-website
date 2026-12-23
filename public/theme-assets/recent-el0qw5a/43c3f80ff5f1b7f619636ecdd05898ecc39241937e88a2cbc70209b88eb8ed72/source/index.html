@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stillroom | Album evenings</title>
+  <meta name="description" content="Hear a record from start to finish at Stillroom. Explore two imaginary club evenings and make a guest card for one.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+  <header>
+    <a class="wordmark" href="#top"><svg aria-hidden="true" viewBox="0 0 32 32" width="32" height="32"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="16" cy="16" r="14"/><circle cx="16" cy="16" r="10"/><circle cx="16" cy="16" r="6"/></g><circle fill="currentColor" cx="16" cy="16" r="2"/></svg> Stillroom</a>
+    <nav aria-label="Evenings"><a href="#programme">Programme</a><button id="dusk" aria-pressed="false">Dusk light</button></nav>
+  </header>
+  <main>
+    <section class="room" aria-labelledby="title">
+      <div class="card">
+        <div class="record" aria-hidden="true"></div>
+        <p class="eyeline">Stillroom Listening Club</p>
+        <h1 id="title">One record.<br>Both sides.</h1>
+        <p>Pull up a chair for an evening of close listening in the old piano room.</p>
+        <form novalidate>
+          <label for="session">Choose an evening</label>
+          <select id="session"><option>12 Feb · Rain on Glass</option><option>26 Feb · Between Stations</option></select>
+          <label for="email">Email for your guest card</label>
+          <input type="email" id="email" autocomplete="email" required maxlength="160" aria-describedby="error privacy">
+          <p role="alert" id="error"></p>
+          <button class="primary">Preview guest card</button>
+        </form>
+        <div id="pass" hidden>
+          <h2 tabindex="-1">Your guest card</h2>
+          <p id="date"></p><p id="guest"></p><p>Doors at 7 pm · Piano room</p>
+          <button class="primary" id="edit">Edit guest card</button>
+        </div>
+        <p id="privacy">Preview only. Nothing is sent or booked. Reloading clears your card.</p>
+      </div>
+    </section>
+    <section id="programme" aria-labelledby="list-title">
+      <div><p>February 2027</p><h2 id="list-title">On the turntable</h2></div>
+      <article><div class="sleeve rain" aria-hidden="true"></div><div><p>12 February · 38 minutes</p><h3>Rain on Glass</h3><p>Jo Vale recorded the same window through six storms. A bowed cello picks out the low notes in the final downpour.</p><button data-choice="0">Choose 12 February</button></div></article>
+      <article><div class="sleeve rail" aria-hidden="true"></div><div><p>26 February · 44 minutes</p><h3>Between Stations</h3><p>A slow duet for upright bass and the midnight train. On side two, Mira Lane takes the melody out onto the platform.</p><button data-choice="1">Choose 26 February</button></div></article>
+    </section>
+    <section class="visit" aria-labelledby="visit-title">
+      <h2 id="visit-title">In the room</h2>
+      <div><details><summary>How does the evening run?</summary><p>The doors open at 7 pm. At half past, the lights dim and we play the full album. Tea and a conversation follow the last track.</p></details>
+      <details><summary>Can I join the waiting list?</summary><p>Stillroom is a fictional club. You can try the guest card here, but the club keeps no list or email addresses.</p></details></div>
+    </section>
+  </main>
+  <footer>Stillroom Listening Club <a href="#top">Back to the invitation ↑</a></footer>
+</body>
+</html>

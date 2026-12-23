@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-el0qw5a",
+  "title": "Eidova Quiet Invitation",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {"name": "Stillroom Listening Club", "audience": "Listeners who enjoy a full vinyl record in company", "purpose": "Compare two fictional February listening evenings and prepare a local guest card.", "primaryAction": "Choose a record and preview an editable guest card."},
+  "design": {
+    "summary": "A small paper invitation rests between overlapping record grooves in a blue and rose listening room. Change the light, read the programme and prepare a guest card for one of two evenings.",
+    "composition": ["An open header leaves the room and record label in focus.", "A centered form becomes a tear-off guest card with a return path to editing.", "Two original sleeve designs and a room guide follow the invitation.", "Eidova places its introduction on a central sheet above the collection and setup instructions."],
+    "typography": {"body": "Arial with a system sans fallback", "display": "Two centered lines with close tracking"},
+    "palette": {"paper": "#f0f0ef", "ink": "#1d1d1e", "blue": "#3456ce", "dusk": "#20202b"},
+    "materials": ["Faint grooves on a soft blue sound field", "Opaque paper with a fine white rim", "Radial vinyl label and geometric sleeves"],
+    "useCases": ["Listening club invitations", "Small venue waiting list previews", "Programme announcements that focus on a single choice"]
+  },
+  "entrypoint": "index.html",
+  "pages": [{"path":"index.html","title":"Stillroom | Album evenings"}],
+  "files": ["index.html","styles.css","script.js","eidova.css","README.md","DESIGN.md","LICENSE","LICENSE.txt"],
+  "siteTheme": {"layout":"atlas","css":"eidova.css","fonts":[]},
+  "documentation": {"setup":"README.md","design":"DESIGN.md"},
+  "provenance": {
+    "author":"Eidova contributors, AI-assisted implementation and original artwork",
+    "license":"MIT",
+    "authored":["index.html","styles.css","script.js","eidova.css","README.md","DESIGN.md"],
+    "upstream":[{"source":"design://eidova/design-templates/recent-el0qw5a","license":"MIT","files":[],"notices":["LICENSE"],"note":"Quiet Invitation provides the neutral font stack, palette and local invitation behavior. The prior visual reference supplies no code or media."}],
+    "assets":[],"retainedNotices":["LICENSE","LICENSE.txt"],
+    "redistributionNotes":"Keep the original catalog MIT notice and the implementation MIT notice. The CSS graphics, programme and club mark were drawn for this site. No third-party fonts, recordings or covers are included."
+  }
+}

@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mint Shift | A stacking puzzle</title><meta name="description" content="Transfer a stack of embossed discs between three stands. Play with three, four or five discs."><link rel="stylesheet" href="styles.css"><script defer src="script.js"></script></head>
+<body>
+<header><a href="#game" class="brand">Mint Shift</a><a href="#rules">How to play</a></header>
+<main id="game">
+  <h1>Move the stack to C.</h1><p>Choose a stand to lift its top disc. Choose another to set it down.</p>
+  <div class="bench" aria-label="Disc stands" role="group"><button>A</button><button>B</button><button>C</button></div>
+  <p id="message" role="status">Start on A. A larger disc cannot rest on a smaller one.</p>
+  <div class="bar"><label>Discs <select id="size"><option>3</option><option>4</option><option>5</option></select></label><span id="count">0 moves</span><button id="undo" disabled>Undo</button><button id="reset">Restart</button></div>
+  <noscript>Enable JavaScript to play.</noscript>
+  <section id="rules"><h2>How to play</h2><div><p>Only the upper disc can move. Choose the same stand twice to put it back. You can also use Tab and Enter to select stands.</p><p>To free the largest disc, move everything above it to B. For a three-disc puzzle, start by moving the smallest disc to C. Changing the number of discs starts a fresh puzzle.</p></div></section>
+</main><footer>Mint Shift puzzle room<a href="#game">Back to the stands</a></footer></body></html>

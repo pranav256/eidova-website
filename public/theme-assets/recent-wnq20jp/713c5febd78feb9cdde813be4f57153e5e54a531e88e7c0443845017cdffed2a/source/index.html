@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Last Rider | Night exposure studio</title>
+  <meta name="description" content="Preview a bicycle light trail on a night ride. Set a shutter time and compare steady and intermittent light in a saved exposure.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><strong>Last Rider</strong><nav><a href="#frame">Viewfinder</a><a href="#roll">Contact sheet</a><a href="#lesson">Exposure notes</a></nav></header>
+  <main>
+    <section id="frame">
+      <h1>Draw with light</h1><p class="intro">Set the exposure to trace a bicycle across the waterfront.</p>
+      <svg viewBox="0 0 1160 376" role="img" aria-labelledby="night">
+        <title id="night">A cyclist leaves a red trail on a road beside the skyline</title>
+        <defs>
+          <linearGradient id="sky" x2="0" y2="1"><stop stop-color="var(--bg)"/><stop offset="1" stop-color="var(--horizon)"/></linearGradient>
+          <pattern width="139" height="84" id="stars" patternUnits="userSpaceOnUse"><circle cx="28" cy="24" r="1.2"/><circle cx="98" cy="42" r=".8"/><circle cx="69" cy="74" r="1"/></pattern>
+          <pattern id="windows" width="23" height="27" patternUnits="userSpaceOnUse"><path d="M3 5H12M15 19H21" stroke="var(--window)" stroke-width="5"/></pattern>
+          <path id="blocks" d="M0 224V140H50V102H91V152H162V132H228V72H290V149H370V175H426V118H484V55H524V135H603V111H657V181H707V149H794V120H886V76H922V118H998V143H1080V92H1160V224Z"/>
+          <filter id="soft" x="-40%" y="-60%" width="180%" height="220%"><feGaussianBlur stdDeviation="8"/></filter>
+        </defs>
+        <path d="M0 0H1160V265H0Z" fill="url(#sky)"/><path d="M0 0H1160V203H0Z" fill="url(#stars)"/><circle cx="757" cy="77" r="31"/>
+        <use href="#blocks" fill="var(--bg)"/><use href="#blocks" fill="url(#windows)" opacity=".4"/>
+        <path d="M0 242H1160M0 341H1160" stroke="var(--sub)" stroke-width="3" stroke-dasharray="71 19"/>
+        <g stroke="var(--action)" fill="none" id="trail"><path id="glow" filter="url(#soft)" stroke-width="21"/><path id="trace" stroke-width="6"/></g>
+        <g fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+          <circle cx="943" cy="285" r="43"/><circle cx="1064" cy="285" r="43"/>
+          <path d="M943 285L980 229L1000 285H943M1000 285L1042 219L980 229L973 207M1064 285L1037 207H1053M957 207H985"/>
+          <path d="M1001 284L971 204L1014 160L1042 207M971 204L1011 228L990 275" stroke-width="14"/><circle cx="1027" cy="139" r="17" fill="currentColor"/>
+        </g><circle cx="949" cy="212" r="9" fill="var(--action)"/>
+      </svg>
+      <div class="controls"><label for="seconds">Shutter <output id="duration" for="seconds">3 s</output><input data-action="Set shutter" type="range" id="seconds" min="1" max="6" value="3"></label>
+      <label>Rear light<select id="lamp" data-action="Choose light"><option value="0">Steady</option><option value="2">Two pulses per second</option><option value="4">Four pulses per second</option></select></label>
+      <button class="primary" data-action id="keep">Keep exposure</button></div>
+      <p id="distance" role="status"></p>
+    </section>
+    <section id="roll"><h2>Contact sheet</h2><p id="notice" role="status">Keep up to three exposures here.</p><div id="frames"></div></section>
+    <section id="lesson"><h2>Why a longer trail?</h2><p>Our rider covers four metres each second. A longer exposure records more of the route. A pulsing lamp leaves gaps that tell you how far the rider moves between flashes. The diagram holds the brightness constant.</p><a href="#frame">Try another exposure</a></section>
+  </main>
+</body>
+</html>

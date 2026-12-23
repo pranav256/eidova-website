@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Choose patterned papers for the crown, sail and tail of a kite, then save your drawing as an SVG."><title>Kite Bench | Make a paper kite</title>
+  <link rel="stylesheet" href="styles.css"><script defer src="script.js"></script>
+</head>
+<body id="top">
+<header><span>Kite Bench</span><nav><a href="#cut">Choose pieces</a><a href="#notes">Making notes</a></nav></header>
+<main>
+  <section class="sheet">
+    <div class="title"><h1>Cut a little sky.</h1><p>Mix paper patterns and a tail to make a kite. Save the finished drawing for a card or a print.</p></div>
+    <figure>
+      <svg xmlns="http://www.w3.org/2000/svg" id="drawing" viewBox="0 0 820 480" role="img" aria-label="Hand drawn diamond kite over a windy hillside">
+        <defs>
+          <pattern id="spots" width="25" height="25" patternUnits="userSpaceOnUse"><rect width="25" height="25" fill="#f0ede5"/><circle cx="12" cy="12" r="7" fill="#4e7bff"/></pattern>
+          <pattern id="checks" width="32" height="32" patternUnits="userSpaceOnUse"><rect width="32" height="32" fill="#fffdf4"/><path d="M0 0h16v16H0zM16 16h16v16H16z" fill="#17191b"/></pattern>
+          <pattern id="waves" width="48" height="28" patternUnits="userSpaceOnUse"><rect width="48" height="28" fill="#fffdf4"/><path d="M-2 15Q12 -3 24 14T50 12" fill="none" stroke="#4e7bff" stroke-width="8"/></pattern>
+          <pattern id="steps" width="32" height="32" patternUnits="userSpaceOnUse"><rect width="32" height="32" fill="#4e7bff"/><path d="M0 6h16v15h16" fill="none" stroke="#fffdf4" stroke-width="6"/></pattern>
+          <path id="bow" d="M0 0l-15-10q-5 8-3 18L0 0l17 10q5-13 0-19Z" fill="#4e7bff" stroke="#17191b" stroke-width="2"/>
+        </defs>
+        <rect width="820" height="480" fill="#f0ede5"/>
+        <g stroke="#17191b" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M28 135q49 3 99-1 36-2 25-16-8-10-22-2M66 146l108-2q38 0 29 19-6 10-22 2m55 67 53-6m302-117q60-16 146-8m-95 10q45-6 75-3m-96 187q83-8 149-2" stroke="#4e7bff"/>
+          <path d="M87 72q-6-17 25-19Q128 7 170 49q33-13 32 15 38-3 34 11-82-5-149-3Zm527 154q-9-20 18-22 1-26 25-21 26-34 54-4 21-8 30 13 45-4 39 22-4 8-166 12Z" fill="#fffdf4"/>
+          <path d="M26 436q105-64 245-14 79 30 227 7 147-39 260 2m-701 6 69-5m-34 12 124-5m368-4q64-13 111-4M648 72q12-1 14 8 5-14 20-16m-106-9q7-3 13 6 3-9 16-11"/>
+          <path d="M77 421C94 243 362 398 435 172"/>
+          <g id="kite" transform="rotate(18 438 170)">
+            <path id="upper" d="M291 153Q350 76 436 23Q512 72 577 153L437 170Z" fill="#4e7bff"/>
+            <path id="rays" d="M437 170 316 123l26-26Zm0 0L386 56l21-13Zm0 0 32-124 25 20Zm0 0 94-68 23 23Z" fill="#fffdf4" stroke="none"/>
+            <path id="lower" d="M291 153L437 170 577 153Q520 269 439 356Q351 269 291 153Z" fill="url(#waves)"/>
+            <path d="M435 20q7 204 4 339M285 153q139 26 297 0M437 170q-42 38-33 62l35-159m-35 159 31 54"/>
+            <path d="M314 181Q376 293 435 338Q485 302 558 182M308 144Q366 74 431 37m13 1 117 102" stroke-width="1.5" stroke-dasharray="6 5"/>
+            <circle cx="437" cy="170" r="6" fill="#fffdf4"/>
+          </g>
+          <path d="M382 347q-42 83-138 34t-132-17"/>
+          <g id="bows"><use href="#bow" transform="translate(348 388) rotate(-30)"/><use href="#bow" transform="translate(300 398) rotate(3)"/><use href="#bow" transform="translate(246 381) rotate(26)"/><use href="#bow" transform="translate(190 358) rotate(16)"/><use href="#bow" transform="translate(128 355) rotate(-15)"/></g>
+          <path id="flags" display="none" d="M331 394l13 27 14-39m-78 11 4 33 23-30m-78-23-10 29 34-16m-87-33-3 32 31-26m-81 6 24 24 7-37" fill="#4e7bff"/>
+          <path id="ribbon" display="none" d="M382 347q-42 83-138 34t-132-17l17-22-27 10q42-58 154 11 68 39 126-16Z" fill="#4e7bff"/>
+          <g stroke="#4e7bff"><path d="M590 387q9 6 14 16m-2-31q8 11 9 25m3-10q8-11 17-13M239 172l4 17m-10-7 16-5M682 327l3 18m-10-9 17-2"/></g>
+        </g>
+      </svg>
+      <figcaption><span>Plate 01</span><span id="caption" role="status"></span></figcaption>
+    </figure>
+  </section>
+  <form id="cut" aria-label="Kite pieces">
+    <fieldset><legend>01 / Crown</legend>
+      <label><input type="radio" name="crown" value="rays" checked>Rays</label>
+      <label><input type="radio" name="crown" value="spots">Spots</label>
+      <label><input type="radio" name="crown" value="checks">Checks</label>
+    </fieldset>
+    <fieldset><legend>02 / Sail</legend>
+      <label><input type="radio" name="sail" value="waves" checked>Waves</label>
+      <label><input type="radio" name="sail" value="steps">Steps</label>
+      <label><input type="radio" name="sail" value="plain">Plain</label>
+    </fieldset>
+    <fieldset><legend>03 / Tail</legend>
+      <label><input type="radio" name="tail" value="bows" checked>Bows</label>
+      <label><input type="radio" name="tail" value="flags">Flags</label>
+      <label><input type="radio" name="tail" value="ribbon">Ribbon</label>
+    </fieldset>
+    <div class="actions"><button type="reset">Start again</button><a id="save" href="#drawing" download="paper-kite.svg">Save drawing</a></div>
+  </form>
+  <section id="notes"><h2>Making notes</h2><div><h3>Against the light</h3><p>For a tissue paper model, use a darker crown over a pale sail. The second layer of paper looks almost solid when you hold it up to a window.</p></div><div><h3>Print and fold</h3><p>The saved drawing is a vector image. Print it on the right half of a landscape sheet. Fold the paper down the middle to make a greeting card.</p></div></section>
+</main>
+<footer>Paper play / No. 1 <a href="#top">Back to the drawing</a></footer>
+</body></html>

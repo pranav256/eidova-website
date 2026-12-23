@@ -1,0 +1,66 @@
+/* Hallmark · Layerdeck · bedtime story deck */
+/* Keep every animal and its name in the same selectable fold. */
+:root { --plum:#553d91; --radio:#553d91; --rule:.0625rem solid var(--border); --accent-shadow:#7863ac38 }
+@media(prefers-color-scheme:dark) {
+  :root { --page:#211d2c; --ink:#f5f2ff; --quiet:#cac0df; --plum:#dacaff; --border:#514860; --wash:#312b41 }
+}
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:auto; padding:0 clamp(1rem,5vw,5rem); max-width:88rem; background:var(--page); color:var(--ink); font:1.0625rem/1.5 var(--type) }
+header,footer,.intro,#story,#guide { display:flex; align-items:center; justify-content:space-between; gap:1.2rem; flex-wrap:wrap }
+header,footer { padding:1rem 0; font-size:1rem }
+header { border-bottom:var(--rule) }
+a,button,summary { color:var(--plum); text-underline-offset:.23em; cursor:pointer; min-height:2.75rem }
+a { display:inline-flex; align-items:center }
+.brand { font-size:1.6rem; font-weight:bold; letter-spacing:-.05em; text-decoration:none; gap:.4rem }
+.intro { margin:clamp(2.5rem,5vw,5rem) 0 3.2rem; align-items:baseline }
+h1,h2,p { margin:0; min-width:0; overflow-wrap:break-word }
+h1,h2 { font-weight:500; letter-spacing:-.055em; line-height:1.06 }
+h1 { font-size:clamp(2.5rem,5.2vw,4.8rem) }
+h2 { font-size:clamp(1.8rem,3vw,2.9rem) }
+.intro p { color:var(--quiet); font-size:1.12rem }
+fieldset { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); border:none; min-width:0; padding:0; margin:0 0 3.1rem }
+label { position:relative; min-width:0; cursor:pointer; transform:rotate(var(--lean,0deg)) }
+label:nth-child(1) { --lean:-4deg }
+label:nth-child(2) { --lean:2deg }
+label:nth-child(3) { --lean:-2deg }
+label:nth-child(4) { --lean:4deg }
+label:nth-child(5) { --lean:-3deg }
+input { position:absolute; top:.6rem; right:1.45rem; accent-color:var(--radio); width:1.15rem; height:1.15rem; z-index:1; margin:0; cursor:pointer }
+.tile { display:flex; flex-direction:column; margin-inline:-.3rem; padding:1.1rem 1.5rem; background:var(--sheet); color:var(--card-ink); border:var(--rule); border-radius:var(--corner); box-shadow:0 1rem 2rem var(--shade); height:100% }
+.tile svg { display:block; width:95%; margin:0 auto 1rem; background:radial-gradient(ellipse,var(--lavender),transparent 67%); filter:drop-shadow(0 .65rem .35rem var(--accent-shadow)) }
+b { font-size:clamp(1rem,1.6vw,1.4rem); line-height:1.15; letter-spacing:-.04em }
+small { display:block; font-size:.95rem; margin-top:.35rem }
+label:has(input:checked),label:hover,label:focus-within { z-index:2; transform:translateY(-.8rem) rotate(0deg) }
+input:checked + .tile { box-shadow:0 0 0 .2rem var(--plum),0 1rem 2rem var(--accent-shadow) }
+:focus-visible,input:focus-visible + .tile { outline:.2rem dashed var(--plum); outline-offset:.4rem }
+#story { padding:clamp(1.5rem,3vw,3rem); background:var(--wash); border-radius:var(--corner) }
+#story > div:first-child { flex:1 1 28rem; max-width:60ch }
+#opening { margin:.8rem 0 .5rem }
+summary { padding:.65rem 0; text-decoration:underline }
+.actions { display:grid; gap:.6rem; flex:0 1 14rem }
+button { border:var(--rule); border-radius:.8rem; padding:.8rem 1rem; font:inherit; background:var(--page) }
+#change { background:var(--plum); color:var(--page) }
+button:hover { box-shadow:0 .28rem .6rem var(--accent-shadow) }
+a:hover,summary:hover { text-decoration-thickness:.15rem }
+#guide { padding:clamp(2rem,5vw,4rem) 0; border-bottom:var(--rule) }
+#guide p { max-width:57ch }
+@media(prefers-reduced-motion:no-preference) { label { transition:transform .22s ease-out } }
+@media(max-width:52rem) {
+  .intro { margin:2rem 0 2.2rem; gap:.6rem }
+  fieldset { grid-template-columns:repeat(6,minmax(0,1fr)); gap:.7rem; margin-bottom:1.65rem }
+  label { grid-column:span 2; transform:none }
+  input { right:.55rem }
+  label:nth-child(4) { grid-column:2/span 2 }
+  .tile { padding:1.8rem .65rem .65rem; margin:0; text-align:center; justify-content:center }
+  .tile svg { margin:0 auto .4rem; max-width:8rem }
+  small { font-size:.875rem; line-height:1.2 }
+  label:has(input:checked),label:hover,label:focus-within { transform:translateY(-.2rem) }
+  .actions { flex:1 1 100%; grid-template-columns:repeat(auto-fit,minmax(min(10rem,100%),1fr)) }
+}
+@media print {
+  header,footer,.intro,.actions,fieldset label:has(input:not(:checked)),summary,input { display:none }
+  body { background:white; color:black }
+  fieldset { display:block; width:12rem; margin:3rem auto }
+  #story { background:none; display:block }
+}

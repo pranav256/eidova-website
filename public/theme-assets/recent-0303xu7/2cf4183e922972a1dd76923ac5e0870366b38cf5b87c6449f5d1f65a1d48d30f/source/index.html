@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Chroma Loom | Light studies</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+  <header>
+    <a class="brand" href="#top"><svg viewBox="0 0 44 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="22" cy="20" rx="20" ry="9"/><ellipse cx="22" cy="20" rx="20" ry="9" transform="rotate(60 22 20)"/><ellipse cx="22" cy="20" rx="20" ry="9" transform="rotate(-60 22 20)"/></g></svg>Chroma Loom</a>
+    <nav aria-label="Studio"><a href="#mixer">Light mixer</a><a href="#process">Studio notes</a></nav>
+  </header>
+  <main>
+    <section class="room" aria-labelledby="name">
+      <div class="intro">
+        <p>Projection studies &nbsp; / &nbsp; Vol. 01</p>
+        <h1 id="name">Light on <br>the fold</h1>
+        <p>We make light installations for small stages. Try three ways to cast a beam through folded fabric.</p>
+      </div>
+      <figure>
+        <svg viewBox="0 0 720 570" role="img" aria-labelledby="projection">
+          <title id="projection">Folded ribbons of blue light</title>
+          <defs>
+            <linearGradient id="beam" x1="5%" x2="91%" y1="24%" y2="65%">
+              <stop stop-color="#546afc"/><stop offset=".29" stop-color="#d4f3ff"/><stop offset=".5" stop-color="#6178ff"/><stop offset=".73" stop-color="#ac9eff"/><stop offset="1" stop-color="#f8bfec"/>
+            </linearGradient>
+            <filter id="bloom" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="24"/></filter>
+            <path id="warp" d="M90 272C78 49 387 78 562 203S528 560 322 415S95 446 90 272Z"/>
+          </defs>
+          <g id="light" fill="none" stroke="url(#beam)">
+            <use href="#warp" stroke-width="74" filter="url(#bloom)" opacity=".82"/>
+            <g id="threads" stroke-width="1.6"></g>
+          </g>
+        </svg>
+        <figcaption aria-live="polite"><span id="number">01 / 03</span> <span id="scene">Taffeta · Two crossed loops</span></figcaption>
+      </figure>
+    </section>
+    <section id="mixer" aria-label="Light mixer">
+      <div class="swatches" role="group" aria-label="Fabric">
+        <button aria-pressed="true">Taffeta</button><button aria-pressed="false">Gauze</button><button aria-pressed="false">Organza</button>
+      </div>
+      <div class="range"><label for="twist">Twist</label><output for="twist">24°</output><input type="range" id="twist" min="-70" max="70" value="24"></div>
+      <div class="range"><label for="power">Intensity</label><output for="power">85%</output><input type="range" id="power" min="20" max="100" value="85"></div>
+      <button id="reset">Reset mix</button>
+    </section>
+    <section id="process">
+      <h2>Studio notes</h2>
+      <div><h3>In the room</h3><p>A narrow lamp sits just above the floor. We hang a length of cloth between the lamp and a white wall. Every pleat catches a little more light.</p></div>
+      <div><h3>On this screen</h3><p>Each thread marks one edge of a fold. Try gauze at a low intensity to see where the edges meet. Twist the fabric past zero to reverse the weave.</p></div>
+    </section>
+  </main>
+  <footer>Chroma Loom &nbsp; / &nbsp; Stage experiments <a href="#top">Back to the projection ↑</a></footer>
+</body>
+</html>

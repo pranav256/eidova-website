@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Echo Ridge | Echo distance</title>
+  <link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head><body id="top">
+<header><a href="#top">Echo Ridge</a><a href="#formula">The calculation</a></header>
+<main><div class="hero"><h1>Distance to the cliff</h1><output id="distance" for="delay temp"></output></div>
+<figure><svg viewBox="0 0 1000 320" role="img" aria-label="An echo crosses a valley to the cliff and returns">
+<defs><path id="rock" d="M0 118 48 52 109 125 164 106 239 211 322 196 450 238 539 258 605 215 694 210 781 81 815 99 920 13 1000 54"/></defs>
+<g fill="none" stroke="currentColor" opacity=".6"><use href="#rock" transform="translate(0 0) scale(1 1)"/><use href="#rock" transform="translate(0 11) scale(1 0.974)"/><use href="#rock" transform="translate(0 22) scale(1 0.948)"/><use href="#rock" transform="translate(0 33) scale(1 0.922)"/><use href="#rock" transform="translate(0 44) scale(1 0.896)"/><use href="#rock" transform="translate(0 55) scale(1 0.87)"/><use href="#rock" transform="translate(0 66) scale(1 0.844)"/><use href="#rock" transform="translate(0 77) scale(1 0.8180000000000001)"/><use href="#rock" transform="translate(0 88) scale(1 0.792)"/><use href="#rock" transform="translate(0 99) scale(1 0.766)"/><use href="#rock" transform="translate(0 110) scale(1 0.74)"/><use href="#rock" transform="translate(0 121) scale(1 0.714)"/><use href="#rock" transform="translate(0 132) scale(1 0.688)"/><use href="#rock" transform="translate(0 143) scale(1 0.662)"/><use href="#rock" transform="translate(0 154) scale(1 0.636)"/><use href="#rock" transform="translate(0 165) scale(1 0.6100000000000001)"/><use href="#rock" transform="translate(0 176) scale(1 0.5840000000000001)"/><use href="#rock" transform="translate(0 187) scale(1 0.558)"/><use href="#rock" transform="translate(0 198) scale(1 0.532)"/><use href="#rock" transform="translate(0 209) scale(1 0.506)"/><use href="#rock" transform="translate(0 220) scale(1 0.48)"/><use href="#rock" transform="translate(0 231) scale(1 0.45400000000000007)"/><use href="#rock" transform="translate(0 242) scale(1 0.42800000000000005)"/><use href="#rock" transform="translate(0 253) scale(1 0.402)"/><use href="#rock" transform="translate(0 264) scale(1 0.376)"/><use href="#rock" transform="translate(0 275) scale(1 0.35)"/></g>
+<g id="trace" stroke="currentColor" stroke-width="3" fill="none"><path d="M285 148H800M800 170H285" stroke-dasharray="6 6"/><path d="M774 136l23 12-23 12M350 158l-23 12 23 12"/></g>
+<g id="source" fill="currentColor"><circle cy="159" r="10"/><path d="M0 110v27m0 45v24" stroke="currentColor" stroke-width="3"/></g></svg><figcaption>Sound travels out and back.</figcaption></figure>
+<div class="deck">
+  <label for="delay">Echo delay <span id="seconds" aria-hidden="true"></span>
+    <input type="range" min="0.1" max="4" step="0.1" value="1" id="delay">
+  </label>
+  <label for="temp">Air temperature <span id="degrees" aria-hidden="true"></span>
+    <input type="range" min="-10" max="40" value="20" id="temp">
+  </label>
+  <button id="reset">Reset</button>
+</div>
+<section id="formula"><h2 id="speed"></h2><p>Sound speed in dry air is about 331 metres per second plus 0.6 times the temperature in Celsius. Multiply by the delay, then halve the result for the one-way distance. The ridge drawing is illustrative.</p></section></main>
+<noscript>Enable JavaScript for the interactive echo distance.</noscript>
+<footer><a href="#top">Back to top</a><a href="NOTICE.txt">Credits</a></footer>
+</body></html>

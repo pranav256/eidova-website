@@ -1,0 +1,39 @@
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+body { margin:0; overflow-wrap:anywhere }
+h1,h2,h3,p,figure,dl,dd { margin:0 }
+a,button,select,input,summary { min-height:2.75rem; color:inherit; font:inherit; cursor:pointer; text-underline-offset:.24em }
+a { display:inline-flex; align-items:center }
+button:disabled { cursor:default }
+:focus-visible { outline:.1875rem solid currentColor; outline-offset:.24rem }
+svg { display:block; max-width:100% }
+body { color:#14263b; font:1.05rem/1.55 Inter,system-ui,sans-serif; width:min(89%,74rem); margin:auto }
+header,section,dl { display:flex; align-items:center; justify-content:space-between; gap:2rem }
+header { padding:1rem 0; border-bottom:0.0625rem solid #d9e5f5; font-size:.93rem; gap:1rem }
+b { font-size:1.38rem; letter-spacing:-.04em }
+b:before { content:''; display:inline-block; background:#245fe3; width:1em; height:1em; clip-path:polygon(0 100%,48% 0,100% 100%,48% 67%); margin-right:.5rem }
+section,article { padding-block:clamp(2rem,5vw,5rem) }
+.notes { max-width:27rem }
+small,figcaption,dl { font: .9rem/1.5 ui-monospace,monospace }
+small,a,[role=status] { color:#164dc4 }
+h1 { font-size:clamp(3rem,6vw,5.7rem); line-height:.98; letter-spacing:-.065em; margin:.28em 0; font-weight:600 }
+label { display:flex; justify-content:space-between; align-items:center; margin:1.6rem 0 1rem }
+select,button { background:#f8fbff; padding:.48rem; border:0.0625rem solid #b5c9e6; border-radius:.55rem }
+select { width:61% }
+.keys { display:grid; grid-template-columns:repeat(4,1fr); gap:.48rem; margin:.6rem 0 1.1rem }
+@media(max-width:48rem){.keys{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.notes h2 { font-size:inherit; font-weight:400 }
+button[aria-pressed=true] { color:white; background:#245fe3 }
+button[aria-pressed=true]:focus-visible { outline-color:#164dc4 }
+button:hover { border-color:#245fe3 }
+figure { width:53%; text-align:center }
+svg { width:100%; background:radial-gradient(circle,#d8eafa,white 67%); stroke:#b5c9e6; fill:none }
+text { stroke:none; fill:#14263b; text-anchor:middle; dominant-baseline:central; font:600 1.0625rem ui-monospace,monospace }
+.sector { fill:#93bbff; stroke:#245fe3 }
+.picked { fill:#245fe3 }
+figcaption { margin-top:1rem }
+article { border-top:0.125rem solid #245fe3 }
+article p { max-width:55ch; margin-block:1rem }
+dl { flex-wrap:wrap; gap:1rem; padding:1.5rem 0; font-size:1.2rem }
+dd { color:#245fe3 }
+@media(max-width:48rem){ section { flex-direction:column; align-items:stretch } figure { width:100% } .notes { max-width:none } header a { max-width:14ch; text-align:right } }

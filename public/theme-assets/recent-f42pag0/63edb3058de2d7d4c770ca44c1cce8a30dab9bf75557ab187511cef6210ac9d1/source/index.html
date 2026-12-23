@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Mitten Desk | Winter lost property</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+<meta name="description" content="Sort eight lost mittens by hand, then match each left mitten to a right one with the same picture and cuff."></head>
+<body>
+  <svg width="0" height="0" class="library" aria-hidden="true">
+    <defs>
+      <pattern id="knit" width="8" height="7" patternUnits="userSpaceOnUse">
+        <path d="m1 1 3 4 3-4" fill="none" stroke="#fff" opacity=".22" stroke-width="1.3"/>
+      </pattern>
+      <path id="shape" d="M43 148C39 132 24 124 13 99L5 79C0 61 17 54 27 67L37 82 36 52C36 26 49 10 74 9 98 8 113 23 114 48L116 90Q117 124 103 148Z"/>
+      <g id="wool">
+        <use href="#shape" fill="currentColor" stroke="#211b2c" stroke-width="2"/>
+        <use href="#shape" fill="url(#knit)"/>
+        <path d="M37 82Q48 96 44 107M108 43Q110 95 106 112" fill="none" stroke="#17181b" stroke-width="3" opacity=".25"/>
+        <rect x="38" y="135" width="71" height="30" rx="5" fill="currentColor" stroke="#211b2c" stroke-width="2"/>
+      </g>
+      <g id="sun" stroke="#fff2c9" stroke-width="4" stroke-linecap="round">
+        <circle cx="75" cy="78" r="15" fill="#ffbd3f"/>
+        <path d="M75 48v9m0 42v9M45 78h9m42 0h9M54 57l6 6m30 30 6 6M54 99l6-6m30-30 6-6"/>
+      </g>
+      <g id="fir" fill="#fff2c9">
+        <path d="M75 41 53 70h12L46 89h14l-16 17h62L90 89h14L85 70h12Z"/>
+        <rect x="71" y="103" width="8" height="13"/>
+        <path d="m62 75 13 6 13-6M58 92l17 7 17-7" fill="none" stroke="currentColor" stroke-width="3"/>
+      </g>
+      <path id="stripes" d="M39 144h69m-69 12h69" stroke="#fff2c9" stroke-width="5"/>
+      <path id="ribs" d="M46 138v24m8-24v24m8-24v24m8-24v24m8-24v24m8-24v24m8-24v24m8-24v24" stroke="#fff2c9" stroke-width="3"/>
+    </defs>
+  </svg>
+  <header><span><i></i>Hilltop Play Hall</span><a href="#pairs">Matched pairs</a></header>
+  <main>
+    <section class="intro">
+      <h1>The Mitten Desk</h1>
+      <p>Eight mittens came in after sledging. Pick a left and a right with the same picture and cuff to put a pair back together.</p>
+    </section>
+    <section class="tray" aria-label="Loose mittens">
+      <div class="tools">
+        <div class="views"><button id="pile" aria-pressed="true">As found</button><button id="sort" aria-pressed="false">By hand</button></div>
+        <button id="again">Start over</button>
+      </div>
+      <p id="message" role="status">Pick any mitten to begin.</p>
+      <div id="mittens"></div>
+    </section>
+    <section id="pairs">
+      <h2>Matched pairs <span id="total">0 / 4</span></h2>
+      <p id="empty">Each pair goes here when you find it.</p>
+      <ul id="shelf"></ul>
+    </section>
+  </main>
+  <footer><span>Hilltop Play Hall / Winter lost property</span><a href="#mittens">Back to the mittens</a></footer>
+</body>
+</html>

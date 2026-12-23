@@ -1,0 +1,25 @@
+.site-theme-frame[data-site-theme='recent-hl5zmuz'] {
+  --site-background:#f0ede5; --site-ink:#17191b; --site-surface:#fffdf4; --site-muted:#454850; --site-rule:#898b89; --site-action:#254fb9; --site-action-ink:#fff;
+  --site-font:Arial,sans-serif; --site-display:Georgia,serif; --site-gutter:clamp(1rem,4vw,4.5rem);
+  --background:var(--site-background); --foreground:var(--site-ink); --card:var(--site-surface); --card-foreground:var(--site-ink); --muted-foreground:var(--site-muted); --primary:var(--site-action); --primary-foreground:var(--site-action-ink); --border:var(--site-rule); --font-sans:var(--site-font);
+  background:var(--site-background); color:var(--site-ink); font-family:var(--site-font);
+}
+.site-theme-frame[data-site-theme='recent-hl5zmuz'][data-appearance='dark'] { --site-background:#17191b; --site-ink:#f0ede5; --site-surface:#252a31; --site-muted:#c9cbd1; --site-rule:#74777b; --site-action:#a8c0ff; --site-action-ink:#17191b; }
+@media(prefers-color-scheme:dark) { .site-theme-frame[data-site-theme='recent-hl5zmuz'][data-appearance='system'] { --site-background:#17191b; --site-ink:#f0ede5; --site-surface:#252a31; --site-muted:#c9cbd1; --site-rule:#74777b; --site-action:#a8c0ff; --site-action-ink:#17191b; } }
+.site-theme-frame[data-site-theme='recent-hl5zmuz']{--pencil:var(--site-action);--label:'Courier New',monospace}
+.site-theme-frame[data-site-theme='recent-hl5zmuz'] .site-theme-header{border:0}
+.site-theme-frame[data-site-theme='recent-hl5zmuz'] .site-theme-main{max-width:95rem;gap:3.25rem}
+.site-theme-frame[data-site-theme='recent-hl5zmuz'] :is(.wordmark,h1,h2){font-family:var(--site-display);font-weight:400;letter-spacing:-.06em}
+.site-theme-frame[data-site-theme='recent-hl5zmuz'] .wordmark{font-style:italic}
+.site-theme-frame[data-site-theme='recent-hl5zmuz'] .home-hero{display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem;align-items:center;padding:2rem 0;min-height:0;border-block:.0625rem solid var(--site-ink)}
+.site-theme-frame[data-site-theme='recent-hl5zmuz'] h1{font-size:clamp(2.85rem,5.7vw,6.25rem);line-height:1}
+.site-theme-frame[data-site-theme='recent-hl5zmuz'] .home-hero-copy{max-width:36rem}
+.site-theme-frame[data-site-theme='recent-hl5zmuz'] .theme-wall{position:relative;inset:auto;width:100%;height:clamp(16rem,36vw,38rem);border-radius:43% 51% 47% 53% / 47% 47% 53% 53%;overflow:hidden;border:.125rem solid var(--pencil)}
+.site-theme-frame[data-site-theme='recent-hl5zmuz'] .home-stats,.site-theme-frame[data-site-theme='recent-hl5zmuz'] .site-theme-controls{display:flex;gap:1.25rem;flex-wrap:wrap;justify-content:space-between;font-family:var(--label)}
+.site-theme-frame[data-site-theme='recent-hl5zmuz'] :is(.lustre-editions,section[aria-label='Theme catalog'] > ul){display:grid;grid-template-columns:minmax(0,1fr);gap:2.25rem}
+.site-theme-frame[data-site-theme='recent-hl5zmuz'] :is(.lustre-edition,section[aria-label='Theme catalog'] > ul > li){grid-column:auto;box-shadow:none;border:0;border-radius:0;background:transparent;border-bottom:.125rem solid var(--pencil);padding-bottom:1.5rem}
+.site-theme-frame[data-site-theme='recent-hl5zmuz'] .site-theme-secondary{border-block:.0625rem solid var(--site-ink);padding:2rem 0}
+.site-theme-frame[data-site-theme='recent-hl5zmuz'] .footer-top{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:2rem}
+.site-theme-frame[data-site-theme='recent-hl5zmuz'] .footer-bottom{font-family:var(--label)}
+@media(min-width:68rem){.site-theme-frame[data-site-theme='recent-hl5zmuz'] .header-inner{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:3rem} .site-theme-frame[data-site-theme='recent-hl5zmuz'] .home-hero{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)} .site-theme-frame[data-site-theme='recent-hl5zmuz'] :is(.lustre-editions,section[aria-label='Theme catalog'] > ul){grid-template-columns:repeat(3,minmax(0,1fr))} .site-theme-frame[data-site-theme='recent-hl5zmuz'] .docs-layout{grid-template-columns:minmax(12rem,1fr) minmax(0,3fr);gap:4rem} .site-theme-frame[data-site-theme='recent-hl5zmuz'] .site-theme-secondary,.site-theme-frame[data-site-theme='recent-hl5zmuz'] .footer-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:3rem}}
+@media(prefers-reduced-motion:reduce) { .site-theme-frame[data-site-theme='recent-hl5zmuz'] * { animation:none !important; transition:none !important; } }

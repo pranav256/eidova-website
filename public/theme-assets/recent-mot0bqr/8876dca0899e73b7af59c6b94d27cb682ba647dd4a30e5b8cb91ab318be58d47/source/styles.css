@@ -1,0 +1,27 @@
+@font-face { font-family:'Geist Mono'; font-display:swap; font-weight:100 900; src:url('assets/geist-mono.woff2') format('woff2') }
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+body { margin:0; overflow-wrap:anywhere }
+h1,h2,h3,p,figure,dl,dd { margin:0 }
+a,button,select,input,summary { min-height:2.75rem; color:inherit; font:inherit; cursor:pointer; text-underline-offset:.24em }
+a { display:inline-flex; align-items:center }
+button:disabled { cursor:default }
+:focus-visible { outline:.1875rem solid currentColor; outline-offset:.24rem }
+svg { display:block; max-width:100% }
+:root { color-scheme:dark; --night:#07151f; --frost:#a7ffff; --rule:#395565 }
+body { font:1rem/1.6 "Geist Mono",ui-monospace,monospace; background:var(--night); color:#e8f1ee }
+header,form,article { width:min(91%,74rem); margin:auto; display:flex; align-items:center; justify-content:space-between; gap:1.5rem }
+header { padding:1rem 0; border-bottom:0.0625rem solid var(--rule) }
+header span,a { color:var(--frost) }
+h1 { font-size:clamp(2rem,5.5vw,5rem); text-align:center; font-weight:400; letter-spacing:-.08em; line-height:1.12; margin:2.5rem 5% .4rem }
+svg { width:100%; max-height:55vh }
+figure { position:relative }
+figcaption { text-align:center; color:var(--frost); font-size:.88rem; padding:.6rem 0 }
+form { padding:1.5rem 0; align-items:end; display:grid; grid-template-columns:1fr 2fr 1fr auto }
+label { display:grid; gap:.5rem }
+select,button { padding:.5rem 1rem; border:0.0625rem solid var(--rule); background:var(--night); border-radius:.25rem }
+button:hover,select:hover { border-color:var(--frost) }
+input { width:100%; accent-color:var(--frost); margin:0 }
+article { border-top:0.0625rem solid var(--rule); padding:4rem 0; margin-top:2rem }
+article p { max-width:50ch; color:#abc2d5 }
+@media(max-width:48rem){ form { grid-template-columns:minmax(0,1fr); gap:1rem } article { display:grid } header { font-size:.86rem; gap:.4rem } svg { height:64vw } }

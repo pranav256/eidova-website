@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Late Desk | Copy editing exercise</title>
+  <meta name="description" content="Check a fictional ferry story against dispatch notes, a boarding register and a fare notice. Correct three details before the morning edition.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><strong>Late Desk</strong><nav><a href="#sources">Source file</a><a href="#edit">Story</a><a href="#standard">Desk rules</a></nav></header>
+  <main>
+    <h1>The first crossing</h1><p class="intro">Check three details in a ferry story before the morning edition.</p>
+    <section id="desk">
+      <aside id="sources"><h2>Source file</h2><button type="button" aria-pressed="true">Dispatch log</button><button type="button">Boarding register</button><button type="button">Fare notice</button></aside>
+      <article aria-live="polite">
+        <svg viewBox="0 0 440 140" role="img" aria-label="A small passenger ferry passing the pier">
+          <defs><pattern id="water" width="44" height="10" patternUnits="userSpaceOnUse"><path d="M0 5H33" stroke="currentColor"/></pattern></defs>
+          <path d="M0 99H440V140H0Z" fill="url(#water)" opacity=".45"/>
+          <g fill="none" stroke="currentColor" stroke-width="3"><path d="M0 78H90V89H0M13 90V121M70 89V110M51 78V34H72M400 108V38L387 25H413L400 38M156 82V47H310V82M258 47V22H295V47M268 20V7M146 47H320"/>
+          <path d="M120 82H354L326 104H144Z" fill="currentColor"/><path d="M169 65H189M201 65H221M233 65H253M265 65H285" stroke-width="10"/><circle cx="113" cy="34" r="21" stroke-width="1"/></g>
+        </svg>
+        <h2 id="source-title"></h2><p id="record"></p><p id="byline"></p>
+      </article>
+      <form id="edit"><h2>Morning edition</h2>
+        <p>The first ferry from Milk Street to Old Quay left at <select aria-label="Departure time"><option>06:15</option><option>06:40</option><option>06:55</option></select> on Monday.</p>
+        <p>It carried <select aria-label="Passengers"><option>48</option><option>45</option><option>42</option></select> passengers. A single adult fare cost <select aria-label="Adult fare"><option>£3</option><option>£2</option><option>£4</option></select>.</p>
+        <div><button type="submit" data-action class="primary">Check story</button><button type="reset">Restore draft</button></div>
+        <p role="status" id="feedback"></p>
+      </form>
+    </section>
+    <section id="standard"><h2>Desk rules</h2><p>Use the actual departure time. Leave crew out of the passenger count. Quote the ordinary adult ticket. This is a fictional newsroom exercise.</p><a href="#sources">Read the sources</a></section>
+  </main>
+</body>
+</html>

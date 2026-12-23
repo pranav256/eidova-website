@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Remainder Club | String drawings</title>
+  <link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header><b>Remainder Club</b><a href="#experiment">Try an experiment</a></header>
+  <main>
+    <div class="intro"><h1>Draw a times table</h1><p id="intro">Move the multiplier to change the pattern.</p></div>
+    <figure>
+      <svg viewBox="-265 -265 530 530" role="img" aria-labelledby="diagram">
+        <title id="diagram">A circular times table</title>
+        <circle r="216" class="rim"/><path id="strings"/><path id="ticks"/>
+        <path id="string"/><circle id="begin" r="6"/><circle id="end" r="6"/>
+        <g id="numbers"></g>
+      </svg>
+      <figcaption><span>Start at the solid dot.</span> Follow the bright string to the ring.</figcaption>
+    </figure>
+    <form>
+      <label for="multiple">Multiplier <output id="factor" for="multiple">3</output></label>
+      <input id="multiple" type="range" min="2" max="11" value="3">
+      <label for="points">Pins around the circle</label>
+      <select id="points"><option>12</option><option>24</option><option>48</option><option selected>96</option><option>144</option></select>
+      <label for="start">Starting pin <output id="pin" for="start">41</output></label>
+      <input id="start" type="range" min="0" max="95" value="41">
+      <div class="answer" role="status"><p id="equation">41 × 3 = 123</p><p id="reason">One lap of 96 leaves 27.</p></div>
+      <button type="button" id="restart">Reset drawing</button>
+    </form>
+    <noscript>The drawing needs JavaScript. Try the experiment on paper with a clock face.</noscript>
+    <section id="experiment"><h2>Why does the line wrap?</h2>
+      <div><p>Number the pins clockwise from zero. Multiply the starting number. Every complete lap returns you to zero, so the remainder tells you where to finish.</p>
+      <p>Use 12 pins and start at 5. Multiply by 3. You get 15, which lands on 3. Try 6 instead of 3. Which two pins catch all the strings?</p>
+      <details><summary>Check the answer</summary><p>Zero and six. Every second multiple of six completes another lap of twelve. When both ends land on the same pin, you see a dot.</p></details></div>
+    </section>
+  </main>
+  <footer><a href="#intro">Back to the drawing</a></footer>
+</body>
+</html>

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-33m0b2z",
+  "title": "Eidova Layerdeck",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Tuck In",
+    "audience": "Children and adults taking turns telling bedtime stories",
+    "purpose": "Mix a folded paper animal with a setting and follow a surprise into a story of your own.",
+    "primaryAction": "Choose a friend, change the scene and print the story starter."
+  },
+  "design": {
+    "summary": "Five lavender cards hold animals drawn as folded paper. The chosen character rises above the fan and starts a story in the reading area below.",
+    "composition": ["A broad invitation leads to the fan of five friends.", "The reading area gives the opening lines more room than the scene controls.", "On Eidova the collection becomes a wide deck of tilted entries, with guide navigation laid across the page."],
+    "typography": { "body": "Arial and Helvetica with generous line spacing", "display": "Medium sans headings with close letter spacing" },
+    "palette": { "paper": "#ffffff", "ink": "#24232c", "lavender": "#d2caff", "wash": "#faf9fc", "plum": "#553d91" },
+    "materials": ["Folded paper animals", "Soft lilac light", "Rounded lavender sheets"],
+    "useCases": ["Family story games", "Illustrated learning packs", "Creative writing workshops"]
+  },
+  "entrypoint": "index.html",
+  "pages": [{"path":"index.html","title":"Tuck In | Make a bedtime story"}],
+  "siteTheme": {"layout":"editorial","css":"eidova.css"},
+  "documentation": {"setup":"README.md","design":"DESIGN.md"},
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original stories, paper illustrations, page and adapter",
+    "license": "MIT",
+    "authored": ["index.html","story.js","styles.css","eidova.css","README.md","DESIGN.md","THIRD_PARTY_NOTICES.txt"],
+    "upstream": [{"source":"content/eidova/design-templates/recent-33m0b2z/styles.css","license":"MIT","files":["tokens.css"],"notices":["LICENSE","THIRD_PARTY_NOTICES.txt"],"note":"Named the palette, type and material values from the packaged Layerdeck CSS."}],
+    "assets": [],
+    "retainedNotices": ["LICENSE","THIRD_PARTY_NOTICES.txt"],
+    "redistributionNotes": "Keep the indexed MIT notice and attribution with the original inline artwork. No external media is included."
+  },
+  "files": ["index.html","tokens.css","styles.css","story.js","eidova.css","README.md","DESIGN.md","LICENSE","THIRD_PARTY_NOTICES.txt"]
+}

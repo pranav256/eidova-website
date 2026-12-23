@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Giltwing · A brass rubbing</title>
+  <meta name="description" content="Reveal the relief of a heron by rubbing gold wax over a brass plate.">
+  <link rel="stylesheet" href="wax.css">
+  <script defer src="wax.js"></script>
+</head>
+<body>
+<main><div><p class="eyebrow">Brass rubbing workshop</p><h1>Giltwing</h1><p>Rub the plate in five passes to take a print of the marsh heron.</p></div>
+<figure><svg viewBox="0 0 410 410" role="img" aria-label="Engraved heron standing in reeds inside a ring of brass">
+<defs><clipPath id="stroke"><rect width="410" height="0"/></clipPath><pattern id="hatch" width="8" height="7" patternUnits="userSpaceOnUse"><path stroke="#f6d17b" stroke-width="4" d="M0 1H8M4 5H7"/></pattern>
+<g id="bird" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="205" cy="205" r="185"/><circle cx="205" cy="205" r="172" stroke-dasharray="2 12"/><path d="M66 265Q104 213 156 202Q194 193 217 201C259 164 167 140 221 90Q252 61 281 99L346 114L277 115C214 128 289 159 269 222Q258 259 201 256L99 270Z" fill="currentColor"/>
+<path d="M197 253V317L179 326M224 248L251 285L233 326M116 330H294M158 348H252M96 304Q116 286 118 257M125 305V246M287 305V204M304 305L324 234M286 284Q277 255 261 266M302 290Q343 283 340 246"/>
+<path d="M110 250Q166 206 214 219Q177 249 134 251M156 236L193 226M254 94L256 94" stroke="var(--cut)"/></g></defs>
+<circle cx="205" cy="205" r="200" fill="var(--plate)"/><use href="#bird" color="var(--low)" transform="translate(0 3)"/><use href="#bird" color="var(--wax)" clip-path="url(#stroke)"/><circle id="grain" cx="205" cy="205" r="190" fill="url(#hatch)" opacity=".08"/></svg></figure>
+<section aria-label="Wax passes"><output></output><div><button id="rub">Rub with wax</button><button id="new">Start again</button></div><p id="note">Wax catches on raised lines. The grooves stay red.</p></section></main>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Study one gull in eight printed frames. Move a paper strip to find the top and bottom of a wingbeat.">
+  <title>One Wingbeat | Flight studies</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <b><svg viewBox="0 0 56 24" aria-hidden="true"><path d="M1 2Q19 4 28 16Q37 4 55 2Q39 10 28 23Q17 10 1 2Z"/></svg> Flight studies</b>
+    <nav aria-label="Study"><a href="#notes">Field notes</a><button id="restart" hidden>Start over</button></nav>
+  </header>
+  <main>
+    <div class="lead">
+      <h1>One Wingbeat</h1>
+      <p id="intro">Move the strip. Mark the gull’s highest and lowest wingtips.</p>
+    </div>
+    <section aria-label="Paper viewer" id="viewer">
+      <div class="stage" role="slider" tabindex="0" aria-label="Flight frame" aria-valuemin="1" aria-valuemax="8" aria-valuenow="3" aria-describedby="help">
+        <div class="press" aria-hidden="true"><div class="track"></div></div>
+        <div class="roll" aria-hidden="true"></div>
+      </div>
+      <div class="bar">
+        <div class="steps"><button id="previous">Previous frame</button><button id="next" data-primary>Next frame</button></div>
+        <p id="help">Drag the paper or use the left and right arrow keys.</p>
+        <span id="count">Frame 03 of 08</span>
+      </div>
+      <div class="desk">
+        <div class="caption" aria-live="polite" aria-atomic="true"><h2 id="phase"></h2><p id="description"></p></div>
+        <div class="marks">
+          <div class="choices" hidden><button id="high">Mark highest</button><button id="low">Mark lowest</button></div>
+          <p role="status">Move one frame to begin marking.</p>
+        </div>
+      </div>
+    </section>
+    <aside id="notes">
+      <h2>Field notes</h2>
+      <p>Watch the black ends of the long outer feathers. They trace a much larger arc than the bend halfway along each wing. Use the small marks on the edges of the paper to judge their height.</p>
+      <p>Each print shows the gull from the front. Its head stays in the same place so you can follow the wings. These drawings show one stroke and its return, with no claim about how fast a gull flies.</p>
+    </aside>
+  </main>
+  <footer><span>Flight studies / Gull</span><a href="#viewer">Return to the strip</a></footer>
+  <template id="print">
+    <div class="print">
+      <span></span>
+      <svg viewBox="0 0 360 248" focusable="false" aria-hidden="true">
+        <path class="rule" d="M5 124H23M337 124H355M180 4V12M180 236V244"/>
+        <g class="wing"><path class="plume"/><path class="tip"/><path class="vein"/></g>
+        <g class="body">
+          <path d="M162 135L153 157Q181 164 207 157L198 135"/>
+          <path class="breast" d="M151 120Q157 150 180 156Q204 150 209 120Q181 99 151 120Z"/>
+          <path d="M162 123Q161 100 180 100Q199 100 198 123L193 135Q180 147 167 135Z"/>
+          <path class="bill" d="M173 122Q180 118 187 122L182 141L178 141Z"/>
+          <circle cx="169" cy="116" r="2.6"/><circle cx="191" cy="116" r="2.6"/>
+        </g>
+      </svg>
+    </div>
+  </template>
+</body>
+</html>

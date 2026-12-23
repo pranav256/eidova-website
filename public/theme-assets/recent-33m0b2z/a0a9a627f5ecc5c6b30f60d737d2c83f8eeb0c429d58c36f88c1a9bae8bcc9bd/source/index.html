@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tuck In | Make a bedtime story</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="story.js"></script>
+</head>
+<body id="top">
+  <header>
+    <a class="brand" href="#top"><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><path fill="currentColor" d="M30 3A19 19 0 1 0 37 29A19 19 0 0 1 30 3Z"/><path fill="currentColor" d="M16 10Q17 18 25 19Q17 20 16 28Q15 20 7 19Q15 18 16 10Z"/></svg>Tuck In</a>
+    <a href="#guide">How to play</a>
+  </header>
+  <main>
+    <div class="intro">
+      <h1>Who’s awake tonight?</h1>
+      <p>Pick a friend to start your bedtime story.</p>
+    </div>
+    <fieldset aria-label="Choose a friend">
+      <label>
+        <input type="radio" name="friend" value="Pip" checked>
+        <span class="tile">
+          <svg viewBox="0 0 200 180" aria-hidden="true">
+            <path fill="#7157b6" d="M35 28L81 49H123L172 24L160 87Q181 161 99 161Q17 157 44 89Z"/>
+            <path fill="#a994e8" d="M35 28L100 73L172 24L149 127L100 161L47 126Z"/>
+            <path fill="#cabcff" d="M100 74L47 104L100 161L149 104Z"/>
+            <path fill="#fef8ec" d="M100 69C48 18 19 102 75 104L100 120L126 104C178 93 154 22 100 69Z"/>
+            <circle fill="#312951" cx="73" cy="79" r="11"/><circle fill="#312951" cx="127" cy="79" r="11"/>
+            <path fill="#ef9334" d="M88 95H112L100 111Z"/><path fill="#7651ae" d="M45 97L16 145L67 121ZM154 97L184 145L133 121Z"/>
+          </svg>
+          <b>Pip the owl</b><small>Hears lost wishes</small>
+        </span>
+      </label>
+      <label>
+        <input type="radio" name="friend" value="Bean">
+        <span class="tile">
+          <svg viewBox="0 0 200 180" aria-hidden="true">
+            <path fill="#dfa16e" d="M52 96L23 25L56 9L90 87L119 74L150 8L180 26L145 99Z"/>
+            <path fill="#fff2d8" d="M51 93L23 25L69 61L55 10L95 84L116 84L150 8L143 72L180 26L145 99L160 125L132 161H67L35 128Z"/>
+            <path fill="#f2caa4" d="M35 128L90 120L67 161ZM160 125L112 120L132 161ZM67 161L100 123L132 161Z"/>
+            <path fill="#c66c68" d="M90 113H111L100 124Z"/><circle fill="#352d49" cx="72" cy="103" r="7"/><circle fill="#352d49" cx="128" cy="103" r="7"/>
+          </svg>
+          <b>Bean the rabbit</b><small>Plants tiny moons</small>
+        </span>
+      </label>
+      <label>
+        <input type="radio" name="friend" value="Rue">
+        <span class="tile">
+          <svg viewBox="0 0 200 180" aria-hidden="true">
+            <path fill="#4e87a9" d="M21 92L50 63L117 68L158 115L175 89L194 87L172 126L134 151H46L15 126Z"/>
+            <path fill="#9adadd" d="M15 126L21 92L50 63L117 68L130 92L57 119ZM158 115L154 72L175 89L192 64L194 87Z"/>
+            <path fill="#f4fbef" d="M15 126L57 119L158 115L134 151H46Z"/>
+            <path fill="#46738a" d="M67 114L109 160L121 123Z"/><circle fill="#102e47" cx="43" cy="99" r="7"/>
+            <path fill="#6597c1" d="M73 56L35 35L50 25L65 33ZM80 54L79 15L101 22ZM92 57L117 34L133 41Z"/>
+          </svg>
+          <b>Rue the whale</b><small>Collects echoes</small>
+        </span>
+      </label>
+      <label>
+        <input type="radio" name="friend" value="Moss">
+        <span class="tile">
+          <svg viewBox="0 0 200 180" aria-hidden="true">
+            <path d="M142 97L128 55M167 99L182 54" stroke="#365645" stroke-width="6"/>
+            <circle fill="#325142" cx="127" cy="50" r="8"/><circle fill="#325142" cx="183" cy="50" r="8"/>
+            <path fill="#729b65" d="M9 152L124 105L140 81L175 82L186 106L157 152Z"/>
+            <path fill="#a4d187" d="M9 152L113 125L140 81L157 152Z"/>
+            <path fill="#e5959c" d="M26 117L17 64L59 27L112 40L135 95L112 131H51Z"/>
+            <path fill="#ffcdba" d="M26 117L59 27L112 40L135 95L99 80L72 57L47 104Z"/>
+            <path fill="#a44665" d="M77 96L85 77L63 85L82 113L115 97L82 52L48 81L51 111L64 122L56 84L80 65L99 94L81 103Z"/>
+            <path d="M148 104q8 10 17 0" fill="none" stroke="#274939" stroke-width="3"/>
+          </svg>
+          <b>Moss the snail</b><small>Carries a library</small>
+        </span>
+      </label>
+      <label>
+        <input type="radio" name="friend" value="Kit">
+        <span class="tile">
+          <svg viewBox="0 0 200 180" aria-hidden="true">
+            <path fill="#c35b40" d="M28 20L97 56L170 20L154 96L101 162L45 98Z"/>
+            <path fill="#f89555" d="M28 20L69 82L97 56L132 80L170 20L184 115L101 162L15 113Z"/>
+            <path fill="#ffdca4" d="M15 113L60 94L101 151L141 94L184 115L101 162Z"/>
+            <path fill="#ed7745" d="M97 56L101 151L132 80Z"/>
+            <path fill="#453441" d="M85 137H115L101 155Z"/><path d="M50 97l22 10m57 0 22-10" stroke="#412e3d" stroke-width="6" stroke-linecap="round"/>
+          </svg>
+          <b>Kit the fox</b><small>Mends the night sky</small>
+        </span>
+      </label>
+    </fieldset>
+    <section id="story" aria-labelledby="chapter">
+      <div aria-live="polite">
+        <h2 id="chapter">Pip and the midnight train</h2>
+        <p id="opening">Pip heard a tiny wish rattling in an empty suitcase. The train pulled away with nobody at the wheel.</p>
+        <details><summary>Reveal a twist</summary><p id="twist">At the next station, an old umbrella climbed aboard and asked for a ticket to yesterday.</p></details>
+      </div>
+      <div class="actions"><button id="change">Change the scene</button><button id="print">Print this story</button></div>
+    </section>
+    <section id="guide">
+      <h2>How to play</h2>
+      <p>Read the first two sentences aloud. Take turns adding one sentence each. Open the twist when you need an idea. Before the last light goes out, give your friend a way home.</p>
+    </section>
+  </main>
+  <footer><span>Tuck In</span><a href="#top">Choose another friend</a></footer>
+</body>
+</html>

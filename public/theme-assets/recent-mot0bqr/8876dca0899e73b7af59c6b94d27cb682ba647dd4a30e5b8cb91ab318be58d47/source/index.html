@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Polar Loom · Aurora studies</title>
+  <meta name="description" content="Compose a still northern sky from luminous folds over an imaginary mountain basin.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+<header><span>✳ Polar Loom</span><a href="#study">Study notes ↓</a></header>
+<main><h1>Paint the northern sky</h1>
+<figure><svg viewBox="0 0 1200 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Aurora over an icy basin">
+<defs><linearGradient id="glow" x2="0" y2="1"><stop stop-color="#07151f"/><stop offset="1" stop-color="#255469"/></linearGradient><linearGradient id="light" x2="0" y2="1"><stop stop-color="#a7ffff" stop-opacity="0"/><stop offset=".88" stop-color="#7cffe2"/><stop offset="1" stop-color="#dafff9"/></linearGradient></defs>
+<path fill="url(#glow)" d="M0 0H1200V450H0Z"/><g id="stars" fill="#fff"/><g id="ribbon" stroke="url(#light)" stroke-width="4"/>
+<path fill="#193c50" d="M0 365L180 264 334 348 458 318 521 356 649 329 685 332 898 215 1045 341 1200 281V450H0Z"/>
+<path fill="#6590a1" d="M720 313L898 215 851 285 838 271 813 292 813 283ZM26 351L180 264 221 289 183 278 164 305 151 293Z"/>
+<path fill="#102734" d="M0 318L84 282 244 366 324 348 612 400 799 351 887 379 1200 258V450H0Z"/>
+<path fill="#07151f" d="M0 324L178 365 244 390 313 388 461 419 700 409 906 386 1200 326V450H0Z"/></svg>
+<figcaption aria-live="polite"></figcaption></figure>
+<form><label>Curtain<select><option>Swell</option><option>Ripple</option><option>Fan</option></select></label><label>Height<input type="range" min="20" max="100" value="75"></label><label>Colour<select><option>Ice</option><option>Iris</option><option>Ember</option></select></label><button type="reset">Reset sky</button></form>
+<article id="study"><h2>Study notes</h2><p>Follow the brightest edge of the curtain across the ridge. Set the height low, then switch from a slow swell to a ripple. Notice how the peaks make the closer folds look taller.</p><a href="#top">Back to the sky ↑</a></article></main>
+</body>
+</html>

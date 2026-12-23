@@ -1,0 +1,14 @@
+:root{--bg:#f4f8fd;--ink:#161a21;--muted:#696f78;--blue:#3e81d7;--orange:#f1843e;--line:#dce5ef;--card:white;--focus:#154f9c}
+*{box-sizing:border-box}
+body{margin:auto;max-width:82rem;padding:0 clamp(1rem,4vw,4rem);background:var(--bg);color:var(--ink);font:1.0625rem/1.55 system-ui,sans-serif;overflow-wrap:anywhere}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding-block:1.25rem}
+strong{letter-spacing:-.055em;font-size:1.45rem}a{color:inherit;text-underline-offset:.25em}
+figure,p,h1,h2,dd{margin:0}figure{text-align:center;transform:rotate(-3deg)}svg{display:block;width:100%}figcaption{background:var(--card);padding:.75rem 1.25rem;width:fit-content;margin:-.5rem auto 0;box-shadow:0 .6rem 2rem var(--line);border-radius:.9rem}
+#lesson{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:7%;padding-block:3rem 5rem}
+#round,#next{display:inline-block;color:var(--ink);background:var(--orange);padding:.5rem 1rem;border-radius:2rem;font-weight:600}
+h1,h2{font-size:clamp(3rem,6.2vw,6rem);line-height:1.02;letter-spacing:-.075em;font-weight:600;margin:.32em 0}
+h2{font-size:clamp(2rem,3vw,3rem)}#answers{display:grid;gap:.65rem;margin:1.5rem 0}
+button{font:inherit;color:inherit;text-align:left;background:var(--card);border:.1rem solid var(--line);padding:.9rem 1.35rem;border-radius:1rem;cursor:pointer;overflow-wrap:anywhere}
+button:hover:enabled{border-color:var(--blue)}button:disabled{cursor:default}#next[hidden]{display:none}#next{margin-top:.65rem}
+#guide{padding:2rem 0;border-block:.125rem dashed var(--line)}#guide p{max-width:59ch}dl{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:2rem}dl>div{display:grid;grid-template-rows:auto 1fr}dt{font-weight:600;color:var(--focus)}:focus-visible{outline:.2rem solid var(--focus);outline-offset:.2rem}
+@media(max-width:47rem){#lesson,dl{grid-template-columns:minmax(0,1fr);gap:2rem}#lesson{padding:0 0 2rem}figure{max-width:22rem;margin:auto;transform:none}nav{padding:0}h1{font-size:clamp(2.5rem,10vw,4rem)}}
