@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "levels",
+  "title": "Levels",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Sortwell",
+    "audience": "Community educators and households practising waste sorting",
+    "purpose": "Learn one fictional town’s collection rules by inspecting six objects and their materials.",
+    "primaryAction": "Pick the correct bin for each object, review the explanation and retry missed items."
+  },
+  "design": {
+    "summary": "Friendly outlined objects occupy a raised white tray. Green progress marks and rounded choices keep the lesson legible on a warm cream canvas.",
+    "composition": [
+      "An object tray shares the opening with a question and three bin choices.",
+      "A three-part rulebook leads to an answer history.",
+      "Eidova uses a capsule header, a two-part introduction and a three-column catalog."
+    ],
+    "typography": {
+      "body": "Inter with native system fallback",
+      "display": "Tight, semibold conversational questions"
+    },
+    "palette": {
+      "cream": "#fbf7ef",
+      "forest": "#1f2a24",
+      "leaf": "#2f8f46",
+      "mint": "#eef7ed"
+    },
+    "materials": [
+      "Raised white tray",
+      "Leaf-green progress marks",
+      "Round bin buttons"
+    ],
+    "useCases": [
+      "Sorting lessons",
+      "Museum quizzes",
+      "Community workshops"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Sortwell | Bin practice"
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "collection.css",
+    "eidova.css",
+    "index.html",
+    "original/LICENSE",
+    "sort.js",
+    "tokens.css"
+  ],
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted original site, vector illustrations and structural composition)",
+    "license": "MIT for original work. Retained sources use Apache-2.0-labelled bundled terms with modified sections 6 and 9.",
+    "authored": [
+      "DESIGN.md",
+      "LICENSE",
+      "README.md",
+      "THIRD_PARTY_NOTICES.txt",
+      "collection.css",
+      "eidova.css",
+      "index.html",
+      "sort.js"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-systems/levels",
+        "license": "Apache-2.0-labelled bundled terms with modified sections 6 and 9",
+        "files": [
+          "tokens.css"
+        ],
+        "notices": [
+          "THIRD_PARTY_NOTICES.txt",
+          "original/LICENSE"
+        ],
+        "note": "OpenDesign Levels tokens and the bundled license are retained byte for byte. The bundled Apache-2.0-labelled license has modified sections 6 and 9."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt",
+      "original/LICENSE"
+    ],
+    "redistributionNotes": "Distribute all notices with the source. All illustrations are original inline SVG. OpenDesign Levels tokens and the bundled license are retained byte for byte. The bundled Apache-2.0-labelled license has modified sections 6 and 9."
+  }
+}

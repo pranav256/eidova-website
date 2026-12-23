@@ -1,0 +1,151 @@
+{
+  "id": "vercel",
+  "title": "Vercel",
+  "classification": "system",
+  "status": "implemented",
+  "revision": "d60a1223af5075fece0b2182f09522908e055a2e699004c6307bfc87b589fba9",
+  "concept": {
+    "name": "Slice Order",
+    "audience": "Computing students comparing scheduling policies",
+    "purpose": "Compare when three jobs finish on a single processor under two scheduling policies.",
+    "primaryAction": "Set the length of each job and a time slice, then run both schedules on the same timeline."
+  },
+  "design": {
+    "summary": "A white workspace groups the inputs above two processor traces. Blue marks the same job in each run.",
+    "composition": [
+      "The two traces share one time scale and a completion table. On phones each job keeps its own adjustment row.",
+      "The product uses a ruled engineering grid. A narrow setup column adjoins a larger wall, while a four-column catalog aligns to the same guides."
+    ],
+    "typography": {
+      "body": "Geist,\"Geist Sans\",-apple-system,\"Segoe UI\",Arial,sans-serif",
+      "display": "Geist,\"Geist Sans\",-apple-system,\"Segoe UI\",Arial,sans-serif"
+    },
+    "palette": {
+      "background": "#ffffff",
+      "ink": "#171717",
+      "surface": "#fafafa",
+      "muted": "#666666",
+      "rule": "#d8d8d8",
+      "action": "#171717",
+      "action-ink": "#ffffff"
+    },
+    "materials": [
+      "Shadow outlines",
+      "White graph paper",
+      "Blue time markers"
+    ],
+    "useCases": [
+      "Operating systems courses",
+      "Scheduling comparisons"
+    ]
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted original work)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/draft-baseline-vercel",
+        "license": "MIT",
+        "files": [
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "NOTICE.txt",
+          "THIRD_PARTY_NOTICES.txt"
+        ]
+      },
+      {
+        "source": "Open Design catalog Vercel design tokens",
+        "license": "Apache-2.0 label with supplied wording",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "licenses/original/LICENSE"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "https://github.com/rsms/inter",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "https://github.com/rsms/inter",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "https://github.com/rsms/inter",
+        "notice": "licenses/Inter-LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "NOTICE.txt",
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/fontsource-geist-LICENSE.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "licenses/original/LICENSE"
+    ],
+    "redistributionNotes": "Keep all supplied licenses and notices with the source. The bundled fonts retain their SIL Open Font License."
+  },
+  "inherited": {
+    "kind": "design-systems",
+    "sourcePath": "content/eidova/design-systems/vercel",
+    "sourceUri": "design://eidova/design-systems/vercel",
+    "sourceTokenUri": "design://eidova/design-systems/vercel/files/tokens.css",
+    "origin": "registry",
+    "revision": null,
+    "fileCount": 41,
+    "bytes": 594941,
+    "license": "Apache-2.0",
+    "licensePaths": [
+      "LICENSE"
+    ],
+    "componentSource": "vercel",
+    "sourcePalettePath": "../eidova-website/src/catalog-themes.json#/vercel",
+    "baselineDraftId": "draft-baseline-vercel"
+  },
+  "manifestPath": "content/website-artifacts/d60a1223af5075fece0b2182f09522908e055a2e699004c6307bfc87b589fba9/manifest.json",
+  "manifestUrl": "/theme-assets/vercel/d60a1223af5075fece0b2182f09522908e055a2e699004c6307bfc87b589fba9/manifest.json",
+  "previewUrl": "/theme-assets/vercel/d60a1223af5075fece0b2182f09522908e055a2e699004c6307bfc87b589fba9/source/index.html",
+  "downloadUrl": "/theme-assets/vercel/d60a1223af5075fece0b2182f09522908e055a2e699004c6307bfc87b589fba9/source.tar.gz",
+  "siteTheme": {
+    "id": "vercel",
+    "title": "Vercel",
+    "revision": "d60a1223af5075fece0b2182f09522908e055a2e699004c6307bfc87b589fba9",
+    "layout": "atlas",
+    "css": "/theme-assets/vercel/d60a1223af5075fece0b2182f09522908e055a2e699004c6307bfc87b589fba9/source/eidova.css",
+    "fonts": [],
+    "status": "original"
+  },
+  "screenshots": [],
+  "verification": {
+    "integrity": "passed",
+    "standalone": "unreviewed",
+    "eidova": "unreviewed",
+    "humanApproved": false
+  }
+}

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Half Fold | Flashcard practice</title>
+<meta name="description" content="Write a small deck of questions and review the ones you miss until you remember them.">
+<link rel="stylesheet" href="styles.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<header><strong>Half Fold</strong><nav><a href="#practice">Practice</a><a href="#write">Add a card</a></nav></header>
+<main><section id="practice"><svg width="105" height="76" viewBox="0 0 105 76" role="img" aria-label="Origami bird"><g stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 9L57 33L81 12L99 23L83 22L59 66L28 55Z" fill="#8bc1fa"/><path d="M4 9L52 61L57 33Z" fill="#f6f5f4"/><path d="M10 49L38 41L59 66Z" fill="#0075de"/></g><circle cx="81" cy="18" r="2"/></svg>
+<h1>Recall a little.</h1><p>Try to answer before you turn the card over. Choose Again to bring it back later.</p>
+<div class="page"><div id="tally"></div><progress aria-label="Cards remembered"></progress><div aria-live="polite"><h2 id="question"></h2><p id="answer" hidden></p></div><button id="reveal">Show answer</button><div id="rate" hidden><button id="again">Again</button> <button id="got">Got it</button></div><button id="restart" hidden>New round</button></div></section>
+<aside id="write"><h2>Add a card</h2><form><label>Question<input name="prompt" required maxlength="140" placeholder="What is a simile?"></label><label>Answer<textarea name="answer" required maxlength="320" rows="3"></textarea></label><button>Add to deck</button></form><p id="notice" role="status"></p><details><summary>Manage cards</summary><ul></ul></details></aside></main><footer><span id="storage"></span><a href="#practice">Back to practice</a></footer>
+<noscript>Enable JavaScript for the interactive controls.</noscript>
+</body>
+</html>

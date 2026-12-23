@@ -1,0 +1,63 @@
+/* design-systems/brutalism/tokens.css
+ * Structured token bindings for Brutalism.
+ * brutalist UI with hard black lines, loud yellow action, and intentionally raw layout structure.
+ */
+
+:root {
+  --bg: #f5f1e8;
+  --surface: #ffffff;
+  --surface-warm: #ffef5a;
+  --fg: #000000;
+  --fg-2: #222222;
+  --muted: #555555;
+  --meta: #000000;
+  --border: #000000;
+  --border-soft: #000000;
+  --accent: #ffef5a;
+  --accent-on: #000000;
+  --accent-hover: color-mix(in oklab, var(--accent), black 8%);
+  --accent-active: color-mix(in oklab, var(--accent), black 14%);
+  --success: #00b050;
+  --warn: #ff8c00;
+  --danger: #ff2b2b;
+  --font-display: Arial Black, Impact, sans-serif;
+  --font-body: Arial, Helvetica, sans-serif;
+  --font-mono: "Courier New", ui-monospace, monospace;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.75rem;
+  --text-2xl: 2.625rem;
+  --text-3xl: 4rem;
+  --text-4xl: 5.5rem;
+  --leading-body: 1.35;
+  --leading-tight: 0.98;
+  --tracking-display: 0;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --section-y-desktop: 5.5rem;
+  --section-y-tablet: 4rem;
+  --section-y-phone: 2.75rem;
+  --radius-sm: 0rem;
+  --radius-md: 0rem;
+  --radius-lg: 0rem;
+  --radius-pill: 624.9375rem;
+  --elev-flat: none;
+  --elev-ring: 0 0 0 0.0625rem var(--border);
+  --elev-raised: 0.5rem 0.5rem 0 #000000;
+  --focus-ring: 0 0 0 0.25rem #000000, 0 0 0 0.5rem #ffef5a;
+  --motion-fast: 90ms;
+  --motion-base: 140ms;
+  --ease-standard: steps(2, end);
+  --container-max: 72.5rem;
+  --container-gutter-desktop: 2.25rem;
+  --container-gutter-tablet: 1.5rem;
+  --container-gutter-phone: 1rem;
+}

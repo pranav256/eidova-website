@@ -1,0 +1,17 @@
+.site-theme-frame[data-site-theme='replicate']{--site-background:#ffffff;--site-ink:#202020;--site-surface:#f8f8f8;--site-rule:#202020;--site-muted:#555555;--site-action:#202020;--site-action-ink:#ffffff;--site-font:"basier-square",ui-sans-serif,system-ui,sans-serif;--site-display:"rb-freigeist-neue",ui-sans-serif,system-ui,sans-serif;overflow-wrap:anywhere}
+.site-theme-frame[data-site-theme='replicate'][data-appearance=dark]{--site-background:#141414;--site-ink:#f8f8f8;--site-surface:#222222;--site-rule:#f8f8f8;--site-muted:#cecece;--site-action:#f8f8f8;--site-action-ink:#141414}
+@media(prefers-color-scheme:dark){.site-theme-frame[data-site-theme='replicate'][data-appearance=system]{--site-background:#141414;--site-ink:#f8f8f8;--site-surface:#222222;--site-rule:#f8f8f8;--site-muted:#cecece;--site-action:#f8f8f8;--site-action-ink:#141414}}
+.site-theme-frame[data-site-theme='replicate']{--signal:#ea2804}
+.site-theme-frame[data-site-theme='replicate'] .header-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;border-bottom:.18rem solid var(--site-ink);padding-bottom:1rem}
+.site-theme-frame[data-site-theme='replicate'] .site-theme-header a[aria-current=page]{box-shadow:inset 0 -.2rem var(--signal)}
+.site-theme-frame[data-site-theme='replicate'] .site-theme-main{grid-template-columns:minmax(0,1fr);gap:2rem;max-width:99rem}
+.site-theme-frame[data-site-theme='replicate'] h1{font-size:clamp(2.75rem,5.5vw,5rem);letter-spacing:-.07em;line-height:1}
+.site-theme-frame[data-site-theme='replicate'] .site-theme-secondary{grid-column:1/-1;padding:1.6rem 0;border-block:.12rem solid var(--site-rule)}
+.site-theme-frame[data-site-theme='replicate'] .footer-top{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;font-family:monospace}
+@media(min-width:73rem){
+ .site-theme-frame[data-site-theme='replicate'] .site-theme-main:has(.site-theme-hero){grid-template-columns:minmax(0,2.7fr) minmax(0,1fr);align-items:start}
+ .site-theme-frame[data-site-theme='replicate'] .site-theme-hero{grid-column:2;grid-row:1;padding-top:1.5rem;border-top:.5rem solid var(--signal)}
+ .site-theme-frame[data-site-theme='replicate'] .site-theme-primary{grid-column:1;grid-row:1}
+ .site-theme-frame[data-site-theme='replicate'] section[aria-label='Theme catalog']>ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.08rem;background:var(--site-rule)}
+ .site-theme-frame[data-site-theme='replicate'] section[aria-label='Theme catalog']>ul>li{background:var(--site-background);min-width:0;padding:1.1rem}
+}

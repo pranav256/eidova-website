@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nearbank · Short walks in Merewick</title>
+  <meta name="description" content="Compare three fictional neighborhood walks by distance, terrain and steps. Read illustrated directions or print a route for your pocket.">
+  <link rel="stylesheet" href="original/tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#walks">Skip to walks</a>
+  <header>
+    <a class="brand" href="#walks">
+      <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true"><path d="M5 29V12C5 4 14 4 18 15S31 33 31 24V7" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/><circle cx="5" cy="29" r="4" fill="currentColor"/><circle cx="31" cy="7" r="4" fill="currentColor"/></svg>
+      Nearbank
+    </a>
+    <a href="#guide">Reading the maps</a>
+  </header>
+  <main id="walks" tabindex="-1">
+    <div class="intro">
+      <div><p class="place">Merewick <span>·</span> Neighborhood walks</p>
+        <h1>Take a short walk.</h1>
+      </div>
+      <p>Choose a route through our fictional city by distance, steps and terrain.</p>
+    </div>
+    <div class="spread">
+      <aside aria-label="Find a walk">
+        <div class="filters" hidden>
+          <label>Distance
+            <select id="distance"><option value="all">Any distance</option><option value="short">Up to 1 km</option></select>
+          </label>
+          <label class="check"><input type="checkbox" id="level"> No steps</label>
+          <button type="button" id="clear">Clear filters</button>
+        </div>
+        <nav aria-label="Walks">
+          <h2><span id="count" role="status">3 walks</span></h2>
+          <a href="#tide-marks">
+            <span class="district">Salt Reach</span><strong>The tide marks on the wall</strong>
+            <span>800 m · 16 min · No steps</span><span>Level concrete · Loop</span>
+          </a>
+          <a href="#pear-wall">
+            <span class="district">Kiln End</span><strong>A pear tree, trained flat</strong>
+            <span>1,150 m · 23 min · No steps</span><span>Gravel and paving · One way</span>
+          </a>
+          <a href="#bell-cut">
+            <span class="district">Rafter Hill</span><strong>Bells above the roof tiles</strong>
+            <span id="bell-summary">900 m · 18 min · 12 steps</span><span id="bell-surface">Paving · Longer lane without steps</span>
+          </a>
+        </nav>
+      </aside>
+      <div class="routes">
+        <article id="tide-marks" aria-labelledby="tide-title" tabindex="-1">
+          <h2 id="tide-title">The tide marks on the wall</h2>
+          <p class="facts">Salt Reach · 800 m · 16 min · No steps</p>
+          <figure>
+            <img src="assets/tide-marks.svg" width="480" height="360" alt="Salt Reach loop. From Ferry Clock go east along the quay, turn inland at Salt Store, then return by Net Yard and West Gate.">
+            <figcaption>Ferry Clock and back <a href="assets/tide-marks.svg">Open full map</a></figcaption>
+          </figure>
+          <p>Down by the ferry, somebody has cut the height of each winter tide into the old salt store. The highest mark is just above the doorbell.</p>
+          <h3>Ground and places to rest</h3>
+          <p>Level concrete with a flush metal seam at the yard entrance. The narrowest gap is 1.6 m at West Gate. A rail runs along the water. The quay has little shade.</p>
+          <p>Benches with backs stand at the clock, the store and the yard. A level public toilet with grab rails is beside the clock.</p>
+          <h3>Along the quay</h3>
+          <ol>
+            <li><strong>Ferry Clock · 240 m</strong>Face the water under the blue clock. Turn left and keep the rail on your right until you reach the brick store with a red door.</li>
+            <li><strong>Salt Store · 160 m</strong>Look for the dates cut into the doorframe. Turn left away from the river. Follow the wall through the wide opening into Net Yard.</li>
+            <li><strong>Net Yard · 260 m</strong>At the covered bench, turn left. Follow the row of iron hooks west along the sheds to West Gate.</li>
+            <li><strong>West Gate · 140 m</strong>Turn left through the gate onto the pedestrian lane. Walk straight back to the clock. There is no road to cross.</li>
+          </ol>
+          <p class="shorter"><strong>Shorter walk</strong> Turn back at the store for a 480 m return along the same railing.</p>
+        </article>
+        <article id="pear-wall" aria-labelledby="pear-title" tabindex="-1">
+          <h2 id="pear-title">A pear tree, trained flat</h2>
+          <p class="facts">Kiln End · 1,150 m · 23 min · No steps</p>
+          <figure>
+            <img src="assets/pear-wall.svg" width="480" height="360" loading="lazy" alt="One-way walk from Tram Arch through Dye Garden and Pear Wall to Glasshouse. The garden section is gravel.">
+            <figcaption>Tram Arch to Glasshouse <a href="assets/pear-wall.svg">Open full map</a></figcaption>
+          </figure>
+          <p>The pear branches grow sideways along old kiln bricks. Follow the garden path to see where the gardeners have tied each new shoot with a strip of blue cloth.</p>
+          <h3>Ground and places to rest</h3>
+          <p>Start on paving. Between the garden and the pear tree there are 320 m of compacted gravel, with a 60 m rise at 1 in 20 (5%). Loose stones can collect after rain. The garden gate opens to 1.2 m.</p>
+          <p>There are seats at both ends, a bench with arms at Dye Garden and a stone ledge at Pear Wall. The longest stretch without a seat is 450 m. The only toilet is up three steps at the glasshouse.</p>
+          <h3>Through the gardens</h3>
+          <ol>
+            <li><strong>Tram Arch · 380 m</strong>Start on the garden side of the tracks. Go north under the arch, then bear right beside the low brick wall. Stop at the blue garden gate.</li>
+            <li><strong>Dye Garden · 320 m</strong>Pass the bench and the beds of yellow flowers. Keep right at the fork. The gravel path climbs gently and bends east to the pear tree.</li>
+            <li><strong>Pear Wall · 450 m</strong>At the last pear branch, take the paved lane north. Turn right at the rain tank and follow the glass roof to the main doors.</li>
+            <li><strong>Glasshouse</strong>Finish outside the main doors. The Glasshouse tram stop is on this side of the street.</li>
+          </ol>
+          <p class="shorter"><strong>Shorter walk</strong> Avoid the gravel by turning back at Dye Garden. The paved return to Tram Arch makes a 760 m outing.</p>
+        </article>
+        <article id="bell-cut" aria-labelledby="bell-title" tabindex="-1">
+          <h2 id="bell-title">Bells above the roof tiles</h2>
+          <p class="facts" id="bell-facts" role="status">Rafter Hill · 900 m via 12 steps or 1,060 m via Weaver Lane without steps</p>
+          <fieldset hidden>
+            <legend>From Pump to Bell Deck</legend>
+            <label><input type="radio" name="way" value="stairs" checked> 12 steps</label>
+            <label><input type="radio" name="way" value="lane"> Weaver Lane · No steps</label>
+          </fieldset>
+          <p id="constraint" hidden></p>
+          <figure>
+            <img src="assets/bell-cut.svg" width="480" height="360" loading="lazy" alt="From South Hall go north to Pump. Take 12 steps east to Bell Deck or follow the longer dashed lane to the north. Both ways finish at East Library.">
+            <figcaption>South Hall to East Library <a href="assets/bell-cut.svg">Open full map</a></figcaption>
+          </figure>
+          <p>Stand under the copper canopy when the quarter hour sounds. The first note comes from the tower. The second comes back from the slate roofs across the cut.</p>
+          <h3>Ground and places to rest</h3>
+          <p>Paving throughout. The steps have a rail on the right. Both routes descend a 70 m stretch at 1 in 16 (6.25%) after the deck. The signal crossing has dropped kerbs and a tactile push button.</p>
+          <p>Seats at the hall, pump and deck. The library has a level entrance and a toilet with grab rails inside. The deck can be loud on the quarter hour.</p>
+          <h3>Over the cut</h3>
+          <ol>
+            <li><strong>South Hall · 260 m</strong>With the hall behind you, follow the level path north beside the small workshops. Stop at the hand pump.</li>
+            <li><div id="stairs-leg"><strong>Pump · 180 m</strong>Turn right to climb the 12 steps and follow the short passage east to the deck.</div>
+              <div id="lane-leg"><strong>Pump via Weaver Lane · 340 m</strong>Continue north past the steps. Turn right along Weaver Lane, then right at the copper drainpipe. Reach the deck from the north. The lane is at least 1.4 m wide and rises at up to 1 in 24 (4.2%). There is no seat on the lane.</div></li>
+            <li><strong>Bell Deck · 460 m</strong>Leave the copper canopy on the south side. Descend the paved slope and turn left at the bottom. Cross at the signal and continue east to the library.</li>
+            <li><strong>East Library</strong>Finish at the library doors beside the bus stop. To return on foot, reverse the directions. The slope will be uphill.</li>
+          </ol>
+          <p class="shorter"><strong>Shorter walk</strong> The hall to the pump and back is 520 m on level paving. Turn around before the steps.</p>
+        </article>
+        <div class="actions"><button hidden type="button" id="print">Print this walk</button><button hidden type="button" id="download">Download directions</button><a href="#walks">Back to walks</a></div>
+      </div>
+    </div>
+  </main>
+  <footer id="guide" tabindex="-1">
+    <h2>Reading the maps</h2>
+    <p>North is up. Follow the numbered stops in order. The dashed line on Rafter Hill is Weaver Lane. Each distance runs to the next stop. Times assume 3 km/h before breaks.</p>
+    <p>“No steps” covers the path only. Check each walk for slopes, surfaces and toilet access. Merewick is fictional. Use local maps for real journeys.</p>
+    <a href="#walks">Choose a walk</a>
+  </footer>
+</body>
+</html>

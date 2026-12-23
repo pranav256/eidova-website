@@ -1,0 +1,21 @@
+/* Hallmark · theme: Glassmorphism · shape: interactive site */
+/* Critique: keep controls in reading order and adapt the illustration to the available measure. */
+:root{--face:Inter,system-ui,sans-serif;--gap:clamp(1rem,4vw,4rem);--clear:transparent}
+*{box-sizing:border-box}html,body{overflow-x:clip}
+body{margin:0 auto;background:var(--bg);color:var(--ink);font:400 1rem/1.55 var(--face)}
+h1,h2,h3,p,figure,dl,dd,ol,ul{margin:0;min-width:0;overflow-wrap:break-word}
+h1,h2,h3{line-height:1.07;letter-spacing:-.04em;font-weight:500;text-wrap:balance}
+button,input,select,textarea{font:inherit;color:inherit;min-width:0;max-width:100%}
+a,button,select,summary{cursor:pointer;color:inherit;text-underline-offset:.26rem}
+a,button,select,input{min-height:2.8rem}a,button{display:inline-flex;align-items:center;justify-content:center}
+button,select{border:.0625rem solid var(--sub);background:var(--paper);padding:.6rem 1rem}
+button:enabled:hover,button[aria-pressed=true],.primary{background:var(--action);color:var(--on);border-color:var(--action)}
+button:active:enabled{box-shadow:inset 0 0 0 .16rem var(--rule)}button:disabled{cursor:default;color:var(--sub);border-color:var(--rule)}
+:focus-visible{outline:.2rem solid var(--focus);outline-offset:.23rem}
+svg{display:block;max-width:100%}[hidden]{display:none!important}
+:root{--bg:#eef6ff;--paper:rgba(255,255,255,.74);--ink:#102033;--sub:#34465f;--action:#2659ab;--on:#fff;--focus:#102033;--rule:#8193af;--white:#fff;--violet:#7059ee;--cyan:#44e6fa;--pink:#fa9fdf;--round:1.75rem}
+body{background:radial-gradient(circle at 12% 35%,color-mix(in srgb,var(--cyan) 36%,transparent),transparent 58%),var(--bg);padding:0 4%}
+header,nav,.controls,fieldset div{display:flex;align-items:center;justify-content:space-between;gap:.5rem 1rem;flex-wrap:wrap}header{max-width:76rem;margin:auto;padding-block:1rem}strong{font-size:1.5rem;letter-spacing:-.05em}main{max-width:65rem;margin:auto;text-align:center}h1{font-size:clamp(2.7rem,5.2vw,5rem);line-height:1.04;margin-top:1.2rem}h2{font-size:clamp(1.9rem,3.4vw,3rem)}.intro{max-width:57ch;margin:1rem auto 1.65rem;color:var(--sub)}
+#compare{border:.09rem solid var(--white);border-radius:var(--round);background:color-mix(in srgb,var(--paper) 58%,transparent);padding:1rem;backdrop-filter:blur(1rem)}svg{width:100%}figcaption{display:grid;grid-template-columns:minmax(0,42fr) minmax(0,58fr);gap:.3rem}b{display:block;font-size:clamp(1.3rem,2.4vw,2.3rem);font-weight:500}
+.controls{background:var(--paper);text-align:left;border-radius:1.2rem;margin:1.2rem auto;padding:1rem 1.4rem;gap:1rem 2rem}.radius{flex:1 1 12rem}output{float:right;font-weight:600}input{display:block;width:100%;margin:0;accent-color:var(--action)}fieldset{min-width:0;border:0;padding:0;margin:0}fieldset div{gap:.4rem;justify-content:start}button{border-radius:var(--round);min-width:2.85rem}fieldset button{padding:.45rem .7rem}#result{font-weight:600;margin-bottom:.5rem}
+#math{text-align:left;max-width:57ch;margin:3rem auto}#math p{margin:1rem 0}@media(max-width:38rem){#compare{padding:.7rem}.controls{padding:1rem;gap:.75rem}.controls>*{flex-basis:100%}fieldset button{flex:auto}h1{margin-top:.6rem}}

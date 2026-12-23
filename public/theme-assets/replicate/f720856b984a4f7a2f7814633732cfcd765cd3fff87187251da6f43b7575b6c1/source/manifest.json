@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "id": "replicate",
+  "title": "Replicate",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Run Room",
+    "audience": "First-time computer science students",
+    "purpose": "Edit a row of sixteen bits and discover how consecutive values become count and value pairs.",
+    "primaryAction": "Flip bits and decode an edited sequence of runs"
+  },
+  "design": {
+    "summary": "A sixteen-key strip feeds a monochrome run diagram. Bright orange marks a transition, while the decoder accepts plain pairs in a borrowed terminal rhythm.",
+    "composition": [
+      "Oversized title and diagram key",
+      "Bit strip",
+      "Run diagram",
+      "Decoder and experiments"
+    ],
+    "typography": {
+      "body": "\"basier-square\",ui-sans-serif,system-ui,sans-serif",
+      "display": "\"rb-freigeist-neue\",ui-sans-serif,system-ui,sans-serif"
+    },
+    "palette": {
+      "paper": "#ffffff",
+      "ink": "#202020",
+      "surface": "#f8f8f8",
+      "rule": "#202020",
+      "muted": "#555555",
+      "action": "#202020",
+      "on": "#ffffff"
+    },
+    "materials": [
+      "Rule grid",
+      "Square keys",
+      "Orange signal marks"
+    ],
+    "useCases": [
+      "Compression lessons",
+      "Pattern exploration",
+      "Programming classes"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Run Room | Compression lessons"
+    }
+  ],
+  "files": [
+    "index.html",
+    "styles.css",
+    "script.js",
+    "eidova.css",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE.txt",
+    "CATALOG.txt"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Open Design contributors, bundled Replicate design system. Adapted colours, materials and font stacks.",
+        "license": "Apache-2.0 per bundled catalog, supplied terms retained",
+        "files": [],
+        "notices": [
+          "CATALOG.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "CATALOG.txt",
+      "LICENSE.txt"
+    ],
+    "redistributionNotes": "Retain CATALOG.txt, LICENSE.txt. The Run Room interface, illustration and interactions are original."
+  }
+}

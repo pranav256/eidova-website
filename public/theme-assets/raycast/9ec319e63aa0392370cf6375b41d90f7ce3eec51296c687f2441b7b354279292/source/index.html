@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Keywell | Symbol practice</title>
+  <meta name="description" content="Practise typing brackets, marks and operators with short untimed keyboard drills.">
+  <link rel="stylesheet" href="styles.css"><script defer src="script.js"></script>
+</head>
+<body>
+  <header><a class="mark" href="#practice"><svg viewBox="0 0 60 40" aria-hidden="true"><path d="M4 36L23 4M21 36L40 4M38 36L57 4"/></svg>Keywell</a><a href="#guide">Practice guide</a></header>
+  <main>
+    <section id="practice" aria-labelledby="heading">
+      <div class="intro"><h1 id="heading">Symbol practice</h1><p>Type the highlighted symbol or tap its key below.</p></div>
+      <div class="instrument">
+        <div class="row"><label for="lesson">Drill</label><select id="lesson"><option>Brackets</option><option>Operators</option><option>Punctuation</option></select><span id="progress">0 / 12</span></div>
+        <div id="line" aria-hidden="true"></div>
+        <p role="status" id="prompt">Choose a drill to begin.</p>
+        <div id="keys" role="group" aria-label="Symbol keys"></div>
+        <div class="row"><span id="errors">No misses</span><button id="restart">Restart</button><button id="next" hidden>Next drill</button></div>
+      </div>
+      <noscript>Enable JavaScript for the typing drills.</noscript>
+    </section>
+    <section id="guide"><h2>Practice guide</h2><div><p>Read each pair from left to right. Try saying the symbol names before pressing a key. A wrong key leaves the cursor in place so you can try again.</p><p>Each drill has twelve symbols. Try all three at your own pace. Your best result for each drill lasts until you reload.</p><ul id="records"></ul></div></section>
+  </main>
+  <footer>Keywell typing room<a href="#practice">Back to practice</a></footer>
+</body>
+</html>

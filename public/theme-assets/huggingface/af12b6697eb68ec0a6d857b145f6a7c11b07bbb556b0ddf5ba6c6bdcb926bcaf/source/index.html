@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bee Parcel | Read the waggle dance</title>
+  <link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+  <meta name="description" content="Decode a honeybee’s direction relative to the sun. Read a dance bearing and find the correct flower on a compass.">
+</head>
+<body id="top">
+<header><b>⬡ Bee Parcel</b><a href="#notes">How bees point ↓</a></header>
+  <main><h1>Read the waggle dance</h1><p>Follow the angle from the sun. Which flower did the bee find?</p>
+  <section><figure><svg viewBox="0 0 500 450" role="img" aria-label="Compass with the sun above the hive. Clover north, poppy east, flax south and daisy west.">
+  <defs><g id="flower"><ellipse cy="-17" ry="16" rx="10"/><ellipse cy="17" ry="16" rx="10"/><ellipse cx="17" rx="16" ry="10"/><ellipse cx="-17" rx="16" ry="10"/><circle r="8" fill="#fff4cc"/></g></defs>
+  <g fill="none" stroke="currentColor"><circle cx="250" cy="228" r="153" stroke-dasharray="2 7" stroke-width="6"/><path d="M250 75V382M97 228H403" stroke-dasharray="4 6"/><circle cx="250" cy="228" r="90" fill="#fff4cc"/></g>
+  <g stroke="currentColor" stroke-width="2"><use href="#flower" x="250" y="75" fill="#ed97b2"/><use href="#flower" x="403" y="228" fill="#ef6636"/><use href="#flower" x="250" y="381" fill="#83baff"/><use href="#flower" x="97" y="228" fill="white"/></g>
+   <g text-anchor="middle" font-size="17" font-weight="600" fill="#182112" paint-order="stroke" stroke="#fff4cc" stroke-width="7" stroke-linejoin="round"><text x="250" y="26">☀ Sun</text><text x="250" y="130">Clover</text><text x="405" y="288">Poppy</text><text x="250" y="440">Flax</text><text x="95" y="288">Daisy</text></g>
+  <g id="bee" transform="translate(250 228)"><path d="M0 -84 -13 -65H13Z"/><g fill="white" stroke="currentColor" stroke-width="3"><ellipse cx="-29" rx="22" ry="31"/><ellipse cx="29" rx="22" ry="31"/></g><ellipse rx="26" ry="43"/><path stroke="#ffd21e" stroke-width="10" d="M-24 -11H24M-24 8H24M-18 26H18"/><circle cx="-9" cy="-29" r="4" fill="white"/><circle cx="9" cy="-29" r="4" fill="white"/></g></svg></figure>
+   <div class="key"><p id="round"></p><h2 id="clue"></h2><div id="flowers" role="group" aria-label="Flower choices"><button>Clover · North</button><button>Poppy · East</button><button>Flax · South</button><button>Daisy · West</button></div><p id="reply" role="status" aria-live="polite"></p><button id="next" hidden>Next dance</button></div></section>
+  <aside id="notes"><h2>How bees point</h2><p>On a vertical honeycomb, a waggle straight up means fly toward the sun. A waggle to the right means fly that far clockwise from the sun. A downward waggle points away from it.</p><a href="#top">Back to the hive ↑</a></aside></main>
+<noscript>Enable JavaScript to use Bee Parcel.</noscript>
+</body>
+</html>

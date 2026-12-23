@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "glassmorphism",
+  "title": "Glassmorphism",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Thin Film",
+    "audience": "Maths students comparing areas and volumes",
+    "purpose": "See how the same air needs more film when divided into separate bubbles.",
+    "primaryAction": "Choose the number of bubbles and change the original radius."
+  },
+  "design": {
+    "summary": "A single large iridescent sphere faces a group of equal bubbles. The comparison floats above a cyan and violet wash on frosted glass.",
+    "composition": [
+      "The experiment begins with a question above the glass plate.",
+      "The smaller bubbles share a common scale with the original.",
+      "Eidova places a translucent navigation strip above a centred gallery with a wide lead preview in each group."
+    ],
+    "typography": {
+      "body": "Inter with system fallback",
+      "display": "Inter with a system sans-serif fallback"
+    },
+    "palette": {
+      "ground": "#eef6ff",
+      "surface": "#f7fbff",
+      "ink": "#102033",
+      "muted": "#34465f",
+      "rule": "#8193af",
+      "action": "#2659ab",
+      "actionInk": "#ffffff"
+    },
+    "materials": [
+      "Cyan light",
+      "Violet rims",
+      "Frosted control surface"
+    ],
+    "useCases": [
+      "Geometry lessons",
+      "Science exhibits",
+      "Surface area demonstrations"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Thin Film | Bubble experiment"
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "app.js",
+    "eidova.css",
+    "index.html",
+    "original/LICENSE",
+    "original/tokens.css",
+    "style.css"
+  ],
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted original site, artwork and structural adapter)",
+    "license": "MIT for original work. Retained files use Apache-2.0-labelled bundled terms with modified sections 6 and 9.",
+    "authored": [
+      "DESIGN.md",
+      "README.md",
+      "app.js",
+      "eidova.css",
+      "index.html",
+      "style.css"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-systems/glassmorphism",
+        "license": "Apache-2.0-labelled bundled terms with modified sections 6 and 9",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "THIRD_PARTY_NOTICES.txt",
+          "original/LICENSE"
+        ],
+        "note": "The complete original Glassmorphism tokens and OpenDesign license are retained under original/. The bundled Apache-2.0-labelled license has modified sections 6 and 9."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt",
+      "original/LICENSE"
+    ],
+    "redistributionNotes": "Keep all supplied license files and notices. Artwork is original. The complete original Glassmorphism tokens and OpenDesign license are retained under original/. The bundled Apache-2.0-labelled license has modified sections 6 and 9."
+  }
+}

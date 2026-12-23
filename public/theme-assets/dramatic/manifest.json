@@ -1,0 +1,121 @@
+{
+  "id": "dramatic",
+  "title": "Dramatic",
+  "classification": "system",
+  "status": "implemented",
+  "revision": "03a2dbf8c8145195f74569b3ea6f80727af78911dbbe55d38518493eb8a7a197",
+  "concept": {
+    "name": "Plate Pair",
+    "audience": "Visitors at a public observatory",
+    "purpose": "Spot a moving asteroid against fixed stars in a pair of simulated exposures.",
+    "primaryAction": "Switch between two plates and identify the letter where a point of light moves."
+  },
+  "design": {
+    "summary": "Four lettered fields of blue starlight share a single frame. A narrow control column switches the exposure and invites a guess.",
+    "composition": [
+      "Exposure counter",
+      "Star plate",
+      "Letter choices",
+      "Coordinates and explanation"
+    ],
+    "typography": {
+      "display": "Inter or system sans",
+      "body": "System sans",
+      "mono": "Monospaced coordinates"
+    },
+    "palette": {
+      "background": "#090b12",
+      "surface": "#121722",
+      "foreground": "#f8fafc",
+      "secondaryText": "#cbd5e1",
+      "accent": "#60a5fa",
+      "accentText": "#06101d",
+      "border": "#94a3b8",
+      "focus": "#fbbf24"
+    },
+    "materials": [
+      "Dark glass",
+      "Cold white points",
+      "Blue sight lines"
+    ],
+    "useCases": [
+      "Astronomy clubs",
+      "Museum exhibits",
+      "Data comparison lessons"
+    ]
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "NOTICE.txt",
+      "README.md",
+      "eidova.css",
+      "index.html",
+      "plates.css",
+      "plates.js"
+    ],
+    "upstream": [
+      {
+        "source": "Open Design Dramatic system",
+        "url": "https://github.com/nexu-io/open-design/tree/b4ec310921f49ae512de1f0a1f3a4e7ce3d05f2f/design-systems/dramatic",
+        "license": "Bundled Apache-2.0 terms including modified sections 6 and 9",
+        "files": [
+          "original/tokens.css",
+          "original/design-tokens.json",
+          "original/system/tokens.default.json",
+          "original/source/tokens.source.json"
+        ],
+        "notices": [
+          "original/LICENSE",
+          "NOTICE.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "NOTICE.txt",
+      "original/LICENSE"
+    ],
+    "redistributionNotes": "All simulated stars, plate coordinates and teaching content are original. The Dramatic palette follows the supplied Open Design system. Retain the original notices with the website."
+  },
+  "inherited": {
+    "kind": "design-systems",
+    "sourcePath": "content/eidova/design-systems/dramatic",
+    "sourceUri": "design://eidova/design-systems/dramatic",
+    "sourceTokenUri": "design://eidova/design-systems/dramatic/files/tokens.css",
+    "origin": "bundled",
+    "revision": null,
+    "fileCount": 24,
+    "bytes": 135836,
+    "license": "Apache-2.0",
+    "licensePaths": [
+      "LICENSE"
+    ],
+    "componentSource": "minimal-light",
+    "sourcePalettePath": "../eidova-website/src/catalog-themes.json#/dramatic",
+    "baselineDraftId": "draft-baseline-dramatic"
+  },
+  "manifestPath": "content/website-artifacts/03a2dbf8c8145195f74569b3ea6f80727af78911dbbe55d38518493eb8a7a197/manifest.json",
+  "manifestUrl": "/theme-assets/dramatic/03a2dbf8c8145195f74569b3ea6f80727af78911dbbe55d38518493eb8a7a197/manifest.json",
+  "previewUrl": "/theme-assets/dramatic/03a2dbf8c8145195f74569b3ea6f80727af78911dbbe55d38518493eb8a7a197/source/index.html",
+  "downloadUrl": "/theme-assets/dramatic/03a2dbf8c8145195f74569b3ea6f80727af78911dbbe55d38518493eb8a7a197/source.tar.gz",
+  "siteTheme": {
+    "id": "dramatic",
+    "title": "Dramatic",
+    "revision": "03a2dbf8c8145195f74569b3ea6f80727af78911dbbe55d38518493eb8a7a197",
+    "layout": "atlas",
+    "css": "/theme-assets/dramatic/03a2dbf8c8145195f74569b3ea6f80727af78911dbbe55d38518493eb8a7a197/source/eidova.css",
+    "fonts": [],
+    "status": "original"
+  },
+  "screenshots": [],
+  "verification": {
+    "integrity": "passed",
+    "standalone": "unreviewed",
+    "eidova": "unreviewed",
+    "humanApproved": false
+  }
+}

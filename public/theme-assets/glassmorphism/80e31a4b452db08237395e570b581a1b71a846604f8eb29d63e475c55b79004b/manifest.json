@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "id": "glassmorphism",
+  "title": "Glassmorphism",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Thin Film",
+    "audience": "Maths students comparing areas and volumes",
+    "purpose": "See how the same air needs more film when divided into separate bubbles.",
+    "primaryAction": "Choose the number of bubbles and change the original radius."
+  },
+  "design": {
+    "summary": "A single large iridescent sphere faces a group of equal bubbles. The comparison floats above a cyan and violet wash on frosted glass.",
+    "composition": [
+      "The experiment begins with a question above the glass plate.",
+      "The smaller bubbles share a common scale with the original.",
+      "Eidova places a translucent navigation strip above a centred gallery with a wide lead preview in each group."
+    ],
+    "typography": {
+      "body": "Inter with system fallback",
+      "display": "Inter with a system sans-serif fallback"
+    },
+    "palette": {
+      "ground": "#eef6ff",
+      "surface": "#f7fbff",
+      "ink": "#102033",
+      "muted": "#34465f",
+      "rule": "#8193af",
+      "action": "#2659ab",
+      "actionInk": "#ffffff"
+    },
+    "materials": [
+      "Cyan light",
+      "Violet rims",
+      "Frosted control surface"
+    ],
+    "useCases": [
+      "Geometry lessons",
+      "Science exhibits",
+      "Surface area demonstrations"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Thin Film | Bubble experiment"
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 928,
+      "sha256": "1fcb61f12f97d8bcc56ec25176603ee170c88529755fb575fe3eae69a5303c53",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 326,
+      "sha256": "95211c3710523de90a6ebf62279faf17d7d191a97613f0da22ef182b415c7123",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 347,
+      "sha256": "466b7113534dbe50081c02f13e85fbae35af1c335444ca09bdc61a839a7af60b",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "app.js",
+      "bytes": 1912,
+      "sha256": "3a9db24980a203192666dfde39f4f271c28952caf016cdd440bf2124479473f9",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 5305,
+      "sha256": "ffe0505db6fda92c954579b61dcb75e5b15fbcf090370ac274cc2461a7c868c6",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 3197,
+      "sha256": "4447a522eb4b503e56b872c48308b9aeca9717b271ab400edc6e5c36dc9729a1",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3246,
+      "sha256": "0d8adaeb70964722fb078fca0e28ab42dbcaf1ce9cbba8d8a3b8fa39c76f783c",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 1815,
+      "sha256": "469f6268f5912766d1d83804120c2bbc89687f4b873d3e027a62891acfb53781",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "style.css",
+      "bytes": 3176,
+      "sha256": "c79527a72a994341c725fc7558836e9d082638a8edbef24de8f1bfb773fef9df",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted original site, artwork and structural adapter)",
+    "license": "MIT for original work. Retained files use Apache-2.0-labelled bundled terms with modified sections 6 and 9.",
+    "authored": [
+      "DESIGN.md",
+      "README.md",
+      "app.js",
+      "eidova.css",
+      "index.html",
+      "style.css"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-systems/glassmorphism",
+        "license": "Apache-2.0-labelled bundled terms with modified sections 6 and 9",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "THIRD_PARTY_NOTICES.txt",
+          "original/LICENSE"
+        ],
+        "note": "The complete original Glassmorphism tokens and OpenDesign license are retained under original/. The bundled Apache-2.0-labelled license has modified sections 6 and 9."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt",
+      "original/LICENSE"
+    ],
+    "redistributionNotes": "Keep all supplied license files and notices. Artwork is original. The complete original Glassmorphism tokens and OpenDesign license are retained under original/. The bundled Apache-2.0-labelled license has modified sections 6 and 9."
+  },
+  "revision": "80e31a4b452db08237395e570b581a1b71a846604f8eb29d63e475c55b79004b",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 11613,
+    "sha256": "c0d0801ada7e26c27aad96dc49856928183d4386b22b9fa53d3a914454c786f8",
+    "mimeType": "application/gzip"
+  }
+}

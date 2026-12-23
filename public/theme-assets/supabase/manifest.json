@@ -1,0 +1,155 @@
+{
+  "id": "supabase",
+  "title": "Eidova Supabase",
+  "classification": "system",
+  "status": "implemented",
+  "revision": "f5d017180d211b2f6c7ef0b1dacaff9dfaf261dbebbab80172b7436fb5fe62c2",
+  "concept": {
+    "name": "Single Pass",
+    "audience": "Researchers cleaning one-item-per-line lists before import",
+    "purpose": "Remove duplicate lines, surrounding spaces and empty rows while preserving the first spelling and order.",
+    "primaryAction": "Paste a list and select its cleaned version for copying."
+  },
+  "design": {
+    "summary": "Adjacent dark editor panes show the raw list and the cleaned text. Three fine paths converge into an emerald mark.",
+    "composition": [
+      "A narrow toolbar places the comparison rule just above the inputs. The two editors have a shared baseline and equal type size.",
+      "Changing the original recalculates the result. The footer gives separate counts for empty and repeated lines.",
+      "The host reads like a split editor with introduction and preview at the top, gallery on the left and a setup inspector on the right. Docs uses a left directory."
+    ],
+    "typography": {
+      "body": "Circular with local Inter fallback",
+      "display": "Circular medium"
+    },
+    "palette": {
+      "background": "#171717",
+      "surface": "#1c1c1c",
+      "ink": "#fafafa",
+      "muted": "#b4b4b4",
+      "rule": "#2e2e2e",
+      "action": "#3ecf8e",
+      "action-ink": "#0f0f0f"
+    },
+    "materials": [
+      "Graphite panels",
+      "Fine grey divisions",
+      "Emerald signal"
+    ],
+    "useCases": [
+      "Research notes",
+      "Inventory lists",
+      "Text processing"
+    ]
+  },
+  "provenance": {
+    "author": "Eidova contributors, AI-assisted original work",
+    "license": "MIT for original work. Inter is OFL-1.1. Upstream licenses retained.",
+    "authored": [
+      "index.html",
+      "script.js",
+      "styles.css",
+      "eidova.css",
+      "NOTICE.txt",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/draft-baseline-supabase",
+        "license": "Apache-2.0 catalog, MIT baseline",
+        "files": [
+          "original/tokens.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE.txt",
+          "NOTICE.txt",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/Template-MIT.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/original/LICENSE",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt"
+        ],
+        "note": "The Supabase design system contributes the token file preserved under original/. The source catalog is covered by licenses/original/LICENSE (Apache-2.0). The baseline supplies the local Inter files. No affiliation with the named brand is implied."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "@fontsource/inter/files/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "@fontsource/inter/files/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "@fontsource/inter/files/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/Template-MIT.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt"
+    ],
+    "redistributionNotes": "Redistribute with all recorded licenses, notices and original credits."
+  },
+  "inherited": {
+    "kind": "design-systems",
+    "sourcePath": "content/eidova/design-systems/supabase",
+    "sourceUri": "design://eidova/design-systems/supabase",
+    "sourceTokenUri": "design://eidova/design-systems/supabase/files/tokens.css",
+    "origin": "registry",
+    "revision": null,
+    "fileCount": 24,
+    "bytes": 188065,
+    "license": "Apache-2.0",
+    "licensePaths": [
+      "LICENSE"
+    ],
+    "componentSource": "supabase",
+    "sourcePalettePath": "../eidova-website/src/catalog-themes.json#/supabase",
+    "baselineDraftId": "draft-baseline-supabase"
+  },
+  "manifestPath": "content/website-artifacts/f5d017180d211b2f6c7ef0b1dacaff9dfaf261dbebbab80172b7436fb5fe62c2/manifest.json",
+  "manifestUrl": "/theme-assets/supabase/f5d017180d211b2f6c7ef0b1dacaff9dfaf261dbebbab80172b7436fb5fe62c2/manifest.json",
+  "previewUrl": "/theme-assets/supabase/f5d017180d211b2f6c7ef0b1dacaff9dfaf261dbebbab80172b7436fb5fe62c2/source/index.html",
+  "downloadUrl": "/theme-assets/supabase/f5d017180d211b2f6c7ef0b1dacaff9dfaf261dbebbab80172b7436fb5fe62c2/source.tar.gz",
+  "siteTheme": {
+    "id": "supabase",
+    "title": "Eidova Supabase",
+    "revision": "f5d017180d211b2f6c7ef0b1dacaff9dfaf261dbebbab80172b7436fb5fe62c2",
+    "layout": "atlas",
+    "css": "/theme-assets/supabase/f5d017180d211b2f6c7ef0b1dacaff9dfaf261dbebbab80172b7436fb5fe62c2/source/eidova.css",
+    "fonts": [
+      "/theme-assets/supabase/f5d017180d211b2f6c7ef0b1dacaff9dfaf261dbebbab80172b7436fb5fe62c2/source/assets/inter-latin-400-normal.woff2",
+      "/theme-assets/supabase/f5d017180d211b2f6c7ef0b1dacaff9dfaf261dbebbab80172b7436fb5fe62c2/source/assets/inter-latin-500-normal.woff2",
+      "/theme-assets/supabase/f5d017180d211b2f6c7ef0b1dacaff9dfaf261dbebbab80172b7436fb5fe62c2/source/assets/inter-latin-600-normal.woff2"
+    ],
+    "status": "original"
+  },
+  "screenshots": [],
+  "verification": {
+    "integrity": "passed",
+    "standalone": "unreviewed",
+    "eidova": "unreviewed",
+    "humanApproved": false
+  }
+}

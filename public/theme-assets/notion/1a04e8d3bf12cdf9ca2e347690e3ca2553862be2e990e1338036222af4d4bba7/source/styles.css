@@ -1,0 +1,14 @@
+:root{--paper:#ffffff;--ink:#171614;--surface:#f6f5f4;--rule:#d8d5d2;--muted:#615d59;--action:#005bab;--on:#ffffff}
+:root[data-mode=dark]{color-scheme:dark;--paper:#191918;--ink:#f6f5f4;--surface:#262523;--rule:#474542;--muted:#c4beb7;--action:#90c7ff;--on:#171614}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:1rem/1.5 "NotionInter",Inter,system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.25em}
+button,select,input,textarea{font:inherit;color:inherit;min-height:2.8rem;max-width:100%}
+button,select,summary{cursor:pointer}
+button:disabled{opacity:.52;cursor:default}
+:focus-visible{outline:.19rem solid var(--ink);outline-offset:.22rem}
+[hidden]{display:none!important}
+header,main,footer{max-width:73rem;margin:auto;padding:1.5rem 4%}header,footer,nav,li{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}a{color:var(--action)}header strong{font-size:1.4rem;letter-spacing:-.05em}main{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(16rem,1fr);gap:5vw;align-items:start;margin-block:2.5rem}aside{padding:1.6rem;background:var(--surface);border-radius:.6rem}h1{font-size:clamp(2.6rem,5vw,4.8rem);line-height:1;letter-spacing:-.065em;margin:.35rem 0}p,footer,#tally,summary{color:var(--muted)}p{max-width:50ch}.page{padding:1.6rem 0;border-top:.1rem solid var(--rule);margin-top:2rem}progress{width:100%;height:.52rem;accent-color:var(--action)}h2{margin:0;line-height:1.17;letter-spacing:-.04em}#question{font-size:clamp(1.9rem,3.1vw,3rem);margin:1.5rem 0}#answer{font-size:1.35rem;color:var(--ink)}label,input,textarea{display:block}label{margin:1.2rem 0 .5rem}input,textarea{width:100%;padding:.6rem;margin-top:.4rem;border:.08rem solid var(--rule);border-radius:.4rem;background:var(--paper)}textarea{resize:vertical}button{border:none;background:var(--action);color:var(--on);border-radius:.4rem;padding:.65rem 1rem;font-weight:600}button:hover{text-decoration:underline}#again,li button{color:var(--action);background:var(--surface)}li button{padding:.3rem}ul{padding:0}li{border-top:.08rem solid var(--rule);padding:.7rem 0;gap:.3rem}li,section,aside{overflow-wrap:anywhere}summary{padding:.7rem 0}footer{border-top:.08rem solid var(--rule);font-size:.92rem}
+@media(max-width:48rem){main{display:block;margin:0 auto;padding-top:.5rem}aside{padding:1.1rem}.page{margin-top:1.25rem}header{padding:1rem 4%}}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+footer a{display:inline-flex;align-items:center;min-height:44px}

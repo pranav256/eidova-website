@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Single Pass | List cleaner</title>
+  <meta name="description" content="Clean duplicate lines in your browser while preserving the first spelling and original order.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="original/tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+<header><strong><svg viewBox="0 0 48 40" aria-hidden="true"><path d="M1 4H14C23 4 21 20 31 20H47M1 20H31M1 36H14C23 36 21 20 31 20" stroke="currentColor" stroke-width="3" fill="none"/></svg>Single Pass</strong><a href="#rules">Cleaning rules</a></header>
+<main><h1>Remove duplicate lines</h1><p>Paste one entry per line. Keep the first spelling and the original order.</p>
+<div class="tools"><label><input id="sensitive" type="checkbox">Match case</label><span>Processed in this tab</span></div>
+<div class="editors"><div><label for="source">Original</label><textarea id="source" spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="One entry per line">Alder
+Birch
+Cedar
+alder
+
+Cedar
+Spruce</textarea></div>
+<div><label for="clean">Clean list</label><textarea id="clean" readonly spellcheck="false"></textarea></div></div>
+<div class="summary"><output id="count"></output><button id="select">Select result</button></div>
+<section id="rules"><h2>Cleaning rules</h2><p>We trim spaces at both ends of each line and skip blank rows. Spaces inside a name stay in place. Turn on Match case to keep both Alder and alder.</p><p>Select the result, then use your device’s copy command. Editing the original updates the clean list immediately.</p><a href="#top">Return to the lists</a></section></main>
+</body>
+</html>

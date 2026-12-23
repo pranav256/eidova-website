@@ -1,0 +1,46 @@
+
+.site-theme-frame[data-site-theme='vercel'] {
+  --site-background:#ffffff; --site-ink:#171717; --site-surface:#fafafa; --site-muted:#666666; --site-rule:#d8d8d8; --site-action:#171717; --site-action-ink:#ffffff;
+  --site-font:Geist,"Geist Sans",-apple-system,"Segoe UI",Arial,sans-serif; --site-display:var(--site-font);
+  --site-section-gap:clamp(2rem,5vw,5rem); --site-gutter:clamp(1rem,4vw,4rem);
+  background:var(--site-background); color:var(--site-ink); font-family:var(--site-font); color-scheme:light;
+}
+.site-theme-frame[data-site-theme='vercel'][data-appearance='dark'] { --site-background:#000000; --site-ink:#ededed; --site-surface:#151515; --site-muted:#b0b0b0; --site-rule:#383838; --site-action:#ededed; --site-action-ink:#171717; color-scheme:dark }
+@media(prefers-color-scheme:dark){ .site-theme-frame[data-site-theme='vercel'][data-appearance='system'] { --site-background:#000000; --site-ink:#ededed; --site-surface:#151515; --site-muted:#b0b0b0; --site-rule:#383838; --site-action:#ededed; --site-action-ink:#171717; color-scheme:dark } }
+.site-theme-frame[data-site-theme='vercel'] .header-inner { display:flex; align-items:center; flex-wrap:wrap; justify-content:space-between; gap:.75rem 1.2rem }
+.site-theme-frame[data-site-theme='vercel'] .desktop-navigation { flex-wrap:wrap; gap:.6rem 1.15rem }
+.site-theme-frame[data-site-theme='vercel'] .mobile-menu nav { background:var(--site-surface) }
+.site-theme-frame[data-site-theme='vercel'] :is(.wordmark,.desktop-navigation a,.home-lead) { color:var(--site-ink) }
+.site-theme-frame[data-site-theme='vercel'] :is(.connect-link,.migration-link-primary) { color:var(--site-action-ink); background:var(--site-action); padding:.75rem 1rem; height:auto; min-height:2.75rem; border-radius:.5rem }
+.site-theme-frame[data-site-theme='vercel'] :is(h1,h2,h3) { color:var(--site-ink); font-family:var(--site-display); line-height:1.06; letter-spacing:-.05em; font-weight:600 }
+.site-theme-frame[data-site-theme='vercel'] h1 { font-size:clamp(2.5rem,5vw,5.2rem); overflow-wrap:anywhere }
+.site-theme-frame[data-site-theme='vercel'] .home-title-mark { background:none }
+.site-theme-frame[data-site-theme='vercel'] .site-theme-main { grid-template-columns:minmax(0,1fr); max-width:96rem }
+.site-theme-frame[data-site-theme='vercel'] .site-theme-secondary { grid-column:1; min-width:0 }
+.site-theme-frame[data-site-theme='vercel'] :is([aria-labelledby='theme-use-heading'],[aria-labelledby='theme-source-heading'],[aria-labelledby='theme-character-heading']) { padding:clamp(1rem,2.4vw,2.5rem); background:var(--site-surface); border-radius:.5rem }
+.site-theme-frame[data-site-theme='vercel'] .site-theme-main :is(a,button,summary):focus-visible { outline-color:var(--site-ink) }
+.site-theme-frame[data-site-theme='vercel'] :is(.home-hero,.docs-layout,.footer-top,.lustre-editions) { display:grid; grid-template-columns:minmax(0,1fr); gap:1.75rem; min-height:0; padding:0 }
+.site-theme-frame[data-site-theme='vercel'] .theme-wall { margin:0; height:clamp(16rem,36vw,36rem); min-height:0; background:var(--site-surface) }
+.site-theme-frame[data-site-theme='vercel'] [aria-label='Theme catalog'] > ul { display:grid; grid-template-columns:minmax(0,1fr); gap:1.75rem }
+.site-theme-frame[data-site-theme='vercel'] :is(.lustre-edition,[aria-label='Theme catalog'] > ul > li) { min-width:0; grid-template-columns:minmax(0,1fr); gap:1rem; color:var(--site-ink); background:var(--site-surface); padding:1rem; border-radius:.5rem }
+.site-theme-frame[data-site-theme='vercel'] .footer-top nav { display:block; min-width:0; margin:0 }
+.site-theme-frame[data-site-theme='vercel'] .site-theme-header { background:var(--site-background); box-shadow:0 0.0625rem var(--site-rule) }
+.site-theme-frame[data-site-theme='vercel'] .site-theme-header .header-inner { max-width:83rem; margin:auto; min-height:4.25rem }
+.site-theme-frame[data-site-theme='vercel'] .site-theme-main { max-width:88rem; padding-block:0; gap:0; border-inline:0.0625rem solid var(--site-rule) }
+.site-theme-frame[data-site-theme='vercel'] .site-theme-main > * { padding-block:clamp(1.75rem,4vw,4rem); border-bottom:0.0625rem solid var(--site-rule) }
+.site-theme-frame[data-site-theme='vercel'] .site-theme-hero { border-bottom:.0625rem solid var(--site-rule); padding-bottom:clamp(2rem,5vw,5rem) }
+.site-theme-frame[data-site-theme='vercel'] .site-theme-secondary { border-top:.0625rem solid var(--site-ink); padding-top:1.5rem }
+.site-theme-frame[data-site-theme='vercel'][data-page='catalog'] [aria-label='Theme catalog'] > ul > li { border-top:.0625rem solid var(--site-rule); border-radius:0; padding:1.25rem 0 }
+.site-theme-frame[data-site-theme='vercel'] .home-hero { align-items:center; gap:2rem }
+.site-theme-frame[data-site-theme='vercel'] .theme-wall { border-radius:.75rem; box-shadow:0 0 0 0.0625rem var(--site-rule),0 .5rem 1rem -.5rem #0002; overflow:hidden }
+.site-theme-frame[data-site-theme='vercel'] :is(.lustre-editions,[aria-label='Theme catalog'] > ul) { gap:0.0625rem; background:var(--site-rule); border:0.0625rem solid var(--site-rule) }
+.site-theme-frame[data-site-theme='vercel'] :is(.lustre-edition,[aria-label='Theme catalog'] > ul > li) { border-radius:0; padding:1.25rem; background:var(--site-background) }
+.site-theme-frame[data-site-theme='vercel'] :is(.docs-navigation,.footer-meta,.home-stats) { font-family:'Geist Mono',ui-monospace,monospace }
+.site-theme-frame[data-site-theme='vercel'] .docs-content { max-width:68ch }
+.site-theme-frame[data-site-theme='vercel'] .footer-top { padding-bottom:2rem; border-bottom:0.0625rem solid var(--site-rule) }
+@media(min-width:61rem){
+ .site-theme-frame[data-site-theme='vercel'] .home-hero { grid-template-columns:minmax(0,4fr) minmax(0,7fr); gap:3rem }
+ .site-theme-frame[data-site-theme='vercel'] :is(.lustre-editions,[aria-label='Theme catalog'] > ul) { grid-template-columns:repeat(4,minmax(0,1fr)) }
+ .site-theme-frame[data-site-theme='vercel'] .docs-layout { grid-template-columns:14rem minmax(0,1fr); gap:3rem }
+ .site-theme-frame[data-site-theme='vercel'] .footer-top { grid-template-columns:2fr repeat(3,minmax(0,1fr)) }
+}

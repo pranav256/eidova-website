@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ear Lantern | Make two waves cancel</title>
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+  <meta name="description" content="Show when two waves of the same frequency reinforce or cancel each other. Match the level and offset two waves by half a cycle to produce silence.">
+</head>
+<body id="top">
+<header><b>∿ Ear Lantern</b><a href="#notes">Read the traces ↓</a></header><main><h1>Make two waves cancel</h1><p>Move the second wave until the combined line goes flat.</p><section>
+ <figure><svg viewBox="0 0 720 290" role="img" aria-label="Two equal frequency waves above their combined signal"><defs><pattern id="grid" width="30" height="15" patternUnits="userSpaceOnUse"><path d="M30 0H0V15" fill="none" stroke="currentColor" opacity=".16"/></pattern></defs><rect width="720" height="290" fill="url(#grid)"/><g stroke="currentColor" stroke-width="3" fill="none"><path id="first"/><path id="second" stroke-dasharray="7 4"/><path id="sum"/></g></svg><figcaption>First wave · Second wave (dashed) · Sum</figcaption></figure>
+ <div id="panel"><div><label for="phase">Phase</label><output id="degrees" for="phase"></output><input id="phase" type="range" min="0" max="360" step="15" value="60"></div><div><label for="level">Second level</label><output id="percent" for="level"></output><input id="level" type="range" min="0" max="100" step="5" value="75"></div></div>
+ <div class="row"><p id="result" role="status"></p><button id="half">Half turn</button><button id="reset">Reset</button></div></section>
+ <details id="notes"><summary>Read the traces</summary><p>Both waves repeat at the same speed. With a half turn of phase, the crest of one meets the trough of the other. Match their levels and the two values add up to zero at every point. This display is silent.</p></details></main>
+<noscript>Enable JavaScript to use Ear Lantern.</noscript>
+</body>
+</html>

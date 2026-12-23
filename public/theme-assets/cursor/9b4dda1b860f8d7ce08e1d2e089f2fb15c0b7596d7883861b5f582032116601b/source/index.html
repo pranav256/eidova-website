@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lay out booklet page pairs by page count and binding edge, then download the print order.">
+  <title>Gather Press — Booklet planner</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header><a class="mark" href="#desk"><span aria-hidden="true">◩</span> Gather Press</a>
+    <nav aria-label="Booklet planner"><a href="#order">Print order</a><a href="#binding">Folding guide</a></nav>
+  </header>
+  <main id="desk">
+    <div class="intro"><h1>Before the fold.</h1><p>Lay out a saddle-stitched booklet, one sheet at a time. Count both covers in your page total.</p></div>
+    <noscript>Enable JavaScript for custom page pairs. The folding guide below includes a four-page example.</noscript>
+    <section class="bench" aria-label="Booklet setup and proof">
+      <form id="settings">
+        <h2>Booklet setup</h2>
+        <label for="pages">Pages including covers</label>
+        <input id="pages" type="number" min="4" max="96" required value="16" aria-describedby="limit">
+        <small id="limit">4–96 pages. Extra blanks go at the end.</small>
+        <label for="edge">Binding edge</label>
+        <select id="edge"><option value="left">Left · reads rightward</option><option value="right">Right · reads leftward</option></select>
+        <button>Lay out sheets ↗</button>
+        <p id="status" role="status"></p>
+      </form>
+      <div class="proof">
+        <div class="strip"><strong id="number"></strong><button id="turn" type="button">Show back ↻</button></div>
+        <div class="paper" aria-live="polite" aria-atomic="true"><div id="left"></div><div id="right"></div></div>
+        <div class="strip"><button id="prev" type="button">← Previous</button><span>Fold at centre</span><button id="next" type="button">Next →</button></div>
+      </div>
+    </section>
+    <section id="order">
+      <div class="bar"><h2>Print order</h2><a class="export" id="download" download="gather-press.csv">Save page pairs (.csv)</a></div>
+      <p id="spec"></p>
+      <table><caption>Page pairs read left to right as you face each side.</caption><thead><tr><th scope="col">Sheet</th><th scope="col">Front</th><th scope="col">Back</th></tr></thead><tbody></tbody></table>
+    </section>
+    <section id="binding"><h2>Folding guide</h2>
+      <ol><li><h3>Make a proof</h3><p>For a four-page left-bound booklet, place 4 and 1 on the front, then 2 and 3 on the back.</p></li>
+      <li><h3>Turn the sheet</h3><p>Print landscape. Flip on the short edge and check the backs are upright before running the rest.</p></li>
+      <li><h3>Nest and bind</h3><p>Fold each sheet down the centre. Slip sheet two inside sheet one, then continue inward. Stitch along the fold.</p></li></ol>
+    </section>
+  </main>
+  <footer>Gather Press · Print room tools <a href="#desk">Back to proof ↑</a><a href="NOTICE.txt">Credits &amp; licenses</a></footer>
+</body>
+</html>

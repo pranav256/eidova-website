@@ -1,0 +1,140 @@
+{
+  "id": "airbnb",
+  "title": "Airbnb",
+  "classification": "system",
+  "status": "implemented",
+  "revision": "d14aba25e3995b41735782f32ec08e6b656a386f902cb8a8b68b069e26ed9e6a",
+  "concept": {
+    "name": "Nearbank",
+    "audience": "People planning a short outing around steps, terrain and opportunities to rest",
+    "purpose": "Compare short walks in fictional Merewick and follow each route with a diagram or written directions",
+    "primaryAction": "Choose a walk and print or download its directions"
+  },
+  "design": {
+    "summary": "A white walking guide pairs a neighborhood index with numbered coral paths, illustrated landmarks and directions that describe the ground underfoot.",
+    "composition": [
+      "Distance and step filters above three ruled walk summaries",
+      "A selected route sheet with a full schematic, access notes and numbered legs",
+      "A printable choice between a stair passage and the longer Weaver Lane",
+      "A left navigation rail and a stepped arrangement of featured examples on Eidova, with supporting actions beside longer pages"
+    ],
+    "typography": {
+      "body": "Airbnb Cereal VF, Airbnb Cereal App, Circular, -apple-system, system-ui, Helvetica Neue, Roboto, sans-serif",
+      "display": "Airbnb Cereal VF, Airbnb Cereal App, Circular, -apple-system, system-ui, Helvetica Neue, Roboto, sans-serif"
+    },
+    "palette": {
+      "background": "#ffffff",
+      "foreground": "#222222",
+      "accent": "#ff385c",
+      "surface": "#f7f7f7",
+      "rule": "#dddddd"
+    },
+    "materials": [
+      "White paper",
+      "Pale gray index rows",
+      "Rounded vector maps",
+      "Fine rules and a coral route line"
+    ],
+    "useCases": [
+      "Neighborhood walking guides",
+      "Museum itineraries",
+      "Campus visits",
+      "Step-free route comparisons"
+    ]
+  },
+  "provenance": {
+    "author": "Eidova contributors",
+    "license": "MIT for Nearbank and the Eidova adapter. Retained tokens follow the Apache-2.0-labelled terms with modified sections 6 and 9 in original/LICENSE.",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "eidova.css",
+      "assets/tide-marks.svg",
+      "assets/pear-wall.svg",
+      "assets/bell-cut.svg",
+      "SETUP.md",
+      "DESIGN.md",
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "upstream": [
+      {
+        "source": "OpenDesign bundled Airbnb design system tokens",
+        "url": "https://github.com/nexu-io/open-design/tree/b4ec310921f49ae512de1f0a1f3a4e7ce3d05f2f/design-systems/airbnb",
+        "license": "Apache-2.0-labelled bundled terms with modified sections 6 and 9",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "original/LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "The retained CSS and license are byte-exact copies of the bundled files."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/tide-marks.svg",
+        "author": "Eidova contributors",
+        "license": "MIT",
+        "source": "Original Salt Reach loop diagram"
+      },
+      {
+        "path": "assets/pear-wall.svg",
+        "author": "Eidova contributors",
+        "license": "MIT",
+        "source": "Original Kiln End garden path diagram"
+      },
+      {
+        "path": "assets/bell-cut.svg",
+        "author": "Eidova contributors",
+        "license": "MIT",
+        "source": "Original Rafter Hill diagram with two approaches to Bell Deck"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "original/LICENSE",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep the MIT and retained upstream notices together. Merewick, its routes and access information are fictional. All diagrams are original. No font software, third-party street data or brand assets are included."
+  },
+  "inherited": {
+    "kind": "design-systems",
+    "sourcePath": "content/eidova/design-systems/airbnb",
+    "sourceUri": "design://eidova/design-systems/airbnb",
+    "sourceTokenUri": "design://eidova/design-systems/airbnb/files/tokens.css",
+    "origin": "registry",
+    "revision": null,
+    "fileCount": 41,
+    "bytes": 857483,
+    "license": "Apache-2.0",
+    "licensePaths": [
+      "LICENSE"
+    ],
+    "componentSource": "airbnb",
+    "sourcePalettePath": "../eidova-website/src/catalog-themes.json#/airbnb",
+    "baselineDraftId": "draft-baseline-airbnb"
+  },
+  "manifestPath": "content/website-artifacts/d14aba25e3995b41735782f32ec08e6b656a386f902cb8a8b68b069e26ed9e6a/manifest.json",
+  "manifestUrl": "/theme-assets/airbnb/d14aba25e3995b41735782f32ec08e6b656a386f902cb8a8b68b069e26ed9e6a/manifest.json",
+  "previewUrl": "/theme-assets/airbnb/d14aba25e3995b41735782f32ec08e6b656a386f902cb8a8b68b069e26ed9e6a/source/index.html",
+  "downloadUrl": "/theme-assets/airbnb/d14aba25e3995b41735782f32ec08e6b656a386f902cb8a8b68b069e26ed9e6a/source.tar.gz",
+  "siteTheme": {
+    "id": "airbnb",
+    "title": "Airbnb",
+    "revision": "d14aba25e3995b41735782f32ec08e6b656a386f902cb8a8b68b069e26ed9e6a",
+    "layout": "studio",
+    "css": "/theme-assets/airbnb/d14aba25e3995b41735782f32ec08e6b656a386f902cb8a8b68b069e26ed9e6a/source/eidova.css",
+    "fonts": [],
+    "status": "original"
+  },
+  "screenshots": [],
+  "verification": {
+    "integrity": "passed",
+    "standalone": "unreviewed",
+    "eidova": "unreviewed",
+    "humanApproved": false
+  }
+}

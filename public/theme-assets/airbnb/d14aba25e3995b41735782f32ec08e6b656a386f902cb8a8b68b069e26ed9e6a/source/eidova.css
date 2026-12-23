@@ -1,0 +1,122 @@
+.site-theme-frame[data-site-theme="airbnb"] {
+  --site-background: #fff;
+  --site-surface: #f7f7f7;
+  --site-ink: #222;
+  --site-muted: #626262;
+  --site-rule: #ddd;
+  --site-action: var(--site-ink);
+  --site-action-ink: var(--site-background);
+  --site-font: "Airbnb Cereal VF", "Airbnb Cereal App", Circular, -apple-system, system-ui, "Helvetica Neue", Roboto, sans-serif;
+  --site-display: var(--site-font);
+  --site-gutter: clamp(1rem, 3vw, 3rem);
+  --site-section-gap: clamp(2rem, 3vw, 3rem);
+  --route: #ff385c;
+  --background: var(--site-background);
+  --foreground: var(--site-ink);
+  --card: var(--site-background);
+  --card-foreground: var(--site-ink);
+  --muted: var(--site-surface);
+  --muted-foreground: var(--site-muted);
+  --secondary: var(--site-surface);
+  --secondary-foreground: var(--site-ink);
+  --primary: var(--site-action);
+  --primary-foreground: var(--site-action-ink);
+  --action: var(--site-action);
+  --action-foreground: var(--site-action-ink);
+  --input: var(--site-rule);
+  --border: var(--site-rule);
+  --ring: var(--site-ink);
+  --font-sans: var(--site-font);
+  --font-display: var(--site-display);
+  --radius: .875rem;
+  font-family: var(--site-font);
+  color: var(--site-ink);
+  background: var(--site-background);
+  line-height: 1.5;
+}
+.site-theme-frame[data-site-theme="airbnb"][data-appearance="dark"] {
+  --site-background: #101010; --site-surface: #1b1b1b; --site-ink: #f2f2f2; --site-muted: #c1c1c1; --site-rule: #494949;
+}
+@media (prefers-color-scheme: dark) {
+  .site-theme-frame[data-site-theme="airbnb"][data-appearance="system"] {
+    --site-background: #101010; --site-surface: #1b1b1b; --site-ink: #f2f2f2; --site-muted: #c1c1c1; --site-rule: #494949;
+  }
+}
+.site-theme-frame[data-site-theme="airbnb"] .site-theme-header > .site-header {
+  display: block; position: static; border: 0; box-shadow: none; background: transparent; color: inherit; padding: 0;
+}
+.site-theme-frame[data-site-theme="airbnb"] .header-inner {
+  display: flex; align-items: center; gap: 1rem; width: 100%; padding: 0; flex-wrap: wrap;
+}
+.site-theme-frame[data-site-theme="airbnb"] .wordmark { font: 750 1.75rem/1.2 var(--site-font); letter-spacing: -.055em; }
+.site-theme-frame[data-site-theme="airbnb"] .brand-emblem { background-color: var(--route); }
+.site-theme-frame[data-site-theme="airbnb"] .connect-link { background: var(--site-action); color: var(--site-action-ink); border-radius: 2rem; }
+.site-theme-frame[data-site-theme="airbnb"] .site-theme-header nav a[aria-current="page"] {
+  box-shadow: inset .25rem 0 var(--route); background: var(--site-background); color: var(--site-ink);
+  text-decoration: underline; text-underline-offset: .25em; padding-inline: .875rem; font-weight: 650;
+}
+.site-theme-frame[data-site-theme="airbnb"] .site-theme-controls { border-top: .0625rem solid var(--site-rule); padding-block: 1rem; }
+.site-theme-frame[data-site-theme="airbnb"] .site-theme-control-actions { gap: .625rem; }
+.site-theme-frame[data-site-theme="airbnb"] .site-theme-control-actions > * { min-width: 0; max-width: 100%; font-size: .875rem; }
+.site-theme-frame[data-site-theme="airbnb"] .site-theme-control-actions :is(button,select) { border: .0625rem solid var(--site-muted); border-radius: .5rem; background: var(--site-background); color: var(--site-ink); }
+.site-theme-frame[data-site-theme="airbnb"] .site-theme-main {
+  display: grid; width: 100%; max-width: 96rem; grid-template-columns: minmax(0,1fr); align-content: start;
+  gap: var(--site-section-gap); padding: var(--site-section-gap) var(--site-gutter);
+}
+.site-theme-frame[data-site-theme="airbnb"] .site-theme-hero { grid-column: 1/-1; max-width: none; padding: 0 0 1.5rem; border-bottom: .0625rem solid var(--site-rule); }
+.site-theme-frame[data-site-theme="airbnb"] .site-theme-hero h1 { font: 720 clamp(2rem, 4vw, 3.5rem)/1.1 var(--site-display); letter-spacing: -.05em; max-width: 23ch; }
+.site-theme-frame[data-site-theme="airbnb"] .site-theme-hero p { max-width: 56ch; color: var(--site-muted); font-size: 1.125rem; }
+.site-theme-frame[data-site-theme="airbnb"] h2 { font: 680 clamp(1.375rem, 2vw, 1.875rem)/1.22 var(--site-display); letter-spacing: -.025em; }
+.site-theme-frame[data-site-theme="airbnb"] .site-theme-primary { min-width: 0; grid-column: 1; }
+.site-theme-frame[data-site-theme="airbnb"] .site-theme-secondary { min-width: 0; background: var(--site-surface); border-radius: 1.25rem; padding: clamp(1rem, 2vw, 2rem); align-self: start; }
+.site-theme-frame[data-site-theme="airbnb"] :is(.quick-start-clients, .docs-command, .migration-setup, .lustre-connect > *) { min-width: 0; max-width: 100%; }
+.site-theme-frame[data-site-theme="airbnb"] .quick-start-clients > div { display: flex; gap: .5rem; flex-wrap: wrap; }
+.site-theme-frame[data-site-theme="airbnb"] .quick-start-clients button[aria-pressed="true"] { box-shadow: inset 0 -.25rem var(--route); background: var(--site-background); color: var(--site-ink); }
+.site-theme-frame[data-site-theme="airbnb"] pre { max-width: 100%; overflow-x: auto; background: var(--site-surface); color: var(--site-ink); border-radius: .875rem; padding: 1rem; }
+.site-theme-frame[data-site-theme="airbnb"][data-page="catalog"] .site-theme-primary :is(form, ul) { gap: 1.25rem; }
+.site-theme-frame[data-site-theme="airbnb"][data-page="catalog"] .site-theme-primary section > ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem),1fr)); }
+.site-theme-frame[data-site-theme="airbnb"][data-page="detail"] figure img { display: block; width: 100%; height: auto; border-radius: .875rem; }
+.site-theme-frame[data-site-theme="airbnb"][data-page="docs"] .site-theme-primary { max-width: 75ch; }
+.site-theme-frame[data-site-theme="airbnb"][data-page="home"] .site-theme-secondary { grid-column: 1/-1; }
+.site-theme-frame[data-site-theme="airbnb"] .home-hero { display: grid; grid-template-columns: minmax(0,1fr); min-height: 0; padding: 0; gap: 1.5rem; }
+.site-theme-frame[data-site-theme="airbnb"] :is(.lsp-studies, .lustre-index, .lustre-connect) { width: 100%; padding: 1.5rem 0; margin: 0; }
+.site-theme-frame[data-site-theme="airbnb"] .lustre-editions { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 22rem),1fr)); gap: 1.5rem; }
+.site-theme-frame[data-site-theme="airbnb"] .lustre-editions .lustre-edition { display: flex; flex-direction: column; gap: 1rem; min-width: 0; padding-block: 1rem; border-top: .0625rem solid var(--site-rule); }
+.site-theme-frame[data-site-theme="airbnb"] .lustre-editions .lustre-edition > .lsp-work-open { order: 0; border-radius: .875rem; }
+.site-theme-frame[data-site-theme="airbnb"] .theme-wall { min-height: 0; height: auto; margin: 1.5rem 0 0; }
+.site-theme-frame[data-site-theme="airbnb"] .theme-wall-mask { position: static; mask: none; }
+.site-theme-frame[data-site-theme="airbnb"] .theme-wall-stage { position: static; transform: none; width: 100%; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: .75rem; }
+.site-theme-frame[data-site-theme="airbnb"] .theme-wall-column { margin: 0; min-width: 0; }
+.site-theme-frame[data-site-theme="airbnb"] .theme-wall-track { display: flex; flex-direction: column; animation: none; gap: .75rem; transform: none; }
+.site-theme-frame[data-site-theme="airbnb"] .theme-wall-track img { width: 100%; height: auto; border-radius: .875rem; box-shadow: none; margin: 0; }
+.site-theme-frame[data-site-theme="airbnb"] .theme-wall-track img:not(:first-child) { display: none; }
+.site-theme-frame[data-site-theme="airbnb"] .site-theme-footer { background: var(--site-background); padding: 2rem var(--site-gutter); }
+.site-theme-frame[data-site-theme="airbnb"] .site-theme-footer > .site-footer { display: block; background: transparent; color: inherit; padding: 0; }
+.site-theme-frame[data-site-theme="airbnb"] .footer-top { display: flex; flex-direction: column; gap: .75rem; }
+.site-theme-frame[data-site-theme="airbnb"] .footer-statement { font-size: 1.375rem; max-width: none; font-weight: 650; }
+.site-theme-frame[data-site-theme="airbnb"] .footer-top nav { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1.5rem; }
+.site-theme-frame[data-site-theme="airbnb"] .footer-top h2 { font-size: 1rem; min-width: 6rem; margin: 0; }
+.site-theme-frame[data-site-theme="airbnb"] :is(.footer-top ul,.footer-meta) { display: flex; flex-wrap: wrap; gap: .25rem 1rem; padding: 0; margin: 0; list-style: none; }
+.site-theme-frame[data-site-theme="airbnb"] .site-theme-footer a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+@media (min-width: 68rem) {
+  .site-theme-frame[data-site-theme="airbnb"][data-layout="studio"] { display: grid; grid-template-columns: 15rem minmax(0,1fr); grid-template-rows: 1fr auto; }
+  .site-theme-frame[data-site-theme="airbnb"] .site-theme-header { grid-column: 1; grid-row: 1/-1; padding: 2rem 1.25rem; background: var(--site-surface); border-right: .0625rem solid var(--site-rule); }
+  .site-theme-frame[data-site-theme="airbnb"] .header-inner { flex-direction: column; align-items: stretch; gap: 1.5rem; margin-bottom: 2rem; }
+  .site-theme-frame[data-site-theme="airbnb"] .header-inner .desktop-navigation { display: flex; flex-direction: column; align-items: stretch; margin: 0; width: 100%; }
+  .site-theme-frame[data-site-theme="airbnb"] .header-inner .header-actions { display: flex; margin: 0; }
+  .site-theme-frame[data-site-theme="airbnb"] .site-theme-control-actions { display: grid; grid-template-columns: minmax(0,1fr); justify-items: stretch; }
+  .site-theme-frame[data-site-theme="airbnb"][data-page="home"] .home-hero { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); align-items: center; gap: 2rem; }
+  .site-theme-frame[data-site-theme="airbnb"] .theme-wall-stage { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+  .site-theme-frame[data-site-theme="airbnb"] .theme-wall-column:first-child { grid-row: span 2; align-self: center; }
+  .site-theme-frame[data-site-theme="airbnb"][data-page="home"] .theme-wall { margin: 0; }
+  .site-theme-frame[data-site-theme="airbnb"]:is([data-page="detail"],[data-page="setup"],[data-page="docs"]) .site-theme-main:has(.site-theme-secondary) { grid-template-columns: minmax(0, 2fr) minmax(17rem, 1fr); }
+  .site-theme-frame[data-site-theme="airbnb"][data-page="setup"] .migration-setup { display: grid; grid-template-columns: minmax(0,1fr); gap: .75rem; }
+}
+@media (max-width: 67.999rem) {
+  .site-theme-frame[data-site-theme="airbnb"] .header-inner :is(.desktop-navigation,.header-actions) { display: none; }
+  .site-theme-frame[data-site-theme="airbnb"] .header-inner .mobile-menu { display: block; margin-left: auto; }
+  .site-theme-frame[data-site-theme="airbnb"] .header-inner .mobile-menu[open] { flex: 1 0 100%; width: 100%; }
+  .site-theme-frame[data-site-theme="airbnb"] .mobile-menu summary { min-height: 2.75rem; width: max-content; margin-left: auto; }
+  .site-theme-frame[data-site-theme="airbnb"] .mobile-menu[open] nav { display: flex; position: static; flex-direction: column; align-items: stretch; width: 100%; margin-block: .5rem; background: var(--site-background); color: var(--site-ink); }
+  .site-theme-frame[data-site-theme="airbnb"] :is(.lustre-index,.lustre-connect) { grid-template-columns: minmax(0,1fr); gap: 1rem; }
+}

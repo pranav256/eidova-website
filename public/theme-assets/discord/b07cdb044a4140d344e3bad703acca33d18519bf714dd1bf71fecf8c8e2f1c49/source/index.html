@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rehearsal poll · Second Count Club</title>
+  <meta name="description" content="Compare six musicians’ availability, pick a rehearsal and download a practice plan for the fictional Second Count Club.">
+  <link rel="icon" href="assets/count-in.svg">
+  <link rel="stylesheet" href="discord-tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#times">Skip to rehearsal times</a>
+  <header>
+    <div class="wrap mast">
+      <a class="brand" href="#top"><span aria-hidden="true">Ⅱ</span> Second Count Club</a>
+      <nav aria-label="Club"><a href="#times">Rehearsal times</a><a href="#plan">My plan</a><a href="#music">Practice notes</a><a href="#room">Find the room</a></nav>
+    </div>
+  </header>
+  <main id="top" class="wrap">
+    <div class="intro">
+      <div>
+        <p class="kicker">Brass sextet · 15–20 December 2026</p>
+        <h1>When can we rehearse?</h1>
+        <p id="instructions">Five players have replied. You’re on trombone.</p>
+        <p class="small">Sample poll. Reloading clears choices. Nobody gets a message.</p>
+      </div>
+      <img src="assets/count-in.svg" width="560" height="288" alt="">
+    </div>
+    <div class="board">
+      <section id="times" aria-labelledby="times-heading">
+        <div class="bar"><h2 id="times-heading">Rehearsal times</h2><span>London time · 90 minutes</span></div>
+        <p class="key"><span>✓ Available</span> <span>– Away</span></p>
+        <ol class="poll">
+          <li>
+            <time datetime="2026-12-15T19:00:00Z"><strong>Tue 15 Dec</strong>19:00–20:30</time>
+            <ul class="replies" aria-label="Tuesday replies"><li>Bea</li><li>Dev</li><li class="away">Lou</li><li>Kit</li><li>Rae</li></ul>
+            <label hidden><input type="checkbox" value="tue" autocomplete="off"> I can play<span class="sr"> Tuesday 15 December at 19:00</span></label>
+          </li>
+          <li>
+            <time datetime="2026-12-17T18:30:00Z"><strong>Thu 17 Dec</strong>18:30–20:00</time>
+            <ul class="replies" aria-label="Thursday replies"><li>Bea</li><li>Dev</li><li>Lou</li><li>Kit</li><li class="away">Rae</li></ul>
+            <label hidden><input type="checkbox" value="thu" autocomplete="off"> I can play<span class="sr"> Thursday 17 December at 18:30</span></label>
+            <span class="missing">Drums missing</span>
+          </li>
+          <li>
+            <time datetime="2026-12-19T11:00:00Z"><strong>Sat 19 Dec</strong>11:00–12:30</time>
+            <ul class="replies" aria-label="Saturday replies"><li>Bea</li><li>Dev</li><li>Lou</li><li>Kit</li><li>Rae</li></ul>
+            <label hidden><input type="checkbox" value="sat" autocomplete="off"> I can play<span class="sr"> Saturday 19 December at 11:00</span></label>
+          </li>
+          <li>
+            <time datetime="2026-12-20T14:00:00Z"><strong>Sun 20 Dec</strong>14:00–15:30</time>
+            <ul class="replies" aria-label="Sunday replies"><li class="away">Bea</li><li class="away">Dev</li><li>Lou</li><li>Kit</li><li>Rae</li></ul>
+            <label hidden><input type="checkbox" value="sun" autocomplete="off"> I can play<span class="sr"> Sunday 20 December at 14:00</span></label>
+          </li>
+        </ol>
+        <details><summary>Who plays what?</summary>
+          <dl id="parts"><div><dt>Bea</dt><dd>Trumpet</dd></div><div><dt>Dev</dt><dd>Cornet</dd></div><div><dt>Lou</dt><dd>Tenor horn</dd></div><div><dt>Kit</dt><dd>Bass</dd></div><div><dt>Rae</dt><dd>Drums</dd></div><div><dt>You</dt><dd>Trombone</dd></div></dl>
+        </details>
+      </section>
+      <section id="plan" aria-labelledby="plan-heading">
+        <p class="kicker">The Loom · Room 2</p>
+        <h2 id="plan-heading">My plan</h2>
+        <p>We need you, bass, drums and at least one more horn.</p>
+        <p id="feedback" role="status" aria-atomic="true">To plan by hand, copy a time and the room details.</p>
+        <fieldset hidden><legend>Choose one rehearsal</legend></fieldset>
+        <div id="draft" hidden>
+          <p id="lineup"></p>
+          <a id="download">Download my plan as text</a>
+          <p class="small">This draft won’t reserve the room or invite anyone.</p>
+          <label for="text">Plan in plain text</label>
+          <textarea readonly id="text" rows="6" aria-describedby="copy-help"></textarea>
+          <p id="copy-help" class="small">If the download doesn’t start, select the plan and copy it.</p>
+        </div>
+        <button id="clear" type="button" hidden>Clear my choices</button>
+      </section>
+    </div>
+    <section id="music" aria-labelledby="notes-heading">
+      <div class="bar"><h2 id="notes-heading">Practice notes</h2><span>90 minutes together</span></div>
+      <ol>
+        <li><b>10 min</b><h3>Warm up in pairs</h3><p>Match a long note with the player across from you. Swap who starts the note.</p></li>
+        <li><b>30 min</b><h3>Blue Yard</h3><p>Start at bar 17. Trombone gives two taps before the horns come back in. Keep the bass quiet until bar 25.</p></li>
+        <li><b>10 min</b><h3>Break</h3><p>Give your ears a rest. Leave the door clear for the next group.</p></li>
+        <li><b>35 min</b><h3>The Last Shuttle</h3><p>Play the ending twice with drums under the melody. Then play from the top without stopping.</p></li>
+        <li><b>5 min</b><h3>Pack down</h3><p>Fold the stands, unplug the amp and leave the key in the blue tray.</p></li>
+      </ol>
+    </section>
+    <section id="room" aria-labelledby="room-heading">
+      <div><h2 id="room-heading">Find the room</h2><p>The Loom · Room 2</p></div>
+      <div><h3>Arrive 15 minutes early</h3><p>Use the blue yard gate on Spindle Lane. Follow the painted line to the second door on the left.</p><p>The entrance is step-free. There’s an accessible toilet opposite Room 2.</p></div>
+      <div><h3>What to bring</h3><p>Six stands, a bass amp and a drum kit are in the room. Bring your own sticks, cymbals and mutes.</p></div>
+    </section>
+  </main>
+  <footer><div class="wrap"><p>Second Count Club, its players and its venue are fictional.</p><a href="LICENSE.txt">License</a><a href="NOTICE.txt">Credits</a><a href="#times">Back to rehearsal times ↑</a></div></footer>
+</body>
+</html>

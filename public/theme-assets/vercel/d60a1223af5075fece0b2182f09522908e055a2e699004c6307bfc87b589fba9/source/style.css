@@ -1,0 +1,42 @@
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+body { margin:0; overflow-wrap:anywhere }
+h1,h2,h3,p,figure,dl,dd { margin:0 }
+button,a,input,select,summary { font:inherit; color:inherit; min-height:2.75rem; cursor:pointer; text-underline-offset:.24em }
+a { display:inline-flex; align-items:center }
+button:disabled { cursor:default }
+input,select { min-width:0; max-width:100% }
+:focus-visible { outline:.18rem solid currentColor; outline-offset:.18rem }
+svg { display:block; max-width:100% }
+body { background:var(--bg); color:var(--fg); font:var(--text-base)/var(--leading-body) var(--font-body) }
+header,main { width:min(92%,74rem); margin:auto }
+header { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:.75rem 0; border-bottom:0.0625rem solid var(--border); font-size:var(--text-sm) }
+b { font-size:var(--text-lg); letter-spacing:var(--tracking-display) }
+main { display:grid; grid-template-columns:minmax(0,1.65fr) minmax(0,1fr); gap:1.5rem; padding-block:3.5rem }
+h1,main>p,section,article { grid-column:1/-1 }
+h1 { font:600 clamp(2.6rem,5.4vw,5rem)/1 var(--font-display); letter-spacing:var(--tracking-display) }
+p { max-width:63ch; color:var(--fg-2) }
+main>p { margin-top:-.5rem; font-size:1.15rem }
+section { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)) auto; align-items:center; gap:1.8rem; padding:1.5rem; box-shadow:var(--elev-ring); border-radius:var(--radius-lg) }
+label { font-weight:500; font-size:var(--text-sm) }
+output,.scale,td { font:var(--text-sm)/1.6 var(--font-mono) }
+output { float:right; color:var(--fg-2) }
+input { display:block; margin:0; width:100%; accent-color:var(--accent) }
+button { background:var(--fg); color:var(--bg); border:0; border-radius:var(--radius-md); padding:.8rem 1.25rem; font-weight:600 }
+button:focus-visible { outline-color:var(--accent) }
+figure,table { box-shadow:var(--elev-raised); border-radius:var(--radius-lg); background:var(--surface); padding:1.5rem; min-width:0 }
+figcaption,caption,h2 { font-weight:600; letter-spacing:-.035em; text-align:left; font-size:var(--text-lg) }
+[role=status] { font-size:.94rem; margin-top:.6rem }
+.plot { margin-top:1.4rem }
+.plot h2 { font-size:var(--text-sm); margin:1rem 0 .5rem; letter-spacing:0 }
+.trace { display:flex; gap:0.0625rem; background:var(--surface); box-shadow:var(--elev-ring); border-radius:var(--radius-sm); overflow:hidden }
+.trace span { flex:1; min-width:0; text-align:center; background:#ebebeb; color:var(--fg); font:600 .875rem/2.6rem var(--font-mono) }
+.trace .A { background:#d8edff; color:#003c86 } .trace .C { background:#383838; color:var(--bg) }
+.scale { display:flex; justify-content:space-between; margin-top:.6rem; color:var(--muted) }
+table { border-spacing:0; align-self:start; width:100%; table-layout:fixed }
+caption { padding:1.5rem 1.5rem 0 }
+td,th { padding:1rem 0; text-align:right; border-bottom:0.0625rem solid var(--border); vertical-align:bottom }
+th { font-size:.92rem; font-weight:500 } th:first-child { width:18%; text-align:left }
+article { padding-top:1.5rem; border-top:0.0625rem solid var(--border) } article p { margin:.8rem 0 }
+@media(max-width:60rem){ main { grid-template-columns:minmax(0,1fr); padding-block:2rem } section { grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem } button { grid-column:1/-1 } }
+@media(max-width:35rem){ section,figure,table { padding:1rem } section { gap:.6rem 1.3rem } label,output { font-size:.85rem } .trace span { font-size:.75rem } header { font-size:.82rem } }

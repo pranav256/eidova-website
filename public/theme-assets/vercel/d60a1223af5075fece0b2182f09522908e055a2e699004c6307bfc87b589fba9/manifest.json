@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "id": "vercel",
+  "classification": "system",
+  "status": "implemented",
+  "title": "Vercel",
+  "concept": {
+    "name": "Slice Order",
+    "audience": "Computing students comparing scheduling policies",
+    "purpose": "Compare when three jobs finish on a single processor under two scheduling policies.",
+    "primaryAction": "Set the length of each job and a time slice, then run both schedules on the same timeline."
+  },
+  "design": {
+    "summary": "A white workspace groups the inputs above two processor traces. Blue marks the same job in each run.",
+    "composition": [
+      "The two traces share one time scale and a completion table. On phones each job keeps its own adjustment row.",
+      "The product uses a ruled engineering grid. A narrow setup column adjoins a larger wall, while a four-column catalog aligns to the same guides."
+    ],
+    "typography": {
+      "body": "Geist,\"Geist Sans\",-apple-system,\"Segoe UI\",Arial,sans-serif",
+      "display": "Geist,\"Geist Sans\",-apple-system,\"Segoe UI\",Arial,sans-serif"
+    },
+    "palette": {
+      "background": "#ffffff",
+      "ink": "#171717",
+      "surface": "#fafafa",
+      "muted": "#666666",
+      "rule": "#d8d8d8",
+      "action": "#171717",
+      "action-ink": "#ffffff"
+    },
+    "materials": [
+      "Shadow outlines",
+      "White graph paper",
+      "Blue time markers"
+    ],
+    "useCases": [
+      "Operating systems courses",
+      "Scheduling comparisons"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Slice Order · Share a processor"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 538,
+      "sha256": "c9b7c6e0bb9832bad5354f5b085ca395a06745bd1d77e760d21e58a816e262ed",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 465,
+      "sha256": "8f7bc088f84c940e5d0615ce22829914793521dd4ddf06d3e120fcc5c38b9926",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 333,
+      "sha256": "926fece48a8c4843a6e80066e2726b533f0e589deaa07a23ad99dcdbcbe8213a",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 849,
+      "sha256": "76b6c16521e7633e852448c24b4a1706d9ef8f29c91a6b8ec84f8c233ba5a6ff",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "app.js",
+      "bytes": 1897,
+      "sha256": "ecf10f27be7b5514d7d29c094e6dd0be68b9a87a099db6e4561c51700ed7bc6c",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "assets/inter-latin-400-normal.woff2",
+      "bytes": 23664,
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-500-normal.woff2",
+      "bytes": 24272,
+      "sha256": "f3779f1efccc4bdcdf9c0a02ab95bf6bd092ed09c48c08cedc725889edd1d19f",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-600-normal.woff2",
+      "bytes": 24452,
+      "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 6120,
+      "sha256": "ddd9e0cb278cbc8c9304794812d5c9ad28475dfaff6782691cb46a12e0d2f666",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "fonts.css",
+      "bytes": 578,
+      "sha256": "2291d6113784959a00f858197dd0ee1b8de147e7396f8507f59385c746576a18",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 2123,
+      "sha256": "2b0b6a7bb5f07cc4181f4bd30c6b40552d61ff703bf8b3e8a941f8d80891aff2",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/Inter-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/fontsource-geist-LICENSE.txt",
+      "bytes": 4486,
+      "sha256": "71609cbb5c78b5870d712eab73a31d76622635c6ed034ab5cee3b9ecbda8685f",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/lucide-react-LICENSE.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-dom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 4455,
+      "sha256": "f7f246cee62c2769726cfec5d040abd7e9892413a3b94803e2994d65085ce28b",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 15923,
+      "sha256": "a2482c4941094e1ee2b9ba2698427510f843681b4c3a4ed9ece81a92f9f3173c",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "style.css",
+      "bytes": 3522,
+      "sha256": "b897e07a839eb4f7225f72f7e7892c570e05f1123768f83dba206e0ae299894b",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted original work)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/eidova/design-templates/draft-baseline-vercel",
+        "license": "MIT",
+        "files": [
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "NOTICE.txt",
+          "THIRD_PARTY_NOTICES.txt"
+        ]
+      },
+      {
+        "source": "Open Design catalog Vercel design tokens",
+        "license": "Apache-2.0 label with supplied wording",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "licenses/original/LICENSE"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "https://github.com/rsms/inter",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "https://github.com/rsms/inter",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "https://github.com/rsms/inter",
+        "notice": "licenses/Inter-LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "NOTICE.txt",
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/fontsource-geist-LICENSE.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "licenses/original/LICENSE"
+    ],
+    "redistributionNotes": "Keep all supplied licenses and notices with the source. The bundled fonts retain their SIL Open Font License."
+  },
+  "revision": "d60a1223af5075fece0b2182f09522908e055a2e699004c6307bfc87b589fba9",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 94246,
+    "sha256": "b6e918d6732cff3599afdc7c748c6f3f000e3863b3a8e92b82f8a1462a40a2ad",
+    "mimeType": "application/gzip"
+  }
+}

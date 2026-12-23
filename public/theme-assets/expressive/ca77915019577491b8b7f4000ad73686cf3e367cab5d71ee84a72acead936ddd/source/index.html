@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Goggle Club | Paper masks</title>
+  <meta name="description" content="Make a printable monster mask. Choose the ears, markings and paper colour, then print the design with eye cutouts.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><strong>Goggle Club</strong><a href="#cut">Cutting guide</a></header>
+  <main>
+    <h1>Make a monster</h1><p class="intro">Choose your creature’s features and print a paper mask.</p>
+    <section id="workshop">
+      <figure>
+        <svg viewBox="0 0 620 410" role="img" aria-labelledby="description" stroke="var(--ink)" stroke-linejoin="round" stroke-width="7">
+          <title id="description">Violet monster mask</title>
+          <g id="ears" fill="var(--yellow)"><path d="M125 166Q34 115 53 18L204 128M495 166Q586 115 567 18L416 128"/></g>
+          <path id="face" d="M66 243Q24 68 227 89L261 61L277 85L328 46L358 85Q564 50 559 230Q544 392 339 341L310 307L281 341Q107 395 66 243Z"/>
+          <g fill="var(--white)"><path d="M132 259Q116 154 208 150Q292 147 287 240Q254 297 132 259ZM488 259Q504 154 412 150Q328 147 333 240Q366 297 488 259Z"/>
+            <path d="M157 338L203 388L230 347M390 347L417 388L463 338"/></g>
+          <g fill="none" stroke-width="4" stroke-dasharray="7 6"><ellipse cx="225" cy="226" rx="41" ry="23"/><ellipse cx="395" cy="226" rx="41" ry="23"/></g>
+          <path d="M290 277H330L310 297Z" fill="var(--yellow)"/>
+          <g id="marks" fill="var(--yellow)" stroke="none"><path d="M72 175L111 203L71 211ZM93 284L127 292L114 318ZM548 175L509 203L549 211ZM527 284L493 292L506 318Z"/></g>
+          <g fill="var(--white)" stroke-width="3"><circle cx="93" cy="242" r="8"/><circle cx="527" cy="242" r="8"/></g>
+        </svg>
+        <figcaption id="caption" role="status"></figcaption>
+      </figure>
+      <form>
+        <label>Paper colour<select id="colour"><option>Violet</option><option>Peach</option><option>Mint</option></select></label>
+        <label>Ears<select id="shape"><option>Horns</option><option>Round</option><option>Wings</option></select></label>
+        <label>Markings<select id="pattern"><option>Stripes</option><option>Freckles</option><option>Plain</option></select></label>
+        <div><button type="button" class="primary" data-action>Print mask</button><button type="reset">Reset</button></div>
+      </form>
+    </section>
+    <section id="cut"><h2>Cutting guide</h2><p>Print the mask on card. Check the eye spacing on a test sheet and adjust the print scale to fit. Cut around the outside, then cut out the two dashed ovals. Use the small circles at the sides for ribbon.</p><a href="#workshop">Try a new face</a></section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "huggingface",
+  "title": "Hugging Face",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Bee Parcel",
+    "audience": "Families exploring honeybee communication",
+    "purpose": "Decode a honeybee’s direction relative to the sun.",
+    "primaryAction": "Read a dance bearing and find the correct flower on a compass."
+  },
+  "design": {
+    "summary": "A bee sits in the centre of a yellow compass, surrounded by four labelled flowers. Read the dance bearing and choose the flower in that direction.",
+    "composition": [
+      "Wide title and field key",
+      "Illustrated direction dial",
+      "Three dance clues in a dark notebook",
+      "Tabbed catalog beneath a divided Eidova masthead"
+    ],
+    "typography": {
+      "body": "\"Source Sans Pro\",Inter,system-ui,sans-serif",
+      "display": "\"IBM Plex Mono\",ui-monospace,monospace",
+      "mono": "System monospace"
+    },
+    "palette": {
+      "background": "#fafafa",
+      "surface": "#ffffff",
+      "foreground": "#0d1117",
+      "secondaryText": "#374151",
+      "accent": "#ffd21e",
+      "accentText": "#0d1117",
+      "border": "#c3c9d0"
+    },
+    "materials": [
+      "Golden compass paper",
+      "Ink outlines",
+      "Ruled notebook"
+    ],
+    "useCases": [
+      "Nature lessons",
+      "Museum exhibits",
+      "Compass practice"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Bee Parcel | Read the waggle dance"
+    }
+  ],
+  "files": [
+    "LICENSE",
+    "original/tokens.css",
+    "original/LICENSE",
+    "NOTICE.txt",
+    "index.html",
+    "style.css",
+    "app.js",
+    "eidova.css",
+    "README.md",
+    "DESIGN.md"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "NOTICE.txt",
+      "index.html",
+      "style.css",
+      "app.js",
+      "eidova.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "design://eidova/design-systems/huggingface",
+        "license": "Apache-2.0-labelled terms with modified sections 6 and 9",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "original/LICENSE",
+          "NOTICE.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "original/LICENSE",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Retain NOTICE.txt, the original license files and source credits."
+  }
+}

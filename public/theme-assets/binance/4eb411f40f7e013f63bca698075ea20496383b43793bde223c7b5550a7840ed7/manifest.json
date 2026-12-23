@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "id": "binance",
+  "title": "Binance.US",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Pressrun",
+    "audience": "Independent artists and small studios deciding how many prints to produce",
+    "purpose": "Compare paper and ink costs for a small edition and find the sales needed to cover printing",
+    "primaryAction": "Calculate the edition cost and compare print quantities"
+  },
+  "design": {
+    "summary": "A yellow calculation button leads to a charcoal cost strip and a white comparison table with underlined prices and tabular figures.",
+    "composition": [
+      "A horizontal specification form with an original halftone poster illustration",
+      "Four cost measures spanning a dark band",
+      "Quantity rows above a three-part rate sheet",
+      "An Eidova control strip, condensed featured rows and a vertical client selector"
+    ],
+    "typography": {
+      "body": "BinancePlex, Arial, sans-serif",
+      "display": "BinancePlex, Arial, sans-serif"
+    },
+    "palette": {
+      "background": "#ffffff",
+      "foreground": "#1e2026",
+      "accent": "#f0b90b",
+      "surface": "#f5f5f5",
+      "band": "#222126"
+    },
+    "materials": [
+      "White stock",
+      "Halftone dots",
+      "Charcoal results band",
+      "Thin row dividers"
+    ],
+    "useCases": [
+      "Print cost estimators",
+      "Production planning",
+      "Supplier rate comparisons"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Pressrun · Art print cost planner"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 1647,
+      "sha256": "ed60396006346546aece53fc1f907073d6c2023c6480615fbba96d72b1a705da",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 743,
+      "sha256": "6ec312def5b62600aae97056f13794eeefc66d493d7440459a497cc286601cc3",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "SETUP.md",
+      "bytes": 833,
+      "sha256": "abfca2bf86dad568a3474096f797c45f7b98ffc735a9959a1cc4345a94e8da64",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 9088,
+      "sha256": "90af6959b6deb857ad4c3cbdcb5df78aaf94aaef6972316b795eace5f7514a6e",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 4657,
+      "sha256": "8013f19fe3de7e1a2e5e124f8bfea157d45f6ee44422377f7cccb5a86bfd83b4",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2630,
+      "sha256": "4d26680f5bca339125d00b68c6b10b41887ffa0f21cd52c5dc26054249a26ff5",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 15650,
+      "sha256": "d8fea2134c6319a78db4b61694e2b297c5592652bf6c0caa75dc6461790b95fd",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 3078,
+      "sha256": "ccb5745869942a98a6c7dc9751b01e608c63be9f4d6e77c9402c935090d42dd8",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 4644,
+      "sha256": "e2261eff05d30419050f4e2ee97c983f905815db6c1c5f86cf2f7abde68d1661",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors",
+    "license": "MIT for original work. Retained tokens use the Apache-2.0-labelled terms with modified sections 6 and 9 in original/LICENSE.",
+    "authored": [
+      "index.html",
+      "script.js",
+      "styles.css",
+      "eidova.css",
+      "LICENSE",
+      "SETUP.md",
+      "DESIGN.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "OpenDesign bundled Binance.US design system tokens",
+        "url": "https://github.com/nexu-io/open-design/tree/b4ec310921f49ae512de1f0a1f3a4e7ce3d05f2f/design-systems/binance",
+        "license": "Apache-2.0-labelled terms with modified sections 6 and 9",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "original/LICENSE",
+          "NOTICE.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "NOTICE.txt",
+      "original/LICENSE"
+    ],
+    "redistributionNotes": "Keep the exact retained license and source notices. Pressrun uses original inline geometric art and illustrative rates. No font binaries are included."
+  },
+  "revision": "4eb411f40f7e013f63bca698075ea20496383b43793bde223c7b5550a7840ed7",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 18582,
+    "sha256": "9704ad084ee71e5ad704f340490fc2b0940e551a5338be5d3a0b1f4e04e87384",
+    "mimeType": "application/gzip"
+  }
+}

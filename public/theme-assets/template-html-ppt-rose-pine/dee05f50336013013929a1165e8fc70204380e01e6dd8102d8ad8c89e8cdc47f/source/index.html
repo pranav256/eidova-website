@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Two and One · Knight practice</title>
+  <meta name="description" content="Find every square a knight can reach in a single move on a five by five practice board.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="original/assets/themes/rose-pine.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+<header><b>Two and One</b><a href="#rule">Knight rule ↓</a></header>
+<main><section><div id="board" role="group" aria-label="Five by five practice board"></div>
+<div class="lesson"><p id="number"></p><h1>Where can the knight go?</h1><p>Mark every square the knight can reach in one move. Tap again to unmark.</p>
+<p role="status"></p><div class="controls"><button id="check">Check answer</button><button id="show">Show moves</button><button id="next">New puzzle →</button></div></div></section>
+<article id="rule"><h2>The knight rule</h2><p>Count two squares along a row, then one up or down. Or count two along a column and one across. Both paths make an L. Stop at the edge of the board.</p><a href="#top">Back to the board ↑</a></article>
+<template><svg viewBox="0 0 100 100" aria-hidden="true"><path fill="currentColor" d="M19 88h65l-4-10H24ZM25 73h51Q88 30 53 18L48 6 39 21 20 38 14 53 26 60 46 47Q48 56 25 73"/><path d="M54 29Q72 39 67 61" fill="none" stroke="#191724" stroke-width="4"/><circle cx="38" cy="33" r="3" fill="#191724"/></svg></template></main>
+</body>
+</html>
