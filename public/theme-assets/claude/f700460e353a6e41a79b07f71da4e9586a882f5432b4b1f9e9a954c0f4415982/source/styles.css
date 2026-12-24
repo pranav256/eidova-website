@@ -1,0 +1,50 @@
+/* Hallmark · Claude · correspondence reader · ferry cancellation */
+/* The contents margin stays outside the letter measure. */
+:root { --red: #953e26; --line: #cecabc; --focus: #195891; }
+* { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+body { margin: auto; max-width: 76rem; padding-inline: clamp(1rem,5vw,4rem); color: var(--fg); background: var(--bg); font: 1rem/var(--leading-body) var(--font-body); }
+h1, h2, .name { margin: 0; min-width: 0; overflow-wrap: break-word; font: 400 2rem/1.1 var(--font-display); letter-spacing: -.03em; }
+a, summary, button { color: var(--red); text-underline-offset: .25em; cursor: pointer; }
+a:hover, summary:hover { text-decoration: underline; text-decoration-thickness: .12em; }
+:focus-visible { outline: .1875rem solid var(--focus); outline-offset: .1875rem; }
+.skip { position: absolute; top: -10rem; background: var(--surface); }
+.skip:focus { top: .5rem; }
+header, footer, header nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem 2rem; }
+header, footer { padding-block: 1.6rem; }
+header a, footer a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+header { border-bottom: .0625rem solid var(--line); }
+.name { color: var(--fg); text-decoration: none; font-size: 1.6rem; }
+.cover { display: grid; grid-template-columns: 1.25fr minmax(0,1fr); align-items: center; padding-block: clamp(3rem,7vw,6rem); gap: 1.5rem; }
+h1 { font-size: clamp(2.7rem,6.8vw,6rem); line-height: .98; letter-spacing: -.055em; }
+.cover p { max-width: 37ch; margin: 1.35rem 0 1.65rem; color: var(--fg-2); font-size: 1.12rem; }
+.cover img { width: 100%; height: auto; }
+.begin, button { display: inline-block; border: .0625rem solid var(--red); border-radius: var(--radius-sm); padding: .7rem 1rem; text-decoration: none; font: inherit; background: var(--surface); }
+.begin, button[aria-pressed=true], button:hover { color: var(--surface); background: var(--red); }
+.spread { display: grid; grid-template-columns: minmax(12rem,1fr) minmax(0,2.8fr); gap: clamp(2rem,5vw,5rem); border-top: .125rem solid var(--accent); padding-block: 2rem 4rem; }
+.spread nav { align-self: start; position: sticky; top: 2rem; }
+.spread nav h2 { font-size: 1.5rem; margin-bottom: 1rem; }
+.spread nav a { display: block; padding-block: .75rem; border-top: .0625rem solid var(--line); text-decoration: none; color: var(--fg); }
+.spread nav a:hover, .spread nav a[aria-current] { color: var(--red); text-decoration: underline; }
+.spread nav a[aria-current] { font-weight: 700; }
+time { display: block; color: var(--muted); font-size: .875rem; }
+button { margin-top: 1.5rem; }
+button[hidden] { display: none; }
+.paper { background: var(--surface); box-shadow: var(--elev-ring); border-radius: var(--radius-md); font: 1.25rem/1.65 var(--font-display); }
+.large { font-size: 1.65rem; }
+article { padding: clamp(1.25rem,5vw,4rem); scroll-margin-top: 1rem; overflow-wrap: anywhere; }
+article h2 { font-size: 1.9em; }
+article > a, .address, details, footer { font: 1rem/1.6 var(--font-body); }
+.address { color: var(--muted); margin-top: 0; }
+details { margin: 2rem 0; padding-block: 1rem; border-block: .0625rem solid var(--line); }
+#editor { max-width: 40rem; margin: auto; padding-block: 3rem; }
+footer { border-top: .0625rem solid var(--line); color: var(--muted); }
+@media (max-width: 46rem) {
+  .spread, .cover { grid-template-columns: minmax(0,1fr); }
+  .cover img { width: min(65%,15rem); justify-self: end; }
+  .spread nav { position: static; }
+  .spread nav a { display: flex; flex-wrap: wrap; gap: .75rem; align-items: baseline; }
+  time { min-width: 4rem; }
+  button { margin-top: .7rem; }
+  article h2 { font-size: 1.5em; }
+}

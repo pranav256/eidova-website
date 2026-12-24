@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1, "id": "claude", "title": "Claude (Anthropic)", "classification": "system", "status": "implemented",
+  "concept": {
+    "name": "The Crossing Post",
+    "audience": "Short fiction readers exploring a family mystery on a phone or desktop",
+    "purpose": "Follow the disappearance of a piano through letters exchanged across Kettle Sound in April 1954.",
+    "primaryAction": "Open a dated letter and read its enclosure."
+  },
+  "design": {
+    "summary": "A parchment correspondence edition pairs a hand-built ferry postmark with long, relaxed serif lines and a dated contents margin.",
+    "composition": ["A title spread places the illustrated cancellation opposite the first letter link.", "A persistent chronology and a separate ivory sheet let readers jump between accounts.", "The Eidova masthead, centred introduction, paired catalog and marginal notes follow an editorial grid."],
+    "typography": {"body": "Anthropic Sans, Arial, system-ui, sans-serif", "display": "Anthropic Serif, Georgia, Times New Roman, serif"},
+    "palette": {"background": "#f5f4ed", "surface": "#faf9f5", "foreground": "#141413", "secondaryText": "#5e5d59", "accent": "#c96442", "action": "#953e26", "accentText": "#faf9f5", "border": "#cecabc"},
+    "materials": ["Parchment field", "Terracotta postal ink", "Ivory letterpaper with a hairline edge"],
+    "useCases": ["Serial fiction", "Oral history collections", "Annotated reading editions"]
+  },
+  "entrypoint": "index.html", "pages": [{"path": "index.html", "title": "The Crossing Post | Letters from Kettle Sound"}],
+  "files": ["index.html", "tokens.css", "styles.css", "reader.js", "crossing.svg", "eidova.css", "DESIGN.md", "SETUP.md", "LICENSE.txt", "NOTICE.txt", "UPSTREAM-LICENSE"],
+  "siteTheme": {"layout": "editorial", "css": "eidova.css", "fonts": []},
+  "documentation": {"setup": "SETUP.md", "design": "DESIGN.md"},
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted original fiction, artwork and implementation)", "license": "MIT",
+    "authored": ["index.html", "styles.css", "reader.js", "crossing.svg", "eidova.css", "DESIGN.md", "SETUP.md", "LICENSE.txt", "NOTICE.txt"],
+    "upstream": [{"source": "Open Design curated fixture at design://eidova/design-systems/claude", "license": "Apache-2.0 as supplied in UPSTREAM-LICENSE", "files": ["tokens.css"], "notices": ["UPSTREAM-LICENSE", "NOTICE.txt"]}],
+    "assets": [{"path": "crossing.svg", "author": "Eidova contributors", "license": "MIT", "source": "Original ferry postmark", "notice": "LICENSE.txt"}],
+    "retainedNotices": ["LICENSE.txt", "NOTICE.txt", "UPSTREAM-LICENSE"],
+    "redistributionNotes": "Keep the MIT license, attribution and exact bundled upstream terms with this edition. The token subset uses relative lengths and retains its upstream license. No font binaries are bundled."
+  }
+}

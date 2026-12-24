@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Read an original short story in three letters exchanged across the fictional Kettle Sound ferry route.">
+  <title>The Crossing Post | Letters from Kettle Sound</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="reader.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#letters">Skip to letters</a>
+  <header>
+    <a class="name" href="#top">The Crossing Post</a>
+    <nav aria-label="Publication"><a href="#letters">Letters</a><a href="#editor">Editor’s note</a></nav>
+  </header>
+  <main>
+    <section class="cover" aria-labelledby="title">
+      <div>
+        <h1 id="title">Letters from<br>Kettle Sound</h1>
+        <p>A ferryman and his sister trade letters about a missing piano.</p>
+        <a class="begin" href="#tide">Read the first letter</a>
+      </div>
+      <img src="crossing.svg" width="450" height="300" alt="A two-deck ferry beneath the low sun on a Kettle Sound postmark.">
+    </section>
+    <div class="spread" id="letters">
+      <nav aria-label="Letters in date order">
+        <h2>Correspondence</h2>
+        <a href="#tide"><time datetime="1954-04-06">6 April</time>The low tide</a>
+        <a href="#ivory"><time datetime="1954-04-09">9 April</time>A single key</a>
+        <a href="#sunday"><time datetime="1954-04-12">12 April</time>Sunday service</a>
+        <button type="button" hidden aria-pressed="false">Larger print</button>
+      </nav>
+      <div class="paper">
+        <article id="tide" tabindex="-1">
+          <p class="address">East Landing, 6 April 1954</p>
+          <h2>The low tide</h2>
+          <p>Dear Lou,</p>
+          <p>I watched four men wheel Mother’s piano up the gangway this morning. By the time we reached your side of the sound there were four men and a rectangle of dry deck.</p>
+          <p>Before you ask, it would take a better pianist than me to play a tune loud enough to drown out a piano going overboard. I heard nothing. I spent the whole crossing in the wheelhouse, steering round that patch of low water where the gulls stand up to their ankles.</p>
+          <p>The men handed me a receipt for one upright, delivered. I enclose it. Can you make out the signature?</p>
+          <p>Tom</p>
+          <details><summary>Enclosed receipt</summary><p>Freight book, line 18. One upright in walnut. Received on the west bank by “V. Bell”, the last two letters nearly lost in a thumbprint.</p></details>
+          <a href="#ivory">Read A single key</a>
+        </article>
+        <article id="ivory" tabindex="-1">
+          <p class="address">West Bank, 9 April 1954</p>
+          <h2>A single key</h2>
+          <p>Dear Tom,</p>
+          <p>I know that thumb. Vera Bell has been stamping my library books with the side of it since I was seven.</p>
+          <p>She came to supper yesterday with middle C wrapped in a handkerchief. She had found it on the steps of the reading room. She said it had come loose in transit and asked if I still kept the little tin of felt and glue.</p>
+          <p>I went straight down to the library. There’s a long scratch across the floorboards and a fresh coat of green paint on the door to the cellar. Vera says I must wait until Sunday.</p>
+          <p>Bring your good shirt. And for once in your life, take the early boat as a passenger.</p>
+          <p>Lou</p>
+          <details><summary>Note on the reverse</summary><p>The felt is in the blue biscuit tin. The glue has gone solid.</p></details>
+          <a href="#sunday">Read Sunday service</a>
+        </article>
+        <article id="sunday" tabindex="-1">
+          <p class="address">East Landing, 12 April 1954</p>
+          <h2>Sunday service</h2>
+          <p>Dear Lou,</p>
+          <p>From a passenger’s seat you can see the west bank slipway almost the whole way across. At low tide the freight ramp runs straight into the library cellar. I have been standing six feet too high for twenty years.</p>
+          <p>Vera gave me the first turn at the piano. I played the little waltz Mother used to play when we had to put our shoes on. Half the room knew it. By the second verse a girl in the front row was tying her laces.</p>
+          <p>Please put me down for next Sunday. This time I’ll bring the sheet music.</p>
+          <p>Tom</p>
+          <details><summary>Library programme</summary><p>Sunday afternoons in the old coal cellar. Bring a tune you remember from home. Two hands welcome, four hands encouraged.</p></details>
+          <a href="#editor">Read the editor’s note</a>
+        </article>
+      </div>
+    </div>
+    <section id="editor">
+      <h2>Editor’s note</h2>
+      <p>Kettle Sound, its library and the Bell freight receipt are inventions. This short story grew from a question about perspective. What part of a familiar journey can only a passenger see?</p>
+      <a href="#tide">Start again</a>
+    </section>
+  </main>
+  <footer>Original fiction by Eidova contributors <a href="#top">Back to the cover</a></footer>
+</body>
+</html>

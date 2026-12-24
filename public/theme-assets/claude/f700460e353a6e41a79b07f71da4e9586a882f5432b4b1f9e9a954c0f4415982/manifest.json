@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "id": "claude",
+  "title": "Claude (Anthropic)",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "The Crossing Post",
+    "audience": "Short fiction readers exploring a family mystery on a phone or desktop",
+    "purpose": "Follow the disappearance of a piano through letters exchanged across Kettle Sound in April 1954.",
+    "primaryAction": "Open a dated letter and read its enclosure."
+  },
+  "design": {
+    "summary": "A parchment correspondence edition pairs a hand-built ferry postmark with long, relaxed serif lines and a dated contents margin.",
+    "composition": [
+      "A title spread places the illustrated cancellation opposite the first letter link.",
+      "A persistent chronology and a separate ivory sheet let readers jump between accounts.",
+      "The Eidova masthead, centred introduction, paired catalog and marginal notes follow an editorial grid."
+    ],
+    "typography": {
+      "body": "Anthropic Sans, Arial, system-ui, sans-serif",
+      "display": "Anthropic Serif, Georgia, Times New Roman, serif"
+    },
+    "palette": {
+      "background": "#f5f4ed",
+      "surface": "#faf9f5",
+      "foreground": "#141413",
+      "secondaryText": "#5e5d59",
+      "accent": "#c96442",
+      "action": "#953e26",
+      "accentText": "#faf9f5",
+      "border": "#cecabc"
+    },
+    "materials": [
+      "Parchment field",
+      "Terracotta postal ink",
+      "Ivory letterpaper with a hairline edge"
+    ],
+    "useCases": [
+      "Serial fiction",
+      "Oral history collections",
+      "Annotated reading editions"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "The Crossing Post | Letters from Kettle Sound"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 934,
+      "sha256": "f2c73e4f7b8cbd6bbfd83b44b4b04aa1d66709a1b5efa2f9127b95da60a84889",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1218,
+      "sha256": "e7134900a1d162c2f01f8006d5a2b2bd8ec7ccde4feb86f6d2a00535b07a56d2",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 699,
+      "sha256": "54676e4b5716b05d064f5de37c0e52081c390cf4f06d79dbf48e7f6d536b409f",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "SETUP.md",
+      "bytes": 729,
+      "sha256": "26856b54b71850f827778b5f5ea27726df5cf90a38d75bdbfb2aab7f683669b6",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "UPSTREAM-LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "application/octet-stream",
+      "binary": true
+    },
+    {
+      "path": "crossing.svg",
+      "bytes": 1416,
+      "sha256": "e2035028edb87153ee2df71bb64cde162d689e918e24c1f28cfd0931b88534d9",
+      "mimeType": "image/svg+xml",
+      "binary": false
+    },
+    {
+      "path": "eidova.css",
+      "bytes": 4997,
+      "sha256": "4af3b4afb548c39ea8c9bd3806593d3e8bd0e1f91de56f614bc1aba12b1ed479",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 5198,
+      "sha256": "6de89ab114f924950c7707c93ae7d4dff7fa3c0910c5044155c8256913676088",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2852,
+      "sha256": "cdb63c934e097f26df190bbce5475e609694cc6b14011596ea61b0d1ad2722da",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "reader.js",
+      "bytes": 1016,
+      "sha256": "6dea6105023937742a62ac55d82081ef2bc52f40211ac5b6a204393800de9951",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 3712,
+      "sha256": "2192a1eac878aa9c94f688ef65e20cce6ad1937dc99cbaef293f1ea5a8beebbd",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "tokens.css",
+      "bytes": 516,
+      "sha256": "62ab35f14aade6b069134f021803d20f293e0705f53b8cf5f3ce18b8e047bef0",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "eidova.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Eidova contributors (AI-assisted original fiction, artwork and implementation)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "reader.js",
+      "crossing.svg",
+      "eidova.css",
+      "DESIGN.md",
+      "SETUP.md",
+      "LICENSE.txt",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Open Design curated fixture at design://eidova/design-systems/claude",
+        "license": "Apache-2.0 as supplied in UPSTREAM-LICENSE",
+        "files": [
+          "tokens.css"
+        ],
+        "notices": [
+          "UPSTREAM-LICENSE",
+          "NOTICE.txt"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "crossing.svg",
+        "author": "Eidova contributors",
+        "license": "MIT",
+        "source": "Original ferry postmark",
+        "notice": "LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "UPSTREAM-LICENSE"
+    ],
+    "redistributionNotes": "Keep the MIT license, attribution and exact bundled upstream terms with this edition. The token subset uses relative lengths and retains its upstream license. No font binaries are bundled."
+  },
+  "revision": "f700460e353a6e41a79b07f71da4e9586a882f5432b4b1f9e9a954c0f4415982",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 12496,
+    "sha256": "8dab4f05d83a63abb468063b33ff693bbeed8734271cc2803f5b29c8c15ff78b",
+    "mimeType": "application/gzip"
+  }
+}
