@@ -9,22 +9,25 @@ const fixtureRoot = fileURLToPath(new URL('./fixtures/verification root/', impor
 const probe = new URL('./fixtures/verification root/probe.mjs', import.meta.url);
 
 test('browser defaults preserve Windows Edge and platform Chromium behavior', () => {
-  assert.deepEqual(browserLaunchOptions({}, 'win32'), { channel: 'msedge', headless: true });
+  assert.deepEqual(browserLaunchOptions({}, 'win32'), { channel: 'msedge', headless: true, args: ['--disable-gpu'] });
   assert.deepEqual(browserLaunchOptions({}, 'linux'), { channel: undefined, headless: true });
+  assert.deepEqual(browserLaunchOptions({}, 'darwin'), { channel: undefined, headless: true });
 });
 
 test('explicit browser channels are preserved unless an executable is supplied', () => {
   const executable = resolve('scripts/fixtures/verification root/browser.exe');
   for (const platform of ['win32', 'linux']) {
-    assert.deepEqual(browserLaunchOptions({ PLAYWRIGHT_CHANNEL: 'chrome' }, platform), { channel: 'chrome', headless: true });
-    assert.deepEqual(browserLaunchOptions({ PLAYWRIGHT_CHANNEL: 'chrome', BROWSER_EXECUTABLE: executable }, platform), { executablePath: executable, headless: true });
+    const args = platform === 'win32' ? { args: ['--disable-gpu'] } : {};
+    assert.deepEqual(browserLaunchOptions({ PLAYWRIGHT_CHANNEL: 'chrome' }, platform), { channel: 'chrome', headless: true, ...args });
+    assert.deepEqual(browserLaunchOptions({ PLAYWRIGHT_CHANNEL: 'chrome', BROWSER_EXECUTABLE: executable }, platform), { executablePath: executable, headless: true, ...args });
   }
 });
 
 test('browser executable accepts native paths with spaces and replaces the channel', () => {
   const executable = resolve('scripts/fixtures/verification root/browser.exe');
   for (const platform of ['win32', 'linux']) {
-    assert.deepEqual(browserLaunchOptions({ BROWSER_EXECUTABLE: executable }, platform), { executablePath: executable, headless: true });
+    const args = platform === 'win32' ? { args: ['--disable-gpu'] } : {};
+    assert.deepEqual(browserLaunchOptions({ BROWSER_EXECUTABLE: executable }, platform), { executablePath: executable, headless: true, ...args });
   }
   assert.equal(browserLaunchOptions({ BROWSER_EXECUTABLE: relative(process.cwd(), executable) }).executablePath, executable);
 });

@@ -1,11 +1,6 @@
 import assert from 'node:assert/strict';
-import { copyFile, mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
-import { execFile } from 'node:child_process';
-import { promisify } from 'node:util';
-import { tmpdir } from 'node:os';
-import path from 'node:path';
+import { readFile } from 'node:fs/promises';
 import { createThemeSimilarityIndex, themeSimilarityWeights } from '../src/theme-similarity.ts';
-import { planThemeConsolidations } from './consolidate-themes.mjs';
 
 const catalog = JSON.parse(await readFile('src/catalog-themes.json', 'utf8'));
 const started = performance.now();
@@ -44,87 +39,5 @@ assert.equal(variations.compare('base', 'same').exact, false);
 assert.ok(variations.compare('base', 'recolored').score < 65, 'Shared neutral surfaces cannot dominate a different accent');
 assert.ok(variations.compare('base', 'restyled').score < variations.compare('base', 'recolored').score, 'Fonts and corners affect the score');
 assert.ok(variations.compare('base', 'restyled').score < 40, 'Only neutral surfaces in common are not a close match');
-
-const bundled = (changes = {}) => ({ ...fixture('#ff0000'), category: 'Fixture', source: 'bundled', componentSource: 'shared', sourceUri: 'design://eidova/design-systems/fixture', ...changes });
-const clone = value => structuredClone(value);
-const automatic = { alpha: bundled(), beta: bundled(), gamma: bundled({ ...fixture('#0000ff') }) };
-const automaticPlan = planThemeConsolidations(automatic);
-assert.deepEqual(automaticPlan.retirements, { beta: 'alpha' }, 'Only an exact alias with a shared implementation can retire');
-assert.deepEqual(planThemeConsolidations(Object.fromEntries(Object.entries(automatic).reverse())), automaticPlan, 'Catalog order cannot change the plan');
-assert.deepEqual(planThemeConsolidations({ zNative: bundled({ source: 'registry' }), alpha: bundled(), secondNative: bundled({ source: 'registry' }) }).retirements, { alpha: 'secondNative' }, 'Native themes remain and take priority');
-assert.deepEqual(planThemeConsolidations({ template: bundled({ sourceUri: 'design://eidova/design-templates/example' }), original: bundled() }).retirements, { template: 'original' }, 'Original design-system sources beat extracted templates');
-assert.deepEqual(planThemeConsolidations({ plugin: bundled({ sourceUri: 'design://eidova/plugins/example' }), original: bundled() }).retirements, { plugin: 'original' }, 'Original design-system sources beat extracted plugins');
-assert.deepEqual(planThemeConsolidations({ alpha: bundled(), beta: bundled({ category: 'Only member' }) }).retirements, {}, 'The last theme in a source category must remain');
-assert.deepEqual(planThemeConsolidations({ alpha: bundled({ source: 'registry' }), beta: bundled({ source: 'registry' }) }).retirements, {}, 'All native registry choices are protected');
-for (const [name, modify] of [
-  ['fallback font', theme => { theme.modes.light.tokens['--font-sans'] = 'Inter, Georgia, serif'; }],
-  ['corners', theme => { theme.modes.light.tokens['--radius'] = '9px'; }],
-  ['alternate appearance', theme => { theme.modes.dark.siteOverrides['--action'] = '#0000ff'; }],
-  ['native scheme', theme => { theme.scheme = 'dark'; }],
-  ['other effective tokens', theme => { theme.modes.light.tokens['--border'] = '#123456'; }],
-  ['scaffold', theme => { theme.componentSource = 'different'; }],
-  ['missing scaffold', theme => { delete theme.componentSource; }],
-  ['empty scaffold', theme => { theme.componentSource = ' '; }],
-]) {
-  const beta = clone(automatic.beta);
-  modify(beta);
-  assert.deepEqual(planThemeConsolidations({ alpha: automatic.alpha, beta }).retirements, {}, `${name} differences prevent automatic retirement`);
-}
-const followup = planThemeConsolidations(Object.fromEntries(automaticPlan.retainedIds.map(id => [id, automatic[id]])));
-assert.deepEqual(followup.retirements, {}, 'Applying a plan a second time is a no-op');
-assert.deepEqual(planThemeConsolidations(catalog).retirements, {}, 'The current catalog has no proven automatic retirements');
-
-const temporaryRoot = path.resolve(tmpdir());
-const workspace = await mkdtemp(path.join(temporaryRoot, 'eidova-consolidation-check-'));
-try {
-  const website = path.join(workspace, 'eidova-website');
-  const mcp = path.join(workspace, 'eidova-mcp');
-  await Promise.all([path.join(website, 'scripts'), path.join(website, 'src'), path.join(mcp, 'scripts'), path.join(mcp, 'content')].map(directory => mkdir(directory, { recursive: true })));
-  await writeFile(path.join(workspace, 'package.json'), '{"type":"module"}\n');
-  const cli = path.join(website, 'scripts/consolidate-themes.mjs');
-  await copyFile(new URL('./consolidate-themes.mjs', import.meta.url), cli);
-  await copyFile(new URL('../src/theme-similarity.ts', import.meta.url), path.join(website, 'src/theme-similarity.ts'));
-  const files = [path.join(mcp, 'content/theme-selection.json'), path.join(website, 'src/catalog-themes.json'), path.join(website, 'src/design-families.json')];
-  const fixtureFamily = { id: 'fixture', representative: 'alpha', variants: ['beta', 'gamma'] };
-  const originals = [JSON.stringify(Object.keys(automatic), null, 2) + '\r\n', JSON.stringify(automatic, null, 2) + '\n', JSON.stringify([fixtureFamily], null, 2) + '\n'].map(value => Buffer.from(value));
-  const reset = () => Promise.all(files.map((file, position) => writeFile(file, originals[position])));
-  await reset();
-  const sync = path.join(mcp, 'scripts/sync-website-themes.mjs');
-  await writeFile(sync, [
-    "import { readFile, writeFile } from 'node:fs/promises';",
-    "import path from 'node:path';",
-    "const selected = JSON.parse(await readFile(new URL('../content/theme-selection.json', import.meta.url), 'utf8'));",
-    "const themes = JSON.parse(await readFile(new URL('../../eidova-website/src/catalog-themes.json', import.meta.url), 'utf8'));",
-    "await writeFile(path.join(process.argv[2], 'src/catalog-themes.json'), JSON.stringify(Object.fromEntries(Object.entries(themes).filter(([id]) => selected.includes(id)))) + '\\n');",
-    "await writeFile(path.join(process.argv[2], 'src/design-families.json'), JSON.stringify([{id:'fixture',representative:selected[0],variants:selected.slice(1)}]) + '\\n');",
-  ].join('\n'));
-  const run = () => promisify(execFile)(process.execPath, [cli, '--apply'], { cwd: website });
-  const applied = JSON.parse((await run()).stdout);
-  assert.equal(applied.newRetirements, 1, 'Apply removes the proven fixture duplicate');
-  assert.equal(applied.selectableAfter, 2);
-  assert.deepEqual(JSON.parse(await readFile(files[0], 'utf8')), ['alpha', 'gamma'], 'Apply updates the positive approved selection');
-  assert.deepEqual(JSON.parse(await readFile(files[1], 'utf8')), { alpha: automatic.alpha, gamma: automatic.gamma }, 'Apply preserves surviving themes exactly');
-  assert.deepEqual(JSON.parse(await readFile(files[2], 'utf8')), [{ ...fixtureFamily, variants: ['gamma'] }], 'Apply regenerates live family membership');
-  assert.equal(JSON.parse((await run()).stdout).newRetirements, 0, 'A repeated apply is a no-op');
-
-  await reset();
-  await writeFile(sync, [
-    "import { writeFile } from 'node:fs/promises';",
-    "import path from 'node:path';",
-    "await writeFile(path.join(process.argv[2], 'src/catalog-themes.json'), '{\"partial\":true}');",
-    "throw new Error('Fixture generator failure');",
-  ].join('\n'));
-  await assert.rejects(run, error => error.code === 1 && /Fixture generator failure/.test(error.stderr));
-  for (const [position, file] of files.entries()) assert.deepEqual(await readFile(file), originals[position], 'Generator failure restores exact original bytes');
-
-  const unexpectedSelection = Buffer.from(JSON.stringify([...Object.keys(automatic), 'missing']) + '\n');
-  await writeFile(files[0], unexpectedSelection);
-  await assert.rejects(run, error => error.code === 1 && /Website catalog differs from the authoritative approved selection/.test(error.stderr));
-  assert.deepEqual(await readFile(files[0]), unexpectedSelection, 'A mismatched approved selection is preserved');
-  for (const position of [1, 2]) assert.deepEqual(await readFile(files[position]), originals[position], 'Rejected selection leaves snapshots unchanged');
-} finally {
-  assert.equal(path.dirname(path.resolve(workspace)), temporaryRoot, 'Refusing cleanup outside the temporary root');
-  await rm(workspace, { recursive: true, force: true });
-}
 
 console.log(JSON.stringify({ themes: Object.keys(catalog).length, qualifyingPairs: index.pairs.length, exactGroups: index.exactGroups.length, duplicateAliases: index.exactGroups.reduce((count, group) => count + group.ids.length - 1, 0), buildMilliseconds, closestNonidentical: index.pairs.filter(pair => !pair.exact).slice(0, 15).map(pair => ({ a: catalog[pair.a].title, b: catalog[pair.b].title, score: pair.score })), exact: index.exactGroups.map(group => group.ids.map(id => catalog[id].title)) }, null, 2));

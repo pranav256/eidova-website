@@ -9,12 +9,24 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
           cache: npm
       - run: npm ci
+      - run: npx playwright install --with-deps chromium
       - run: npm run test:playground
+      - run: npm run test:unit
+      - run: node --import tsx --test scripts/check-agent-setup-source.test.mjs scripts/check-preview-policy.test.mjs scripts/check-navigation-persistence.test.mjs scripts/navigation-controls-repair.test.mjs scripts/native-catalog-guard.test.mjs scripts/native-source-route.test.mjs scripts/native-errors.test.mjs scripts/check-resource-offline-copy.test.mjs scripts/native-content-navigation.test.mjs scripts/native-error-metadata.test.mjs scripts/resources-gate-contract.test.mjs scripts/overhaul-public-contracts.test.mjs scripts/overhaul-scenario-contract.test.mjs
       - run: npm run build
-      - run: npm run test:agent-setup
-      - run: npm run test:metadata
+      - name: Native production HTTP gates
+        run: bash scripts/check-production.sh
+      - name: Preserve production diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: next-production-checks
+          path: .work/ci/
+          include-hidden-files: true
+          if-no-files-found: ignore
+          retention-days: 7
       - run: npm run test:verification
       - run: npm audit --omit=dev

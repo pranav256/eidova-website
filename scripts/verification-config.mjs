@@ -19,10 +19,12 @@ function localPath(value, name, allowFileUrl = false) {
 }
 
 export function browserLaunchOptions(env = process.env, platform = process.platform) {
+  // Avoid the observed Windows Chromium full-page raster wrap at physical row 16384.
+  const args = platform === 'win32' ? { args: ['--disable-gpu'] } : {};
   if (env.BROWSER_EXECUTABLE !== undefined) {
-    return { executablePath: localPath(env.BROWSER_EXECUTABLE, 'BROWSER_EXECUTABLE'), headless: true };
+    return { executablePath: localPath(env.BROWSER_EXECUTABLE, 'BROWSER_EXECUTABLE'), headless: true, ...args };
   }
-  return { channel: env.PLAYWRIGHT_CHANNEL || (platform === 'win32' ? 'msedge' : undefined), headless: true };
+  return { channel: env.PLAYWRIGHT_CHANNEL || (platform === 'win32' ? 'msedge' : undefined), headless: true, ...args };
 }
 
 export function mcpFile(relative, env = process.env) {
