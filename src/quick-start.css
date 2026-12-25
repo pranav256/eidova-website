@@ -1,16 +1,59 @@
-.docs-command { min-width: 0; padding: 1.5rem; background: var(--card); border: .0625rem solid var(--border); border-radius: 1.5rem; box-shadow: inset 0 0 0 .25rem var(--card), inset 0 0 0 .3125rem color-mix(in srgb, var(--border) 35%, transparent); }
-.docs-command pre { margin-block: 1rem; padding: 1rem; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; border: .0625rem solid var(--border); border-radius: .75rem; background: var(--background); font-size: .8125rem; line-height: 1.7; }
-.docs-command pre code { font-size: inherit; }
-.docs-command > p { margin-bottom: .75rem; }
-.docs-field { display: flex; flex-direction: column; gap: .5rem; min-width: 0; color: var(--foreground); font: 500 .8125rem/1.5 var(--font-sans); }
-.docs-field select { width: 100%; min-height: 2.75rem; padding: .5rem .75rem; border: .0625rem solid var(--control-border, var(--border)); border-radius: .875rem; background: var(--input, var(--background)); color: var(--foreground); font: inherit; }
-.quick-start { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
-.quick-start > * { min-width: 0; max-width: 100%; }
-.quick-start .quick-start-instructions, .quick-start pre { margin: 0; }
-@media (max-width: 36rem) { .docs-command { padding: 1rem; } }
+.docs-command {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  min-width: 0;
+  color: var(--site-ink);
+  font-family: var(--site-font);
+  overflow-wrap: anywhere;
+}
+.docs-command.quick-start {
+  container-type: inline-size;
+  width: 100%;
+}
+.docs-command > * { min-width: 0; max-width: 100%; }
+.docs-command.quick-start .quick-start-instructions { margin: 0; color: var(--site-ink); font: 400 1rem/1.55 var(--site-font); }
+.docs-command pre[tabindex] {
+  margin: 0;
+  padding: clamp(.875rem, 3cqi, 1.5rem);
+  border: 0;
+  border-block: 1px solid var(--site-rule);
+  background: var(--site-surface);
+  color: var(--site-ink);
+  font: 400 .875rem/1.65 var(--font-mono);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+.docs-command pre code { font: inherit; color: inherit; }
+.docs-command .od-button {
+  min-width: 0;
+  min-height: 44px;
+  height: auto;
+  border: 0;
+  border-radius: 2px;
+  box-shadow: none;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  font: 550 .875rem/1.35 var(--site-font);
+}
+.docs-command .copy-action { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
+.docs-command .copy-action .od-button { padding: .75rem 1rem; background: var(--site-action); color: var(--site-action-ink); }
+.docs-command .copy-action .od-button:hover { text-decoration: underline; text-underline-offset: .2em; }
+.docs-command .copy-feedback { color: var(--site-muted); font: .8125rem/1.5 var(--site-font); }
+.docs-command :is(pre, button):focus-visible { outline: 2px solid var(--site-ink); outline-offset: 3px; }
 
-.quick-start-clients { min-width: 0; margin: 0; padding: 0; border: 0; }
-.quick-start-clients legend { padding: 0; margin-bottom: .5rem; font-size: .8125rem; font-weight: 500; }
-.quick-start-clients > div { display: flex; flex-wrap: wrap; gap: .375rem; min-width: 0; }
-.quick-start-clients .od-button { min-width: 0; max-width: 100%; min-height: 2.75rem; height: auto; border-radius: .5rem; padding-inline: .75rem; white-space: normal; overflow-wrap: anywhere; }
-.quick-start .quick-start-clients .od-button[aria-pressed="true"] { background: var(--primary); color: var(--primary-foreground); }
+.quick-start-clients { min-inline-size: 0; margin: 0; padding: 0; border: 0; }
+.docs-command.quick-start .quick-start-clients > div {
+  display: grid;
+  grid-template-columns: repeat(var(--client-columns, 2), minmax(0, 1fr));
+  border: 1px solid var(--site-rule);
+  gap: 1px;
+  background: var(--site-rule);
+}
+.quick-start-clients .od-button { padding: .625rem .375rem; border-radius: 0; background: var(--site-background); color: var(--site-ink); }
+.quick-start-clients .od-button:hover { background: var(--site-surface); text-decoration: underline; text-underline-offset: .25em; }
+.quick-start-clients .od-button[aria-pressed="true"] { background: var(--site-ink); color: var(--site-background); }
+.quick-start .quick-start-clients button:focus-visible { outline-color: currentColor; outline-offset: -4px; }
+@container (min-width: 23rem) { .quick-start-clients { --client-columns: 3; } }
+@container (min-width: 42rem) { .quick-start-clients { --client-columns: 6; } }

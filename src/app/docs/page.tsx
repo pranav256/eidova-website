@@ -3,6 +3,7 @@ import { Setup } from '../../migration/Setup.client';
 import { CopyText } from '../../migration/CopyText.client';
 import { ThemeNavigationFields, ThemeNavigationLink } from '../../site-theme/ThemeNavigation';
 import { Button, Input } from '../../migration/FormControls.client';
+import { NativeFilterForm } from '../../migration/NativeFilterForm.client';
 import { contentMetadata, firstParam, mcpEndpoint, mcpRepository, type SearchParams } from '../../migration/metadata';
 import { defaultThemeId } from '../../lib/theme-selection';
 import { getTheme } from '../../lib/theme-catalog';
@@ -12,6 +13,17 @@ import '../../docs.css';
 export const metadata = contentMetadata('The manual', 'Connect your coding agent to Eidova, plan a website, retrieve complete source and verify the rendered result. Tools, setup, local commands and API references.', '/docs');
 
 const source = mcpRepository + '/blob/main/docs/';
+const sections = [
+  ['quick-start', 'Connect'],
+  ['workflow', 'Plan the website'],
+  ['first-request', 'Build and review'],
+  ['capabilities', 'Capabilities'],
+  ['tool-directory', 'Tools and API'],
+  ['review-evidence', 'Review checks'],
+  ['local-commands', 'Local commands'],
+  ['reference', 'Reference'],
+] as const;
+
 const localCommands = [
   ['review-browser', 'Capture a local preview at 390, 1440 and 1728px in light and dark mode. Save screenshots, geometry findings, accessibility results and spacing-input.json.', 'http://127.0.0.1:5173'],
   ['preview-install', 'See which files and dependencies a kit would add and which existing files may need merging.', 'vercel project-inventory.json button input'],
@@ -44,23 +56,62 @@ export default async function DocsPage({ searchParams }: { searchParams: Promise
   const selectedTheme = requestedTheme !== defaultThemeId ? getTheme(requestedTheme)?.id : undefined;
   const starterPrompt = `Use Eidova’s get-website-blueprint to plan an original website for [product and audience]. Study [optional public reference URLs] with research-web-reference and your browser. ${selectedTheme ? `Use theme ${selectedTheme}.` : 'Keep any existing brand, or choose a suitable theme.'} Retrieve the complete source, then build the composition, typography, imagery and motion in my project. Render desktop and mobile, review the result, repair findings and verify the working interactions. Send the current sourceRevision and evidence to get-design-workflow. Include a nonblank artifact label for each passing check.`;
   return <PageFrame page="docs" searchParams={params}
-    hero={<header className="docs-heading"><div><p className="docs-eyebrow">Eidova / Documentation</p><h1>The manual.</h1></div><div className="docs-heading-notes"><p>Connect your agent. Find a direction. Build, then review.</p><a className="docs-directory-link" href="#tool-directory">Browse {toolData.publicTools} tools</a></div></header>}
+    hero={<header className="docs-heading">
+      <div><p className="docs-eyebrow">Eidova / Documentation</p><h1>The manual.</h1></div>
+      <div className="docs-heading-notes">
+        <p>Connect your coding agent to Eidova and take a website from its first brief to a browser review.</p>
+        <a href="#tool-directory">Browse {toolData.publicTools} tools</a>
+      </div>
+    </header>}
     primary={<div className="docs-layout">
-      <nav className="docs-navigation" aria-label="Documentation sections"><p className="site-eyebrow">In this manual</p><a href="#quick-start"><span>01</span> Connect</a><a href="#workflow"><span>02</span> Plan the website</a><a href="#first-request"><span>03</span> Build and review</a><a href="#capabilities"><span>04</span> What you can build</a><a href="#tool-directory"><span>05</span> Tools and API</a><a href="#review-evidence"><span>06</span> Review checks</a><a href="#local-commands"><span>07</span> Local commands</a><a href="#reference"><span>08</span> Reference</a></nav>
+      <nav className="docs-navigation" aria-label="Documentation sections">
+        <p className="docs-eyebrow">Contents</p>
+        {sections.map(([id, label], index) => (
+          <a key={id} href={'#' + id}><span aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>{label}</a>
+        ))}
+      </nav>
       <div className="docs-content">
-        <section id="quick-start" className="docs-section docs-start" aria-labelledby="quick-start-title"><div><h2 id="quick-start-title">1. Connect Eidova</h2><p>Copy your coding client’s setup. Start a chat and ask your agent to use Eidova.</p><p><a href={source + 'CLIENTS.md'}>Client setup and troubleshooting</a></p></div><Setup endpoint={mcpEndpoint} /></section>
+        <section id="quick-start" className="docs-section docs-start" aria-labelledby="quick-start-title">
+          <div>
+            <h2 id="quick-start-title">1. Connect Eidova</h2>
+            <p>Choose your client and follow its setup instructions. In a new chat, ask your agent to list the Eidova tools.</p>
+          </div>
+          <Setup endpoint={mcpEndpoint} />
+          <a href={source + 'CLIENTS.md'}>Client setup and troubleshooting</a>
+        </section>
         <section id="workflow" className="docs-section" aria-labelledby="workflow-title">
           <h2 id="workflow-title">2. Plan the website</h2>
-          <p>Describe your product, audience and main action. Add one to three public website references if you have them. Eidova’s <code>get-website-blueprint</code> provides a plan for composition, typography, imagery and motion, with source examples your agent can build from.</p>
-          <p>Your agent studies the references in its browser and supplies observations. <code>research-web-reference</code> adds evidence from public page source and design tokens. The blueprint helps adapt those ideas into an original website for your product.</p>
-          <p>Use <code>get-design-workflow</code> to track the current revision and review findings. Each passing check needs a nonblank <code>artifact</code> label, such as a screenshot filename. Labels are optional for failed or unavailable checks. Your agent inspects the evidence. Eidova does not open the files.</p>
+          <p>Describe your product, who it’s for and what visitors should do first. Add one to three public reference sites if you have them.</p>
+          <p>Your agent studies those sites in a browser. <code>research-web-reference</code> adds details from public page source and design tokens. With <code>get-website-blueprint</code>, your agent can plan an original layout, choose typography, imagery and motion, and find source examples.</p>
+          <p>Use <code>get-design-workflow</code> to track the current revision and review findings. Each passing check needs an <code>artifact</code> label, such as a screenshot filename. Labels are optional for failed or unavailable checks. Your agent inspects the evidence. Eidova does not open the files.</p>
           <div className="docs-workflow-links">
             <ThemeNavigationLink searchParams={params} href="/themes">Browse complete website themes</ThemeNavigationLink>
             <ThemeNavigationLink searchParams={params} href="/playground">Try a theme in context</ThemeNavigationLink>
           </div>
         </section>
-        <section id="first-request" className="docs-section" aria-labelledby="first-request-title"><h2 id="first-request-title">3. Build and review</h2><p>Your coding agent writes the site in your project, renders it in a browser and refines the result. Ask it to check desktop and mobile layouts, keyboard access and reduced motion alongside the visual direction.</p><div className="docs-command"><h3>Try this, then change the goal</h3><pre tabIndex={0} aria-label="Starter prompt"><code>{starterPrompt}</code></pre><CopyText value={starterPrompt}>Copy starter prompt</CopyText></div><p>{selectedTheme ? `This prompt includes your selected theme: ${selectedTheme}.` : 'You can let your agent choose a suitable direction.'} You do not need to choose individual tools.</p></section>
-        <section id="capabilities" className="docs-section" aria-labelledby="capabilities-title"><h2 id="capabilities-title">A complete visual direction</h2><p>Ask for the result you want. Your agent can find the relevant guidance and source examples through the same connection.</p><ul className="docs-supported"><li><h3>Website blueprints</h3><p>Page composition, section sequence, typography, imagery and motion decisions tailored to your product and references.</p></li><li><h3>Reference research</h3><p>Public source and token evidence combined with your agent’s browser observations of layout, motion and interactions.</p></li><li><h3>Interfaces</h3><p>Responsive pages, dashboards, forms, component systems and interactive widgets.</p></li><li><h3>Animation and scrolling</h3><p>Transitions, hover effects, scroll reveals, parallax and animated layouts using relevant source examples and motion guidance.</p></li><li><h3>3D and graphics</h3><p>Three.js and React Three Fiber guidance, shaders, scene performance and WebGPU / TSL references.</p></li></ul><p>For example: “Build a product page with an interactive 3D scene, scroll reveals and a lightweight mobile version.” Your agent builds and tests it in your project; extra assets and rendering tools depend on the request.</p><ThemeNavigationLink searchParams={params} href="/resources">Explore the source library</ThemeNavigationLink></section>
+        <section id="first-request" className="docs-section" aria-labelledby="first-request-title">
+          <h2 id="first-request-title">3. Build and review</h2>
+          <p>Replace the brackets with your brief. Ask your agent to build the site in your project and check the result in a browser, including desktop and mobile layouts, keyboard access and reduced motion.</p>
+          <div className="docs-command">
+            <h3>Starter prompt</h3>
+            <pre tabIndex={0} aria-label="Starter prompt"><code>{starterPrompt}</code></pre>
+            <CopyText value={starterPrompt}>Copy starter prompt</CopyText>
+          </div>
+          <p>{selectedTheme ? `This prompt includes your selected theme: ${selectedTheme}.` : 'Your agent can choose a theme.'} You don’t need to choose individual tools.</p>
+        </section>
+        <section id="capabilities" className="docs-section" aria-labelledby="capabilities-title">
+          <h2 id="capabilities-title">A complete visual direction</h2>
+          <p>Ask for the result you want. Your agent can find guidance and source examples through the same connection.</p>
+          <ul className="docs-supported">
+            <li><h3>Website blueprints</h3><p>Page layout, section order, typography, imagery and motion for your product.</p></li>
+            <li><h3>Reference research</h3><p>Public source and design tokens alongside your agent’s browser observations of layout, motion and interactions.</p></li>
+            <li><h3>Interfaces</h3><p>Responsive pages, dashboards, forms, component systems and interactive widgets.</p></li>
+            <li><h3>Animation and scrolling</h3><p>Source examples for transitions, hover effects, scroll reveals, parallax and animated layouts.</p></li>
+            <li><h3>3D and graphics</h3><p>Three.js and React Three Fiber guidance, shaders, scene performance and WebGPU / TSL references.</p></li>
+          </ul>
+          <p>For example: “Build a product page with an interactive 3D scene, scroll reveals and a lightweight mobile version.” Your agent builds and tests it in your project. Extra assets and rendering tools depend on the request.</p>
+          <ThemeNavigationLink searchParams={params} href="/resources">Explore the source library</ThemeNavigationLink>
+        </section>
         <section id="tool-directory" className="docs-section docs-tools" aria-labelledby="tool-directory-title"><div className="docs-section-heading"><div><h2 id="tool-directory-title">Tools and API (optional)</h2><p>These tools are public. Local stdio and workspace owners also have <code>set-team-rules</code> for editing rules.</p></div><a href={source + 'API.md'}>Full API reference</a></div><details className="docs-advanced" open={Boolean(query || category !== 'all')}><summary>Browse all {toolData.publicTools} tools</summary>
           <NativeFilterForm className="migration-filters" action="/docs#tool-directory"><ThemeNavigationFields searchParams={params} /><label htmlFor="docs-tool-search">Search tools<Input id="docs-tool-search" name="tool-q" type="search" placeholder="Try forms, contrast or tokens" defaultValue={query} maxLength={200} /></label><label htmlFor="docs-tool-category">Tool category<select id="docs-tool-category" name="tool-category" defaultValue={category}><option value="all">All categories</option>{categories.map(name => <option key={name}>{name}</option>)}</select></label><Button type="submit">Search tools</Button></NativeFilterForm>
           <p className="docs-result-count" role="status">{tools.length} of {toolData.publicTools} tools</p>
@@ -73,4 +124,3 @@ export default async function DocsPage({ searchParams }: { searchParams: Promise
     </div>}
   />;
 }
-import { NativeFilterForm } from '../../migration/NativeFilterForm.client';

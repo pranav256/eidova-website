@@ -45,7 +45,7 @@ function load(relative) {
         ...load('catalog/model.ts'), getTheme: () => example,
         getThemeCatalog: () => ({ filters: { query: 'book', page: 2 }, items: [example], first: 25, last: 48, total: 60, totalCatalog: 452, pageCount: 3 }),
       };
-      for (const component of ['Setup', 'ResourceActions', 'WebsitePreview', 'CopyText']) {
+      for (const component of ['Setup', 'ResourceActions', 'WebsitePreview', 'CopyText', 'PrintStudy']) {
         if (name.endsWith('/migration/' + component + '.client')) return { [component]: props => element(component, props) };
       }
       if (!name.startsWith('.')) return require(name);
