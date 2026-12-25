@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" class="ds">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Practice equipment checkout, record returns and hold incomplete kits at the Spindle Street Makerspace desk.">
+<title>Loan desk | Spindle Street Makerspace</title>
+<link rel="stylesheet" href="desk.css">
+<script defer src="desk.js"></script>
+<header><strong>Spindle Street Makerspace</strong><nav aria-label="Desk"><a href="#rack">Equipment</a><a href="#activity">Shift log</a></nav></header>
+<main>
+  <h1>Loan desk</h1>
+  <p>Sample shift. Changes last until you reload this page.</p>
+  <noscript>Enable JavaScript to record a practice loan. The six storage bays are shown below.</noscript>
+  <div class="counter">
+    <section id="rack" aria-label="Equipment">
+      <div class="filters"><label>Find equipment<input type="search" id="query" placeholder="Name or bay"></label>
+        <label>Show<select id="filter"><option>All kits</option><option>Ready</option><option>On loan</option><option>On hold</option></select></label></div>
+      <ul id="kits">
+        <li><button data-bay="A1"><b>A1</b>Field recorder<span>Ready</span></button></li>
+        <li><button data-bay="A2"><b>A2</b>Label printer<span>On loan</span></button></li>
+        <li><button data-bay="A3"><b>A3</b>Light meter<span>Ready</span></button></li>
+        <li><button data-bay="B1"><b>B1</b>Book press<span>Ready</span></button></li>
+        <li><button data-bay="B2"><b>B2</b>Document camera<span>On hold</span></button></li>
+        <li><button data-bay="B3"><b>B3</b>Yarn winder<span>On loan</span></button></li>
+      </ul>
+      <p hidden id="empty">No matching kits. <button id="clear">Clear filters</button></p>
+    </section>
+    <section id="handover" aria-labelledby="kit">
+      <h2 id="kit" tabindex="-1">A1 / Field recorder</h2>
+      <figure><img src="cabinet.svg#A1" width="360" height="116" alt="Cabinet A, top row, first bay"><figcaption>Return each kit to its marked bay.</figcaption></figure>
+      <p id="notice" role="status"></p>
+      <form id="loan" hidden>
+        <p id="instructions"></p>
+        <label id="memberField">Member tag<select required id="member"><option value="">Choose a tag</option><option>Blue 12</option><option>Green 08</option><option>Ochre 31</option></select></label>
+        <fieldset><legend id="legend">Check the contents</legend><div id="pieces"></div></fieldset>
+        <button class="primary" id="submit" type="submit">Lend kit</button>
+      </form>
+      <a class="back" href="#rack">Back to equipment</a>
+    </section>
+  </div>
+  <section id="activity"><h2>Shift log</h2><p id="start">Loans and returns from this practice shift will appear here.</p><ol id="log"></ol></section>
+</main>
+<footer>Spindle Street Makerspace <a href="#rack">Equipment</a></footer>
+</html>
