@@ -1,257 +1,319 @@
 import assert from 'node:assert/strict';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { chromium, expect } from '@playwright/test';
+import AxeBuilder from '@axe-core/playwright';
 import { browserLaunchOptions } from './verification-config.mjs';
 import { prepareLazyImages, assertImagesDecoded } from './overhaul-image-readiness.mjs';
-import AxeBuilder from '@axe-core/playwright';
-import { sitePalettes } from '../src/design-catalog.ts';
+import { requireNextProduction } from './overhaul-public-contracts.mjs';
 
 const origin = process.env.REVIEW_URL || 'http://127.0.0.1:5512';
-const output = '.work/redesign';
-const routes = ['/', '/playground', '/resources', '/docs'];
-const catalogThemes = JSON.parse(await readFile('src/catalog-themes.json', 'utf8'));
+const output = process.env.REDESIGN_EVIDENCE_DIR || '.work/redesign';
+const endpoint = (process.env.WEBSITE_EXPECTED_MCP_URL || 'https://eidova-mcp.vercel.app/mcp').replace(/\/$/, '');
+const { buildId } = await requireNextProduction({ origin });
+const { entries } = JSON.parse(await readFile('src/generated/theme-catalog.json', 'utf8'));
 const { tools } = JSON.parse(await readFile('src/showcase-data.json', 'utf8'));
-const normalizeFont = value => value.replace(/["']/g, '').replace(/\s+/g, ' ').trim();
+const selected = entries.find(entry => entry.id === 'recent-sueneo0');
+const detail = '/themes/' + selected.id;
+const source = detail + '/source';
+const headings = {
+  '/': 'Build websites worth looking at.',
+  '/themes': 'Find a theme for your website.',
+  [detail]: selected.title,
+  [source]: selected.title + ' source files',
+  '/playground': 'Compare in context.',
+  '/resources': 'Resources',
+  '/docs': 'The manual.',
+  '/setup': 'Connect your agent.',
+};
+const button = (scope, name) => scope.getByRole('button', { name, exact: true });
+const link = (scope, name) => scope.getByRole('link', { name, exact: true });
+const frame = page => page.locator('.site-theme-frame');
+const viewport = width => ({ width, height: 1000 });
+const views = [], errors = [], reflow = [];
 await mkdir(output, { recursive: true });
 const browser = await chromium.launch(browserLaunchOptions());
-const errors = [], views = [];
 
-try {
-  for (const width of [390, 1440, 1728]) for (const mode of ['light', 'dark']) for (const route of routes) {
-    const context = await browser.newContext({ viewport: { width, height: 1000 }, colorScheme: 'light', reducedMotion: 'reduce' });
-    const page = await context.newPage();
-    page.on('pageerror', error => errors.push(error.message));
-    await page.goto(origin + route + '?mode=' + mode + '&page-theme=eidova-default', { waitUntil: 'networkidle' });
-    await page.evaluate(() => document.fonts.ready);
-    assert.equal(await page.locator('html').getAttribute('data-theme'), mode);
-    assert.equal(await page.locator('html').getAttribute('data-brand'), 'eidova-cosmic');
-    assert.equal(await page.locator('html').getAttribute('data-design-system'), 'cosmic');
-    assert.equal(await page.locator('.page-theme-picker').count(), route === '/playground' ? 1 : 0);
-    assert.equal(await page.locator('a[href*="/showcase"], a[href="/studio"]').count(), 0);
-    const defaultPalette = sitePalettes[mode];
-    const defaultFonts = { ...defaultPalette.tokens, ...defaultPalette.siteOverrides };
-    assert.equal(await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--font-sans').trim()), defaultFonts['--font-sans']);
-    assert.equal(normalizeFont(await page.locator('h1').first().evaluate(node => getComputedStyle(node).fontFamily)), normalizeFont(defaultFonts['--font-display']));
-    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), route + ': reflow at ' + width);
-    if (route === '/') {
-      await page.getByRole('heading', { name: 'Build websites worth looking at.', exact: true }).waitFor();
-      await page.locator('#connect').getByRole('group', { name: 'Client', exact: true }).waitFor();
-      await expect(page.locator('.theme-wall-track')).toHaveCount(3);
-      await expect(page.getByRole('link', { name: 'Browse 452 themes', exact: true })).toBeVisible();
-      await expect(page.locator('.home-kicker, .theme-wall-toggle')).toHaveCount(0);
-      assert.equal(await page.locator('.theme-wall-track').first().evaluate(node => getComputedStyle(node).animationName), 'none');
-      await expect(page.locator('.home-stats')).toContainText('452');
-      assert.equal(await page.locator('.home-stats > div').count(), 3);
-      assert.equal(await page.locator('#directions, .lsp-shortlist').count(), 0);
-      await expect(page.locator('.home-stats')).toContainText('1,174');
-      await page.locator('main').getByRole('link', { name: 'Connect your agent', exact: true }).waitFor();
-      await expect(page.locator('.lustre-edition')).toHaveCount(5);
-      assert.equal(await page.getByText(/publicly available|remain local to Eidova/).count(), 0);
-      assert.equal(new URL(await page.locator('.lustre-index-links a:first-child').getAttribute('href'), origin).pathname, '/playground');
-      assert.equal(await page.locator('#theme-reveal').count(), 0);
-      assert.equal(await page.locator('.hero-stage, .hero-index').count(), 0);
-      assert.equal(await page.locator('.lsp-orbit, .lsp-satellite').count(), 0);
-    } else if (route === '/playground') {
-      await page.locator('#playground').waitFor();
-      await page.getByRole('heading', { name: 'Compare in context.', exact: true }).waitFor();
-      assert.equal(await page.locator('.pg-inspector').count(), 0);
-      await page.locator('#theme-catalog').waitFor();
-      assert.equal(await page.locator('iframe[title="Interactive component preview"]').getAttribute('sandbox'), 'allow-scripts');
-    } else if (route === '/docs') {
-      await page.getByRole('heading', { name: 'The manual.', exact: true }).waitFor();
-      assert.equal(await page.locator('.docs-tool-list > li').count(), 0);
-      await expect(page.locator('details').filter({ has: page.getByText(`Browse all ${tools.length} tools`, { exact: true }) })).toHaveJSProperty('open', false);
-    } else {
-      await page.getByRole('heading', { name: 'Resources', exact: true }).waitFor();
-      assert.equal(await page.locator('.resource-list > li').count(), 16);
-    }
-    await prepareLazyImages(page);
-    await assertImagesDecoded(page);
-    const violations = (await new AxeBuilder({ page }).exclude('iframe').analyze()).violations;
-    views.push({ route, width, mode, violations });
-    await page.screenshot({ path: output + '/' + width + '-' + mode + '-' + (route === '/' ? 'home' : route.slice(1)) + '.png' });
-    await context.close();
-  }
-
-  const motionContext = await browser.newContext({ viewport: { width: 1246, height: 694 }, reducedMotion: 'no-preference' });
-  const motionPage = await motionContext.newPage();
-  await motionPage.goto(origin + '/?mode=dark&page-theme=eidova-default', { waitUntil: 'networkidle' });
-  await expect(motionPage.locator('.home-kicker, .theme-wall-toggle')).toHaveCount(0);
-  assert.equal(await motionPage.locator('.theme-wall-track').first().evaluate(node => getComputedStyle(node).animationName), 'none');
-  await prepareLazyImages(motionPage);
-  await assertImagesDecoded(motionPage);
-  await motionPage.screenshot({ path: output + '/1246-dark-landing.png' });
-  await motionContext.close();
-
-  const context = await browser.newContext({ viewport: { width: 1440, height: 1000 }, reducedMotion: 'reduce', acceptDownloads: true });
+async function newPage(options = {}) {
+  const context = await browser.newContext({ baseURL: origin, viewport: viewport(1440), reducedMotion: 'reduce', ...options });
   const page = await context.newPage();
-  page.on('pageerror', error => errors.push(error.message));
-  for (const route of routes) {
-    await page.goto(origin + route, { waitUntil: 'networkidle' });
-    for (const width of [320, 600, 768, 1024]) {
-      await page.setViewportSize({ width, height: 1000 });
-      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), route + ': reflow at ' + width);
+  page.on('pageerror', error => errors.push({ url: page.url(), message: error.message }));
+  page.setDefaultTimeout(10000);
+  return page;
+}
+
+async function checkRoute(page, route) {
+  await expect(page.getByRole('heading', { level: 1, name: headings[route], exact: true })).toBeVisible();
+  assert.equal(new URL(page.url()).pathname, route);
+  await expect(page.locator('a[href*="/showcase"], a[href="/studio"], button button')).toHaveCount(0);
+}
+
+async function checkTheme(page, mode, id = 'eidova-default') {
+  await expect(frame(page)).toHaveAttribute('data-site-theme', id);
+  await expect(frame(page)).toHaveAttribute('data-theme-readiness', 'ready');
+  await expect(frame(page)).toHaveAttribute('data-appearance', mode);
+  if (mode !== 'system') await expect(frame(page)).toHaveCSS('color-scheme', mode);
+}
+
+async function checkFonts(page, body = 'Geist', heading = body) {
+  const fonts = await frame(page).evaluate(async node => {
+    await document.fonts.ready;
+    const family = element => getComputedStyle(element).fontFamily.split(',')[0].replace(/["']/g, '');
+    const faces = [...document.fonts].filter(face => face.status === 'loaded').map(face => face.family);
+    const requests = performance.getEntriesByType('resource').filter(entry => entry.responseStatus === 200 && entry.name.includes('.woff2'));
+    return { body: family(node), heading: family(node.querySelector('h1')), faces, urls: requests.map(entry => entry.name) };
+  });
+  assert.equal(fonts.body, body);
+  assert.equal(fonts.heading, heading);
+  assert.ok(fonts.faces.includes(body) && fonts.urls.some(url => url.includes(`/${body.toLowerCase()}-latin-`)), `Missing loaded ${body} font: ${page.url()}`);
+}
+
+async function measure(page, route, mode, width, zoom = 100) {
+  await page.setViewportSize(viewport(width));
+  const metrics = await page.evaluate(async () => {
+    await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+    return { viewport: innerWidth, content: document.documentElement.scrollWidth, root: getComputedStyle(document.documentElement).fontSize };
+  });
+  assert.equal(metrics.viewport, width);
+  if (zoom === 200) assert.equal(metrics.root, '32px');
+  reflow.push({ route, mode, width, zoom, ...metrics });
+}
+
+async function reviewViews() {
+  for (const width of [390, 1440, 1728]) for (const mode of ['light', 'dark']) {
+    const page = await newPage({ viewport: viewport(width), colorScheme: mode === 'dark' ? 'light' : 'dark' });
+    for (const route of Object.keys(headings)) {
+      const response = await page.goto(`${route}?theme=eidova-default&mode=${mode}`);
+      assert.equal(response.status(), 200, route);
+      await checkRoute(page, route);
+      await checkTheme(page, mode);
+      await checkFonts(page);
+      await prepareLazyImages(page);
+      await assertImagesDecoded(page);
+      await measure(page, route, mode, width);
+      const { violations } = await new AxeBuilder({ page }).exclude('iframe').analyze();
+      views.push({ route, width, mode, violations });
+      const name = route === '/' ? 'home' : route.slice(1).replaceAll('/', '-');
+      await page.screenshot({ path: `${output}/${width}-${mode}-${name}.png` });
+      if (width === 1440 && mode === 'light') {
+        for (const w of [320, 600, 768, 1024]) await measure(page, route, mode, w);
+        await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
+        for (const w of [390, 768, 1440]) await measure(page, route, mode, w, 200);
+        await page.setViewportSize(viewport(width));
+      }
     }
-    await page.evaluate(() => document.documentElement.style.fontSize = '200%');
-    for (const width of [390, 768, 1440]) {
-      await page.setViewportSize({ width, height: 1000 });
-      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), route + ': 200% text at ' + width);
-    }
-    await page.evaluate(() => document.documentElement.style.fontSize = '');
+    await page.context().close();
   }
+}
 
-  const endpoint = (process.env.WEBSITE_EXPECTED_MCP_URL || 'https://eidova-mcp.vercel.app/mcp').replace(/\/$/, '');
-  await page.addInitScript(() => Object.defineProperty(navigator, 'clipboard', { value: {
-    writeText: async text => { window.copiedClientSetup = text; },
-  } }));
-  const checkClientSetup = async () => {
-    const clients = page.getByRole('group', { name: 'Client', exact: true });
-    await clients.getByRole('button', { name: 'Claude Code', exact: true }).press('Enter');
-    await expect(page.getByLabel('Claude Code setup', { exact: true })).toContainText(endpoint);
-    for (const name of ['Codex', 'Claude Code', 'Cursor', 'VS Code', 'Server URL']) {
-      await clients.getByRole('button', { name, exact: true }).click();
-      await expect(clients.getByRole('button', { name, exact: true })).toHaveAttribute('aria-pressed', 'true');
-      await expect(page.getByLabel(name + ' setup', { exact: true })).toContainText(endpoint);
-      await expect(page.getByRole('button', { name: new RegExp('^Copy ' + name, 'i') })).toBeVisible();
-    }
-    await page.getByRole('button', { name: 'Copy server URL', exact: true }).press('Enter');
-    await expect(page.getByText('Copied to clipboard.', { exact: true })).toBeVisible();
-    assert.equal(await page.evaluate(() => window.copiedClientSetup), endpoint);
-  };
-  await page.goto(origin + '/?mode=light&page-theme=eidova-default', { waitUntil: 'networkidle' });
-  const inspectTheme = page.getByRole('button', { name: 'Explore Eidova Design Almanac', exact: true });
-  await inspectTheme.click();
-  const themeDialog = page.getByRole('dialog', { name: 'Eidova Design Almanac', exact: true });
-  await expect(themeDialog).toBeVisible();
-  const previewLink = themeDialog.getByRole('link', { name: 'Open website preview ↗', exact: true });
-  const sourceLink = themeDialog.getByRole('link', { name: 'Inspect source and licenses ↗', exact: true });
-  assert.equal(new URL(await previewLink.getAttribute('href'), origin).searchParams.get('view'), 'preview');
-  assert.equal(new URL(await sourceLink.getAttribute('href'), origin).searchParams.get('resource'), 'recent-i50sj5g');
-  await page.keyboard.press('Escape');
-  await expect(themeDialog).toBeHidden();
-  await expect(inspectTheme).toBeFocused();
-  assert.equal(await page.getByLabel('Your design notes', { exact: true }).count(), 0);
-  await page.getByRole('button', { name: 'Spatial', exact: true }).click();
-  await expect(page.locator('.lustre-edition')).toHaveCount(2);
-  await page.getByRole('button', { name: 'All featured', exact: true }).click();
-  await expect(page.locator('.lustre-edition')).toHaveCount(5);
-  await page.setViewportSize({ width: 390, height: 1000 });
-  const menu = page.locator('.mobile-menu');
-  await menu.locator('summary').click();
-  await menu.locator('summary').press('Escape');
-  await expect(menu).toHaveJSProperty('open', false);
-  await menu.locator('summary').click();
-  await inspectTheme.focus();
-  await inspectTheme.press('Escape');
-  await expect(menu).toHaveJSProperty('open', false);
-  await expect(menu.locator('summary')).toBeFocused();
-  await page.setViewportSize({ width: 1440, height: 1000 });
-  await page.route('**/themes/recent-i50sj5g.webp*', route => route.abort());
-  await inspectTheme.click();
-  await expect(themeDialog).toBeVisible();
-  // Force a new image instance so the failure state is verified independently of cache.
-  await page.reload({ waitUntil: 'networkidle' });
-  await inspectTheme.click();
-  await expect(themeDialog.getByText('Eidova Design Almanac preview could not load.', { exact: true })).toBeVisible();
-  await page.unroute('**/themes/recent-i50sj5g.webp*');
-  await themeDialog.getByRole('button', { name: 'Retry image', exact: true }).click();
-  await expect(themeDialog.locator('.theme-image')).toHaveAttribute('data-state', 'ready');
-  await page.keyboard.press('Escape');
-  assert.equal(await page.locator('button button').count(), 0);
-  await checkClientSetup();
-  await page.locator('.desktop-navigation').getByRole('link', { name: 'Playground', exact: true }).click();
-  assert.equal(new URL(page.url()).pathname, '/playground');
-  assert.equal(new URL(page.url()).searchParams.get('page-theme'), 'eidova-default');
-  assert.equal(new URL(page.url()).searchParams.get('mode'), 'light');
-  await page.locator('#playground').waitFor();
-  const preview = page.frameLocator('iframe[title="Interactive component preview"]');
-  await expect(preview.locator('.block')).toHaveCount(8);
-  for (const kind of ['buttons', 'card', 'form', 'table', 'tabs', 'accordion', 'dialog', 'metrics']) await expect(preview.locator('.block-' + kind)).toHaveCount(1);
-  assert.equal(await page.locator('.pg-inspector, .pg-source, .pg-bottom-bar').count(), 0);
-  assert.equal(await page.getByRole('button', { name: /Copy HTML|Download HTML|^HTML$/ }).count(), 0);
-  assert.equal(await preview.locator('[data-edit], .module-edit').count(), 0);
-  const form = preview.locator('.block-form');
-  const workspace = form.getByLabel('Workspace name', { exact: true });
-  const email = form.getByLabel('Email address', { exact: true });
-  await form.getByRole('button', { name: 'Save workspace', exact: true }).click();
-  assert.ok(await workspace.evaluate(input => input.validity.valueMissing));
-  await workspace.fill('Sunday studio');
-  await email.fill('invalid-email');
-  await form.getByRole('button', { name: 'Save workspace', exact: true }).click();
-  assert.ok(await email.evaluate(input => input.validity.typeMismatch));
-  await email.fill('studio@example.com');
-  await form.getByRole('button', { name: 'Save workspace', exact: true }).click();
-  await expect(form.getByRole('status')).toHaveText('Workspace saved in this preview. No data was sent.');
-  const activity = preview.getByRole('tab', { name: 'Activity', exact: true });
-  const overview = preview.getByRole('tab', { name: 'Overview', exact: true });
-  await overview.focus();
-  await overview.press('ArrowRight');
-  await expect(activity).toHaveAttribute('aria-selected', 'true');
-  await activity.press('Home');
-  await expect(overview).toHaveAttribute('aria-selected', 'true');
-  const question = preview.locator('.questions details').first();
-  await expect(question).toHaveJSProperty('open', true);
-  await question.locator('summary').click();
-  await expect(question).toHaveJSProperty('open', false);
-  await question.locator('summary').press('Space');
-  await expect(question).toHaveJSProperty('open', true);
-  await preview.getByRole('button', { name: 'Open dialog', exact: true }).click();
-  const dialog = preview.getByRole('dialog', { name: 'A moment to focus', exact: true });
-  await expect(dialog).toBeVisible();
-  await dialog.press('Escape');
-  await expect(dialog).toBeHidden();
-  await page.getByRole('button', { name: 'Mobile', exact: true }).click();
-  const mobileFrame = await page.locator('iframe[title="Interactive component preview"]').boundingBox();
-  assert.ok(mobileFrame && mobileFrame.width <= 375);
-  await page.getByRole('button', { name: 'Desktop', exact: true }).click();
-  assert.equal(await page.locator('.pg-appearance, #pg-body-font, #pg-heading-font').count(), 0);
-  await page.goto(origin + '/playground?mode=light&page-theme=arc', { waitUntil: 'networkidle' });
-  await page.locator('#playground').waitFor();
-  const arcFonts = { ...catalogThemes.arc.modes.light.tokens, ...catalogThemes.arc.modes.light.siteOverrides };
-  assert.equal(await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--font-sans').trim()), sitePalettes.light.tokens['--font-sans']);
-  assert.equal(normalizeFont(await page.locator('.pg-intro h1').evaluate(node => getComputedStyle(node).fontFamily)), normalizeFont(sitePalettes.light.tokens['--font-display']));
-  await expect(preview.locator('.block')).toHaveCount(8);
-  assert.equal(normalizeFont(await preview.locator('body').evaluate(node => getComputedStyle(node).fontFamily)), normalizeFont(arcFonts['--font-sans']));
-  assert.equal(normalizeFont(await preview.locator('.block h2').first().evaluate(node => getComputedStyle(node).fontFamily)), normalizeFont(arcFonts['--font-display']));
-  await preview.locator('body').evaluate(node => node.ownerDocument.fonts.ready);
-  assert.ok(await preview.locator('body').evaluate(node => [...node.ownerDocument.fonts].some(font => font.family === 'Inter' && font.status === 'loaded')));
-  await page.goto(origin + '/playground?mode=light&page-theme=glassmorphic-dark', { waitUntil: 'networkidle' });
-  await expect(preview.locator('.block')).toHaveCount(8);
-  await preview.locator('body').evaluate(node => node.ownerDocument.fonts.ready);
-  assert.ok(await preview.locator('body').evaluate(node => [...node.ownerDocument.fonts].some(font => font.family === 'Geist' && font.status === 'loaded')));
+async function checkSetup(page) {
+  const clients = page.getByRole('group', { name: 'Client', exact: true });
+  for (const name of ['Claude Code', 'Codex', 'OpenCode', 'Cursor', 'VS Code', 'Server URL']) {
+    const client = button(clients, name);
+    if (name === 'Claude Code') await client.press('Enter');
+    else await client.click();
+    await expect(client).toHaveAttribute('aria-pressed', 'true');
+    const setup = page.getByLabel(name + ' setup', { exact: true });
+    await expect(setup).toContainText(endpoint);
+    await expect(page.getByRole('button', { name: new RegExp('^Copy ' + name, 'i') })).toBeVisible();
+    if (name === 'OpenCode') assert.equal(JSON.parse(await setup.textContent()).mcp.servers.eidova.url, endpoint);
+  }
+  await button(page, 'Copy server URL').press('Enter');
+  await expect(page.getByText('Copied to clipboard.', { exact: true })).toBeVisible();
+  assert.equal(await page.evaluate(() => window.copiedClientSetup), endpoint);
+}
 
-  await page.goto(origin + '/docs?mode=light&page-theme=eidova-default', { waitUntil: 'networkidle' });
-  await checkClientSetup();
+async function checkDocs(page) {
   for (const name of ['1. Connect Eidova', '2. Plan the website', '3. Build and review', 'A complete visual direction']) {
     await expect(page.getByRole('heading', { name, exact: true })).toBeVisible();
   }
-  await expect(page.locator('pre[aria-label="Starter prompt"]')).toContainText(/choose (?:a )?suitable theme/i);
-  await expect(page.locator('pre[aria-label="Starter prompt"]')).toContainText('get-website-blueprint');
-  await expect(page.locator('pre[aria-label="Starter prompt"]')).toContainText('research-web-reference');
-  await page.goto(origin + '/docs?mode=light&page-theme=vercel', { waitUntil: 'networkidle' });
-  await expect(page.locator('pre[aria-label="Starter prompt"]')).toContainText('vercel');
-  const toolDirectory = page.locator('details').filter({ has: page.getByText(`Browse all ${tools.length} tools`, { exact: true }) });
-  await expect(toolDirectory).toHaveJSProperty('open', false);
-  await toolDirectory.locator(':scope > summary').click();
-  await expect(page.locator('.docs-tool-list > li')).toHaveCount(tools.length);
-  const toolSearch = page.getByRole('searchbox', { name: 'Search tools', exact: true });
-  await toolSearch.fill('inspect-spacing');
-  assert.equal(await page.locator('.docs-tool-list > li').count(), 1);
+  const prompt = page.getByLabel('Starter prompt', { exact: true });
+  for (const text of ['choose a suitable theme', 'get-website-blueprint', 'research-web-reference']) await expect(prompt).toContainText(text);
+  const directory = page.locator('#tool-directory > details');
+  const list = directory.locator('.docs-tool-list > li');
+  await expect(directory).toHaveJSProperty('open', false);
+  await directory.locator(':scope > summary').press('Space');
+  await expect(directory).toHaveJSProperty('open', true);
+  await expect(list).toHaveCount(tools.length);
+  const search = directory.getByRole('searchbox', { name: 'Search tools' });
+  await search.fill('inspect-spacing');
+  await search.press('Enter');
+  await expect(list).toHaveCount(1);
   await page.getByLabel('Parameters for inspect-spacing', { exact: true }).click();
-  await toolSearch.fill('');
-  await page.getByRole('combobox', { name: 'Tool category', exact: true }).selectOption({ label: 'Icons' });
-  assert.equal(await page.locator('.docs-tool-list > li').count(), 4);
-  await context.close();
+  await expect(list.locator('details')).toHaveJSProperty('open', true);
+  await search.clear();
+  await directory.getByRole('combobox', { name: 'Tool category' }).selectOption('Icons');
+  await button(directory, 'Search tools').click();
+  await expect(list.locator('h3')).toHaveText(tools.filter(tool => tool.category === 'Icons').map(tool => tool.name));
+}
 
-  const systemContext = await browser.newContext({ colorScheme: 'dark' });
-  const systemPage = await systemContext.newPage();
-  await systemPage.goto(origin, { waitUntil: 'networkidle' });
-  assert.equal(await systemPage.locator('html').getAttribute('data-theme'), 'dark');
-  await systemPage.emulateMedia({ colorScheme: 'light' });
-  await systemPage.waitForFunction(() => document.documentElement.dataset.theme === 'light');
-  await systemContext.close();
-  await writeFile(output + '/accessibility.json', JSON.stringify({ origin, views, errors, homeAndSetup: true, allEightComponents: true, themeTypography: true, previewInteractions: true, noBuilderOrExport: true, docsAndSetup: true, reflow: true, textZoom: true }, null, 2));
-  console.log(JSON.stringify({ views: views.length, violations: views.flatMap(view => view.violations.map(rule => ({ route: view.route, width: view.width, mode: view.mode, id: rule.id, impact: rule.impact, targets: rule.nodes.map(node => node.target) }))), errors }));
-  assert.deepEqual(errors, []);
-  assert.ok(views.every(view => view.violations.length === 0));
-} finally { await browser.close(); }
+async function checkPlayground(page) {
+  const search = page.getByRole('searchbox', { name: 'Search themes' });
+  await search.fill(selected.id);
+  await search.press('Enter');
+  await page.getByRole('link', { name: new RegExp('^' + selected.title) }).press('Enter');
+  const preview = page.getByRole('region', { name: selected.title + ' website preview' });
+  const iframe = preview.locator('iframe');
+  await expect(iframe).toHaveAttribute('src', selected.previewUrl);
+  await expect(iframe).toHaveAttribute('sandbox', 'allow-scripts allow-forms allow-downloads');
+  await iframe.scrollIntoViewIfNeeded();
+  const site = iframe.contentFrame();
+  await expect(site.getByRole('heading', { name: 'One Wingbeat' })).toBeVisible();
+  assert.equal(await site.locator('body').evaluate(() => window.origin), 'null');
+  const slider = site.getByRole('slider', { name: 'Flight frame' });
+  await expect(slider).toHaveAttribute('aria-valuenow', '3');
+  await slider.press('ArrowRight');
+  await expect(slider).toHaveAttribute('aria-valuenow', '4');
+  await expect(site.getByRole('heading', { name: 'Wings out' })).toBeVisible();
+  await button(site, 'Previous frame').click();
+  await expect(slider).toHaveAttribute('aria-valuenow', '3');
+  await button(preview, 'Mobile').click();
+  await expect(button(preview, 'Mobile')).toHaveAttribute('aria-pressed', 'true');
+  assert.ok((await iframe.boundingBox()).width <= 390);
+  await button(preview, 'Desktop').click();
+  await expect(button(preview, 'Desktop')).toHaveAttribute('aria-pressed', 'true');
+  assert.ok((await iframe.boundingBox()).width > 390);
+  await expect(page.getByRole('button', { name: /Copy HTML|Download HTML|^HTML$/ })).toHaveCount(0);
+  await button(page, 'Apply to website').press('Enter');
+  await checkTheme(page, 'light', selected.id);
+  await checkFonts(page, 'Inter', 'Georgia');
+  await page.getByRole('combobox', { name: 'Appearance' }).selectOption('dark');
+  await checkTheme(page, 'dark', selected.id);
+  await link(page.getByRole('navigation', { name: 'Main navigation' }), 'Docs').click();
+  await checkRoute(page, '/docs');
+  await checkTheme(page, 'dark', selected.id);
+  await expect(page.getByLabel('Starter prompt', { exact: true })).toContainText(selected.id);
+  await button(page, 'Reset website design').click();
+  await checkTheme(page, 'dark');
+}
+
+async function checkResources(page) {
+  const list = page.locator('.resource-list > li');
+  await expect(list).toHaveCount(16);
+  const read = button(list.filter({ has: page.getByRole('heading', { name: 'Plugin preview index' }) }), 'Read files');
+  const dialog = page.getByRole('dialog', { name: 'Plugin preview index files' });
+  // Fail only the first manifest request, not the lazy reader chunk or the live retry.
+  await page.route('/api/resources/catalogs/plugin-previews', route => route.abort(), { times: 1 });
+  await read.press('Enter');
+  await expect(dialog.getByRole('alert')).toContainText('Resource files could not load.');
+  await button(dialog, 'Retry loading files').click();
+  await expect(dialog.getByLabel('Contents of manifest.json')).toContainText('"previews"');
+  await page.keyboard.press('Escape');
+  await expect(dialog).toBeHidden();
+  await expect(read).toBeFocused();
+}
+
+async function checkInteractions() {
+  const page = await newPage({ colorScheme: 'dark', reducedMotion: 'no-preference', viewport: { width: 1246, height: 694 } });
+  await page.addInitScript(() => Object.defineProperty(navigator, 'clipboard', { value: {
+    writeText: async text => { window.copiedClientSetup = text; },
+  } }));
+  await page.goto('/');
+  await checkTheme(page, 'system');
+  await expect(frame(page)).toHaveCSS('color-scheme', 'dark');
+  const study = page.getByRole('figure', { name: 'Geometric studies' });
+  await expect(study).toBeVisible();
+  assert.equal(await study.evaluate(node => node.getAnimations({ subtree: true }).length), 0);
+  await prepareLazyImages(page);
+  await assertImagesDecoded(page);
+  await page.screenshot({ path: output + '/1246-dark-landing.png' });
+  await page.emulateMedia({ colorScheme: 'light', reducedMotion: 'reduce' });
+  await expect(frame(page)).toHaveCSS('color-scheme', 'light');
+  await button(study, 'Next study').press('Enter');
+  await expect(study).toContainText('Fold');
+  await button(study, 'Previous study').click();
+  await expect(study).toContainText('Orbit');
+  await expect(page.getByRole('region', { name: 'Selected themes' }).getByRole('link', { name: /^Explore / })).toHaveCount(5);
+  await expect(page.locator('.home-stats dd')).toHaveText([String(entries.length), String(tools.length), '1,174']);
+  await page.setViewportSize(viewport(390));
+  const menu = page.locator('.mobile-menu');
+  const summary = menu.locator('summary');
+  await summary.press('Enter');
+  await expect(menu).toHaveJSProperty('open', true);
+  await link(menu, 'Themes').press('Escape');
+  await expect(menu).toHaveJSProperty('open', false);
+  await expect(summary).toBeFocused();
+  await summary.click();
+  await expect(menu).toHaveJSProperty('open', true);
+  const settings = page.locator('.design-menu');
+  await settings.locator('summary').click();
+  await expect(menu).toHaveJSProperty('open', false);
+  await expect(settings).toHaveJSProperty('open', true);
+  await page.mouse.click(5, 500);
+  await expect(settings).toHaveJSProperty('open', false);
+  await summary.click();
+  const connect = link(page.locator('main'), 'Connect your agent');
+  await connect.focus();
+  await expect(connect).toBeFocused();
+  await expect(menu).toHaveJSProperty('open', false);
+  await connect.click();
+  await expect(link(page, 'Read the setup guide')).toBeInViewport();
+  await page.setViewportSize(viewport(1440));
+  await checkSetup(page);
+  await link(page.getByRole('banner'), 'Connect agent').click();
+  await checkRoute(page, '/setup');
+  await checkSetup(page);
+  await link(page, 'Continue with the website workflow').click();
+  await checkRoute(page, '/docs');
+  await checkSetup(page);
+  await checkDocs(page);
+  const nav = page.getByRole('navigation', { name: 'Main navigation' });
+  await link(nav, 'Resources').click();
+  await checkRoute(page, '/resources');
+  await checkResources(page);
+  await page.goto('/?theme=eidova-default&mode=light');
+  await link(page, `Browse ${entries.length} themes`).click();
+  await checkRoute(page, '/themes');
+  await checkTheme(page, 'light');
+  await link(page, 'Next page').click();
+  await expect(page).toHaveURL(url => url.pathname === '/themes' && url.searchParams.get('page') === '2');
+  await checkTheme(page, 'light');
+  await link(nav, 'Playground').click();
+  await checkRoute(page, '/playground');
+  await checkTheme(page, 'light');
+  await checkPlayground(page);
+  await page.context().close();
+}
+
+async function checkNoScript() {
+  const page = await newPage({ javaScriptEnabled: false });
+  for (const route of ['/', '/docs', '/setup', '/resources', '/playground']) {
+    await page.goto(route);
+    await checkRoute(page, route);
+    if (route === '/resources') await expect(link(page, 'Show more resources')).toBeVisible();
+    else if (route === '/playground') await link(page, 'Open the complete theme catalog').press('Enter');
+    else {
+      await expect(page.getByLabel('Codex setup')).toContainText(endpoint);
+      await expect(link(page, 'downloadable client configurations')).toHaveAttribute('href', '/llms.txt');
+    }
+  }
+  await checkRoute(page, '/themes');
+  await expect(link(page, 'Next page')).toBeVisible();
+  const search = page.getByRole('searchbox', { name: 'Search themes' });
+  await search.fill(selected.id);
+  await search.press('Enter');
+  await link(page, selected.title).press('Enter');
+  await checkRoute(page, detail);
+  await expect(link(page, 'Open website preview')).toHaveAttribute('href', selected.previewUrl);
+  await expect(link(page, 'Versioned source manifest')).toHaveAttribute('href', selected.manifestUrl);
+  await link(page, 'Inspect source files').click();
+  await checkRoute(page, source);
+  await expect(link(page, 'Download complete source')).toHaveAttribute('href', selected.downloadUrl);
+  await expect(link(page, 'Download index.html')).toHaveAttribute('href', selected.previewUrl);
+  await page.context().close();
+}
+
+try {
+  await checkInteractions();
+  await checkNoScript();
+  await reviewViews();
+} catch (error) {
+  errors.push({ message: error.message });
+  throw error;
+} finally {
+  await browser.close();
+  await writeFile(output + '/accessibility.json', JSON.stringify({ origin, buildId, views, reflow, errors }, null, 2));
+}
+const violations = views.flatMap(({ route, width, mode, violations }) => violations.map(rule => ({ route, width, mode, id: rule.id, targets: rule.nodes.map(node => node.target) })));
+const overflow = reflow.filter(test => test.content > test.viewport);
+console.log(JSON.stringify({ buildId, views: views.length, measurements: reflow.length, overflow, violations, errors }));
+assert.ok(!overflow.length && !violations.length && !errors.length, `See ${output}/accessibility.json`);

@@ -46,19 +46,46 @@ test('direct HTML preview must retain opaque sandbox and blocked network actions
   assert.throws(() => assertOpaquePreview(response("sandbox allow-scripts; connect-src https:")));
 });
 
-test('actual resource submit handles wrapping labels and waits for the requested native results', async () => {
-  const { chromium, expect } = await import('@playwright/test');
+async function gateHelper(name) {
   const source = await readFile(new URL('./review-resources.mjs', import.meta.url), 'utf8');
   const tree = ts.createSourceFile('review-resources.mjs', source, ts.ScriptTarget.Latest, true);
   const helpers = [];
   function visit(node) {
-    if (ts.isFunctionDeclaration(node) && node.name?.text === 'submit') helpers.push(node);
+    if (ts.isFunctionDeclaration(node) && node.name?.text === name) helpers.push(node);
     ts.forEachChild(node, visit);
   }
   visit(tree);
-  assert.equal(helpers.length, 1, 'Expected one resource submission helper');
-  // Exercise the gate's actual helper without running its full live matrix at import time.
-  const submit = new Function('expect', 'results', 'groups', `return (${helpers[0].getText(tree)});`)(expect,
+  assert.equal(helpers.length, 1, `Expected one ${name} helper`);
+  // Exercise the gate's actual helpers without running its full live matrix at import time.
+  return `return (${helpers[0].getText(tree)});`;
+}
+
+test('Connect measures the nearest painted surface, hover and independent keyboard focus', async () => {
+  const { chromium, expect } = await import('@playwright/test');
+  const check = new Function('assert', 'expect', await gateHelper('assertConnectContrast'))(assert, expect);
+  const browser = await chromium.launch(browserLaunchOptions());
+  try {
+    const context = await browser.newContext({ viewport: { width: 1440, height: 1000 } });
+    const page = await context.newPage();
+    await page.setContent(`<style>
+      body { background: black; } .site-theme-frame { background: white; }
+      a { color: black; font-size: 14px; } a:hover { color: white; background: black; }
+      a:focus-visible:not(:hover) { color: navy; }
+    </style><div class="site-theme-frame"><header><a href="/setup" class="connect-link">Connect agent</a></header></div>`);
+    const { states } = await check(page);
+    assert.deepEqual(states.map(({ state, contrast }) => [state, Math.round(contrast)]),
+      [['normal', 21], ['hover', 21], ['keyboard-focus', 16]]);
+    await page.locator('.connect-link').blur();
+    await page.addStyleTag({ content: 'header { background: #222; }' });
+    await assert.rejects(check(page), /normal: Connect contrast/);
+    await page.addStyleTag({ content: 'header { background: linear-gradient(white, black); }' });
+    await assert.rejects(check(page), /background image/);
+  } finally { await browser.close(); }
+});
+
+test('actual resource submit handles wrapping labels and waits for the requested native results', async () => {
+  const { chromium, expect } = await import('@playwright/test');
+  const submit = new Function('expect', 'results', 'groups', await gateHelper('submit'))(expect,
     async (page, { query, kind }) => {
       assert.equal(new URL(page.url()).searchParams.get('q'), query);
       assert.equal(new URL(page.url()).searchParams.get('kind'), kind);

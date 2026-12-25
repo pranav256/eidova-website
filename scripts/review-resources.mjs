@@ -124,18 +124,27 @@ if (process.argv.includes('--catalog-only')) {
     const measure = async state => {
       const result = await connect.evaluate(node => {
         const style = getComputedStyle(node);
+        // The outlined link shows the theme surface through transparent header layers.
+        let backgroundColor, backgroundImage = 'none', opacity = '1';
+        for (let layer = node; layer; layer = layer.parentElement) {
+          const paint = getComputedStyle(layer);
+          if (paint.opacity !== '1') opacity = paint.opacity;
+          if (backgroundColor) continue;
+          if (paint.backgroundImage !== 'none') backgroundImage = paint.backgroundImage;
+          if (!/^rgba\(.+, 0\)$/.test(paint.backgroundColor)) backgroundColor = paint.backgroundColor;
+        }
         const rgb = value => {
-          const parts = value.match(/[\d.]+/g)?.map(Number);
-          if (!parts || parts.length < 3 || (parts[3] ?? 1) !== 1) throw new Error(`Expected opaque computed color, got ${value}`);
-          return parts.slice(0, 3).map(channel => {
+          const parts = value?.match(/^rgb\((\d+), (\d+), (\d+)\)$/);
+          if (!parts) throw new Error(`Expected opaque computed color, got ${value}`);
+          return parts.slice(1).map(channel => {
             const linear = channel / 255;
             return linear <= .04045 ? linear / 12.92 : ((linear + .055) / 1.055) ** 2.4;
           });
         };
         const luminance = color => { const [r, g, b] = rgb(color); return .2126 * r + .7152 * g + .0722 * b; };
-        const foreground = luminance(style.color), background = luminance(style.backgroundColor);
-        return { color: style.color, background: style.backgroundColor, backgroundImage: style.backgroundImage,
-          opacity: style.opacity, fontSize: style.fontSize, contrast: (Math.max(foreground, background) + .05) / (Math.min(foreground, background) + .05) };
+        const foreground = luminance(style.color), background = luminance(backgroundColor);
+        return { color: style.color, background: backgroundColor, backgroundImage,
+          opacity, fontSize: style.fontSize, contrast: (Math.max(foreground, background) + .05) / (Math.min(foreground, background) + .05) };
       });
       assert.equal(result.backgroundImage, 'none', `${state}: Connect must not depend on a background image for legibility.`);
       assert.equal(result.opacity, '1', `${state}: Connect foreground must remain fully opaque.`);
@@ -147,6 +156,7 @@ if (process.argv.includes('--catalog-only')) {
     await expect(connect).toBeVisible();
     const states = [await measure('normal')];
     await connect.hover(); states.push(await measure('hover'));
+    await page.mouse.move(0, 0);
     await page.evaluate(() => document.activeElement instanceof HTMLElement && document.activeElement.blur());
     let focused = false;
     for (let attempt = 0; attempt < 24; attempt++) {
@@ -154,6 +164,7 @@ if (process.argv.includes('--catalog-only')) {
       if (await connect.evaluate(node => node === document.activeElement)) { focused = true; break; }
     }
     assert.ok(focused, 'The Connect link remains reachable in the keyboard tab order.');
+    assert.ok(await connect.evaluate(node => node.matches(':focus-visible:not(:hover)')), 'Keyboard focus must be measured without hover.');
     states.push(await measure('keyboard-focus'));
     return { visible: true, states };
   }
