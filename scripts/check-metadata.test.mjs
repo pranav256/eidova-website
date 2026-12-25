@@ -95,7 +95,7 @@ test('home metadata describes the workflow and the actual server body links to d
   assert.ok(links.includes('/playground'));
   assert.ok(links.includes('/setup'));
   const body = visibleText(text);
-  for (const promise of [/website themes/i, /design systems/i, /review tools/i, /coding agent/i])
+  for (const promise of [/browse 452 themes/i, /website source/i, /design guidance/i, /review what it builds/i, /coding agent/i])
     assert.match(body, promise);
   assert.ok(!links.some(href => /^\/showcase(?:[/?#]|$)/.test(href)), 'Discovery must use current product routes.');
 });

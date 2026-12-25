@@ -2,7 +2,7 @@ import type { SiteTheme } from '../site-theme/types';
 
 export const THEME_PAGE_SIZE = 24;
 
-export type ThemeKind = 'website' | 'system';
+type ThemeKind = 'website' | 'system';
 export type ThemeFilters = { page: number; query: string; kind: 'all' | ThemeKind; category: string };
 export type ThemeSearchParams = Record<string, string | string[] | undefined>;
 export type ThemeScreenshot = {
@@ -22,7 +22,7 @@ export type ThemeScreenshot = {
 
 export type ThemeSourceFile = { path: string; bytes: number; sha256: string; href: string };
 export type ThemeSourceLink = { path: string; href: string };
-export type ThemeDesignGuide = { href: string; path: string; sections: { heading?: string; paragraphs: string[] }[] };
+type ThemeDesignGuide = { href: string; path: string; sections: { heading?: string; paragraphs: string[] }[] };
 
 export type ThemeRecord = {
   id: string;

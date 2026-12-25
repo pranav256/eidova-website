@@ -106,7 +106,9 @@ test('actual resource submit handles wrapping labels and waits for the requested
   try {
     browser = await chromium.launch(browserLaunchOptions());
     context = await browser.newContext({ serviceWorkers: 'block' });
-    const page = await context.newPage(); page.setDefaultTimeout(1500);
+    const page = await context.newPage();
+    page.setDefaultTimeout(1500);
+    page.setDefaultNavigationTimeout(15000);
     await page.goto(`http://127.0.0.1:${server.address().port}/resources?limit=all`);
     assert.equal(await page.getByLabel('Resource type', { exact: true }).count(), 0);
     await submit(page, '', 'catalogs');

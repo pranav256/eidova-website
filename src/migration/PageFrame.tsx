@@ -7,7 +7,7 @@ import { firstParam, mcpRepository, websiteRepository, type SearchParams } from 
 import { NavigationPersistence } from './NavigationPersistence.client';
 import { ThemeNavigationLink } from '../site-theme/ThemeNavigation';
 
-export type PageFrameProps = {
+type PageFrameProps = {
   page: 'home' | 'docs' | 'resources' | 'playground' | 'setup' | 'themes' | 'theme-detail';
   searchParams?: SearchParams;
   hero?: ReactNode;

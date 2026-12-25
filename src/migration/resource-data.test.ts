@@ -20,6 +20,7 @@ test('all and oversized limits expose the complete directory in bounded pages', 
 
 test('progressive expansion retains filters and a new search finds off-page packages', () => {
   const first = resourceResults({ q: 'website', kind: 'website-themes' });
+  assert.equal(first.selected, null);
   assert.equal(first.entries.length, 16);
   assert.equal(first.more, '/resources?q=website&kind=website-themes&limit=32');
   const second = resourceResults({ q: 'website', kind: 'website-themes', limit: '32' });

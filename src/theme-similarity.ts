@@ -3,10 +3,10 @@ import type { DesignSystem, ThemeMode } from './design-catalog';
 type Theme = Pick<DesignSystem, 'title' | 'scheme' | 'modes'>;
 type Color = [number, number, number, number];
 type Lab = [number, number, number];
-export type SimilarityBreakdown = Record<'accents' | 'surfaces' | 'text' | 'typography' | 'corners', number>;
-export type ThemeSimilarityMatch = { id: string; title: string; score: number; exact: boolean; breakdown: SimilarityBreakdown };
-export type ThemeSimilarityPair = { a: string; b: string; score: number; exact: boolean; breakdown: SimilarityBreakdown };
-export const themeSimilarityThreshold = 40;
+type SimilarityBreakdown = Record<'accents' | 'surfaces' | 'text' | 'typography' | 'corners', number>;
+type ThemeSimilarityMatch = { id: string; title: string; score: number; exact: boolean; breakdown: SimilarityBreakdown };
+type ThemeSimilarityPair = { a: string; b: string; score: number; exact: boolean; breakdown: SimilarityBreakdown };
+const themeSimilarityThreshold = 40;
 export const themeSimilarityWeights: SimilarityBreakdown = { accents: 55, surfaces: 15, text: 10, typography: 15, corners: 5 };
 
 const colorRoles = {

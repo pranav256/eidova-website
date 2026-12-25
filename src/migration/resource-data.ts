@@ -11,7 +11,7 @@ export const resourceTypes = [
   ['plugins', 'Plugin designs'], ['skills', 'Skills'], ['catalogs', 'Catalog notes'],
 ] as const;
 
-export function matchesResourceKind(entry: ResourceEntry, kind: string): boolean {
+function matchesResourceKind(entry: ResourceEntry, kind: string): boolean {
   const authored = entry.origin === 'theme-lab-draft';
   const website = entry.category === 'Website themes' || entry.category === 'Draft website themes';
   return kind === 'all' || (kind === 'theme-candidates' ? authored : kind === 'published-themes' ? website && !authored : kind === 'website-themes' ? website : kind === 'templates' ? entry.kind === 'design-templates' || entry.kind === 'templates' : entry.kind === kind);
@@ -47,7 +47,9 @@ export function resourceResults(params: SearchParams) {
   const entries = [...groups.values()].slice(offset, offset + size);
   const selectedId = firstParam(params.resource);
   const selectedKind = firstParam(params['resource-kind']);
-  const selected = resourceEntries.find(entry => entry.id === selectedId && (!selectedKind || entry.kind === selectedKind)) ?? null;
+  const selected = selectedId
+    ? resourceEntries.find(entry => entry.id === selectedId && (!selectedKind || entry.kind === selectedKind)) ?? null
+    : null;
   const canonical = resourceHref(query, kind, paged && total > pageSize ? 'all' : entries.length > initialLimit ? entries.length : undefined, page);
   const more = !paged && entries.length < total ? resourceHref(query, kind, Math.min(size + initialLimit, pageSize)) : null;
   return { query, kind, entries, matchingCount, total, offset, page, pageCount, selected, canonical, more };
