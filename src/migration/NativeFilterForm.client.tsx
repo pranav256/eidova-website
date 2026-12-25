@@ -45,10 +45,11 @@ export function NativeFilterForm(props: FormHTMLAttributes<HTMLFormElement>) {
       }, 0);
     };
     const onPopState = () => { if (signature() !== current) restore(false); };
+    const isHistoryNavigation = () => performance.getEntriesByType('navigation').some(entry => (entry as PerformanceNavigationTiming).type === 'back_forward');
     const onPageShow = (event: PageTransitionEvent) => {
-      if (event.persisted || performance.getEntriesByType('navigation').some(entry => (entry as PerformanceNavigationTiming).type === 'back_forward')) restore();
+      if (event.persisted || isHistoryNavigation()) restore();
     };
-    if (performance.getEntriesByType('navigation').some(entry => (entry as PerformanceNavigationTiming).type === 'back_forward')) restore();
+    if (isHistoryNavigation()) restore();
     element.addEventListener('input', rememberEdit);
     element.addEventListener('change', rememberEdit);
     window.addEventListener('popstate', onPopState);

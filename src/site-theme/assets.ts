@@ -19,8 +19,7 @@ export function parseSiteTheme(value: unknown, expectedId?: string): SiteTheme |
   if (record.id !== defaultThemeId && !/^[a-f0-9]{64}$/.test(record.revision)) return null;
   if (!layouts.includes(record.layout as SiteThemeLayout)) return null;
   if (record.module !== undefined) return null;
-  if (record.id !== defaultThemeId && !isThemeAssetPath(record.css, record.id, record.revision)) return null;
-  if (record.css !== undefined && !isThemeAssetPath(record.css, record.id, record.revision)) return null;
+  if ((record.id !== defaultThemeId || record.css !== undefined) && !isThemeAssetPath(record.css, record.id, record.revision)) return null;
   if (record.fonts !== undefined && (!Array.isArray(record.fonts) || record.fonts.length > 8 || !record.fonts.every(font => isThemeAssetPath(font, record.id as string, record.revision as string) && /\.(woff2?|otf|ttf)$/.test(font)))) return null;
   return {
     id: record.id,
@@ -148,6 +147,9 @@ export function stageThemeAssets(theme: SiteTheme, signal: AbortSignal): Promise
       resolve({ activate() { for (const link of links) if (link.rel === 'stylesheet') link.media = 'all'; }, dispose });
     };
     for (const asset of urls) {
+      const link = document.createElement('link');
+      link.href = asset.href;
+      link.dataset.eidovaStagedAsset = theme.id;
       if (asset.font) {
         // A failed preload can poison a same-URL retry even after its element is removed.
         const recover = () => fetch(asset.href, { signal: controller.signal, credentials: 'omit', cache: 'reload' })
@@ -160,9 +162,6 @@ export function stageThemeAssets(theme: SiteTheme, signal: AbortSignal): Promise
             loaded();
           })
           .catch(() => fail(new Error('The design’s styles or fonts could not load. Your current design is still active.')));
-        const link = document.createElement('link');
-        link.href = asset.href;
-        link.dataset.eidovaStagedAsset = theme.id;
         link.rel = 'preload';
         link.as = 'font';
         link.crossOrigin = 'anonymous';
@@ -172,7 +171,7 @@ export function stageThemeAssets(theme: SiteTheme, signal: AbortSignal): Promise
           decoding = true;
           // Reuse the preload on the normal path; fresh decoded bytes recover poisoned URLs.
           void new FontFace('EidovaStagedFont', `url(${JSON.stringify(asset.href)})`).load()
-            .then(() => { if (!finished) loaded(); })
+            .then(loaded)
             .catch(() => { if (!finished) void recover(); });
         };
         link.onload = decode;
@@ -181,17 +180,12 @@ export function stageThemeAssets(theme: SiteTheme, signal: AbortSignal): Promise
           decoding = true;
           void recover();
         };
-        links.push(link);
-        document.head.append(link);
-        continue;
+      } else {
+        link.rel = 'stylesheet';
+        link.media = 'not all';
+        link.onload = loaded;
+        link.onerror = () => fail(new Error('The design’s styles or fonts could not load. Your current design is still active.'));
       }
-      const link = document.createElement('link');
-      link.href = asset.href;
-      link.dataset.eidovaStagedAsset = theme.id;
-      link.rel = 'stylesheet';
-      link.media = 'not all';
-      link.onload = loaded;
-      link.onerror = () => fail(new Error('The design’s styles or fonts could not load. Your current design is still active.'));
       links.push(link);
       document.head.append(link);
     }

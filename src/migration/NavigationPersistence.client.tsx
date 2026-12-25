@@ -1,7 +1,6 @@
 'use client';
 
 import { useEffect } from 'react';
-import { defaultThemeId } from '../lib/theme-selection';
 import { useSiteTheme } from '../site-theme';
 
 function productPage(pathname: string) {
@@ -11,18 +10,18 @@ function productPage(pathname: string) {
 export function NavigationPersistence() {
   const { theme, appearance } = useSiteTheme();
   useEffect(() => {
-    const selection = { version: 1 as const, themeId: theme.id === 'eidova-default' ? null : theme.id, appearance };
     const navigate = (event: MouseEvent) => {
       if (event.type === 'auxclick' && event.button !== 1) return;
       if (event.defaultPrevented || !(event.target instanceof Element)) return;
       const anchor = event.target.closest<HTMLAnchorElement>('.site-theme-frame a[href]');
-      if (!anchor || anchor.hasAttribute('download') || anchor.getAttribute('href')?.startsWith('#')) return;
-      const original = anchor.getAttribute('href')!;
+      if (!anchor || anchor.hasAttribute('download')) return;
+      const original = anchor.getAttribute('href');
+      if (original === null || original.startsWith('#')) return;
       const url = new URL(original, window.location.href);
       if (url.origin !== window.location.origin || !productPage(url.pathname)) return;
       let changed = false;
-      if (!url.searchParams.has('theme')) { url.searchParams.set('theme', selection.themeId ?? defaultThemeId); changed = true; }
-      if (!url.searchParams.has('mode')) { url.searchParams.set('mode', selection.appearance); changed = true; }
+      if (!url.searchParams.has('theme')) { url.searchParams.set('theme', theme.id); changed = true; }
+      if (!url.searchParams.has('mode')) { url.searchParams.set('mode', appearance); changed = true; }
       if (!changed) return;
       anchor.setAttribute('href', url.pathname + url.search + url.hash);
       window.setTimeout(() => anchor.setAttribute('href', original), 0);

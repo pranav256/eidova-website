@@ -1,6 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import type { ReactNode } from 'react';
+import { defaultThemeId, isThemeId } from '../lib/theme-selection';
 import { SiteThemeFrame, SiteThemeProvider, ThemeControls, defaultSiteTheme, parseSiteTheme, type SiteTheme } from '../site-theme';
 import { firstParam, mcpRepository, websiteRepository, type SearchParams } from './metadata';
 import { NavigationPersistence } from './NavigationPersistence.client';
@@ -19,7 +20,7 @@ const navigation = [['/', 'Home', 'home'], ['/themes', 'Themes', 'themes'], ['/p
 
 async function initialTheme(params: SearchParams): Promise<SiteTheme> {
   const id = firstParam(params.theme);
-  if (!id || id === 'eidova-default' || !/^[a-z0-9][a-z0-9_-]{0,80}$/.test(id)) return defaultSiteTheme;
+  if (id === defaultThemeId || !isThemeId(id)) return defaultSiteTheme;
   try {
     const manifest: unknown = JSON.parse(await readFile(join(process.cwd(), 'public', 'theme-assets', id, 'manifest.json'), 'utf8'));
     if (!manifest || typeof manifest !== 'object') return defaultSiteTheme;

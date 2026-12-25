@@ -25,8 +25,11 @@ export function resourceResults(params: SearchParams) {
   const groups = new Map<string, ResourceEntry[]>();
   let matchingCount = 0;
   for (const entry of resourceEntries) {
-    const text = `${entry.id} ${entry.name} ${entry.category} ${entry.purpose} ${entry.description}`.toLowerCase();
-    if (!matchesResourceKind(entry, kind) || !terms.every(term => text.includes(term))) continue;
+    if (!matchesResourceKind(entry, kind)) continue;
+    if (terms.length) {
+      const text = `${entry.id} ${entry.name} ${entry.category} ${entry.purpose} ${entry.description}`.toLowerCase();
+      if (!terms.every(term => text.includes(term))) continue;
+    }
     matchingCount++;
     const key = entry.previewFingerprint || `${entry.kind}/${entry.id}`;
     const existing = groups.get(key);
@@ -42,8 +45,9 @@ export function resourceResults(params: SearchParams) {
   const paged = limit === 'all' || requested >= pageSize || page > 1;
   const size = paged ? pageSize : Number.isSafeInteger(requested) && requested >= initialLimit ? requested : initialLimit;
   const entries = [...groups.values()].slice(offset, offset + size);
+  const selectedId = firstParam(params.resource);
   const selectedKind = firstParam(params['resource-kind']);
-  const selected = resourceEntries.find(entry => entry.id === firstParam(params.resource) && (!selectedKind || entry.kind === selectedKind)) ?? null;
+  const selected = resourceEntries.find(entry => entry.id === selectedId && (!selectedKind || entry.kind === selectedKind)) ?? null;
   const canonical = resourceHref(query, kind, paged && total > pageSize ? 'all' : entries.length > initialLimit ? entries.length : undefined, page);
   const more = !paged && entries.length < total ? resourceHref(query, kind, Math.min(size + initialLimit, pageSize)) : null;
   return { query, kind, entries, matchingCount, total, offset, page, pageCount, selected, canonical, more };

@@ -111,8 +111,9 @@ export function themeDetailHref(id: string) {
 
 export function paginateThemes(records: readonly ThemeRecord[], input: Partial<ThemeFilters> = {}): ThemeCatalogPage {
   const categories = [...new Set(records.map(theme => theme.category))].sort((a, b) => a.localeCompare(b));
+  const { page = 1 } = input;
   const filters: ThemeFilters = {
-    page: Number.isSafeInteger(input.page) && Number(input.page) > 0 ? Number(input.page) : 1,
+    page: Number.isSafeInteger(page) && page > 0 ? page : 1,
     query: (input.query ?? '').trim().slice(0, 200),
     kind: input.kind === 'website' || input.kind === 'system' ? input.kind : 'all',
     category: categories.includes(input.category ?? '') ? input.category! : '',
@@ -122,6 +123,7 @@ export function paginateThemes(records: readonly ThemeRecord[], input: Partial<T
     if (filters.query && terms.length === 0) return false;
     if (filters.kind !== 'all' && theme.kind !== filters.kind) return false;
     if (filters.category && theme.category !== filters.category) return false;
+    if (!terms.length) return true;
     const text = [theme.id, theme.title, theme.description, theme.category, theme.concept?.name, theme.concept?.audience, theme.concept?.purpose, theme.concept?.primaryAction, ...theme.design.useCases].join(' ').toLocaleLowerCase();
     return terms.every(term => text.includes(term));
   });

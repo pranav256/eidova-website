@@ -15,6 +15,7 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - run: npm run test:playground
       - run: npm run test:unit
+      - run: npm run test:browser-fixtures
       - run: node --import tsx --test scripts/check-agent-setup-source.test.mjs scripts/check-preview-policy.test.mjs scripts/check-navigation-persistence.test.mjs scripts/navigation-controls-repair.test.mjs scripts/native-catalog-guard.test.mjs scripts/native-source-route.test.mjs scripts/native-errors.test.mjs scripts/check-resource-offline-copy.test.mjs scripts/native-content-navigation.test.mjs scripts/native-error-metadata.test.mjs scripts/resources-gate-contract.test.mjs scripts/overhaul-public-contracts.test.mjs scripts/overhaul-scenario-contract.test.mjs
       - run: npm run build
       - name: Native production HTTP gates

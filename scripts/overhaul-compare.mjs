@@ -6,12 +6,10 @@ const [baselinePath, candidatePath] = process.argv.slice(2);
 assert.ok(baselinePath && candidatePath, 'Usage: node scripts/overhaul-compare.mjs baseline-receipt.json candidate-receipt.json');
 assert.ok(process.env.OVERHAUL_EVIDENCE_DIR, 'Set OVERHAUL_EVIDENCE_DIR to your owned evidence directory.');
 const [baseline, candidate] = await Promise.all([baselinePath, candidatePath].map(path => readFile(path, 'utf8').then(JSON.parse)));
-const percentile = (values, p) => {
-  const sorted = values.filter(Number.isFinite).sort((a, b) => a - b);
-  return sorted.length ? sorted[Math.max(0, Math.ceil(sorted.length * p) - 1)] : null;
-};
 function summarize(values) {
-  return { samples: values.length, median: percentile(values, 0.5), p75: percentile(values, 0.75), min: percentile(values, 0), max: percentile(values, 1) };
+  const sorted = values.filter(Number.isFinite).sort((a, b) => a - b);
+  const percentile = p => sorted[Math.ceil(sorted.length * p) - 1] ?? null;
+  return { samples: sorted.length, median: percentile(0.5), p75: percentile(0.75), min: sorted[0] ?? null, max: sorted.at(-1) ?? null };
 }
 function grouped(receipt) {
   const groups = new Map();
@@ -28,11 +26,11 @@ function grouped(receipt) {
   for (const interaction of receipt.interactions) for (const step of interaction.samples) add(`interaction:${interaction.profile}:${step.name}`, step, step.elapsedMs,
     { jsHeapUsedBytes: step.sampledJsHeapUsedBytes, rendererTaskDurationMs: step.rendererTaskDurationMs });
   return new Map([...groups].map(([key, value]) => [key, { ...value, durationsMs: summarize(value.passed.map(item => item.ms)),
-    bytes: summarize(value.passed.map(item => item.cdpReceivedBytes).filter(Number.isFinite)),
-    requests: summarize(value.passed.map(item => item.requestCount).filter(Number.isFinite)),
-    sampledJsHeapBytes: summarize(value.passed.map(item => item.jsHeapUsedBytes).filter(Number.isFinite)),
-    labLcpMs: summarize(value.passed.map(item => item.lcpMs).filter(Number.isFinite)),
-    labCls: summarize(value.passed.map(item => item.cls).filter(Number.isFinite)) }]));
+    bytes: summarize(value.passed.map(item => item.cdpReceivedBytes)),
+    requests: summarize(value.passed.map(item => item.requestCount)),
+    sampledJsHeapBytes: summarize(value.passed.map(item => item.jsHeapUsedBytes)),
+    labLcpMs: summarize(value.passed.map(item => item.lcpMs)),
+    labCls: summarize(value.passed.map(item => item.cls)) }]));
 }
 const mismatches = [];
 if (baseline.runtime.browserVersion !== candidate.runtime.browserVersion) mismatches.push('Browser version differs.');

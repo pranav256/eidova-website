@@ -41,9 +41,9 @@ npm run start -- --port 5512
 
 Development uses http://127.0.0.1:5173. npm run preview serves a production build on port 4173. /api/health is a readiness endpoint for the website and does not call the MCP. The main coordinator serializes production builds and browser checks during parallel work.
 
-`npm run test:unit` uses this repository's pinned tsx runner to execute the three catalog test files and theme-selection runtime tests. It does not require the sibling MCP checkout or start a browser/server. CI runs it alongside the source policy/navigation checks before building; the live metadata, setup and rendered browser gates remain separate.
+`npm run test:unit` covers the catalog, home themes, resource data, theme selection, asset loading and route continuity. `npm run test:browser-fixtures` checks filter history and image loading in Chromium. CI runs both before the production build.
 
-CI builds once, then `bash scripts/check-production.sh` starts the exact installed Next pin, verifies the served health/build ID, runs the native metadata/setup gates and terminates only its own server PID. It refuses an occupied5512 port. Stdout, stderr and the readiness receipt are retained under .work/ci and uploaded even after gate failure. This lifecycle is for an available build and free port; do not invoke it against another owner's frozen preview.
+CI builds once, then `bash scripts/check-production.sh` starts the exact installed Next pin, verifies the served health/build ID, runs the native metadata/setup gates and terminates only its own server PID. It stops if port 5512 is in use. Stdout, stderr and the readiness receipt are retained under .work/ci and uploaded even after gate failure. This lifecycle is for an available build and free port; do not invoke it against another owner's frozen preview.
 
 With the stable production server running, set REVIEW_URL to its origin and run `npm run test:metadata` plus `npm run test:agent-setup`. These checks fetch native responses, detect a Next production build, inspect useful server HTML/canonical metadata and verify exact served setup bytes. They do not read legacy build artifacts and do not start a server. WEBSITE_EXPECTED_CANONICAL_ORIGIN defaults to https://eidova.vercel.app; WEBSITE_EXPECTED_BUILD_ID optionally pins the served build. Read [docs/REVIEW.md](docs/REVIEW.md) for coverage and remaining browser gates. Browser scripts use REVIEW_URL and BROWSER_EXECUTABLE; WEBSITE_EXPECTED_MCP_URL must match NEXT_PUBLIC_MCP_URL. MCP_ROOT selects the sibling MCP checkout.
 
@@ -71,4 +71,3 @@ MIT. [NOTICE.md](NOTICE.md) lists component, icon and font notices. Served notic
 ## Author
 
 Built by **Pranav PK** (`@pranav256`) — [Portfolio](https://pranav256.vercel.app) · [GitHub](https://github.com/pranav256)
-

@@ -127,6 +127,14 @@ export function ThemeDesign({ theme, searchParams }: { theme: ThemeRecord; searc
   const screenshots = theme.implementation.screenshots;
   const standalone = screenshots.filter(shot => shot.view === 'standalone');
   const appearance = screenshots.filter(shot => shot.view === 'eidova');
+  const { guide } = theme.design;
+  const guideContent = guide && <>
+    <p className={styles.supporting}>From <a href={guide.href}>{guide.path}</a> in this source revision. These notes describe the implementation; review status is recorded separately.</p>
+    {guide.sections.map((section, index) => <div className={styles.guideSection} key={index}>
+      {section.heading && <h3>{section.heading}</h3>}
+      {section.paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
+    </div>)}
+  </>;
   return <div className={styles.detail}>
     <section className={styles.section} aria-labelledby="theme-preview-heading">
       <h2 id="theme-preview-heading">See the design</h2>
@@ -169,21 +177,13 @@ export function ThemeDesign({ theme, searchParams }: { theme: ThemeRecord; searc
       <DesignNotes title="Materials and surfaces" notes={theme.design.materials} missing="Material and surface guidance for the replacement website is still being authored." />
       {theme.design.useCases.length > 0 && <DesignNotes title="Where it fits" notes={theme.design.useCases} missing="" />}
     </section>
-    {theme.design.guide && <section className={styles.section} aria-labelledby="theme-adaptation-heading">
+    {guideContent && <section className={styles.section} aria-labelledby="theme-adaptation-heading">
       {theme.id === 'draft-baseline-mistral-ai' ? <details className={styles.section}>
         <summary><span id="theme-adaptation-heading">Full adaptation guide</span></summary>
-        <p className={styles.supporting}>From <a href={theme.design.guide.href}>{theme.design.guide.path}</a> in this source revision. These notes describe the implementation; review status is recorded separately.</p>
-        {theme.design.guide.sections.map((section, index) => <div className={styles.guideSection} key={index}>
-          {section.heading && <h3>{section.heading}</h3>}
-          {section.paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
-        </div>)}
+        {guideContent}
       </details> : <>
-      <h2 id="theme-adaptation-heading">Authored design and adaptation guide</h2>
-      <p className={styles.supporting}>From <a href={theme.design.guide.href}>{theme.design.guide.path}</a> in this source revision. These notes describe the implementation; review status is recorded separately.</p>
-      {theme.design.guide.sections.map((section, index) => <div className={styles.guideSection} key={index}>
-        {section.heading && <h3>{section.heading}</h3>}
-        {section.paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
-      </div>)}
+        <h2 id="theme-adaptation-heading">Authored design and adaptation guide</h2>
+        {guideContent}
       </>}
     </section>}
   </div>;
@@ -238,61 +238,9 @@ export function ThemeUsage({ theme, applyAction, searchParams }: { theme: ThemeR
       </dl>
       <p>{theme.provenance.note}</p>
       {theme.id === 'draft-baseline-mistral-ai' ? <details className={styles.section}>
-      <summary><strong>Complete source provenance and licenses</strong></summary>
-      {theme.provenance.authored && theme.provenance.authored.length > 0 && <div className={styles.section}>
-        <h3>Authored source files</h3>
-        <ul>{theme.provenance.authored.map(file => <li key={file.path}><a href={file.href}>{file.path}</a></li>)}</ul>
-      </div>}
-      {theme.provenance.upstream && theme.provenance.upstream.length > 0 && <div className={styles.section}>
-        <h3>Retained source attribution</h3>
-        {theme.provenance.upstream.map((source, index) => <div className={styles.guideSection} key={index}>
-          <p>{source.url ? <a href={source.url}>{source.source}</a> : source.source} · {source.license}</p>
-          {source.note && <p>{source.note}</p>}
-          {source.files.length > 0 && <p>Retained files: {source.files.map((file, index) => <span key={file.path}>{index > 0 && ', '}<a href={file.href}>{file.path}</a></span>)}</p>}
-          {source.notices.length > 0 && <p>Notices: {source.notices.map((notice, index) => <span key={notice.path}>{index > 0 && ', '}<a href={notice.href}>{notice.path}</a></span>)}</p>}
-        </div>)}
-      </div>}
-      {theme.provenance.assets && theme.provenance.assets.length > 0 && <div className={styles.section}>
-        <h3>Asset and font credits</h3>
-        <ul>{theme.provenance.assets.map(asset => <li key={asset.path}>
-          <a href={asset.href}>{asset.path}</a> · {asset.author} · {asset.license}
-          {asset.source && <p>{asset.source}</p>}
-          {asset.notice && <p><a href={asset.notice.href}>Read {asset.notice.path}</a></p>}
-        </li>)}</ul>
-      </div>}
-      {theme.provenance.notices && theme.provenance.notices.length > 0 && <details className={styles.section}>
-        <summary><strong>All source licenses and notices</strong></summary>
-        <ul>{theme.provenance.notices.map(notice => <li key={notice.path}><a href={notice.href}>{notice.path}</a></li>)}</ul>
-      </details>}
-      <div className={styles.actions}>{theme.provenance.references.map(reference => <ThemeNavigationLink searchParams={searchParams} className={styles.action} key={reference.href} href={reference.href}>{reference.label}</ThemeNavigationLink>)}</div>
-      </details> : <>
-      {theme.provenance.authored && theme.provenance.authored.length > 0 && <div className={styles.section}>
-        <h3>Authored source files</h3>
-        <ul>{theme.provenance.authored.map(file => <li key={file.path}><a href={file.href}>{file.path}</a></li>)}</ul>
-      </div>}
-      {theme.provenance.upstream && theme.provenance.upstream.length > 0 && <div className={styles.section}>
-        <h3>Retained source attribution</h3>
-        {theme.provenance.upstream.map((source, index) => <div className={styles.guideSection} key={index}>
-          <p>{source.url ? <a href={source.url}>{source.source}</a> : source.source} · {source.license}</p>
-          {source.note && <p>{source.note}</p>}
-          {source.files.length > 0 && <p>Retained files: {source.files.map((file, index) => <span key={file.path}>{index > 0 && ', '}<a href={file.href}>{file.path}</a></span>)}</p>}
-          {source.notices.length > 0 && <p>Notices: {source.notices.map((notice, index) => <span key={notice.path}>{index > 0 && ', '}<a href={notice.href}>{notice.path}</a></span>)}</p>}
-        </div>)}
-      </div>}
-      {theme.provenance.assets && theme.provenance.assets.length > 0 && <div className={styles.section}>
-        <h3>Asset and font credits</h3>
-        <ul>{theme.provenance.assets.map(asset => <li key={asset.path}>
-          <a href={asset.href}>{asset.path}</a> · {asset.author} · {asset.license}
-          {asset.source && <p>{asset.source}</p>}
-          {asset.notice && <p><a href={asset.notice.href}>Read {asset.notice.path}</a></p>}
-        </li>)}</ul>
-      </div>}
-      {theme.provenance.notices && theme.provenance.notices.length > 0 && <div className={styles.section}>
-        <h3>Source licenses and notices</h3>
-        <ul>{theme.provenance.notices.map(notice => <li key={notice.path}><a href={notice.href}>{notice.path}</a></li>)}</ul>
-      </div>}
-      <div className={styles.actions}>{theme.provenance.references.map(reference => <ThemeNavigationLink searchParams={searchParams} className={styles.action} key={reference.href} href={reference.href}>{reference.label}</ThemeNavigationLink>)}</div>
-      </>}
+        <summary><strong>Complete source provenance and licenses</strong></summary>
+        <SourceProvenance theme={theme} searchParams={searchParams} collapsible />
+      </details> : <SourceProvenance theme={theme} searchParams={searchParams} />}
       {!theme.downloadHref && <p className={styles.supporting}>A versioned download for the replacement website is not available yet. {registry ? 'The retained registry items are linked above.' : 'Individual retained files can be downloaded from the source reader.'}</p>}
     </section>
     <nav className={styles.related} aria-label="More theme resources">
@@ -301,4 +249,40 @@ export function ThemeUsage({ theme, applyAction, searchParams }: { theme: ThemeR
       <ThemeNavigationLink searchParams={searchParams} href="/docs">Read the design workflow</ThemeNavigationLink>
     </nav>
   </div>;
+}
+
+function SourceProvenance({ theme, searchParams, collapsible }: { theme: ThemeRecord; searchParams?: ThemeNavigationParams; collapsible?: boolean }) {
+  const notices = theme.provenance.notices;
+  const noticeList = notices && notices.length > 0 && <ul>{notices.map(notice => <li key={notice.path}><a href={notice.href}>{notice.path}</a></li>)}</ul>;
+  return <>
+      {theme.provenance.authored && theme.provenance.authored.length > 0 && <div className={styles.section}>
+        <h3>Authored source files</h3>
+        <ul>{theme.provenance.authored.map(file => <li key={file.path}><a href={file.href}>{file.path}</a></li>)}</ul>
+      </div>}
+      {theme.provenance.upstream && theme.provenance.upstream.length > 0 && <div className={styles.section}>
+        <h3>Retained source attribution</h3>
+        {theme.provenance.upstream.map((source, index) => <div className={styles.guideSection} key={index}>
+          <p>{source.url ? <a href={source.url}>{source.source}</a> : source.source} · {source.license}</p>
+          {source.note && <p>{source.note}</p>}
+          {source.files.length > 0 && <p>Retained files: {source.files.map((file, index) => <span key={file.path}>{index > 0 && ', '}<a href={file.href}>{file.path}</a></span>)}</p>}
+          {source.notices.length > 0 && <p>Notices: {source.notices.map((notice, index) => <span key={notice.path}>{index > 0 && ', '}<a href={notice.href}>{notice.path}</a></span>)}</p>}
+        </div>)}
+      </div>}
+      {theme.provenance.assets && theme.provenance.assets.length > 0 && <div className={styles.section}>
+        <h3>Asset and font credits</h3>
+        <ul>{theme.provenance.assets.map(asset => <li key={asset.path}>
+          <a href={asset.href}>{asset.path}</a> · {asset.author} · {asset.license}
+          {asset.source && <p>{asset.source}</p>}
+          {asset.notice && <p><a href={asset.notice.href}>Read {asset.notice.path}</a></p>}
+        </li>)}</ul>
+      </div>}
+      {noticeList && (collapsible ? <details className={styles.section}>
+        <summary><strong>All source licenses and notices</strong></summary>
+        {noticeList}
+      </details> : <div className={styles.section}>
+        <h3>Source licenses and notices</h3>
+        {noticeList}
+      </div>)}
+      <div className={styles.actions}>{theme.provenance.references.map(reference => <ThemeNavigationLink searchParams={searchParams} className={styles.action} key={reference.href} href={reference.href}>{reference.label}</ThemeNavigationLink>)}</div>
+  </>;
 }

@@ -89,7 +89,6 @@ export function candidateScenarios(index, ids, candidatePin) {
   const byId = new Map(entries.map(entry => [entry.id, entry]));
   const dithered = byId.get('dithered');
   assert.ok(dithered?.previewUrl && ids.includes('dithered'), 'Dithered source is required for its real editable-field workflow.');
-  const frame = '.migration-preview-stage iframe';
   const theme = (id, revision) => [
     { selector: '.site-theme-frame', attribute: 'data-site-theme', value: id },
     ...(revision ? [{ selector: '.site-theme-frame', attribute: 'data-theme-revision', value: revision }] : []),
