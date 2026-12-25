@@ -11,11 +11,17 @@ const kindName = (theme: ThemeRecord) => theme.implementation.status !== 'pendin
   ? theme.kind === 'system' ? 'Original website · Retained system identity' : 'Original website theme'
   : theme.kind === 'website' ? 'Website theme' : 'Palette and components';
 
-export function CatalogIntro({ count }: { count: number }) {
+export function CatalogIntro({ catalog }: { catalog: ThemeCatalogPage }) {
   return <div className={styles.intro}>
+    <p className={styles.eyebrow}>Theme catalog / {catalog.totalCatalog} themes</p>
     <h1>Find a theme for your website.</h1>
-    <p>Browse {count} themes. Read the design notes and inspect the available source.</p>
-    <p className={styles.supporting}>Original websites and structural site appearances are being prepared. Each entry shows what is available and what still needs review.</p>
+    <div className={styles.abstract}>
+      <p>Compare palettes, open a working example or read the design notes. Each entry lists its source and review status.</p>
+      <dl className={styles.tally}>
+        <dt>Website themes</dt><dd>{catalog.counts.website}</dd>
+        <dt>Palettes and components</dt><dd>{catalog.counts.system}</dd>
+      </dl>
+    </div>
   </div>;
 }
 
@@ -26,7 +32,7 @@ export function CatalogResults({ catalog, searchParams }: { catalog: ThemeCatalo
       <ThemeNavigationFields searchParams={searchParams} />
       <div className={styles.field}>
         <label htmlFor="theme-query">Search themes</label>
-        <Input id="theme-query" name="q" type="search" maxLength={200} defaultValue={filters.query} placeholder="Name, audience or design characteristic" />
+        <Input id="theme-query" name="q" type="search" maxLength={200} defaultValue={filters.query} placeholder="Name, audience or style" />
       </div>
       <div className={styles.field}>
         <label htmlFor="theme-kind">Source type</label>
@@ -48,24 +54,35 @@ export function CatalogResults({ catalog, searchParams }: { catalog: ThemeCatalo
     </NativeFilterForm>
     <div className={styles.resultSummary}>
       <p>{total ? `${first}–${last} of ${total} themes` : 'No matching themes'}{filters.query ? ` for “${filters.query}”` : ''}</p>
-      <span className={styles.supporting}>Sorted by name</span>
+      <span>Sorted by name</span>
     </div>
     {items.length ? <ul className={styles.grid}>
-      {items.map(theme => {
+      {items.map((theme, index) => {
         const screenshot = theme.implementation.screenshots.find(shot => shot.view === 'standalone') ?? theme.implementation.screenshots[0];
+        const { palette } = theme.design;
+        const number = <span aria-hidden="true" className={styles.number}>{String(first + index).padStart(3, '0')}</span>;
         return <li key={theme.id} className={styles.card}>
           {screenshot ? <figure>
             <ThemeNavigationLink searchParams={searchParams} href={themeDetailHref(theme.id)} aria-label={`View ${theme.title} design details`}>
               <img className={styles.thumb} src={screenshot.url} alt={screenshot.alt} width={640} height={400} loading="lazy" decoding="async" />
             </ThemeNavigationLink>
-            {screenshot.retained && <figcaption>Retained catalog capture</figcaption>}
+            <figcaption className={styles.caption}>{number}{screenshot.retained ? 'Retained catalog capture' : theme.id}</figcaption>
           </figure> : <div className={styles.plainPreview}>
-            <span className={styles.supporting}>{kindName(theme)}</span>
-            <code>{theme.id}</code>
+            {palette.length > 0 && <div className={styles.strip} role="img" aria-label={`${theme.title} palette: ${palette.map(color => `${color.name} ${color.value}`).join(', ')}`}>
+              {palette.map(color => <span key={color.name} title={`${color.name}: ${color.value}`} style={{ backgroundColor: color.value }} />)}
+            </div>}
+            <div className={styles.caption}>{number}<code>{theme.id}</code></div>
           </div>}
-          <h2><ThemeNavigationLink searchParams={searchParams} href={themeDetailHref(theme.id)}>{theme.title}</ThemeNavigationLink></h2>
+          <h2>
+            <ThemeNavigationLink searchParams={searchParams} href={themeDetailHref(theme.id)}>
+              {theme.title}
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" strokeWidth="1.75">
+                <path d="M2 9h13m-6-6 6 6-6 6" />
+              </svg>
+            </ThemeNavigationLink>
+          </h2>
           <p>{theme.description}</p>
-          <p className={styles.supporting}>{theme.provenance.license} · {theme.implementation.status === 'pending' ? 'Original website in progress' : theme.implementation.rendered ? 'Rendered evidence recorded' : 'Rendered review pending'}</p>
+          <p className={styles.supporting}>{kindName(theme)} · {theme.provenance.license} · {theme.implementation.status === 'pending' ? 'Original website in progress' : theme.implementation.rendered ? 'Rendered evidence recorded' : 'Rendered review pending'}</p>
         </li>;
       })}
     </ul> : <div className={styles.empty}>
@@ -86,10 +103,16 @@ export function CatalogResults({ catalog, searchParams }: { catalog: ThemeCatalo
 
 export function ThemeIntro({ theme, searchParams }: { theme: ThemeRecord; searchParams?: ThemeNavigationParams }) {
   return <div className={styles.intro}>
-    <nav aria-label="Breadcrumb"><ThemeNavigationLink searchParams={searchParams} href="/themes">Themes</ThemeNavigationLink><span aria-hidden="true">/</span><span>{theme.title}</span></nav>
+    <nav aria-label="Breadcrumb"><ThemeNavigationLink searchParams={searchParams} href="/themes">Themes</ThemeNavigationLink><span aria-hidden="true">/</span><span aria-current="page">{theme.title}</span></nav>
     <h1>{theme.title}</h1>
-    <p>{theme.description}</p>
-    <p className={styles.supporting}>{kindName(theme)} · {theme.category} · {theme.provenance.license}</p>
+    <div className={styles.abstract}>
+      <p>{theme.description}</p>
+      <p className={styles.supporting}>{kindName(theme)} · {theme.category} · {theme.provenance.license}</p>
+      <div className={`${styles.actions} theme-detail-quick-actions`}>
+        {theme.previewHref && <ThemeNavigationLink searchParams={searchParams} className={`${styles.action} ${styles.primary}`} href={theme.previewHref}>{theme.implementation.status === 'pending' ? 'Open retained example' : 'Open website preview'}</ThemeNavigationLink>}
+        <ThemeNavigationLink searchParams={searchParams} className={styles.action} href={`${themeDetailHref(theme.id)}#theme-use-heading`}>Use this theme</ThemeNavigationLink>
+      </div>
+    </div>
   </div>;
 }
 
@@ -102,21 +125,33 @@ function DesignNotes({ title, notes, missing }: { title: string; notes: string[]
 
 export function ThemeDesign({ theme, searchParams }: { theme: ThemeRecord; searchParams?: ThemeNavigationParams }) {
   const screenshots = theme.implementation.screenshots;
+  const standalone = screenshots.filter(shot => shot.view === 'standalone');
+  const appearance = screenshots.filter(shot => shot.view === 'eidova');
   return <div className={styles.detail}>
     <section className={styles.section} aria-labelledby="theme-preview-heading">
       <h2 id="theme-preview-heading">See the design</h2>
-      {screenshots.some(shot => shot.retained) ? <ScreenshotFigures screenshots={screenshots} title={theme.title} /> : <>
-        <div className={styles.section}><h3>Standalone website</h3>{screenshots.some(shot => shot.view === 'standalone') ? <ScreenshotFigures screenshots={screenshots.filter(shot => shot.view === 'standalone')} title={theme.title} /> : <p>A screenshot of this entry’s original website has not been published yet. The available source is linked below.</p>}</div>
-        {theme.implementation.status !== 'pending' && <div className={styles.section}><h3>Eidova appearance</h3>{screenshots.some(shot => shot.view === 'eidova') ? <ScreenshotFigures screenshots={screenshots.filter(shot => shot.view === 'eidova')} title={theme.title} /> : <p>A screenshot of this entry applied to Eidova has not been published yet.</p>}</div>}
-      </>}
-      <div className={styles.actions}>
-        {theme.previewHref && <ThemeNavigationLink searchParams={searchParams} className={`${styles.action} ${styles.primary}`} href={theme.previewHref}>{theme.implementation.status === 'pending' ? 'Open retained example' : 'Open website preview'}</ThemeNavigationLink>}
-      </div>
+      {theme.design.palette.length > 0 && <div className={styles.section}>
+        <h3>{theme.implementation.status === 'pending' ? 'Retained palette' : 'Palette'}</h3>
+        <ul className={styles.swatches}>{theme.design.palette.map(color => <li key={color.name}>
+          <span className={styles.swatch} style={{ backgroundColor: color.value } satisfies CSSProperties} aria-hidden="true" />
+          <span>{color.name}<code>{color.value}</code></span>
+        </li>)}</ul>
+      </div>}
+      {screenshots.some(shot => shot.retained) ? <ScreenshotFigures screenshots={screenshots} title={theme.title} /> : <div className={styles.captures}>
+        <div className={styles.section}>
+          <h3>Standalone website</h3>
+          {standalone.length ? <ScreenshotFigures screenshots={standalone} title={theme.title} /> : <p className={styles.supporting}>A screenshot of this entry’s original website has not been published yet. The available source is linked below.</p>}
+        </div>
+        {theme.implementation.status !== 'pending' && <div className={styles.section}>
+          <h3>Eidova appearance</h3>
+          {appearance.length ? <ScreenshotFigures screenshots={appearance} title={theme.title} /> : <p className={styles.supporting}>A screenshot of this entry applied to Eidova has not been published yet.</p>}
+        </div>}
+      </div>}
       {(theme.sourceHref || theme.downloadHref) && <details className={styles.resourceDisclosure}>
         <summary>Source and downloads</summary>
         <div className={styles.actions}>
-        {theme.sourceHref && <ThemeNavigationLink searchParams={searchParams} className={styles.action} href={theme.sourceHref}>{theme.implementation.status === 'pending' ? 'Read retained source' : 'Read website source'}</ThemeNavigationLink>}
-        {theme.downloadHref && <a className={styles.action} href={theme.downloadHref} download>Download source</a>}
+          {theme.sourceHref && <ThemeNavigationLink searchParams={searchParams} className={styles.action} href={theme.sourceHref}>{theme.implementation.status === 'pending' ? 'Read retained source' : 'Read website source'}</ThemeNavigationLink>}
+          {theme.downloadHref && <a className={styles.action} href={theme.downloadHref} download>Download source</a>}
         </div>
       </details>}
     </section>
@@ -131,13 +166,6 @@ export function ThemeDesign({ theme, searchParams }: { theme: ThemeRecord; searc
       </dl>}
       <DesignNotes title="Composition" notes={theme.design.composition} missing="Detailed composition notes for the replacement website have not been recorded yet. Inspect the retained example before adapting its structure." />
       <DesignNotes title="Typography" notes={theme.design.typography} missing="Font families and font licensing are recorded in the available source, rather than inferred from the catalog description." />
-      {theme.design.palette.length > 0 && <div className={styles.section}>
-        <h3>{theme.implementation.status === 'pending' ? 'Retained palette' : 'Palette'}</h3>
-        <ul className={styles.swatches}>{theme.design.palette.map(color => <li key={color.name}>
-          <span className={styles.swatch} style={{ backgroundColor: color.value } satisfies CSSProperties} aria-hidden="true" />
-          <span>{color.name}<code>{color.value}</code></span>
-        </li>)}</ul>
-      </div>}
       <DesignNotes title="Materials and surfaces" notes={theme.design.materials} missing="Material and surface guidance for the replacement website is still being authored." />
       {theme.design.useCases.length > 0 && <DesignNotes title="Where it fits" notes={theme.design.useCases} missing="" />}
     </section>
@@ -168,14 +196,14 @@ function ScreenshotFigures({ screenshots, title }: { screenshots: ThemeScreensho
   </figure>)}</>;
 }
 
-export function ThemeUsage({ theme, applyAction, searchParams }: { theme: ThemeRecord; applyAction?: ReactNode | null; searchParams?: ThemeNavigationParams }) {
+export function ThemeUsage({ theme, applyAction, searchParams }: { theme: ThemeRecord; applyAction?: ReactNode; searchParams?: ThemeNavigationParams }) {
   const registry = theme.resourceKind === 'registry';
   return <div className={styles.detail}>
     <section className={styles.section} aria-labelledby="theme-use-heading">
       <h2 id="theme-use-heading">Use this theme</h2>
       {theme.implementation.status === 'pending' && <p>The original website and whole-site appearance are in progress. The retained source remains available for inspection; it is not the replacement implementation.</p>}
       <div className={styles.actions}>
-        {applyAction === null ? null : <Button type="button" variant="outline" className={styles.action} disabled aria-describedby="theme-apply-status">Apply to website</Button>}
+        {applyAction ?? <Button type="button" variant="outline" className={styles.action} disabled aria-describedby="theme-apply-status">Apply to website</Button>}
         {theme.setupHref && <ThemeNavigationLink searchParams={searchParams} className={styles.action} href={theme.setupHref}>Read setup instructions</ThemeNavigationLink>}
         {theme.designGuideHref && <ThemeNavigationLink searchParams={searchParams} className={styles.action} href={theme.designGuideHref}>Read adaptation guide</ThemeNavigationLink>}
       </div>

@@ -20,7 +20,7 @@ export default async function ThemesPage({ searchParams }: Props) {
   const params = await searchParams;
   const catalog = getThemeCatalog(parseThemeFilters(params));
   return <PageFrame page="themes" searchParams={params}
-    hero={<CatalogIntro count={catalog.totalCatalog} />}
+    hero={<CatalogIntro catalog={catalog} />}
     primary={<CatalogResults catalog={catalog} searchParams={params} />}
   />;
 }

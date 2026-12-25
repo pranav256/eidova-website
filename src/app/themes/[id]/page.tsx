@@ -31,10 +31,9 @@ export default async function ThemeDetailPage({ params, searchParams }: Props) {
   const theme = getTheme((await params).id);
   if (!theme) notFound();
   const search = await searchParams;
-  const applyAction = theme.siteTheme ? <ApplyThemeButton theme={theme.siteTheme} /> : undefined;
   return <PageFrame page="theme-detail" searchParams={search}
-    hero={<><ThemeIntro theme={theme} searchParams={search} />{applyAction && <div className="theme-detail-quick-actions">{applyAction}</div>}</>}
+    hero={<ThemeIntro theme={theme} searchParams={search} />}
     primary={<ThemeDesign theme={theme} searchParams={search} />}
-    secondary={<ThemeUsage theme={theme} searchParams={search} applyAction={applyAction ? null : undefined} />}
+    secondary={<ThemeUsage theme={theme} searchParams={search} applyAction={theme.siteTheme && <ApplyThemeButton theme={theme.siteTheme} />} />}
   />;
 }
