@@ -21,7 +21,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
       <div className="home-hero-copy">
         <p className="home-label">Design tools for coding agents</p>
         <h1 id="hero-title">Build websites <span className="home-title-mark">worth looking at.</span></h1>
-        <p className="home-lead">Give your coding agent real website source, design guidance and a way to review what it builds. Connect once through MCP.</p>
+        <p className="home-lead">Give your coding agent real website source, design guidance and a way to review what it builds.</p>
         <div className="home-actions">
           <a className="migration-link migration-link-primary" href="#connect">Connect your agent <span aria-hidden="true">↘</span></a>
           <ThemeNavigationLink searchParams={query} className="migration-link" href="/themes">Browse {themeCount} themes <span aria-hidden="true">→</span></ThemeNavigationLink>
@@ -30,7 +30,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
       <PrintStudy />
       <div className="theme-wall" aria-hidden="true"><div className="theme-wall-mask"><div className="theme-wall-stage">
         {[0, 1, 2].map(column => <div className="theme-wall-column" key={column}><div className="theme-wall-track">
-          {featuredThemes.slice(column * 2, column * 2 + 2).map(theme => <img key={theme.id} src={theme.image} alt="" width="960" height="600" loading="lazy" decoding="async" />)}
+          {(column ? featuredThemes.slice(column * 2, column * 2 + 2) : featuredThemes).map(theme => <img key={theme.id} src={theme.image} alt="" width="960" height="600" loading="lazy" decoding="async" />)}
         </div></div>)}
       </div></div></div>
     </section>}
