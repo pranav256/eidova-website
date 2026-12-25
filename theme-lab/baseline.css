@@ -1,0 +1,17 @@
+.baseline-theme {
+  --font-geist-sans: Geist;
+  --font-geist: Geist;
+  --font-geist-mono: "Space Mono";
+  --font-inter-var: Inter;
+  --font-inter: Inter;
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  color-scheme: light;
+}
+
+.baseline-theme[data-mode="dark"] { color-scheme: dark; }
+.baseline-theme *, .baseline-theme *::before, .baseline-theme *::after { box-sizing: border-box; }
+.baseline-theme button, .baseline-theme input, .baseline-theme select, .baseline-theme textarea { font: inherit; }
+.baseline-theme :focus-visible { outline: 0.125rem solid var(--ring); outline-offset: 0.25rem; }
