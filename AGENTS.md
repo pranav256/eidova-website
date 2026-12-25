@@ -1,6 +1,6 @@
 # Eidova website contributor instructions
 
-This repository owns the React/Vite public website. Use Node 24 and the committed
+This repository owns the React/Next.js public website. Use Node 24 and the committed
 npm lockfile. Read DESIGN.md, relevant source and Git diff before editing. Reuse
 the existing components and preserve routes, accessibility, theme/history/storage
 behavior, resource IDs and original specimen fonts/tokens.
@@ -8,7 +8,7 @@ behavior, resource IDs and original specimen fonts/tokens.
 Run `npm run check` and `npm run build`; use the affected browser scripts from
 package.json when UI behavior changes. Read their environment contracts first.
 The sibling `../eidova-mcp` is an independent repository and service.
-Keep keys out of VITE_* variables and public files. Product scope is MCP and website only; do not reintroduce a team editor.
+Keep keys out of NEXT_PUBLIC_* variables and public files. Product scope is MCP and website only; do not reintroduce a team editor.
 
 The public [AGENTS.md starter](public/AGENTS.md), [llms.txt](public/llms.txt) and
 client examples in `public/mcp-config` are consumer setup assets. Keep their URLs
