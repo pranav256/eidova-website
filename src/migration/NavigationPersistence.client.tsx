@@ -38,9 +38,14 @@ export function NavigationPersistence() {
         input.value = url.searchParams.get(name) ?? value;
       }
     };
+    const menuSelector = 'details[name="site-menu"][open]';
+    const closeOutside = (event: Event) => {
+      const menu = document.querySelector<HTMLDetailsElement>(menuSelector);
+      if (menu && event.target instanceof Element && !menu.contains(event.target)) menu.open = false;
+    };
     const dismissMenu = (event: KeyboardEvent) => {
       if (event.defaultPrevented || event.key !== 'Escape' || !(event.target instanceof Element)) return;
-      const menu = event.target.closest<HTMLDetailsElement>('.site-header details.mobile-menu[open]');
+      const menu = event.target.closest<HTMLDetailsElement>(menuSelector);
       if (!menu) return;
       menu.open = false;
       menu.querySelector('summary')?.focus();
@@ -48,8 +53,12 @@ export function NavigationPersistence() {
     };
     const mobile = window.matchMedia('(max-width: 48rem)');
     let lastNavigationFocus: Element | null = null;
-    const forgetNavigationFocus = () => { lastNavigationFocus = null; };
+    const forgetNavigationFocus = (event?: Event) => {
+      lastNavigationFocus = null;
+      if (event?.type === 'pointerdown') closeOutside(event);
+    };
     const rememberNavigationFocus = (event: FocusEvent) => {
+      closeOutside(event);
       const target = event.target;
       lastNavigationFocus = target instanceof Element && (target.closest('.desktop-navigation') || target.closest('.site-header details.mobile-menu')) ? target : null;
     };

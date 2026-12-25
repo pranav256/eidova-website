@@ -57,9 +57,6 @@ button, summary { cursor: pointer; }
 .migration-filters label { display: grid; gap: .5rem; flex: 1 1 14rem; }
 .migration-filters input, .migration-filters select { min-height: 2.75rem; padding: .625rem .75rem; width: 100%; border: .0625rem solid var(--border); border-radius: var(--radius); background: var(--input); color: var(--foreground); }
 .migration-filters button { min-height: 2.75rem; padding: .625rem 1.25rem; background: var(--primary); color: var(--primary-foreground); border-radius: var(--radius); }
-.migration-setup { padding: 1.5rem; border: .0625rem solid var(--border); background: var(--card); }
-.migration-setup pre { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 100%; padding: 1rem; border: .0625rem solid var(--border); background: var(--background); }
-.migration-setup .quick-start-clients > div { display: flex; flex-wrap: wrap; gap: .25rem; }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) { --background: #151713; --foreground: #f5f6ef; --card: #1d201a; --card-foreground: #f5f6ef; --primary: #9db1ff; --primary-foreground: #12204f; --secondary: #2b3025; --secondary-foreground: #f5f6ef; --muted: #2b3025; --muted-foreground: #b3bbab; --accent: #283753; --accent-foreground: #f5f6ef; --border: #47503e; --input: #1d201a; --ring: #9db1ff; --popover: #1d201a; --popover-foreground: #f5f6ef; }
 }

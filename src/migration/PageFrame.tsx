@@ -35,16 +35,16 @@ async function initialTheme(params: SearchParams): Promise<SiteTheme> {
 function Header({ page, searchParams }: { page: PageFrameProps['page']; searchParams: SearchParams }) {
   const destinations = navigation.map(([href, label, key]) => <ThemeNavigationLink searchParams={searchParams} key={href} href={href} aria-current={page === key || (page === 'theme-detail' && key === 'themes') ? 'page' : undefined}>{label}</ThemeNavigationLink>);
   return <header className="site-header"><div className="header-inner">
-    <ThemeNavigationLink searchParams={searchParams} className="wordmark" href="/" aria-label="Eidova home"><span className="brand-emblem" aria-hidden="true" /><span className="brand-name">eidova</span></ThemeNavigationLink>
+    <ThemeNavigationLink searchParams={searchParams} className="wordmark" href="/" aria-label="Eidova home"><span className="brand-emblem" aria-hidden="true" /><span className="brand-name">Eidova</span></ThemeNavigationLink>
     <nav className="desktop-navigation" aria-label="Main navigation">{destinations}</nav>
     <div className="header-actions"><ThemeNavigationLink searchParams={searchParams} className="connect-link" href="/setup">Connect agent <span aria-hidden="true">↗</span></ThemeNavigationLink></div>
-    <details className="mobile-menu"><summary>Menu</summary><nav aria-label="Mobile navigation">{destinations}<ThemeNavigationLink searchParams={searchParams} href="/setup">Connect agent</ThemeNavigationLink></nav></details>
+    <details className="mobile-menu" name="site-menu"><summary>Menu</summary><nav aria-label="Mobile navigation">{destinations}<ThemeNavigationLink searchParams={searchParams} href="/setup">Connect agent</ThemeNavigationLink></nav></details>
   </div></header>;
 }
 
 function Footer({ searchParams }: { searchParams: SearchParams }) {
   return <footer className="site-footer"><div className="footer-top">
-    <p className="footer-statement">Design resources and tools for coding agents.</p>
+    <div className="footer-statement"><ThemeNavigationLink href="/" searchParams={searchParams} className="wordmark"><span className="brand-emblem" aria-hidden="true" />Eidova</ThemeNavigationLink><p>Design resources and tools for coding agents.</p></div>
     <nav aria-label="Explore"><h2>Explore</h2><ul>{navigation.map(([href, label]) => <li key={href}><ThemeNavigationLink searchParams={searchParams} href={href}>{label}</ThemeNavigationLink></li>)}</ul></nav>
     <nav aria-label="For agents"><h2>For agents</h2><ul><li><ThemeNavigationLink searchParams={searchParams} href="/setup">Connect a client</ThemeNavigationLink></li><li><a href="/AGENTS.md">AGENTS.md starter</a></li><li><a href="/llms.txt">llms.txt</a></li></ul></nav>
     <nav aria-label="Source"><h2>Source</h2><ul><li><a href={websiteRepository}>Website code ↗</a></li><li><a href={mcpRepository}>MCP server code ↗</a></li><li><a href={websiteRepository + '/blob/main/LICENSE'}>MIT License ↗</a></li></ul></nav>

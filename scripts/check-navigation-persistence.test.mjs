@@ -34,6 +34,7 @@ function mount() {
     removeEventListener(type, listener, capture) { events.removeEventListener(type, listener, capture); },
     dispatchEvent(event) { return events.dispatchEvent(event); },
     createElement(type) { return { type, name: '', value: '' }; },
+    querySelector(selector) { return selector === 'details[name="site-menu"][open]' ? this.menu : null; },
     hasFocus() { return true; },
   };
   const timers = [];
@@ -82,6 +83,7 @@ function mount() {
   });
   exports.NavigationPersistence();
   return {
+    document,
     listenerCounts: () => ({ document: events.listenerCount(), window: windowEvents.listenerCount(), media: mediaEvents.listenerCount() }),
     anchor: (href, download) => new Element(href, download), cleanup: () => cleanup(),
     form: (action, inputs) => new HTMLFormElement(action, inputs),
@@ -180,6 +182,21 @@ test('prevented events, right-click, downloads and external links remain untouch
     const anchor = view.anchor(href, download);
     view.dispatch(anchor, 'auxclick', options);
     assert.equal(anchor.getAttribute('href'), href);
+  }
+  view.cleanup();
+});
+
+test('header disclosures keep inside actions open and dismiss on outside pointer or focus', () => {
+  const view = mount();
+  const inside = view.anchor('/themes');
+  const outside = view.anchor('/docs');
+  const menu = view.document.menu = { open: true, contains: target => target === inside };
+  for (const type of ['pointerdown', 'focusin']) {
+    menu.open = true;
+    view.dispatch(inside, type);
+    assert.equal(menu.open, true);
+    view.dispatch(outside, type);
+    assert.equal(menu.open, false);
   }
   view.cleanup();
 });
