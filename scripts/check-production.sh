@@ -29,13 +29,16 @@ export WEBSITE_EXPECTED_BUILD_ID="$(cat .next/BUILD_ID)"
 
 node --input-type=module <<'NODE'
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { access, readFile } from 'node:fs/promises';
 import { createServer } from 'node:net';
 const declared = JSON.parse(await readFile('package.json', 'utf8')).dependencies.next;
 const installed = JSON.parse(await readFile('node_modules/next/package.json', 'utf8')).version;
 assert.match(declared, /^\d+\.\d+\.\d+$/);
 assert.equal(installed, declared, 'The CI server must use the exact pinned Next installation.');
 assert.ok(process.env.WEBSITE_EXPECTED_BUILD_ID && process.env.WEBSITE_EXPECTED_BUILD_ID !== 'development', 'Build before starting production checks.');
+const { outputDirectory } = JSON.parse(await readFile('vercel.json', 'utf8'));
+assert.equal(outputDirectory, '.next', 'Vercel must read the Next.js build from .next.');
+await access(outputDirectory + '/routes-manifest.json');
 const probe = createServer();
 await new Promise((resolve, reject) => { probe.once('error', reject); probe.listen(5512, '127.0.0.1', resolve); });
 await new Promise((resolve, reject) => probe.close(error => error ? reject(error) : resolve()));
