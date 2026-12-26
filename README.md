@@ -1,73 +1,91 @@
-# Eidova website
+# Eidova
 
-Eidova gives coding agents website blueprints, reference research, design resources and review tools. The agent implements and renders the website in the user's project. The public website uses Next.js App Router with TypeScript: Home explains the workflow, /themes provides a paginated catalog and canonical theme details, /playground previews websites, /setup connects a client, /docs contains the manual and /resources contains the retained source library.
+[![Eidova. Build websites worth looking at.](public/social.png)](https://eidova.vercel.app/)
 
-The website uses one complete MCP connection at https://eidova-mcp.vercel.app/mcp. Public setup assets are [AGENTS.md](public/AGENTS.md), [llms.txt](public/llms.txt) and client examples in [mcp-config](public/mcp-config). Merge project instructions and configs into existing files. The sibling [MCP deployment guide](../eidova-mcp/docs/DEPLOYMENT.md) describes environment overrides and rollout order.
+[Browse the catalog](https://eidova.vercel.app/themes) · [Open the playground](https://eidova.vercel.app/playground) · [Connect your agent](https://eidova.vercel.app/setup) · [Read the manual](https://eidova.vercel.app/docs)
 
-For OpenCode V2, run `opencode mcp add eidova --url https://eidova-mcp.vercel.app/mcp` from your project, or merge the [HTTP example](public/mcp-config/opencode.json) into opencode.json(c) under `mcp.servers`. Add `--global` when you want every project to use the connection. The [local stdio example](public/mcp-config/opencode-stdio.json) starts the reviewed installed package; replace its example path while keeping the path with spaces in one argument. Check `opencode mcp list`; if sign-in is requested, open `/mcps` in OpenCode. These files describe configuration; they do not prove a client/model walkthrough. The [current official MCP guide](https://opencode.ai/docs/mcp-servers) documents the V2 format.
+Eidova gives coding agents working websites to learn from. Pick a design, open its source, and tell your agent which parts matter for the page you're building. You can try the layout on Eidova itself before changing anything in your project.
 
-The visible setup selector includes OpenCode and copies the current V2 HTTP configuration using the selected endpoint. Home and Docs share src/showcase-data.json; its 46 public tools come from anonymous MCP discovery. Local stdio and workspace owners also receive `set-team-rules` (47 tools). Refresh this directory from the MCP checkout with `node --import tsx scripts/sync-website-tools.ts`. This is a source inventory, not proof that a deployed service exposes the same revision.
+## Try one design
 
-## Themes and public content
+Open [Kami](https://eidova.vercel.app/themes/kami). Its example, *Between Lines*, is a small journal about translation. The opening spread puts two versions of a passage side by side. Readers can build a reading list from the article index.
 
-The catalog preserves **452 identities**: 391 website entries and 61 systems. The overhaul replaces each with an original complete website and a structural Eidova adapter. Catalog inclusion is an identity count, not a claim that every replacement, screenshot or rendered review is complete. Detail pages expose the available source, design guidance, provenance and implementation status.
+[Apply Kami to the catalog](https://eidova.vercel.app/themes?theme=kami&mode=light) to see how the same typography and page structure work with different content. Open the [source directory](public/theme-assets/kami) to compare the journal with the styles Eidova uses.
 
-Appearance follows the system unless a saved or shared choice overrides it. Shared URLs use ?theme=<id> and ?mode=system|light|dark; saved choices use eidova-site-appearance-v1. The explicit theme=eidova-default sentinel restores Eidova Atlas. The catalog entry whose ID is default remains a separate identity. Applying a theme preserves page content and actions. Ordinary HTML links keep clean content URLs; interaction adds the current selection so navigation also works with storage blocked.
+When you ask your agent to adapt a design, tell it what to keep.
 
-Home, documentation, setup, resource results, theme listings and theme details contain useful server-rendered HTML. Client islands handle setup copying, website appearance, isolated previews and selected resource readers. Theme appearance parameters do not change Home or Docs canonical identity. Each /themes/<id> detail and meaningful listing page has its own canonical URL and sitemap membership.
+> Use Kami's facing pages for our translation notes. Keep our article URLs and search. At phone width, put each translation immediately below its original. Check the reading order with the keyboard.
 
-Original website source lives in the sibling MCP repository under content/websites/<id>. Its versioned pipeline publishes matching /theme-assets/<id>/<revision>/source files, source.tar.gz, manifest metadata and revision-specific captures. The per-ID manifest pointer revalidates; full revision paths are immutable. Public generated previews and downloads do not require a running MCP service. Direct source documents retain an opaque sandbox, restricted content security policy and no-referrer policy.
+## Find the right source
 
-## Original resources
+| What you need | Where to look | What you'll find |
+| --- | --- | --- |
+| A complete website | [Themes](https://eidova.vercel.app/themes) | A working example, design notes, source files and a versioned archive |
+| A layout to try on Eidova | [Playground](https://eidova.vercel.app/playground) | An isolated preview and a way to apply the design across the site |
+| An earlier template, font notice or reference file | [Resources](https://eidova.vercel.app/resources) | The retained package, its companion files and license information |
 
-The local resource library contains **1,174 source packages**: the 948-package reference baseline and 226 authored Theme-Lab themes approved for catalog inclusion. The resource library’s **391 full-page themes** include those authored themes and 165 reference directions. Use Resources to preview them. The separate website catalog exposes 452 entries through `find-website-theme` and `get-website-theme`. Package licenses do not establish redistribution rights for third-party fonts, images or trademarks. Exact reference duplicates share a browse row; source instructions and licenses remain available under Details.
+The catalog has 452 designs, drawn from 391 website entries and 61 design systems. The resource library counts 1,174 packages separately. A retained template can share an ID with a current website and still contain different files. Use the revision in the website manifest to reproduce a particular download.
 
-/resources starts with 16 grouped entries. Server-side search and type filters reset the limit; Show more adds 16, and Show all is explicit. Readers support literal source, companion files, sandboxed HTML and media previews, byte counts, optional digest checks, retry and keyboard focus return. ?resource=<id>&resource-kind=<kind> opens a source reader directly; add view=preview for its preview. Plain download links also work without JavaScript. Retained resources use the MCP resource API, separately from the new static original-website artifacts.
+## Connect a coding agent
 
-The generated resource index is src/resource-catalog.json. Regenerate it through the MCP repository's resources:import command. Requests use /api/resources/:kind/:id, attachment routes, /api/resources/license and /api/resource-previews through the same-origin proxy. Keep resource IDs, source/license bytes and preview isolation intact. See the [bundled library guide](../eidova-mcp/docs/BUNDLED-RESOURCES.md).
+Add `https://eidova-mcp.vercel.app/mcp` as a Streamable HTTP server in your MCP client. The [setup page](https://eidova.vercel.app/setup) gives you the configuration for your client. Merge the entry into your existing settings so your other servers stay connected.
 
-## Develop and verify
+[Codex](public/mcp-config/codex.toml) · [Claude Code](public/mcp-config/claude-code.json) · [OpenCode](public/mcp-config/opencode.json) · [Cursor](public/mcp-config/cursor.json) · [VS Code](public/mcp-config/vscode.json)
 
-Use Node **24** and the committed lockfile:
+Ask the agent to call `find-website-theme` with `kami` and retrieve the result with `get-website-theme`. Look for *Between Lines* and links to its files. The [starter instructions](public/AGENTS.md) describe how to work with those files. [llms.txt](public/llms.txt) indexes the public documentation.
+
+## Run the website
+
+Use Node.js 24 and the committed npm lockfile. From this repository, run the following commands.
 
 ```sh
 npm ci
 npm run dev
-npm run check
-npm run test:unit
-npm run build
-npm run start -- --port 5512
 ```
 
-Development uses http://127.0.0.1:5173. npm run preview serves a production build on port 4173. /api/health is a readiness endpoint for the website and does not call the MCP. The main coordinator serializes production builds and browser checks during parallel work.
+Open [the local site](http://127.0.0.1:5173). The Next.js app serves the catalog, original previews and archives from this checkout. The resource reader and registry use the hosted MCP service by default.
 
-`npm run test:unit` covers the catalog, home themes, resource data, theme selection, asset loading and route continuity. `npm run test:browser-fixtures` checks filter history and image loading in Chromium. CI runs both before the production build.
+To work against a local service on port 3000, copy [.env.example](.env.example) to `.env.local` and set both values before starting or building Next.js.
 
-CI builds once, then `bash scripts/check-production.sh` starts the exact installed Next pin, verifies the served health/build ID, runs the native metadata/setup gates and terminates only its own server PID. It stops if port 5512 is in use. Stdout, stderr and the readiness receipt are retained under .work/ci and uploaded even after gate failure. This lifecycle is for an available build and free port; do not invoke it against another owner's frozen preview.
+```dotenv
+NEXT_PUBLIC_MCP_URL=http://127.0.0.1:3000/mcp
+MCP_PROXY_ORIGIN=http://127.0.0.1:3000
+```
 
-With the stable production server running, set REVIEW_URL to its origin and run `npm run test:metadata` plus `npm run test:agent-setup`. These checks fetch native responses, detect a Next production build, inspect useful server HTML/canonical metadata and verify exact served setup bytes. They do not read legacy build artifacts and do not start a server. WEBSITE_EXPECTED_CANONICAL_ORIGIN defaults to https://eidova.vercel.app; WEBSITE_EXPECTED_BUILD_ID optionally pins the served build. Read [docs/REVIEW.md](docs/REVIEW.md) for coverage and remaining browser gates. Browser scripts use REVIEW_URL and BROWSER_EXECUTABLE; WEBSITE_EXPECTED_MCP_URL must match NEXT_PUBLIC_MCP_URL. MCP_ROOT selects the sibling MCP checkout.
+The first value appears in client setup instructions. The second tells [Next.js](next.config.ts) where to forward requests. Keep credentials out of both URLs and all public files.
 
-The root Vite config, HTML entrypoint and Vite dependencies have been removed. Next uses src/app, next.config.ts and the PostCSS pipeline. Retained source harnesses still need the narrow ambient declarations in src/vite-env.d.ts; that file does not import Vite. The resource review uses REVIEW_URL and requires a Next production build. Some inherited browser scripts still target the earlier specimen architecture; their assertions need native-route coverage before they can establish migration readiness. Keep the source/license fixtures they exercise.
+## Work on the site
 
-To use a local API, copy .env.example to .env.local and set MCP_PROXY_ORIGIN=http://127.0.0.1:<service-port> plus NEXT_PUBLIC_MCP_URL=http://127.0.0.1:<service-port>/mcp. The proxy setting is server-only; NEXT_PUBLIC_* values are public build settings. Keep credentials out of public variables and files.
+| Change | Start in |
+| --- | --- |
+| Routes, metadata or server-rendered content | [src/app](src/app) |
+| Catalog filters, pagination or detail pages | [src/catalog](src/catalog) |
+| Layout, appearance or font loading | [src/site-theme](src/site-theme) and [theme selection](src/lib/theme-selection.ts) |
+| Public downloads or client examples | [public](public) and [the setup checks](scripts/check-agent-setup.mjs) |
 
-## Maintain and deploy
+A shared URL can set `?theme=kami&mode=dark`. Explicit choices override saved preferences. Use `theme=eidova-default` to reset the site. The catalog ID `default` belongs to a separate design. Preserve filters, focus and navigation when switching themes. [DESIGN.md](DESIGN.md) explains the interaction rules.
 
-The API and website are independent repositories. From the sibling MCP checkout, run:
+The MCP repository owns the original sources under `content/websites/<id>`. Regenerate the matching website and service artifacts together. Keep published revision directories immutable. The per-design `manifest.json` points to the current revision. Check a download against that revision's file hashes and keep its notices with it.
+
+## Verify a change
+
+Stop the development server before building in the same checkout. Install Chromium once for the browser tests.
 
 ```sh
-npm run sync:previews
-node scripts/sync-website-themes.mjs ../eidova-website
+npx playwright install chromium
+npm run test:unit
+npm run test:browser-fixtures
+npm run build
 ```
 
-The retained specimen source and src/previews/manifest.json preserve registry hashes and license history. They are separate from the new original-website pipeline. Keep original packages and notices intact during cleanup. Similarity is a review signal, and catalog scope remains all 452 identities.
+The build runs the catalog and TypeScript checks. For a local production walkthrough, run `npm run preview` and open [port 4173](http://127.0.0.1:4173). The [review guide](docs/REVIEW.md) covers the browser checks and their environment settings.
 
-Use Vercel's Next.js preset and npm run build. Next owns native routes and metadata; next.config.ts owns the MCP/resource/registry proxy and public artifact security headers. Coordinate the API endpoint and EIDOVA_WEBSITE_URL. A local migration is not a deployment. A Git push can trigger deployment; verify the matching commit's CI, live health, discovery, source downloads and rendered journeys before declaring a release.
+On Linux, [the production check](scripts/check-production.sh) starts its own copy of the finished build on port 5512, checks metadata and setup downloads, then stops it. Leave the build unchanged while it runs. CI keeps diagnostics under `.work/ci/`.
 
-## License
+Vercel builds this project as Next.js with `npm run build` and `.next` as the output directory. Verify the API before promoting a dependent website. The website's `/api/health` checks Next.js alone. Test the MCP connection and a resource download separately.
 
-MIT. [NOTICE.md](NOTICE.md) lists component, icon and font notices. Served notices live under public/licenses. Original resource licenses and external build or generation requirements remain with their source files.
+## License and credits
 
-## Author
+The website code uses the [MIT license](LICENSE). [NOTICE.md](NOTICE.md) and [public/licenses](public/licenses) cover bundled components, icons and fonts. Check each source package for its own terms before reusing artwork, typefaces or trademarks.
 
-Built by **Pranav PK** (`@pranav256`) — [Portfolio](https://pranav256.vercel.app) · [GitHub](https://github.com/pranav256)
+Built by [Pranav PK](https://pranav256.vercel.app) · [@pranav256](https://github.com/pranav256)
