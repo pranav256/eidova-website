@@ -71,13 +71,22 @@ for (const software of [false, true]) {
     try {
       const page = await context.newPage();
       const requests = [];
-      await page.route('https://image-readiness.test/seed.svg', route => {
+      await page.route('https://image-readiness.test/*.svg', route => {
         requests.push(route.request().url());
         return route.fulfill({ contentType: 'image/svg+xml', body: '<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"><path fill="#16a34a" d="M0 0h32v32H0z"/></svg>' });
       });
       await page.route('https://image-readiness.test/', route => route.fulfill({ contentType: 'text/html', body: '<!doctype html><title>Image readiness fixture</title>' }));
       await page.goto('https://image-readiness.test/');
-      await page.setContent('<style>body{margin:0}#rail{height:120px;width:180px;overflow:hidden}#spacer{height:4000px}.absent{display:none}</style><img id="loaded" width="32" height="32" src="https://image-readiness.test/seed.svg"><div class="absent"><img id="hidden" loading="lazy" width="32" height="32" src="https://image-readiness.test/seed.svg"></div><img id="own-hidden" class="absent" loading="lazy" width="32" height="32" src="https://image-readiness.test/seed.svg"><div id="rail"><div id="spacer"></div><img id="clipped" loading="lazy" width="32" height="32" src="https://image-readiness.test/seed.svg"></div><div style="height:5000px"></div>');
+      // Chromium can finish cached duplicates before a hidden lazy image becomes visible.
+      await page.setContent(`<style>body{margin:0}#rail{height:120px;width:180px;overflow:hidden}#spacer{height:4000px}.absent{display:none}</style>
+        <img id="loaded" width="32" height="32" src="/seed.svg">
+        <div class="absent">
+          <img loading="lazy" width="32" height="32" src="/seed.svg">
+          <img id="hidden" loading="lazy" width="32" height="32" src="/pending.svg">
+        </div>
+        <img id="own-hidden" class="absent" loading="lazy" width="32" height="32" src="/pending.svg">
+        <div id="rail"><div id="spacer"></div><img id="clipped" loading="lazy" width="32" height="32" src="/seed.svg"></div>
+        <div style="height:5000px"></div>`);
       await page.locator('#loaded').evaluate(image => image.decode());
       assert.equal(await page.locator('#hidden').evaluate(image => image.complete), false);
       assert.equal(await page.locator('#own-hidden').evaluate(image => image.complete), false);
@@ -87,7 +96,7 @@ for (const software of [false, true]) {
       await assertImagesDecoded(page);
       assert.deepEqual(await state(), before);
       assert.ok(screenshot.equals(await page.screenshot()), 'Original rendered pixels remain unchanged');
-      assert.ok(requests.length > 0, 'The original HTTP image route was fetched');
+      assert.deepEqual(new Set(requests.map(url => new URL(url).pathname)), new Set(['/seed.svg', '/pending.svg']));
       for (const image of await page.locator('img').all()) assert.deepEqual(await image.evaluate(element => {
         const canvas = document.createElement('canvas'); canvas.width = canvas.height = 32;
         const ctx = canvas.getContext('2d'); ctx.drawImage(element, 0, 0);

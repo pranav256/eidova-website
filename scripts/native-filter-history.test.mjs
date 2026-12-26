@@ -55,7 +55,13 @@ test('native GET form history restores URL filters after browser restoration wit
   let browser;
   try {
     for (const bfcache of [false, true]) {
-      browser = await chromium.launch({ ...browserLaunchOptions(), ...(bfcache ? { ignoreDefaultArgs: ['--disable-back-forward-cache'] } : {}) });
+      const options = browserLaunchOptions();
+      if (bfcache) {
+        // The headless shell does not restore pages from the back-forward cache.
+        if (!options.executablePath) options.channel ??= 'chromium';
+        options.ignoreDefaultArgs = ['--disable-back-forward-cache'];
+      }
+      browser = await chromium.launch(options);
       const context = await browser.newContext({ serviceWorkers: 'block' });
       try {
         const page = await context.newPage(), errors = [];
