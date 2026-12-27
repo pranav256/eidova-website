@@ -1,16 +1,13 @@
 'use client';
 
-import { useId, useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
+import { useId, useRef, useState, type ReactNode } from 'react';
 import { Button } from '../components/ui/button';
 import { Input } from '../components/ui/input';
 import { defaultThemeId, shareThemeHref, type ThemeAppearance } from '../lib/theme-selection';
+import { useHydrated } from '../lib/use-hydrated';
 import { useSiteTheme } from './SiteThemeProvider';
 import { ThemeNavigationLink } from './ThemeNavigation';
 import type { SiteTheme } from './types';
-
-// Server HTML can be visible before React can handle a theme action.
-const subscribe = () => () => {};
-const useHydrated = () => useSyncExternalStore(subscribe, () => true, () => false);
 
 export function ApplyThemeButton({ theme, children = 'Apply to website', className = '' }: { theme: SiteTheme | string; children?: ReactNode; className?: string }) {
   const { theme: current, readiness, applyTheme, pending } = useSiteTheme();
@@ -78,12 +75,12 @@ export function ThemeControls({ className = '' }: { className?: string }) {
     {error && <p className="site-theme-error" role="alert">{error}</p>}
     {result && !result.copied && <label className="site-theme-share">Design link<Input ref={shareInput} readOnly value={result.href} onFocus={event => event.currentTarget.select()} /></label>}
   </aside>;
-  if (theme.id !== defaultThemeId || error || pending) return controls;
-  return <details className="design-menu" name="site-menu">
+  return <details className="design-menu" name="site-menu" open={!!error}>
     <summary aria-label="Website design settings" title="Website design settings">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
         <circle cx="12" cy="12" r="9" /><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor" />
       </svg>
+      <span>Design settings</span>
     </summary>
     {controls}
   </details>;

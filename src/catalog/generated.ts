@@ -79,6 +79,7 @@ export function mergeGeneratedThemes(retained: readonly ThemeRecord[], value: un
     return {
       ...theme,
       title: entry.title,
+      category: siteTheme ? siteTheme.layout[0].toUpperCase() + siteTheme.layout.slice(1) : theme.category,
       description: entry.design.summary,
       concept: entry.concept,
       siteTheme: siteTheme ?? undefined,
@@ -132,5 +133,5 @@ export function mergeGeneratedThemes(retained: readonly ThemeRecord[], value: un
         })),
       },
     };
-  }).sort((a, b) => a.title.localeCompare(b.title) || a.id.localeCompare(b.id));
+  }).sort((a, b) => (a.concept?.name ?? a.title).localeCompare(b.concept?.name ?? b.title) || a.id.localeCompare(b.id));
 }

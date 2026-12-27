@@ -68,9 +68,9 @@ function fixture() {
     provenance: { license: 'MIT', references: [{ label: 'Retained source', href: '/resources?resource=example&resource-kind=websites' }] },
   };
   catalog = {
-    filters: { query: 'book', kind: 'website', category: 'Editorial', page: 2 },
+    filters: { query: 'book', category: 'Editorial', page: 2 },
     items: [theme], total: 60, totalCatalog: 452, first: 25, last: 48, pageCount: 3,
-    categories: ['Editorial'], counts: { website: 391, system: 61 },
+    categories: ['Editorial'],
   };
 }
 
@@ -86,7 +86,8 @@ test('server catalog links and native GET fields preserve appearance with search
   const next = new URL(links.find(link => link.props.rel === 'next').props.href, 'https://eidova.test');
   assert.equal(next.searchParams.get('page'), '3');
   assert.equal(next.searchParams.get('q'), 'book');
-  assert.equal(next.searchParams.get('kind'), 'website');
+  assert.equal(next.searchParams.has('kind'), false);
+  assert.ok(!rendered.some(node => node.props.name === 'kind'));
   assert.equal(next.searchParams.get('category'), 'Editorial');
   const fields = rendered.filter(node => node.type === 'input' && node.props.type === 'hidden');
   assert.deepEqual(Object.fromEntries(fields.map(node => [node.props.name, node.props.value])), searchParams);
@@ -211,8 +212,9 @@ function mountProvider(href, initialTheme, initialAppearance, resolveSiteTheme =
     requestAnimationFrame: () => {},
     require(name) {
       if (name === 'react/jsx-runtime') return { jsx: element, jsxs: element };
+      if (name === '../lib/use-hydrated') return { useHydrated: () => true };
       if (name === 'react') return {
-        useId: () => 'appearance', useSyncExternalStore: (_, snapshot) => snapshot(),
+        useId: () => 'appearance',
         createContext: () => ({ Provider(props) { value = props.value; return props.children; } }),
         useState(initial) { const index = stateCursor++; if (!(index in states)) states[index] = initial; return [states[index], next => { states[index] = typeof next === 'function' ? next(states[index]) : next; }]; },
         useRef(initial) { const index = refCursor++; return refs[index] ??= { current: initial }; },

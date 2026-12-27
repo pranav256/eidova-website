@@ -17,7 +17,7 @@ test('every original website and palette identity appears exactly once across or
   assert.equal(expected.size, 452);
   assert.equal(records.length, 452);
   const first = paginateThemes(records);
-  assert.deepEqual(first.counts, { website: 391, system: 61 });
+  assert.equal(first.total, expected.size);
   assert.equal(first.items.length, THEME_PAGE_SIZE);
   const visited = Array.from({ length: first.pageCount }, (_, index) => paginateThemes(records, { page: index + 1 })).flatMap(page => page.items.map(theme => theme.id));
   assert.equal(visited.length, expected.size);
@@ -67,26 +67,37 @@ test('registry-only kits expose their actual source index, CSS and component sou
   }
 });
 
-test('search, source filtering, empty results and out-of-range pages remain bounded', () => {
+test('search, empty results and out-of-range pages remain bounded', () => {
   const exact = paginateThemes(records, { query: 'recent-i50sj5g' });
   assert.equal(exact.total, 1);
   assert.equal(exact.items[0].id, 'recent-i50sj5g');
-  const systems = paginateThemes(records, { kind: 'system', page: 99999 });
-  assert.equal(systems.total, 61);
-  assert.equal(systems.filters.page, 3);
-  assert.equal(systems.items.length, 13);
-  assert.ok(systems.items.every(theme => theme.kind === 'system'));
+  const last = paginateThemes(records, { page: 99999 });
+  assert.equal(last.filters.page, 19);
+  assert.equal(last.items.length, 20);
   const empty = paginateThemes(records, { query: 'no-entry-with-this-name-93cb', page: 9 });
   assert.deepEqual([empty.total, empty.first, empty.last, empty.filters.page], [0, 0, 0, 1]);
 });
 
-test('original website concepts are searchable without changing category, kind or all-term filtering', () => {
+test('the catalog mixes all projects by name, even on old source links', () => {
+  const current = mergeGeneratedThemes(records, generated);
+  const names = current.map(theme => theme.concept!.name);
+  assert.deepEqual(names, [...names].sort((a, b) => a.localeCompare(b)));
+  for (const kind of ['system', 'website']) {
+    const page = paginateThemes(current, parseThemeFilters({ kind }));
+    assert.equal(page.total, 452);
+    assert.deepEqual(new Set(page.items.map(t => t.kind)), new Set(['website', 'system']));
+    assert.deepEqual(page.categories, ['Atlas', 'Editorial', 'Studio']);
+    assert.equal(themeListingHref(page.filters), '/themes');
+  }
+});
+
+test('original website concepts are searchable with layout and all-term filtering', () => {
   const current = mergeGeneratedThemes(records, generated);
   for (const [id, query] of [['airbnb', 'Nearbank'], ['ant', 'Spindle Street Makerspace'], ['apple', 'Luma Arc']]) {
     const theme = current.find(theme => theme.id === id)!;
     assert.ok(paginateThemes(current, { query }).items.some(result => result.id === id), query);
-    assert.ok(paginateThemes(current, { query: query.toUpperCase(), category: theme.category, kind: theme.kind }).items.some(result => result.id === id), query);
-    assert.equal(paginateThemes(current, { query, kind: theme.kind === 'system' ? 'website' : 'system' }).total, 0);
+    assert.ok(paginateThemes(current, { query: query.toUpperCase(), category: theme.category }).items.some(result => result.id === id), query);
+    assert.ok(!paginateThemes(current, { query, category: theme.category === 'Atlas' ? 'Studio' : 'Atlas' }).items.some(result => result.id === id));
     assert.equal(paginateThemes(current, { query: `${query} no-such-concept-93cb` }).total, 0);
   }
   const theme = current.find(theme => theme.id === 'airbnb')!;
@@ -112,7 +123,7 @@ test('non-word search queries do not silently return the full catalog', () => {
 
 test('canonical catalog links retain content filters and exclude appearance and arbitrary query parameters', () => {
   const filters = parseThemeFilters({ page: ['2', '3'], q: '  aurora  ', kind: 'system', theme: 'cosmic', mode: 'dark', 'page-theme': 'kami', arbitrary: 'value' });
-  assert.equal(themeListingHref(filters), '/themes?q=aurora&kind=system&page=2');
+  assert.equal(themeListingHref(filters), '/themes?q=aurora&page=2');
   assert.equal(themeListingHref(parseThemeFilters({ page: '1', theme: 'airbnb' })), '/themes');
   assert.equal(themeListingHref(parseThemeFilters({ page: '-4', kind: 'unknown' })), '/themes');
   assert.equal(themeDetailHref('template-html-ppt-aurora'), '/themes/template-html-ppt-aurora');

@@ -3,6 +3,9 @@
 import { useState } from 'react';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { Button } from '../components/ui/button';
+import { defaultThemeId } from '../lib/theme-selection';
+import { useSiteTheme } from '../site-theme/SiteThemeProvider';
+import { ThemeNavigationLink } from '../site-theme/ThemeNavigation';
 
 const studies = [
   ['Orbit', 'A twisted ribbon drawn with red elliptical lines'],
@@ -11,6 +14,24 @@ const studies = [
 ] as const;
 
 export function PrintStudy() {
+  const { theme } = useSiteTheme();
+  const [missing, setMissing] = useState('');
+  if (theme.id === defaultThemeId || missing === theme.revision) return <GeometricStudies />;
+
+  const radio = theme.id === 'arc';
+  return <ThemeNavigationLink className="theme-wall" href={'/themes/' + theme.id}>
+    <img src={radio ? '/featured/lowline-radio.webp' : '/theme-covers/' + theme.revision + '.webp'}
+      alt={radio ? 'A radio tower above a mountain lake at sunset' : ''} width={640} height={radio ? 533 : 400}
+      ref={image => {
+        // A failed server-rendered cover can fire its error before hydration.
+        if (image?.complete && !image.naturalWidth) setMissing(theme.revision);
+      }}
+      onError={() => setMissing(theme.revision)} />
+    <span className="home-cover-caption">{radio ? 'Lowline Radio' : theme.title} <span aria-hidden="true">↗</span></span>
+  </ThemeNavigationLink>;
+}
+
+function GeometricStudies() {
   const [index, setIndex] = useState(0);
   const [name, description] = studies[index];
   const turn = (delta: number) => setIndex(old => (old + delta + studies.length) % studies.length);

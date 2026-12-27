@@ -40,7 +40,12 @@ function retainedScreenshot(theme: ThemeRecord): ThemeScreenshot[] {
 
 export function getThemeCatalog(filters: Partial<ThemeFilters> = {}) {
   const page = paginateThemes(currentCatalog().records, filters);
-  return { ...page, items: page.items.map(withScreenshots) };
+  return { ...page, items: page.items.map(theme => {
+    const { revision, screenshots } = theme.implementation;
+    if (!revision) return withScreenshots(theme);
+    const coverHref = '/theme-covers/' + revision + '.webp';
+    return !screenshots.length && existsSync(join(process.cwd(), 'public', coverHref)) ? { ...theme, coverHref } : theme;
+  }) };
 }
 
 export function getTheme(id: string): ThemeRecord | undefined {

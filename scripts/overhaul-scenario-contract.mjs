@@ -143,6 +143,7 @@ export function candidateScenarios(index, ids, candidatePin) {
         { selector: 'section[aria-labelledby="theme-character-heading"]', sameAs: detailCopyCapture },
         { selector: '.site-theme-header > header', kind: 'layout', capture: afterLayoutCapture, differentFrom: defaultLayoutCapture },
       ] },
+      { name: 'open-design-settings', action: 'click', selector: '.design-menu summary', checks: [{ selector: '.site-theme-current', text: 'Dithered' }] },
       { name: 'change-native-theme-appearance', action: 'select', selector: '.site-theme-appearance select', value: 'dark', checks: [
         { selector: '.site-theme-frame', attribute: 'data-appearance', value: 'dark' },
         ...theme('dithered', ditheredRevision),
@@ -150,15 +151,16 @@ export function candidateScenarios(index, ids, candidatePin) {
       ] },
       { name: 'navigate-to-docs-with-selection', action: 'click', selector: '.site-theme-footer nav[aria-label="Explore"] ' + nativeLinkSelector('/docs'), checks: [
         { path: '/docs', selector: 'h1', text: 'The manual.' },
-        { selector: '.site-theme-current', text: 'Dithered' },
+        { selector: '.design-menu', open: false },
         ...theme('dithered', ditheredRevision),
         { selector: '.site-theme-frame', attribute: 'data-theme-readiness', value: 'ready' },
         { selector: '.site-theme-frame', attribute: 'data-appearance', value: 'dark' },
       ] },
       { name: 'capture-docs-content', action: 'inspect', checks: [{ selector: '#main-content', capture: 'native-docs-copy' }] },
-      { name: 'reload-docs-with-selected-revision', action: 'reload', checks: [{ selector: 'h1', text: 'The manual.' }, { selector: '.site-theme-current', text: 'Dithered' }, ...theme('dithered', ditheredRevision), { selector: '.site-theme-frame', attribute: 'data-theme-readiness', value: 'ready' }, { selector: '.site-theme-frame', attribute: 'data-appearance', value: 'dark' }] },
-      { name: 'history-back-to-themed-detail', action: 'back', checks: [{ path: '/themes/dithered', selector: 'h1', text: 'Dithered' }, { selector: '.site-theme-current', text: 'Dithered' }, ...theme('dithered', ditheredRevision), { selector: '.site-theme-frame', attribute: 'data-theme-readiness', value: 'ready' }, { selector: '.site-theme-frame', attribute: 'data-appearance', value: 'dark' }] },
-      { name: 'history-forward-to-themed-docs', action: 'forward', checks: [{ path: '/docs', selector: 'h1', text: 'The manual.' }, { selector: '.site-theme-current', text: 'Dithered' }, ...theme('dithered', ditheredRevision), { selector: '.site-theme-frame', attribute: 'data-theme-readiness', value: 'ready' }, { selector: '.site-theme-frame', attribute: 'data-appearance', value: 'dark' }] },
+      { name: 'reload-docs-with-selected-revision', action: 'reload', checks: [{ selector: 'h1', text: 'The manual.' }, { selector: '.design-menu', open: false }, ...theme('dithered', ditheredRevision), { selector: '.site-theme-frame', attribute: 'data-theme-readiness', value: 'ready' }, { selector: '.site-theme-frame', attribute: 'data-appearance', value: 'dark' }] },
+      { name: 'history-back-to-themed-detail', action: 'back', checks: [{ path: '/themes/dithered', selector: 'h1', text: 'Dithered' }, { selector: '.design-menu', open: false }, ...theme('dithered', ditheredRevision), { selector: '.site-theme-frame', attribute: 'data-theme-readiness', value: 'ready' }, { selector: '.site-theme-frame', attribute: 'data-appearance', value: 'dark' }] },
+      { name: 'history-forward-to-themed-docs', action: 'forward', checks: [{ path: '/docs', selector: 'h1', text: 'The manual.' }, { selector: '.design-menu', open: false }, ...theme('dithered', ditheredRevision), { selector: '.site-theme-frame', attribute: 'data-theme-readiness', value: 'ready' }, { selector: '.site-theme-frame', attribute: 'data-appearance', value: 'dark' }] },
+      { name: 'open-settings-on-docs', action: 'click', selector: '.design-menu summary', checks: [{ selector: '.site-theme-current', text: 'Dithered' }] },
       { name: 'reset-through-global-theme-controls', action: 'click', selector: 'button.site-theme-button:has-text("Reset website design")', checks: [
         ...theme('eidova-default'),
         { selector: '.site-theme-frame', attribute: 'data-theme-revision', value: '1' },

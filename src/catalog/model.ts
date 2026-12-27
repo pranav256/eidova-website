@@ -3,7 +3,7 @@ import type { SiteTheme } from '../site-theme/types';
 export const THEME_PAGE_SIZE = 24;
 
 type ThemeKind = 'website' | 'system';
-export type ThemeFilters = { page: number; query: string; kind: 'all' | ThemeKind; category: string };
+export type ThemeFilters = { page: number; query: string; category: string };
 export type ThemeSearchParams = Record<string, string | string[] | undefined>;
 export type ThemeScreenshot = {
   url: string;
@@ -34,6 +34,7 @@ export type ThemeRecord = {
   sourceUri: string;
   sourceHref: string;
   previewHref?: string;
+  coverHref?: string;
   downloadHref?: string;
   fileCount?: number;
   entrypoint: string;
@@ -79,7 +80,6 @@ export type ThemeCatalogPage = {
   first: number;
   last: number;
   categories: string[];
-  counts: Record<ThemeKind, number>;
 };
 
 const firstValue = (value: string | string[] | undefined) => Array.isArray(value) ? value[0] : value;
@@ -87,11 +87,9 @@ const firstValue = (value: string | string[] | undefined) => Array.isArray(value
 export function parseThemeFilters(params: ThemeSearchParams = {}): ThemeFilters {
   const value = firstValue(params.page) ?? '1';
   const page = /^\d{1,5}$/.test(value) ? Math.max(1, Number(value)) : 1;
-  const kind = firstValue(params.kind);
   return {
     page,
     query: (firstValue(params.q) ?? '').trim().slice(0, 200),
-    kind: kind === 'website' || kind === 'system' ? kind : 'all',
     category: (firstValue(params.category) ?? '').trim().slice(0, 120),
   };
 }
@@ -99,7 +97,6 @@ export function parseThemeFilters(params: ThemeSearchParams = {}): ThemeFilters 
 export function themeListingHref(filters: Partial<ThemeFilters> = {}) {
   const params = new URLSearchParams();
   if (filters.query) params.set('q', filters.query);
-  if (filters.kind && filters.kind !== 'all') params.set('kind', filters.kind);
   if (filters.category) params.set('category', filters.category);
   if (filters.page && filters.page > 1) params.set('page', String(filters.page));
   return '/themes' + (params.size ? '?' + params.toString() : '');
@@ -115,13 +112,11 @@ export function paginateThemes(records: readonly ThemeRecord[], input: Partial<T
   const filters: ThemeFilters = {
     page: Number.isSafeInteger(page) && page > 0 ? page : 1,
     query: (input.query ?? '').trim().slice(0, 200),
-    kind: input.kind === 'website' || input.kind === 'system' ? input.kind : 'all',
     category: categories.includes(input.category ?? '') ? input.category! : '',
   };
   const terms = filters.query.toLocaleLowerCase().match(/[\p{L}\p{N}]+/gu) ?? [];
   const matches = records.filter(theme => {
     if (filters.query && terms.length === 0) return false;
-    if (filters.kind !== 'all' && theme.kind !== filters.kind) return false;
     if (filters.category && theme.category !== filters.category) return false;
     if (!terms.length) return true;
     const text = [theme.id, theme.title, theme.description, theme.category, theme.concept?.name, theme.concept?.audience, theme.concept?.purpose, theme.concept?.primaryAction, ...theme.design.useCases].join(' ').toLocaleLowerCase();
@@ -140,9 +135,5 @@ export function paginateThemes(records: readonly ThemeRecord[], input: Partial<T
     first: items.length ? offset + 1 : 0,
     last: offset + items.length,
     categories,
-    counts: {
-      website: records.filter(theme => theme.kind === 'website').length,
-      system: records.filter(theme => theme.kind === 'system').length,
-    },
   };
 }

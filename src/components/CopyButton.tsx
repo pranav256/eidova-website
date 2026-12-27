@@ -1,9 +1,11 @@
 import { useEffect, useState } from 'react';
 import { Check, Copy } from 'lucide-react';
 import { Button } from './ui/button';
+import { useHydrated } from '../lib/use-hydrated';
 
 export function CopyButton({ value, children, variant = 'default' }: { value: string; children: string; variant?: 'default' | 'outline' }) {
   const [status, setStatus] = useState<'idle' | 'copied' | 'error'>('idle');
+  const hydrated = useHydrated();
   useEffect(() => {
     setStatus('idle');
   }, [value]);
@@ -17,7 +19,7 @@ export function CopyButton({ value, children, variant = 'default' }: { value: st
     catch { setStatus('error'); }
   }
   return <div className="copy-action">
-    <Button type="button" variant={variant} onClick={copy}>{status === 'copied' ? 'Copied' : children}{status === 'copied' ? <Check aria-hidden="true" /> : <Copy aria-hidden="true" />}</Button>
+    <Button type="button" variant={variant} disabled={!hydrated} onClick={copy}>{status === 'copied' ? 'Copied' : children}{status === 'copied' ? <Check aria-hidden="true" /> : <Copy aria-hidden="true" />}</Button>
     <span role="status" className="copy-feedback">{status === 'error' ? 'Select the text and copy it manually.' : status === 'copied' ? 'Copied to clipboard.' : ''}</span>
   </div>;
 }

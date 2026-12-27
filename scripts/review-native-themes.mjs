@@ -50,6 +50,39 @@ try {
   const page = await context.newPage();
   page.on('pageerror', error => errors.push(error.message));
 
+  await page.setViewportSize({ width: 954, height: 702 });
+  await page.goto(origin + '/themes?theme=draft-tallymark&mode=light&kind=system');
+  await expectTheme(page, 'draft-tallymark', 'light');
+  const contrast = await page.getByText('Theme catalog / 452 themes', { exact: true }).evaluate(label => {
+    function luminance(color) {
+      const [r, g, b] = color.match(/[0-9.]+/g).map(channel => {
+        const value = Number(channel) / 255;
+        return value <= .04045 ? value / 12.92 : ((value + .055) / 1.055) ** 2.4;
+      });
+      return .2126 * r + .7152 * g + .0722 * b;
+    }
+    const ink = luminance(getComputedStyle(label).color);
+    const paper = luminance(getComputedStyle(label.closest('.site-theme-frame')).backgroundColor);
+    return (Math.max(ink, paper) + .05) / (Math.min(ink, paper) + .05);
+  });
+  assert.ok(contrast >= 4.5, 'The small Tallymark label stays readable in light mode.');
+  await expect(page.getByText('1–24 of 452 themes', { exact: true })).toBeVisible();
+  await expect(page.locator('main [name=kind]')).toHaveCount(0);
+  await expect(page.locator('main figure img')).toHaveCount(24);
+  const groups = page.locator('.footer-top nav');
+  await expect(groups).toHaveCount(3);
+  const footerRoutes = await page.locator('footer a').evaluateAll(links => links
+    .filter(link => link.origin === location.origin && !link.pathname.includes('.'))
+    .map(link => link.pathname).sort());
+  assert.deepEqual(footerRoutes, ['/', '/docs', '/playground', '/resources', '/setup', '/themes']);
+  for (const nav of await groups.all()) {
+    await expect(nav.getByRole('listitem')).toHaveCount(3);
+    const title = await nav.getByRole('heading').boundingBox();
+    const list = await nav.getByRole('list').boundingBox();
+    assert.ok(list.y >= title.y + title.height && Math.abs(list.x - title.x) < 1, 'Footer links sit below their heading.');
+  }
+  await page.setViewportSize({ width: 1440, height: 960 });
+
   await page.goto(origin + '/themes?theme=draft-prism-meadow&mode=dark', { waitUntil: 'networkidle' });
   await expect(page.getByRole('heading', { level: 1, name: 'Find a theme for your website.' })).toBeVisible();
   await expectTheme(page, 'draft-prism-meadow', 'dark');
@@ -100,8 +133,14 @@ try {
   await expect(asset).toHaveCount(0);
   await page.goForward();
   await expectTheme(page, selected.id, 'system');
+  const settings = page.locator('.design-menu summary');
+  await expect(page.locator('.site-theme-controls')).toBeHidden();
+  await settings.press('Enter');
   await page.getByRole('combobox', { name: 'Appearance', exact: true }).selectOption('light');
   await expectTheme(page, selected.id, 'light');
+  await page.keyboard.press('Escape');
+  await expect(settings).toBeFocused();
+  await expect(page.locator('.site-theme-controls')).toBeHidden();
   await page.goto(origin + '/playground?preview=' + selected.id, { waitUntil: 'networkidle' });
   await expectTheme(page, selected.id, 'light');
 
@@ -111,6 +150,7 @@ try {
   await expect(page.getByRole('heading', { level: 1, name: 'The manual.', exact: true })).toBeVisible();
   await page.reload({ waitUntil: 'networkidle' });
   await expectTheme(page, selected.id, 'light');
+  await settings.click();
   await page.getByRole('button', { name: 'Reset website design', exact: true }).click();
   await expectTheme(page, 'eidova-default', 'light');
   await expect(asset).toHaveCount(0);
@@ -124,6 +164,45 @@ try {
     await expect(page.locator('#connect')).toBeVisible();
     await page.locator('.home-actions a[href="#connect"]').click();
     await expect(page.getByRole('link', { name: 'Read the setup guide' })).toBeInViewport();
+  }
+
+  await page.goto(origin + '/themes/draft-tallymark?theme=draft-baseline-clickhouse&mode=dark');
+  await expectTheme(page, 'draft-baseline-clickhouse', 'dark');
+  const apply = page.getByRole('button', { name: 'Apply to website', exact: true });
+  await expect(apply).toBeEnabled();
+  assert.ok((await apply.boundingBox()).width >= 100, 'The Apply action has room for its label.');
+  await apply.click();
+  await expectTheme(page, 'draft-tallymark', 'dark');
+  await expect(page.locator('.site-theme-controls')).toBeHidden();
+  for (const [id, width] of [['draft-tallymark', 390], ['draft-tallymark', 1440], ['replicate', 1440], ['draft-cartridge-shelf', 1440]]) {
+    await page.setViewportSize({ width, height: 844 });
+    await page.goto(origin + '/?theme=' + id + '&mode=dark');
+    await expectTheme(page, id, 'dark');
+    await page.evaluate(() => document.fonts.ready);
+    const controls = page.locator('.site-theme-controls');
+    await expect(controls).toBeHidden();
+    const title = page.locator('#hero-title');
+    await expect(title).toBeInViewport();
+    const before = await title.boundingBox();
+    assert.ok(before.y + before.height <= (await page.locator('#collection-title').boundingBox()).y);
+    await settings.click();
+    await expect(controls).toBeInViewport({ ratio: 1 });
+    assert.deepEqual(await title.boundingBox(), before, 'Opening design settings leaves the page in place.');
+    await page.keyboard.press('Escape');
+    await expect(settings).toBeFocused();
+  }
+
+  for (const [route, id, selector] of [
+    ['/docs', 'recent-a85mqyr', '.docs-content'],
+    ['/resources', 'draft-baseline-framer', '.resource-record > div'],
+    ['/themes', 'linear-quality', 'section[aria-label="Theme catalog"] li h2'],
+  ]) {
+    await page.setViewportSize({ width: 1100, height: 844 });
+    await page.goto(origin + route + '?theme=' + id + '&mode=dark');
+    await expectTheme(page, id, 'dark');
+    const widths = await page.locator(selector).evaluateAll(nodes => nodes.map(node => node.clientWidth));
+    assert.ok(widths.length && Math.min(...widths) >= 140, id + ' leaves readable room for ' + selector);
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth));
   }
 
   const reader = entries.find(entry => entry.id === 'claude');

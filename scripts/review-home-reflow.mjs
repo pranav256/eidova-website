@@ -19,7 +19,7 @@ try {
       await expect(frame).toHaveAttribute('data-theme-readiness', 'ready');
       await expect(frame).toHaveAttribute('data-site-theme', theme);
       await expect(frame).toHaveCSS('color-scheme', mode);
-      for (const [width, root] of [[1440, 16], [390, 16], [390, 32], [320, 32]]) {
+      for (const [width, root] of [[1728, 16], [1440, 16], [1246, 16], [954, 16], [390, 16], [390, 32], [320, 32]]) {
         await page.setViewportSize({ width, height: 844 });
         await page.evaluate(size => { document.documentElement.style.fontSize = size + 'px'; }, root);
         await prepareLazyImages(page);
@@ -32,19 +32,28 @@ try {
             const lines = range.getClientRects(), box = node.parentElement.getBoundingClientRect();
             return lines.length !== 1 || lines[0].left < box.left - 1 || lines[0].right > box.right + 1;
           }).map(node => node.textContent);
-          const images = [...document.querySelectorAll('.theme-wall-track img')].filter(img => img.getClientRects().length);
-          const wall = document.querySelector('.theme-wall').getBoundingClientRect();
-          const cropped = images.some(img => img.getBoundingClientRect().bottom > wall.bottom + 1);
-          return { count: values.length, split, images: images.length, cropped, overflow: document.documentElement.scrollWidth > innerWidth };
+          const image = document.querySelector('.theme-wall img');
+          const bounds = image?.getBoundingClientRect();
+          const cropped = image && (!bounds.width || bounds.bottom > image.parentElement.getBoundingClientRect().bottom + 1);
+          const repeated = image && [...document.querySelectorAll('#collection img')].some(img => img.src === image.src);
+          const cover = image?.getAttribute('src');
+          return { count: values.length, split, cover, cropped, repeated, overflow: document.documentElement.scrollWidth > innerWidth };
         });
         cases++;
-        const strip = theme === 'beam-custom' || theme === 'draft-deepsec-lab';
-        if (result.count !== 3 || result.split.length || result.overflow || (strip && result.images !== (width <= 768 ? 3 : 5)) || (theme === 'arc' && (result.images !== 3 || result.cropped))) {
+        if (result.count !== 3 || result.split.length || result.overflow || result.cropped || result.repeated || (theme !== 'eidova-default' && !result.cover)) {
           failures.push({ theme, mode, width, root, ...result });
         }
       }
     } finally { await context.close(); }
   }
+  const fallback = await browser.newPage({ baseURL: origin, viewport: { width: 954, height: 702 } });
+  await fallback.route('**/theme-covers/*.webp', route => route.abort());
+  await fallback.goto('/?theme=draft-tallymark&mode=dark');
+  await expect(fallback.locator('.site-theme-frame')).toHaveAttribute('data-site-theme', 'draft-tallymark');
+  await expect(fallback.locator('.theme-wall')).toHaveCount(0);
+  await fallback.getByRole('button', { name: 'Next study' }).click();
+  await expect(fallback.locator('.print-study figcaption')).toContainText('Fold');
+  await fallback.close();
 } finally { await browser.close(); }
 console.log(JSON.stringify({ buildId, cases, failures }));
 assert.equal(failures.length, 0);

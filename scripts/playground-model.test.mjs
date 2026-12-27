@@ -81,8 +81,10 @@ test('the isolated preview bundles only font files used by its theme', async () 
   assert.equal((html.match(/@font-face/g) ?? []).length, 5);
   assert.match(html, /src:url\('data:font\/woff2;base64,/);
   assert.doesNotMatch(html, /src:url\(['"]?\/(?:node_modules|assets)\//);
-  const geistTokens = previewTokens('glassmorphic-dark', 'light');
-  assert.equal((await loadThemeFonts(geistTokens)).key, 'Geist|JetBrains Mono Variable');
+  const geistFonts = await loadThemeFonts(previewTokens('glassmorphic-dark', 'light'));
+  assert.equal(geistFonts.key, 'Geist|JetBrains Mono Variable');
+  const mono = readFileSync(new URL('../node_modules/@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2', import.meta.url));
+  assert.ok(geistFonts.css.includes(`font-family:'JetBrains Mono Variable';font-style:normal;font-weight:100 800;font-display:swap;src:url('data:font/woff2;base64,${mono.toString('base64')}')`));
 });
 
 test('all modules keep native interactions, escaping and selected semantic surfaces', async () => {
@@ -176,10 +178,9 @@ test('offline rendered playground typography and keyboard interactions', { skip:
         const tokens = { ...palette.tokens, ...palette.siteOverrides, ...(fixture === 'newsreader' ? { '--font-sans': '"Newsreader Variable", serif', '--font-display': '"Newsreader Variable", serif' } : {}) };
         const fonts = await loadThemeFonts(tokens);
         if (fixture === 'default') {
-          assert.ok(fonts.key.includes('Geist'));
-          assert.ok(fonts.key.includes('JetBrains Mono Variable'));
-          const bytes = await fs.readFile(new URL('../node_modules/@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2', import.meta.url));
-          assert.ok(fonts.css.includes(`font-family:'JetBrains Mono Variable';font-style:normal;font-weight:100 800;font-display:swap;src:url('data:font/woff2;base64,${bytes.toString('base64')}')`));
+          assert.equal(fonts.key, 'Inter');
+          const bytes = await fs.readFile(new URL('../node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2', import.meta.url));
+          assert.ok(fonts.css.includes(`font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url('data:font/woff2;base64,${bytes.toString('base64')}')`));
         } else for (const style of ['normal', 'italic']) {
           const bytes = await fs.readFile(new URL(`../node_modules/@fontsource-variable/newsreader/files/newsreader-latin-wght-${style}.woff2`, import.meta.url));
           assert.ok(fonts.css.includes(`font-family:'Newsreader Variable';font-style:${style};font-weight:200 800;font-display:swap;src:url('data:font/woff2;base64,${bytes.toString('base64')}')`), style + ': use exact declared font bytes.');
@@ -189,7 +190,7 @@ test('offline rendered playground typography and keyboard interactions', { skip:
         await expect(page.locator('.block')).toHaveCount(8);
         if (fixture === 'newsreader') await page.locator('.block h2').first().evaluate(node => { node.style.fontStyle = 'italic'; });
         const fontEvidence = await page.evaluate(async ({ fixture, tokens }) => {
-          const family = fixture === 'default' ? 'JetBrains Mono Variable' : 'Newsreader Variable';
+          const family = fixture === 'default' ? 'Inter' : 'Newsreader Variable';
           await document.fonts.load(`400 14px "${family}"`);
           if (fixture === 'newsreader') await document.fonts.load(`italic 600 17px "${family}"`);
           await document.fonts.ready;
@@ -198,7 +199,8 @@ test('offline rendered playground typography and keyboard interactions', { skip:
         for (const [key, value] of Object.entries(tokens).filter(([key]) => key.startsWith('--font-'))) assert.equal(fontEvidence.tokens[key], value);
         assert.equal(fontEvidence.colorScheme, mode);
         assert.ok(fontEvidence.faces.some(face => face.style === 'normal' && face.status === 'loaded'));
-        if (fixture === 'newsreader') {
+        if (fixture === 'default') assert.match(fontEvidence.body, /^Inter,/);
+        else {
           assert.match(fontEvidence.body, /Newsreader Variable/);
           assert.equal(fontEvidence.headingStyle, 'italic');
           assert.ok(fontEvidence.faces.some(face => face.style === 'italic' && face.status === 'loaded'));
@@ -235,7 +237,7 @@ test('offline rendered playground typography and keyboard interactions', { skip:
         await expect(dialog.getByRole('button', { name: 'Looks good', exact: true })).toBeFocused();
         await capture(page, fixture + '-dialog-' + mode, true);
         await page.keyboard.press('Escape'); await expect(dialog).toBeHidden(); await expect(opener).toBeFocused();
-        report.views.push({ fixture, mode, width, htmlSha256: hash(html), fontEvidence, defaultMonoFaceExplicitlyLoaded: fixture === 'default', keyboardFormAndDialog: true });
+        report.views.push({ fixture, mode, width, htmlSha256: hash(html), fontEvidence, keyboardFormAndDialog: true });
         assert.deepEqual(report.networkRequests, []);
         assert.deepEqual(report.errors, []);
       } finally { await context.close(); }

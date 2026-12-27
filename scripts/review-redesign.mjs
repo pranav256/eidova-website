@@ -107,6 +107,7 @@ async function reviewViews() {
 
 async function checkSetup(page) {
   const clients = page.getByRole('group', { name: 'Client', exact: true });
+  await expect(button(clients, 'Claude Code')).toBeEnabled();
   for (const name of ['Claude Code', 'Codex', 'OpenCode', 'Cursor', 'VS Code', 'Server URL']) {
     const client = button(clients, name);
     if (name === 'Claude Code') await client.press('Enter');
@@ -176,12 +177,15 @@ async function checkPlayground(page) {
   await button(page, 'Apply to website').press('Enter');
   await checkTheme(page, 'light', selected.id);
   await checkFonts(page, 'Inter', 'Georgia');
+  await page.locator('.design-menu summary').click();
   await page.getByRole('combobox', { name: 'Appearance' }).selectOption('dark');
   await checkTheme(page, 'dark', selected.id);
+  await page.locator('.design-menu summary').press('Escape');
   await link(page.getByRole('navigation', { name: 'Main navigation' }), 'Docs').click();
   await checkRoute(page, '/docs');
   await checkTheme(page, 'dark', selected.id);
   await expect(page.getByLabel('Starter prompt', { exact: true })).toContainText(selected.id);
+  await page.locator('.design-menu summary').click();
   await button(page, 'Reset website design').click();
   await checkTheme(page, 'dark');
 }
@@ -283,6 +287,8 @@ async function checkNoScript() {
     else if (route === '/playground') await link(page, 'Open the complete theme catalog').press('Enter');
     else {
       await expect(page.getByLabel('Codex setup')).toContainText(endpoint);
+      await expect(button(page, 'Claude Code')).toBeDisabled();
+      await expect(button(page, 'Copy Codex command')).toBeDisabled();
       await expect(link(page, 'downloadable client configurations')).toHaveAttribute('href', '/llms.txt');
     }
   }

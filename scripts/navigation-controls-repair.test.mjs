@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -28,12 +28,22 @@ function load(path) {
       if (name.endsWith('/components/ui/input')) return { Input: props => React.createElement('input', props) };
       if (!name.startsWith('.')) return require(name);
       const target = resolve(dirname(path), name);
-      return load(target + (name.endsWith('theme-selection') ? '.ts' : '.tsx'));
+      return load(target + (existsSync(target + '.ts') ? '.ts' : '.tsx'));
     },
   });
   cache.set(path, exports);
   return exports;
 }
+
+test('applying a theme keeps settings in a closed menu, including while another theme loads', () => {
+  const { ThemeControls } = load(resolve(root, 'site-theme/ThemeControls.tsx'));
+  for (const pending of [null, 'artistic']) {
+    selection = { theme: { id: 'draft-tallymark', title: 'Tallymark' }, appearance: 'system', pending };
+    const html = renderToStaticMarkup(React.createElement(ThemeControls));
+    assert.match(html, /<details class="design-menu" name="site-menu"><summary aria-label="Website design settings"/);
+    assert.match(html, /<[/]summary><aside[^>]+>.*Reset website design.*<[/]aside><[/]details>/);
+  }
+});
 
 test('design-controls catalog link renders the current appearance in server HTML and follows apply/reset state', () => {
   const { ThemeControls } = load(resolve(root, 'site-theme/ThemeControls.tsx'));

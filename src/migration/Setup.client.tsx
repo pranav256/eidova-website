@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { Button } from '../components/ui/button';
 import { CopyButton } from '../components/CopyButton';
+import { useHydrated } from '../lib/use-hydrated';
 
 export function Setup({ endpoint }: { endpoint: string }) {
   const clients = [
@@ -14,9 +15,10 @@ export function Setup({ endpoint }: { endpoint: string }) {
     { name: 'Server URL', instructions: 'Choose HTTP (sometimes called Streamable HTTP) in your client and paste this URL.', value: endpoint, copy: 'Copy server URL' },
   ];
   const [clientIndex, setClientIndex] = useState(0);
+  const hydrated = useHydrated();
   const client = clients[clientIndex];
   return <div className="docs-command quick-start migration-setup">
-    <fieldset className="quick-start-clients">
+    <fieldset className="quick-start-clients" disabled={!hydrated}>
       <legend className="sr-only">Client</legend>
       <div>{clients.map((option, index) => (
         <Button key={option.name} type="button" variant="ghost" aria-pressed={clientIndex === index} onClick={() => setClientIndex(index)}>

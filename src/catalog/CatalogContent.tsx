@@ -7,20 +7,12 @@ import type { ThemeNavigationParams } from '../lib/theme-selection';
 import { themeDetailHref, themeListingHref, type ThemeCatalogPage, type ThemeRecord, type ThemeScreenshot } from './model';
 import styles from './catalog.module.css';
 
-const kindName = (theme: ThemeRecord) => theme.implementation.status !== 'pending'
-  ? theme.kind === 'system' ? 'Original website · Retained system identity' : 'Original website theme'
-  : theme.kind === 'website' ? 'Website theme' : 'Palette and components';
-
 export function CatalogIntro({ catalog }: { catalog: ThemeCatalogPage }) {
   return <div className={styles.intro}>
     <p className={styles.eyebrow}>Theme catalog / {catalog.totalCatalog} themes</p>
     <h1>Find a theme for your website.</h1>
     <div className={styles.abstract}>
-      <p>Compare palettes, open a working example or read the design notes. Each entry lists its source and review status.</p>
-      <dl className={styles.tally}>
-        <dt>Website themes</dt><dd>{catalog.counts.website}</dd>
-        <dt>Palettes and components</dt><dd>{catalog.counts.system}</dd>
-      </dl>
+      <p>Preview a working site, try its theme on Eidova or download the source.</p>
     </div>
   </div>;
 }
@@ -35,38 +27,31 @@ export function CatalogResults({ catalog, searchParams }: { catalog: ThemeCatalo
         <Input id="theme-query" name="q" type="search" maxLength={200} defaultValue={filters.query} placeholder="Name, audience or style" />
       </div>
       <div className={styles.field}>
-        <label htmlFor="theme-kind">Source type</label>
-        <select id="theme-kind" name="kind" defaultValue={filters.kind}>
-          <option value="all">All {totalCatalog} themes</option>
-          <option value="website">Website themes ({catalog.counts.website})</option>
-          <option value="system">Palettes and components ({catalog.counts.system})</option>
-        </select>
-      </div>
-      <div className={styles.field}>
-        <label htmlFor="theme-category">Category</label>
+        <label htmlFor="theme-category">Layout</label>
         <select id="theme-category" name="category" defaultValue={filters.category}>
-          <option value="">Every category</option>
+          <option value="">All layouts</option>
           {categories.map(category => <option key={category} value={category}>{category}</option>)}
         </select>
       </div>
       <Button className={`${styles.action} ${styles.primary}`} type="submit">Search themes</Button>
-      {(filters.query || filters.kind !== 'all' || filters.category) && <ThemeNavigationLink searchParams={searchParams} className={styles.action} href="/themes">Clear filters</ThemeNavigationLink>}
+      {(filters.query || filters.category) && <ThemeNavigationLink searchParams={searchParams} className={styles.action} href="/themes">Clear filters</ThemeNavigationLink>}
     </NativeFilterForm>
     <div className={styles.resultSummary}>
       <p>{total ? `${first}–${last} of ${total} themes` : 'No matching themes'}{filters.query ? ` for “${filters.query}”` : ''}</p>
-      <span>Sorted by name</span>
+      <span>Sorted by project name</span>
     </div>
     {items.length ? <ul className={styles.grid}>
       {items.map((theme, index) => {
         const screenshot = theme.implementation.screenshots.find(shot => shot.view === 'standalone') ?? theme.implementation.screenshots[0];
+        const image = screenshot?.url ?? theme.coverHref;
         const { palette } = theme.design;
         const number = <span aria-hidden="true" className={styles.number}>{String(first + index).padStart(3, '0')}</span>;
         return <li key={theme.id} className={styles.card}>
-          {screenshot ? <figure>
+          {image ? <figure>
             <ThemeNavigationLink searchParams={searchParams} href={themeDetailHref(theme.id)} aria-label={`View ${theme.title} design details`}>
-              <img className={styles.thumb} src={screenshot.url} alt={screenshot.alt} width={640} height={400} loading="lazy" decoding="async" />
+              <img className={styles.thumb} src={image} alt={screenshot?.alt ?? ''} width={640} height={400} loading="lazy" decoding="async" />
             </ThemeNavigationLink>
-            <figcaption className={styles.caption}>{number}{screenshot.retained ? 'Retained catalog capture' : theme.id}</figcaption>
+            <figcaption className={styles.caption}>{number}{screenshot?.retained ? 'Retained catalog capture' : theme.concept?.name ?? theme.title}</figcaption>
           </figure> : <div className={styles.plainPreview}>
             {palette.length > 0 && <div className={styles.strip} role="img" aria-label={`${theme.title} palette: ${palette.map(color => `${color.name} ${color.value}`).join(', ')}`}>
               {palette.map(color => <span key={color.name} title={`${color.name}: ${color.value}`} style={{ backgroundColor: color.value }} />)}
@@ -81,20 +66,27 @@ export function CatalogResults({ catalog, searchParams }: { catalog: ThemeCatalo
               </svg>
             </ThemeNavigationLink>
           </h2>
-          <p>{theme.description}</p>
-          <p className={styles.supporting}>{kindName(theme)} · {theme.provenance.license} · {theme.implementation.status === 'pending' ? 'Original website in progress' : theme.implementation.rendered ? 'Rendered evidence recorded' : 'Rendered review pending'}</p>
+          <p>{theme.concept?.purpose ?? theme.description}</p>
+          <p className={styles.supporting}>{theme.category}{theme.implementation.status === 'pending' ? ' · Original website in progress' :
+            <> · <ThemeNavigationLink href={'/playground?preview=' + encodeURIComponent(theme.id) + '#playground-preview-title'} searchParams={searchParams} aria-label={'Preview site for ' + theme.title}>Preview site</ThemeNavigationLink></>}</p>
         </li>;
       })}
     </ul> : <div className={styles.empty}>
-      <p>Try a shorter name, remove a category, or browse the full collection.</p>
+      <p>Try a shorter name, select all layouts or browse the full collection.</p>
       <ThemeNavigationLink searchParams={searchParams} className={styles.action} href="/themes">Browse all {totalCatalog} themes</ThemeNavigationLink>
     </div>}
     {pageCount > 1 && <nav className={styles.pagination} aria-label="Theme catalog pages">
       {filters.page > 1 ? <ThemeNavigationLink searchParams={searchParams} className={styles.action} href={themeListingHref({ ...filters, page: filters.page - 1 })} rel="prev">Previous page</ThemeNavigationLink> : <span />}
       <div className={styles.pageNumbers}>
-        {Array.from({ length: pageCount }, (_, index) => index + 1).map(page => page === filters.page
-          ? <span key={page} aria-current="page" aria-label={`Page ${page}`}>{page}</span>
-          : <ThemeNavigationLink searchParams={searchParams} key={page} href={themeListingHref({ ...filters, page })} aria-label={`Page ${page}`}>{page}</ThemeNavigationLink>)}
+        {Array.from({ length: pageCount }, (_, index) => index + 1).map(page => {
+          const distance = Math.abs(page - filters.page);
+          if (page > 1 && page < pageCount && distance > 1) {
+            return distance === 2 ? <span key={page} aria-hidden="true">…</span> : null;
+          }
+          return page === filters.page
+            ? <span key={page} aria-current="page" aria-label={`Page ${page}`}>{page}</span>
+            : <ThemeNavigationLink searchParams={searchParams} key={page} href={themeListingHref({ ...filters, page })} aria-label={`Page ${page}`}>{page}</ThemeNavigationLink>;
+        })}
       </div>
       {filters.page < pageCount ? <ThemeNavigationLink searchParams={searchParams} className={styles.action} href={themeListingHref({ ...filters, page: filters.page + 1 })} rel="next">Next page</ThemeNavigationLink> : <span />}
     </nav>}
@@ -107,7 +99,7 @@ export function ThemeIntro({ theme, searchParams }: { theme: ThemeRecord; search
     <h1>{theme.title}</h1>
     <div className={styles.abstract}>
       <p>{theme.description}</p>
-      <p className={styles.supporting}>{kindName(theme)} · {theme.category} · {theme.provenance.license}</p>
+      <p className={styles.supporting}>{theme.category} · {theme.provenance.license}</p>
       <div className={`${styles.actions} theme-detail-quick-actions`}>
         {theme.previewHref && <ThemeNavigationLink searchParams={searchParams} className={`${styles.action} ${styles.primary}`} href={theme.previewHref}>{theme.implementation.status === 'pending' ? 'Open retained example' : 'Open website preview'}</ThemeNavigationLink>}
         <ThemeNavigationLink searchParams={searchParams} className={styles.action} href={`${themeDetailHref(theme.id)}#theme-use-heading`}>Use this theme</ThemeNavigationLink>
