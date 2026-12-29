@@ -8,7 +8,7 @@ import { requireNextProduction } from './overhaul-public-contracts.mjs';
 
 const origin = process.env.REVIEW_URL || 'http://127.0.0.1:5512';
 const output = process.env.REDESIGN_EVIDENCE_DIR || '.work/redesign';
-const endpoint = (process.env.WEBSITE_EXPECTED_MCP_URL || 'https://eidova-mcp.vercel.app/mcp').replace(/\/$/, '');
+const endpoint = (process.env.WEBSITE_EXPECTED_MCP_URL || 'https://eidova.129.225.71.234.sslip.io/mcp').replace(/\/$/, '');
 const { buildId } = await requireNextProduction({ origin });
 const { entries } = JSON.parse(await readFile('public/theme-assets/index.json', 'utf8'));
 const { tools } = JSON.parse(await readFile('src/showcase-data.json', 'utf8'));

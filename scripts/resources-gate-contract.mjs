@@ -10,7 +10,7 @@ export async function resourcesPreflight(origin) {
   const response = await fetch(new URL('/resources', origin), { signal: AbortSignal.timeout(10000) });
   assert.equal(response.status, 200);
   const html = await response.text();
-  const canonical = new URL('/resources', process.env.WEBSITE_EXPECTED_CANONICAL_ORIGIN || 'https://eidova.vercel.app').href;
+  const canonical = new URL('/resources', process.env.WEBSITE_EXPECTED_CANONICAL_ORIGIN || 'https://eidova.129.225.71.234.sslip.io').href;
   assert.deepEqual(inspectPublicHtml(html, new URL('/resources', origin), { canonical }).failures, []);
   return { ...identity, html };
 }

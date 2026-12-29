@@ -6,7 +6,7 @@ import { THEME_PAGE_SIZE, themeDetailHref, themeListingHref } from '../src/catal
 import { elements, inspectPublicHtml, renderedMarkup, visibleText } from './overhaul-public-contracts.mjs';
 
 export const reviewOrigin = new URL(process.env.REVIEW_URL || 'http://127.0.0.1:5512').origin;
-export const canonicalOrigin = new URL(process.env.WEBSITE_EXPECTED_CANONICAL_ORIGIN || 'https://eidova.vercel.app').origin;
+export const canonicalOrigin = new URL(process.env.WEBSITE_EXPECTED_CANONICAL_ORIGIN || 'https://eidova.129.225.71.234.sslip.io').origin;
 const expectedBuildId = process.env.WEBSITE_EXPECTED_BUILD_ID;
 
 export const SOURCE_FILES_PER_PAGE = 40;

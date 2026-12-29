@@ -2,9 +2,10 @@ import type { NextConfig } from 'next';
 import { PHASE_PRODUCTION_BUILD } from 'next/constants.js';
 import { resolve } from 'node:path';
 
-const mcpOrigin = (process.env.MCP_PROXY_ORIGIN || 'https://eidova-mcp.vercel.app').replace(/\/$/, '');
+const mcpOrigin = (process.env.MCP_PROXY_ORIGIN || 'https://eidova.129.225.71.234.sslip.io').replace(/\/$/, '');
 
 const nextConfig: NextConfig = {
+  output: 'standalone',
   poweredByHeader: false,
   async rewrites() {
     return [

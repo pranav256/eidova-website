@@ -23,4 +23,4 @@ This file guides a connected coding agent. It does not configure an MCP connecti
 
 One `/mcp` connection includes all public tools and the complete theme catalog. Only call tools listed by the connection.
 
-Setup and downloadable client configurations: https://eidova.vercel.app/llms.txt
+Setup and downloadable client configurations: https://eidova.129.225.71.234.sslip.io/llms.txt

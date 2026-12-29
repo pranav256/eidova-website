@@ -5,7 +5,7 @@ import { elements, visibleText } from './overhaul-public-contracts.mjs';
 import { canonicalOrigin, inspectRoute, requestWebsite, requireNextProduction } from './check-metadata.mjs';
 
 const runtime = await requireNextProduction();
-const endpoint = 'https://eidova-mcp.vercel.app/mcp';
+const endpoint = 'https://eidova.129.225.71.234.sslip.io/mcp';
 const downloads = [];
 async function publicFile(path) {
   const actual = await requestWebsite(path, { accept: '*/*' });
@@ -42,9 +42,10 @@ const index = (await publicFile('/llms.txt')).text;
 assert.ok(index.includes('/mcp-config/opencode.json'));
 assert.ok(index.includes('/mcp-config/opencode-stdio.json'));
 assert.ok(!index.includes('opencode-v1'), 'Only the current OpenCode interface belongs in consumer setup.');
-for (const match of index.matchAll(/\]\(https:\/\/eidova\.vercel\.app([^)]*)\)/g)) {
+for (const match of index.matchAll(/\]\(https:\/\/eidova\.129\.225\.71\.234\.sslip\.io([^)]*)\)/g)) {
   const url = new URL(match[1], canonicalOrigin);
-  await requestWebsite(url.pathname + url.search, { accept: '*/*' });
+  // The same-origin MCP endpoint is checked as a transport below.
+  if (url.pathname !== '/mcp') await requestWebsite(url.pathname + url.search, { accept: '*/*' });
 }
 const formerWebsiteHost = ['open', 'design', 'website'].join('-') + '.vercel.app';
 for (const route of ['/', '/playground', '/docs', '/resources', '/setup', '/themes']) {

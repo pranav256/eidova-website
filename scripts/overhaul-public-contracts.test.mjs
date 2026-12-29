@@ -34,7 +34,7 @@ function deliveryFixture() {
     'A screenshot of this entry’s original website has not been published yet.',
     'A screenshot of this entry applied to Eidova has not been published yet.',
     ...['README.md', 'DESIGN.md'].map(path => `<a href="${prefix}source/${path}">${path}</a>`)].join(' ');
-  return { entry, doc, html: page('https://eidova.vercel.app/themes/example', content) };
+  return { entry, doc, html: page('https://eidova.129.225.71.234.sslip.io/themes/example', content) };
 }
 
 test('delivery gate rejects missing actual content, obsolete prompts and dishonest image review claims', () => {
@@ -94,8 +94,8 @@ test('delivery gate serially checks exact docs and preserves per-ID failure chec
 
 test('delivery gate rejects changed served index and duplicate or foreign canonical sitemap identities', async t => {
   const bytes = Buffer.from(JSON.stringify({ revision: 'a'.repeat(64) }));
-  const config = { origin: 'http://127.0.0.1:5512', canonicalOrigin: 'https://eidova.vercel.app', entries: [{ id: 'example' }], catalogRevision: 'a'.repeat(64), publicIndexSha256: createHash('sha256').update(bytes).digest('hex') };
-  let xml = '<loc>https://eidova.vercel.app/themes/example</loc>';
+  const config = { origin: 'http://127.0.0.1:5512', canonicalOrigin: 'https://eidova.129.225.71.234.sslip.io', entries: [{ id: 'example' }], catalogRevision: 'a'.repeat(64), publicIndexSha256: createHash('sha256').update(bytes).digest('hex') };
+  let xml = '<loc>https://eidova.129.225.71.234.sslip.io/themes/example</loc>';
   t.mock.method(globalThis, 'fetch', async input => new Response(new URL(input).pathname === '/sitemap.xml' ? xml : bytes));
   await assertPublicIndexPin(config);
   await assertCanonicalSitemap(config);

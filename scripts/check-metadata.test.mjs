@@ -28,13 +28,13 @@ const catalog = loadCatalogMetadataIndex();
 const plan = buildMetadataPlan(catalog);
 
 test('metadata URL comparison accepts equivalent roots and reports route-specific failures for missing values', () => {
-  assert.doesNotThrow(() => assertSameContentUrl('https://eidova.vercel.app', 'https://eidova.vercel.app/'));
-  assert.doesNotThrow(() => assertSameContentUrl('https://eidova.vercel.app/', 'https://eidova.vercel.app'));
-  for (const other of ['https://other.vercel.app/', 'https://eidova.vercel.app/docs', 'https://eidova.vercel.app/?page=2']) {
-    assert.throws(() => assertSameContentUrl(other, 'https://eidova.vercel.app/'), assert.AssertionError);
+  assert.doesNotThrow(() => assertSameContentUrl('https://eidova.129.225.71.234.sslip.io', 'https://eidova.129.225.71.234.sslip.io/'));
+  assert.doesNotThrow(() => assertSameContentUrl('https://eidova.129.225.71.234.sslip.io/', 'https://eidova.129.225.71.234.sslip.io'));
+  for (const other of ['https://other.vercel.app/', 'https://eidova.129.225.71.234.sslip.io/docs', 'https://eidova.129.225.71.234.sslip.io/?page=2']) {
+    assert.throws(() => assertSameContentUrl(other, 'https://eidova.129.225.71.234.sslip.io/'), assert.AssertionError);
   }
-  assert.throws(() => assertSameContentUrl('', 'https://eidova.vercel.app/docs', '/docs: Open Graph URL mismatch'), /\/docs: Open Graph URL mismatch/);
-  assert.throws(() => assertSameContentUrl('https://eidova.vercel.app/docs/', 'https://eidova.vercel.app/docs'), assert.AssertionError);
+  assert.throws(() => assertSameContentUrl('', 'https://eidova.129.225.71.234.sslip.io/docs', '/docs: Open Graph URL mismatch'), /\/docs: Open Graph URL mismatch/);
+  assert.throws(() => assertSameContentUrl('https://eidova.129.225.71.234.sslip.io/docs/', 'https://eidova.129.225.71.234.sslip.io/docs'), assert.AssertionError);
 });
 
 test('metadata parser reads real tags while ignoring serialized scripts', () => {
@@ -144,10 +144,10 @@ test('route metadata checks enforce titles, noindex, download slices, pagination
     title = 'Example source · Eidova',
     ogTitle = 'Example source',
     robots = 'noindex, follow',
-    canonical = 'https://eidova.vercel.app/themes/example/source',
-    ogUrl = 'https://eidova.vercel.app/themes/example/source',
-    ogImage = 'https://eidova.vercel.app/social.png',
-    twitterImage = 'https://eidova.vercel.app/social.png',
+    canonical = 'https://eidova.129.225.71.234.sslip.io/themes/example/source',
+    ogUrl = 'https://eidova.129.225.71.234.sslip.io/themes/example/source',
+    ogImage = 'https://eidova.129.225.71.234.sslip.io/social.png',
+    twitterImage = 'https://eidova.129.225.71.234.sslip.io/social.png',
     downloads = [file2],
     prevHref = '/themes/example/source',
   } = {}) => `<html><head>
@@ -174,16 +174,16 @@ test('route metadata checks enforce titles, noindex, download slices, pagination
   const baseOptions = { expectedTitle: 'Example source', description: desc, expectedImage: '/social.png', noindex: true, sourceFiles: [file2], expectedPaginationLinks: ['/themes/example/source'], expectedText: [/41–41 of 41 files/, /Page 2 of 2/] };
 
   assert.doesNotThrow(() => assertRouteMetadata(makeHtml(), sourcePath, '/themes/example/source', baseOptions));
-  assert.throws(() => assertRouteMetadata(makeHtml({ title: 'Eidova website theme', robots: '', canonical: 'https://eidova.vercel.app/themes/artistic', ogUrl: 'https://eidova.vercel.app/themes/artistic' }), '/themes/artistic', '/themes/artistic', { expectedTitle: 'Artistic website theme' }), /title must identify Artistic website theme/);
+  assert.throws(() => assertRouteMetadata(makeHtml({ title: 'Eidova website theme', robots: '', canonical: 'https://eidova.129.225.71.234.sslip.io/themes/artistic', ogUrl: 'https://eidova.129.225.71.234.sslip.io/themes/artistic' }), '/themes/artistic', '/themes/artistic', { expectedTitle: 'Artistic website theme' }), /title must identify Artistic website theme/);
   assert.throws(() => assertRouteMetadata(makeHtml({ robots: '' }), sourcePath, '/themes/example/source', baseOptions), /noindex, follow/);
   assert.throws(() => assertRouteMetadata(makeHtml({ downloads: [file1, file2] }), sourcePath, '/themes/example/source', baseOptions), /source download links differ/);
-  assert.throws(() => assertRouteMetadata(makeHtml({ canonical: 'https://eidova.vercel.app/themes/example/source?file-page=2' }), sourcePath, '/themes/example/source', baseOptions), /Canonical mismatch/);
+  assert.throws(() => assertRouteMetadata(makeHtml({ canonical: 'https://eidova.129.225.71.234.sslip.io/themes/example/source?file-page=2' }), sourcePath, '/themes/example/source', baseOptions), /Canonical mismatch/);
   assert.throws(() => assertRouteMetadata(makeHtml({ ogUrl: '' }), sourcePath, '/themes/example/source', baseOptions), /\/themes\/example\/source\?file-page=2: missing Open Graph URL/);
   assert.throws(() => assertRouteMetadata(makeHtml({ ogImage: '' }), sourcePath, '/themes/example/source', baseOptions), /\/themes\/example\/source\?file-page=2: missing Open Graph image/);
   assert.throws(() => assertRouteMetadata(makeHtml({ twitterImage: '' }), sourcePath, '/themes/example/source', baseOptions), /\/themes\/example\/source\?file-page=2: missing Twitter image/);
-  assert.throws(() => assertRouteMetadata(makeHtml({ ogImage: 'https://eidova.vercel.app/wrong.png' }), sourcePath, '/themes/example/source', baseOptions), /Open Graph image differs/);
+  assert.throws(() => assertRouteMetadata(makeHtml({ ogImage: 'https://eidova.129.225.71.234.sslip.io/wrong.png' }), sourcePath, '/themes/example/source', baseOptions), /Open Graph image differs/);
   assert.throws(() => assertRouteMetadata(makeHtml({ prevHref: '' }), sourcePath, '/themes/example/source', baseOptions), /missing pagination link/);
-  assert.throws(() => assertRouteMetadata(makeHtml({ canonical: 'https://eidova.vercel.app/themes/example', ogUrl: 'https://eidova.vercel.app/themes/example' }), '/themes/example', '/themes/example', { expectedTitle: 'Example source' }), /Indexable public page declares noindex/);
+  assert.throws(() => assertRouteMetadata(makeHtml({ canonical: 'https://eidova.129.225.71.234.sslip.io/themes/example', ogUrl: 'https://eidova.129.225.71.234.sslip.io/themes/example' }), '/themes/example', '/themes/example', { expectedTitle: 'Example source' }), /Indexable public page declares noindex/);
 });
 
 test('sitemap verification helper enforces listing pagination and all expected identities', () => {
