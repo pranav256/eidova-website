@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import resources from '../resource-catalog.json';
 import palettes from '../catalog-themes.json';
-import generated from '../generated/theme-catalog.json';
+import generated from '../../public/theme-assets/index.json';
 import { mergeGeneratedThemes } from './generated';
 import { getRetainedThemes } from './retained';
 import { paginateThemes, parseThemeFilters, themeDetailHref, themeListingHref, THEME_PAGE_SIZE } from './model';

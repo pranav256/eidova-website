@@ -10,7 +10,7 @@ const origin = process.env.REVIEW_URL || 'http://127.0.0.1:5512';
 const output = process.env.REDESIGN_EVIDENCE_DIR || '.work/redesign';
 const endpoint = (process.env.WEBSITE_EXPECTED_MCP_URL || 'https://eidova-mcp.vercel.app/mcp').replace(/\/$/, '');
 const { buildId } = await requireNextProduction({ origin });
-const { entries } = JSON.parse(await readFile('src/generated/theme-catalog.json', 'utf8'));
+const { entries } = JSON.parse(await readFile('public/theme-assets/index.json', 'utf8'));
 const { tools } = JSON.parse(await readFile('src/showcase-data.json', 'utf8'));
 const selected = entries.find(entry => entry.id === 'recent-sueneo0');
 const detail = '/themes/' + selected.id;

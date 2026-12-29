@@ -4,6 +4,8 @@ The Next.js App Router website exposes Home, /themes, /themes/<id>, /playground,
 
 ## Local checks
 
+Run `npm run test:webgpu` against the production build on a machine with a WebGPU adapter. It checks reduced motion, pointer response, idle draws and the fallback after device loss. The screenshot suite keeps its Windows GPU workaround.
+
 Run `npm run check` and a serialized `npm run build`, then serve that build with `npm run start -- --port <port>`. Use /api/health to establish the exact website instance. Keep the served .next tree stable while browser checks run. In parallel work, the main coordinator owns builds, live browser state and checks sharing generated output.
 
 With that production server running, set REVIEW_URL to its origin and run `npm run test:metadata` and `npm run test:agent-setup`. These gates use live HTTP, require Eidova's native health identity and a production build ID from the response, and never start processes or inspect dist, index.html or .next. Set WEBSITE_EXPECTED_BUILD_ID to require a particular served revision; WEBSITE_EXPECTED_CANONICAL_ORIGIN defaults to https://eidova.vercel.app. The metadata gate covers native content pages, theme details, pagination, appearance canonicalization, useful actual HTML, the complete 452-ID sitemap and404 routing. The setup gate verifies byte-identical served instructions/configurations, current client shapes including OpenCode V2 mcp.servers, ordinary download/discovery links, trailing-slash routing, retired routes and live MCP/Registry proxy identity. Neither gate performs model inference, changes client configuration, invokes a browser or proves rendered interactions.

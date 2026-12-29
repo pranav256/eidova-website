@@ -3,7 +3,8 @@ import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { canonicalOrigin, reviewOrigin } from './check-metadata.mjs';
+import { THEME_PAGE_SIZE, themeDetailHref, themeListingHref } from '../src/catalog/model.ts';
+import { assertRouteMetadata, canonicalOrigin, detailMetadataTitle, reviewOrigin } from './check-metadata.mjs';
 import { assertCatalogIdentity } from './native-catalog-guard.mjs';
 import { elements, renderedMarkup, visibleText, requireNextProduction, verifyPublicSite } from './overhaul-public-contracts.mjs';
 
@@ -35,11 +36,12 @@ export function websiteSourceConfig({ origin = reviewOrigin, localMcp = false, r
     assert.ok(resources.length === 1 && /^http:\/\/(?:127\.0\.0\.1|\[::1\]):\d+\/api\/resources\/:path\*$/.test(resources[0].destination),
       'Explicit MCP checks require a built loopback /api/resources rewrite.');
   }
-  const generated = read('src/generated/theme-catalog.json');
+  const generated = read('public/theme-assets/index.json');
   const palettes = read('src/catalog-themes.json');
   const { entries: resources } = read('src/resource-catalog.json');
   assertCatalogIdentity({ generated, palettes, entries: resources, families: read('src/design-families.json') });
-  assert.deepEqual(read('public/theme-assets/index.json'), generated, 'Website catalog and public mirror differ.');
+  assert.match(generated.revision, /^[a-f0-9]{64}$/);
+  assert.deepEqual(read(`public/theme-assets/catalog/${generated.revision}.json`), generated, 'Website catalog and immutable snapshot differ.');
   const entries = generated.entries.map(row => {
     const { id, revision } = row;
     assert.match(id, /^[a-z0-9][a-z0-9_-]{0,80}$/);
@@ -197,6 +199,40 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   assert.ok(!args.length || args.length === 1 && args[0] === '--with-local-mcp', 'Expected only the optional --with-local-mcp flag.');
   const localMcp = args.length === 1;
   const config = websiteSourceConfig({ localMcp });
+  const metadataByPath = new Map();
+  const titleCounts = new Map();
+  for (const entry of config.entries) titleCounts.set(entry.expectedDetail.title, (titleCounts.get(entry.expectedDetail.title) || 0) + 1);
+  const pageCount = Math.max(1, Math.ceil(config.expectedCount / THEME_PAGE_SIZE));
+  const listingDescription = `Explore ${config.expectedCount} theme identities with design notes, source information and available website previews.`;
+  for (let page = 1; page <= pageCount; page++) {
+    const path = themeListingHref({ page });
+    const first = (page - 1) * THEME_PAGE_SIZE + 1;
+    const last = Math.min(config.expectedCount, page * THEME_PAGE_SIZE);
+    metadataByPath.set(path, {
+      expectedTitle: page > 1 ? `Website themes — page ${page}` : 'Website themes',
+      description: listingDescription,
+      expectedImage: '/social.png',
+      expectedThemeCount: last - first + 1,
+      expectedPaginationLinks: [
+        ...(page > 1 ? [themeListingHref({ page: page - 1 })] : []),
+        ...(page < pageCount ? [themeListingHref({ page: page + 1 })] : []),
+      ],
+    });
+  }
+  for (const entry of config.entries) {
+    const detail = entry.expectedDetail;
+    const screenshot = detail.screenshots.find(shot => shot.view === 'standalone') ?? detail.screenshots[0];
+    metadataByPath.set(themeDetailHref(entry.id), {
+      expectedTitle: detailMetadataTitle(detail.title, detail.concept, titleCounts.get(detail.title) > 1),
+      description: detail.design.summary,
+      expectedImage: screenshot ? screenshot.url : '/social.png',
+    });
+  }
+  config.onPage = (path, html, canonical, selectedTheme) => {
+    if (selectedTheme) return;
+    const expectation = metadataByPath.get(path);
+    if (expectation) assertRouteMetadata(html, path, canonical, { origin: config.origin, canonicalOrigin: config.canonicalOrigin, ...expectation });
+  };
   const { buildId } = await requireNextProduction({ origin: config.origin });
   await assertPublicIndexPin(config);
   const receipt = await verifyPublicSite(config);

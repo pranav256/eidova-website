@@ -187,3 +187,22 @@
 @media (min-width: 78rem) {
   [data-site-theme='recent-33m0b2z'][data-page='catalog'] .catalog .grid { padding-inline: .875rem; column-gap: 1.5rem; }
 }
+
+[data-site-theme='eidova-default'] .intro h1 { font-weight: 550; letter-spacing: -.055em; }
+[data-site-theme='eidova-default'] :is(.filters, .facts, .prompt) {
+  background: var(--glass);
+  padding: var(--panel-pad);
+  border: .0625rem solid var(--site-rule);
+  border-radius: 1.5rem;
+  box-shadow: var(--glass-depth);
+}
+[data-site-theme='eidova-default'] :is(.thumb, .screenshot img, .strip) { border-radius: var(--radius); box-shadow: var(--glass-depth); }
+[data-site-theme='eidova-default'] .action { border-radius: 2rem; }
+@media (max-width: 45rem) {
+  [data-site-theme='eidova-default'] .filters > .action { border-radius: calc(1.5rem - var(--panel-pad) - .0625rem); }
+}
+[data-site-theme='eidova-default'] .eyebrow::before { border-radius: 50%; }
+@media (prefers-reduced-motion: no-preference) {
+  [data-site-theme='eidova-default'] .thumb { transition: transform .2s ease; }
+  [data-site-theme='eidova-default'] .card:has(h2 a:is(:hover,:focus-visible)) .thumb { transform: translateY(-.25rem); }
+}

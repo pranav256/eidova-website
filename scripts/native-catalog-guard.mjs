@@ -4,7 +4,7 @@ import { dirname, extname, join, relative, resolve, sep } from 'node:path';
 import ts from 'typescript';
 
 const routeModule = /(?:^|\/)(?:page|layout|template|default|loading|error|global-error|not-found|route|sitemap|robots|manifest|icon|apple-icon|opengraph-image|twitter-image)\.(?:[cm]?[jt]sx?)$/;
-const catalogPayloads = new Set(['src/catalog-themes.json', 'src/resource-catalog.json', 'src/generated/theme-catalog.json', 'src/previews/source-catalog.json']);
+const catalogPayloads = new Set(['src/catalog-themes.json', 'src/resource-catalog.json', 'public/theme-assets/index.json', 'src/previews/source-catalog.json']);
 const sourceModule = /\.[cm]?[jt]sx?$/;
 const slash = value => value.split(sep).join('/');
 
@@ -138,7 +138,7 @@ export function checkNativeCatalogImports({ root = process.cwd(), sources } = {}
     const node = nodeFor(file);
     const current = scope !== 'types' && scope !== 'palette' && node.client ? 'client' : scope;
     const trace = [...chain, local];
-    assert.ok(current !== 'client' || !catalogPayloads.has(local), `Full catalog payload in client import closure: ${trace.join(' -> ')}`);
+    assert.ok(current !== 'client' || !(catalogPayloads.has(local) || local.startsWith('public/theme-assets/catalog/')), `Full catalog payload in client import closure: ${trace.join(' -> ')}`);
     assert.ok(current !== 'palette' || local !== 'src/resource-catalog.json', `Shared palettes must not load the source library: ${trace.join(' -> ')}`);
     assert.ok(current !== 'client' || !node.imports.some(item => item.external && item.specifier === 'server-only' && !item.typeOnly), `Client import crosses server-only boundary: ${trace.join(' -> ')}`);
     const key = current + ':' + file;

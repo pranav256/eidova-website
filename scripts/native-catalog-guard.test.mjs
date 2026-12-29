@@ -103,12 +103,15 @@ test('palette source library isolation remains transitive even outside the nativ
 
 test('generated wholesale metadata is forbidden only in an actual client runtime closure', () => {
   const sources = fixture({
-    'src/generated/theme-catalog.json': '{"entries":[]}',
-    'src/lib/theme-catalog.ts': "import 'server-only'; import data from '../generated/theme-catalog.json'; export const getTheme = () => data;",
+    'public/theme-assets/index.json': '{"entries":[]}',
+    'public/theme-assets/catalog/snapshot.json': '{"entries":[]}',
+    'src/lib/theme-catalog.ts': "import 'server-only'; import data from '../../public/theme-assets/index.json'; export const getTheme = () => data;",
   });
   assert.doesNotThrow(() => checkNativeCatalogImports({ sources }));
-  sources['src/site-theme/assets.ts'] = "export { default as resolveTheme } from '../generated/theme-catalog.json';";
-  assert.throws(() => checkNativeCatalogImports({ sources }), /Full catalog payload in client import closure/);
+  for (const file of ['index.json', 'catalog/snapshot.json']) {
+    sources['src/site-theme/assets.ts'] = `export { default as resolveTheme } from '../../public/theme-assets/${file}';`;
+    assert.throws(() => checkNativeCatalogImports({ sources }), /Full catalog payload in client import closure/);
+  }
 });
 
 function catalogFixture() {

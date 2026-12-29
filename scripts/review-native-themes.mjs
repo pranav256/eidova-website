@@ -7,7 +7,7 @@ import { requireNextProduction } from './overhaul-public-contracts.mjs';
 import { assertOpaquePreview, assertResourceBytes } from './resources-gate-contract.mjs';
 
 const origin = process.env.REVIEW_URL || 'http://127.0.0.1:5512';
-const { revision, entries } = JSON.parse(await readFile('src/generated/theme-catalog.json', 'utf8'));
+const { revision, entries } = JSON.parse(await readFile('public/theme-assets/index.json', 'utf8'));
 const ids = entries.map(theme => theme.id);
 const selected = entries.find(theme => theme.id === 'recent-sueneo0');
 assert.equal(entries.length, 452);

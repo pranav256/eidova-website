@@ -300,8 +300,13 @@ export async function verifyPublicSite(config) {
       assert.equal(response.status, 200, 'HTTP ' + response.status + ' at ' + url);
       assert.ok(body.length <= (config.maximumHtmlBytes || 4000000), 'Unbounded public HTML at ' + url);
       assert.match(response.headers.get('content-type') || '', /text\/html/i);
-      const result = inspectPublicHtml(body.toString('utf8'), url, { canonical, selectedTheme,
+      const html = body.toString('utf8');
+      const result = inspectPublicHtml(html, url, { canonical, selectedTheme,
         minimumMainCharacters: config.minimumMainCharacters || 120 });
+      if (!result.failures.length && config.onPage) {
+        try { config.onPage(path, html, canonical, selectedTheme); }
+        catch (error) { result.failures.push(error.message); }
+      }
       const page = { path, status: 'passed', elapsedMs: performance.now() - started, decodedBodyBytes: body.length, ...result };
       if (result.failures.length) page.status = 'failed';
       receipt.pages.push(page);
