@@ -58,12 +58,15 @@ The first value appears in client setup instructions. The second tells [Next.js]
 
 | Change | Start in |
 | --- | --- |
+| Website name or logo | [src/brand.json](src/brand.json) |
 | Routes, metadata or server-rendered content | [src/app](src/app) |
 | Catalog filters, pagination or detail pages | [src/catalog](src/catalog) |
 | Layout, appearance or font loading | [src/site-theme](src/site-theme) and [theme selection](src/lib/theme-selection.ts) |
 | Public downloads or client examples | [public](public) and [the setup checks](scripts/check-agent-setup.mjs) |
 
 A shared URL can set `?theme=kami&mode=dark`. Explicit choices override saved preferences. Use `theme=eidova-default` to reset the site. The catalog ID `default` belongs to a separate design. Preserve filters, focus and navigation when switching themes. [DESIGN.md](DESIGN.md) explains the interaction rules.
+
+Change `name` or `logo` in `src/brand.json` to update the website identity. The logo path points to one file under `public`. The shared frame, page copy, metadata, favicon and share image use this configuration. Development and production builds also regenerate the public agent instructions and the small embedded share-image logo. Edit their templates in `src/brand` instead of editing the generated copies. Service URLs, package names, catalog IDs and original source downloads keep their existing identities.
 
 The MCP repository owns the original sources under `content/websites/<id>`. Regenerate the matching website and service artifacts together. Keep published revision directories immutable. The per-design `manifest.json` points to the current revision. Check a download against that revision's file hashes and keep its notices with it.
 

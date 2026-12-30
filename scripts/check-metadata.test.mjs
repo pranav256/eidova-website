@@ -1,3 +1,4 @@
+import brand from '../src/brand.json' with { type: 'json' };
 import assert from 'node:assert/strict';
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -146,8 +147,8 @@ test('route metadata checks enforce titles, noindex, download slices, pagination
     robots = 'noindex, follow',
     canonical = 'https://eidova.129.225.71.234.sslip.io/themes/example/source',
     ogUrl = 'https://eidova.129.225.71.234.sslip.io/themes/example/source',
-    ogImage = 'https://eidova.129.225.71.234.sslip.io/social.png',
-    twitterImage = 'https://eidova.129.225.71.234.sslip.io/social.png',
+    ogImage = 'https://eidova.129.225.71.234.sslip.io' + brand.socialImage,
+    twitterImage = 'https://eidova.129.225.71.234.sslip.io' + brand.socialImage,
     downloads = [file2],
     prevHref = '/themes/example/source',
   } = {}) => `<html><head>
@@ -171,9 +172,10 @@ test('route metadata checks enforce titles, noindex, download slices, pagination
   </main></body></html>`;
 
   const sourcePath = '/themes/example/source?file-page=2';
-  const baseOptions = { expectedTitle: 'Example source', description: desc, expectedImage: '/social.png', noindex: true, sourceFiles: [file2], expectedPaginationLinks: ['/themes/example/source'], expectedText: [/41–41 of 41 files/, /Page 2 of 2/] };
+  const baseOptions = { expectedTitle: 'Example source', description: desc, expectedImage: brand.socialImage, noindex: true, sourceFiles: [file2], expectedPaginationLinks: ['/themes/example/source'], expectedText: [/41–41 of 41 files/, /Page 2 of 2/] };
 
   assert.doesNotThrow(() => assertRouteMetadata(makeHtml(), sourcePath, '/themes/example/source', baseOptions));
+  assert.doesNotThrow(() => assertRouteMetadata(makeHtml({ prevHref: '/themes/example/source?mode=dark' }), sourcePath, '/themes/example/source', baseOptions));
   assert.throws(() => assertRouteMetadata(makeHtml({ title: 'Eidova website theme', robots: '', canonical: 'https://eidova.129.225.71.234.sslip.io/themes/artistic', ogUrl: 'https://eidova.129.225.71.234.sslip.io/themes/artistic' }), '/themes/artistic', '/themes/artistic', { expectedTitle: 'Artistic website theme' }), /title must identify Artistic website theme/);
   assert.throws(() => assertRouteMetadata(makeHtml({ robots: '' }), sourcePath, '/themes/example/source', baseOptions), /noindex, follow/);
   assert.throws(() => assertRouteMetadata(makeHtml({ downloads: [file1, file2] }), sourcePath, '/themes/example/source', baseOptions), /source download links differ/);
@@ -189,9 +191,9 @@ test('route metadata checks enforce titles, noindex, download slices, pagination
 test('sitemap verification helper enforces listing pagination and all expected identities', () => {
   const ids = ['alpha', 'beta'];
   const buildXml = paths => `<urlset>${paths.map(path => `<url><loc>${canonicalOrigin}${path.replaceAll('&', '&amp;')}</loc></url>`).join('')}</urlset>`;
-  assert.doesNotThrow(() => verifySitemapXml(buildXml(['/', '/themes', '/playground', '/resources', '/docs', '/setup', '/themes?page=2', '/themes?page=3', '/themes/alpha', '/themes/beta']), ids, 3, canonicalOrigin));
-  assert.throws(() => verifySitemapXml(buildXml(['/', '/themes', '/playground', '/resources', '/docs', '/setup', '/themes?page=2', '/themes/alpha', '/themes/beta']), ids, 3, canonicalOrigin), /\/themes\?page=3 missing/);
-  assert.throws(() => verifySitemapXml(buildXml(['/', '/themes', '/playground', '/resources', '/docs', '/setup', '/themes?page=2', '/themes?page=3', '/themes?page=4', '/themes/alpha', '/themes/beta']), ids, 3, canonicalOrigin), /listing pagination differs/);
+  assert.doesNotThrow(() => verifySitemapXml(buildXml(['/', '/components', '/foundations', '/themes', '/playground', '/resources', '/docs', '/setup', '/themes?page=2', '/themes?page=3', '/themes/alpha', '/themes/beta']), ids, 3, canonicalOrigin));
+  assert.throws(() => verifySitemapXml(buildXml(['/', '/components', '/foundations', '/themes', '/playground', '/resources', '/docs', '/setup', '/themes?page=2', '/themes/alpha', '/themes/beta']), ids, 3, canonicalOrigin), /\/themes\?page=3 missing/);
+  assert.throws(() => verifySitemapXml(buildXml(['/', '/components', '/foundations', '/themes', '/playground', '/resources', '/docs', '/setup', '/themes?page=2', '/themes?page=3', '/themes?page=4', '/themes/alpha', '/themes/beta']), ids, 3, canonicalOrigin), /listing pagination differs/);
 });
 
 test('native production routes expose bounded representative and boundary metadata', async () => {
@@ -217,7 +219,7 @@ test('server header and footer links carry appearance without changing their con
     const markup = text.match(new RegExp(`<${tag}\\b[^>]*>[\\s\\S]*?<\\/${tag}>`, 'i'))?.[0];
     assert.ok(markup, `Expected the actual server-rendered ${tag}.`);
     const links = elements(markup, 'a').filter(link => link.href?.startsWith('/') &&
-      ['/', '/themes', '/docs', '/setup', '/resources', '/playground'].includes(new URL(link.href, canonicalOrigin).pathname));
+      ['/', '/themes', '/components', '/foundations', '/docs', '/setup', '/resources', '/playground'].includes(new URL(link.href, canonicalOrigin).pathname));
     assert.ok(links.length >= 5, `${tag} must retain the connected product routes.`);
     for (const link of links) {
       const url = new URL(link.href, canonicalOrigin);
@@ -227,23 +229,30 @@ test('server header and footer links carry appearance without changing their con
   }
 });
 
-test('home metadata describes the workflow and the actual server body links to discovery', async () => {
+test('server appearance starts dark and preserves explicit light, system and invalid-mode fallbacks', async () => {
+  for (const [query, appearance] of [['', 'dark'], ['?mode=light', 'light'], ['?mode=system', 'system'], ['?mode=', 'system'], ['?mode=invalid', 'system']]) {
+    const { text } = await inspectRoute('/components' + query, '/components');
+    const frame = elements(text, 'div').find(attrs => attrs.class?.split(/\s+/).includes('site-theme-frame'));
+    assert.equal(frame?.['data-appearance'], appearance, query || 'No mode query');
+  }
+});
+
+test('home metadata describes the design system and the actual server body links to discovery', async () => {
   await requireNextProduction();
   const { text, metadata } = await inspectRoute('/', '/');
   for (const content of [metadata.description, metadata.openGraphDescription, metadata.twitterDescription]) {
-    assert.match(content, /website blueprints/i);
-    assert.match(content, /reference research/i);
-    assert.match(content, /review tools/i);
+    assert.match(content, /design system/i);
+    assert.match(content, /working components/i);
+    assert.match(content, /complete source/i);
     assert.match(content, /coding agent/i);
   }
   assert.match(metadata.title, /^Eidova\b/i);
-  assert.match(metadata.title, /website/i);
-  const links = elements(text, 'a').map(link => link.href);
-  assert.ok(links.includes('/themes'), 'Discovery must be an ordinary HTML link.');
-  assert.ok(links.includes('/playground'));
-  assert.ok(links.includes('/setup'));
+  assert.match(metadata.title, /design systems/i);
+  const links = elements(text, 'a').map(link => link.href).filter(Boolean);
+  const paths = links.filter(href => href.startsWith('/')).map(href => new URL(href, canonicalOrigin).pathname);
+  for (const path of ['/themes', '/components', '/foundations', '/playground', '/setup']) assert.ok(paths.includes(path), path + ' must be an ordinary HTML link.');
   const body = visibleText(text);
-  for (const promise of [new RegExp(`browse ${catalog.total} themes`, 'i'), /website source/i, /design guidance/i, /review what it builds/i, /coding agent/i]) {
+  for (const promise of [new RegExp(`${catalog.total} design directions`, 'i'), /build with the source/i, /design system/i, /connect your agent once/i, /coding agent/i]) {
     assert.match(body, promise);
   }
   assert.ok(!links.some(href => /^\/showcase(?:[/?#]|$)/.test(href)), 'Discovery must use current product routes.');

@@ -90,8 +90,8 @@ async function reviewViews() {
       await prepareLazyImages(page);
       await assertImagesDecoded(page);
       await measure(page, route, mode, width);
-      const { violations } = await new AxeBuilder({ page }).exclude('iframe').analyze();
-      views.push({ route, width, mode, violations });
+      const { violations, incomplete } = await new AxeBuilder({ page }).exclude('iframe').analyze();
+      views.push({ route, width, mode, violations, incomplete });
       const name = route === '/' ? 'home' : route.slice(1).replaceAll('/', '-');
       await page.screenshot({ path: `${output}/${width}-${mode}-${name}.png` });
       if (width === 1440 && mode === 'light') {
@@ -211,7 +211,7 @@ async function checkInteractions() {
   await page.addInitScript(() => Object.defineProperty(navigator, 'clipboard', { value: {
     writeText: async text => { window.copiedClientSetup = text; },
   } }));
-  await page.goto('/');
+  await page.goto('/?mode=system');
   await checkTheme(page, 'system');
   await expect(frame(page)).toHaveCSS('color-scheme', 'dark');
   const study = page.getByRole('figure', { name: 'Geometric studies' });
@@ -226,8 +226,8 @@ async function checkInteractions() {
   await expect(study).toContainText('Fold');
   await button(study, 'Previous study').click();
   await expect(study).toContainText('Orbit');
-  await expect(page.getByRole('region', { name: 'Selected themes' }).getByRole('link', { name: /^Explore / })).toHaveCount(5);
-  await expect(page.locator('.home-stats dd')).toHaveText([String(entries.length), String(tools.length), '1,174']);
+  await expect(page.locator('#collection .lustre-edition').getByRole('link', { name: /^Explore / })).toHaveCount(5);
+  await expect(page.locator('.home-library-strip dd')).toHaveText([String(entries.length), '61', '1,174']);
   await page.setViewportSize(viewport(390));
   const menu = page.locator('.mobile-menu');
   const summary = menu.locator('summary');
@@ -245,12 +245,12 @@ async function checkInteractions() {
   await page.mouse.click(5, 500);
   await expect(settings).toHaveJSProperty('open', false);
   await summary.click();
-  const connect = link(page.locator('main'), 'Connect your agent');
+  const connect = link(page.locator('main'), 'The complete setup guide');
   await connect.focus();
   await expect(connect).toBeFocused();
   await expect(menu).toHaveJSProperty('open', false);
   await connect.click();
-  await expect(link(page, 'Read the setup guide')).toBeInViewport();
+  await checkRoute(page, '/setup');
   await page.setViewportSize(viewport(1440));
   await checkSetup(page);
   await link(page.getByRole('banner'), 'Connect agent').click();
@@ -261,11 +261,11 @@ async function checkInteractions() {
   await checkSetup(page);
   await checkDocs(page);
   const nav = page.getByRole('navigation', { name: 'Main navigation' });
-  await link(nav, 'Resources').click();
+  await link(page.getByRole('contentinfo'), 'Resources').click();
   await checkRoute(page, '/resources');
   await checkResources(page);
   await page.goto('/?theme=eidova-default&mode=light');
-  await link(page, `Browse ${entries.length} themes`).click();
+  await link(page, 'Explore the full collection').click();
   await checkRoute(page, '/themes');
   await checkTheme(page, 'light');
   await link(page, 'Next page').click();

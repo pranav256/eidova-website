@@ -74,9 +74,9 @@ try {
   const footerRoutes = await page.locator('footer a').evaluateAll(links => links
     .filter(link => link.origin === location.origin && !link.pathname.includes('.'))
     .map(link => link.pathname).sort());
-  assert.deepEqual(footerRoutes, ['/', '/docs', '/playground', '/resources', '/setup', '/themes']);
+  assert.deepEqual(footerRoutes, ['/', '/components', '/docs', '/foundations', '/playground', '/resources', '/setup', '/themes']);
   for (const nav of await groups.all()) {
-    await expect(nav.getByRole('listitem')).toHaveCount(3);
+    await expect(nav.getByRole('listitem')).toHaveCount(await nav.getByRole('heading').textContent() === 'Explore' ? 5 : 3);
     const title = await nav.getByRole('heading').boundingBox();
     const list = await nav.getByRole('list').boundingBox();
     assert.ok(list.y >= title.y + title.height && Math.abs(list.x - title.x) < 1, 'Footer links sit below their heading.');
@@ -88,7 +88,7 @@ try {
   await expectTheme(page, 'draft-prism-meadow', 'dark');
   await expect(page.getByRole('navigation', { name: 'Theme catalog pages', exact: true }).getByRole('link', { name: 'Next page', exact: true })).toHaveAttribute('href', /theme=draft-prism-meadow.*mode=dark/);
 
-  await page.goto(origin + '/playground', { waitUntil: 'networkidle' });
+  await page.goto(origin + '/playground?mode=system', { waitUntil: 'networkidle' });
   await expectTheme(page, 'eidova-default', 'system');
   await page.emulateMedia({ colorScheme: 'dark' });
   await expect(shell(page)).toHaveCSS('color-scheme', 'dark');
@@ -160,10 +160,12 @@ try {
   await expectTheme(page, 'recent-ovghzcw', 'dark');
   for (const width of [1440, 390]) {
     await page.setViewportSize({ width, height: 844 });
-    await expect(page.locator('.lustre-index')).toBeVisible();
+    await expect(page.locator('.home-library-strip')).toBeVisible();
     await expect(page.locator('#connect')).toBeVisible();
-    await page.locator('.home-actions a[href="#connect"]').click();
-    await expect(page.getByRole('link', { name: 'Read the setup guide' })).toBeInViewport();
+    await page.locator('.home-actions .migration-link-primary').click();
+    await expect(page.getByRole('heading', { name: 'Connect your agent.', exact: true })).toBeVisible();
+    await page.goBack();
+    await expectTheme(page, 'recent-ovghzcw', 'dark');
   }
 
   await page.goto(origin + '/themes/draft-tallymark?theme=draft-baseline-clickhouse&mode=dark');

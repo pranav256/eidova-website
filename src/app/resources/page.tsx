@@ -1,3 +1,4 @@
+import brand from '../../brand.json';
 import type { Metadata } from 'next';
 import { NativeFilterForm } from '../../migration/NativeFilterForm.client';
 import { PageFrame } from '../../migration/PageFrame';
@@ -11,7 +12,7 @@ import '../../resources.css';
 
 export async function generateMetadata({ searchParams }: { searchParams: Promise<SearchParams> }): Promise<Metadata> {
   const { canonical } = resourceResults(await searchParams);
-  return contentMetadata('Resources', 'Find design references, complete source files, previews and licenses in Eidova’s resource library.', canonical);
+  return contentMetadata('Resources', `Find design references, complete source files, previews and licenses in ${brand.name}’s resource library.`, canonical);
 }
 
 function EntryDownload({ entry }: { entry: ResourceEntry }) {
@@ -31,7 +32,7 @@ export default async function ResourcesPage({ searchParams }: { searchParams: Pr
   </nav>;
   return <PageFrame page="resources" searchParams={params}
     hero={<header className="migration-heading resource-heading">
-      <p className="site-eyebrow">Eidova / Source library</p>
+      <p className="site-eyebrow">{brand.name} / Source library</p>
       <h1>Resources</h1>
       <p>Check a design’s source and license, then copy its instructions for your coding agent.</p>
       <p className="resource-total"><strong>{resourceEntries.length.toLocaleString('en-US')}</strong> source packages</p>

@@ -1,3 +1,4 @@
+import brand from '../src/brand.json' with { type: 'json' };
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -211,7 +212,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     metadataByPath.set(path, {
       expectedTitle: page > 1 ? `Website themes — page ${page}` : 'Website themes',
       description: listingDescription,
-      expectedImage: '/social.png',
+      expectedImage: brand.socialImage,
       expectedThemeCount: last - first + 1,
       expectedPaginationLinks: [
         ...(page > 1 ? [themeListingHref({ page: page - 1 })] : []),
@@ -225,7 +226,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     metadataByPath.set(themeDetailHref(entry.id), {
       expectedTitle: detailMetadataTitle(detail.title, detail.concept, titleCounts.get(detail.title) > 1),
       description: detail.design.summary,
-      expectedImage: screenshot ? screenshot.url : '/social.png',
+      expectedImage: screenshot ? screenshot.url : brand.socialImage,
     });
   }
   config.onPage = (path, html, canonical, selectedTheme) => {

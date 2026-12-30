@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { Script } from 'node:vm';
 import ts from 'typescript';
+import brand from '../src/brand.json' with { type: 'json' };
 
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
 const element = (type, props) => ({ type, props: props ?? {} });
@@ -15,6 +16,7 @@ function load(path, react = {}, globals = {}) {
   new Script(compiled, { filename: path }).runInNewContext({
     exports, URLSearchParams, ...globals,
     require(name) {
+      if (name.endsWith('/brand.json')) return { default: brand };
       if (name === 'react/jsx-runtime') return { jsx: element, jsxs: element, Fragment: 'fragment' };
       if (name === 'react') return react;
       if (name === '../components/ui/button') return { Button: 'button' };

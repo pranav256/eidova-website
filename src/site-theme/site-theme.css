@@ -129,39 +129,40 @@
 .site-theme-error { margin-block: .75rem 0; max-width: 72ch; padding: .75rem 1rem; border: .0625rem solid currentColor; border-radius: .375rem; color: var(--site-ink); font-size: .875rem; }
 
 .site-theme-frame[data-site-theme='eidova-default'] {
-  --glass: linear-gradient(125deg, color-mix(in srgb, var(--site-surface) 92%, transparent), color-mix(in srgb, var(--site-surface) 52%, transparent));
-  --glass-depth: inset 0 .0625rem #ffffff24, 0 .75rem 2rem #1017400a;
   --panel-pad: clamp(1rem, 2vw, 2rem);
-  --site-background: light-dark(#f5f6fb, #080c18);
-  --site-surface: light-dark(#fff, #121829);
-  --site-ink: light-dark(#14192b, #f3f5ff);
-  --site-muted: light-dark(#50596e, #b6bfd4);
-  --site-action: light-dark(#4439be, #bebaff);
-  --site-action-ink: light-dark(#fff, #12162c);
-  --site-rule: light-dark(#ced4e2, #30384d);
+  --site-background: light-dark(#faf9fc, #0b0b0f);
+  --site-surface: light-dark(#ffffff, #15151c);
+  --site-ink: light-dark(#202028, #f1eff5);
+  --site-muted: light-dark(#64616e, #aaa6b5);
+  --site-action: light-dark(#5b40c6, #c2afff);
+  --site-action-ink: light-dark(#ffffff, #1b1235);
+  --site-rule: light-dark(#dcd9e4, #303039);
+  --control-border: light-dark(#8a8693, #74707f);
   --site-accent-text: var(--site-action);
-  --master-content-max: 100rem;
-  --site-gutter: clamp(1.25rem, 6vw, 6rem);
+  --print-ink: var(--site-action);
+  --master-content-max: 94rem;
+  --site-gutter: clamp(1.25rem, 4.5vw, 4.5rem);
   --site-section-gap: clamp(3rem, 5vw, 5rem);
-  --radius: 1rem;
+  --radius: .625rem;
   --primary-hover: color-mix(in srgb, var(--site-action) 84%, var(--site-ink));
-  background: radial-gradient(ellipse 55% 35rem at 78% 13rem, light-dark(#dee4ff, #19254a), transparent), var(--site-background);
+  background: var(--site-background);
 }
 [data-site-theme='eidova-default'] :where(h1,h2) { font-weight: 550; letter-spacing: -.055em; }
 [data-site-theme='eidova-default'] .site-theme-header {
   padding-inline: max(var(--site-gutter), (100% - var(--master-content-max)) / 2 + var(--site-gutter));
-  background: color-mix(in srgb, var(--site-background) 46%, transparent);
-  backdrop-filter: blur(1.25rem);
+  background: var(--site-background);
+  backdrop-filter: none;
 }
 [data-site-theme='eidova-default'] .site-theme-header .header-inner { gap: 1rem; min-height: 5rem; }
-[data-site-theme='eidova-default'] .site-header .wordmark, [data-site-theme='eidova-default'] .site-footer .wordmark { gap: .52rem; font: 600 1.62rem/1 var(--site-display); letter-spacing: -.065em; }
-[data-site-theme='eidova-default'] .brand-emblem { width: 2rem; height: 2rem; }
+[data-site-theme='eidova-default'] .site-header .wordmark, [data-site-theme='eidova-default'] .site-footer .wordmark { gap: .65rem; font: 600 1.5rem/1 var(--site-display); letter-spacing: -.055em; }
+[data-site-theme='eidova-default'] .brand-emblem { background: currentColor; mask: var(--brand-logo) center / contain no-repeat; width: 1.5rem; height: 1.5rem; color: var(--site-ink); }
 [data-site-theme='eidova-default'] .desktop-navigation { gap: .2rem; }
-[data-site-theme='eidova-default'] .site-header nav a { font-size: .91rem; color: var(--site-muted); padding-inline: clamp(.5rem, 1.15vw, 1.5rem); }
-[data-site-theme='eidova-default'] .site-header nav a[aria-current] { color: var(--site-ink); background: transparent; text-decoration-color: var(--site-action); text-underline-offset: .5rem; box-shadow: none; }
+[data-site-theme='eidova-default'] .site-header nav a { font-size: .75rem; color: var(--site-muted); padding-inline: .75rem; border-radius: .375rem; }
+[data-site-theme='eidova-default'] .site-header nav a[aria-current] { color: var(--site-ink); background: var(--site-surface); text-decoration: none; box-shadow: none; }
 [data-site-theme='eidova-default'] .site-header nav a:hover { color: var(--site-action); background: var(--site-surface); }
-[data-site-theme='eidova-default'] .connect-link { color: var(--site-ink); border-color: var(--site-rule); border-radius: 2rem; background: var(--site-surface); font-size: .875rem; font-weight: 500; }
+[data-site-theme='eidova-default'] .connect-link { color: var(--site-ink); border-color: var(--site-rule); border-radius: .5rem; background: var(--site-surface); font-size: .75rem; font-weight: 500; min-height: 2.75rem; }
 [data-site-theme='eidova-default'] .connect-link:hover { background: var(--site-ink); color: var(--site-background); }
+[data-site-theme='eidova-default'] .od-button[data-variant='outline'] { border-color: var(--control-border); }
 [data-site-theme='eidova-default'] .site-theme-footer { padding-block: clamp(3rem, 5vw, 5rem) 1.5rem; }
 [data-site-theme='eidova-default'] .site-footer { max-width: calc(var(--master-content-max) - 2 * var(--site-gutter)); }
 [data-site-theme='eidova-default'] :is(.od-button,.od-input,.site-theme-button,.site-theme-appearance select) { border-radius: var(--radius); box-shadow: none; }
@@ -299,10 +300,10 @@
   :is(.resource-heading, .playground-heading, .docs-heading) h1 { font-weight: 550; letter-spacing: -.055em; }
   :is(.docs-navigation, .docs-command.quick-start, .migration-playground-chooser, .resource-library .migration-filters) {
     padding: var(--panel-pad);
-    background: var(--glass);
+    background: var(--site-surface);
     border: .0625rem solid var(--site-rule);
-    border-radius: 1.5rem;
-    box-shadow: var(--glass-depth);
+    border-radius: .75rem;
+    box-shadow: none;
   }
   .docs-navigation a { padding-inline: .5rem; }
   .docs-navigation a:is(:focus-visible, :hover) { background: var(--site-surface); }
@@ -310,13 +311,13 @@
   .resource-library, .migration-playground { border-top: 0; }
   .resource-results-bar { margin-top: 1rem; }
   .migration-playground-detail { padding-top: 0; }
-  .migration-preview-stage { border-radius: var(--radius); box-shadow: var(--glass-depth); }
+  .migration-preview-stage { border-radius: .75rem; box-shadow: none; }
   .migration-preview-stage iframe { border-radius: inherit; }
   :is(.migration-playground, .resource-library, .resource-reader, .docs-command) :is(input, select, pre, textarea) { border-radius: .75rem; }
-  .resource-reader { border-radius: 1.5rem; }
+  .resource-reader { border-radius: .75rem; }
   .resource-reader::backdrop { background: #080c1880; backdrop-filter: blur(.5rem); }
   @media (max-width: 45rem) {
-    .quick-start-clients > div, .resource-library .migration-filters > button { border-radius: calc(1.5rem - var(--panel-pad) - .0625rem); }
-    .quick-start-clients .od-button { border-radius: calc(1.5rem - var(--panel-pad) - .125rem); }
+    .quick-start-clients > div, .resource-library .migration-filters > button { border-radius: .5rem; }
+    .quick-start-clients .od-button { border-radius: .375rem; }
   }
 }

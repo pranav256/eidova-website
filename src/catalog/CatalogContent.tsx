@@ -1,3 +1,4 @@
+import brand from '../brand.json';
 import type { CSSProperties, ReactNode } from 'react';
 import { NativeFilterForm } from '../migration/NativeFilterForm.client';
 import { Button } from '../components/ui/button';
@@ -12,7 +13,7 @@ export function CatalogIntro({ catalog }: { catalog: ThemeCatalogPage }) {
     <p className={styles.eyebrow}>Theme catalog / {catalog.totalCatalog} themes</p>
     <h1>Find a theme for your website.</h1>
     <div className={styles.abstract}>
-      <p>Preview a working site, try its theme on Eidova or download the source.</p>
+      <p>Preview a working site, try its theme on {brand.name} or download the source.</p>
     </div>
   </div>;
 }
@@ -143,8 +144,8 @@ export function ThemeDesign({ theme, searchParams }: { theme: ThemeRecord; searc
           {standalone.length ? <ScreenshotFigures screenshots={standalone} title={theme.title} /> : <p className={styles.supporting}>A screenshot of this entry’s original website has not been published yet. The available source is linked below.</p>}
         </div>
         {theme.implementation.status !== 'pending' && <div className={styles.section}>
-          <h3>Eidova appearance</h3>
-          {appearance.length ? <ScreenshotFigures screenshots={appearance} title={theme.title} /> : <p className={styles.supporting}>A screenshot of this entry applied to Eidova has not been published yet.</p>}
+          <h3>{brand.name} appearance</h3>
+          {appearance.length ? <ScreenshotFigures screenshots={appearance} title={theme.title} /> : <p className={styles.supporting}>A screenshot of this entry applied to {brand.name} has not been published yet.</p>}
         </div>}
       </div>}
       {(theme.sourceHref || theme.downloadHref) && <details className={styles.resourceDisclosure}>
@@ -199,7 +200,7 @@ export function ThemeUsage({ theme, applyAction, searchParams }: { theme: ThemeR
         {theme.setupHref && <ThemeNavigationLink searchParams={searchParams} className={styles.action} href={theme.setupHref}>Read setup instructions</ThemeNavigationLink>}
         {theme.designGuideHref && <ThemeNavigationLink searchParams={searchParams} className={styles.action} href={theme.designGuideHref}>Read adaptation guide</ThemeNavigationLink>}
       </div>
-      {!theme.implementation.adapterAvailable && <p id="theme-apply-status" className={styles.supporting}>This entry’s structural Eidova appearance is not available yet.</p>}
+      {!theme.implementation.adapterAvailable && <p id="theme-apply-status" className={styles.supporting}>This entry’s structural {brand.name} appearance is not available yet.</p>}
       <ol>
         <li>{registry ? <>Read the design guide and the registry index, <code>{theme.entrypoint}</code>. Its <code>registryDependencies</code> list identifies the available source items. Retrieve the components you need with their companion styles, scripts and required notices.</> : <>Read the source entrypoint, <code>{theme.entrypoint}</code>, and its setup instructions. Keep companion styles, scripts, fonts and required notices together.</>}</li>
         <li>Adapt the composition around your audience, real content and primary action. Check font and image permissions before reusing individual assets.</li>
@@ -208,8 +209,8 @@ export function ThemeUsage({ theme, applyAction, searchParams }: { theme: ThemeR
       {theme.design.adaptation.length > 0 && <DesignNotes title="Adaptation notes" notes={theme.design.adaptation} missing="" />}
       <h3>Ask your coding agent</h3>
       <pre className={styles.prompt}>{registry
-        ? `Read Eidova design guidance ${theme.sourceUri}. Inspect the retained registry index at ${theme.sourceHref}; retrieve the needed component items and their registryDependencies, including globals. Read setup and license notices before implementation. This kit is retained source; the replacement website is still in progress.`
-        : `Read Eidova resource ${theme.sourceUri}. Retrieve the complete file list and required source files, following pagination until each file is complete. Read setup and license notices before implementation.`} Adapt {theme.title} to my real content and primary action. Render the result, inspect responsive layouts and keyboard behavior, repair specific findings and report which checks actually ran.</pre>
+        ? `Read ${brand.name} design guidance ${theme.sourceUri}. Inspect the retained registry index at ${theme.sourceHref}; retrieve the needed component items and their registryDependencies, including globals. Read setup and license notices before implementation. This kit is retained source; the replacement website is still in progress.`
+        : `Read ${brand.name} resource ${theme.sourceUri}. Retrieve the complete file list and required source files, following pagination until each file is complete. Read setup and license notices before implementation.`} Adapt {theme.title} to my real content and primary action. Render the result, inspect responsive layouts and keyboard behavior, repair specific findings and report which checks actually ran.</pre>
       <ThemeNavigationLink searchParams={searchParams} className={styles.action} href="/docs">Connect your coding agent</ThemeNavigationLink>
     </section>
     <section className={styles.section} aria-labelledby="theme-source-heading">
@@ -223,7 +224,7 @@ export function ThemeUsage({ theme, applyAction, searchParams }: { theme: ThemeR
         <dt>Rendered review</dt><dd>{theme.implementation.rendered ? 'Both internal reviews recorded for this revision' : theme.implementation.reviews ? 'Internal review incomplete' : 'Not recorded for a replacement revision'}</dd>
         {theme.implementation.reviews && <>
           <dt>Standalone review</dt><dd>{theme.implementation.reviews.standalone === 'passed' ? 'Internal review recorded for this revision' : 'Pending'}</dd>
-          <dt>Eidova review</dt><dd>{theme.implementation.reviews.eidova === 'passed' ? 'Internal review recorded for this revision' : 'Pending'}</dd>
+          <dt>{brand.name} review</dt><dd>{theme.implementation.reviews.eidova === 'passed' ? 'Internal review recorded for this revision' : 'Pending'}</dd>
           <dt>Human visual approval</dt><dd>Not recorded</dd>
         </>}
         {theme.implementation.revision && <><dt>Revision</dt><dd><code>{theme.implementation.revision}</code></dd></>}

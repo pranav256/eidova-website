@@ -3,6 +3,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import test from 'node:test';
 import { Script } from 'node:vm';
 import ts from 'typescript';
+import brand from '../src/brand.json' with { type: 'json' };
 
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
 
@@ -14,6 +15,7 @@ function load(path, env = {}) {
   new Script(compiled, { filename: path }).runInNewContext({
     exports, URL, process: { env },
     require(name) {
+      if (name.endsWith('/brand.json')) return { default: brand };
       if (name.endsWith('/metadata')) return load('src/migration/metadata.ts', env);
       if (name.endsWith('/ThemeBootstrapScript')) return {};
       if (name === 'react/jsx-runtime' || name.endsWith('.css')) return {};

@@ -17,10 +17,10 @@
 
 .brand-name { display: block; white-space: nowrap; }
 
-@supports (mask-image: url('/logo.svg')) {
+@supports (mask-image: linear-gradient(black, black)) {
   .brand-emblem {
     background: currentColor;
-    mask: url('/logo.svg') center / contain no-repeat;
+    mask: var(--brand-logo) center / contain no-repeat;
     font-size: 0;
   }
 }
@@ -31,6 +31,6 @@
 }
 
 .site-theme-frame[data-site-theme='eidova-default'] .brand-emblem {
-  background: url('/logo.svg') center / contain no-repeat;
+  background: var(--brand-logo) center / contain no-repeat;
   mask: none;
 }

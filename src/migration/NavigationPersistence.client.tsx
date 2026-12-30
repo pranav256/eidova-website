@@ -2,9 +2,10 @@
 
 import { useEffect } from 'react';
 import { useSiteTheme } from '../site-theme';
+import { defaultThemeId } from '../lib/theme-selection';
 
 function productPage(pathname: string) {
-  return ['/', '/docs', '/resources', '/playground', '/setup', '/themes'].includes(pathname) || pathname.startsWith('/themes/');
+  return ['/', '/components', '/foundations', '/docs', '/resources', '/playground', '/setup', '/themes'].includes(pathname) || pathname.startsWith('/themes/');
 }
 
 export function NavigationPersistence() {
@@ -50,7 +51,7 @@ export function NavigationPersistence() {
       menu.querySelector('summary')?.focus();
       event.preventDefault();
     };
-    const mobile = window.matchMedia('(max-width: 48rem)');
+    const mobile = window.matchMedia(theme.id === defaultThemeId ? '(max-width: 66rem)' : '(max-width: 48rem)');
     let lastNavigationFocus: Element | null = null;
     const forgetNavigationFocus = (event?: Event) => {
       lastNavigationFocus = null;

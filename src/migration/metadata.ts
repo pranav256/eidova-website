@@ -1,3 +1,4 @@
+import brand from '../brand.json';
 import type { Metadata } from 'next';
 
 export const siteOrigin = process.env.NEXT_PUBLIC_SITE_URL || 'https://eidova.129.225.71.234.sslip.io';
@@ -10,8 +11,8 @@ export function contentMetadata(title: string, description: string, canonical: s
     title,
     description,
     alternates: { canonical },
-    openGraph: { title, description, url: canonical, siteName: 'Eidova', type: 'website', images: ['/social.png'] },
-    twitter: { card: 'summary_large_image', title, description, images: ['/social.png'] },
+    openGraph: { title, description, url: canonical, siteName: brand.name, type: 'website', images: [brand.socialImage] },
+    twitter: { card: 'summary_large_image', title, description, images: [brand.socialImage] },
   };
 }
 

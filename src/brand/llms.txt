@@ -1,0 +1,64 @@
+# {{name}}
+
+> Reference research, website blueprints, design resources and review tools for coding agents building original websites.
+> Author: [Pranav PK (@pranav256)](https://pranav256.vercel.app) · [GitHub](https://github.com/pranav256)
+
+## Connect
+
+- [MCP](https://eidova.129.225.71.234.sslip.io/mcp): All public tools in one connection. Use an MCP client, not a browser GET.
+- [Home and quick start](https://eidova.129.225.71.234.sslip.io/#connect): See how {{name}} works and choose your client setup.
+- [Themes](https://eidova.129.225.71.234.sslip.io/themes): Browse all 452 identities with design guidance, source provenance and explicit implementation/review status.
+- [Playground](https://eidova.129.225.71.234.sslip.io/playground): Explore available full websites in an isolated preview, inspect their source and apply available structural themes to {{name}}.
+- [Server metadata](https://eidova.129.225.71.234.sslip.io/server.json): MCP Registry-format metadata; npm and Registry publication remain deferred.
+
+## Agent and client setup
+
+- [AGENTS.md starter](https://eidova.129.225.71.234.sslip.io/AGENTS.md): Review and merge into existing project instructions. Does not configure the connection.
+- [Codex configuration](https://eidova.129.225.71.234.sslip.io/mcp-config/codex.toml)
+- [Claude Code configuration](https://eidova.129.225.71.234.sslip.io/mcp-config/claude-code.json)
+- [Cursor configuration](https://eidova.129.225.71.234.sslip.io/mcp-config/cursor.json)
+- [VS Code configuration](https://eidova.129.225.71.234.sslip.io/mcp-config/vscode.json)
+- [OpenCode V2 HTTP configuration](https://eidova.129.225.71.234.sslip.io/mcp-config/opencode.json)
+- [Codex CLI 0.172.0 local stdio configuration](https://eidova.129.225.71.234.sslip.io/mcp-config/codex-stdio.toml)
+- [Claude Code 2.1.333 local stdio configuration](https://eidova.129.225.71.234.sslip.io/mcp-config/claude-code-stdio.json)
+- [OpenCode V2 local stdio configuration](https://eidova.129.225.71.234.sslip.io/mcp-config/opencode-stdio.json)
+- [Connect a client](https://eidova.129.225.71.234.sslip.io/setup)
+- [Setup reference](https://github.com/pranav256/eidova-mcp/blob/main/docs/AGENT-SETUP.md)
+- [Client compatibility and stdio setup](https://github.com/pranav256/eidova-mcp/blob/main/docs/CLIENTS.md)
+
+The HTTP configuration files use the public endpoint. For OpenCode V2, run
+`opencode mcp add eidova --url https://eidova.129.225.71.234.sslip.io/mcp` from the project,
+or merge the downloaded configuration under `mcp.servers` in opencode.json(c).
+Add --global to the command when you want the connection in every project.
+Check `opencode mcp list`; if authentication is requested, use /mcps in OpenCode.
+Merge into existing configuration rather than replacing unrelated settings.
+
+The local stdio files invoke
+the installed entry from the same reviewed eidova-mcp-0.2.0.tgz; replace the
+example absolute path and preserve spaces within one argument. Follow the setup
+reference for installation. These configuration examples do not establish a
+successful client connection or model run. Use the dated compatibility evidence
+for tested client versions. Local checks do not imply deployment or publication;
+npm and Registry publication remain deferred.
+
+## Product and reference
+
+- [Documentation](https://eidova.129.225.71.234.sslip.io/docs)
+- [Website workflow](https://eidova.129.225.71.234.sslip.io/docs#workflow): Use get-design-workflow to track progress. Supply a nonblank artifact label for each passing check. Use get-website-blueprint and research-web-reference with browser observations; your coding agent implements and renders the website.
+- [Local commands](https://eidova.129.225.71.234.sslip.io/docs#local-commands): Browser review, component install preview and token diff.
+- [Review evidence](https://eidova.129.225.71.234.sslip.io/docs#review-evidence): Source findings, partial geometry reports and human review.
+- [Review quality gate](https://github.com/pranav256/eidova-mcp/blob/main/docs/REVIEW-QUALITY.md): Negative/clean fixtures, tool coverage and known limits.
+- [Resources](https://eidova.129.225.71.234.sslip.io/resources): The local catalog has 1,174 packages, including 226 authored Theme-Lab themes approved for catalog inclusion. Use find-website-theme and get-website-theme for the 452 website entries. Follow the returned source links and read every manifest page with read-resource. Catalog inclusion does not clear third-party redistribution rights.
+- [API reference](https://github.com/pranav256/eidova-mcp/blob/main/docs/API.md)
+- [Runtime boundaries](https://github.com/pranav256/eidova-mcp/blob/main/docs/RUNTIME-BOUNDARIES.md)
+- [Security](https://github.com/pranav256/eidova-mcp/blob/main/SECURITY.md)
+
+Public tools return source, guidance, evidence and commands. They do not execute projects,
+perform hosted installation or supply trusted dashboard captures. Public use needs no key.
+Private capability keys must never appear in URLs or browser-exposed configuration.
+
+Source review reports deterministic findings and unverified checks. A clean result does
+not establish computed contrast, dynamic accessible names, keyboard behavior or visual quality.
+Spacing reports with missing widths or declared states are partial and withhold the geometry
+score. Local review-browser captures widths and named states; hosted capture is unavailable.
+Icon discovery is included in the same connection; preserve kit icons when they already fit.

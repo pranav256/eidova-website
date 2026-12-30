@@ -1,4 +1,5 @@
 import type { NextConfig } from 'next';
+import brand from './src/brand.json';
 import { PHASE_PRODUCTION_BUILD } from 'next/constants.js';
 import { resolve } from 'node:path';
 
@@ -20,7 +21,7 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
-      { source: '/favicon.ico', destination: '/logo.svg', permanent: true },
+      { source: '/favicon.ico', destination: brand.logo, permanent: true },
       { source: '/index.html', destination: '/', permanent: true },
       { source: '/docs/index.html', destination: '/docs', permanent: true },
       { source: '/resources/index.html', destination: '/resources', permanent: true },
@@ -60,6 +61,7 @@ async function config(phase: string): Promise<NextConfig> {
       '/themes/\\[id\\]/source': files,
       '/docs': files,
       '/playground': files,
+      '/theme-studies/*': [...files, 'public/theme-assets/*/*/source/*.html'],
     },
   };
 }

@@ -4,6 +4,7 @@
 @import "../styles.css";
 @import "../brand.css";
 @import "../quick-start.css";
+@import "../system.css";
 @custom-variant dark (&:is([data-theme="dark"] *));
 
 @theme inline {
@@ -18,7 +19,7 @@
 }
 
 :root {
-  --background: #f6f5f0; --foreground: #222421; --card: #fffefa; --card-foreground: #222421;
+  --background: #faf9fc; --foreground: #222421; --card: #fffefa; --card-foreground: #222421;
   --primary: #244bdf; --primary-foreground: #fff; --secondary: #e8e9e3; --secondary-foreground: #222421;
   --muted: #e8e9e3; --muted-foreground: #575d55; --accent: #e5eaff; --accent-foreground: #222421;
   --border: #c6c9be; --input: #fffefa; --ring: #244bdf; --popover: #fffefa; --popover-foreground: #222421;
@@ -32,6 +33,7 @@ body { background: var(--background); color: var(--foreground); font-family: var
 .site-theme-frame {
   --background: var(--site-background); --foreground: var(--site-ink); --card: var(--site-surface); --card-foreground: var(--site-ink);
   --primary: var(--site-action); --primary-foreground: var(--site-action-ink); --secondary: var(--site-surface); --secondary-foreground: var(--site-ink);
+  --action: var(--site-action); --action-foreground: var(--site-action-ink);
   --muted: var(--site-surface); --muted-foreground: var(--site-muted); --accent: var(--site-surface); --accent-foreground: var(--site-ink);
   --border: var(--site-rule); --input: var(--site-surface); --ring: var(--site-action); --popover: var(--site-surface); --popover-foreground: var(--site-ink);
   --font-sans: var(--site-font); --font-display: var(--site-display); --field: var(--site-surface); --control-border: var(--site-rule); --line-strong: var(--site-rule);
@@ -58,6 +60,6 @@ button, summary { cursor: pointer; }
 .migration-filters input, .migration-filters select { min-height: 2.75rem; padding: .625rem .75rem; width: 100%; border: .0625rem solid var(--border); border-radius: var(--radius); background: var(--input); color: var(--foreground); }
 .migration-filters button { min-height: 2.75rem; padding: .625rem 1.25rem; background: var(--primary); color: var(--primary-foreground); border-radius: var(--radius); }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) { --background: #151713; --foreground: #f5f6ef; --card: #1d201a; --card-foreground: #f5f6ef; --primary: #9db1ff; --primary-foreground: #12204f; --secondary: #2b3025; --secondary-foreground: #f5f6ef; --muted: #2b3025; --muted-foreground: #b3bbab; --accent: #283753; --accent-foreground: #f5f6ef; --border: #47503e; --input: #1d201a; --ring: #9db1ff; --popover: #1d201a; --popover-foreground: #f5f6ef; }
+  :root:not([data-theme="light"]) { --background: #0b0b0f; --foreground: #f1eff5; --card: #15151c; --card-foreground: #f1eff5; --primary: #9db1ff; --primary-foreground: #12204f; --secondary: #252530; --secondary-foreground: #f1eff5; --muted: #252530; --muted-foreground: #aaa6b5; --accent: #283753; --accent-foreground: #f1eff5; --border: #41414f; --input: #15151c; --ring: #9db1ff; --popover: #15151c; --popover-foreground: #f1eff5; }
 }
-:root[data-theme="dark"] { --background: #151713; --foreground: #f5f6ef; --card: #1d201a; --card-foreground: #f5f6ef; --primary: #9db1ff; --primary-foreground: #12204f; --secondary: #2b3025; --secondary-foreground: #f5f6ef; --muted: #2b3025; --muted-foreground: #b3bbab; --accent: #283753; --accent-foreground: #f5f6ef; --border: #47503e; --input: #1d201a; --ring: #9db1ff; --popover: #1d201a; --popover-foreground: #f5f6ef; }
+:root[data-theme="dark"] { --background: #0b0b0f; --foreground: #f1eff5; --card: #15151c; --card-foreground: #f1eff5; --primary: #9db1ff; --primary-foreground: #12204f; --secondary: #252530; --secondary-foreground: #f1eff5; --muted: #252530; --muted-foreground: #aaa6b5; --accent: #283753; --accent-foreground: #f1eff5; --border: #41414f; --input: #15151c; --ring: #9db1ff; --popover: #15151c; --popover-foreground: #f1eff5; }

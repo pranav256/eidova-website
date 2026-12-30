@@ -1,8 +1,10 @@
+import brand from '../src/brand.json' with { type: 'json' };
 import assert from 'node:assert/strict';
 import { closeSync, existsSync, fstatSync, openSync, readSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { THEME_PAGE_SIZE, themeDetailHref, themeListingHref } from '../src/catalog/model.ts';
+import { canonicalContentHref } from '../src/lib/theme-selection.ts';
 import { elements, inspectPublicHtml, renderedMarkup, visibleText } from './overhaul-public-contracts.mjs';
 
 export const reviewOrigin = new URL(process.env.REVIEW_URL || 'http://127.0.0.1:5512').origin;
@@ -145,7 +147,7 @@ export function assertRouteMetadata(
     const downloads = elements(html, 'a').filter(link => 'download' in link && link.href?.includes('/source/'));
     assert.deepEqual(downloads.map(link => link.href), sourceFiles, `${path}: source download links differ from manifest page.`);
   }
-  assert.ok(metadata.title.includes('Eidova'), `${path}: title must identify Eidova.`);
+  assert.ok(metadata.title.includes(brand.name), `${path}: title must identify ${brand.name}.`);
   if (expectedTitle) {
     assert.ok(metadata.title.includes(expectedTitle), `${path}: title must identify ${expectedTitle}.`);
     assert.equal(metadata.openGraphTitle, expectedTitle, path);
@@ -174,7 +176,10 @@ export function assertRouteMetadata(
     }
   }
   if (expectedPaginationLinks?.length) {
-    const hrefs = new Set(elements(html, 'a').map(link => link.href).filter(Boolean));
+    const hrefs = new Set(elements(html, 'a').map(link => link.href).filter(Boolean).map(href => {
+      const url = new URL(href, expectedCanonicalOrigin);
+      return url.origin === expectedCanonicalOrigin ? canonicalContentHref(url.pathname + url.search) : url.href;
+    }));
     for (const href of expectedPaginationLinks) {
       assert.ok(hrefs.has(href), `${path}: missing pagination link ${href}.`);
     }
@@ -271,11 +276,13 @@ export function loadCatalogMetadataIndex({ publicRoot = new URL('../public/', im
 export function buildMetadataPlan(catalog) {
   const listingDescription = `Explore ${catalog.total} theme identities with design notes, source information and available website previews.`;
   const checks = [
-    { kind: 'core', path: '/', canonical: '/', expectedTitle: 'Eidova — Build websites worth looking at', description: 'Website blueprints, reference research, themes and review tools for your coding agent. One MCP connection.', expectedImage: '/social.png', expectedText: /Build websites worth looking at\./ },
-    { kind: 'core', path: '/docs', canonical: '/docs', expectedTitle: 'The manual', description: 'Connect your coding agent to Eidova, plan a website, retrieve complete source and verify the rendered result. Tools, setup, local commands and API references.', expectedImage: '/social.png', expectedText: /The manual\./ },
-    { kind: 'core', path: '/setup', canonical: '/setup', expectedTitle: 'Connect your agent', description: 'Connect Codex, Claude Code, Cursor, VS Code or another MCP client to Eidova. Setup commands, configuration downloads and troubleshooting.', expectedImage: '/social.png', expectedText: /Connect your agent\./ },
-    { kind: 'core', path: '/resources', canonical: '/resources', expectedTitle: 'Resources', description: 'Find design references, complete source files, previews and licenses in Eidova’s resource library.', expectedImage: '/social.png', expectedText: /Search resources/ },
-    { kind: 'core', path: '/playground', canonical: '/playground', expectedTitle: 'Playground', description: 'Explore complete website themes in an isolated preview, inspect their source and apply available designs to Eidova.', expectedImage: '/social.png', expectedText: /Compare in context\./ },
+    { kind: 'core', path: '/', canonical: '/', expectedTitle: `${brand.name} · Design systems for what comes next`, description: 'A design system for coding agents. Explore working components, original website directions and complete source. Build and review in your own project.', expectedImage: brand.socialImage, expectedText: /Build websites worth looking at\./ },
+    { kind: 'core', path: '/foundations', canonical: '/foundations', expectedTitle: 'Foundations', description: `The typography, color, space and motion behind ${brand.name}. Explore semantic tokens in dark and light appearance and use the component examples.`, expectedImage: brand.socialImage, expectedText: /A point of view,/ },
+    { kind: 'core', path: '/components', canonical: '/components', expectedTitle: 'Components', description: `Explore the components used to build ${brand.name}. Try buttons, forms, selection, dialogs, feedback and progress with implementation examples.`, expectedImage: brand.socialImage, expectedText: /The building blocks,/ },
+    { kind: 'core', path: '/docs', canonical: '/docs', expectedTitle: 'The manual', description: `Connect your coding agent to ${brand.name}, plan a website, retrieve complete source and verify the rendered result. Tools, setup, local commands and API references.`, expectedImage: brand.socialImage, expectedText: /The manual\./ },
+    { kind: 'core', path: '/setup', canonical: '/setup', expectedTitle: 'Connect your agent', description: `Connect Codex, Claude Code, Cursor, VS Code or another MCP client to ${brand.name}. Setup commands, configuration downloads and troubleshooting.`, expectedImage: brand.socialImage, expectedText: /Connect your agent\./ },
+    { kind: 'core', path: '/resources', canonical: '/resources', expectedTitle: 'Resources', description: `Find design references, complete source files, previews and licenses in ${brand.name}’s resource library.`, expectedImage: brand.socialImage, expectedText: /Search resources/ },
+    { kind: 'core', path: '/playground', canonical: '/playground', expectedTitle: 'Playground', description: `Explore complete website themes in an isolated preview, inspect their source and apply available designs to ${brand.name}.`, expectedImage: brand.socialImage, expectedText: /Compare in context\./ },
   ];
 
   for (let page = 1; page <= catalog.pageCount; page++) {
@@ -288,7 +295,7 @@ export function buildMetadataPlan(catalog) {
       canonical: path,
       expectedTitle: page > 1 ? `Website themes — page ${page}` : 'Website themes',
       description: listingDescription,
-      expectedImage: '/social.png',
+      expectedImage: brand.socialImage,
       expectedText: new RegExp(`${first}–${last} of ${catalog.total} themes`),
       expectedThemeCount: last - first + 1,
       expectedPaginationLinks: [
@@ -306,7 +313,7 @@ export function buildMetadataPlan(catalog) {
       canonical: detailPath,
       expectedTitle: entry.detailTitle,
       description: entry.description,
-      expectedImage: entry.screenshot ? entry.screenshot.url : '/social.png',
+      expectedImage: entry.screenshot ? entry.screenshot.url : brand.socialImage,
       expectedText: new RegExp(escapeRegExp(entry.title)),
     });
 
@@ -336,7 +343,7 @@ export function buildMetadataPlan(catalog) {
         canonical: sourceBasePath,
         expectedTitle: `${entry.title} source`,
         description: sourceDescription,
-        expectedImage: '/social.png',
+        expectedImage: brand.socialImage,
         noindex: true,
         sourceFiles: hasFiles ? pageFiles : [],
         expectedPaginationLinks: [
@@ -352,7 +359,7 @@ export function buildMetadataPlan(catalog) {
   const samplePattern = new RegExp(escapeRegExp(sample.title));
   const sampleDetail = themeDetailHref(sample.id);
   checks.push(
-    { kind: 'appearance', path: `/?theme=${sample.id}&mode=dark`, canonical: '/', expectedTitle: 'Eidova — Build websites worth looking at', expectedText: /Build websites worth looking at\./ },
+    { kind: 'appearance', path: `/?theme=${sample.id}&mode=dark`, canonical: '/', expectedTitle: 'Eidova · Design systems for what comes next', expectedText: /Build websites worth looking at\./ },
     { kind: 'appearance', path: `/docs?theme=${sample.id}&mode=light`, canonical: '/docs', expectedTitle: 'The manual', expectedText: /The manual\./ },
     { kind: 'appearance', path: `/themes?page=2&theme=${sample.id}&mode=dark`, canonical: '/themes?page=2', expectedTitle: 'Website themes — page 2', description: listingDescription, expectedText: new RegExp(`${THEME_PAGE_SIZE + 1}–${Math.min(catalog.total, THEME_PAGE_SIZE * 2)} of ${catalog.total} themes`) },
     { kind: 'appearance', path: `${sampleDetail}?theme=eidova-default&mode=system`, canonical: sampleDetail, expectedTitle: sample.detailTitle, description: sample.description, expectedText: samplePattern },
@@ -407,14 +414,14 @@ export function verifySitemapXml(xml, expectedIds, pageCount, expectedOrigin = c
   }
   const listingPaths = ['/themes', ...Array.from({ length: Math.max(0, pageCount - 1) }, (_, index) => `/themes?page=${index + 2}`)];
   const actualPaths = new Set(urls.map(url => url.pathname + url.search));
-  for (const path of ['/', '/playground', '/resources', '/docs', '/setup', ...listingPaths]) {
+  for (const path of ['/', '/components', '/foundations', '/playground', '/resources', '/docs', '/setup', ...listingPaths]) {
     assert.ok(actualPaths.has(path), `${path} missing from sitemap.`);
   }
   const actualListingPaths = urls.filter(url => url.pathname === '/themes').map(url => url.pathname + url.search).sort();
   assert.deepEqual(actualListingPaths, [...listingPaths].sort(), 'Sitemap listing pagination differs from catalog pageCount.');
   const actualIds = urls.flatMap(url => url.pathname.match(/^\/themes\/([^/]+)$/)?.slice(1) || []).map(decodeURIComponent).sort();
   assert.deepEqual(actualIds, [...expectedIds].sort(), 'Every original identity must remain in the generated native sitemap.');
-  assert.equal(urls.length, 5 + listingPaths.length + expectedIds.length, 'Sitemap contains unexpected extra routes.');
+  assert.equal(urls.length, 7 + listingPaths.length + expectedIds.length, 'Sitemap contains unexpected extra routes.');
   return { urls, actualListingPaths, actualIds };
 }
 

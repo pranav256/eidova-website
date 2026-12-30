@@ -15,6 +15,7 @@ export type ThemeSelection = SavedThemeSelection & {
 
 export const themeSelectionKey = 'eidova-site-appearance-v1';
 export const defaultThemeId = 'eidova-default';
+export const defaultAppearance: ThemeAppearance = 'dark';
 const internalOrigin = 'https://eidova.invalid';
 
 export function isThemeId(value: unknown): value is string {
@@ -72,7 +73,7 @@ export function parseThemeSelection(params: URLSearchParams, saved: SavedThemeSe
   return {
     version: 1,
     themeId: explicitTheme ? validTheme && requestedTheme !== defaultThemeId ? requestedTheme : null : saved?.themeId ?? null,
-    appearance: explicitAppearance ? isThemeAppearance(requestedAppearance) ? requestedAppearance : 'system' : saved?.appearance ?? 'system',
+    appearance: explicitAppearance ? isThemeAppearance(requestedAppearance) ? requestedAppearance : 'system' : saved?.appearance ?? defaultAppearance,
     explicitTheme,
     explicitAppearance,
     invalidTheme: explicitTheme && !validTheme,
@@ -91,7 +92,7 @@ export function themeSelectionHref(href: string, selection: Pick<SavedThemeSelec
 export function themeNavigationHref(href: string, params: ThemeNavigationParams = {}): string {
   if (href.startsWith('#')) return href;
   const url = new URL(href, internalOrigin);
-  const productPage = ['/', '/themes', '/docs', '/setup', '/resources', '/playground'].includes(url.pathname) || /^\/themes\/[^/]+(?:\/source)?$/.test(url.pathname);
+  const productPage = ['/', '/themes', '/components', '/foundations', '/docs', '/setup', '/resources', '/playground'].includes(url.pathname) || /^\/themes\/[^/]+(?:\/source)?$/.test(url.pathname);
   if (url.origin !== internalOrigin || !productPage) return href;
   for (const key of ['theme', 'mode']) {
     const value = Array.isArray(params[key]) ? params[key][0] : params[key];

@@ -1,9 +1,10 @@
+import brand from '../../brand.json';
 import { PageFrame } from '../../migration/PageFrame';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Theme not found',
-  description: 'This theme is not in the current Eidova catalog. Browse the available themes.',
+  description: `This theme is not in the current ${brand.name} catalog. Browse the available themes.`,
   robots: { index: false, follow: true },
 };
 

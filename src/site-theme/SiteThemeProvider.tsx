@@ -1,7 +1,7 @@
 'use client';
 
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from 'react';
-import { defaultThemeId, parseThemeSelection, readSavedThemeSelection, saveThemeSelection, themeSelectionHref, themeSelectionKey, type ThemeAppearance } from '../lib/theme-selection';
+import { defaultAppearance, defaultThemeId, parseThemeSelection, readSavedThemeSelection, saveThemeSelection, themeSelectionHref, themeSelectionKey, type ThemeAppearance } from '../lib/theme-selection';
 import { commitThemeAssets, parseSiteTheme, resolveSiteTheme, stageThemeAssets, type StagedThemeAssets } from './assets';
 import { defaultSiteTheme, type SiteTheme } from './types';
 import './site-theme.css';
@@ -22,7 +22,7 @@ type ThemeContext = {
 const SiteThemeContext = createContext<ThemeContext | null>(null);
 const preferenceSaveFeedback = 'Your design is applied. This browser could not remember your choice. Use “Copy design link” to keep it.';
 
-export function SiteThemeProvider({ initialTheme = defaultSiteTheme, initialAppearance = 'system', children }: {
+export function SiteThemeProvider({ initialTheme = defaultSiteTheme, initialAppearance = defaultAppearance, children }: {
   initialTheme?: SiteTheme;
   initialAppearance?: ThemeAppearance;
   children: ReactNode;

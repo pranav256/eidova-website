@@ -1,3 +1,4 @@
+import brand from './brand.json' with { type: 'json' };
 import { sitePalettes, type ThemeMode } from './design-catalog';
 import type { ThemeFonts } from './theme-fonts';
 
@@ -46,7 +47,7 @@ function renderBlock(block: PlaygroundBlock, index: number): string {
       content = `<div class="tabs" role="tablist" aria-label="${title}"><button type="button" role="tab" id="${id}-overview-tab" aria-controls="${id}-overview" aria-selected="true">Overview</button><button type="button" role="tab" id="${id}-activity-tab" aria-controls="${id}-activity" aria-selected="false" tabindex="-1">Activity</button></div><div class="tab-panel" role="tabpanel" id="${id}-overview" aria-labelledby="${id}-overview-tab" tabindex="0"><h3>Everything has a starting point.</h3><p class="muted">Bring your notes, your plans, and your best unfinished ideas.</p>${button}</div><div class="tab-panel" role="tabpanel" id="${id}-activity" aria-labelledby="${id}-activity-tab" tabindex="0" hidden><h3>A little progress, every day.</h3><p class="muted">Your workspace was created today. Add a project to start your activity.</p></div>`;
       break;
     case 'accordion':
-      content = `<div class="questions"><details open><summary>Can I use these in my project?</summary><p class="muted">Yes. Ask your coding agent to use Eidova. It can choose components and adapt them to your project.</p></details><details><summary>Do these controls work?</summary><p class="muted">Yes. Try the form, switch the tabs, or open the dialog. These examples run in your browser.</p></details><details><summary>What happens to the sample data?</summary><p class="muted">The form validates locally. Your entries stay in this preview and are not sent anywhere.</p></details></div>`;
+      content = `<div class="questions"><details open><summary>Can I use these in my project?</summary><p class="muted">Yes. Ask your coding agent to use ${escapeHtml(brand.name)}. It can choose components and adapt them to your project.</p></details><details><summary>Do these controls work?</summary><p class="muted">Yes. Try the form, switch the tabs, or open the dialog. These examples run in your browser.</p></details><details><summary>What happens to the sample data?</summary><p class="muted">The form validates locally. Your entries stay in this preview and are not sent anywhere.</p></details></div>`;
       break;
     case 'dialog':
       content = `<button class="button" type="button" data-open="${id}-dialog">${action}</button><dialog id="${id}-dialog" aria-labelledby="${id}-dialog-title" aria-describedby="${id}-dialog-description"><h2 id="${id}-dialog-title">${title}</h2><p id="${id}-dialog-description" class="muted">${description}</p><p>Everything in this demo stays in your browser.</p><div class="actions"><button class="button secondary" type="button" data-close>Cancel</button><button class="button" type="button" data-confirm>Looks good</button></div></dialog><p class="muted small">Try Escape to close it, or Tab to move between actions.</p>`;
@@ -75,8 +76,8 @@ export function renderPlaygroundHtml(options: { mode: ThemeMode; themeName: stri
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; font-src data:; form-action 'none'; base-uri 'none'">
-<title>Eidova component playground</title>
-<meta name="generator" content="Eidova modular playground">
+<title>${escapeHtml(brand.name)} component playground</title>
+<meta name="generator" content="${escapeHtml(brand.name)} modular playground">
 <style>
 ${options.fonts?.css ?? ''}
 :root{${variables};--gap:20px;color-scheme:${options.mode};--font-geist-sans:Geist;--font-geist:Geist;--font-geist-mono:'Space Mono';--font-inter-var:Inter;--font-inter:Inter}

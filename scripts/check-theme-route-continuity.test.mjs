@@ -40,6 +40,7 @@ function load(relative) {
       if (name === 'next/navigation') return { notFound() { throw new Error('not found'); } };
       if (!name.startsWith('.')) return require(name);
       const target = resolve(dirname(path), name);
+      if (name.endsWith('.json')) return { default: JSON.parse(readFileSync(target, 'utf8')) };
       return load(pathToFileURL(target + (existsSync(target + '.tsx') ? '.tsx' : '.ts')).href);
     },
   });

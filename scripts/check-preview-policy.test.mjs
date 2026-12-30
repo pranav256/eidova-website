@@ -6,6 +6,7 @@ import ts from 'typescript';
 import { elements } from './overhaul-public-contracts.mjs';
 import test from 'node:test';
 import nextConfig from '../next.config.ts';
+import brand from '../src/brand.json' with { type: 'json' };
 
 const policies = (await nextConfig.headers()).flatMap(route => route.headers
   .filter(header => header.key.toLowerCase() === 'content-security-policy')
@@ -52,8 +53,10 @@ test('the original website iframe independently permits downloads with the same 
     compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, jsx: ts.JsxEmit.ReactJSX },
   });
   const exports = {};
-  new Script(outputText).runInNewContext({ exports, require: name =>
-    name.endsWith('/ui/button') ? { Button: () => null } : require(name) });
+  new Script(outputText).runInNewContext({ exports, require(name) {
+    if (name.endsWith('/brand.json')) return { default: brand };
+    return name.endsWith('/ui/button') ? { Button: () => null } : require(name);
+  } });
   const url = '/theme-assets/example/source/index.html';
   const html = renderToStaticMarkup(React.createElement(exports.WebsitePreview, { url, title: 'Example' }));
   const frames = elements(html, 'iframe');

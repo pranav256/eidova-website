@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { canonicalContentHref, defaultThemeId, parseSavedThemeSelection, parseThemeSelection, readSavedThemeSelection, saveThemeSelection, shareThemeHref, themeSelectionHref } from '../lib/theme-selection';
+import { canonicalContentHref, defaultAppearance, defaultThemeId, parseSavedThemeSelection, parseThemeSelection, readSavedThemeSelection, saveThemeSelection, shareThemeHref, themeNavigationHref, themeSelectionHref } from '../lib/theme-selection';
 import { commitThemeAssets, isThemeAssetPath, parseSiteTheme, resolveSiteTheme, stageThemeAssets } from './assets';
 
 const revision = 'a'.repeat(64);
@@ -10,6 +10,24 @@ const descriptor = {
   css: `/theme-assets/research-journal/${revision}/source/eidova.css`,
   fonts: [`/theme-assets/research-journal/${revision}/source/assets/body.woff2`], status: 'original',
 };
+
+test('dark is the default while explicit and remembered appearances are preserved', () => {
+  assert.equal(defaultAppearance, 'dark');
+  assert.equal(parseThemeSelection(new URLSearchParams()).appearance, 'dark');
+  for (const appearance of ['light', 'dark', 'system'] as const) {
+    assert.equal(parseThemeSelection(new URLSearchParams('mode=' + appearance), saved).appearance, appearance);
+    assert.equal(parseThemeSelection(new URLSearchParams(), { ...saved, appearance }).appearance, appearance);
+  }
+  for (const mode of ['', 'invalid']) assert.equal(parseThemeSelection(new URLSearchParams('mode=' + mode), saved).appearance, 'system');
+});
+
+test('system reference routes carry appearance while preserving their section and canonical identity', () => {
+  for (const route of ['/components', '/foundations']) {
+    const href = themeNavigationHref(route + '#details', { theme: 'research-journal', mode: 'light' });
+    assert.equal(href, route + '?theme=research-journal&mode=light#details');
+    assert.equal(canonicalContentHref(href), route);
+  }
+});
 
 test('explicit shared choices override remembered design and reset survives a saved choice', () => {
   const selected = parseThemeSelection(new URLSearchParams('theme=studio-tools&mode=light'), saved);

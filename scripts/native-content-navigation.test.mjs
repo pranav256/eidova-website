@@ -34,7 +34,7 @@ function load(relative) {
       if (name.endsWith('.css')) return {};
       if (name.includes('/components/ui/') || name.endsWith('/migration/FormControls.client')) return { Button: props => element('button', props), Input: props => element('input', props) };
       if (name.endsWith('SiteThemeProvider')) return { useSiteTheme: () => active };
-      if (name.endsWith('/site-theme')) return { ApplyThemeButton: props => element('button', props) };
+      if (name.endsWith('/site-theme') || name.endsWith('/ThemeControls')) return { ApplyThemeButton: props => element('button', props) };
       if (name.endsWith('/migration/PageFrame')) return { PageFrame: props => element('frame', props) };
       if (name.endsWith('/migration/NativeFilterForm.client')) return { NativeFilterForm: props => element('form', props) };
       if (name === './metadata' || name.endsWith('/migration/metadata')) return {
@@ -47,6 +47,9 @@ function load(relative) {
       };
       for (const component of ['Setup', 'ResourceActions', 'WebsitePreview', 'CopyText', 'PrintStudy']) {
         if (name.endsWith('/migration/' + component + '.client')) return { [component]: props => element(component, props) };
+      }
+      for (const component of ['FerrariSculpture', 'SystemSpecimen', 'SystemExamples', 'ThemeStudy']) {
+        if (name.endsWith('/' + component) || name.endsWith('/' + component + '.client')) return { [component]: props => element(component, props) };
       }
       if (!name.startsWith('.')) return require(name);
       const target = resolve(dirname(path), name);
@@ -66,8 +69,8 @@ function nodes(tree) {
 }
 
 const searchParams = { theme: 'artistic', mode: 'dark', q: 'design', kind: 'design-systems', preview: 'example', page: '2', 'tool-q': 'forms' };
-const routes = ['page.tsx', 'docs/page.tsx', 'resources/page.tsx', 'playground/page.tsx', 'setup/page.tsx'];
-const product = href => /^\/(?:$|themes(?:\/|\?|$)|docs(?:\?|#|$)|setup(?:\?|#|$)|resources(?:\?|#|$)|playground(?:\?|#|$))/.test(href);
+const routes = ['page.tsx', 'docs/page.tsx', 'resources/page.tsx', 'playground/page.tsx', 'setup/page.tsx', 'components/page.tsx', 'foundations/page.tsx'];
+const product = href => /^\/(?:$|themes(?:\/|\?|$)|components(?:\?|#|$)|foundations(?:\?|#|$)|docs(?:\?|#|$)|setup(?:\?|#|$)|resources(?:\?|#|$)|playground(?:\?|#|$))/.test(href);
 const choices = [
   { theme: { id: 'artistic' }, appearance: 'dark' },
   { theme: { id: 'cosmic' }, appearance: 'light' },
@@ -114,7 +117,7 @@ test('content navigation retains resource filters, preview pagination, fragments
   const trees = await Promise.all(routes.map(path => load('app/' + path).default({ searchParams: Promise.resolve(searchParams) })));
   const rendered = trees.flatMap(nodes);
   const links = rendered.filter(node => node.type === 'a');
-  assert.ok(links.some(node => node.props.href === '#connect'));
+  assert.ok(rendered.some(node => node.props?.id === 'connect'), 'Existing incoming setup fragments retain their target.');
   assert.ok(links.some(node => node.props.href === '#tool-directory'));
   assert.ok(links.some(node => node.props.href === '/llms.txt'));
   assert.ok(links.some(node => node.props.href === 'https://github.com/example/eidova-mcp/blob/main/docs/CLIENTS.md'));
