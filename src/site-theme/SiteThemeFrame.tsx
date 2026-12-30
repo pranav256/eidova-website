@@ -11,8 +11,8 @@ export function SiteThemeFrame({ slots, page = 'content', className = '', ferrar
   className?: string;
   ferrariHome?: ReactNode;
 }) {
-  const { theme, appearance, readiness } = useSiteTheme();
-  return <div className={`site-theme-frame ${className}`} data-site-theme={theme.id} data-presentation={theme.id === 'ferrari' ? 'ferrari-01' : undefined} data-theme-revision={theme.revision} data-theme-readiness={readiness} data-layout={theme.layout} data-theme-family={theme.layout} data-appearance={appearance} data-page={page}>
+  const { theme, appearance, motion, readiness } = useSiteTheme();
+  return <div className={`site-theme-frame ${className}`} data-site-theme={theme.id} data-presentation={theme.id === 'ferrari' ? 'ferrari-01' : undefined} data-theme-revision={theme.revision} data-theme-readiness={readiness} data-layout={theme.layout} data-theme-family={theme.layout} data-appearance={appearance} data-motion={motion} data-page={page}>
     <a className="site-theme-skip" href="#main-content">Skip to content</a>
     <div className="site-theme-header" data-theme-slot="header">{slots.header}</div>
     <main id="main-content" className="site-theme-main" tabIndex={-1}>

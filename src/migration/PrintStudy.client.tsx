@@ -32,6 +32,7 @@ export function PrintStudy() {
 }
 
 function GeometricStudies() {
+  const { motion: preference } = useSiteTheme();
   const [index, setIndex] = useState(0);
   const [name, description] = studies[index];
   const turn = (delta: number) => setIndex(old => (old + delta + studies.length) % studies.length);
@@ -43,7 +44,7 @@ function GeometricStudies() {
     let session: AbortController | undefined;
     function start() {
       session?.abort();
-      if (!root || motion.matches) return;
+      if (!root || motion.matches || preference === 'reduce') return;
       const { signal } = session = new AbortController();
       void import('./refraction').then(({ illuminate }) => illuminate(root, signal)).catch(() => {
         // The image stays visible if the adapter or shader is unavailable.
@@ -52,7 +53,8 @@ function GeometricStudies() {
     }
     function arm() {
       session?.abort();
-      if (!root || motion.matches) return;
+      root?.removeEventListener('pointerenter', start);
+      if (!root || motion.matches || preference === 'reduce') return;
       if (root.matches(':hover')) start();
       else root.addEventListener('pointerenter', start, { once: true });
     }
@@ -63,7 +65,7 @@ function GeometricStudies() {
       motion.removeEventListener('change', arm);
       session?.abort();
     };
-  }, [index]);
+  }, [index, preference]);
   return <figure className="print-study" aria-label="Geometric studies">
     <div className="study-plate" ref={plate}>
       <img key={name} src={'/optics/' + name.toLowerCase() + '.webp'} width={960} height={960}

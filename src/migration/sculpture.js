@@ -44,7 +44,7 @@ fn visibility(light: vec4f, bias: f32) -> f32 {
   color+=(reflected*envF*(1.-roughness*.5)+base*(1.-metal)*.2)*input.surface.y;
   color=color*(2.51*color+vec3f(.03))/(color*(2.43*color+vec3f(.59))+vec3f(.14));
   color=pow(clamp(color,vec3f(0.),vec3f(1.)),vec3f(1./2.2));
-  if(abs(metal-.1)<.001){color=mix(vec3f(.0353),color,1.-smoothstep(1.8,3.3,length(input.point.xz)));}
+  if(abs(metal-.1)<.001){color=vec3f(.043137)*(1.-(1.-lit)*.5*(1.-smoothstep(.4,2.8,length(input.point.xz))));}
   return vec4f(color,1.);
 }`;
 
@@ -68,7 +68,7 @@ void main(){
   vec3 f0=mix(vec3(.04),base,metal),f=f0+(vec3(1.)-f0)*pow(1.-vh,5.);vec3 specular=distribution*geometry*f/(4.*nv*max(nl,.001)),diffuse=(vec3(1.)-f)*base*(1.-metal)/3.141593;
   vec3 p=vLight.xyz/vLight.w;float lit=0.,bias=max(.0004,.0014*(1.-nl));for(int x=0;x<=1;x++)for(int y=0;y<=1;y++)lit+=texture(shadow,vec3(p.xy*.5+.5+(vec2(x,y)-.5)/512.,p.z-bias));lit/=4.;
   vec3 color=(diffuse+specular)*nl*vec3(5.,4.6,4.1)*lit;vec3 envF=f0+(max(vec3(1.-r),f0)-f0)*pow(1.-nv,5.);color+=(studio(reflect(-v,n),r)*envF*(1.-r*.5)+base*(1.-metal)*.2)*vSurface.y;
-  color=color*(2.51*color+.03)/(color*(2.43*color+.59)+.14);color=pow(clamp(color,0.,1.),vec3(1./2.2));if(abs(metal-.1)<.001)color=mix(vec3(.0353),color,1.-smoothstep(1.8,3.3,length(vPoint.xz)));outputColor=vec4(color,1.);
+  color=color*(2.51*color+.03)/(color*(2.43*color+.59)+.14);color=pow(clamp(color,0.,1.),vec3(1./2.2));if(abs(metal-.1)<.001)color=vec3(.043137)*(1.-(1.-lit)*.5*(1.-smoothstep(.4,2.8,length(vPoint.xz))));outputColor=vec4(color,1.);
 }`;
 
 function multiply(a,b) { return Array.from({length:16},(_,i)=>{const r=i%4,c=Math.floor(i/4)*4;return a[r]*b[c]+a[r+4]*b[c+1]+a[r+8]*b[c+2]+a[r+12]*b[c+3];}); }
@@ -114,7 +114,7 @@ async function webgpu(canvas,signal,onLoss) {
       device.queue.writeBuffer(uniforms,0,scene);device.queue.writeBuffer(poses,0,pose);
       const command=device.createCommandEncoder();const shadowPass=command.beginRenderPass({colorAttachments:[],depthStencilAttachment:{view:shadow.createView(),depthClearValue:1,depthLoadOp:'clear',depthStoreOp:'store'}});
       shadowPass.setPipeline(shadowPipeline);shadowPass.setBindGroup(0,shadowGroup);shadowPass.setVertexBuffer(0,mesh);shadowPass.draw(vertices.length/engineVertexStride);shadowPass.end();
-      const pass=command.beginRenderPass({colorAttachments:[{view:color.createView(),resolveTarget:context.getCurrentTexture().createView(),clearValue:[.0353,.0353,.0353,1],loadOp:'clear',storeOp:'discard'}],depthStencilAttachment:{view:depth.createView(),depthClearValue:1,depthLoadOp:'clear',depthStoreOp:'discard'}});
+      const pass=command.beginRenderPass({colorAttachments:[{view:color.createView(),resolveTarget:context.getCurrentTexture().createView(),clearValue:[.043137,.043137,.043137,1],loadOp:'clear',storeOp:'discard'}],depthStencilAttachment:{view:depth.createView(),depthClearValue:1,depthLoadOp:'clear',depthStoreOp:'discard'}});
       pass.setPipeline(pipeline);pass.setBindGroup(0,group);pass.setVertexBuffer(0,mesh);pass.draw(vertices.length/engineVertexStride);pass.end();device.queue.submit([command.finish()]);
     }};
   }catch(error){dispose();throw error;}
@@ -142,7 +142,7 @@ precision highp float;void main(){}`);
     function uniforms(p,scene,pose,projection){const u=locations.get(p);gl.useProgram(p);gl.uniformMatrix4fv(u.projection,false,projection);gl.uniformMatrix4fv(u.light,false,scene.subarray(16,32));gl.uniformMatrix4fv(u.model,false,scene.subarray(32,48));gl.uniformMatrix4fv(u['poses[0]'],false,pose);gl.uniform3fv(u.eye,scene.subarray(48,51));gl.uniform3fv(u.key,scene.subarray(52,55));gl.uniform1i(u.shadow,0);}
     return {name:'WebGL2',dispose,render(scene,pose,width,height){
       gl.bindVertexArray(vao);gl.bindFramebuffer(gl.FRAMEBUFFER,framebuffer);gl.viewport(0,0,512,512);gl.clear(gl.DEPTH_BUFFER_BIT);gl.enable(gl.POLYGON_OFFSET_FILL);gl.polygonOffset(2,2);uniforms(depth,scene,pose,scene.subarray(16,32));gl.drawArrays(gl.TRIANGLES,0,vertices.length/engineVertexStride);gl.disable(gl.POLYGON_OFFSET_FILL);
-      gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,width,height);gl.clearColor(.0353,.0353,.0353,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,texture);uniforms(main,scene,pose,scene.subarray(0,16));gl.drawArrays(gl.TRIANGLES,0,vertices.length/engineVertexStride);
+      gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,width,height);gl.clearColor(.043137,.043137,.043137,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,texture);uniforms(main,scene,pose,scene.subarray(0,16));gl.drawArrays(gl.TRIANGLES,0,vertices.length/engineVertexStride);
     }};
   }catch(error){dispose();throw error;}
 }
@@ -173,9 +173,7 @@ export async function sculpt(root,signal,status) {
     function wake(){cancelAnimationFrame(frame);frame=0;previous=0;if(!disposed&&visible&&!document.hidden)frame=requestAnimationFrame(draw);}
     root.append(canvas);root.dataset.draws='0';status(driver.name+' / Interactive');
     observer=new ResizeObserver(resize);visibility=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;wake();});observer.observe(root);visibility.observe(root);resize();
-    root.addEventListener('pointermove',move,{signal:listeners.signal});root.addEventListener('pointerleave',leave,{signal:listeners.signal});root.addEventListener('sculpture-rotate',rotate,{signal:listeners.signal});root.addEventListener('engine-running',wake,{signal:listeners.signal});document.addEventListener('visibilitychange',wake,{signal:listeners.signal});
-    function move(event){const b=root.getBoundingClientRect();target[0]=Number(root.dataset.rotation)*Math.PI/180+.55+((event.clientX-b.left)/b.width-.5)*.5;target[1]=.4+((event.clientY-b.top)/b.height-.5)*.3;wake();}
-    function leave(){target[0]=Number(root.dataset.rotation)*Math.PI/180+.55;target[1]=.4;wake();}
+    root.addEventListener('sculpture-rotate',rotate,{signal:listeners.signal});root.addEventListener('engine-running',wake,{signal:listeners.signal});document.addEventListener('visibilitychange',wake,{signal:listeners.signal});
     function rotate(event){target[0]=event.detail*Math.PI/180+.55;target[1]=.4;wake();}
   }catch(error){dispose();throw error;}
 }

@@ -43,3 +43,77 @@ test('validated retry clears candidate preloads only after commit while initial 
   assert.deepEqual(states[0].writes, [candidate]);
   assert.deepEqual(states[1].writes, [[]], 'Successful decoded-byte staging must not hand the poisoned URL back to a preload element');
 });
+
+
+test('animation preferences restore, persist, survive denied storage and synchronize across tabs', async () => {
+  const source = await readFile(new URL('./SiteThemeProvider.tsx', import.meta.url), 'utf8');
+  const compiled = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.CommonJS, jsx: ts.JsxEmit.ReactJSX } }).outputText;
+  const initial = { id: 'eidova-default' };
+  const states: unknown[] = [], effects: (() => (() => void))[] = [];
+  const listeners = new Map<string, (event: { key: string | null }) => void>();
+  let cursor = 0, mounting = true, stored: string | null = 'reduce', denied = false;
+  const storage = {
+    getItem(key: string) { assert.equal(key, 'eidova.motion.v1'); if (denied) throw new Error('Denied'); return stored; },
+    setItem(key: string, value: string) { assert.equal(key, 'eidova.motion.v1'); if (denied) throw new Error('Denied'); stored = value; },
+  };
+  const jsx = (type: unknown, props: unknown) => ({ type, props });
+  const modules: Record<string, unknown> = {
+    react: {
+      createContext: () => ({ Provider: 'provider' }), useContext: () => undefined,
+      useRef: (current: unknown) => ({ current }),
+      useEffect(effect: () => (() => void), dependencies: unknown[]) { if (mounting && !dependencies.length) effects.push(effect); },
+      useState(initial: unknown) {
+        const index = cursor++;
+        if (mounting) states[index] = initial;
+        return [states[index], (next: unknown) => { states[index] = typeof next === 'function' ? next(states[index]) : next; }];
+      },
+    },
+    'react/jsx-runtime': { jsx, jsxs: jsx },
+    '../lib/theme-selection': {
+      defaultThemeId: initial.id, defaultAppearance: 'dark', themeSelectionKey: 'theme',
+      readSavedThemeSelection: () => null,
+      parseThemeSelection: () => ({ themeId: null, appearance: 'dark' }),
+    },
+    './types': { defaultSiteTheme: initial }, './font-preloads': {}, './assets': {}, './site-theme.css': {},
+  };
+  type Value = { motion: string; error: string | null; setMotion: (next: 'system' | 'reduce') => void };
+  const exports: { SiteThemeProvider?: (props: unknown) => { props: { value: Value } } } = {};
+  const window = { localStorage: storage, location: { search: '' },
+    addEventListener(name: string, callback: (event: { key: string | null }) => void) { listeners.set(name, callback); },
+    removeEventListener(name: string) { listeners.delete(name); },
+  };
+  new Function('require', 'exports', 'window', compiled)((id: string) => { assert.ok(id in modules, 'Unexpected dependency ' + id); return modules[id]; }, exports, window);
+  const render = () => { cursor = 0; return exports.SiteThemeProvider!({ initialTheme: initial, initialAppearance: 'dark', children: null }).props.value; };
+  let value = render();
+  assert.equal(value.motion, 'system', 'Server and initial hydration use a stable default');
+  mounting = false;
+  const cleanup = effects.map(effect => effect());
+  value = render();
+  assert.equal(value.motion, 'reduce');
+  value.setMotion('system');
+  assert.equal(stored, 'system');
+  assert.equal(render().motion, 'system');
+  denied = true;
+  value.setMotion('reduce');
+  assert.equal(render().motion, 'reduce');
+  assert.match(render().error!, /could not remember your animation setting/);
+  listeners.get('storage')!({ key: 'eidova.motion.v1' });
+  assert.equal(render().motion, 'reduce', 'Unreadable storage must preserve the current visit');
+  denied = false;
+  value.setMotion('system');
+  assert.equal(render().error, null);
+  stored = 'reduce';
+  listeners.get('storage')!({ key: 'eidova.motion.v1' });
+  assert.equal(render().motion, 'reduce');
+  stored = 'invalid';
+  listeners.get('storage')!({ key: 'eidova.motion.v1' });
+  assert.equal(render().motion, 'system');
+  stored = 'reduce';
+  listeners.get('storage')!({ key: null });
+  assert.equal(render().motion, 'reduce');
+  stored = null;
+  listeners.get('storage')!({ key: null });
+  assert.equal(render().motion, 'system');
+  cleanup.forEach(dispose => dispose());
+  assert.equal(listeners.size, 0);
+});

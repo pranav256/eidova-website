@@ -21,7 +21,7 @@ export function ApplyThemeButton({ theme, children = 'Apply to website', classNa
 }
 
 export function ThemeControls({ className = '' }: { className?: string }) {
-  const { theme, appearance, pending, error, resetTheme, setAppearance } = useSiteTheme();
+  const { theme, appearance, motion, pending, error, resetTheme, setAppearance, setMotion } = useSiteTheme();
   const hydrated = useHydrated();
   const [shareResult, setShareResult] = useState<{ href: string; copied: boolean } | null>(null);
   const labelId = useId();
@@ -65,6 +65,11 @@ export function ThemeControls({ className = '' }: { className?: string }) {
       <div className="site-theme-appearance"><label htmlFor={labelId}>Appearance</label>
         <select id={labelId} disabled={!hydrated} value={appearance} onChange={event => setAppearance(event.target.value as ThemeAppearance)}>
           <option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option>
+        </select>
+      </div>
+      <div className="site-theme-appearance"><label htmlFor={`${labelId}-motion`}>Animation</label>
+        <select id={`${labelId}-motion`} disabled={!hydrated} value={motion} onChange={event => setMotion(event.target.value === 'reduce' ? 'reduce' : 'system')}>
+          <option value="system">Follow system</option><option value="reduce">Reduce motion</option>
         </select>
       </div>
       <Button type="button" variant="outline" className="site-theme-button" disabled={!hydrated} onClick={event => { void share(event.currentTarget); }}>Copy design link</Button>

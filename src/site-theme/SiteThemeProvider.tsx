@@ -7,9 +7,11 @@ import { defaultSiteTheme, type SiteTheme } from './types';
 import './site-theme.css';
 
 type ApplyOptions = { history?: 'push' | 'replace' | 'none'; persist?: boolean };
+type MotionPreference = 'system' | 'reduce';
 type ThemeContext = {
   theme: SiteTheme;
   appearance: ThemeAppearance;
+  motion: MotionPreference;
   readiness: 'loading' | 'ready' | 'error';
   pending: string | null;
   selectionExplicit: boolean;
@@ -17,9 +19,11 @@ type ThemeContext = {
   applyTheme: (theme: SiteTheme | string, options?: ApplyOptions) => Promise<boolean>;
   resetTheme: () => Promise<boolean>;
   setAppearance: (appearance: ThemeAppearance) => void;
+  setMotion: (motion: MotionPreference) => void;
 };
 
 const SiteThemeContext = createContext<ThemeContext | null>(null);
+const motionPreferenceKey = 'eidova.motion.v1';
 const preferenceSaveFeedback = 'Your design is applied. This browser could not remember your choice. Use “Copy design link” to keep it.';
 
 export function SiteThemeProvider({ initialTheme = defaultSiteTheme, initialAppearance = defaultAppearance, children }: {
@@ -30,6 +34,8 @@ export function SiteThemeProvider({ initialTheme = defaultSiteTheme, initialAppe
   const [theme, setTheme] = useState(initialTheme);
   const [fontPreloads, setFontPreloads] = useState(initialTheme.fonts ?? []);
   const [appearance, updateAppearance] = useState(initialAppearance);
+  const [motion, updateMotion] = useState<MotionPreference>('system');
+  const [motionSaveFailed, setMotionSaveFailed] = useState(false);
   const [selectionExplicit, setSelectionExplicit] = useState(false);
   const [pending, setPending] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -133,6 +139,16 @@ export function SiteThemeProvider({ initialTheme = defaultSiteTheme, initialAppe
     }
   }
 
+  function setMotion(next: MotionPreference) {
+    updateMotion(next);
+    try {
+      window.localStorage.setItem(motionPreferenceKey, next);
+      setMotionSaveFailed(false);
+    } catch {
+      setMotionSaveFailed(true);
+    }
+  }
+
   useEffect(() => {
     // A layout change or history scroll restoration can move the focused control off screen.
     const frame = requestAnimationFrame(() => {
@@ -146,6 +162,9 @@ export function SiteThemeProvider({ initialTheme = defaultSiteTheme, initialAppe
   }, [assetGeneration]);
 
   useEffect(() => {
+    const restoreMotion = () => {
+      try { updateMotion(window.localStorage.getItem(motionPreferenceKey) === 'reduce' ? 'reduce' : 'system'); } catch { /* Keep the preference active for this visit. */ }
+    };
     const restore = () => {
       request.current?.abort();
       setPending(null);
@@ -168,8 +187,12 @@ export function SiteThemeProvider({ initialTheme = defaultSiteTheme, initialAppe
       }
     };
     restore();
+    restoreMotion();
     window.addEventListener('popstate', restore);
-    const syncStorage = (event: StorageEvent) => { if (event.key === null || event.key === themeSelectionKey) restore(); };
+    const syncStorage = (event: StorageEvent) => {
+      if (event.key === null || event.key === themeSelectionKey) restore();
+      if (event.key === null || event.key === motionPreferenceKey) restoreMotion();
+    };
     window.addEventListener('storage', syncStorage);
     return () => {
       request.current?.abort();
@@ -193,9 +216,10 @@ export function SiteThemeProvider({ initialTheme = defaultSiteTheme, initialAppe
   }
 
   let feedback = error;
+  if (!feedback && motionSaveFailed) feedback = 'This browser could not remember your animation setting. It remains active for this visit.';
   if (invalidLink && (!error || error === preferenceSaveFeedback)) feedback = 'This theme link is not valid. The default website design is available below.';
   if (appearanceFailed) feedback = 'This browser could not change the appearance. Your previous choice is still active. Try again.';
-  return <SiteThemeContext.Provider value={{ theme, appearance, readiness, pending, error: feedback, selectionExplicit, applyTheme, resetTheme: () => applyTheme(defaultSiteTheme), setAppearance }}>
+  return <SiteThemeContext.Provider value={{ theme, appearance, motion, readiness, pending, error: feedback, selectionExplicit, applyTheme, resetTheme: () => applyTheme(defaultSiteTheme), setAppearance, setMotion }}>
     {theme.css && <link key={`${theme.css}:${assetGeneration}`} rel="stylesheet" href={theme.css} data-eidova-theme-asset={theme.id} onLoad={activeStylesLoaded} onError={() => activeAssetFailed('This design’s styles could not load. Reset the website design or try applying it again.')} />}
     {fontPreloads.map(font => <link key={`${font}:${assetGeneration}`} rel="preload" as="font" href={font} crossOrigin="anonymous" data-eidova-theme-asset={theme.id} onError={() => activeAssetFailed('This design’s fonts could not load. Reset the website design or try applying it again.')} />)}
     {children}
