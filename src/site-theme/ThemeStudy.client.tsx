@@ -4,13 +4,20 @@ import { useEffect, useRef, useState } from 'react';
 import { useSiteTheme } from './SiteThemeProvider';
 import { ThemeNavigationLink } from './ThemeNavigation';
 import { defaultThemeId } from '../lib/theme-selection';
-import { SystemSpecimen } from '../components/SystemSpecimen';
+import type { HomeEdition } from '../home-themes';
+import { ApplyThemeButton } from './ThemeControls';
 import './study.css';
 import { Button } from '../components/ui/button';
 
-export function ThemeStudy() {
+export function ThemeStudy({ editions, themeCount }: { editions: HomeEdition[]; themeCount: number }) {
   const { theme } = useSiteTheme();
-  if (theme.id === defaultThemeId) return <SystemSpecimen />;
+  if (theme.id === defaultThemeId) return <section className="home-designs" aria-labelledby="home-designs-title">
+    <div className="home-designs-heading"><div><p className="home-label">Try the system on this website</p><h2 id="home-designs-title">A different point of view.</h2></div><ThemeNavigationLink href="/themes" className="system-text-link">Browse all {themeCount} designs <span aria-hidden="true">↗</span></ThemeNavigationLink></div>
+    <div className="home-design-cards">{editions.map((edition, index) => <article className="home-design-card" key={edition.id}>
+      <ThemeNavigationLink href={'/themes/' + edition.id} className="home-design-image" aria-label={'Explore ' + edition.title}><img src={edition.image} width={960} height={600} alt={edition.title + ' original website preview'} decoding="async" /></ThemeNavigationLink>
+      <div className="home-design-caption"><span className="home-design-number">0{index + 1}</span><div><h3>{edition.title}</h3><p>{edition.material}</p></div><ApplyThemeButton theme={edition.id}>Apply {edition.title} <span aria-hidden="true">↗</span></ApplyThemeButton></div>
+    </article>)}</div>
+  </section>;
   return <Study key={theme.id + ':' + theme.revision} id={theme.id} revision={theme.revision} title={theme.title} />;
 }
 

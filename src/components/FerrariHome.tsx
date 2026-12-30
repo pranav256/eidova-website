@@ -1,4 +1,5 @@
 import brand from '../brand.json';
+import type { HomeEdition } from '../home-themes';
 import { ThemeNavigationLink } from '../site-theme/ThemeNavigation';
 import { ApplyThemeButton } from '../site-theme/ThemeControls';
 import { FerrariSculpture } from './FerrariSculpture.client';
@@ -6,13 +7,7 @@ import { SystemSpecimen } from './SystemSpecimen';
 import { Setup } from '../migration/Setup.client';
 import { mcpEndpoint, type SearchParams } from '../migration/metadata';
 
-const editions = [
-  { id: 'ferrari', title: 'Ferrari', material: 'Carbon and racing red', revision: '0820ead397b587f33d9085739bf291df13eced3374a30794c0a4f8a6ed84cd9f' },
-  { id: 'kami', title: 'Kami', material: 'Ink on warm paper', revision: 'ebc43ee41df3d5f17f475e3b4673853099dc7f2993d3c76f6b2221e365b3edc2' },
-  { id: 'pacman', title: 'Pacman', material: 'An arcade-inspired system', revision: 'b6bd1aa89f3b4ea960d7e5e0695719c0eb9993f9343f3c1eb80e13bc4ff5345e' },
-];
-
-export function FerrariHome({ searchParams, themeCount, resourceCount }: { searchParams: SearchParams; themeCount: number; resourceCount: number }) {
+export function FerrariHome({ searchParams, themeCount, resourceCount, editions }: { searchParams: SearchParams; themeCount: number; resourceCount: number; editions: HomeEdition[] }) {
   return <>
     <section className="ferrari-opening" aria-labelledby="ferrari-title">
       <div className="ferrari-opening-top"><p>Design systems for coding agents</p><span>Edition 001 / Ferrari</span></div>
@@ -24,7 +19,7 @@ export function FerrariHome({ searchParams, themeCount, resourceCount }: { searc
     </section>
     <section className="ferrari-collection" id="ferrari-collection" aria-labelledby="ferrari-collection-title">
       <div className="ferrari-section-heading"><p className="ferrari-eyebrow">01 / Different by design</p><h2 id="ferrari-collection-title">One website.<br /><span>{themeCount} points of view.</span></h2><div><p>Change the design of the website you’re using. Explore the original website, inspect its system and take the source into your own project.</p><ThemeNavigationLink searchParams={searchParams} href="/themes" className="ferrari-text-link">Browse every theme <span aria-hidden="true">↗</span></ThemeNavigationLink></div></div>
-      <div className="ferrari-editions">{editions.map((edition, index) => <article className="ferrari-edition" key={edition.id}><div className="ferrari-edition-meta"><span>0{index + 1}</span><span>{edition.id === 'ferrari' ? 'First new site treatment' : 'From the existing collection'}</span></div><ThemeNavigationLink href={'/themes/' + edition.id} searchParams={searchParams} className="ferrari-edition-image" aria-label={'Explore ' + edition.title}><img src={'/theme-covers/' + edition.revision + '.webp'} width={960} height={600} alt={edition.title + ' original website preview'} loading="lazy" decoding="async" /></ThemeNavigationLink><div className="ferrari-edition-caption"><div><h3><ThemeNavigationLink href={'/themes/' + edition.id} searchParams={searchParams}>{edition.title}</ThemeNavigationLink></h3><p>{edition.material}</p></div><ApplyThemeButton theme={edition.id}>Apply design <span aria-hidden="true">↗</span></ApplyThemeButton></div></article>)}</div>
+      <div className="ferrari-editions">{editions.map((edition, index) => <article className="ferrari-edition" key={edition.id}><div className="ferrari-edition-meta"><span>0{index + 1}</span><span>{edition.id === 'ferrari' ? 'First new site treatment' : 'From the existing collection'}</span></div><ThemeNavigationLink href={'/themes/' + edition.id} searchParams={searchParams} className="ferrari-edition-image" aria-label={'Explore ' + edition.title}><img src={edition.image} width={960} height={600} alt={edition.title + ' original website preview'} loading="lazy" decoding="async" /></ThemeNavigationLink><div className="ferrari-edition-caption"><div><h3><ThemeNavigationLink href={'/themes/' + edition.id} searchParams={searchParams}>{edition.title}</ThemeNavigationLink></h3><p>{edition.material}</p></div><ApplyThemeButton theme={edition.id}>Apply design <span aria-hidden="true">↗</span></ApplyThemeButton></div></article>)}</div>
       <dl className="ferrari-numbers"><div><dt>Design directions</dt><dd>{themeCount}</dd></div><div><dt>Component systems</dt><dd>61</dd></div><div><dt>Source resources</dt><dd>{resourceCount.toLocaleString('en-US')}</dd></div><div><dt>Your project</dt><dd>Your code.</dd></div></dl>
     </section>
     <section className="ferrari-engineering" aria-labelledby="ferrari-engineering-title"><div className="ferrari-engineering-copy"><p className="ferrari-eyebrow">02 / The parts matter</p><h2 id="ferrari-engineering-title">Character,<br />down to<br /><span>the control.</span></h2><p>A button, a field, a line of type. A design system gives every small decision a place in the whole.</p><ThemeNavigationLink searchParams={searchParams} href="/components" className="ferrari-text-link">Work with the components <span aria-hidden="true">↗</span></ThemeNavigationLink><ThemeNavigationLink searchParams={searchParams} href="/foundations" className="ferrari-text-link">Explore the foundations <span aria-hidden="true">↗</span></ThemeNavigationLink></div><div className="ferrari-specimen"><div className="ferrari-specimen-label"><span>Live specimen</span><span>Try the controls ↘</span></div><SystemSpecimen /><span className="ferrari-specimen-foot">A working system. Open the components to inspect the code.</span></div></section>

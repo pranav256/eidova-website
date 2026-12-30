@@ -79,7 +79,7 @@ async function measure(page, route, mode, width, zoom = 100) {
 }
 
 async function reviewViews() {
-  for (const width of [390, 1440, 1728]) for (const mode of ['light', 'dark']) {
+  for (const width of [390, 768, 1440, 1728]) for (const mode of ['light', 'dark']) {
     const page = await newPage({ viewport: viewport(width), colorScheme: mode === 'dark' ? 'light' : 'dark' });
     for (const route of Object.keys(headings)) {
       const response = await page.goto(`${route}?theme=eidova-default&mode=${mode}`);
@@ -206,6 +206,34 @@ async function checkResources(page) {
   await expect(read).toBeFocused();
 }
 
+async function checkHomeEditions() {
+  const page = await newPage();
+  try {
+    await page.goto('/?theme=eidova-default&mode=dark');
+    await checkTheme(page, 'dark');
+    const gallery = page.locator('.home-designs');
+    await expect(gallery.locator('article')).toHaveCount(3);
+    for (const id of ['ferrari', 'kami', 'pacman']) {
+      const edition = entries.find(entry => entry.id === id);
+      await expect(link(gallery, 'Explore ' + edition.title)).toHaveAttribute('href', new RegExp('/themes/' + id));
+      const apply = button(gallery, 'Apply ' + edition.title);
+      await apply.focus();
+      await expect(apply).toBeFocused();
+      await apply.press('Enter');
+      await checkTheme(page, 'dark', id);
+      await page.goBack();
+      await checkTheme(page, 'dark');
+      await page.goForward();
+      await checkTheme(page, 'dark', id);
+      await page.locator('.design-menu summary').click();
+      await button(page, 'Reset website design').press('Enter');
+      await checkTheme(page, 'dark');
+      await expect(gallery).toBeVisible();
+      if (await page.locator('.design-menu').evaluate(node => node.open)) await page.locator('.design-menu summary').press('Escape');
+    }
+  } finally { await page.context().close(); }
+}
+
 async function checkInteractions() {
   const page = await newPage({ colorScheme: 'dark', reducedMotion: 'no-preference', viewport: { width: 1246, height: 694 } });
   await page.addInitScript(() => Object.defineProperty(navigator, 'clipboard', { value: {
@@ -309,6 +337,7 @@ async function checkNoScript() {
 }
 
 try {
+  await checkHomeEditions();
   await checkInteractions();
   await checkNoScript();
   await reviewViews();

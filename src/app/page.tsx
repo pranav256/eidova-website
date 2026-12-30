@@ -5,7 +5,7 @@ import { PrintStudy } from '../migration/PrintStudy.client';
 import { ThemeStudy } from '../site-theme/ThemeStudy.client';
 import { ThemeNavigationLink } from '../site-theme/ThemeNavigation';
 import { contentMetadata, mcpEndpoint, type SearchParams } from '../migration/metadata';
-import { getFeaturedThemes } from '../home-themes';
+import { getFeaturedThemes, getHomeEditions } from '../home-themes';
 import { getTheme, getThemeIds } from '../lib/theme-catalog';
 import resourceData from '../resource-catalog.json';
 import { FerrariHome } from '../components/FerrariHome';
@@ -16,18 +16,19 @@ export const metadata = contentMetadata(`${brand.name} · Design systems for wha
 export default async function Home({ searchParams }: { searchParams: Promise<SearchParams> }) {
   const query = await searchParams;
   const featured = getFeaturedThemes(getTheme);
+  const editions = getHomeEditions(getTheme);
   const themeCount = getThemeIds().length;
   return <PageFrame page="home" searchParams={query}
-    ferrariHome={<FerrariHome searchParams={query} themeCount={themeCount} resourceCount={resourceData.entries.length} />}
+    ferrariHome={<FerrariHome searchParams={query} themeCount={themeCount} resourceCount={resourceData.entries.length} editions={editions} />}
     hero={<section className="home-hero" aria-labelledby="hero-title">
       <div className="home-hero-copy">
         <p className="home-label">The design system for coding agents</p>
         <h1 id="hero-title">Build websites <span className="home-title-mark">worth looking at.</span></h1>
         <p className="home-lead">Give your coding agent working components, complete website source and a considered place to start.</p>
         <div className="home-actions"><ThemeNavigationLink searchParams={query} className="migration-link migration-link-primary" href="/setup">Start building <span aria-hidden="true">↗</span></ThemeNavigationLink><ThemeNavigationLink searchParams={query} className="migration-link" href="/components">Explore the system <span aria-hidden="true">→</span></ThemeNavigationLink></div>
-        <p className="home-hero-note">Your tools. Your code. A better place to start.</p>
+        <p className="home-hero-note">Try a design across this website.</p>
       </div>
-      <ThemeStudy />
+      <ThemeStudy editions={editions} themeCount={themeCount} />
     </section>}
     primary={<>
       <div className="home-library-strip"><span>Room for more than one point of view.</span><dl className="home-stats"><div><dt>Design directions</dt><dd>{themeCount}</dd></div><div><dt>Component systems</dt><dd>61</dd></div><div><dt>Source resources</dt><dd>{resourceData.entries.length.toLocaleString('en-US')}</dd></div></dl></div>

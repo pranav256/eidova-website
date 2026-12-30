@@ -1,12 +1,32 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
-import { getFeaturedThemes } from './home-themes';
+import { getFeaturedThemes, getHomeEditions } from './home-themes';
 import { getRetainedThemes } from './catalog/retained';
+import { mergeGeneratedThemes } from './catalog/generated';
 import type { ThemeRecord, ThemeScreenshot } from './catalog/model';
 
 const id = 'recent-i50sj5g';
 const current = getRetainedThemes().find(theme => theme.id === id)!;
+
+test('homepage editions use current catalog names and covers in the chosen order', () => {
+  const themes = mergeGeneratedThemes(getRetainedThemes(), JSON.parse(readFileSync(new URL('../public/theme-assets/index.json', import.meta.url), 'utf8')), 'runtime');
+  const editions = getHomeEditions(key => themes.find(theme => theme.id === key));
+  assert.deepEqual(editions.map(edition => edition.id), ['ferrari', 'kami', 'pacman']);
+  for (const edition of editions) {
+    const theme = themes.find(theme => theme.id === edition.id)!;
+    assert.equal(edition.title, theme.title);
+    assert.equal(edition.image, `/theme-covers/${theme.implementation.revision}.webp`);
+    assert.ok(readFileSync(new URL(`../public${edition.image}`, import.meta.url)).length);
+  }
+  const updated = getHomeEditions(key => ({ ...themes[0], id: key, title: 'Updated design', coverHref: '/updated-cover.webp' }));
+  assert.ok(updated.every(edition => edition.title === 'Updated design' && edition.image === '/updated-cover.webp'));
+});
+
+test('a missing homepage edition or cover fails explicitly', () => {
+  assert.throws(() => getHomeEditions(() => undefined), /Missing homepage design ferrari/);
+  assert.throws(() => getHomeEditions(() => ({ ...current, coverHref: undefined })), /Missing homepage design ferrari/);
+});
 const revision = 'a'.repeat(64);
 const shot: ThemeScreenshot = {
   url: '/theme-assets/current.png', alt: 'Old catalog title standalone website',

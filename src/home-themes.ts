@@ -1,5 +1,20 @@
 import type { ThemeRecord } from './catalog/model';
 
+export type HomeEdition = { id: string; title: string; image: string; material: string };
+
+export function getHomeEditions(resolveTheme: (id: string) => ThemeRecord | undefined): HomeEdition[] {
+  return [
+    { id: 'ferrari', material: 'Carbon and racing red' },
+    { id: 'kami', material: 'Ink on warm paper' },
+    { id: 'pacman', material: 'An arcade-inspired system' },
+  ].map(edition => {
+    const theme = resolveTheme(edition.id);
+    const image = theme?.coverHref ?? (theme?.implementation.revision ? `/theme-covers/${theme.implementation.revision}.webp` : undefined);
+    if (!theme || !image) throw new Error(`Missing homepage design ${edition.id}`);
+    return { ...edition, title: theme.title, image };
+  });
+}
+
 const featuredThemes = [
   {
     id: 'recent-i50sj5g',
