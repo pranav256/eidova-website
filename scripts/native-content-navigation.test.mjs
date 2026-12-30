@@ -15,6 +15,7 @@ const cache = new Map();
 let active;
 const example = {
   id: 'example', title: 'Example', description: 'Complete website example', category: 'Editorial',
+  coverHref: '/theme-covers/example.webp',
   design: { summary: 'A complete editorial composition for the example website.' },
   implementation: { adapterAvailable: true, rendered: false },
   sourceHref: '/resources?resource=example&resource-kind=websites#source',
