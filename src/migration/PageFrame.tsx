@@ -8,7 +8,7 @@ import { NavigationPersistence } from './NavigationPersistence.client';
 import { ThemeNavigationLink } from '../site-theme/ThemeNavigation';
 
 type PageFrameProps = {
-  page: 'home' | 'docs' | 'resources' | 'playground' | 'setup' | 'themes' | 'theme-detail';
+  page: 'home' | 'docs' | 'comparison' | 'resources' | 'playground' | 'setup' | 'themes' | 'theme-detail';
   searchParams?: SearchParams;
   hero?: ReactNode;
   primary?: ReactNode;
@@ -46,7 +46,7 @@ function Header({ page, searchParams }: { page: PageFrameProps['page']; searchPa
 function Footer({ searchParams }: { searchParams: SearchParams }) {
   return <footer className="site-footer"><div className="footer-top">
     <div className="footer-statement"><ThemeNavigationLink href="/" searchParams={searchParams} className="wordmark"><span className="brand-emblem" aria-hidden="true" />Eidova</ThemeNavigationLink><p>Design resources and tools for coding agents.</p></div>
-    <nav aria-label="Explore"><h2>Explore</h2><ul>{navigation.filter(([, , key]) => key !== 'home' && key !== 'resources').map(([href, label]) => <li key={href}><ThemeNavigationLink searchParams={searchParams} href={href}>{label}</ThemeNavigationLink></li>)}</ul></nav>
+    <nav aria-label="Explore"><h2>Explore</h2><ul>{navigation.filter(([, , key]) => key !== 'home' && key !== 'resources').map(([href, label]) => <li key={href}><ThemeNavigationLink searchParams={searchParams} href={href}>{label}</ThemeNavigationLink></li>)}<li><ThemeNavigationLink searchParams={searchParams} href="/comparison">Comparison</ThemeNavigationLink></li></ul></nav>
     <nav aria-label="For agents"><h2>For agents</h2><ul><li><ThemeNavigationLink searchParams={searchParams} href="/setup">Connect a client</ThemeNavigationLink></li><li><a href="/AGENTS.md">AGENTS.md starter</a></li><li><a href="/llms.txt">llms.txt</a></li></ul></nav>
     <nav aria-label="Source"><h2>Source</h2><ul><li><ThemeNavigationLink searchParams={searchParams} href="/resources">Resources</ThemeNavigationLink></li><li><a href={websiteRepository}>Website code ↗</a></li><li><a href={mcpRepository}>Server code ↗</a></li></ul></nav>
   </div><p className="footer-meta">Built by <a href="https://pranav256.vercel.app">Pranav PK</a><a href={websiteRepository + '/blob/main/LICENSE'}>License ↗</a><a href="/licenses/hero-patterns-NOTICE.txt">Retained asset notices</a></p></footer>;
@@ -58,7 +58,7 @@ export async function PageFrame({ page, searchParams = {}, hero, primary, second
   const initialAppearance = mode === 'light' || mode === 'dark' ? mode : 'system';
   return <SiteThemeProvider initialTheme={selected} initialAppearance={initialAppearance}>
     <NavigationPersistence />
-    <SiteThemeFrame page={page === 'themes' ? 'catalog' : page === 'theme-detail' ? 'detail' : page} className={page === 'home' ? 'lustre-home' : page === 'docs' ? 'docs-main' : ''} slots={{
+    <SiteThemeFrame page={page === 'themes' ? 'catalog' : page === 'theme-detail' ? 'detail' : page === 'comparison' ? 'docs' : page} className={page === 'home' ? 'lustre-home' : page === 'docs' || page === 'comparison' ? 'docs-main' : ''} slots={{
       header: <><Header page={page} searchParams={searchParams} /><ThemeControls /></>,
       hero,
       primary: primary ?? children,

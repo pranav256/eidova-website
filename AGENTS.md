@@ -12,7 +12,7 @@ Keep keys out of NEXT_PUBLIC_* variables and public files. Product scope is MCP 
 
 The public [AGENTS.md starter](public/AGENTS.md), [llms.txt](public/llms.txt) and
 client examples in `public/mcp-config` are consumer setup assets. Keep their URLs
-consistent with the public MCP endpoint and Vercel routing.
+consistent with the public Oracle MCP endpoint and Caddy routing.
 
 ## Website design defaults
 

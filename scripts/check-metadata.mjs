@@ -273,6 +273,7 @@ export function buildMetadataPlan(catalog) {
   const checks = [
     { kind: 'core', path: '/', canonical: '/', expectedTitle: 'Eidova — Build websites worth looking at', description: 'Website blueprints, reference research, themes and review tools for your coding agent. One MCP connection.', expectedImage: '/social.png', expectedText: /Build websites worth looking at\./ },
     { kind: 'core', path: '/docs', canonical: '/docs', expectedTitle: 'The manual', description: 'Connect your coding agent to Eidova, plan a website, retrieve complete source and verify the rendered result. Tools, setup, local commands and API references.', expectedImage: '/social.png', expectedText: /The manual\./ },
+    { kind: 'core', path: '/comparison', canonical: '/comparison', expectedTitle: 'Agent comparison', description: 'How Eidova evaluates agent-built websites, the conditions each build receives and which results are available.', expectedImage: '/social.png', expectedText: /Results pending/ },
     { kind: 'core', path: '/setup', canonical: '/setup', expectedTitle: 'Connect your agent', description: 'Connect Codex, Claude Code, Cursor, VS Code or another MCP client to Eidova. Setup commands, configuration downloads and troubleshooting.', expectedImage: '/social.png', expectedText: /Connect your agent\./ },
     { kind: 'core', path: '/resources', canonical: '/resources', expectedTitle: 'Resources', description: 'Find design references, complete source files, previews and licenses in Eidova’s resource library.', expectedImage: '/social.png', expectedText: /Search resources/ },
     { kind: 'core', path: '/playground', canonical: '/playground', expectedTitle: 'Playground', description: 'Explore complete website themes in an isolated preview, inspect their source and apply available designs to Eidova.', expectedImage: '/social.png', expectedText: /Compare in context\./ },
@@ -407,14 +408,14 @@ export function verifySitemapXml(xml, expectedIds, pageCount, expectedOrigin = c
   }
   const listingPaths = ['/themes', ...Array.from({ length: Math.max(0, pageCount - 1) }, (_, index) => `/themes?page=${index + 2}`)];
   const actualPaths = new Set(urls.map(url => url.pathname + url.search));
-  for (const path of ['/', '/playground', '/resources', '/docs', '/setup', ...listingPaths]) {
+  for (const path of ['/', '/playground', '/resources', '/docs', '/setup', '/comparison', ...listingPaths]) {
     assert.ok(actualPaths.has(path), `${path} missing from sitemap.`);
   }
   const actualListingPaths = urls.filter(url => url.pathname === '/themes').map(url => url.pathname + url.search).sort();
   assert.deepEqual(actualListingPaths, [...listingPaths].sort(), 'Sitemap listing pagination differs from catalog pageCount.');
   const actualIds = urls.flatMap(url => url.pathname.match(/^\/themes\/([^/]+)$/)?.slice(1) || []).map(decodeURIComponent).sort();
   assert.deepEqual(actualIds, [...expectedIds].sort(), 'Every original identity must remain in the generated native sitemap.');
-  assert.equal(urls.length, 5 + listingPaths.length + expectedIds.length, 'Sitemap contains unexpected extra routes.');
+  assert.equal(urls.length, 6 + listingPaths.length + expectedIds.length, 'Sitemap contains unexpected extra routes.');
   return { urls, actualListingPaths, actualIds };
 }
 

@@ -4,7 +4,7 @@ import { useEffect } from 'react';
 import { useSiteTheme } from '../site-theme';
 
 function productPage(pathname: string) {
-  return ['/', '/docs', '/resources', '/playground', '/setup', '/themes'].includes(pathname) || pathname.startsWith('/themes/');
+  return ['/', '/docs', '/comparison', '/resources', '/playground', '/setup', '/themes'].includes(pathname) || pathname.startsWith('/themes/');
 }
 
 export function NavigationPersistence() {

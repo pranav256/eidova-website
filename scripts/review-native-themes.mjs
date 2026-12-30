@@ -74,9 +74,9 @@ try {
   const footerRoutes = await page.locator('footer a').evaluateAll(links => links
     .filter(link => link.origin === location.origin && !link.pathname.includes('.'))
     .map(link => link.pathname).sort());
-  assert.deepEqual(footerRoutes, ['/', '/docs', '/playground', '/resources', '/setup', '/themes']);
+  assert.deepEqual(footerRoutes, ['/', '/comparison', '/docs', '/playground', '/resources', '/setup', '/themes']);
   for (const nav of await groups.all()) {
-    await expect(nav.getByRole('listitem')).toHaveCount(3);
+    await expect(nav.getByRole('listitem')).toHaveCount(await nav.getAttribute('aria-label') === 'Explore' ? 4 : 3);
     const title = await nav.getByRole('heading').boundingBox();
     const list = await nav.getByRole('list').boundingBox();
     assert.ok(list.y >= title.y + title.height && Math.abs(list.x - title.x) < 1, 'Footer links sit below their heading.');
@@ -203,6 +203,52 @@ try {
     const widths = await page.locator(selector).evaluateAll(nodes => nodes.map(node => node.clientWidth));
     assert.ok(widths.length && Math.min(...widths) >= 140, id + ' leaves readable room for ' + selector);
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth));
+  }
+
+  await page.goto(origin + '/docs?theme=artistic&mode=dark');
+  await page.locator('footer').getByRole('link', { name: 'Comparison', exact: true }).click();
+  await expectTheme(page, 'artistic', 'dark');
+  assert.equal(new URL(page.url()).pathname, '/comparison');
+  await page.getByRole('link', { name: 'Read the review checks', exact: true }).click();
+  await expectTheme(page, 'artistic', 'dark');
+  assert.equal(new URL(page.url()).pathname, '/docs');
+
+  for (const width of [390, 1440]) for (const appearance of ['light', 'dark']) {
+    await page.setViewportSize({ width, height: 960 });
+    await page.goto(origin + '/comparison?theme=eidova-default&mode=' + appearance);
+    await expectTheme(page, 'eidova-default', appearance);
+    await expect(page.getByRole('heading', { name: 'Results pending', exact: true })).toBeVisible();
+    const details = page.locator('details.docs-capture-example');
+    const summary = details.locator('summary');
+    await summary.focus();
+    await page.keyboard.press('Enter');
+    await expect(details).toHaveAttribute('open', '');
+    const illustration = details.locator('iframe');
+    await expect(illustration).toHaveAttribute('sandbox', '');
+    await expect(illustration).toHaveAttribute('referrerpolicy', 'no-referrer');
+    await illustration.scrollIntoViewIfNeeded();
+    const preview = page.frameLocator('details.docs-capture-example iframe');
+    await expect(preview.locator('body')).toContainText('excluded from the benchmark');
+    assert.equal(await preview.locator('html').evaluate(() => window.origin), 'null');
+    await summary.focus();
+    await page.keyboard.press('Space');
+    await expect(details).not.toHaveAttribute('open', '');
+    for (const fontSize of ['100%', '200%']) {
+      await page.evaluate(value => { document.documentElement.style.fontSize = value; }, fontSize);
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'Comparison fits at ' + width + 'px and ' + fontSize);
+      if (width === 390 && fontSize === '200%') {
+        const fragments = await page.locator('.comparison-heading h1').evaluate(heading => {
+          const range = document.createRange();
+          range.setStart(heading.firstChild, 6);
+          range.setEnd(heading.firstChild, heading.firstChild.length);
+          return range.getClientRects().length;
+        });
+        assert.equal(fragments, 1, 'The enlarged heading keeps the word comparison intact.');
+      }
+    }
+    await page.evaluate(() => { document.documentElement.style.fontSize = ''; });
+    const audit = await new AxeBuilder({ page }).exclude('iframe').analyze();
+    assert.deepEqual(audit.violations.map(({ id, nodes }) => ({ id, targets: nodes.map(node => node.target) })), []);
   }
 
   const reader = entries.find(entry => entry.id === 'claude');

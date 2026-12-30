@@ -91,7 +91,7 @@ export function themeSelectionHref(href: string, selection: Pick<SavedThemeSelec
 export function themeNavigationHref(href: string, params: ThemeNavigationParams = {}): string {
   if (href.startsWith('#')) return href;
   const url = new URL(href, internalOrigin);
-  const productPage = ['/', '/themes', '/docs', '/setup', '/resources', '/playground'].includes(url.pathname) || /^\/themes\/[^/]+(?:\/source)?$/.test(url.pathname);
+  const productPage = ['/', '/themes', '/docs', '/comparison', '/setup', '/resources', '/playground'].includes(url.pathname) || /^\/themes\/[^/]+(?:\/source)?$/.test(url.pathname);
   if (url.origin !== internalOrigin || !productPage) return href;
   for (const key of ['theme', 'mode']) {
     const value = Array.isArray(params[key]) ? params[key][0] : params[key];

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { canonicalContentHref, defaultThemeId, parseSavedThemeSelection, parseThemeSelection, readSavedThemeSelection, saveThemeSelection, shareThemeHref, themeSelectionHref } from '../lib/theme-selection';
+import { canonicalContentHref, defaultThemeId, parseSavedThemeSelection, parseThemeSelection, readSavedThemeSelection, saveThemeSelection, shareThemeHref, themeNavigationHref, themeSelectionHref } from '../lib/theme-selection';
 import { commitThemeAssets, isThemeAssetPath, parseSiteTheme, resolveSiteTheme, stageThemeAssets } from './assets';
 
 const revision = 'a'.repeat(64);
@@ -34,6 +34,8 @@ test('sharing and canonicalization preserve content identity, pagination, search
   assert.equal(canonicalContentHref(href), '/themes/research-journal?page=2&q=book');
   assert.equal(shareThemeHref('https://eidova.test/docs?section=setup#codex', saved), 'https://eidova.test/docs?section=setup&theme=research-journal&mode=dark#codex');
   assert.equal(canonicalContentHref('/docs?theme=example&mode=dark&page-theme=old#setup'), '/docs');
+  assert.equal(themeNavigationHref('/comparison#method', { theme: 'kami', mode: 'light' }), '/comparison?theme=kami&mode=light#method');
+  assert.equal(canonicalContentHref('/comparison?theme=kami&mode=light#method'), '/comparison');
   assert.equal(themeSelectionHref('https://external.test/read', saved), 'https://external.test/read');
 });
 

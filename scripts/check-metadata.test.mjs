@@ -189,9 +189,10 @@ test('route metadata checks enforce titles, noindex, download slices, pagination
 test('sitemap verification helper enforces listing pagination and all expected identities', () => {
   const ids = ['alpha', 'beta'];
   const buildXml = paths => `<urlset>${paths.map(path => `<url><loc>${canonicalOrigin}${path.replaceAll('&', '&amp;')}</loc></url>`).join('')}</urlset>`;
-  assert.doesNotThrow(() => verifySitemapXml(buildXml(['/', '/themes', '/playground', '/resources', '/docs', '/setup', '/themes?page=2', '/themes?page=3', '/themes/alpha', '/themes/beta']), ids, 3, canonicalOrigin));
-  assert.throws(() => verifySitemapXml(buildXml(['/', '/themes', '/playground', '/resources', '/docs', '/setup', '/themes?page=2', '/themes/alpha', '/themes/beta']), ids, 3, canonicalOrigin), /\/themes\?page=3 missing/);
-  assert.throws(() => verifySitemapXml(buildXml(['/', '/themes', '/playground', '/resources', '/docs', '/setup', '/themes?page=2', '/themes?page=3', '/themes?page=4', '/themes/alpha', '/themes/beta']), ids, 3, canonicalOrigin), /listing pagination differs/);
+  assert.doesNotThrow(() => verifySitemapXml(buildXml(['/', '/themes', '/playground', '/resources', '/docs', '/setup', '/comparison', '/themes?page=2', '/themes?page=3', '/themes/alpha', '/themes/beta']), ids, 3, canonicalOrigin));
+  assert.throws(() => verifySitemapXml(buildXml(['/', '/themes', '/playground', '/resources', '/docs', '/setup', '/themes?page=2', '/themes?page=3', '/themes/alpha', '/themes/beta']), ids, 3, canonicalOrigin), /comparison missing from sitemap/);
+  assert.throws(() => verifySitemapXml(buildXml(['/', '/themes', '/playground', '/resources', '/docs', '/setup', '/comparison', '/themes?page=2', '/themes/alpha', '/themes/beta']), ids, 3, canonicalOrigin), /\/themes\?page=3 missing/);
+  assert.throws(() => verifySitemapXml(buildXml(['/', '/themes', '/playground', '/resources', '/docs', '/setup', '/comparison', '/themes?page=2', '/themes?page=3', '/themes?page=4', '/themes/alpha', '/themes/beta']), ids, 3, canonicalOrigin), /listing pagination differs/);
 });
 
 test('native production routes expose bounded representative and boundary metadata', async () => {
@@ -217,7 +218,7 @@ test('server header and footer links carry appearance without changing their con
     const markup = text.match(new RegExp(`<${tag}\\b[^>]*>[\\s\\S]*?<\\/${tag}>`, 'i'))?.[0];
     assert.ok(markup, `Expected the actual server-rendered ${tag}.`);
     const links = elements(markup, 'a').filter(link => link.href?.startsWith('/') &&
-      ['/', '/themes', '/docs', '/setup', '/resources', '/playground'].includes(new URL(link.href, canonicalOrigin).pathname));
+      ['/', '/themes', '/docs', '/setup', '/comparison', '/resources', '/playground'].includes(new URL(link.href, canonicalOrigin).pathname));
     assert.ok(links.length >= 5, `${tag} must retain the connected product routes.`);
     for (const link of links) {
       const url = new URL(link.href, canonicalOrigin);

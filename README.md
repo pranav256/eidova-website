@@ -82,7 +82,9 @@ The build runs the catalog and TypeScript checks. For a local production walkthr
 
 On Linux, [the production check](scripts/check-production.sh) starts its own copy of the finished build on port 5512, checks metadata and setup downloads, then stops it. Leave the build unchanged while it runs. CI keeps diagnostics under `.work/ci/`.
 
-The Dockerfile builds standalone Next.js output with its public and static assets. The MCP repository's Compose configuration runs this image behind Caddy on Oracle. The legacy Vercel alias forwards existing links to Oracle. Verify the API before promoting a dependent website. The website's `/api/health` checks Next.js alone. Test the MCP connection and a resource download separately.
+The Dockerfile builds standalone Next.js output with its public and static assets. The MCP repository's Compose configuration runs this image behind Caddy on Oracle. Use the Oracle URLs in client configurations and saved links. The former Vercel deployment is retired. Verify the API before promoting a dependent website. The website's `/api/health` checks Next.js alone. Test the MCP connection and a resource download separately.
+
+The [comparison](https://eidova.129.225.71.234.sslip.io/comparison) records the evaluation method and current evidence. Completed runs are required before reporting a score.
 
 ## License and credits
 
