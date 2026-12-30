@@ -39,7 +39,7 @@
 .migration-preview { display: grid; grid-template-columns: minmax(0, 1fr); gap: .75rem; min-width: 0; padding-top: 1rem; border-top: 1px solid var(--site-rule); }
 .migration-preview-toolbar [role='group'] { display: flex; flex-wrap: wrap; }
 .migration-playground .od-button[aria-pressed='true'] { background: var(--site-ink); color: var(--site-background); border-color: var(--site-ink); }
-.migration-preview-stage { background: var(--site-surface); border: 1px solid var(--site-rule); min-width: 0; }
+.migration-preview-stage { background: var(--site-surface); border: 1px solid var(--site-rule); min-width: 0; min-height: clamp(32rem, 75svh, 56rem); }
 .migration-preview-stage iframe { display: block; border: 0; width: 100%; height: clamp(32rem, 75svh, 56rem); margin: auto; }
 .migration-preview-stage[data-viewport='mobile'] iframe { max-width: 390px; }
 
