@@ -1,4 +1,4 @@
-import brand from './brand.json';
+import brand from './brand.json' with { type: 'json' };
 import { sitePalettes, type ThemeMode } from './design-catalog';
 import type { ThemeFonts } from './theme-fonts';
 
