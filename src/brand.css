@@ -1,36 +1,10 @@
-.site-header .wordmark {
-  gap: .55rem;
-  font: 500 1.875rem/1 var(--font-display, var(--font-sans));
-  letter-spacing: -.07em;
-}
-
-.brand-emblem {
-  display: grid;
-  place-items: center;
+.brand-wordmark {
+  display: block;
+  width: 9.5rem;
+  height: auto;
   flex: none;
-  width: 1.75rem;
-  height: 1.75rem;
-  color: var(--primary);
-  font: 500 1.75rem/1 var(--font-display, var(--font-sans));
-  letter-spacing: 0;
-}
-
-.brand-name { display: block; white-space: nowrap; }
-
-@supports (mask-image: url('/logo.svg')) {
-  .brand-emblem {
-    background: currentColor;
-    mask: url('/logo.svg') center / contain no-repeat;
-    font-size: 0;
-  }
 }
 
 @media (max-width: 42.5rem) {
-  .site-header .wordmark { font-size: 1.65rem; gap: .45rem; }
-  .brand-emblem { width: 1.5rem; height: 1.5rem; }
-}
-
-.site-theme-frame[data-site-theme='eidova-default'] .brand-emblem {
-  background: url('/logo.svg') center / contain no-repeat;
-  mask: none;
+  .site-header .brand-wordmark { width: 8rem; }
 }

@@ -1,3 +1,4 @@
+import brand from '../brand.json';
 import { defaultThemeId, isThemeId } from '../lib/theme-selection';
 import { defaultSiteTheme, type SiteTheme, type SiteThemeLayout } from './types';
 import { themeFontPreloads } from './font-preloads';
@@ -157,7 +158,7 @@ export function stageThemeAssets(theme: SiteTheme, signal: AbortSignal): Promise
             if (!response.ok) throw new Error('Font request failed');
             const bytes = await response.arrayBuffer();
             controller.signal.throwIfAborted();
-            await new FontFace('EidovaStagedFont', bytes).load();
+            await new FontFace(`${brand.name}StagedFont`, bytes).load();
             controller.signal.throwIfAborted();
             loaded();
           })
@@ -170,7 +171,7 @@ export function stageThemeAssets(theme: SiteTheme, signal: AbortSignal): Promise
           if (finished || decoding) return;
           decoding = true;
           // Reuse the preload on the normal path; fresh decoded bytes recover poisoned URLs.
-          void new FontFace('EidovaStagedFont', `url(${JSON.stringify(asset.href)})`).load()
+          void new FontFace(`${brand.name}StagedFont`, `url(${JSON.stringify(asset.href)})`).load()
             .then(loaded)
             .catch(() => { if (!finished) void recover(); });
         };

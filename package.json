@@ -1,9 +1,9 @@
 {
-  "name": "eidova-website",
+  "name": "artulo-website",
   "version": "0.2.0",
   "private": true,
   "type": "module",
-  "description": "Public website and connection guide for Eidova MCP",
+  "description": "Public website and connection guide for Artulo MCP",
   "license": "MIT",
   "engines": {
     "node": "24.x"
@@ -14,7 +14,7 @@
     "start": "next start --hostname 127.0.0.1",
     "preview": "next start --hostname 127.0.0.1 --port 4173",
     "check": "node scripts/check-design-catalog.mjs && tsc --noEmit",
-    "test:unit": "node --import tsx --test --test-concurrency=1 src/catalog/model.test.ts src/catalog/generated.test.ts src/catalog/details.test.ts src/home-themes.test.ts src/migration/resource-data.test.ts src/site-theme/theme-selection.test.ts src/site-theme/font-preloads.test.ts src/site-theme/asset-retry.test.ts src/site-theme/provider-retry.test.ts scripts/check-theme-route-continuity.test.mjs",
+    "test:unit": "node --import tsx --test --test-concurrency=1 src/catalog/model.test.ts src/catalog/generated.test.ts src/catalog/details.test.ts src/home-themes.test.ts src/migration/resource-data.test.ts src/site-theme/theme-selection.test.ts src/site-theme/font-preloads.test.ts src/site-theme/asset-retry.test.ts src/site-theme/provider-retry.test.ts scripts/check-theme-route-continuity.test.mjs src/brand.test.ts",
     "test:browser-fixtures": "node --test --test-concurrency=1 scripts/native-filter-history.test.mjs scripts/overhaul-image-readiness.test.mjs",
     "test:metadata": "node --test scripts/check-metadata.test.mjs",
     "test:verification": "node --test scripts/verification-config.test.mjs",

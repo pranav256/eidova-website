@@ -21,9 +21,9 @@ const allowedCapabilities = ['allow-downloads', 'allow-forms', 'allow-scripts'];
 test('plain source documentation can use the existing host icon without redirecting missing assets', async () => {
   const redirects = await nextConfig.redirects();
   assert.deepEqual(redirects.find(route => route.source === '/favicon.ico'), {
-    source: '/favicon.ico', destination: '/logo.svg', permanent: true,
+    source: '/favicon.ico', destination: '/brand/artulo-icon-32.png', permanent: true,
   });
-  assert.equal(redirects.filter(route => route.destination === '/logo.svg').length, 1,
+  assert.equal(redirects.filter(route => route.destination === '/brand/artulo-icon-32.png').length, 1,
     'Only the exact favicon path may redirect to the host icon.');
 });
 
@@ -44,12 +44,12 @@ test('standalone preview retains restrictive network, embedding, base and form p
 });
 
 test('the original website iframe independently permits downloads with the same narrow capabilities', async () => {
-  const require = createRequire(import.meta.url);
+  const require = createRequire(new URL('../src/migration/WebsitePreview.client.tsx', import.meta.url));
   const React = require('react');
   const { renderToStaticMarkup } = require('react-dom/server');
   const source = readFileSync(new URL('../src/migration/WebsitePreview.client.tsx', import.meta.url), 'utf8');
   const { outputText } = ts.transpileModule(source, {
-    compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, jsx: ts.JsxEmit.ReactJSX },
+    compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, jsx: ts.JsxEmit.ReactJSX, esModuleInterop: true },
   });
   const exports = {};
   new Script(outputText).runInNewContext({ exports, require: name =>

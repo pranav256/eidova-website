@@ -28,21 +28,21 @@ const catalog = loadCatalogMetadataIndex();
 const plan = buildMetadataPlan(catalog);
 
 test('metadata URL comparison accepts equivalent roots and reports route-specific failures for missing values', () => {
-  assert.doesNotThrow(() => assertSameContentUrl('https://eidova.129.225.71.234.sslip.io', 'https://eidova.129.225.71.234.sslip.io/'));
-  assert.doesNotThrow(() => assertSameContentUrl('https://eidova.129.225.71.234.sslip.io/', 'https://eidova.129.225.71.234.sslip.io'));
-  for (const other of ['https://other.vercel.app/', 'https://eidova.129.225.71.234.sslip.io/docs', 'https://eidova.129.225.71.234.sslip.io/?page=2']) {
-    assert.throws(() => assertSameContentUrl(other, 'https://eidova.129.225.71.234.sslip.io/'), assert.AssertionError);
+  assert.doesNotThrow(() => assertSameContentUrl('https://artulo.129.225.71.234.sslip.io', 'https://artulo.129.225.71.234.sslip.io/'));
+  assert.doesNotThrow(() => assertSameContentUrl('https://artulo.129.225.71.234.sslip.io/', 'https://artulo.129.225.71.234.sslip.io'));
+  for (const other of ['https://other.vercel.app/', 'https://artulo.129.225.71.234.sslip.io/docs', 'https://artulo.129.225.71.234.sslip.io/?page=2']) {
+    assert.throws(() => assertSameContentUrl(other, 'https://artulo.129.225.71.234.sslip.io/'), assert.AssertionError);
   }
-  assert.throws(() => assertSameContentUrl('', 'https://eidova.129.225.71.234.sslip.io/docs', '/docs: Open Graph URL mismatch'), /\/docs: Open Graph URL mismatch/);
-  assert.throws(() => assertSameContentUrl('https://eidova.129.225.71.234.sslip.io/docs/', 'https://eidova.129.225.71.234.sslip.io/docs'), assert.AssertionError);
+  assert.throws(() => assertSameContentUrl('', 'https://artulo.129.225.71.234.sslip.io/docs', '/docs: Open Graph URL mismatch'), /\/docs: Open Graph URL mismatch/);
+  assert.throws(() => assertSameContentUrl('https://artulo.129.225.71.234.sslip.io/docs/', 'https://artulo.129.225.71.234.sslip.io/docs'), assert.AssertionError);
 });
 
 test('metadata parser reads real tags while ignoring serialized scripts', () => {
-  const html = '<html><head><title>Eidova &amp; source</title><meta content="Eidova &amp; source" property="og:title"><meta content="Eidova &amp; source" name="twitter:title"><meta content="A useful &amp; clear description" name="description"><link href="https://eidova.test/docs" rel="canonical"></head><body><script>const fake = \'<meta name="description" content="fake"><link rel="canonical" href="https://fake.test">\';</script></body></html>';
+  const html = '<html><head><title>Artulo &amp; source</title><meta content="Artulo &amp; source" property="og:title"><meta content="Artulo &amp; source" name="twitter:title"><meta content="A useful &amp; clear description" name="description"><link href="https://eidova.test/docs" rel="canonical"></head><body><script>const fake = \'<meta name="description" content="fake"><link rel="canonical" href="https://fake.test">\';</script></body></html>';
   const metadata = readMetadata(html);
-  assert.equal(metadata.title, 'Eidova & source');
-  assert.equal(metadata.openGraphTitle, 'Eidova & source');
-  assert.equal(metadata.twitterTitle, 'Eidova & source');
+  assert.equal(metadata.title, 'Artulo & source');
+  assert.equal(metadata.openGraphTitle, 'Artulo & source');
+  assert.equal(metadata.twitterTitle, 'Artulo & source');
   assert.equal(metadata.description, 'A useful & clear description');
   assert.deepEqual(metadata.canonicals.map(link => link.href), ['https://eidova.test/docs']);
 });
@@ -141,13 +141,13 @@ test('route metadata checks enforce titles, noindex, download slices, pagination
   const file2 = `/theme-assets/example/${revision}/source/styles.css`;
   const desc = 'Inspect the versioned website source files and setup for Example.';
   const makeHtml = ({
-    title = 'Example source · Eidova',
+    title = 'Example source · Artulo',
     ogTitle = 'Example source',
     robots = 'noindex, follow',
-    canonical = 'https://eidova.129.225.71.234.sslip.io/themes/example/source',
-    ogUrl = 'https://eidova.129.225.71.234.sslip.io/themes/example/source',
-    ogImage = 'https://eidova.129.225.71.234.sslip.io/social.png',
-    twitterImage = 'https://eidova.129.225.71.234.sslip.io/social.png',
+    canonical = 'https://artulo.129.225.71.234.sslip.io/themes/example/source',
+    ogUrl = 'https://artulo.129.225.71.234.sslip.io/themes/example/source',
+    ogImage = 'https://artulo.129.225.71.234.sslip.io/brand/artulo-social.png',
+    twitterImage = 'https://artulo.129.225.71.234.sslip.io/brand/artulo-social.png',
     downloads = [file2],
     prevHref = '/themes/example/source',
   } = {}) => `<html><head>
@@ -171,19 +171,19 @@ test('route metadata checks enforce titles, noindex, download slices, pagination
   </main></body></html>`;
 
   const sourcePath = '/themes/example/source?file-page=2';
-  const baseOptions = { expectedTitle: 'Example source', description: desc, expectedImage: '/social.png', noindex: true, sourceFiles: [file2], expectedPaginationLinks: ['/themes/example/source'], expectedText: [/41–41 of 41 files/, /Page 2 of 2/] };
+  const baseOptions = { expectedTitle: 'Example source', description: desc, expectedImage: '/brand/artulo-social.png', noindex: true, sourceFiles: [file2], expectedPaginationLinks: ['/themes/example/source'], expectedText: [/41–41 of 41 files/, /Page 2 of 2/] };
 
   assert.doesNotThrow(() => assertRouteMetadata(makeHtml(), sourcePath, '/themes/example/source', baseOptions));
-  assert.throws(() => assertRouteMetadata(makeHtml({ title: 'Eidova website theme', robots: '', canonical: 'https://eidova.129.225.71.234.sslip.io/themes/artistic', ogUrl: 'https://eidova.129.225.71.234.sslip.io/themes/artistic' }), '/themes/artistic', '/themes/artistic', { expectedTitle: 'Artistic website theme' }), /title must identify Artistic website theme/);
+  assert.throws(() => assertRouteMetadata(makeHtml({ title: 'Artulo website theme', robots: '', canonical: 'https://artulo.129.225.71.234.sslip.io/themes/artistic', ogUrl: 'https://artulo.129.225.71.234.sslip.io/themes/artistic' }), '/themes/artistic', '/themes/artistic', { expectedTitle: 'Artistic website theme' }), /title must identify Artistic website theme/);
   assert.throws(() => assertRouteMetadata(makeHtml({ robots: '' }), sourcePath, '/themes/example/source', baseOptions), /noindex, follow/);
   assert.throws(() => assertRouteMetadata(makeHtml({ downloads: [file1, file2] }), sourcePath, '/themes/example/source', baseOptions), /source download links differ/);
-  assert.throws(() => assertRouteMetadata(makeHtml({ canonical: 'https://eidova.129.225.71.234.sslip.io/themes/example/source?file-page=2' }), sourcePath, '/themes/example/source', baseOptions), /Canonical mismatch/);
+  assert.throws(() => assertRouteMetadata(makeHtml({ canonical: 'https://artulo.129.225.71.234.sslip.io/themes/example/source?file-page=2' }), sourcePath, '/themes/example/source', baseOptions), /Canonical mismatch/);
   assert.throws(() => assertRouteMetadata(makeHtml({ ogUrl: '' }), sourcePath, '/themes/example/source', baseOptions), /\/themes\/example\/source\?file-page=2: missing Open Graph URL/);
   assert.throws(() => assertRouteMetadata(makeHtml({ ogImage: '' }), sourcePath, '/themes/example/source', baseOptions), /\/themes\/example\/source\?file-page=2: missing Open Graph image/);
   assert.throws(() => assertRouteMetadata(makeHtml({ twitterImage: '' }), sourcePath, '/themes/example/source', baseOptions), /\/themes\/example\/source\?file-page=2: missing Twitter image/);
-  assert.throws(() => assertRouteMetadata(makeHtml({ ogImage: 'https://eidova.129.225.71.234.sslip.io/wrong.png' }), sourcePath, '/themes/example/source', baseOptions), /Open Graph image differs/);
+  assert.throws(() => assertRouteMetadata(makeHtml({ ogImage: 'https://artulo.129.225.71.234.sslip.io/wrong.png' }), sourcePath, '/themes/example/source', baseOptions), /Open Graph image differs/);
   assert.throws(() => assertRouteMetadata(makeHtml({ prevHref: '' }), sourcePath, '/themes/example/source', baseOptions), /missing pagination link/);
-  assert.throws(() => assertRouteMetadata(makeHtml({ canonical: 'https://eidova.129.225.71.234.sslip.io/themes/example', ogUrl: 'https://eidova.129.225.71.234.sslip.io/themes/example' }), '/themes/example', '/themes/example', { expectedTitle: 'Example source' }), /Indexable public page declares noindex/);
+  assert.throws(() => assertRouteMetadata(makeHtml({ canonical: 'https://artulo.129.225.71.234.sslip.io/themes/example', ogUrl: 'https://artulo.129.225.71.234.sslip.io/themes/example' }), '/themes/example', '/themes/example', { expectedTitle: 'Example source' }), /Indexable public page declares noindex/);
 });
 
 test('sitemap verification helper enforces listing pagination and all expected identities', () => {
@@ -237,7 +237,7 @@ test('home metadata describes the workflow and the actual server body links to d
     assert.match(content, /review tools/i);
     assert.match(content, /coding agent/i);
   }
-  assert.match(metadata.title, /^Eidova\b/i);
+  assert.match(metadata.title, /^Artulo\b/i);
   assert.match(metadata.title, /website/i);
   const links = elements(text, 'a').map(link => link.href);
   assert.ok(links.includes('/themes'), 'Discovery must be an ordinary HTML link.');

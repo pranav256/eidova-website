@@ -1,8 +1,9 @@
 import type { NextConfig } from 'next';
 import { PHASE_PRODUCTION_BUILD } from 'next/constants.js';
 import { resolve } from 'node:path';
+import brand from './src/brand.json';
 
-const mcpOrigin = (process.env.MCP_PROXY_ORIGIN || 'https://eidova.129.225.71.234.sslip.io').replace(/\/$/, '');
+const mcpOrigin = (process.env.MCP_PROXY_ORIGIN || brand.website).replace(/\/$/, '');
 
 const nextConfig: NextConfig = {
   output: 'standalone',
@@ -20,7 +21,9 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
-      { source: '/favicon.ico', destination: '/logo.svg', permanent: true },
+      { source: '/favicon.ico', destination: '/brand/artulo-icon-32.png', permanent: true },
+      { source: '/logo.svg', destination: brand.icon, permanent: true },
+      { source: '/social.png', destination: '/brand/artulo-social.png', permanent: true },
       { source: '/index.html', destination: '/', permanent: true },
       { source: '/docs/index.html', destination: '/docs', permanent: true },
       { source: '/resources/index.html', destination: '/resources', permanent: true },

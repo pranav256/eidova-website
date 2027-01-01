@@ -1,3 +1,4 @@
+import brand from '../../brand.json';
 import { PageFrame } from '../../migration/PageFrame';
 import { NativeFilterForm } from '../../migration/NativeFilterForm.client';
 import { WebsitePreview } from '../../migration/WebsitePreview.client';
@@ -8,7 +9,7 @@ import { ApplyThemeButton } from '../../site-theme';
 import { contentMetadata, firstParam, type SearchParams } from '../../migration/metadata';
 import './playground.css';
 
-export const metadata = contentMetadata('Playground', 'Explore complete website themes in an isolated preview, inspect their source and apply available designs to Eidova.', '/playground');
+export const metadata = contentMetadata('Playground', `Explore complete website themes in an isolated preview, inspect their source and apply available designs to ${brand.name}.`, '/playground');
 
 function playgroundHref(params: SearchParams, updates: Record<string, string>) {
   const query = new URLSearchParams();
@@ -24,9 +25,9 @@ export default async function PlaygroundPage({ searchParams }: { searchParams: P
   const selected = previewId ? getTheme(previewId) : catalog.items.find(theme => theme.previewHref);
   return <PageFrame page="playground" searchParams={params}
     hero={<header className="migration-heading playground-heading">
-      <p className="site-eyebrow">Eidova / Playground · {catalog.totalCatalog} themes</p>
+      <p className="site-eyebrow">{brand.name} / Playground · {catalog.totalCatalog} themes</p>
       <h1>Compare in context.</h1>
-      <p>Preview a standalone site at desktop or mobile width. Apply its theme to see how it changes Eidova.</p>
+      <p>Preview a standalone site at desktop or mobile width. Apply its theme to see how it changes {brand.name}.</p>
     </header>}
     primary={<div className="migration-playground" id="playground">
       <section className="migration-playground-chooser" aria-labelledby="playground-chooser-title">
@@ -72,7 +73,7 @@ export default async function PlaygroundPage({ searchParams }: { searchParams: P
             <p>The standalone website isn’t available yet. You can still read the design guidance and source files.</p>
             <ThemeNavigationLink searchParams={params} className="migration-inline-link" href={selected.sourceHref}>Inspect retained source and licenses</ThemeNavigationLink>
           </div>}
-          {!selected.implementation.rendered && <p className="migration-status">A rendered review of the standalone website and its Eidova theme is still pending.</p>}
+          {!selected.implementation.rendered && <p className="migration-status">A rendered review of the standalone website and its {brand.name} theme is still pending.</p>}
         </> : <>
           <h2 id="playground-preview-title" tabIndex={-1}>Choose a website to explore.</h2>
           <p>{catalog.total ? 'Select a theme from the list to see its preview and source options.' : 'Try a different name or clear the search field.'}</p>

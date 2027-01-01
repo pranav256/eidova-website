@@ -13,7 +13,7 @@ test('actual gate rejects nonproduction identity before metadata or browser laun
   const server = createServer((request, response) => {
     requests.push(request.url);
     response.writeHead(200, { 'Content-Type': 'text/html' });
-    response.end('<!doctype html><title>Eidova</title><script src="/@vite/client"></script><main><h1>Resources</h1></main>');
+    response.end('<!doctype html><title>Artulo</title><script src="/@vite/client"></script><main><h1>Resources</h1></main>');
   });
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
   try {

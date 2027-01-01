@@ -27,6 +27,7 @@ function load(relative) {
     require(name) {
       if (name === 'react/jsx-runtime') return { jsx: element, jsxs: element, Fragment: 'fragment' };
       if (name.endsWith('.css')) return { default: {} };
+      if (name.endsWith('.json')) return { default: JSON.parse(readFileSync(resolve(dirname(path), name), 'utf8')) };
       if (name.includes('/components/ui/')) return { Button: props => element('button', props), Input: props => element('input', props) };
       if (name.endsWith('SiteThemeProvider')) return { useSiteTheme: () => active };
       if (name.endsWith('/site-theme')) return { ApplyThemeButton: props => element('button', props) };
@@ -224,7 +225,7 @@ function mountProvider(href, initialTheme, initialAppearance, resolveSiteTheme =
       if (name === './ThemeNavigation') return { ThemeNavigationLink: 'a' };
       if (name.includes('/components/ui/')) return { Button: 'button', Input: 'input' };
       if (name.endsWith('theme-selection')) return selection;
-      if (name === './types') return { defaultSiteTheme: { id: 'eidova-default', title: 'Eidova' } };
+      if (name === './types') return { defaultSiteTheme: { id: 'eidova-default', title: 'Artulo' } };
       if (name === './font-preloads') return load('site-theme/font-preloads.ts');
       if (name === './assets') return {
         parseSiteTheme: input => input,

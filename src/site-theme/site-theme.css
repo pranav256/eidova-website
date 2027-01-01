@@ -96,7 +96,6 @@
   :is(a, h2, p) { color: inherit; }
   a:focus-visible { outline-color: currentColor; }
   .wordmark { font: 600 1.5rem/1 var(--site-display); background: transparent; padding-inline: 0; }
-  .brand-emblem { color: inherit; }
   .footer-top {
     display: grid; grid-template-columns: minmax(0, 1.6fr) repeat(3, minmax(0, 1fr));
     align-items: start; gap: 1.5rem clamp(1rem, 3cqi, 3rem);
@@ -155,7 +154,6 @@
 }
 [data-site-theme='eidova-default'] .site-theme-header .header-inner { gap: 1rem; min-height: 5rem; }
 [data-site-theme='eidova-default'] .site-header .wordmark, [data-site-theme='eidova-default'] .site-footer .wordmark { gap: .52rem; font: 600 1.62rem/1 var(--site-display); letter-spacing: -.065em; }
-[data-site-theme='eidova-default'] .brand-emblem { width: 2rem; height: 2rem; }
 [data-site-theme='eidova-default'] .desktop-navigation { gap: .2rem; }
 [data-site-theme='eidova-default'] .site-header nav a { font-size: .91rem; color: var(--site-muted); padding-inline: clamp(.5rem, 1.15vw, 1.5rem); }
 [data-site-theme='eidova-default'] .site-header nav a[aria-current] { color: var(--site-ink); background: transparent; text-decoration-color: var(--site-action); text-underline-offset: .5rem; box-shadow: none; }
@@ -280,8 +278,6 @@
       .header-inner { gap: .25rem; }
       .header-inner .wordmark { padding: 0; }
       .header-inner .wordmark::before { display: none; }
-      .header-inner .brand-name { display: none; }
-      .header-inner .brand-emblem { display: block; width: 1.5rem; height: 1.5rem; }
       .design-menu summary { min-width: clamp(1.5rem, 14vw, 2.75rem); }
       .design-menu .site-theme-controls { right: 2%; width: 96%; }
       .mobile-menu summary { padding-inline: .25rem; }

@@ -82,6 +82,227 @@
       ]
     },
     {
+      "name": "find-design-system",
+      "description": "Match distinct component design families to a brief, with matched terms, suggested uses and tradeoffs. Optional requiredComponents filters out unsuitable kits. For complete reusable website compositions, use find-website-theme and get-website-theme.",
+      "category": "Design systems",
+      "parameters": [
+        {
+          "name": "query",
+          "type": "string",
+          "required": true,
+          "choices": []
+        },
+        {
+          "name": "limit",
+          "type": "integer",
+          "required": false,
+          "choices": []
+        },
+        {
+          "name": "requiredComponents",
+          "type": "array",
+          "required": false,
+          "choices": []
+        }
+      ]
+    },
+    {
+      "name": "find-website-theme",
+      "description": "Search or browse concise website theme matches with IDs, descriptions, licenses, review status and source/preview links. Get the selected theme for guidance, sources and notices; detail:full returns complete discovery metadata.",
+      "category": "Tools",
+      "parameters": [
+        {
+          "name": "query",
+          "type": "string",
+          "required": false,
+          "choices": []
+        },
+        {
+          "name": "limit",
+          "type": "integer",
+          "required": false,
+          "choices": []
+        },
+        {
+          "name": "offset",
+          "type": "integer",
+          "required": false,
+          "choices": []
+        },
+        {
+          "name": "detail",
+          "type": "string",
+          "required": false,
+          "choices": [
+            "summary",
+            "full"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "get-website-theme",
+      "description": "Return a concise theme manifest with a 12-file metadata page, complete notice links, page/component entrypoints and designGuideUri. Follow nextFiles for the remaining metadata. Source bodies require paths or read-resource. detail:full returns all metadata, guidance and small text sources. No execution or installation.",
+      "category": "Tools",
+      "parameters": [
+        {
+          "name": "themeId",
+          "type": "string",
+          "required": true,
+          "choices": []
+        },
+        {
+          "name": "paths",
+          "type": "array",
+          "required": false,
+          "choices": []
+        },
+        {
+          "name": "detail",
+          "type": "string",
+          "required": false,
+          "choices": [
+            "summary",
+            "full"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "get-design-workflow",
+      "description": "Continue from brief through direction, composition, type/materials, assets, implementation, rendered critique, repair and verification. It also returns one brief-aware component system grounded in the original website examples. Missing details get provisional assumptions. Supply sourceRevision, bounded caller evidence and findings. Every pass requires an artifact label. Follow next.actions for incomplete verification. Stateless. Coding host runs and renders. No trusted capture or visual approval.",
+      "category": "Workflow",
+      "parameters": [
+        {
+          "name": "detail",
+          "type": "string",
+          "required": false,
+          "choices": [
+            "summary",
+            "full"
+          ]
+        },
+        {
+          "name": "phase",
+          "type": "string",
+          "required": false,
+          "choices": [
+            "brief",
+            "direction",
+            "composition",
+            "typography-materials",
+            "assets",
+            "implementation",
+            "critique",
+            "repair",
+            "verification"
+          ]
+        },
+        {
+          "name": "brief",
+          "type": "string",
+          "required": false,
+          "choices": []
+        },
+        {
+          "name": "audience",
+          "type": "string",
+          "required": false,
+          "choices": []
+        },
+        {
+          "name": "primaryAction",
+          "type": "string",
+          "required": false,
+          "choices": []
+        },
+        {
+          "name": "constraints",
+          "type": "string",
+          "required": false,
+          "choices": []
+        },
+        {
+          "name": "direction",
+          "type": "string",
+          "required": false,
+          "choices": [
+            "editorial",
+            "cinematic",
+            "typographic",
+            "product"
+          ]
+        },
+        {
+          "name": "themeId",
+          "type": "string",
+          "required": false,
+          "choices": []
+        },
+        {
+          "name": "sourceRevision",
+          "type": "string",
+          "required": false,
+          "choices": []
+        },
+        {
+          "name": "requiredWidths",
+          "type": "array",
+          "required": false,
+          "choices": []
+        },
+        {
+          "name": "requiredStates",
+          "type": "array",
+          "required": false,
+          "choices": []
+        },
+        {
+          "name": "evidence",
+          "type": "array",
+          "required": false,
+          "choices": []
+        },
+        {
+          "name": "findings",
+          "type": "array",
+          "required": false,
+          "choices": []
+        }
+      ]
+    },
+    {
+      "name": "read-resource",
+      "description": "Read a returned bundled or revisioned original-website URI. Manifest offsets count files, at most 12 per page; text offsets count Unicode code points, at most 24000. Follow nextOffset to finish. Binary reads give verified download links. Reads never execute content.",
+      "category": "Resources",
+      "parameters": [
+        {
+          "name": "uri",
+          "type": "string",
+          "required": true,
+          "choices": []
+        },
+        {
+          "name": "offset",
+          "type": "integer",
+          "required": false,
+          "choices": []
+        },
+        {
+          "name": "limit",
+          "type": "integer",
+          "required": false,
+          "choices": []
+        }
+      ]
+    },
+    {
+      "name": "get-capabilities",
+      "description": "Report exact tools, design families, private-workspace support and remaining unavailable capabilities.",
+      "category": "Workflow",
+      "parameters": []
+    },
+    {
       "name": "get-sales-principle",
       "description": "Read original sales guidance by topic or query. This tool does not send messages or generate hosted assets.",
       "category": "Guidance",
@@ -1260,93 +1481,6 @@
       ]
     },
     {
-      "name": "find-design-system",
-      "description": "Match distinct component design families to a brief, with matched terms, suggested uses and tradeoffs. Optional requiredComponents filters out unsuitable kits. For complete reusable website compositions, use find-website-theme and get-website-theme.",
-      "category": "Design systems",
-      "parameters": [
-        {
-          "name": "query",
-          "type": "string",
-          "required": true,
-          "choices": []
-        },
-        {
-          "name": "limit",
-          "type": "integer",
-          "required": false,
-          "choices": []
-        },
-        {
-          "name": "requiredComponents",
-          "type": "array",
-          "required": false,
-          "choices": []
-        }
-      ]
-    },
-    {
-      "name": "find-website-theme",
-      "description": "Search or browse concise website theme matches with IDs, descriptions, licenses, review status and source/preview links. Get the selected theme for guidance, sources and notices; detail:full returns complete discovery metadata.",
-      "category": "Tools",
-      "parameters": [
-        {
-          "name": "query",
-          "type": "string",
-          "required": false,
-          "choices": []
-        },
-        {
-          "name": "limit",
-          "type": "integer",
-          "required": false,
-          "choices": []
-        },
-        {
-          "name": "offset",
-          "type": "integer",
-          "required": false,
-          "choices": []
-        },
-        {
-          "name": "detail",
-          "type": "string",
-          "required": false,
-          "choices": [
-            "summary",
-            "full"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "get-website-theme",
-      "description": "Return a concise theme manifest with a 12-file metadata page, complete notice links, page/component entrypoints and designGuideUri. Follow nextFiles for the remaining metadata. Source bodies require paths or read-resource. detail:full returns all metadata, guidance and small text sources. No execution or installation.",
-      "category": "Tools",
-      "parameters": [
-        {
-          "name": "themeId",
-          "type": "string",
-          "required": true,
-          "choices": []
-        },
-        {
-          "name": "paths",
-          "type": "array",
-          "required": false,
-          "choices": []
-        },
-        {
-          "name": "detail",
-          "type": "string",
-          "required": false,
-          "choices": [
-            "summary",
-            "full"
-          ]
-        }
-      ]
-    },
-    {
       "name": "get-website-blueprint",
       "description": "Turn a website brief into an editorial, cinematic, typographic or product direction with composition, typography, imagery, motion, responsive behavior, original source resources and a rendered review workflow. Coding host builds and renders; reference observations are caller supplied.",
       "category": "Workflow",
@@ -1398,25 +1532,6 @@
           "required": false,
           "choices": []
         }
-      ]
-    },
-    {
-      "name": "get-design-workflow",
-      "description": "Continue from brief through direction, composition, type/materials, assets, implementation, rendered critique, repair and verification. Missing details get provisional assumptions. Supply sourceRevision, bounded caller evidence and findings. Every pass requires an artifact label. Follow next.actions for incomplete verification. Stateless. Coding host runs and renders. No trusted capture or visual approval.",
-      "category": "Workflow",
-      "parameters": [
-        { "name": "phase", "type": "string", "required": false, "choices": ["brief", "direction", "composition", "typography-materials", "assets", "implementation", "critique", "repair", "verification"] },
-        { "name": "brief", "type": "string", "required": false, "choices": [] },
-        { "name": "audience", "type": "string", "required": false, "choices": [] },
-        { "name": "primaryAction", "type": "string", "required": false, "choices": [] },
-        { "name": "constraints", "type": "string", "required": false, "choices": [] },
-        { "name": "direction", "type": "string", "required": false, "choices": ["editorial", "cinematic", "typographic", "product"] },
-        { "name": "themeId", "type": "string", "required": false, "choices": [] },
-        { "name": "sourceRevision", "type": "string", "required": false, "choices": [] },
-        { "name": "requiredWidths", "type": "array", "required": false, "choices": [] },
-        { "name": "requiredStates", "type": "array", "required": false, "choices": [] },
-        { "name": "evidence", "type": "array", "required": false, "choices": [] },
-        { "name": "findings", "type": "array", "required": false, "choices": [] }
       ]
     },
     {
@@ -1500,7 +1615,7 @@
     },
     {
       "name": "search-resources",
-      "description": "Search the complete Eidova resource library: systems, components, design templates, plugin examples, image/video presets and skills. Read returned manifests for original files, previews and licenses.",
+      "description": "Search the available Artulo resource library: systems, components, design templates, plugin examples, image/video presets and skills. Read returned manifests for original files, previews and licenses.",
       "category": "Resources",
       "parameters": [
         {
@@ -1535,37 +1650,6 @@
           "choices": []
         }
       ]
-    },
-    {
-      "name": "read-resource",
-      "description": "Read a returned bundled or revisioned original-website URI. Manifest offsets count files, at most 12 per page; text offsets count Unicode code points, at most 24000. Follow nextOffset to finish. Binary reads give verified download links. Reads never execute content.",
-      "category": "Resources",
-      "parameters": [
-        {
-          "name": "uri",
-          "type": "string",
-          "required": true,
-          "choices": []
-        },
-        {
-          "name": "offset",
-          "type": "integer",
-          "required": false,
-          "choices": []
-        },
-        {
-          "name": "limit",
-          "type": "integer",
-          "required": false,
-          "choices": []
-        }
-      ]
-    },
-    {
-      "name": "get-capabilities",
-      "description": "Report exact tools, design families, private-workspace support and remaining unavailable capabilities.",
-      "category": "Workflow",
-      "parameters": []
     }
   ]
 }

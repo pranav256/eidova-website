@@ -1,3 +1,4 @@
+import brand from '../brand.json';
 import { PageFrame } from '../migration/PageFrame';
 import { Setup } from '../migration/Setup.client';
 import { PrintStudy } from '../migration/PrintStudy.client';
@@ -9,7 +10,7 @@ import toolData from '../showcase-data.json';
 import resourceData from '../resource-catalog.json';
 import '../home.css';
 
-export const metadata = contentMetadata('Eidova — Build websites worth looking at', 'Website blueprints, reference research, themes and review tools for your coding agent. One MCP connection.', '/');
+export const metadata = contentMetadata(`${brand.name} · Build websites worth looking at`, 'Website blueprints, reference research, themes and review tools for your coding agent. One MCP connection.', '/');
 
 export default async function Home({ searchParams }: { searchParams: Promise<SearchParams> }) {
   const query = await searchParams;
@@ -50,13 +51,13 @@ export default async function Home({ searchParams }: { searchParams: Promise<Sea
       <section className="lustre-index" aria-labelledby="index-title">
         <div><h2 id="index-title">Explore the library</h2><p>Try a design on this site, see how it works, then bring the source into your project.</p></div>
         <div className="lustre-index-links">
-          <ThemeNavigationLink searchParams={query} href="/playground"><span><strong>Playground</strong><small>Try a design on Eidova</small></span><span aria-hidden="true">↗</span></ThemeNavigationLink>
+          <ThemeNavigationLink searchParams={query} href="/playground"><span><strong>Playground</strong><small>Try a design on {brand.name}</small></span><span aria-hidden="true">↗</span></ThemeNavigationLink>
           <ThemeNavigationLink searchParams={query} href="/themes"><span><strong>Themes</strong><small>Designs and source files</small></span><span>{themeCount} ↗</span></ThemeNavigationLink>
           <ThemeNavigationLink searchParams={query} href="/resources"><span><strong>Source library</strong><small>Examples and guidance</small></span><span>{resourceData.entries.length.toLocaleString('en-US')} ↗</span></ThemeNavigationLink>
           <ThemeNavigationLink searchParams={query} href="/docs"><span><strong>The manual</strong><small>Client setup</small></span><span aria-hidden="true">↗</span></ThemeNavigationLink>
         </div>
       </section>
-      <section className="lustre-connect" id="connect" aria-labelledby="connect-title"><div><h2 id="connect-title">Connect your agent</h2><p>Choose your client and add Eidova as a Model Context Protocol (MCP) server. Ask your agent to adapt a theme to your brief.</p><ThemeNavigationLink searchParams={query} href="/docs#quick-start">Read the setup guide <span aria-hidden="true">↗</span></ThemeNavigationLink></div><Setup endpoint={mcpEndpoint} /></section>
+      <section className="lustre-connect" id="connect" aria-labelledby="connect-title"><div><h2 id="connect-title">Connect your agent</h2><p>Choose your client and add {brand.name} as a Model Context Protocol (MCP) server. Ask your agent to adapt a theme to your brief.</p><ThemeNavigationLink searchParams={query} href="/docs#quick-start">Read the setup guide <span aria-hidden="true">↗</span></ThemeNavigationLink></div><Setup endpoint={mcpEndpoint} /></section>
     </>}
   />;
 }

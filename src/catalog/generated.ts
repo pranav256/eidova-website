@@ -1,3 +1,4 @@
+import brand from '../brand.json';
 import { themeDetailHref, type ThemeRecord } from './model';
 import { parseSiteTheme } from '../site-theme/assets';
 
@@ -125,8 +126,8 @@ export function mergeGeneratedThemes(retained: readonly ThemeRecord[], value: un
         reviews,
         screenshots: screenshots.map(shot => ({
           url: shot.url,
-          alt: `${shot.view === 'standalone' ? `${entry.concept!.name} standalone website` : `Eidova with the ${entry.title} appearance`} in ${shot.mode} mode`,
-          caption: `${shot.view === 'standalone' ? `${entry.concept!.name} standalone website` : `Eidova with the ${entry.title} appearance`} in ${shot.mode} mode, captured at ${shot.viewport.width} × ${shot.viewport.height} CSS pixels, device pixel ratio ${shot.viewport.deviceScaleFactor}. ${entry.verification[shot.view] === 'passed' ? 'Internal review recorded for this revision.' : 'Internal review pending for this revision.'} Human visual approval is not recorded.`,
+          alt: `${shot.view === 'standalone' ? `${entry.concept!.name} standalone website` : `${brand.name} with the ${entry.title} appearance`} in ${shot.mode} mode`,
+          caption: `${shot.view === 'standalone' ? `${entry.concept!.name} standalone website` : `${brand.name} with the ${entry.title} appearance`} in ${shot.mode} mode, captured at ${shot.viewport.width} × ${shot.viewport.height} CSS pixels, device pixel ratio ${shot.viewport.deviceScaleFactor}. ${entry.verification[shot.view] === 'passed' ? 'Internal review recorded for this revision.' : 'Internal review pending for this revision.'} Human visual approval is not recorded.`,
           retained: false,
           sourceRevision: revision, view: shot.view, mode: shot.mode, viewport: shot.viewport,
           bytes: shot.bytes, sha256: shot.sha256,

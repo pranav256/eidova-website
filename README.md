@@ -1,16 +1,18 @@
-# Eidova
+# Artulo
 
-[![Eidova. Build websites worth looking at.](public/social.png)](https://eidova.129.225.71.234.sslip.io/)
+The shared identity is maintained in the MCP repository’s `src/brand.json` and `assets/brand`. Its `scripts/sync-website-tools.ts` generator updates this site’s `src/brand.json`, approved SVGs and tool directory together. Existing theme IDs, saved preferences and source URIs remain unchanged.
 
-[Browse the catalog](https://eidova.129.225.71.234.sslip.io/themes) · [Open the playground](https://eidova.129.225.71.234.sslip.io/playground) · [Connect your agent](https://eidova.129.225.71.234.sslip.io/setup) · [Read the manual](https://eidova.129.225.71.234.sslip.io/docs)
+[![Artulo. Build websites worth looking at.](public/brand/artulo-social.png)](https://artulo.129.225.71.234.sslip.io/)
 
-Eidova gives coding agents working websites to learn from. Pick a design, open its source, and tell your agent which parts matter for the page you're building. You can try the layout on Eidova itself before changing anything in your project.
+[Browse the catalog](https://artulo.129.225.71.234.sslip.io/themes) · [Open the playground](https://artulo.129.225.71.234.sslip.io/playground) · [Connect your agent](https://artulo.129.225.71.234.sslip.io/setup) · [Read the manual](https://artulo.129.225.71.234.sslip.io/docs)
+
+Artulo gives coding agents working websites to learn from. Pick a design, open its source, and tell your agent which parts matter for the page you're building. You can try the layout on Artulo itself before changing anything in your project.
 
 ## Try one design
 
-Open [Kami](https://eidova.129.225.71.234.sslip.io/themes/kami). Its example, *Between Lines*, is a small journal about translation. The opening spread puts two versions of a passage side by side. Readers can build a reading list from the article index.
+Open [Kami](https://artulo.129.225.71.234.sslip.io/themes/kami). Its example, *Between Lines*, is a small journal about translation. The opening spread puts two versions of a passage side by side. Readers can build a reading list from the article index.
 
-[Apply Kami to the catalog](https://eidova.129.225.71.234.sslip.io/themes?theme=kami&mode=light) to see how the same typography and page structure work with different content. Open the [source directory](public/theme-assets/kami) to compare the journal with the styles Eidova uses.
+[Apply Kami to the catalog](https://artulo.129.225.71.234.sslip.io/themes?theme=kami&mode=light) to see how the same typography and page structure work with different content. Open the [source directory](public/theme-assets/kami) to compare the journal with the styles Artulo uses.
 
 When you ask your agent to adapt a design, tell it what to keep.
 
@@ -20,15 +22,15 @@ When you ask your agent to adapt a design, tell it what to keep.
 
 | What you need | Where to look | What you'll find |
 | --- | --- | --- |
-| A complete website | [Themes](https://eidova.129.225.71.234.sslip.io/themes) | A working example, design notes, source files and a versioned archive |
-| A layout to try on Eidova | [Playground](https://eidova.129.225.71.234.sslip.io/playground) | An isolated preview and a way to apply the design across the site |
-| An earlier template, font notice or reference file | [Resources](https://eidova.129.225.71.234.sslip.io/resources) | The retained package, its companion files and license information |
+| A complete website | [Themes](https://artulo.129.225.71.234.sslip.io/themes) | A working example, design notes, source files and a versioned archive |
+| A layout to try on Artulo | [Playground](https://artulo.129.225.71.234.sslip.io/playground) | An isolated preview and a way to apply the design across the site |
+| An earlier template, font notice or reference file | [Resources](https://artulo.129.225.71.234.sslip.io/resources) | The retained package, its companion files and license information |
 
 The catalog has 452 designs, drawn from 391 website entries and 61 design systems. The resource library counts 1,174 packages separately. A retained template can share an ID with a current website and still contain different files. Use the revision in the website manifest to reproduce a particular download.
 
 ## Connect a coding agent
 
-Add `https://eidova.129.225.71.234.sslip.io/mcp` as a Streamable HTTP server in your MCP client. The [setup page](https://eidova.129.225.71.234.sslip.io/setup) gives you the configuration for your client. Merge the entry into your existing settings so your other servers stay connected.
+Add `https://artulo.129.225.71.234.sslip.io/mcp` as a Streamable HTTP server in your MCP client. The [setup page](https://artulo.129.225.71.234.sslip.io/setup) gives you the configuration for your client. Merge the entry into your existing settings so your other servers stay connected.
 
 [Codex](public/mcp-config/codex.toml) · [Claude Code](public/mcp-config/claude-code.json) · [OpenCode](public/mcp-config/opencode.json) · [Cursor](public/mcp-config/cursor.json) · [VS Code](public/mcp-config/vscode.json)
 
@@ -84,7 +86,7 @@ On Linux, [the production check](scripts/check-production.sh) starts its own cop
 
 The Dockerfile builds standalone Next.js output with its public and static assets. The MCP repository's Compose configuration runs this image behind Caddy on Oracle. Use the Oracle URLs in client configurations and saved links. The former Vercel deployment is retired. Verify the API before promoting a dependent website. The website's `/api/health` checks Next.js alone. Test the MCP connection and a resource download separately.
 
-The [comparison](https://eidova.129.225.71.234.sslip.io/comparison) records the evaluation method and current evidence. Completed runs are required before reporting a score.
+The [comparison](https://artulo.129.225.71.234.sslip.io/comparison) records the evaluation method and current evidence. Completed runs are required before reporting a score.
 
 ## License and credits
 

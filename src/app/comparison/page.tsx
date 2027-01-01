@@ -1,9 +1,10 @@
+import brand from '../../brand.json';
 import { PageFrame } from '../../migration/PageFrame';
 import { contentMetadata, type SearchParams } from '../../migration/metadata';
 import { ThemeNavigationLink } from '../../site-theme/ThemeNavigation';
 import '../../docs.css';
 
-export const metadata = contentMetadata('Agent comparison', 'How Eidova evaluates agent-built websites, the conditions each build receives and which results are available.', '/comparison');
+export const metadata = contentMetadata('Agent comparison', `How ${brand.name} evaluates agent-built websites, the conditions each build receives and which results are available.`, '/comparison');
 
 const sections = [['results', 'Current results'], ['method', 'Method'], ['evidence', 'Evidence'], ['illustration', 'Rough example']] as const;
 
@@ -12,7 +13,7 @@ export default async function ComparisonPage({ searchParams }: { searchParams: P
   return <PageFrame page="comparison" searchParams={params}
     hero={<header className="docs-heading comparison-heading">
       <div><p className="docs-eyebrow">Build quality</p><h1>Agent comparison.</h1></div>
-      <div className="docs-heading-notes"><p>The same briefs, built with and without Eidova, then reviewed under blind labels.</p></div>
+      <div className="docs-heading-notes"><p>The same briefs, built with and without {brand.name}, then reviewed under blind labels.</p></div>
     </header>}
     primary={<div className="docs-layout">
       <nav className="docs-navigation comparison-navigation" aria-label="Comparison sections">
@@ -28,13 +29,13 @@ export default async function ComparisonPage({ searchParams }: { searchParams: P
         </section>
         <section id="method" className="docs-section" aria-labelledby="method-title">
           <h2 id="method-title">What stays equal</h2>
-          <p>Each brief has three builds. The builder model, task, time limit and output allowance stay the same. Only access to Eidova changes.</p>
+          <p>Each brief has three builds. The builder model, task, time limit and output allowance stay the same. Only access to {brand.name} changes.</p>
           <ul>
-            <li><h3>Without Eidova</h3><p>The builder receives the brief and common instructions, with no Eidova resources.</p></li>
-            <li><h3>Earlier Eidova</h3><p>The same builder works with a pinned earlier MCP package.</p></li>
-            <li><h3>Current Eidova</h3><p>The same builder works with the candidate MCP package. Its source revision and package hash will accompany the results.</p></li>
+            <li><h3>Without {brand.name}</h3><p>The builder receives the brief and common instructions, with no {brand.name} resources.</p></li>
+            <li><h3>Earlier {brand.name}</h3><p>The same builder works with a pinned earlier MCP package.</p></li>
+            <li><h3>Current {brand.name}</h3><p>The same builder works with the candidate MCP package. Its source revision and package hash will accompany the results.</p></li>
           </ul>
-          <p>Eidova organizes the evaluation. A separate model reviews the builds under randomized labels without seeing which condition produced them. Development captures and reviews must finish before the four held-out briefs are opened.</p>
+          <p>{brand.name} organizes the evaluation. A separate model reviews the builds under randomized labels without seeing which condition produced them. Development captures and reviews must finish before the four held-out briefs are opened.</p>
           <p>The candidate must win at least nine of 12 briefs against each comparator. Its builds must have no serious or critical accessibility findings, and every required interaction must pass.</p>
         </section>
         <section id="evidence" className="docs-section" aria-labelledby="evidence-title">

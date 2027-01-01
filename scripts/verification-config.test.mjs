@@ -71,7 +71,7 @@ test('MCP root rejects empty, malformed and non-file URL input', () => {
   }
 });
 
-const expected = '[mcp_servers.eidova]\nurl = "https://eidova.129.225.71.234.sslip.io/mcp"\n';
+const expected = '[mcp_servers.eidova]\nurl = "https://artulo.129.225.71.234.sslip.io/mcp"\n';
 test('exact config comparison accepts LF and CRLF', () => {
   assert.equal(normalizeLineEndings(expected), expected);
   assert.equal(normalizeLineEndings(expected.replaceAll('\n', '\r\n')), expected);

@@ -1,3 +1,4 @@
+import brand from '../brand.json';
 import type { ReactNode } from 'react';
 
 export type SiteThemeLayout = 'atlas' | 'editorial' | 'studio';
@@ -22,7 +23,7 @@ export type SiteThemeSlots = {
 
 export const defaultSiteTheme: SiteTheme = {
   id: 'eidova-default',
-  title: 'Eidova Atlas',
+  title: `${brand.name} Atlas`,
   revision: '1',
   layout: 'atlas',
   status: 'original',

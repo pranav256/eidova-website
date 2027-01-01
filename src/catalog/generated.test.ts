@@ -81,7 +81,7 @@ test('capture labels distinguish the original concept from Eidova and do not tur
   }));
   let theme = mergeGeneratedThemes(retained, generated).find(theme => theme.id === 'kami')!;
   assert.equal(theme.implementation.screenshots[0].alt, 'Original publication standalone website in dark mode');
-  assert.equal(theme.implementation.screenshots[1].alt, 'Eidova with the Catalog theme identity appearance in dark mode');
+  assert.equal(theme.implementation.screenshots[1].alt, 'Artulo with the Catalog theme identity appearance in dark mode');
   assert.ok(theme.implementation.screenshots.every(shot => /Internal review pending/.test(shot.caption) && /Human visual approval is not recorded/.test(shot.caption)));
   assert.equal(theme.implementation.rendered, false);
   entry.verification.standalone = 'passed';

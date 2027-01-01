@@ -9,8 +9,8 @@ test('OpenCode consumer downloads use the current V2 HTTP and stdio contracts', 
   const local = JSON.parse(await read('public/mcp-config/opencode-stdio.json'));
   assert.equal(remote.$schema, 'https://opencode.ai/config.json');
   assert.equal(local.$schema, remote.$schema);
-  assert.deepEqual(remote.mcp, { servers: { eidova: { type: 'remote', url: 'https://eidova.129.225.71.234.sslip.io/mcp' } } });
-  assert.deepEqual(local.mcp, { servers: { eidova: { type: 'local', command: ['node', 'C:/path/to/eidova client/node_modules/eidova-mcp/dist/stdio.js'] } } });
+  assert.deepEqual(remote.mcp, { servers: { artulo: { type: 'remote', url: 'https://artulo.129.225.71.234.sslip.io/mcp' } } });
+  assert.deepEqual(local.mcp, { servers: { artulo: { type: 'local', command: ['node', 'C:/path/to/artulo client/node_modules/eidova-mcp/dist/stdio.js'] } } });
   await assert.rejects(read('public/mcp-config/opencode-v1-stdio.json'), { code: 'ENOENT' });
 });
 
@@ -20,7 +20,7 @@ test('the visible OpenCode setup option uses the same V2 nesting and selected en
   assert.ok(option, 'OpenCode must be a visible client choice with its own copy action.');
   assert.match(option, /opencode\.json\(c\)/);
   assert.match(option, /\$schema: 'https:\/\/opencode\.ai\/config\.json'/);
-  assert.match(option, /mcp: \{ servers: \{ eidova: \{ type: 'remote', url: endpoint \} \} \}/);
+  assert.ok(option.includes("mcp: { servers: { [brand.slug]: { type: 'remote', url: endpoint } } }"));
   assert.doesNotMatch(option, /enabled\s*:|V1|1\.19\.6/);
   assert.match(source, /aria-pressed=\{clientIndex === index\}/);
 });

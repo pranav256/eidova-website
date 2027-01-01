@@ -38,7 +38,7 @@ const { sitePalettes } = await import('../src/design-catalog.ts');
 
 test('the default preview uses the site identity without changing catalog palettes', () => {
   for (const mode of ['light', 'dark']) {
-    const html = renderPlaygroundHtml({ mode, themeName: 'Eidova default' });
+    const html = renderPlaygroundHtml({ mode, themeName: 'Artulo default' });
     for (const token of ['--background', '--primary', '--font-sans', '--radius']) assert.ok(html.includes(token + ':' + sitePalettes[mode].tokens[token] + ';'));
     assert.doesNotMatch(html, /--radius:12px/);
   }
@@ -137,7 +137,7 @@ test('the isolated preview reports height and native dialog visibility without e
 });
 
 test('offline rendered playground typography and keyboard interactions', { skip: process.env.EIDOVA_OFFLINE_PLAYGROUND_REVIEW !== '1', timeout: 90000 }, async () => {
-  assert.ok(process.env.EIDOVA_SPACING_CAPTURE, 'Supply the Eidova inspect-spacing capture script.');
+  assert.ok(process.env.EIDOVA_SPACING_CAPTURE, 'Supply the Artulo inspect-spacing capture script.');
   const [{ browserLaunchOptions }, { sitePalettes }, fs, { createHash }, { default: net }] = await Promise.all([
     import('./verification-config.mjs'), import('../src/design-catalog.ts'), import('node:fs/promises'), import('node:crypto'), import('node:net'),
   ]);
@@ -185,7 +185,7 @@ test('offline rendered playground typography and keyboard interactions', { skip:
           const bytes = await fs.readFile(new URL(`../node_modules/@fontsource-variable/newsreader/files/newsreader-latin-wght-${style}.woff2`, import.meta.url));
           assert.ok(fonts.css.includes(`font-family:'Newsreader Variable';font-style:${style};font-weight:200 800;font-display:swap;src:url('data:font/woff2;base64,${bytes.toString('base64')}')`), style + ': use exact declared font bytes.');
         }
-        const html = renderPlaygroundHtml({ mode, themeName: fixture === 'default' ? 'Eidova default' : 'Newsreader font fixture', tokens, fonts });
+        const html = renderPlaygroundHtml({ mode, themeName: fixture === 'default' ? 'Artulo default' : 'Newsreader font fixture', tokens, fonts });
         await page.setContent(html);
         await expect(page.locator('.block')).toHaveCount(8);
         if (fixture === 'newsreader') await page.locator('.block h2').first().evaluate(node => { node.style.fontStyle = 'italic'; });

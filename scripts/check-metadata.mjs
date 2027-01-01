@@ -6,7 +6,7 @@ import { THEME_PAGE_SIZE, themeDetailHref, themeListingHref } from '../src/catal
 import { elements, inspectPublicHtml, renderedMarkup, visibleText } from './overhaul-public-contracts.mjs';
 
 export const reviewOrigin = new URL(process.env.REVIEW_URL || 'http://127.0.0.1:5512').origin;
-export const canonicalOrigin = new URL(process.env.WEBSITE_EXPECTED_CANONICAL_ORIGIN || 'https://eidova.129.225.71.234.sslip.io').origin;
+export const canonicalOrigin = new URL(process.env.WEBSITE_EXPECTED_CANONICAL_ORIGIN || 'https://artulo.129.225.71.234.sslip.io').origin;
 const expectedBuildId = process.env.WEBSITE_EXPECTED_BUILD_ID;
 
 export const SOURCE_FILES_PER_PAGE = 40;
@@ -44,7 +44,7 @@ export function readBoundedJson(fileUrl, maxBytes) {
 
 export async function requestWebsite(path, { status = 200, accept = 'text/html', redirect = 'manual' } = {}) {
   const response = await fetch(new URL(path, reviewOrigin), {
-    headers: { Accept: accept, 'User-Agent': 'Eidova-production-contract-check' },
+    headers: { Accept: accept, 'User-Agent': 'Artulo-production-contract-check' },
     redirect,
     signal: AbortSignal.timeout(15000),
   });
@@ -73,7 +73,7 @@ export function nextBuildId(html, headers) {
 export async function requireNextProduction() {
   const health = await requestWebsite('/api/health', { accept: 'application/json' });
   assert.match(health.response.headers.get('content-type') || '', /application\/json/i);
-  assert.deepEqual(JSON.parse(health.text), { status: 'ok', application: 'eidova-website', framework: 'nextjs' }, 'The target must be the native Eidova website, not a Vite or MCP server.');
+  assert.deepEqual(JSON.parse(health.text), { status: 'ok', application: 'eidova-website', framework: 'nextjs' }, 'The target must be the native Artulo website, not a Vite or MCP server.');
   const home = await requestWebsite('/');
   assert.match(home.response.headers.get('content-type') || '', /text\/html/i);
   const buildId = nextBuildId(home.text, home.response.headers);
@@ -145,7 +145,7 @@ export function assertRouteMetadata(
     const downloads = elements(html, 'a').filter(link => 'download' in link && link.href?.includes('/source/'));
     assert.deepEqual(downloads.map(link => link.href), sourceFiles, `${path}: source download links differ from manifest page.`);
   }
-  assert.ok(metadata.title.includes('Eidova'), `${path}: title must identify Eidova.`);
+  assert.ok(metadata.title.includes('Artulo'), `${path}: title must identify Artulo.`);
   if (expectedTitle) {
     assert.ok(metadata.title.includes(expectedTitle), `${path}: title must identify ${expectedTitle}.`);
     assert.equal(metadata.openGraphTitle, expectedTitle, path);
@@ -271,12 +271,12 @@ export function loadCatalogMetadataIndex({ publicRoot = new URL('../public/', im
 export function buildMetadataPlan(catalog) {
   const listingDescription = `Explore ${catalog.total} theme identities with design notes, source information and available website previews.`;
   const checks = [
-    { kind: 'core', path: '/', canonical: '/', expectedTitle: 'Eidova — Build websites worth looking at', description: 'Website blueprints, reference research, themes and review tools for your coding agent. One MCP connection.', expectedImage: '/social.png', expectedText: /Build websites worth looking at\./ },
-    { kind: 'core', path: '/docs', canonical: '/docs', expectedTitle: 'The manual', description: 'Connect your coding agent to Eidova, plan a website, retrieve complete source and verify the rendered result. Tools, setup, local commands and API references.', expectedImage: '/social.png', expectedText: /The manual\./ },
-    { kind: 'core', path: '/comparison', canonical: '/comparison', expectedTitle: 'Agent comparison', description: 'How Eidova evaluates agent-built websites, the conditions each build receives and which results are available.', expectedImage: '/social.png', expectedText: /Results pending/ },
-    { kind: 'core', path: '/setup', canonical: '/setup', expectedTitle: 'Connect your agent', description: 'Connect Codex, Claude Code, Cursor, VS Code or another MCP client to Eidova. Setup commands, configuration downloads and troubleshooting.', expectedImage: '/social.png', expectedText: /Connect your agent\./ },
-    { kind: 'core', path: '/resources', canonical: '/resources', expectedTitle: 'Resources', description: 'Find design references, complete source files, previews and licenses in Eidova’s resource library.', expectedImage: '/social.png', expectedText: /Search resources/ },
-    { kind: 'core', path: '/playground', canonical: '/playground', expectedTitle: 'Playground', description: 'Explore complete website themes in an isolated preview, inspect their source and apply available designs to Eidova.', expectedImage: '/social.png', expectedText: /Compare in context\./ },
+    { kind: 'core', path: '/', canonical: '/', expectedTitle: 'Artulo · Build websites worth looking at', description: 'Website blueprints, reference research, themes and review tools for your coding agent. One MCP connection.', expectedImage: '/brand/artulo-social.png', expectedText: /Build websites worth looking at\./ },
+    { kind: 'core', path: '/docs', canonical: '/docs', expectedTitle: 'The manual', description: 'Connect your coding agent to Artulo, plan a website, retrieve complete source and verify the rendered result. Tools, setup, local commands and API references.', expectedImage: '/brand/artulo-social.png', expectedText: /The manual\./ },
+    { kind: 'core', path: '/comparison', canonical: '/comparison', expectedTitle: 'Agent comparison', description: 'How Artulo evaluates agent-built websites, the conditions each build receives and which results are available.', expectedImage: '/brand/artulo-social.png', expectedText: /Results pending/ },
+    { kind: 'core', path: '/setup', canonical: '/setup', expectedTitle: 'Connect your agent', description: 'Connect Codex, Claude Code, Cursor, VS Code or another MCP client to Artulo. Setup commands, configuration downloads and troubleshooting.', expectedImage: '/brand/artulo-social.png', expectedText: /Connect your agent\./ },
+    { kind: 'core', path: '/resources', canonical: '/resources', expectedTitle: 'Resources', description: 'Find design references, complete source files, previews and licenses in Artulo’s resource library.', expectedImage: '/brand/artulo-social.png', expectedText: /Search resources/ },
+    { kind: 'core', path: '/playground', canonical: '/playground', expectedTitle: 'Playground', description: 'Explore complete website themes in an isolated preview, inspect their source and apply available designs to Artulo.', expectedImage: '/brand/artulo-social.png', expectedText: /Compare in context\./ },
   ];
 
   for (let page = 1; page <= catalog.pageCount; page++) {
@@ -289,7 +289,7 @@ export function buildMetadataPlan(catalog) {
       canonical: path,
       expectedTitle: page > 1 ? `Website themes — page ${page}` : 'Website themes',
       description: listingDescription,
-      expectedImage: '/social.png',
+      expectedImage: '/brand/artulo-social.png',
       expectedText: new RegExp(`${first}–${last} of ${catalog.total} themes`),
       expectedThemeCount: last - first + 1,
       expectedPaginationLinks: [
@@ -307,7 +307,7 @@ export function buildMetadataPlan(catalog) {
       canonical: detailPath,
       expectedTitle: entry.detailTitle,
       description: entry.description,
-      expectedImage: entry.screenshot ? entry.screenshot.url : '/social.png',
+      expectedImage: entry.screenshot ? entry.screenshot.url : '/brand/artulo-social.png',
       expectedText: new RegExp(escapeRegExp(entry.title)),
     });
 
@@ -337,7 +337,7 @@ export function buildMetadataPlan(catalog) {
         canonical: sourceBasePath,
         expectedTitle: `${entry.title} source`,
         description: sourceDescription,
-        expectedImage: '/social.png',
+        expectedImage: '/brand/artulo-social.png',
         noindex: true,
         sourceFiles: hasFiles ? pageFiles : [],
         expectedPaginationLinks: [
@@ -353,7 +353,7 @@ export function buildMetadataPlan(catalog) {
   const samplePattern = new RegExp(escapeRegExp(sample.title));
   const sampleDetail = themeDetailHref(sample.id);
   checks.push(
-    { kind: 'appearance', path: `/?theme=${sample.id}&mode=dark`, canonical: '/', expectedTitle: 'Eidova — Build websites worth looking at', expectedText: /Build websites worth looking at\./ },
+    { kind: 'appearance', path: `/?theme=${sample.id}&mode=dark`, canonical: '/', expectedTitle: 'Artulo · Build websites worth looking at', expectedText: /Build websites worth looking at\./ },
     { kind: 'appearance', path: `/docs?theme=${sample.id}&mode=light`, canonical: '/docs', expectedTitle: 'The manual', expectedText: /The manual\./ },
     { kind: 'appearance', path: `/themes?page=2&theme=${sample.id}&mode=dark`, canonical: '/themes?page=2', expectedTitle: 'Website themes — page 2', description: listingDescription, expectedText: new RegExp(`${THEME_PAGE_SIZE + 1}–${Math.min(catalog.total, THEME_PAGE_SIZE * 2)} of ${catalog.total} themes`) },
     { kind: 'appearance', path: `${sampleDetail}?theme=eidova-default&mode=system`, canonical: sampleDetail, expectedTitle: sample.detailTitle, description: sample.description, expectedText: samplePattern },

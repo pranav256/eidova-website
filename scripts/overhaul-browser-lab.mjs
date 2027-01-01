@@ -128,7 +128,7 @@ async function runBaselineInteractions(page, cdp, samples) {
   if (!await phase(page, cdp, samples, 'catalog-search', () => search.fill('recent-i50sj5g'),
     async () => {
       await page.waitForFunction(() => document.querySelectorAll('.theme-website-choice').length === 1);
-      assert.match(await page.locator('.theme-website-choice').getAttribute('aria-label'), /Eidova Design Almanac/);
+      assert.match(await page.locator('.theme-website-choice').getAttribute('aria-label'), /Artulo Design Almanac/);
     })) return;
   if (!await phase(page, cdp, samples, 'preview-open', () => page.locator('.theme-website-choice').click(),
     () => page.locator('.pg-original-preview .resource-file-preview[data-preview-loaded="true"]').waitFor({ timeout: 30000 }))) return;
@@ -227,7 +227,7 @@ await mkdir(output, { recursive: true });
 const readiness = await fetch(origin, { signal: AbortSignal.timeout(10000) });
 const html = await readiness.text();
 assert.equal(readiness.status, 200);
-assert.match(html, /Eidova/i, 'Expected Eidova host; refusing an unrelated listener.');
+assert.match(html, /Artulo/i, 'Expected Artulo host; refusing an unrelated listener.');
 let servedIdentity = null;
 const buildCurrencyOptions = { origin,
   mode: config.expectedCandidateIdentity || !config.baselineInteractions ? 'candidate' : 'baseline',
@@ -246,7 +246,7 @@ const receipt = { schemaVersion: 1, label, origin, marker: 'eidova-agent-6-' + D
   source: { head: git('rev-parse', 'HEAD'), workingStatus: git('status', '--short'), buildKind: process.env.OVERHAUL_BUILD_KIND || 'development',
     buildQualification: process.env.OVERHAUL_BUILD_QUALIFICATION || 'Development server; no production build or frozen-source identity established.' },
   runtime: { node: process.version, browserExecutable: browserLaunchOptions().executablePath || browserLaunchOptions().channel },
-  conditions: { repetitions, profiles, cache: 'New isolated context for every route/repetition; HTTP cache disabled via CDP; service workers blocked for Eidova pages, not injected into opaque immutable website source pages.',
+  conditions: { repetitions, profiles, cache: 'New isolated context for every route/repetition; HTTP cache disabled via CDP; service workers blocked for Artulo pages, not injected into opaque immutable website source pages.',
     interception: false, userViewportObserved: false, method: 'First visible main and h1, then two animation frames; per-route screenshot after load settling.',
     noFieldData: 'Mobile/desktop field p75 and Core Web Vitals compliance are unverified. Lab samples cannot establish those claims.' },
   candidateIdentity: servedIdentity,

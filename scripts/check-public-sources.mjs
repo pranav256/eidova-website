@@ -104,7 +104,7 @@ export function inspectDetailDelivery(html, entry) {
     assert.ok(shot.url.startsWith(prefix + 'screenshots/'), `${id}: screenshot is outside selected revision.`);
     const image = images.find(image => image.src === shot.url);
     assert.ok(image, `${id}: indexed screenshot missing from actual HTML.`);
-    const subject = shot.view === 'standalone' ? detail.concept.name : 'Eidova';
+    const subject = shot.view === 'standalone' ? detail.concept.name : 'Artulo';
     assert.ok(image.alt?.includes(subject) && image.alt.includes(shot.mode), `${id}: screenshot alt confuses subject or mode.`);
     const figure = [...main.matchAll(/<figure\b[^>]*>([^]*?)<\/figure\s*>/gi)].find(match => elements(match[1], 'img').some(image => image.src === shot.url));
     const caption = visibleText(figure?.[1].match(/<figcaption\b[^>]*>([^]*?)<\/figcaption\s*>/i)?.[1] || '');
@@ -118,7 +118,7 @@ export function inspectDetailDelivery(html, entry) {
     assert.ok(detail.verification[view] !== 'passed' || shots.length, `${id}: passed ${view} review without captures.`);
     if (!shots.length) assert.ok(text.includes(view === 'standalone'
       ? 'A screenshot of this entry’s original website has not been published yet.'
-      : 'A screenshot of this entry applied to Eidova has not been published yet.'), `${id}: missing ${view} screenshot disclosure.`);
+      : 'A screenshot of this entry applied to Artulo has not been published yet.'), `${id}: missing ${view} screenshot disclosure.`);
   }
   assert.equal(detail.verification.humanApproved, false, `${id}: unsupported human approval claim.`);
   for (const image of images) {
@@ -211,7 +211,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     metadataByPath.set(path, {
       expectedTitle: page > 1 ? `Website themes — page ${page}` : 'Website themes',
       description: listingDescription,
-      expectedImage: '/social.png',
+      expectedImage: '/brand/artulo-social.png',
       expectedThemeCount: last - first + 1,
       expectedPaginationLinks: [
         ...(page > 1 ? [themeListingHref({ page: page - 1 })] : []),
@@ -225,7 +225,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     metadataByPath.set(themeDetailHref(entry.id), {
       expectedTitle: detailMetadataTitle(detail.title, detail.concept, titleCounts.get(detail.title) > 1),
       description: detail.design.summary,
-      expectedImage: screenshot ? screenshot.url : '/social.png',
+      expectedImage: screenshot ? screenshot.url : '/brand/artulo-social.png',
     });
   }
   config.onPage = (path, html, canonical, selectedTheme) => {
