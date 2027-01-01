@@ -14,6 +14,7 @@ function load(path, env = {}) {
   new Script(compiled, { filename: path }).runInNewContext({
     exports, URL, process: { env },
     require(name) {
+      if (name.endsWith('/brand.json')) return { default: JSON.parse(read('src/brand.json')) };
       if (name.endsWith('/metadata')) return load('src/migration/metadata.ts', env);
       if (name.endsWith('/ThemeBootstrapScript')) return {};
       if (name === 'react/jsx-runtime' || name.endsWith('.css')) return {};

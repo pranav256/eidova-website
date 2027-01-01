@@ -15,6 +15,7 @@ function load(path, react = {}, globals = {}) {
   new Script(compiled, { filename: path }).runInNewContext({
     exports, URLSearchParams, ...globals,
     require(name) {
+      if (name.endsWith('/brand.json')) return { default: JSON.parse(read('src/brand.json')) };
       if (name === 'react/jsx-runtime') return { jsx: element, jsxs: element, Fragment: 'fragment' };
       if (name === 'react') return react;
       if (name === '../components/ui/button') return { Button: 'button' };
