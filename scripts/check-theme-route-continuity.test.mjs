@@ -35,7 +35,7 @@ function load(relative) {
       if (name.endsWith('/migration/NativeFilterForm.client')) return { NativeFilterForm: props => element('form', props) };
       if (name.endsWith('/migration/metadata')) return { contentMetadata: (_title, _description, canonical) => ({ alternates: { canonical } }) };
       if (name.endsWith('/lib/theme-catalog')) return {
-        ...load('catalog/model.ts'), getTheme: () => theme, getThemeIds: () => [theme.id], getThemeCatalog: () => catalog,
+        ...load('catalog/model.ts'), getTheme: () => theme, getThemeSummary: () => theme, getThemeIds: () => [theme.id], getThemeCatalog: () => catalog,
         themeMetadataTitle: record => `${record.title} website theme`,
       };
       if (name === 'next/navigation') return { notFound() { throw new Error('not found'); } };

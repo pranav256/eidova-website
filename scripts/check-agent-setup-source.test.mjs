@@ -23,6 +23,9 @@ test('the visible OpenCode setup option uses the same V2 nesting and selected en
   assert.ok(option.includes("mcp: { servers: { [brand.slug]: { type: 'remote', url: endpoint } } }"));
   assert.doesNotMatch(option, /enabled\s*:|V1|1\.19\.6/);
   assert.match(source, /aria-pressed=\{clientIndex === index\}/);
+  const review = await read('scripts/review-redesign.mjs');
+  assert.ok(review.includes("JSON.parse(await readFile('src/brand.json', 'utf8'))"));
+  assert.ok(review.includes('.mcp.servers[brand.slug].url'));
 });
 
 test('consumer discovery links to current OpenCode assets and setup preserves original instructions', async () => {

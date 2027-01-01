@@ -143,12 +143,12 @@ async function publicBytes(url, maximumBytes, timeoutMs) {
   return bytes;
 }
 
-export async function verifyDetailDelivery(config, checkpoint = () => {}) {
+export async function verifyDetailDelivery(config, inspections, checkpoint = () => {}) {
   const rows = [];
   for (const entry of config.entries) {
     try {
-      const html = await publicBytes(`${config.origin}/themes/${entry.id}`, 4000000, config.timeoutMs || 15000);
-      const result = inspectDetailDelivery(html.toString('utf8'), entry);
+      assert.ok(inspections.has(entry.id), `${entry.id}: missing detailed public inspection.`);
+      const result = inspections.get(entry.id);
       const prefix = `/theme-assets/${entry.id}/${entry.expectedVersionedSource.revision}/`;
       const assets = Object.values(entry.expectedDetail.documentation).map(path => {
         const file = entry.expectedDetail.files.find(file => file.path === path);
@@ -228,10 +228,14 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       expectedImage: screenshot ? screenshot.url : '/brand/artulo-social.png',
     });
   }
+  const entriesByPath = new Map(config.entries.map(entry => [themeDetailHref(entry.id), entry]));
+  const detailInspections = new Map();
   config.onPage = (path, html, canonical, selectedTheme) => {
     if (selectedTheme) return;
     const expectation = metadataByPath.get(path);
     if (expectation) assertRouteMetadata(html, path, canonical, { origin: config.origin, canonicalOrigin: config.canonicalOrigin, ...expectation });
+    const entry = entriesByPath.get(path);
+    if (entry) detailInspections.set(entry.id, inspectDetailDelivery(html, entry));
   };
   const { buildId } = await requireNextProduction({ origin: config.origin });
   await assertPublicIndexPin(config);
@@ -245,7 +249,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   mkdirSync(dirname(output), { recursive: true });
   const save = () => writeFileSync(output, JSON.stringify(receipt, null, 2) + '\n');
   receipt.detailDelivery = [];
-  receipt.detailDelivery = await verifyDetailDelivery(config, rows => { receipt.detailDelivery = rows; save(); });
+  receipt.detailDelivery = await verifyDetailDelivery(config, detailInspections, rows => { receipt.detailDelivery = rows; save(); });
   for (const row of receipt.detailDelivery) if (row.status !== 'passed') receipt.failures.push({ id: row.id, reason: row.reason });
   receipt.unavailableMcp = localMcp ? 'Not tested: explicit retained MCP reads enabled.'
     : 'All generated-source checks use public endpoints without MCP resource calls. Actual MCP outage must be established by MAIN; this does not prove outage independence.';

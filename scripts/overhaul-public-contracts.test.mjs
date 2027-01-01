@@ -71,23 +71,27 @@ test('delivery gate binds screenshot subject, caption and review to each view', 
 
 test('delivery gate serially checks exact docs and preserves per-ID failure checkpoints without MCP calls', async t => {
   const { entry, doc, html } = deliveryFixture();
+  const inspections = new Map([[entry.id, inspectDetailDelivery(html, entry)]]);
   let active = 0, maximum = 0;
   t.mock.method(globalThis, 'fetch', async input => {
     const url = new URL(input); active++; maximum = Math.max(maximum, active);
     try {
       assert.ok(!url.pathname.startsWith('/api/'));
-      if (url.pathname === '/themes/example') return new Response(html);
+      assert.ok(!url.pathname.startsWith('/themes/'), 'The public page inspection must be reused.');
       return new Response(doc);
     } finally { active--; }
   });
   const checkpoints = [];
-  const rows = await verifyDetailDelivery({ origin: 'http://127.0.0.1:5512', entries: [entry] }, rows => checkpoints.push(structuredClone(rows)));
+  const config = { origin: 'http://127.0.0.1:5512', entries: [entry] };
+  const rows = await verifyDetailDelivery(config, inspections, rows => checkpoints.push(structuredClone(rows)));
   assert.equal(rows[0].status, 'passed');
   assert.equal(rows[0].documentationAndImagesChecked, 2);
   assert.equal(maximum, 1);
   assert.equal(checkpoints.length, 1);
   entry.expectedDetail.files[0].sha256 = '0'.repeat(64);
-  const failures = await verifyDetailDelivery({ origin: 'http://127.0.0.1:5512', entries: [entry] });
+  const missing = await verifyDetailDelivery(config, new Map());
+  assert.match(missing[0].reason, /missing detailed public inspection/);
+  const failures = await verifyDetailDelivery(config, inspections);
   assert.equal(failures[0].id, 'example');
   assert.match(failures[0].reason, /digest differs/);
 });

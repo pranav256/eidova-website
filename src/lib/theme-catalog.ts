@@ -48,10 +48,14 @@ export function getThemeCatalog(filters: Partial<ThemeFilters> = {}) {
   }) };
 }
 
-export function getTheme(id: string): ThemeRecord | undefined {
+export function getThemeSummary(id: string): ThemeRecord | undefined {
   const theme = currentCatalog().byId.get(id);
-  if (!theme) return undefined;
-  if (!theme.implementation.revision) return withScreenshots(theme);
+  return theme && withScreenshots(theme);
+}
+
+export function getTheme(id: string): ThemeRecord | undefined {
+  const theme = getThemeSummary(id);
+  if (!theme?.implementation.revision) return theme;
   // next.config.ts traces the exact revision files behind these validated public URLs.
   const manifest = readFileSync(/* turbopackIgnore: true */ `${process.cwd()}/public${theme.manifestHref}`, 'utf8');
   const detail = projectThemeDetail(theme, JSON.parse(manifest));

@@ -7,7 +7,7 @@ import { Button, Input } from '../../migration/FormControls.client';
 import { NativeFilterForm } from '../../migration/NativeFilterForm.client';
 import { contentMetadata, firstParam, mcpEndpoint, mcpRepository, type SearchParams } from '../../migration/metadata';
 import { defaultThemeId } from '../../lib/theme-selection';
-import { getTheme } from '../../lib/theme-catalog';
+import { getThemeSummary } from '../../lib/theme-catalog';
 import toolData from '../../showcase-data.json';
 import '../../docs.css';
 
@@ -54,7 +54,7 @@ export default async function DocsPage({ searchParams }: { searchParams: Promise
     return (category === 'all' || category === tool.category) && terms.every(term => text.includes(term));
   });
   const requestedTheme = firstParam(params.theme);
-  const selectedTheme = requestedTheme !== defaultThemeId ? getTheme(requestedTheme)?.id : undefined;
+  const selectedTheme = requestedTheme !== defaultThemeId ? getThemeSummary(requestedTheme)?.id : undefined;
   const starterPrompt = `Use ${brand.name}’s get-website-blueprint to plan an original website for [product and audience]. Study [optional public reference URLs] with research-web-reference and your browser. ${selectedTheme ? `Use theme ${selectedTheme}.` : 'Keep any existing brand, or choose a suitable theme.'} Retrieve the complete source, then build the composition, typography, imagery and motion in my project. Render desktop and mobile, review the result, repair findings and verify the working interactions. Send the current sourceRevision and evidence to get-design-workflow. Include a nonblank artifact label for each passing check.`;
   return <PageFrame page="docs" searchParams={params}
     hero={<header className="docs-heading">

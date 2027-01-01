@@ -5,7 +5,7 @@ import { PrintStudy } from '../migration/PrintStudy.client';
 import { ThemeNavigationLink } from '../site-theme/ThemeNavigation';
 import { contentMetadata, mcpEndpoint, type SearchParams } from '../migration/metadata';
 import { getFeaturedThemes } from '../home-themes';
-import { getTheme, getThemeIds } from '../lib/theme-catalog';
+import { getThemeSummary, getThemeIds } from '../lib/theme-catalog';
 import toolData from '../showcase-data.json';
 import resourceData from '../resource-catalog.json';
 import '../home.css';
@@ -14,7 +14,7 @@ export const metadata = contentMetadata(`${brand.name} · Build websites worth l
 
 export default async function Home({ searchParams }: { searchParams: Promise<SearchParams> }) {
   const query = await searchParams;
-  const featuredThemes = getFeaturedThemes(getTheme);
+  const featuredThemes = getFeaturedThemes(getThemeSummary);
   const themeCount = getThemeIds().length;
   return <PageFrame page="home" searchParams={query}
     hero={<section className="home-hero" aria-labelledby="hero-title">

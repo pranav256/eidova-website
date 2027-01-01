@@ -4,7 +4,7 @@ import { NativeFilterForm } from '../../migration/NativeFilterForm.client';
 import { WebsitePreview } from '../../migration/WebsitePreview.client';
 import { ThemeNavigationFields, ThemeNavigationLink } from '../../site-theme/ThemeNavigation';
 import { Button, Input } from '../../migration/FormControls.client';
-import { getTheme, getThemeCatalog, parseThemeFilters, themeDetailHref } from '../../lib/theme-catalog';
+import { getThemeSummary, getThemeCatalog, parseThemeFilters, themeDetailHref } from '../../lib/theme-catalog';
 import { ApplyThemeButton } from '../../site-theme';
 import { contentMetadata, firstParam, type SearchParams } from '../../migration/metadata';
 import './playground.css';
@@ -22,7 +22,7 @@ export default async function PlaygroundPage({ searchParams }: { searchParams: P
   const params = await searchParams;
   const catalog = getThemeCatalog(parseThemeFilters(params));
   const previewId = firstParam(params.preview) || firstParam(params['page-theme']);
-  const selected = previewId ? getTheme(previewId) : catalog.items.find(theme => theme.previewHref);
+  const selected = previewId ? getThemeSummary(previewId) : catalog.items.find(theme => theme.previewHref);
   return <PageFrame page="playground" searchParams={params}
     hero={<header className="migration-heading playground-heading">
       <p className="site-eyebrow">{brand.name} / Playground · {catalog.totalCatalog} themes</p>

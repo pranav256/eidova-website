@@ -42,7 +42,7 @@ function load(relative) {
         contentMetadata: (_title, _description, canonical) => ({ alternates: { canonical } }),
       };
       if (name.endsWith('/lib/theme-catalog')) return {
-        ...load('catalog/model.ts'), getTheme: () => example, getThemeIds: () => [example.id],
+        ...load('catalog/model.ts'), getTheme: () => example, getThemeSummary: () => example, getThemeIds: () => [example.id],
         getThemeCatalog: () => ({ filters: { query: 'book', page: 2 }, items: [example], first: 25, last: 48, total: 60, totalCatalog: 452, pageCount: 3 }),
       };
       for (const component of ['Setup', 'ResourceActions', 'WebsitePreview', 'CopyText', 'PrintStudy']) {
