@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Stillglass | The estuary window</title>
+  <meta name="description" content="Try three glass samples in a leaded window, move the daylight and study the work behind the panes.">
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="theme-lab/kit/lustre-practice.css"><link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body class="theme-kit" data-design="lustre-practice" id="top">
+  <header>
+    <a class="brand" href="#top"><svg width="32" height="38" viewBox="0 0 32 38" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 36V16a14 14 0 0 1 28 0v20zM2 27Q25 11 30 19M2 19Q6 14 30 29M16 2v34"/></svg>Stillglass</a>
+    <nav aria-label="Studio"><a href="#window">Window</a><a href="#bench">Workshop</a></nav>
+    <button id="mode">Dark room</button>
+  </header>
+  <main>
+    <section id="window" aria-labelledby="title">
+      <div class="intro"><h1 id="title">The estuary window</h1><p>Choose the glass and watch daylight fall across the sill.</p></div>
+      <figure>
+        <svg id="light" viewBox="0 0 550 610" role="img" aria-labelledby="view description">
+          <title id="view">An arched window above a reflected fan of light</title><desc id="description">A round sun hangs above three headlands. Lead seams divide a winding channel into coloured panes.</desc>
+          <defs>
+            <clipPath id="cut"><path d="M92 466V214a183 183 0 1 1 366 0v252Z"/></clipPath>
+            <linearGradient id="shine" x2="1" y2="1"><stop stop-color="white" stop-opacity=".5"/><stop offset=".47" stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="white" stop-opacity=".32"/></linearGradient>
+            <pattern id="grain" width="22" height="27" patternUnits="userSpaceOnUse"><path d="M-2 12Q8 1 23 0M-4 28Q10 29 22 13" stroke="white" opacity=".16" fill="none" stroke-width="1.6"/></pattern>
+            <g id="panes" clip-path="url(#cut)" stroke="var(--lead)" stroke-width="4" stroke-linejoin="round">
+              <path fill="var(--sky)" d="M80 20H470V475H80Z"/>
+              <path fill="var(--ray)" d="M275 183 219 23H102ZM275 183l56-160h118ZM275 183 75 143v77ZM275 183l200-40v77Z"/>
+              <path d="M275 28V180M125 95l150 88L426 94M91 277l184-94 183 94" fill="none"/>
+              <circle cx="275" cy="183" r="72" fill="var(--mist)"/><circle cx="275" cy="183" r="55" fill="var(--sun)"/>
+              <path fill="var(--water)" d="M70 262H480V490H70Z"/>
+              <path fill="var(--far)" d="M78 192Q161 185 230 258Q253 278 363 294H80Z"/>
+              <path fill="var(--near)" d="M466 213Q384 208 330 264T146 328H480Z"/>
+              <path fill="var(--sun)" d="M250 294Q405 314 277 345T441 465H271Q61 360 237 338T250 294Z"/>
+              <path fill="var(--near)" d="M80 260Q250 294 258 388Q271 437 344 479H80Z"/>
+              <path fill="var(--far)" d="M462 324Q331 347 331 408T284 478H466Z"/>
+              <path fill="var(--mist)" d="M86 338Q149 334 221 469H86ZM463 383Q398 401 365 476H470Z"/>
+              <path d="M157 225L132 460M398 224l22 240M91 422h366M91 369h366M225 304l-8 67m111-66 17 65" fill="none"/>
+              <path d="M80 20H470V475H80Z" fill="url(#grain)"/><path id="glint" d="M24 16H526V475H24Z" fill="url(#shine)" stroke="none"/>
+            </g>
+          </defs>
+          <path d="M67 485V214a208 208 0 1 1 416 0v271Z" fill="var(--card)" stroke="var(--lsp-rule)" stroke-width="2"/>
+          <path d="M80 476V214a195 195 0 1 1 390 0v262Z" fill="var(--lead)"/>
+          <use href="#panes"/><path d="M43 482H507" stroke="var(--border)" stroke-width="4" stroke-linecap="round"/>
+          <use id="reflection" href="#panes" opacity=".5" transform="translate(0 605) scale(1 -.25)"/>
+        </svg>
+        <figcaption id="caption">Reed green, amber and sea blue</figcaption>
+      </figure>
+      <div class="choices">
+        <fieldset><legend>Glass sample</legend><div class="samples">
+          <label><input type="radio" name="sample" value="reed" checked><span>Reed</span></label>
+          <label><input type="radio" name="sample" value="rose"><span>Rose</span></label>
+          <label><input type="radio" name="sample" value="slate"><span>Slate</span></label>
+        </div></fieldset>
+        <label class="hour" for="hour">Daylight <output id="time" for="hour">12:00</output></label>
+        <input type="range" min="7" max="17" value="12" id="hour">
+        <p id="note" role="status"></p>
+      </div>
+    </section>
+    <section id="bench" aria-labelledby="work"><h2 id="work">At the bench</h2>
+      <div><h3>Draw the channel</h3><p>The river begins as a sliver beneath the sun. Its last curve takes up nearly half the sill. That change of scale gives the little inlet depth.</p></div>
+      <div><h3>Read the seams</h3><p>Follow the dark ribs across the water. Each rib joins two pieces of glass. The long horizontal seams let us build the lower half in strips.</p></div>
+      <div><h3>Test the light</h3><p>Compare the same hour in each sample. Slate holds a cool shadow. Rose throws a warmer patch onto the stone. This study illustrates colour and angle by eye.</p></div>
+    </section>
+  </main>
+  <footer>Stillglass workshop<a href="#window">Return to the window</a></footer>
+</body>
+</html>

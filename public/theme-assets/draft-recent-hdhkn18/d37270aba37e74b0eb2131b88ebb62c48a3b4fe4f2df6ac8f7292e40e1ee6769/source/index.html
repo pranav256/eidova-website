@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="recent-hdhkn18">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Walk to Salt End | Bank to Bay</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="walk.css">
+  <script defer src="walk.js"></script>
+</head>
+<body id="top">
+  <header>
+    <a href="#top" class="brand">
+      <svg width="45" height="32" viewBox="0 0 45 32" aria-hidden="true">
+        <circle cx="22" cy="11" r="10" fill="currentColor"/>
+        <path d="M0 16Q5 12 11 16T22 16T33 16T44 16M0 22Q5 18 11 22T22 22T33 22T44 22M0 28Q5 24 11 28T22 28T33 28T44 28" stroke="currentColor" stroke-width="3" fill="none"/>
+      </svg>
+      Bank to Bay
+    </a>
+    <a href="#about">About the walk</a>
+  </header>
+  <main>
+    <section id="walk" aria-labelledby="title">
+      <div class="opening">
+        <h1 id="title">Walk to Salt End</h1>
+        <p>Follow the red coat from the boatyard to the sea.</p>
+      </div>
+      <div class="view">
+        <div class="landscape">
+          <img src="assets/estuary.svg" width="1600" height="446" alt="A river passes painted boat sheds, a brick railway bridge, a heron and a red-striped lighthouse.">
+          <div class="position" aria-hidden="true">
+            <svg class="walker" viewBox="0 0 72 112" fill="none">
+              <ellipse cx="35" cy="106" rx="30" ry="4" fill="#20231f" opacity=".3"/>
+              <g stroke="#20231f" stroke-linecap="round" stroke-width="8">
+                <path d="M31 66L19 93L12 99L18 104M41 67L46 84L56 102L64 101"/>
+                <path d="M41 27Q53 44 61 50" stroke="#a32f22"/>
+              </g>
+              <path fill="#f8c097" d="M31 9H48L53 17L48 19L46 27L34 29Z"/>
+              <path fill="#222c29" d="M25 10Q31-2 47 7L52 12H40Q41 22 35 24L25 22Z"/>
+              <path fill="#bd3120" d="M25 10Q25-1 39 1Q48 2 47 10ZM22 8H54V12H22Z"/>
+              <path fill="#fff6db" stroke="#302a21" stroke-width="2.4" d="M30 23H44L52 31L49 37L57 71Q33 76 14 68L26 33Z"/>
+              <path fill="#c5331e" d="M29 25H43L50 31L47 37L55 69Q33 74 16 67L27 33Z"/>
+              <path fill="#edac3e" stroke="#20231f" stroke-width="2.5" d="M27 30Q9 24 7 42L5 56L23 60Z"/>
+              <path d="M34 32L27 48L25 56" stroke="#8f251e" stroke-width="9" stroke-linecap="round"/>
+              <circle cx="24" cy="60" r="5" fill="#f8c097"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+      <fieldset class="stops" aria-label="Choose a stop" hidden>
+        <label><input type="radio" name="stop" value="boatyard" aria-controls="boatyard" checked><span>Boatyard</span></label>
+        <label><input type="radio" name="stop" value="arches" aria-controls="arches"><span>Arches</span></label>
+        <label><input type="radio" name="stop" value="reeds" aria-controls="reeds"><span>Reeds</span></label>
+        <label><input type="radio" name="stop" value="beacon" aria-controls="beacon"><span>Beacon</span></label>
+      </fieldset>
+      <div class="journal">
+        <div class="controls" hidden>
+          <output aria-live="polite"></output>
+          <button id="back">Previous</button>
+          <button id="next">Next stop</button>
+        </div>
+        <div class="notes" aria-live="polite">
+          <article id="boatyard">
+            <h2>Keels in the mud</h2>
+            <div>
+              <p>The tide has slipped out of the yard. One little boat leans against the bank, its mast just shy of the red shed roof. A rope taps the mast in the wind.</p>
+              <details><summary>What holds the boat in place?</summary><p>Follow the curved line from the bow to the tall post. A loose mooring line gives the boat room to rise when the water comes back.</p></details>
+            </div>
+          </article>
+          <article id="arches">
+            <h2>A train overhead</h2>
+            <div>
+              <p>The yellow carriages cross the river just as we reach the middle arch. Under the bricks, the quick clatter of the wheels rolls into one long sound.</p>
+              <details><summary>Why do the bricks fan out?</summary><p>Each brick presses against the next. The curve carries the weight of the railway out to the wide piers that stand in the water.</p></details>
+            </div>
+          </article>
+          <article id="reeds">
+            <h2>The patient fisher</h2>
+            <div>
+              <p>Beyond the last pier, the bank turns soft. A heron stands in the shallows with its neck folded. Only the reeds give away the breeze.</p>
+              <details><summary>How does a heron catch a fish?</summary><p>A heron can wait motionless until a small fish swims close. The bend in its neck straightens in a flash, bringing its long bill down to the water.</p></details>
+            </div>
+          </article>
+          <article id="beacon">
+            <h2>Salt in the air</h2>
+            <div>
+              <p>The river has lost its far bank. At the red and white tower, a sail the size of a postage stamp slips out to sea. This is Salt End.</p>
+              <details><summary>Why paint stripes on a lighthouse?</summary><p>A bold pattern helps sailors recognise a particular tower in daylight. After dark, the timing of its flashes gives them another way to tell it apart.</p></details>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About the walk</h2>
+      <p>Bank to Bay is a picture book set on the imaginary Wrenwater estuary. Read from the boatyard to the beacon or choose a place on the path. Open each question to see what the picture tells us.</p>
+    </section>
+  </main>
+  <footer><span>Bank to Bay</span><a href="#walk">Return to the walk</a></footer>
+</body>
+</html>

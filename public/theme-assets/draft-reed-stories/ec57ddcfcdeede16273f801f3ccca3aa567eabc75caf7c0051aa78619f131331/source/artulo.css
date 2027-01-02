@@ -1,0 +1,60 @@
+@font-face { font-family:'Hollow Reed Face'; font-weight:400; font-display:swap; src:url('assets/inter-latin-400-normal.woff2') format('woff2') }
+@font-face { font-family:'Hollow Reed Face'; font-weight:500; font-display:swap; src:url('assets/inter-latin-500-normal.woff2') format('woff2') }
+@font-face { font-family:'Hollow Reed Face'; font-weight:600; font-display:swap; src:url('assets/inter-latin-600-normal.woff2') format('woff2') }
+.site-theme-frame[data-site-theme='draft-reed-stories'] {
+  --site-background:#eeeae0; --site-ink:#25251f; --site-surface:#faf7ed; --site-muted:#666258; --site-rule:#8c897d; --site-action:#8f391c; --site-action-ink:#fff8eb;
+  --site-font:'Hollow Reed Face',Inter,ui-sans-serif,system-ui,sans-serif; --site-display:var(--site-font);
+  --site-section-gap:clamp(2rem,5vw,5rem); --site-gutter:clamp(1rem,4vw,4rem);
+  background:var(--site-background); color:var(--site-ink); font-family:var(--site-font); color-scheme:light;
+}
+.site-theme-frame[data-site-theme='draft-reed-stories'][data-appearance='dark'] { --site-background:#1a1d19; --site-ink:#f1eee1; --site-surface:#272b23; --site-muted:#c1c4b5; --site-rule:#87917c; --site-action:#f5bc80; --site-action-ink:#34200d; color-scheme:dark }
+@media(prefers-color-scheme:dark){ .site-theme-frame[data-site-theme='draft-reed-stories'][data-appearance='system'] { --site-background:#1a1d19; --site-ink:#f1eee1; --site-surface:#272b23; --site-muted:#c1c4b5; --site-rule:#87917c; --site-action:#f5bc80; --site-action-ink:#34200d; color-scheme:dark } }
+.site-theme-frame[data-site-theme='draft-reed-stories'] .header-inner { display:flex; align-items:center; flex-wrap:wrap; justify-content:space-between; gap:.75rem 1.2rem }
+.site-theme-frame[data-site-theme='draft-reed-stories'] .desktop-navigation { flex-wrap:wrap; gap:.6rem 1.15rem }
+.site-theme-frame[data-site-theme='draft-reed-stories'] .mobile-menu nav { background:var(--site-surface) }
+.site-theme-frame[data-site-theme='draft-reed-stories'] :is(.wordmark,.desktop-navigation a,.home-lead) { color:var(--site-ink) }
+.site-theme-frame[data-site-theme='draft-reed-stories'] :is(.connect-link,.migration-link-primary) { color:var(--site-action-ink); background:var(--site-action); padding:.75rem 1rem; height:auto; min-height:2.75rem; border-radius:.125rem }
+.site-theme-frame[data-site-theme='draft-reed-stories'] :is(h1,h2,h3) { color:var(--site-ink); font-family:var(--site-display); line-height:1.06; letter-spacing:-.045em; font-weight:500 }
+.site-theme-frame[data-site-theme='draft-reed-stories'] h1 { font-size:clamp(2.5rem,5vw,5.2rem); overflow-wrap:anywhere }
+.site-theme-frame[data-site-theme='draft-reed-stories'] .home-title-mark { background:none }
+.site-theme-frame[data-site-theme='draft-reed-stories'] .site-theme-main { grid-template-columns:minmax(0,1fr); max-width:96rem }
+.site-theme-frame[data-site-theme='draft-reed-stories'] :is(.home-hero,.docs-layout,.footer-top,.lustre-editions) { display:grid; grid-template-columns:minmax(0,1fr); gap:1.75rem; min-height:0; padding:0 }
+.site-theme-frame[data-site-theme='draft-reed-stories'] .theme-wall { margin:0; height:clamp(16rem,36vw,36rem); min-height:0; background:var(--site-surface) }
+.site-theme-frame[data-site-theme='draft-reed-stories'] [aria-label='Theme catalog'] > ul { display:grid; grid-template-columns:minmax(0,1fr); gap:1.75rem }
+.site-theme-frame[data-site-theme='draft-reed-stories'] :is(.lustre-edition,[aria-label='Theme catalog'] > ul > li) { min-width:0; grid-template-columns:minmax(0,1fr); gap:1rem; color:var(--site-ink); background:var(--site-surface); padding:1rem; border-radius:.125rem }
+.site-theme-frame[data-site-theme='draft-reed-stories'] .footer-top nav { display:block; min-width:0; margin:0 }
+.site-theme-frame[data-site-theme='draft-reed-stories'] .site-theme-header { border-block:.25rem double var(--site-rule) }
+.site-theme-frame[data-site-theme='draft-reed-stories'] .header-inner { justify-content:center; padding:1rem 0 }
+.site-theme-frame[data-site-theme='draft-reed-stories'] .desktop-navigation { margin:0 }
+.site-theme-frame[data-site-theme='draft-reed-stories'] .home-hero-copy :is(h1,p) { margin-inline:0 }
+.site-theme-frame[data-site-theme='draft-reed-stories'] .home-actions { justify-content:flex-start; margin-top:1rem }
+.site-theme-frame[data-site-theme='draft-reed-stories'] .theme-wall { height:clamp(14rem,24vw,23rem); border-block:.6rem solid #1e3f36 }
+.site-theme-frame[data-site-theme='draft-reed-stories'] :is(.lustre-edition,[aria-label='Theme catalog'] > ul > li) { border-left:1rem solid transparent; border-image:repeating-linear-gradient(90deg,var(--site-rule) 0 0.0625rem,transparent 0.0625rem 0.25rem) 1 16 }
+.site-theme-frame[data-site-theme='draft-reed-stories'] .docs-layout { max-width:51rem; margin:auto; border-top:.25rem double var(--site-rule); padding-top:1.5rem }
+.site-theme-frame[data-site-theme='draft-reed-stories'] .docs-navigation { position:static }
+.site-theme-frame[data-site-theme='draft-reed-stories'] .site-theme-footer { background:#1e3f36; color:#e9f2d8 }
+.site-theme-frame[data-site-theme='draft-reed-stories'] .site-theme-footer :is(.site-footer,a,h2,p) { color:inherit }
+.site-theme-frame[data-site-theme='draft-reed-stories'] .site-theme-footer a:focus-visible { outline-color:currentColor }
+@media(min-width:54rem){
+ .site-theme-frame[data-site-theme='draft-reed-stories'] :is(.lustre-editions,[aria-label='Theme catalog'] > ul) { grid-template-columns:repeat(2,minmax(0,1fr)); gap:2.5rem }
+ .site-theme-frame[data-site-theme='draft-reed-stories'] .footer-top { grid-template-columns:repeat(2,minmax(0,1fr)); border-top:0.0625rem dashed; padding-top:2rem }
+}
+/* Hollow Reed uses a narrow lesson column beside its instrument preview. */
+.site-theme-frame[data-site-theme='draft-reed-stories'] .home-hero { align-items:stretch; gap:clamp(2rem,7vw,6rem) }
+.site-theme-frame[data-site-theme='draft-reed-stories'] .home-hero-copy { max-width:52rem; text-align:left; border-top:.3rem double var(--site-rule); padding-top:1.25rem }
+.site-theme-frame[data-site-theme='draft-reed-stories'] .home-hero-copy h1 { max-width:14ch; letter-spacing:-.055em }
+.site-theme-frame[data-site-theme='draft-reed-stories'] .theme-wall { border-inline:.0625rem solid var(--site-rule); height:clamp(15rem,25vw,24rem) }
+.site-theme-frame[data-site-theme='draft-reed-stories'][data-page='home'] .site-theme-primary { max-width:76rem }
+.site-theme-frame[data-site-theme='draft-reed-stories'] .site-theme-secondary { border-top:.25rem double var(--site-rule); padding-top:1.5rem }
+.site-theme-frame[data-site-theme='draft-reed-stories'] .site-theme-secondary .lustre-index-links { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr)); gap:.75rem }
+@media(min-width:58rem) {
+ .site-theme-frame[data-site-theme='draft-reed-stories'] .home-hero { grid-template-columns:minmax(0,1.2fr) minmax(15rem,.8fr); align-items:center }
+ .site-theme-frame[data-site-theme='draft-reed-stories'] .theme-wall { grid-column:2; grid-row:1; height:clamp(20rem,34vw,32rem); border-inline:0; border-block:.6rem solid var(--site-rule) }
+ .site-theme-frame[data-site-theme='draft-reed-stories'] .home-hero-copy { grid-column:1; grid-row:1; align-self:start; margin:0; padding-top:1.25rem }
+ .site-theme-frame[data-site-theme='draft-reed-stories'] .home-hero-copy h1 { font-size:clamp(3rem,5vw,5rem) }
+ .site-theme-frame[data-site-theme='draft-reed-stories'] .site-theme-main:has(.site-theme-secondary) { grid-template-columns:minmax(0,1fr) minmax(17rem,.35fr) }
+  .site-theme-frame[data-site-theme='draft-reed-stories'] .site-theme-hero { grid-column:1 / -1; grid-row:1 }
+  .site-theme-frame[data-site-theme='draft-reed-stories'] .site-theme-main:has(.site-theme-secondary) .site-theme-primary { grid-column:1; grid-row:2 }
+  .site-theme-frame[data-site-theme='draft-reed-stories'] .site-theme-secondary { grid-column:2; grid-row:2; position:sticky; top:1rem; align-self:start }
+}
+@media(max-width:57.999rem) { .site-theme-frame[data-site-theme='draft-reed-stories'] .home-hero { grid-template-columns:minmax(0,1fr) } }

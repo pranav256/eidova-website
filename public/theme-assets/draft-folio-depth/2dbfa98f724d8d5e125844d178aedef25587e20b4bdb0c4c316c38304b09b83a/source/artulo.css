@@ -1,0 +1,44 @@
+@font-face { font-family:FoldInter; src:url('assets/inter-latin-400-normal.woff2') format('woff2'); font-weight:400; font-display:swap }
+@font-face { font-family:FoldInter; src:url('assets/inter-latin-500-normal.woff2') format('woff2'); font-weight:500; font-display:swap }
+@font-face { font-family:FoldInter; src:url('assets/inter-latin-600-normal.woff2') format('woff2'); font-weight:600; font-display:swap }
+.site-theme-frame[data-site-theme='draft-folio-depth'] {
+  --site-background:#efefeb; --site-surface:#fafaf7; --site-ink:#25292a; --site-muted:#5e6262; --site-rule:#c6c9c6; --site-action:#294fc5; --site-action-ink:#fff; --fold-soft:#e2e6ef; --fold-shadow:#272c3512;
+  --site-font:FoldInter,system-ui,sans-serif; --site-display:var(--site-font); --font-sans:var(--site-font); --font-display:var(--site-font);
+  --background:var(--site-background); --foreground:var(--site-ink); --card:var(--site-surface); --muted-foreground:var(--site-muted); --border:var(--site-rule); --primary:var(--site-action); --primary-foreground:var(--site-action-ink); --ring:var(--site-action);
+  --site-section-gap:clamp(1.5rem,3vw,3rem); --sheet-pad:clamp(1.125rem,2vw,2rem); font-variant-numeric:tabular-nums;
+}
+.site-theme-frame[data-site-theme='draft-folio-depth'][data-appearance='dark'] { --site-background:#202429; --site-surface:#2a3037; --site-ink:#f0f0e9; --site-muted:#bcc4cc; --site-rule:#5f6a74; --site-action:#aac1ff; --site-action-ink:#18254a; --fold-soft:#354359; --fold-shadow:#0003 }
+@media(prefers-color-scheme:dark) {
+  .site-theme-frame[data-site-theme='draft-folio-depth'][data-appearance='system'] { --site-background:#202429; --site-surface:#2a3037; --site-ink:#f0f0e9; --site-muted:#bcc4cc; --site-rule:#5f6a74; --site-action:#aac1ff; --site-action-ink:#18254a; --fold-soft:#354359; --fold-shadow:#0003 }
+}
+.site-theme-frame[data-site-theme='draft-folio-depth'] .site-theme-header { border:0; background:var(--site-surface) }
+.site-theme-frame[data-site-theme='draft-folio-depth'] .header-inner { flex-wrap:wrap; gap:1rem 2rem; justify-content:space-between }
+.site-theme-frame[data-site-theme='draft-folio-depth'] .desktop-navigation { margin-inline:auto; gap:1rem }
+.site-theme-frame[data-site-theme='draft-folio-depth'] .site-theme-controls { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:.5rem 1.5rem; margin-inline:auto; max-width:100rem; border-top:.0625rem solid var(--site-rule); padding-block:1rem }
+.site-theme-frame[data-site-theme='draft-folio-depth'] .site-theme-main { max-width:100rem; display:grid; grid-template-columns:minmax(0,1fr); gap:var(--site-section-gap); align-items:start }
+.site-theme-frame[data-site-theme='draft-folio-depth'] .site-theme-hero { grid-column:1 / -1; min-width:0 }
+.site-theme-frame[data-site-theme='draft-folio-depth'] .site-theme-hero h1 { font:500 clamp(2.5rem,5.5vw,5rem)/1.04 var(--site-display); letter-spacing:-.06em }
+.site-theme-frame[data-site-theme='draft-folio-depth'] .home-hero { padding:0; display:grid; grid-template-columns:minmax(0,1fr); min-height:0; gap:var(--site-section-gap) }
+.site-theme-frame[data-site-theme='draft-folio-depth'] .theme-wall { border-radius:.75rem; height:clamp(18rem,35vw,31rem); min-height:0; margin:0; overflow:clip; box-shadow:0 1rem 2rem var(--fold-shadow) }
+.site-theme-frame[data-site-theme='draft-folio-depth'] .home-stats { grid-template-columns:repeat(auto-fit,minmax(min(11rem,100%),1fr)); gap:1rem; padding:0; border:0 }
+.site-theme-frame[data-site-theme='draft-folio-depth'] .home-stats > div { padding:1rem; background:var(--fold-soft); border:0; border-radius:.75rem }
+.site-theme-frame[data-site-theme='draft-folio-depth'] .home-stats dd { font-weight:500; font-size:clamp(2rem,3vw,3rem) }
+.site-theme-frame[data-site-theme='draft-folio-depth'] :is(.lustre-editions,[aria-label='Theme catalog'] > ul) { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(21rem,100%),1fr)); gap:var(--site-section-gap) }
+.site-theme-frame[data-site-theme='draft-folio-depth'] :is(.lustre-edition,[aria-label='Theme catalog'] > ul > li) { padding:var(--sheet-pad); background:var(--site-surface); border-radius:.75rem; box-shadow:0 .5rem 0 var(--fold-soft),0 1rem 2rem var(--fold-shadow) }
+.site-theme-frame[data-site-theme='draft-folio-depth'] .site-theme-secondary { background:var(--site-surface); padding:var(--sheet-pad); border-radius:.75rem; box-shadow:0 1rem 2rem var(--fold-shadow) }
+.site-theme-frame[data-site-theme='draft-folio-depth'] .docs-navigation { border:0; background:var(--fold-soft); padding:var(--sheet-pad); border-radius:.75rem }
+.site-theme-frame[data-site-theme='draft-folio-depth'] .docs-section { padding:var(--sheet-pad); background:var(--site-surface); margin-bottom:1.5rem; border-radius:.75rem }
+.site-theme-frame[data-site-theme='draft-folio-depth'] .site-theme-footer { border:0; background:var(--fold-soft); padding:var(--site-section-gap) var(--site-gutter) }
+.site-theme-frame[data-site-theme='draft-folio-depth'] .footer-top { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(12rem,100%),1fr)); gap:var(--sheet-pad) }
+.site-theme-frame[data-site-theme='draft-folio-depth'] .footer-statement { max-width:20ch; font-size:clamp(1.5rem,2.5vw,2.25rem); line-height:1.15; letter-spacing:-.04em }
+@media(min-width:67rem) {
+  .site-theme-frame[data-site-theme='draft-folio-depth'] .home-hero { grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); align-items:center }
+  .site-theme-frame[data-site-theme='draft-folio-depth'] .theme-wall { grid-column:1; grid-row:1 }
+  .site-theme-frame[data-site-theme='draft-folio-depth'] .home-hero-copy { grid-column:2; grid-row:1 }
+  .site-theme-frame[data-site-theme='draft-folio-depth'] .site-theme-main:has(.site-theme-secondary) { grid-template-columns:minmax(0,1.85fr) minmax(19rem,1fr) }
+  .site-theme-frame[data-site-theme='draft-folio-depth'][data-page='home'] .site-theme-secondary :is(.lustre-connect,.lustre-index) { display:grid; grid-template-columns:minmax(0,1fr); gap:1rem; padding:var(--sheet-pad) 0 }
+  .site-theme-frame[data-site-theme='draft-folio-depth'][data-page='home'] .site-theme-secondary h2 { font-size:clamp(1.75rem,2.5vw,2.5rem) }
+  .site-theme-frame[data-site-theme='draft-folio-depth'] .docs-layout { grid-template-columns:minmax(0,1fr) 17rem; max-width:80rem; margin:auto; gap:var(--site-section-gap) }
+  .site-theme-frame[data-site-theme='draft-folio-depth'] .docs-navigation { grid-column:2; grid-row:1 }
+  .site-theme-frame[data-site-theme='draft-folio-depth'] .docs-content { grid-column:1; grid-row:1; min-width:0 }
+}

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Stencil Yard | A lettering workshop</title>
+  <meta name="description" content="A large cut letter and its blue print share a ruled workbench. Adding a strip of paper keeps a centre attached when the sheet lifts. Each letter remembers its own cuts.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+<header><strong>Stencil Yard</strong><a href="#guide">Printing notes</a></header>
+<main><div class="mast"><div><h1>Hold the middle</h1><p id="prompt">Try the lower bridge on B.</p></div>
+<div id="letters" role="group" aria-label="Choose a letter"><button aria-pressed="false">O</button><button aria-pressed="false">A</button><button aria-pressed="true">B</button></div></div>
+<section id="bench" aria-label="Stencil workbench"><div id="sheets"><figure class="sheet"><figcaption>Cut sheet</figcaption>
+<svg viewBox="0 0 300 320" aria-hidden="true"><path stroke="currentColor" fill="none" stroke-width="1.5" d="M5 12H21M13 4V20M279 12H295M287 4V20M5 308H21M13 300V316M279 308H295M287 300V316"/>
+<g data-letter="O" hidden><path d="M150 19C302 19 302 301 150 301C-2 301-2 19 150 19Z" fill="currentColor"/><g fill="var(--stock)" data-part="0"><path class="inside" d="M150 78C83 78 83 242 150 242C217 242 217 78 150 78Z"/><path class="link" d="M23 149H111V171H23Z"/></g></g><g data-letter="A" hidden><path d="M15 293L111 27H189L285 293H216L200 240H100L83 293Z" fill="currentColor"/><g fill="var(--stock)" data-part="0"><path class="inside" d="M115 187H185L150 78Z"/><path class="link" d="M139 14H161V133H139Z"/></g></g><g data-letter="B" hidden><path d="M47 27H165Q255 27 255 97Q255 137 219 153Q264 165 264 216Q264 293 169 293H47Z" fill="currentColor"/><g fill="var(--stock)" data-part="0"><path class="inside" d="M111 80H162Q191 80 191 106Q191 132 162 132H111Z"/><path class="link" d="M36 96H119V116H36Z"/></g><g fill="var(--stock)" data-part="1"><path class="inside" d="M111 183H168Q198 183 198 211Q198 240 168 240H111Z"/><path class="link" d="M36 201H119V221H36Z"/></g></g></svg></figure><figure class="proof"><figcaption>Ink proof</figcaption>
+<svg viewBox="0 0 300 320" aria-hidden="true"><path stroke="currentColor" fill="none" stroke-width="1.5" d="M5 12H21M13 4V20M279 12H295M287 4V20M5 308H21M13 300V316M279 308H295M287 300V316"/>
+<g data-letter="O" hidden><path d="M150 19C302 19 302 301 150 301C-2 301-2 19 150 19Z" fill="currentColor"/><g fill="var(--stock)" data-part="0"><path class="inside" d="M150 78C83 78 83 242 150 242C217 242 217 78 150 78Z"/><path class="link" d="M23 149H111V171H23Z"/></g></g><g data-letter="A" hidden><path d="M15 293L111 27H189L285 293H216L200 240H100L83 293Z" fill="currentColor"/><g fill="var(--stock)" data-part="0"><path class="inside" d="M115 187H185L150 78Z"/><path class="link" d="M139 14H161V133H139Z"/></g></g><g data-letter="B" hidden><path d="M47 27H165Q255 27 255 97Q255 137 219 153Q264 165 264 216Q264 293 169 293H47Z" fill="currentColor"/><g fill="var(--stock)" data-part="0"><path class="inside" d="M111 80H162Q191 80 191 106Q191 132 162 132H111Z"/><path class="link" d="M36 96H119V116H36Z"/></g><g fill="var(--stock)" data-part="1"><path class="inside" d="M111 183H168Q198 183 198 211Q198 240 168 240H111Z"/><path class="link" d="M36 201H119V221H36Z"/></g></g></svg></figure></div>
+<div class="controls"><h2>Paper bridges</h2><div id="cuts"><button id="upper" aria-pressed="true">Upper bridge</button><button id="lower" aria-pressed="false">Lower bridge</button></div>
+<div role="status"><strong id="count">1 of 2 attached</strong><p id="result">The lower centre falls out.</p></div><button id="reset" hidden>Reset cuts</button></div></section>
+<article id="guide"><h2>Why the gaps matter</h2><p>The hole inside a letter is called a counter. If you cut all the way around it, the centre will drop out when you lift the sheet.</p><p>A short strip of paper holds that centre in place. The strip blocks ink and leaves a gap in the print. Try removing both bridges on B.</p></article></main><footer><a href="#top">Back to the bench</a></footer>
+</body>
+</html>

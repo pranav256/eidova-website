@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-signal-foundry",
+  "classification": "website",
+  "status": "implemented",
+  "title": "Artulo Signal Foundry · Pressbed",
+  "concept": {
+    "name": "Pressbed",
+    "audience": "Printmakers preparing small editions",
+    "purpose": "Compare grid layouts and estimate the paper needed for a run of cards or posters.",
+    "primaryAction": "Choose a sheet, trim size and copy count to preview the finished layout."
+  },
+  "design": {
+    "summary": "A hillside print repeats on a hatched proof sheet. The press operator can see where the bleed ends and how many blank spaces remain on the last sheet.",
+    "composition": [
+      "One instrument joins the job settings to the sheet proof.",
+      "A strip below the proof reconciles yield, sheet count and spare positions.",
+      "Artulo uses a framed wall, unequal catalog columns and a ruled documentation rail."
+    ],
+    "typography": {
+      "body": "Inter with monospaced measurements",
+      "display": "Inter semibold"
+    },
+    "palette": {
+      "bed": "#e5e8e4",
+      "ink": "#202b29",
+      "oxide": "#963a19",
+      "panel": "#d6ded6"
+    },
+    "materials": [
+      "Etched seams",
+      "Anodised edges",
+      "Hatched offcuts"
+    ],
+    "useCases": [
+      "Studio estimation tools",
+      "Sheet planning",
+      "Small press production guides"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Pressbed · Sheet planner"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "artulo.css",
+    "fonts.css",
+    "index.html",
+    "LICENSE",
+    "NOTICE.txt",
+    "README.md",
+    "script.js",
+    "styles.css",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "licenses/react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "theme-lab/kit/signal-foundry.css"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted original work)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/draft-signal-foundry",
+        "license": "MIT",
+        "files": [
+          "fonts.css",
+          "theme-lab/kit/signal-foundry.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "NOTICE.txt",
+          "THIRD_PARTY_NOTICES.txt"
+        ]
+      },
+      {
+        "source": "Open Design catalog lineage",
+        "license": "Apache-2.0 label with supplied wording in sections 6 and 9",
+        "files": [],
+        "notices": [
+          "licenses/original/LICENSE"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "https://github.com/rsms/inter",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "https://github.com/rsms/inter",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "https://github.com/rsms/inter",
+        "notice": "licenses/Inter-LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "NOTICE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "licenses/original/LICENSE"
+    ],
+    "redistributionNotes": "Preserve the included license files and NOTICE.txt with the original illustrations, interactive code and product layout."
+  }
+}

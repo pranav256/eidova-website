@@ -1,0 +1,40 @@
+@font-face { font-family:'Blot Bureau Inter'; font-weight:400; font-display:swap; src:url('assets/inter-latin-400-normal.woff2') format('woff2') }
+@font-face { font-family:'Blot Bureau Inter'; font-weight:500; font-display:swap; src:url('assets/inter-latin-500-normal.woff2') format('woff2') }
+@font-face { font-family:'Blot Bureau Inter'; font-weight:600; font-display:swap; src:url('assets/inter-latin-600-normal.woff2') format('woff2') }
+:root {
+  --background:#f5f2e9;
+  --surface:#fffdf6;
+  --foreground:#24202b;
+  --secondaryText:#62576a;
+  --accent:#43317b;
+  --accentText:#fffdf6;
+  --border:#a69aad;
+  --focus:#43317b;
+  --wash:#e6dbee;
+}
+* { box-sizing:border-box }
+body { margin:0; background:var(--background); color:var(--foreground); font-family:'Blot Bureau Inter',Arial, sans-serif; line-height:1.5 }
+button, select, input, textarea { color:inherit; font:inherit; max-width:100% }
+button, select, summary, input[type=range], input[type=checkbox] { cursor:pointer }
+button, select { min-height:2.75rem }
+:focus-visible { outline:.1875rem solid var(--accent); outline-offset:.25rem }
+a { display:inline-flex; align-items:center; min-height:2.75rem; color:inherit; text-underline-offset:.22em }
+svg { display:block; max-width:100%; height:auto }
+main,header { width:min(92%,64rem);margin:auto }
+header,.intro,section { display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap }
+header { border-bottom:.25rem double var(--accent);padding:1.5rem 0 }
+header b { font:italic 1.5rem Georgia,serif }
+.intro { margin-block:2.5rem }
+h1 { font:normal clamp(3rem,7vw,6rem)/1 Georgia,serif;color:var(--accent);margin:0;letter-spacing:-.05em }
+p { max-width:36ch }
+.rail { display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--wash);border-block-start:.38rem solid var(--accent);gap:4%;padding:0 5% 2rem }
+figure { margin:0;background:var(--surface);text-align:center;padding:1rem 0;box-shadow:.18rem .25rem 0 var(--border) }
+figure:last-child { outline:.15rem dashed var(--accent) }
+svg { width:100%;max-height:18rem }
+figcaption { font-variant-numeric:tabular-nums;font-size:.9rem;color:var(--secondaryText) }
+section { padding-block:1.5rem;border-bottom:.07rem solid var(--border) }
+button { padding:.6rem 1.25rem;background:var(--accent);border:none;color:var(--surface) }
+aside { margin:2rem 0 4rem }
+aside p { max-width:62ch }
+h2 { font:normal 1.6rem Georgia,serif }
+@media(max-width:36rem){.rail{gap:2%;padding:0 2% 1rem}figure{font-size:.85rem}figcaption{font-size:.8rem;max-width:4ch;margin:auto}.intro{gap:0;margin:1.5rem 0}button{padding-inline:.85rem}}

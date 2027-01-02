@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="pixel-passage">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Divide a rise into enough equal jumps for an illustrated salmon to reach the top pool.">
+  <title>Leap Pool | Fish ladder puzzle</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+<header><strong>Leap Pool</strong><a href="#river">River notes</a></header>
+<main><h1>Help the salmon upstream</h1><p>Divide a 120 cm climb into jumps the fish can make.</p>
+<figure><svg viewBox="0 0 400 146" shape-rendering="crispEdges" role="img" aria-labelledby="description"><title id="description">A fish ladder between two pools</title>
+<defs><g id="fir"><path fill="#485537" d="M-2-24H2V0H-2Z"/><path fill="#426348" d="M-3-51H3V-42H7V-34H10V-29H6V-24H12V-17H16V-12H-16V-17H-12V-24H-6V-29H-10V-34H-7V-42H-3Z"/><path fill="#759358" d="M-3-51H0V-36H-5V-31H-9V-35H-7V-42H-3Z"/></g><pattern id="waves" width="38" height="13" patternUnits="userSpaceOnUse"><rect width="38" height="13" fill="#3a7274"/><path fill="#76aaa2" d="M1 3h9v2H1zm17 6h15v2H18z"/></pattern></defs>
+<path fill="#e7e4c9" d="M0 0H400V146H0Z"/><path fill="#e7ac66" d="M94 10H112V14H117V19H122V36H117V41H112V46H94V41H89V36H84V19H89V14H94Z"/>
+<path fill="#b0bf90" d="M0 56H28V45H46V37H68V44H77V51H127V42H147V29H171V23H202V32H215V41H228V48H255V35H278V28H304V20H333V16H400V146H0Z"/>
+<path fill="#728861" d="M0 69H53V75H109V81H160V73H209V63H253V56H297V50H344V33H400V146H0Z"/>
+<use href="#fir" x="18" y="78"/><use href="#fir" x="50" y="89"/><use href="#fir" x="167" y="83"/><use href="#fir" x="308" y="60"/><use href="#fir" x="340" y="54"/><use href="#fir" x="378" y="44"/>
+<g id="pools"></g><g id="salmon"><path fill="#542a24" d="M-16-6H-12V-4H-8V-6H-2V-9H4V-6H10V-4H15V4H9V6H3V9H-2V6H-8V4H-12V6H-16Z"/><path fill="#ed7148" d="M-14-3H-10V-1H-7V-4H8V-2H13V2H8V4H-7V2H-10V3H-14Z"/><path fill="#ffeac1" d="M-7 1H8V4H-7Z"/><path d="M7-3H10V0H7Z"/></g></svg></figure>
+<section aria-label="Fish ladder"><label>Steps <b id="count"></b><input id="steps" type="range" min="2" max="8" value="4"></label><label>Jump limit<select id="limit"><option value="20">20 cm</option><option selected value="30">30 cm</option><option value="40">40 cm</option></select></label><output id="state"></output><button id="jump">Jump upstream</button></section>
+<article id="river"><h2>River notes</h2><p>A fish ladder divides a tall barrier into short rises with resting pools between them. Real fish also need suitable currents and pool depths. The jump limits here are rules for the puzzle.</p></article></main>
+</body>
+</html>

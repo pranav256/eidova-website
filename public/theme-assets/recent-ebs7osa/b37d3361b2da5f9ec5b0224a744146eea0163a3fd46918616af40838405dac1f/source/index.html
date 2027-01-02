@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Compare six arch shapes at the same span. Trace one outline over another and see how the crown changes.">
+  <title>Arch Cabinet | Six openings</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <b>Arch<br>Cabinet</b>
+    <nav aria-label="Field guide"><a href="#profiles">Profiles</a><a href="#terms">Drawing key</a></nav>
+    <button id="mode">Dark paper</button>
+  </header>
+  <main>
+    <div class="title">
+      <p class="reference">Field drawings / 01 to 06</p>
+      <h1>Six openings</h1>
+      <p id="intro">Choose an arch. Pin its outline to compare it with the next one.</p>
+    </div>
+    <div id="profiles">
+      <section class="sheet" aria-label="Elevation drawing">
+        <div class="label"><h2 id="name">Round</h2><span id="number">01 / 06</span></div>
+        <svg viewBox="0 0 400 355" role="img" aria-labelledby="drawing">
+          <title id="drawing">Round arch seen from the front</title>
+          <defs>
+            <pattern id="masonry" width="68" height="34" patternUnits="userSpaceOnUse">
+              <path d="M0 0H68M0 17H68M34 0V17M0 17V34"/>
+            </pattern>
+            <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+              <path d="M0 0V5"/>
+            </pattern>
+          </defs>
+          <path class="wall" d="M37 314V24H363V314Z"/>
+          <path class="axis" d="M200 7V324M20 190H380"/>
+          <path id="rim"/>
+          <path id="void"/>
+          <path id="outline"/>
+          <path class="datum" d="M18 314H382M100 323V344M300 323V344M100 333H172M228 333H300M95 338L105 328M295 338L305 328"/>
+          <text x="200" y="338">Span</text>
+          <path id="pin-line"/>
+          <circle cx="100" cy="190" r="4"/><circle cx="300" cy="190" r="4"/>
+        </svg>
+        <div class="caption" aria-live="polite" aria-atomic="true"><p id="observation"></p><p id="comparison"></p></div>
+        <div class="tools"><button id="pin" data-primary>Pin outline</button><button id="next">Next arch</button></div>
+      </section>
+      <div class="index" role="group" aria-label="Profile index">
+        <button>Round</button><button>Segmental</button><button>Pointed</button>
+        <button>Elliptical</button><button>Ogee</button><button>Trefoil</button>
+      </div>
+    </div>
+    <aside id="terms">
+      <h2>Drawing key</h2>
+      <dl>
+        <div><dt>Spring points</dt><dd>The two dots mark where the curve leaves the straight sides.</dd></div>
+        <div><dt>Span</dt><dd>The clear width between the sides. All six drawings use the same span.</dd></div>
+        <div><dt>Crown</dt><dd>The highest part of the arch. Trace its inner edge with your eye to see where it turns.</dd></div>
+      </dl>
+      <a href="#profiles">Back to profiles</a>
+    </aside>
+  </main>
+</body>
+</html>

@@ -150,7 +150,7 @@ export function stageThemeAssets(theme: SiteTheme, signal: AbortSignal): Promise
     for (const asset of urls) {
       const link = document.createElement('link');
       link.href = asset.href;
-      link.dataset.eidovaStagedAsset = theme.id;
+      link.dataset.artuloStagedAsset = theme.id;
       if (asset.font) {
         // A failed preload can poison a same-URL retry even after its element is removed.
         const recover = () => fetch(asset.href, { signal: controller.signal, credentials: 'omit', cache: 'reload' })

@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>South Wall · Courtyard study</title><meta name="description" content="Explore how wall height and sun angle change the length of a courtyard shadow in an interactive section drawing."><link rel="stylesheet" href="styles.css"><script defer src="script.js"></script></head>
+<body><header><b>South Wall</b><a href="#yard">01 / Section</a><a href="#method">02 / Geometry</a></header>
+<main><h1>Where does<br>the shade end?</h1>
+<section id="yard" aria-label="Courtyard section">
+<figure><svg viewBox="-84 -40 724 420" role="img" aria-label="A wall on the left casts shade across a ten metre courtyard">
+<defs><pattern id="pavers" width="50" height="25" patternUnits="userSpaceOnUse"><rect width="50" height="25" fill="#e2c9a6" stroke="#bba584"/></pattern></defs>
+<rect x="-84" y="-40" width="724" height="420" fill="#d7ddba"/><circle id="sun" r="20" fill="#dc5c30"/><path d="M-84 258Q105 140 275 244T640 208V315H-84" fill="#adb896"/>
+<g fill="#42543c"><path d="M588 315v-88h5v88"/><ellipse cx="590" cy="215" rx="23" ry="65"/></g>
+<rect x="-84" y="310" width="724" height="70" fill="url(#pavers)"/><rect id="wall" x="44" width="20" fill="#96412c"/><path id="ray" stroke="#202321" stroke-dasharray="6 5"/><rect id="shade" x="64" y="310" height="70" fill="#26352c" opacity=".76"/>
+<path d="M64 298v-9m0 5h500m0 4v-9" stroke="#202321" fill="none"/><text x="314" y="282" font-size="24" text-anchor="middle">10 m</text></svg>
+<figcaption>Section A / Flat paving, sun facing the wall</figcaption></figure>
+<form><h2>Courtyard study</h2><label>Wall height <span id="metres"></span><input type="range" min="1" max="5" step=".5" value="3" name="height"></label><label>Sun elevation <span id="angle"></span><input type="range" min="15" max="75" value="45" name="sun"></label><output aria-live="polite" aria-atomic="true"></output><button type="reset">Restore midday example</button></form></section>
+<section id="method"><h2>Reading the section</h2><p>Divide the wall height by the tangent of the sun’s elevation. At 45° the shadow reaches as far as the wall is tall.</p><p>The shaded strip stops at the far edge of the yard. This sketch assumes sunlight perpendicular to a long wall. It ignores trees and neighbouring roofs.</p></section></main>
+<footer><a href="#yard">Return to section ↑</a><a href="NOTICE.txt">Credits</a></footer></body></html>

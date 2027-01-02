@@ -1,0 +1,27 @@
+/* Hallmark · theme: Bold Index · shape: practice stage · nav: drill list · footer: reset · signature: mirrored cushion line */
+/* Critique: keep the table square to the viewer and confine perspective to the floor. */
+:root{--felt:#166755;--edge:#0a433d;--rim:#277e66;--gold:#ffcf62;--rail:#1b1c1d;--clear:transparent;--face:Inter,Arial,sans-serif}
+*{box-sizing:border-box}html,body{overflow-x:clip}
+body{margin:auto;width:min(92%,86rem);color:var(--white);background:var(--black);font:1.05rem/1.55 var(--face)}
+header,footer,nav,.caption,figcaption,.play,.slider,.list button{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.75rem 1.4rem}
+header,footer{font-size:.98rem;padding-block:1rem;border-bottom:.0625rem solid var(--line)}
+a,button{display:inline-flex;align-items:center;justify-content:center;min-height:2.8rem;color:inherit;font:inherit;text-underline-offset:.3rem;cursor:pointer}
+button{border:.0625rem solid var(--muted);padding:.7rem 1.35rem;background:var(--black)}
+.logo{gap:.7rem;font-weight:600;text-decoration:none}.logo span{display:grid;place-items:center;width:2.4rem;aspect-ratio:1;border-radius:50%;background:var(--white);color:var(--black)}
+:focus-visible{outline:.18rem solid var(--gold);outline-offset:.22rem}
+h1,h2,p,figure{margin:0;min-width:0;overflow-wrap:break-word}
+h1,h2{font-weight:400;line-height:1;letter-spacing:-.065em}h1{font-size:clamp(3rem,7vw,7rem)}h2{font-size:clamp(2.2rem,4vw,3.75rem)}
+#table{padding-block:clamp(1.6rem,2.8vw,3rem)}.caption{align-items:end}.intro{max-width:31ch}
+figure{position:relative;isolation:isolate;perspective:24rem;overflow:clip;padding:1.2rem 0 .5rem}
+figure::before{content:"";position:absolute;inset:8% 0 -20%;transform:rotateX(49deg) scale(1.6);z-index:-1;background:linear-gradient(var(--line) .04rem,var(--clear) .04rem),linear-gradient(90deg,var(--line) .04rem,var(--clear) .04rem);background-size:3.8rem 3.8rem}
+svg,figcaption,.play,#result{display:block;width:min(100%,62rem);margin:auto}
+.guide{stroke:var(--line);stroke-width:2;fill:none}#incoming,#return{stroke:var(--white);stroke-width:4;fill:none}#return{stroke:var(--gold);stroke-dasharray:11 6}
+figcaption,.play{display:flex}figcaption{padding:.6rem 0;background:var(--black);font-variant-numeric:tabular-nums}
+.play{gap:.7rem}.slider{flex:1 1 17rem;gap:.2rem .8rem;margin-right:1rem}input{width:100%;height:2.8rem;accent-color:var(--gold);margin:0;cursor:pointer}
+#check,button:hover{background:var(--white);color:var(--black)}#check:hover,button:active{background:var(--gold);color:var(--black)}
+#result{color:var(--gold);padding-block:.8rem;min-height:3.2rem}
+#tables,#method{padding-block:clamp(2rem,5vw,5rem);border-block:.0625rem solid var(--line);display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:1.5rem}
+.list button{width:100%;gap:.6rem;text-align:left;border:0;border-bottom:.0625rem solid var(--line);padding:1.3rem .8rem}
+.list button[aria-pressed=true]{background:var(--rail);color:var(--white)}.list span{font-size:.95rem}
+#method p{margin-bottom:1.1rem;max-width:51ch}#method p+p,#record{color:var(--muted)}
+@media(max-width:48rem){#tables,#method{grid-template-columns:minmax(0,1fr)}.play .slider{flex-basis:100%;margin:0}.play button{flex:1;padding-inline:.55rem}nav{order:3;width:100%}.caption{gap:1rem}.intro{max-width:none}figure{padding-block:1.5rem .5rem}}

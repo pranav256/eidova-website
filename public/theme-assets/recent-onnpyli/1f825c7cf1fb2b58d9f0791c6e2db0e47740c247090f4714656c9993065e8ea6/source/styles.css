@@ -1,0 +1,43 @@
+/* Hallmark · Artulo Work in Motion · Three Up */
+/* The numbered balls and spoken directions give the same clues as the drawing. */
+:root { --background:#f6f5f0; --surface:#fffefa; --ink:#191a18; --muted:#5e6058; --rule:#787970; --action:#252821; --action-ink:#f6f5f0; --face:Inter,system-ui,sans-serif; --wood:#d5b08b; --red:#dc5838; --blue:#6a8ea9; --mark:#191a18; }
+@media(prefers-color-scheme:dark) { :root { --background:#171816; --surface:#242620; --ink:#e4e3dc; --muted:#babcb4; --rule:#84887c; --action:#e4e3dc; --action-ink:#191a18; color-scheme:dark;  } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0; background:var(--background); color:var(--ink); font:1rem/1.5 var(--face) }
+h1,h2,p,figure { margin:0 }
+h1,h2 { line-height:1.06; overflow-wrap:break-word; min-width:0; text-wrap:balance; font-weight:600 }
+a { color:inherit; text-underline-offset:.24em; min-height:2.85rem; display:inline-flex; align-items:center }
+button,input,select,textarea { font:inherit; color:inherit; min-height:2.85rem }
+button,summary,select { cursor:pointer }
+button { background:var(--surface); border:.1rem solid var(--rule); padding:.5rem .9rem }
+button:disabled { cursor:default; color:var(--muted) }
+button:enabled:active { transform:translateY(.1rem) }
+button:enabled:hover,a:hover,summary:hover { text-decoration:underline; text-underline-offset:.18em }
+:focus-visible { outline:.2rem solid var(--action); outline-offset:.25rem }
+svg { display:block; max-width:100% }
+[hidden] { display:none }
+body { max-width:88rem; padding:0 5%; margin:auto }
+header,figcaption { display:flex; justify-content:space-between; align-items:center; border-bottom:.08rem solid var(--rule); padding:1rem 0 }
+header b { font-size:1.5rem; letter-spacing:-.06em }
+main { display:grid; grid-template-columns:minmax(0,1.45fr) minmax(0,1fr); align-items:center; gap:3rem 7%; padding:3rem 0 }
+svg { fill:var(--surface); stroke:var(--ink); stroke-width:3; width:100% }
+.guide,#arc { fill:none; stroke-dasharray:8 9 }
+.guide { opacity:.28; stroke-width:1 }
+.ball circle { stroke:var(--mark); fill:var(--wood) }
+.ball:nth-of-type(2) circle { fill:var(--blue) }
+.ball:nth-of-type(3) circle { fill:var(--red) }
+text { fill:var(--ink); stroke:none; text-anchor:middle; font-size:1.65rem }
+.ball text { fill:var(--mark); dominant-baseline:central; font-size:2rem; font-weight:600 }
+figcaption { color:var(--muted) }
+h1 { letter-spacing:-.07em; font-size:clamp(3rem,6.4vw,6.8rem) }
+#intro { margin-top:1.5rem; font-size:1.3rem }
+#track,.choices { display:flex; gap:.6rem; margin-block:1.4rem }
+#track span { display:grid; place-items:center; border:.08rem solid var(--rule); border-radius:50%; width:2.5rem; aspect-ratio:1 }
+#track span:not(:empty) { background:var(--action); color:var(--action-ink) }
+.choices button { flex:1; background:var(--action); color:var(--action-ink) }
+.choices button:disabled { background:var(--background); color:var(--muted); border-style:dashed }
+#repeat { padding-inline:0; border:0; text-decoration:underline; background:none }
+aside { grid-column:1/-1; display:flex; gap:1rem 10%; flex-wrap:wrap; padding-block:1.8rem }
+aside p { max-width:54ch }
+@media(max-width:47rem) { main { grid-template-columns:minmax(0,1fr); gap:1.5rem; padding:1rem 0 } figure { max-width:25rem; margin:auto } h1 { font-size:2.5rem } #intro,#track,.choices { margin-block:.8rem } }

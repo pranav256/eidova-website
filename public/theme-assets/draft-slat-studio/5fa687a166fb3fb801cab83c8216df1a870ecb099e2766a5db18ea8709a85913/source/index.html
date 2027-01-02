@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Reed School | A first row of plain weave</title>
+  <meta name="description" content="Practise six crossings of a plain weave on an illustrated table loom, with alternating over and under moves, undo and a short field guide.">
+  <link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="weave.css"><script defer src="weave.js"></script>
+</head>
+<body id="top">
+  <header><a href="#top" class="wordmark"><svg viewBox="0 0 34 32" aria-hidden="true"><path fill="currentColor" d="M2 0h7v32H2zm12 0h7v32h-7zm12 0h6v32h-6zM0 5h34v6H0zm0 15h34v6H0z"/></svg>Reed School</a><nav><a href="#lesson">Try the loom</a><a href="#terms">Field guide</a></nav></header>
+  <main>
+    <section id="lesson" aria-labelledby="title">
+      <div class="lesson-copy">
+        <h1 id="title">Weave your <br>first row.</h1>
+        <p>Pass the rust ribbon over and under alternate uprights.</p>
+      </div>
+      <figure>
+        <svg class="loom" viewBox="0 0 600 460" role="img" aria-label="A beech frame with six vertical cream ribbons and an interactive plain-weave practice area">
+          <defs>
+            <pattern id="grain" width="97" height="16" patternUnits="userSpaceOnUse"><path d="M0 3q40-5 64 3t33-3M0 12q28-5 46-2t51 2" fill="none" stroke="#8c6849" opacity=".36"/></pattern>
+            <g id="bar"><rect width="548" height="54" rx="6" fill="#98744f"/><rect width="548" height="46" rx="5" fill="#d4b385"/><rect width="548" height="46" rx="5" fill="url(#grain)"/><path d="M7 4h534" stroke="#fff5cf" stroke-width="2"/><g fill="#705d42" stroke="#e9cb98" stroke-width="3"><circle cx="40" cy="23" r="8"/><circle cx="508" cy="23" r="8"/></g></g>
+            <g id="reed"><path fill="#bca884" d="M0 0h52v362H0z"/><path fill="#fbefd2" d="M0 0h48v362H0z"/><path stroke="#dfcda8" stroke-width="3" d="M4 0v362M42 0v362"/></g>
+            <g id="thread"><path fill="#fcf1d8" d="M0 0h48v48H0z"/><path stroke="#dfcda8" stroke-width="3" d="M4 0v48M42 0v48"/></g>
+            <g id="row"><rect width="448" height="51" rx="7" fill="#443426" opacity=".3"/><rect width="448" height="46" rx="6" fill="currentColor"/><path d="M5 5h438M5 39h438" fill="none" stroke="#fff5cf" opacity=".5" stroke-width="2"/></g>
+          </defs>
+          <path fill="#99744f" d="M46 14h45v430H46zm463 0h45v430h-45Z"/>
+          <path fill="#cda678" d="M46 14h39v425H46zm463 0h39v425h-39Z"/>
+          <g transform="translate(101 51)"><use href="#reed"/><use href="#reed" x="70"/><use href="#reed" x="140"/><use href="#reed" x="210"/><use href="#reed" x="280"/><use href="#reed" x="350"/></g>
+          <use href="#bar" x="26" y="21"/><use href="#bar" x="26" y="386"/>
+          <g transform="translate(0 207)"><use href="#row" x="76" color="#858c5e"/><use href="#thread" x="101"/><use href="#thread" x="241"/><use href="#thread" x="381"/></g>
+          <g transform="translate(0 265)"><use href="#row" x="76" color="#b95638"/><use href="#thread" x="171"/><use href="#thread" x="311"/><use href="#thread" x="451"/></g>
+          <g transform="translate(0 323)"><use href="#row" x="76" color="#858c5e"/><use href="#thread" x="101"/><use href="#thread" x="241"/><use href="#thread" x="381"/></g>
+          <g transform="translate(0 149)">
+            <path d="M76 22H524" stroke="#766044" stroke-width="2" stroke-dasharray="5 7"/>
+            <rect id="ribbon" x="76" width="20" height="46" rx="5" fill="#b95638"/>
+            <g id="crossings"></g>
+            <path id="pointer" d="M113-23h24l-12 15Z" fill="#a94328"/>
+          </g>
+        </svg>
+        <figcaption><span>Plain weave</span><span id="count">Six uprights</span></figcaption>
+      </figure>
+      <div class="shuttle" hidden>
+        <p role="status">Upright 1 of 6. Start over the upright.</p>
+        <div><button id="over">Over</button><button id="under">Under</button></div>
+        <div><button id="undo" disabled>Undo</button><button id="restart">Start again</button></div>
+      </div>
+    </section>
+    <section id="terms" aria-labelledby="guide"><h2 id="guide">At a table loom</h2>
+      <dl><dt>Warp</dt><dd>The cream strips running from top to bottom stay taut. Try a strip of card if you’re practising without a loom.</dd>
+      <dt>Weft</dt><dd>Slide the coloured strip across the warp. Leave a little slack at the turn so the sides stay straight.</dd>
+      <dt>Next pass</dt><dd>Read back from the right edge. Start on the opposite side of the last upright and alternate again.</dd></dl>
+    </section>
+  </main>
+  <footer><a href="#top">Back to the loom</a><a href="NOTICE.txt">Drawing and credits</a></footer>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Rosa Curves | Drawing with one point</title>
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="paper.css"><script defer src="draw.js"></script>
+</head>
+<body id="top">
+  <header><a href="#top" class="logo"><svg viewBox="0 0 58 40" width="58" aria-hidden="true"><path d="M5 34Q20 -23 53 34M5 34 20 5 53 34" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="5" r="5"/><path d="M0 29h10v10H0zm48 0h10v10H48z"/></svg>Rosa Curves</a><a href="#notes">Drawing notes ↓</a></header>
+  <main>
+    <div class="title"><h1>Bend the line.</h1><p>Move the pink point until the curve fits the dashed edge. Tap the paper or use the sliders.</p></div>
+    <section aria-labelledby="plate">
+      <figure>
+        <svg id="paper" viewBox="0 0 600 400" role="img" aria-label="A pink curve between two fixed anchors over a blue dashed target">
+          <defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.2" fill="currentColor" opacity=".25"/></pattern></defs>
+          <path fill="url(#dots)" d="M0 0h600v400H0z"/>
+          <g fill="none" stroke="currentColor" stroke-width="2"><path d="M18 36V18h18m528 0h18v18m0 328v18h-18m-528 0H18v-18"/></g>
+          <g id="prints">
+            <g><circle cx="399" cy="137" r="75" class="sand"/><path d="M76 204H524V332H76Z" class="blue"/><path d="M100 204V332H500V204Z" class="ink"/><path d="M100 204Q300 36 500 204V332H100Z" class="pink"/><path d="M166 332V234Q300 106 434 234V332Z" class="base"/><path d="M205 332V252Q300 147 395 252V332Z" class="ink"/></g>
+            <g hidden><circle cx="198" cy="134" r="78" class="pink"/><path d="M100 204Q144 360 500 204L426 330 182 330Z" class="ink"/><path d="M297 52 297 202 151 202Z" class="blue"/><path d="M311 81V202H438Z" class="sand"/><path d="M74 343H522" stroke="currentColor" stroke-width="3"/></g>
+            <g hidden><circle cx="194" cy="208" r="119" class="blue"/><path d="M100 204Q456 60 500 204L369 283 286 230 127 307Z" class="sand"/><path d="M100 204 286 230 127 307Z" class="pink"/><path d="M286 230 500 204 369 283Z" class="ink"/><circle cx="432" cy="185" r="8" class="ink"/></g>
+          </g>
+          <g fill="none"><path id="guide" stroke-width="6" stroke-dasharray="9 7"/><path id="arms" stroke-width="2"/><path id="curve" stroke-width="6"/></g>
+          <path d="M92 196h16v16H92zM492 196h16v16h-16z" class="base" stroke="currentColor" stroke-width="3"/>
+          <circle id="point" r="13" stroke-width="4"/>
+        </svg>
+        <figcaption><span>■ Fixed anchor</span><span>● Control point</span><span>┄ Target edge</span></figcaption>
+      </figure>
+      <div class="tools">
+        <p id="count"></p><h2 id="plate"></h2>
+        <label for="x">Across <span id="across"></span></label><input type="range" min="36" max="564" step="12" value="300" id="x">
+        <label for="y">Down <span id="down"></span></label><input type="range" min="36" max="360" step="12" value="288" id="y">
+        <p id="match" role="status"></p>
+        <div class="actions"><button id="next" disabled>Next drawing →</button><button id="reset">Reset point</button></div>
+        <noscript>Enable JavaScript for the three drawing exercises.</noscript>
+      </div>
+    </section>
+    <aside id="notes"><h2>Drawing notes</h2><p>Imagine a thread stretched between the two squares. The round point pulls on it. The thread bends toward the point without passing through it. Designers call this a quadratic Bézier curve.</p><p>Try setting <b>Down</b> to 204. The line flattens when the point sits between the squares. Move the point sideways and then lift it to make an uneven arch.</p></aside>
+  </main>
+  <footer>Rosa Curves · Drawing lessons<a href="#top">Back to the paper ↑</a></footer>
+</body>
+</html>

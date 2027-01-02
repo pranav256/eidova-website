@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deimos Archive | Instruments for an imagined sky</title>
+  <meta name="description" content="Study three fictional paper instruments. Search the register, turn each mechanism through four positions and read the maker’s notes.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="theme-kit" data-design="deimos" id="top">
+  <header>
+    <a class="identity" href="#top"><svg aria-hidden="true" viewBox="0 0 48 48" width="44" height="44" stroke="currentColor" fill="none" stroke-width="2"><circle cx="24" cy="24" r="18"/><ellipse cx="24" cy="24" rx="24" ry="9" transform="rotate(-42 24 24)"/><circle cx="24" cy="24" r="5" fill="currentColor"/></svg> Deimos Archive</a>
+    <nav aria-label="Collection"><a href="#register">Register</a><a href="#workshop">Workshop notes</a></nav>
+  </header>
+  <main>
+    <div class="heading"><h1>Instruments for an imagined sky</h1><p>Paper models from the fictional Orlo workshop, 1931–1957. Select a piece and move its parts.</p></div>
+    <div class="folio">
+      <section id="register" aria-labelledby="register-title">
+        <h2 id="register-title">Register</h2>
+        <label for="find">Find by name or year</label>
+        <input type="search" id="find" autocomplete="off">
+        <div class="items" role="group" aria-label="Instruments">
+          <button aria-pressed="true"><small>01 / 1931</small>Orbit wheel</button>
+          <button aria-pressed="false"><small>02 / 1946</small>Shadow fan</button>
+          <button aria-pressed="false"><small>03 / 1957</small>Star window</button>
+        </div>
+        <p id="results" role="status">3 instruments</p>
+        <button id="clear" hidden>Clear search</button>
+      </section>
+      <section class="plate" aria-label="Working paper model">
+        <div class="frame">
+          <svg viewBox="0 0 510 475" role="img" aria-labelledby="drawing">
+            <title id="drawing">Orbit wheel with a brass pin and two crossing paper rings</title>
+            <defs>
+              <pattern id="paper" width="10" height="10" patternUnits="userSpaceOnUse"><circle r=".9" cx="5" cy="5" fill="var(--dm-dust)" opacity=".45"/></pattern>
+              <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 0l6 6" stroke="var(--dm-ink)" stroke-width=".8"/></pattern>
+              <path id="fan" d="M255 233 89 117Q115 79 154 54Z"/>
+              <path id="spark" d="M0-17 4-4 17 0 4 4 0 17-4 4-17 0-4-4Z"/>
+            </defs>
+            <rect x="14" y="14" width="482" height="447" fill="url(#paper)" stroke="var(--dm-dust)"/>
+            <g stroke="var(--dm-ink)" fill="none"><path d="M4 25h32m-11-21v32M474 25h32M485 4v32M4 450h32m-11-11v32m449-21h32m-21-11v32"/><path d="M255 16v444M15 233h480" stroke-dasharray="2 5"/></g>
+            <circle cx="255" cy="233" r="194" fill="var(--dm-paper)" stroke="var(--dm-dust)" stroke-width="2"/>
+            <circle cx="255" cy="233" r="183" fill="none" stroke="var(--dm-ink)" stroke-width="11" stroke-dasharray="1.8 6.185"/>
+            <circle cx="255" cy="233" r="169" fill="none" stroke="var(--dm-ink)"/>
+            <g id="wheel" class="model" stroke="var(--dm-ink)" stroke-width="1.75">
+              <circle cx="255" cy="233" r="137" fill="var(--dm-rose)"/>
+              <circle cx="255" cy="233" r="123" fill="url(#hatch)"/>
+              <circle cx="255" cy="233" r="94" fill="var(--dm-paper)"/>
+              <path d="M255 139a94 94 0 0 1 0 188Z" fill="var(--dm-blue)"/>
+              <ellipse cx="255" cy="233" rx="215" ry="68" transform="rotate(27 255 233)" fill="none"/>
+              <g class="moving" fill="none" transform="rotate(-28 255 233)">
+                <ellipse cx="255" cy="233" rx="221" ry="74" stroke-width="14"/>
+                <ellipse cx="255" cy="233" rx="221" ry="74" stroke="var(--dm-paper)" stroke-width="11"/>
+                <circle cx="469" cy="214" r="20" fill="var(--dm-green)"/><circle cx="469" cy="214" r="10" fill="var(--dm-paper)"/>
+                <path d="M255 233 469 214" stroke-dasharray="6 5"/>
+              </g>
+            </g>
+            <g id="fan-model" class="model" display="none" stroke="var(--dm-ink)" stroke-width="2">
+              <path fill="var(--dm-green)" d="M255 67a166 166 0 0 0 0 332Z"/>
+              <g class="moving" fill="var(--dm-rose)"><use href="#fan"/><use href="#fan" transform="rotate(22 255 233)" fill="var(--dm-paper)"/><use href="#fan" transform="rotate(44 255 233)"/><use href="#fan" transform="rotate(66 255 233)" fill="var(--dm-paper)"/><use href="#fan" transform="rotate(88 255 233)"/><use href="#fan" transform="rotate(110 255 233)" fill="url(#hatch)"/><path d="M245 233h20l-3 185h-14Z" fill="var(--dm-gold)"/></g>
+            </g>
+            <g id="window" class="model" display="none">
+              <circle cx="255" cy="233" r="165" fill="var(--dm-blue)"/>
+              <g class="moving" fill="var(--card)" stroke="var(--dm-ink)">
+                <path fill="none" d="m145 250 41-96 78-44 41 91 67-16-59 121-107 42Z" stroke="var(--card)"/>
+                <use href="#spark" x="145" y="250"/><use href="#spark" x="186" y="154"/><use href="#spark" x="264" y="110"/><use href="#spark" x="305" y="201"/><use href="#spark" x="372" y="185"/><use href="#spark" x="313" y="306"/><use href="#spark" x="206" y="348"/>
+              </g>
+              <path d="M91 226a164 164 0 0 0 328 0Z" fill="var(--dm-rose)" stroke="var(--dm-ink)" stroke-width="2"/>
+              <path d="M111 241a144 144 0 0 0 288 0Z" fill="url(#hatch)"/>
+            </g>
+            <circle cx="255" cy="233" r="18" fill="var(--dm-gold)" stroke="var(--dm-ink)" stroke-width="2"/><circle cx="255" cy="233" r="6" fill="var(--dm-paper)"/>
+          </svg>
+        </div>
+        <label for="turn">Turn the model <output for="turn">Position 1 of 4</output></label>
+        <input id="turn" type="range" min="0" max="3" value="0" step="1">
+      </section>
+      <article id="record" aria-live="polite" aria-atomic="true">
+        <p id="code">Plate 01 / 1931</p><h2 id="name">Orbit wheel</h2>
+        <p id="about">Two rings cross a painted sphere. A small green bead follows the wider ring as it turns about a brass pin.</p>
+        <dl><dt>Materials</dt><dd id="material">Bristol board, ink and brass</dd><dt>Diameter</dt><dd id="size">24 cm</dd></dl>
+        <h3>Look closely</h3><p id="note">The bead begins above the right edge of the sphere.</p>
+      </article>
+    </div>
+    <section id="workshop"><h2>Workshop notes</h2>
+      <div><h3>Why paper?</h3><p>In the Orlo story, the first wheel began as a pair of cut rings in a school exercise book. A small brass fastener let a whole class see how a paper orbit could turn.</p></div>
+      <div><h3>Reading the plates</h3><p>Each drawing fits the same frame. Compare physical size using the recorded diameter. The four positions show how each model moves. They represent no specific date in the sky.</p></div>
+    </section>
+  </main>
+  <footer>Deimos Archive · Study collection 01 <a href="#register">Return to register ↑</a></footer>
+</body>
+</html>

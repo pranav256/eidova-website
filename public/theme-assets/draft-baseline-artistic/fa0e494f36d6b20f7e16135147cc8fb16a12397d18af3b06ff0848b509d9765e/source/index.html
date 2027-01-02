@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Last Ferry | Paper Wings Theatre</title>
+  <meta name="description" content="Unpack a miniature paper theatre, look behind its scenery and print a foldable set for your desk.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a href="#scene" class="skip">Skip to the stage</a>
+  <header><a class="house" href="#top">Paper Wings Theatre</a><nav aria-label="Programme"><a href="#scene">On stage</a><a href="#story">The story</a><a href="#workshop">Make a set</a></nav></header>
+  <main>
+    <article id="scene" aria-labelledby="title">
+      <div class="playbill">
+        <h1 id="title">The Last Ferry</h1>
+        <p>Lift the paper scenery to see how a harbour takes shape.</p>
+        <form aria-label="Change the scenery">
+          <fieldset><legend>Scenery on stage</legend>
+            <label><input type="checkbox" name="curtain" checked> Velvet curtain</label>
+            <label><input type="checkbox" name="boat" checked> Ferry and wake</label>
+            <label><input type="checkbox" name="town" checked> Harbour town</label>
+          </fieldset>
+          <button type="reset">Restore the scene</button>
+        </form>
+      </div>
+      <figure>
+        <svg viewBox="0 0 800 640" role="img" aria-labelledby="stage-title stage-description">
+          <title id="stage-title">A miniature harbour at dusk</title>
+          <desc id="stage-description">A pale moon hangs over folding hills and still water. The three checkboxes control the town on the far shore, a ferry crossing in front and the outer curtains.</desc>
+          <defs>
+            <pattern id="waves" width="94" height="32" patternUnits="userSpaceOnUse"><path d="M0 9h54m13 16h27M19 25h21" stroke="var(--foam)" stroke-width="3" opacity=".47"/></pattern>
+            <pattern id="stars" width="87" height="75" patternUnits="userSpaceOnUse"><path d="M29 16v8m-4-4h8" stroke="var(--foam)" stroke-width="2"/><circle cx="65" cy="52" r="2" fill="var(--foam)"/></pattern>
+            <g id="house"><path d="M0 0v-61l30-25 30 25V0" fill="var(--plaster)"/><path d="M-7-58l37-34 37 34z" fill="var(--brick)"/><path d="M10-44h10v16H10zm30 0h10v16H40zM24 0v-24h12V0" fill="var(--night)"/></g>
+            <g id="wing">
+              <path d="M0 0h270Q243 183 104 300Q184 495 171 640H0" fill="var(--brick)"/>
+              <path d="M0 0h94Q92 174 54 295L95 640H0M146 0Q117 179 77 300L151 640H112L68 299Q106 136 112 0" fill="var(--wine)"/>
+              <path d="M261 0Q245 176 99 300Q171 474 166 640M0 280l108 10-4 22L0 330" fill="none" stroke="var(--gold)" stroke-width="8"/>
+            </g>
+          </defs>
+          <rect width="800" height="640" fill="var(--night)"/>
+          <rect width="800" height="300" fill="url(#stars)"/>
+          <circle cx="503" cy="181" r="82" fill="var(--foam)"/>
+          <path fill="var(--mist)" d="M0 329L154 227 273 286 375 203 455 254 586 214 740 275 800 232V422H0"/>
+          <path fill="var(--sea)" d="M0 293Q195 291 328 355Q450 299 610 286L800 256V640H0"/>
+          <path fill="url(#waves)" d="M0 386H800V640H0z"/>
+          <path stroke="var(--foam)" stroke-width="5" opacity=".65" d="M455 400h112m-80 19h52m-100 18h126m-70 96h45m-95 17h116m-77 26h65"/>
+          <g class="town">
+            <path fill="var(--pine)" d="M0 345L150 316 274 341 345 370V387H0M405 374L653 303 800 296V388H405"/>
+            <use href="#house" x="124" y="351"/><use href="#house" x="188" y="362"/><use href="#house" x="251" y="373"/>
+            <use href="#house" x="473" y="373"/><use href="#house" x="539" y="348"/><use href="#house" x="653" y="334"/>
+            <path d="M604 357l10-145h29l12 145Z" fill="var(--plaster)"/><path d="M610 262h38l3 26h-43zm-5-47 22-28 25 28z" fill="var(--brick)"/><path d="M619 222h19v18h-19z" fill="var(--gold)"/>
+          </g>
+          <g class="boat">
+            <path d="M168 522h327m-272 15h99m-47-29h-77" stroke="var(--foam)" stroke-width="7"/>
+            <path fill="var(--wine)" d="M273 472h282l-43 43H310Z"/>
+            <path fill="var(--gold)" d="M295 473v-46h172v-30h44v76Z"/>
+            <path fill="var(--night)" d="M309 437h23v21h-23zm38 0h23v21h-23zm38 0h23v21h-23zm38 0h23v21h-23zm51-31h26v22h-26zm-128 21v-49h25v49z"/>
+            <path stroke="var(--foam)" stroke-width="5" d="M281 468h256m-49-71v-54"/><path d="M490 343l-50 14 50 9" fill="var(--brick)"/>
+          </g>
+          <g class="curtain"><use href="#wing"/><use href="#wing" transform="translate(800 0) scale(-1 1)"/><path fill="var(--wine)" stroke="var(--gold)" stroke-width="6" d="M-10-10h820v64Q661 158 550 44Q400 137 250 44Q107 159-10 54Z"/></g>
+        </svg>
+        <figcaption>Scene one. Moonrise at the crossing.</figcaption>
+      </figure>
+    </article>
+    <section id="story">
+      <h2>Room for one more</h2>
+      <div><p>Every evening, the ferryman waits for a lamplighter to finish her rounds. He can tell where she is by the windows that glow along the quay.</p><p>Tonight the lamps light up from the wrong end of town. When the final window turns gold, a small boy steps aboard with his mother’s lantern. She has taught him the route backwards so he can finish at the pier.</p></div>
+    </section>
+    <section id="workshop">
+      <h2>A stage for your desk</h2>
+      <ol>
+        <li><h3>Print the scenery</h3><p>Open the line drawing and print it on one sheet of landscape card. Colour the town, boat and waves before folding.</p><a href="pattern.html">Open printable pattern</a></li>
+        <li><h3>Fold the banks</h3><p>Separate the three strips along the solid rules. Fold the dashed feet towards you. A book behind the back strip can support the sky.</p></li>
+        <li><h3>Find the crossing</h3><p>Put the town in front of the sky. Move the boat strip from left to right while someone reads the story aloud. Change the ending on the return trip.</p></li>
+      </ol>
+    </section>
+  </main>
+  <footer><a class="house" href="#top">Paper Wings Theatre</a><p>An original story and paper stage for Artulo.</p><a href="NOTICE.txt">Authors and rights</a></footer>
+</body>
+</html>

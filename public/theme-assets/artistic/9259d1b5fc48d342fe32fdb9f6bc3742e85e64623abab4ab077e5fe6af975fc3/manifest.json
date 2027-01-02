@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "id": "artistic",
+  "title": "Artistic",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Marlow Works",
+    "audience": "Curious adults and families looking for welcoming printmaking workshops",
+    "purpose": "Introduce an independent community print studio through its materials, programme and visiting information",
+    "primaryAction": "Choose a printmaking session and save a demonstration place"
+  },
+  "design": {
+    "summary": "A tactile studio programme on warm uncoated paper: generous Georgia headlines, burnt-umber ink, original cut-paper illustrations and a working workshop calendar.",
+    "composition": [
+      "A wide studio masthead anchors a two-column opening: large left-aligned type beside an original print collage.",
+      "An offset three-piece work table uses different image proportions and handwritten-style captions without copying an existing gallery.",
+      "Workshop dates form a ruled programme with medium filters and an attached reservation action.",
+      "A full-width umber visit band leads into a compact, readable studio FAQ."
+    ],
+    "typography": {
+      "body": "Arial, Helvetica, system-ui, sans-serif",
+      "display": "Georgia, Times New Roman, serif",
+      "mono": "ui-monospace, monospace"
+    },
+    "palette": {
+      "paper": "#fbf6ee",
+      "surface": "#fffdf8",
+      "warm": "#f1e3cf",
+      "ink": "#201914",
+      "support": "#4c4037",
+      "accent": "#9b5b32",
+      "rule": "#ded2c3"
+    },
+    "materials": [
+      "Uncoated paper surfaces",
+      "Flat, imperfect cut-paper forms",
+      "Thin warm rules",
+      "Softly rounded print and control corners"
+    ],
+    "useCases": [
+      "Independent cultural studios",
+      "Community workshop programmes",
+      "Small galleries",
+      "Craft education"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Marlow Works — room to make"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 3208,
+      "sha256": "2e160d05f33572d8e6e8f5a0739685393490a1af0a9e0d320aa5f2bf5eb48e44",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "SETUP.md",
+      "bytes": 1477,
+      "sha256": "d06136e5ddc61da67782334fdc7f80b6af5f8d1c3f05532cbce6ee78e069c81e",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "UPSTREAM-LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "application/octet-stream",
+      "binary": true
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 11392,
+      "sha256": "3152334c7e4f4a4f5f852674c5d4ca02822d86573b17cf08790020556c07e9e2",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 13018,
+      "sha256": "3f7255ab8bd3e6c878915a9c81e2b0abcc4f46c2b53d4abde8dbf09f5f97a089",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3309,
+      "sha256": "bae1090682519da8a912dbdd843c3958b0000c4691d2df811c771c8dd2ee6519",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 2056,
+      "sha256": "fe0a7504a76684a8fbfed8403477bf988d8c366fd25b7b1f624c74be8dac2542",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 12224,
+      "sha256": "35947c9d47af5f4f9ade0847c7b3a193d646c7b2999075a5e15fadc125fa5e1a",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors",
+    "license": "MIT for original website code, copy and illustrations; Apache-2.0 notice retained for Artistic token lineage",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "SETUP.md",
+      "DESIGN.md",
+      "LICENSE"
+    ],
+    "upstream": [
+      {
+        "source": "Artistic palette and typography guidance from the retained Open Design catalog",
+        "url": "https://github.com/nexu-io/open-design/tree/b4ec310921f49ae512de1f0a1f3a4e7ce3d05f2f/design-systems/artistic",
+        "license": "Apache-2.0",
+        "files": [],
+        "notices": [
+          "UPSTREAM-LICENSE"
+        ],
+        "note": "Retains factual Artistic identity, warm palette and Georgia display character. Layout, product, copy, programme, SVG illustrations and interaction code are newly authored. No upstream showcase HTML or component code is copied."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "UPSTREAM-LICENSE",
+      "LICENSE"
+    ],
+    "redistributionNotes": "System fonts require no bundled font files. All SVG illustrations are authored inline in index.html. No photographs, third-party brands, testimonials, external services or proprietary assets are included. Marlow Works is a fictional demonstration; saving a place never sends a booking or payment."
+  },
+  "revision": "9259d1b5fc48d342fe32fdb9f6bc3742e85e64623abab4ab077e5fe6af975fc3",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 18428,
+    "sha256": "0603117e0d740c089843a6fcd8fb7981b69132432552352dc8a3cd94f7c57fd7",
+    "mimeType": "application/gzip"
+  }
+}

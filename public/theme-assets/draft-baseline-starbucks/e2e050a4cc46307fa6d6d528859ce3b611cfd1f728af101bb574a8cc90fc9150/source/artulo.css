@@ -1,0 +1,69 @@
+/* Hallmark · theme: Starbucks (by request) · shape: park directory · nav: canopy · footer: trailhead · signature: map and index */
+/* Critique: let the image wall anchor the welcome band, with searchable lists and setup actions in document order. */
+.site-theme-frame[data-site-theme='draft-baseline-starbucks'] {
+  --site-background:#f2f0eb; --site-ink:rgba(0,0,0,.87); --site-surface:#fff; --site-muted:#33433d; --site-rule:#d6dbde;
+  --site-action:#00754a; --site-action-ink:#fff; --bough-title:#006241; --bough-park:#1e3932; --bough-tint:#d4e9e2; --bough-shadow:0 0 .04rem #0003,0 .1rem .2rem #0002;
+  --site-font:'Helvetica Neue',Helvetica,Arial,sans-serif; --site-display:var(--site-font); --bough-serif:Georgia,serif;
+  --site-gutter:clamp(1rem,4vw,3.75rem); --site-section-gap:clamp(2rem,4vw,4rem);
+  --background:var(--site-background); --foreground:var(--site-ink); --card:var(--site-surface); --card-foreground:var(--site-ink);
+  --muted:var(--site-background); --muted-foreground:var(--site-muted); --border:var(--site-rule); --input:var(--site-rule);
+  --primary:var(--site-action); --primary-foreground:var(--site-action-ink); --ring:var(--bough-title); --font-sans:var(--site-font); --font-display:var(--site-display);
+  color-scheme:light; background:var(--site-background); color:var(--site-ink); letter-spacing:-.01em; font:1rem/1.5 var(--site-font); overflow-wrap:anywhere;
+}
+.site-theme-frame[data-site-theme='draft-baseline-starbucks'][data-appearance='dark'] {
+  --site-background:oklch(.17 .007 88.64); --site-surface:oklch(.22 .007 88.64); --site-ink:oklch(.96 .007 88.64); --site-rule:oklch(.43 .007 88.64); --site-muted:oklch(.74 .007 88.64); --bough-title:#d4e9e2; --bough-tint:#1e3932; color-scheme:dark;
+}
+@media (prefers-color-scheme:dark) {
+  .site-theme-frame[data-site-theme='draft-baseline-starbucks'][data-appearance='system'] {
+    --site-background:oklch(.17 .007 88.64); --site-surface:oklch(.22 .007 88.64); --site-ink:oklch(.96 .007 88.64); --site-rule:oklch(.43 .007 88.64); --site-muted:oklch(.74 .007 88.64); --bough-title:#d4e9e2; --bough-tint:#1e3932; color-scheme:dark;
+  }
+}
+.site-theme-frame[data-site-theme='draft-baseline-starbucks'] {
+  & :focus-visible { outline:.2rem solid var(--bough-title); outline-offset:.22rem }
+  & .site-theme-header { background:var(--site-surface); box-shadow:var(--bough-shadow) }
+  & .site-theme-header>header,& .site-theme-main,& .site-theme-footer>footer { max-width:90rem; margin-inline:auto }
+  & :is(.site-theme-button,.migration-link,button) { border-radius:624.9375rem }
+  & .site-theme-main { grid-template-columns:minmax(0,1fr) }
+  & .site-theme-hero { background:var(--bough-tint); padding:var(--site-gutter); border-radius:1rem }
+  & .site-theme-main h1 { color:var(--bough-title); font:600 clamp(2.3rem,4.3vw,4.5rem)/1.1 var(--site-display); letter-spacing:-.035em; max-width:18ch }
+  & .site-theme-main h2 { font:400 clamp(1.75rem,3vw,3rem)/1.16 var(--bough-serif) }
+  & .home-hero { display:grid; gap:2rem; align-items:center; min-height:auto; padding:0; text-align:left }
+  & .theme-wall { background:var(--bough-park); border-radius:50% 50% .75rem .75rem; height:clamp(16rem,30vw,27rem); width:100%; margin:0 }
+  & [aria-label='Theme catalog']>ul { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr)); gap:1.6rem }
+  & [aria-label='Theme catalog']>ul>li { min-width:0; background:var(--site-surface); border-radius:.75rem; padding:1.25rem; box-shadow:var(--bough-shadow) }
+  & .docs-layout { display:grid; grid-template-columns:minmax(0,1fr); gap:2rem; max-width:72rem; margin:auto }
+  & .docs-navigation { position:static; display:flex; flex-wrap:wrap; max-height:none; gap:1rem; padding:1.25rem; background:var(--site-surface); border-radius:.75rem }
+  & .site-theme-secondary { background:var(--site-surface); border-radius:.75rem; padding:var(--site-gutter); box-shadow:var(--bough-shadow) }
+  & .site-theme-footer { --site-ink:#fff; --site-muted:#d4e9e2; --site-rule:#7da697; --bough-title:#d4e9e2; color:var(--site-ink); background:var(--bough-park) }
+  & .footer-top { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr)); gap:2rem }
+  & .footer-statement { font:400 1.8rem/1.25 var(--bough-serif); max-width:21ch }
+  @media (min-width:68rem) {
+    & .header-inner { display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:2rem }
+    & .desktop-navigation { margin:0; justify-content:center }
+    & .home-hero { grid-template-columns:minmax(0,5fr) minmax(0,6fr) }
+    & .home-hero .theme-wall { grid-column:2; grid-row:1 / span 4 }
+    &:is([data-page='detail'],[data-page='setup']) .site-theme-main { grid-template-columns:minmax(0,1.8fr) minmax(0,1fr); align-items:start }
+    &:is([data-page='detail'],[data-page='setup']) .site-theme-hero { grid-column:1/-1 }
+    & .footer-statement { grid-column:span 2 }
+  }
+  @media (prefers-reduced-motion:reduce) { & .theme-wall-track { animation:none } }
+}
+
+.site-theme-frame[data-site-theme='draft-baseline-starbucks'] .docs-layout {display:grid;grid-template-columns:13rem minmax(0,1fr);gap:2rem}
+.site-theme-frame[data-site-theme='draft-baseline-starbucks'] .docs-layout > .docs-navigation {position:static;align-content:start;min-width:0;overflow-wrap:anywhere;grid-area:auto}
+.site-theme-frame[data-site-theme='draft-baseline-starbucks'] .docs-layout > .docs-content {min-width:0;grid-area:auto}
+.site-theme-frame[data-site-theme='draft-baseline-starbucks'] .migration-playground {display:grid;grid-template-columns:minmax(0,1fr);gap:1.25rem;align-items:start}
+.site-theme-frame[data-site-theme='draft-baseline-starbucks'] .migration-playground > .migration-playground-chooser {grid-area:auto;grid-template-columns:minmax(0,1fr);overflow-wrap:anywhere}
+.site-theme-frame[data-site-theme='draft-baseline-starbucks'] .migration-playground > .migration-playground-detail {grid-area:auto;grid-template-columns:minmax(0,1fr)}
+.site-theme-frame[data-site-theme='draft-baseline-starbucks'] .migration-playground-list {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.4rem}
+.site-theme-frame[data-site-theme='draft-baseline-starbucks'] .migration-playground-chooser :is(.migration-filters,label,input,button,li,a) {min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.site-theme-frame[data-site-theme='draft-baseline-starbucks'] .migration-filters label {grid-template-columns:minmax(0,1fr)}
+@media (max-width:60rem) {
+  .site-theme-frame[data-site-theme='draft-baseline-starbucks'] :is(.docs-layout,.migration-playground) {grid-template-columns:minmax(0,1fr)}
+  .site-theme-frame[data-site-theme='draft-baseline-starbucks'] .docs-layout > :is(.docs-navigation,.docs-content),
+  .site-theme-frame[data-site-theme='draft-baseline-starbucks'] .migration-playground > :is(.migration-playground-chooser,.migration-playground-detail) {grid-area:auto}
+}
+@media (max-width:32rem) {
+  .site-theme-frame[data-site-theme='draft-baseline-starbucks'] .docs-layout > .docs-navigation,
+  .site-theme-frame[data-site-theme='draft-baseline-starbucks'] .migration-playground-list {grid-template-columns:minmax(0,1fr)}
+}

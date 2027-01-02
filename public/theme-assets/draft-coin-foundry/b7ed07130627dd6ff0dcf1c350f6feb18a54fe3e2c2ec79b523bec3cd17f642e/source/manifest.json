@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-coin-foundry",
+  "title": "Artulo Coin Foundry",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Rallymint",
+    "purpose": "Keep the score of a two-player match on a shared screen and record the games played.",
+    "primaryAction": "Tap a hare or heron coin to award a point",
+    "audience": "Tabletop players and casual racquet clubs"
+  },
+  "design": {
+    "summary": "A running hare and a wading heron face each other across a fixed score. Mint and lilac rims rise from the playing surface as the players touch their animals.",
+    "composition": ["Target selector above the table", "Twin engraved point controls", "Central tally", "Scorebook beside the rules", "Paired product work and reference areas"],
+    "typography": { "body": "Inter 400 and 500", "display": "Inter 500 with tabular Inter 600 scores" },
+    "palette": { "paper": "#f3f9f2", "ink": "#17352d", "mint": "#36ac76", "lilac": "#c6a5f4" },
+    "materials": ["Reflective metal", "Dotted milling", "Pressed scorebook"],
+    "useCases": ["Two-player scorekeepers", "Paired voting controls", "Casual tournament tools"]
+  },
+  "entrypoint": "index.html",
+  "pages": [{ "path": "index.html", "title": "Rallymint | Two-player scorekeeper" }],
+  "files": ["index.html", "styles.css", "script.js", "artulo.css", "README.md", "DESIGN.md", "NOTICE.txt", "LICENSE.txt", "licenses/Template-MIT.txt", "licenses/Catalog-Apache.txt", "fonts.css", "licenses/Inter-LICENSE.txt", "assets/inter-latin-400-normal.woff2", "assets/inter-latin-500-normal.woff2", "assets/inter-latin-600-normal.woff2"],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": ["assets/inter-latin-400-normal.woff2", "assets/inter-latin-500-normal.woff2", "assets/inter-latin-600-normal.woff2"]
+  },
+  "documentation": { "setup": "README.md", "design": "DESIGN.md" },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": ["index.html", "styles.css", "script.js", "artulo.css", "README.md", "DESIGN.md", "NOTICE.txt", "LICENSE.txt"],
+    "upstream": [
+      { "source": "Pranav, Coin Foundry materials. Recorded visual reference by Nicolas Jesenberger.", "url": "https://recent.design/i/hdnfjhp-css-coin-hover-effects", "license": "MIT", "files": ["fonts.css"], "notices": ["licenses/Template-MIT.txt"], "note": "Palette and reflective metal declarations adapted in styles.css and artulo.css." },
+      { "source": "Open Design catalog lineage", "license": "Apache-2.0-labelled supplied terms with modified sections 6 and 9", "files": [], "notices": ["licenses/Catalog-Apache.txt", "NOTICE.txt"] }
+    ],
+    "assets": [
+      { "path": "assets/inter-latin-400-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "notice": "licenses/Inter-LICENSE.txt", "source": "https://github.com/rsms/inter" },
+      { "path": "assets/inter-latin-500-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "notice": "licenses/Inter-LICENSE.txt", "source": "https://github.com/rsms/inter" },
+      { "path": "assets/inter-latin-600-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "notice": "licenses/Inter-LICENSE.txt", "source": "https://github.com/rsms/inter" }
+    ],
+    "retainedNotices": ["licenses/Catalog-Apache.txt", "licenses/Template-MIT.txt", "NOTICE.txt", "licenses/Inter-LICENSE.txt", "LICENSE.txt"],
+    "redistributionNotes": "Preserve the MIT, supplied catalog and Inter notices. Both inline engravings are original MIT work."
+  }
+}

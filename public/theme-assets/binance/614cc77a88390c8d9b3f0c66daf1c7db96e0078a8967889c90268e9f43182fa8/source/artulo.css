@@ -1,0 +1,74 @@
+.site-theme-frame[data-site-theme="binance"] {
+  --site-background: #fff; --site-surface: #f5f5f5; --site-ink: #1e2026; --site-muted: #515760;
+  --site-action: #f0b90b; --site-action-ink: #1e2026; --site-rule: #d4d7dc;
+  --site-font: BinancePlex, Arial, sans-serif; --site-display: var(--site-font);
+  --site-gutter: clamp(1rem,4vw,4rem); --site-section-gap: clamp(1.5rem,3vw,3rem);
+  --background: var(--site-background); --foreground: var(--site-ink); --muted: var(--site-surface); --muted-foreground: var(--site-muted);
+  --card: var(--site-surface); --card-foreground: var(--site-ink); --secondary: var(--site-surface); --secondary-foreground: var(--site-ink);
+  --primary: var(--site-action); --primary-foreground: var(--site-action-ink); --action: var(--site-action); --action-foreground: var(--site-action-ink);
+  --border: var(--site-rule); --input: var(--site-rule); --ring: var(--site-ink); --font-sans: var(--site-font); --font-display: var(--site-font); --radius: .5rem;
+  font-variant-numeric: tabular-nums; line-height: 1.5;
+}
+.site-theme-frame[data-site-theme="binance"][data-appearance="dark"] { --site-background:#15161a; --site-surface:#222126; --site-ink:#fff; --site-muted:#c4c9d1; --site-rule:#555960; }
+@media (prefers-color-scheme:dark) {
+  .site-theme-frame[data-site-theme="binance"][data-appearance="system"] { --site-background:#15161a; --site-surface:#222126; --site-ink:#fff; --site-muted:#c4c9d1; --site-rule:#555960; }
+}
+.site-theme-frame[data-site-theme="binance"] :is(a,button,select,input,summary):focus-visible { outline:.1875rem solid var(--site-ink); outline-offset:.1875rem; }
+.site-theme-frame[data-site-theme="binance"] a:hover { color:inherit; text-decoration:underline; }
+.site-theme-frame[data-site-theme="binance"] .site-theme-header { border-top:.3125rem solid var(--site-action); padding:0; }
+.site-theme-frame[data-site-theme="binance"] .site-theme-header > header { position:static; padding:0 var(--site-gutter); background:var(--site-background); color:var(--site-ink); border:0; box-shadow:none; }
+.site-theme-frame[data-site-theme="binance"] .header-inner { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem; padding:0; }
+.site-theme-frame[data-site-theme="binance"] .header-inner nav { margin:0; }
+.site-theme-frame[data-site-theme="binance"] .header-inner nav a[aria-current] { box-shadow:inset 0 -.25rem var(--site-action); font-weight:700; text-decoration:none; }
+.site-theme-frame[data-site-theme="binance"] .connect-link { background:var(--site-action); color:var(--site-action-ink); border-radius:4rem; }
+.site-theme-frame[data-site-theme="binance"] .site-theme-controls { display:flex; flex-wrap:wrap; align-items:end; gap:.75rem 2rem; padding:1rem var(--site-gutter); background:var(--site-surface); }
+.site-theme-frame[data-site-theme="binance"] .site-theme-current { margin:0; align-items:center; min-height:2.75rem; }
+.site-theme-frame[data-site-theme="binance"] .site-theme-control-actions { gap:.5rem; }
+.site-theme-frame[data-site-theme="binance"] .site-theme-control-actions :is(button,select) { background:var(--site-background); color:var(--site-ink); border-color:var(--site-muted); border-radius:.5rem; }
+.site-theme-frame[data-site-theme="binance"] .site-theme-main { display:grid; grid-template-columns:minmax(0,1fr); max-width:98rem; width:100%; padding:var(--site-section-gap) var(--site-gutter); gap:var(--site-section-gap); }
+.site-theme-frame[data-site-theme="binance"] .site-theme-hero { grid-column:1/-1; padding:0; border:0; }
+.site-theme-frame[data-site-theme="binance"] .site-theme-hero h1 { font:750 clamp(2.375rem,5vw,4.75rem)/1.04 var(--site-font); max-width:22ch; letter-spacing:-.05em; }
+.site-theme-frame[data-site-theme="binance"] h2 { font:700 clamp(1.5rem,2.4vw,2.375rem)/1.12 var(--site-font); letter-spacing:-.035em; }
+.site-theme-frame[data-site-theme="binance"] .site-theme-primary { min-width:0; }
+.site-theme-frame[data-site-theme="binance"] .site-theme-secondary { background:var(--site-surface); border-top:.25rem solid var(--site-action); padding:clamp(1rem,2.5vw,2.5rem); align-self:start; }
+.site-theme-frame[data-site-theme="binance"]:is([data-page="detail"],[data-page="setup"]) .site-theme-secondary { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr)); gap:1.5rem; align-items:start; }
+.site-theme-frame[data-site-theme="binance"] .home-hero { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); align-items:center; min-height:0; gap:2rem; padding:1rem 0; }
+.site-theme-frame[data-site-theme="binance"] .theme-wall { height:auto; min-height:0; margin:0; }
+.site-theme-frame[data-site-theme="binance"] .theme-wall-mask { position:static; mask:none; }
+.site-theme-frame[data-site-theme="binance"] .theme-wall-stage { position:static; transform:none; display:flex; align-items:center; gap:0; }
+.site-theme-frame[data-site-theme="binance"] .theme-wall-column { flex:1; margin:0; }
+.site-theme-frame[data-site-theme="binance"] .theme-wall-column:nth-child(2) { flex:1.7; margin:0; }
+.site-theme-frame[data-site-theme="binance"] .theme-wall-track { transform:none; animation:none; }
+.site-theme-frame[data-site-theme="binance"] .theme-wall-track img { margin:0; border-radius:.5rem; width:100%; height:auto; }
+.site-theme-frame[data-site-theme="binance"] .theme-wall-track img:not(:first-child) { display:none; }
+.site-theme-frame[data-site-theme="binance"] .lsp-section-intro { background:#222126; color:white; padding:1.75rem; margin:0; }
+.site-theme-frame[data-site-theme="binance"] .lsp-section-intro :is(h2,p) { color:white; }
+.site-theme-frame[data-site-theme="binance"] .lsp-section-intro .lsp-eyebrow { color:var(--site-action); }
+.site-theme-frame[data-site-theme="binance"] :is(.lsp-studies,.lustre-index,.lustre-connect) { padding:1.25rem 0; width:100%; }
+.site-theme-frame[data-site-theme="binance"] .lustre-editions { display:grid; gap:0; grid-template-columns:minmax(0,1fr); }
+.site-theme-frame[data-site-theme="binance"] .lustre-editions .lustre-edition { display:grid; grid-template-columns:minmax(9rem,1fr) minmax(0,3fr); align-items:center; gap:2rem; border-bottom:.0625rem solid var(--site-rule); padding:1.25rem 0; }
+.site-theme-frame[data-site-theme="binance"] .lustre-editions .lustre-edition .lsp-work-open { order:0; }
+.site-theme-frame[data-site-theme="binance"] [role="search"] { background:var(--site-surface); padding:1rem; border-bottom:.1875rem solid var(--site-action); }
+.site-theme-frame[data-site-theme="binance"] .quick-start-clients { min-width:0; }
+.site-theme-frame[data-site-theme="binance"] .quick-start-clients > div { display:flex; flex-wrap:wrap; gap:.5rem; }
+.site-theme-frame[data-site-theme="binance"] pre { max-width:100%; overflow:auto; background:#222126; color:white; padding:1rem; border-radius:.5rem; }
+.site-theme-frame[data-site-theme="binance"] .site-theme-footer { --site-ink:white; --site-muted:#d8d8da; background:#222126; color:white; padding:2rem var(--site-gutter); }
+.site-theme-frame[data-site-theme="binance"] .site-theme-footer > footer { background:transparent; color:white; padding:0; }
+.site-theme-frame[data-site-theme="binance"] .footer-top { display:grid; grid-template-columns:2fr repeat(3,1fr); gap:1.25rem; }
+.site-theme-frame[data-site-theme="binance"] .footer-top nav { display:block; }
+.site-theme-frame[data-site-theme="binance"] .footer-top h2 { font-size:1rem; color:var(--site-action); }
+.site-theme-frame[data-site-theme="binance"] .site-theme-footer a { color:white; display:inline-flex; align-items:center; min-height:2.75rem; }
+@media (min-width:68rem) {
+  .site-theme-frame[data-site-theme="binance"]:is([data-page="docs"],[data-page="resources"]) .site-theme-main:has(.site-theme-secondary) { grid-template-columns:minmax(0,3fr) minmax(16rem,1fr); }
+  .site-theme-frame[data-site-theme="binance"][data-page="setup"] .migration-setup { display:grid; grid-template-columns:minmax(12rem,1fr) minmax(0,3fr); gap:1rem 2rem; }
+  .site-theme-frame[data-site-theme="binance"][data-page="setup"] .quick-start-clients { grid-row:1/span 5; }
+  .site-theme-frame[data-site-theme="binance"][data-page="setup"] .quick-start-clients > div { flex-direction:column; }
+}
+@media (max-width:60rem) {
+  .site-theme-frame[data-site-theme="binance"] .header-inner :is(.desktop-navigation,.header-actions) { display:none; }
+  .site-theme-frame[data-site-theme="binance"] .mobile-menu { display:block; margin-left:auto; }
+  .site-theme-frame[data-site-theme="binance"] .mobile-menu summary { width:max-content; margin-left:auto; min-height:2.75rem; }
+  .site-theme-frame[data-site-theme="binance"] .mobile-menu[open] { flex:1 0 100%; }
+  .site-theme-frame[data-site-theme="binance"] .mobile-menu[open] nav { position:static; display:grid; width:100%; background:var(--site-surface); }
+  .site-theme-frame[data-site-theme="binance"] :is(.home-hero,.footer-top,.lustre-index,.lustre-connect,.lsp-section-intro),.site-theme-frame[data-site-theme="binance"] .lustre-editions .lustre-edition { grid-template-columns:minmax(0,1fr); gap:1rem; }
+}

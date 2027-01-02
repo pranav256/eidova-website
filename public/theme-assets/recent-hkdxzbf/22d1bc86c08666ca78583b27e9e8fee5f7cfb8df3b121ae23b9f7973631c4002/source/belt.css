@@ -1,0 +1,34 @@
+/* Hallmark · theme: Moving Index · shape: register · nav: airport signs · footer: return · signature: slatted conveyor */
+/* Critique: keep a legible text record beside the shell colours and a direct way back from empty results. */
+:root{--ink:#101418;--grey:#475159;--steel:#b8c6cc;--belt:#343b43;--charcoal:#151920;--paper:#fffdf2;--mist:#e0e5f7;--rail:#858d98;--face:Inter,Arial,sans-serif;--gutter:clamp(1rem,4.8vw,5rem);--blue-light:#8bbfff;--blue-low:#101c91;--red:#d23624;--red-light:#ff986d;--red-low:#731710;--green:#14866a;--green-light:#8ee2af;--green-low:#093936}
+*{box-sizing:border-box}html,body{overflow-x:clip}
+body{max-width:96rem;margin:0 auto;background:var(--bg);color:var(--ink);font:1rem/1.45 var(--face)}
+header,footer,.line,nav{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;align-items:center;justify-content:space-between}
+header,footer{padding:.85rem var(--gutter);background:var(--panel);border-block:.0625rem solid var(--rail)}
+a,button,select{cursor:pointer;color:inherit;text-underline-offset:.28rem;min-height:2.85rem;font:inherit}
+a{display:inline-flex;align-items:center}button,select{border:.0625rem solid var(--grey);background:var(--panel);padding:.7rem 1rem;border-radius:.3rem}
+.wordmark{font-weight:700;letter-spacing:-.05em;font-size:1.4rem;gap:.8rem;text-decoration:none}.wordmark svg{width:2.4rem;fill:var(--tint)}
+:focus-visible{outline:.2rem solid var(--tint);outline-offset:.23rem}
+h1,h2,p,figure{margin:0;overflow-wrap:break-word;min-width:0}
+h1,h2{font-weight:500;letter-spacing:-.065em;line-height:.99}h1{font-size:clamp(3.6rem,7.8vw,8.5rem);max-width:9ch}h2{font-size:clamp(2rem,4vw,3.7rem)}
+p{margin-top:1rem;max-width:43ch}.intro{font-size:1.15rem;color:var(--grey)}
+#search{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
+.finder{padding:var(--gutter)}form{display:grid;gap:1.3rem 1rem;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:2rem}
+label{font-weight:600}select{width:100%;display:block;font-weight:400;margin-top:.4rem}
+form button:first-of-type,#keep{background:var(--tint);color:var(--panel);border-color:var(--tint)}
+button:active{box-shadow:inset 0 0 0 .16rem var(--rail)}form button:hover,#keep:hover,#clear:hover{background:var(--ink);color:var(--panel)}
+figure{align-self:stretch;display:grid;align-content:end;justify-items:stretch;background:radial-gradient(ellipse at 45% 27%,var(--panel),var(--steel));overflow:clip}
+#case{width:100%;display:block;--case:var(--tint);--highlight:var(--blue-light);--low:var(--blue-low)}
+#case[data-colour=Red]{--case:var(--red);--highlight:var(--red-light);--low:var(--red-low)}#case[data-colour=Green]{--case:var(--green);--highlight:var(--green-light);--low:var(--green-low)}
+#case:not([data-type=Backpack]) .pack,#case:not([data-type=Holdall]) .holdall,#case:not([data-type=Suitcase]) .suitcase{display:none}
+figcaption{background:var(--charcoal);color:var(--text);padding:.8rem 1.6rem}
+#board,#ticket,#desk{padding:clamp(2rem,3.6vw,4rem) var(--gutter);border-top:.0625rem solid var(--rail)}
+#board:focus{outline-offset:-.25rem}.line{margin-bottom:1.8rem}#count{font-size:1.2rem;font-variant-numeric:tabular-nums}
+.columns,#matches button{display:grid;grid-template-columns:minmax(3rem,.5fr) minmax(0,1.6fr) minmax(0,1fr);align-items:center;gap:.9rem;text-align:left;padding:.9rem 1.2rem;width:100%;border-radius:0;overflow-wrap:anywhere}
+.columns{font-size:.95rem;color:var(--grey)}#matches button{border:0;border-top:.0625rem solid var(--rail);font-weight:500}#matches button:hover{background:var(--mist)}#matches button[aria-pressed=true]{background:var(--tint);color:var(--panel)}
+#matches button:focus-visible{outline-offset:-.25rem;outline-color:var(--ink)}#board a{margin-top:1rem}
+#ticket{background:var(--mist);display:grid;gap:1rem;justify-items:start;align-items:center;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+#desk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:1rem}#saved{font-weight:600;margin:0 0 1rem}
+[hidden],#ticket[hidden]{display:none}
+@media(max-width:55rem){#search,#desk,#ticket{grid-template-columns:minmax(0,1fr)}h1{max-width:none}.finder{padding-block:2rem}#case{width:min(100%,26rem);margin:auto}figure{background:linear-gradient(var(--mist),var(--panel))}form{margin-top:1.3rem}.columns,#matches button{padding-inline:.65rem;gap:.5rem}select,button{padding-inline:.6rem}}
+@media(max-width:23rem){form{grid-template-columns:minmax(0,1fr)}}

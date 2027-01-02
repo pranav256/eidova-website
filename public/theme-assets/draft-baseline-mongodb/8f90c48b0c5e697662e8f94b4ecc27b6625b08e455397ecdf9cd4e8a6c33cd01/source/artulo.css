@@ -1,0 +1,53 @@
+.site-theme-frame[data-site-theme='draft-baseline-mongodb']{
+ --site-background:#f5faf7;--site-surface:#fff;--site-ink:#001e2b;--site-muted:#3d4f58;--site-rule:#647982;--site-action:#00ed64;--site-action-ink:#001e2b;--signal:#00684a;
+ --site-font:'Euclid Circular A','Akzidenz-Grotesk Std',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;
+ --site-display:'MongoDB Value Serif','Times New Roman',Times,ui-serif,Georgia,serif;
+ --font-mono:'Source Code Pro',ui-monospace,'SF Mono','JetBrains Mono',Menlo,Monaco,Consolas,monospace;
+ --site-gutter:clamp(1rem,3vw,3rem);--site-section-gap:clamp(1.5rem,3vw,3.5rem);--lsp-gutter:0rem;--radius:.5rem;
+ --background:var(--site-background);--foreground:var(--site-ink);--card:var(--site-surface);--card-foreground:var(--site-ink);--primary:var(--site-action);--primary-foreground:var(--site-action-ink);--action:var(--primary);--action-foreground:var(--primary-foreground);--secondary:var(--card);--secondary-foreground:var(--foreground);--muted:var(--card);--muted-foreground:var(--site-muted);--accent:var(--card);--accent-foreground:var(--foreground);--border:var(--site-rule);--input:var(--card);--ring:var(--signal);--popover:var(--card);--popover-foreground:var(--foreground);--font-sans:var(--site-font);--font-display:var(--site-display)
+}
+.site-theme-frame[data-site-theme='draft-baseline-mongodb'][data-appearance=dark]{--site-background:#001e2b;--site-surface:#1c2d38;--site-ink:#fff;--site-muted:#b8c4c2;--site-rule:#687e88;--signal:#00ed64}
+@media(prefers-color-scheme:dark){.site-theme-frame[data-site-theme='draft-baseline-mongodb'][data-appearance=system]{--site-background:#001e2b;--site-surface:#1c2d38;--site-ink:#fff;--site-muted:#b8c4c2;--site-rule:#687e88;--signal:#00ed64}}
+.site-theme-frame[data-site-theme='draft-baseline-mongodb'] .site-theme-main{width:100%;min-width:0;max-width:92rem;grid-template-columns:minmax(0,1fr)}
+.site-theme-frame[data-site-theme='draft-baseline-mongodb'] .site-theme-header .header-inner{gap:1rem;flex-wrap:wrap}
+.site-theme-frame[data-site-theme='draft-baseline-mongodb'] .site-theme-header .header-actions{gap:.75rem;flex-wrap:wrap}
+.site-theme-frame[data-site-theme='draft-baseline-mongodb'] .site-theme-hero{max-width:none;padding-bottom:1.5rem;border-bottom:.0625rem solid var(--site-rule)}
+.site-theme-frame[data-site-theme='draft-baseline-mongodb'] .site-theme-hero h1{font:400 clamp(2.8rem,5.2vw,5.75rem)/1.05 var(--site-display);letter-spacing:-.03em}
+.site-theme-frame[data-site-theme='draft-baseline-mongodb'] .home-hero{grid-template-columns:minmax(0,1fr);gap:1.5rem;padding:0;min-height:0}
+.site-theme-frame[data-site-theme='draft-baseline-mongodb'] .home-hero .theme-wall{margin:0;width:100%;height:17rem;min-height:0;overflow:clip;border-radius:1rem}
+.site-theme-frame[data-site-theme='draft-baseline-mongodb'] .home-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:.75rem;background:var(--site-surface);border-radius:1rem;padding:1.25rem;border:0}
+.site-theme-frame[data-site-theme='draft-baseline-mongodb'] .home-stats>div{border:0;padding:0}
+.site-theme-frame[data-site-theme='draft-baseline-mongodb'] .home-stats dd{font:400 clamp(2rem,3vw,3rem)/1.15 var(--font-mono);color:var(--signal)}
+.site-theme-frame[data-site-theme='draft-baseline-mongodb'] :is(.site-theme-controls,.site-theme-control-actions){display:flex;flex-wrap:wrap;align-items:center;gap:.75rem}
+.site-theme-frame[data-site-theme='draft-baseline-mongodb'] :is(.site-theme-button,.od-button,.migration-link,.connect-link){min-height:2.75rem;height:auto;white-space:normal;border-radius:.25rem}
+.site-theme-frame[data-site-theme='draft-baseline-mongodb'] .site-theme-secondary{background:var(--site-surface);padding:1.25rem;border-radius:1rem}
+.site-theme-frame[data-site-theme='draft-baseline-mongodb'] .docs-layout{grid-template-columns:minmax(0,1fr);gap:2rem}
+.site-theme-frame[data-site-theme='draft-baseline-mongodb'] .docs-navigation{display:flex;flex-wrap:wrap;gap:1rem;position:static;align-items:center;padding-block:1rem;border-bottom:.0625rem solid var(--site-rule)}
+.site-theme-frame[data-site-theme='draft-baseline-mongodb'] .footer-top{grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));gap:1.5rem}
+.site-theme-frame[data-site-theme='draft-baseline-mongodb'] .footer-statement{grid-column:1/-1;font:400 2rem/1.15 var(--site-display)}
+.site-theme-frame[data-site-theme='draft-baseline-mongodb'] :focus-visible{outline:.18rem solid var(--site-ink);outline-offset:.2rem}
+@media(min-width:68rem){
+ .site-theme-frame[data-site-theme='draft-baseline-mongodb'] .site-theme-header>header{position:static}
+ .site-theme-frame[data-site-theme='draft-baseline-mongodb'] .site-theme-header nav a[aria-current=page]{background:var(--primary);color:var(--primary-foreground)}
+ .site-theme-frame[data-site-theme='draft-baseline-mongodb'] [aria-label='Theme catalog']>ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr))}
+ .site-theme-frame[data-site-theme='draft-baseline-mongodb']:is([data-page=setup],[data-page=theme-detail],[data-page=resources]) .site-theme-main{grid-template-columns:minmax(0,2fr) minmax(15rem,1fr);align-items:start}
+ .site-theme-frame[data-site-theme='draft-baseline-mongodb'] .site-theme-hero{grid-column:1/-1}
+}
+@media(min-width:80rem){.site-theme-frame[data-site-theme='draft-baseline-mongodb'] .home-hero{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}.site-theme-frame[data-site-theme='draft-baseline-mongodb'] .home-hero .theme-wall{height:28rem}}
+@media(max-width:48rem){
+ .site-theme-frame[data-site-theme='draft-baseline-mongodb'] .header-inner :is(.desktop-navigation,.header-actions){display:none}
+ .site-theme-frame[data-site-theme='draft-baseline-mongodb'] .header-inner .mobile-menu{display:block;margin-left:auto}
+ .site-theme-frame[data-site-theme='draft-baseline-mongodb'] .mobile-menu summary{display:flex;align-items:center;justify-content:center;min-height:2.75rem;cursor:pointer}
+ .site-theme-frame[data-site-theme='draft-baseline-mongodb'] .mobile-menu[open]{flex-basis:100%}
+ .site-theme-frame[data-site-theme='draft-baseline-mongodb'] .mobile-menu[open] nav{position:static;display:grid;width:100%}
+}
+
+.site-theme-frame[data-site-theme='draft-baseline-mongodb'][data-page='detail'] > .site-theme-main { grid-template-columns:minmax(0,1fr); align-items:start }
+.site-theme-frame[data-site-theme='draft-baseline-mongodb'][data-page='detail'] > .site-theme-main:has(> .site-theme-secondary) > .site-theme-hero { padding:1.5rem; border-bottom:.15rem solid var(--signal) }
+.site-theme-frame[data-site-theme='draft-baseline-mongodb'][data-page='detail'] > .site-theme-main:has(> .site-theme-secondary) > .site-theme-secondary { padding:1.25rem; background:var(--site-surface); border-radius:1rem }
+@media (min-width:52rem) {
+  .site-theme-frame[data-site-theme='draft-baseline-mongodb'][data-page='detail'] > .site-theme-main:has(> .site-theme-secondary) { grid-template-columns:minmax(0,2fr) minmax(16rem,.8fr) }
+  .site-theme-frame[data-site-theme='draft-baseline-mongodb'][data-page='detail'] > .site-theme-main:has(> .site-theme-secondary) > .site-theme-hero { grid-column:1/-1; grid-row:1 }
+  .site-theme-frame[data-site-theme='draft-baseline-mongodb'][data-page='detail'] > .site-theme-main:has(> .site-theme-secondary) > .site-theme-primary { grid-column:1; grid-row:2 }
+  .site-theme-frame[data-site-theme='draft-baseline-mongodb'][data-page='detail'] > .site-theme-main:has(> .site-theme-secondary) > .site-theme-secondary { grid-column:2; grid-row:2 }
+}

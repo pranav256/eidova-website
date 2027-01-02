@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "mistral-ai",
+  "title": "Mistral AI",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Sun Yard",
+    "audience": "Balcony gardeners planning their first planter boxes",
+    "purpose": "Compare the material needs and example costs of three planter lengths.",
+    "primaryAction": "Choose box size and quantity to calculate a shopping list."
+  },
+  "design": {
+    "summary": "A sunny planter illustration changes width beside a compact materials calculator. Large regular lettering, orange timber and ivory paper keep the page close to a printed garden manual.",
+    "composition": [
+      "A broad heading faces a short introduction.",
+      "The garden scene abuts the calculator above a ruled price list and two planting notes.",
+      "Artulo divides its opening into a two-row grid and makes the first catalog item double width."
+    ],
+    "typography": {
+      "body": "Regular Arial with a system sans fallback",
+      "display": "Billboard scale Arial with close tracking and a single line height"
+    },
+    "palette": {
+      "ivory": "#fffaeb",
+      "parchment": "#fff0c2",
+      "orange": "#fa520f",
+      "ink": "#1f1f1f",
+      "muted": "#3d3d3d"
+    },
+    "materials": [
+      "Warm ivory paper",
+      "Bright timber boards",
+      "Golden afternoon shadows"
+    ],
+    "useCases": [
+      "Garden planning",
+      "Material calculators",
+      "Illustrated product configurators"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Sun Yard | Balcony planter planner"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 838,
+      "sha256": "097741f88093e613256e1e12aeb830b8cf48dccdf994a22f0af8f216a7a6a7e6",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1131,
+      "sha256": "a933d1b43dcf8231562e6053c3a662aad8bc476eb538cf2611b36f62719b56a9",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 692,
+      "sha256": "644e7ae5add2be626ca1a73210466040c9192365ed53ea5aaa68aea54c841cda",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 594,
+      "sha256": "3e00f3e3287dd8b47d61654d8600ba5e7b4c9f776f66ebecf848cf87167917fb",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 6080,
+      "sha256": "bc2aeded16be7d50ae726d37cc351c4844465381334fa6cd33d938336112e464",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 5827,
+      "sha256": "7dbe618fd907d22ef3516558aa5adbfad0a60662faaa4d6b0a28113f981a9fbf",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2487,
+      "sha256": "91551194c505a5d386e293c5b8b08c9892b959ca6b6c2888c37964d9ce55736a",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 7688,
+      "sha256": "549033b3bf8650bc362cc710b140733b510ca03fc5d54faa9baffaee093110c8",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 1320,
+      "sha256": "4e1ce8ed4d9aa93c6be6857ac5486081624430676b77bd3ecbda5d9fe9bc3050",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 3832,
+      "sha256": "7a233c684f6d8a9d48eca288e67556764a93b7f62c98e735e23ad1b236db3566",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original planner and graphics",
+    "license": "MIT for original work, retained terms in original/LICENSE for tokens",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "upstream": [
+      {
+        "source": "OpenDesign bundled Mistral AI design system",
+        "license": "Apache-2.0-labelled bundled terms with modified sections 6 and 9",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "original/LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "The token sheet and license are byte-identical to the local bundled sources."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "original/LICENSE",
+      "LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Preserve the bundled license and notices. The planter, flowers and Sun Yard mark are original vector illustrations."
+  },
+  "revision": "9b1d0e6da2869c6e94a2e7b232f89ea41fb3a08188199f567005e5adbb4a1895",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 14516,
+    "sha256": "b4fbd14508dadafdebef60dfc8abf681594ea03d0284f8270baea0166b4c247e",
+    "mimeType": "application/gzip"
+  }
+}

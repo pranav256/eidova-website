@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Folded Apron | Pears in black tea</title>
+  <link rel="stylesheet" href="issue.css">
+  <script src="kitchen.js" defer></script>
+</head>
+<body id="top">
+  <header>
+    <span>Autumn issue · 04</span>
+    <strong>Folded Apron</strong>
+    <a href="#kitchen">Jump to recipe ↓</a>
+  </header>
+  <main>
+    <article>
+      <div class="cover">
+        <h1>Pears in <em>black tea</em></h1>
+        <img src="pear-study.svg" width="640" height="640" alt="An ochre pear beside a cut half with glossy seeds and two dark leaves, drawn in fine copper lines.">
+        <div class="lede">
+          <p>Let hot tea stain the pears, then chill them in the syrup.</p>
+          <dl>
+            <div><dt>Prep</dt><dd>10 min</dd></div>
+            <div><dt>Cook</dt><dd>25 min</dd></div>
+            <div><dt>Chill</dt><dd>1 hour</dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="spread" id="kitchen">
+        <section aria-labelledby="list-heading">
+          <h2 id="list-heading">Ingredients</h2>
+          <div class="portions">
+            <label for="serves">Servings</label>
+            <select id="serves" disabled>
+              <option value="2">2 people</option>
+              <option value="4" selected>4 people</option>
+              <option value="6">6 people</option>
+              <option value="8">8 people</option>
+            </select>
+          </div>
+          <ul>
+            <li><label><input type="checkbox"><span><b>4</b> firm pears</span></label></li>
+            <li><label><input type="checkbox"><span><b>800</b> ml water</span></label></li>
+            <li><label><input type="checkbox"><span><b>8</b> g loose black tea</span></label></li>
+            <li><label><input type="checkbox"><span><b>120</b> g caster sugar</span></label></li>
+            <li><label><input type="checkbox"><span><b>4</b> strips of orange peel</span></label></li>
+            <li><label><input type="checkbox"><span><b>200</b> g thick yogurt</span></label></li>
+          </ul>
+          <div class="progress" hidden>
+            <output id="count"></output>
+            <button type="button" disabled>Clear checks</button>
+          </div>
+        </section>
+        <section aria-labelledby="method-heading">
+          <h2 id="method-heading">At the stove</h2>
+          <ol>
+            <li><h3>Brew the tea</h3><p>Use a pan just wide enough to hold the pears on their sides. Bring the water to a boil, take it off the heat and add the leaves. Steep for four minutes and strain the tea back into the pan.</p></li>
+            <li><h3>Poach the fruit</h3><p>Stir in the sugar and orange peel. Peel the pears, keeping the stems, and lower them into the liquid. Cover and simmer gently for 18 to 22 minutes. Turn them halfway through. A skewer should slide easily into the widest part.</p></li>
+            <li><h3>Cool and serve</h3><p>Transfer the pears and syrup to a shallow dish. Refrigerate for an hour, turning once for an even stain. Spoon yogurt onto each plate, nestle a pear in the middle and pour over a little cold syrup.</p></li>
+          </ol>
+        </section>
+      </div>
+      <aside aria-labelledby="season">
+        <h2 id="season">A note on ripeness</h2>
+        <p>Choose pears that give just slightly at the neck. A very soft pear can collapse before the tea reaches the center. Save those for breakfast, sliced over toast with the last spoonful of yogurt.</p>
+      </aside>
+    </article>
+  </main>
+  <footer><em>Folded Apron</em><span>One dessert each season</span><a href="#top">Back to the cover ↑</a></footer>
+</body>
+</html>

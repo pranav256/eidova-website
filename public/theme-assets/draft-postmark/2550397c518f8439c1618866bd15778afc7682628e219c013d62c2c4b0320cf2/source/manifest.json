@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-postmark",
+  "title": "Artulo Postmark · Chain & Rod",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Chain & Rod",
+    "audience": "Local historians and readers of older land records",
+    "purpose": "Translate lengths in links, rods, chains or furlongs to metres and compare the results.",
+    "primaryAction": "Enter a survey measurement and add it to the comparison list."
+  },
+  "design": {
+    "summary": "A narrow perforated notebook pairs a live metric reading with violet engravings of the places in three sample records.",
+    "composition": [
+      "The distance and unit share one writing line above a large figure in metres. Ruled entries below keep the converted readings in order.",
+      "Each sample changes both the measurements and the stamp. A unit guide explains how the four lengths relate to one another.",
+      "The editorial adapter bounds the site in a single ruled sheet, frames the home wall like a stamp and alternates the placement of art beside catalog descriptions. The secondary material occupies a tinted note at the foot of the sheet."
+    ],
+    "typography": {
+      "body": "Inter regular with tabular figures",
+      "display": "Inter medium with close tracking"
+    },
+    "palette": {
+      "background": "#e9e5e4",
+      "surface": "#fffdf9",
+      "ink": "#343039",
+      "muted": "#6b606d",
+      "rule": "#a79aaa",
+      "action": "#675174",
+      "action-ink": "#fffcff"
+    },
+    "materials": [
+      "Perforated paper",
+      "Violet engraving",
+      "Dashed ledger rules"
+    ],
+    "useCases": [
+      "Survey records",
+      "Land history",
+      "Classroom measurement activities"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Chain and Rod | Old survey lengths"
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original work",
+    "license": "MIT for original work. Inter is OFL-1.1. Retained files keep their supplied notices.",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/draft-postmark",
+        "license": "MIT",
+        "files": [
+          "fonts.css",
+          "tokens.css"
+        ],
+        "notices": [
+          "LICENSE.txt",
+          "NOTICE.txt",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/Template-MIT.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/original/LICENSE",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt"
+        ],
+        "note": "Postmark by Pranav supplied the two palette rules and local Inter declarations. Its recorded reference is James Clements Personal Site, zpouyfj. The engraved stamps and the fictional survey samples are original."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-postmark/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-postmark/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-postmark/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/Template-MIT.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt"
+    ],
+    "redistributionNotes": "Keep all supplied credits and notices with the source."
+  },
+  "files": [
+    "DESIGN.md",
+    "LICENSE.txt",
+    "NOTICE.txt",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "artulo.css",
+    "fonts.css",
+    "index.html",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/Template-MIT.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "script.js",
+    "styles.css",
+    "tokens.css"
+  ]
+}

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Poster Exchange | Three nights at the docks</title>
+  <meta name="description" content="Explore three prints from a fictional waterfront festival. Compare print techniques and keep your favorite editions together for this visit.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body class="theme-kit" data-design="poster-exchange" id="top">
+  <header>
+    <h1><svg width="40" height="40" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><path d="M2 2h36v8H18l20 20v8h-8L10 18v20H2Z"/><path d="M24 14h14v14Z"/></svg>Poster Exchange</h1>
+    <nav aria-label="Exhibition"><a href="#editions">Print index</a><a href="#collection">Collection (<span id="count">0</span>)</a></nav>
+  </header>
+  <main>
+    <section class="show" aria-labelledby="exhibition">
+      <div class="strip"><h2 id="exhibition">Three nights at the docks</h2><span id="number">Edition 01 / 03</span></div>
+      <div class="print water" role="img" aria-label="High Water. Acid yellow type meets a rising blue tide of interlocking contour lines.">
+        <svg viewBox="0 0 1200 540" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <path id="wake" d="M-86 432Q160 256 373 421T773 269Q899-81 1208 111" fill="none" stroke="currentColor" stroke-width="4"/>
+            <g id="tide"><use href="#wake"/><use href="#wake" y="11"/><use href="#wake" y="22"/><use href="#wake" y="33"/><use href="#wake" y="44"/><use href="#wake" y="55"/></g>
+            <pattern id="screen" width="6" height="6" patternUnits="userSpaceOnUse"><circle r="1" cx="3" cy="3" fill="currentColor"/></pattern>
+          </defs>
+          <circle cx="973" cy="147" r="260" fill="url(#screen)"/>
+          <circle cx="975" cy="142" r="80" fill="currentColor"/>
+          <use href="#tide"/><use href="#tide" y="66"/><use href="#tide" y="132"/><use href="#tide" y="198"/><use href="#tide" y="264"/><use href="#tide" y="330"/><use href="#tide" y="396"/>
+        </svg>
+        <b>High <br>Water</b><span>01<br>Pier A</span>
+      </div>
+      <div class="print citrus" role="img" aria-label="Bitter Orange. Two red halves with radiating cream segments flank a green oval title." hidden>
+        <svg viewBox="0 0 1200 540" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <path id="slice" d="M0 0 209-121A242 242 0 0 1 209 121Z" fill="var(--px-art-red)" stroke="var(--px-art-stock)" stroke-width="13"/>
+            <g id="fruit">
+              <circle r="267" fill="var(--px-art-red)"/><circle r="248" fill="var(--px-art-stock)"/>
+              <use href="#slice"/><use href="#slice" transform="rotate(60)"/><use href="#slice" transform="rotate(120)"/><use href="#slice" transform="rotate(180)"/><use href="#slice" transform="rotate(240)"/><use href="#slice" transform="rotate(300)"/>
+              <circle r="26" fill="var(--px-art-stock)"/>
+            </g>
+          </defs>
+          <use href="#fruit" transform="translate(92 352) rotate(-8) scale(1.28)"/>
+          <use href="#fruit" transform="translate(1110 166) rotate(9) scale(1.25)"/>
+          <path fill="var(--px-art-green)" d="M259 18Q416 7 492 97Q351 139 259 18ZM945 533Q832 524 743 433Q923 404 945 533Z"/>
+        </svg>
+        <b>Bitter <br>Orange</b><span>Market Hall · 02</span>
+      </div>
+      <div class="print cut" role="img" aria-label="Last Cut. Pink film strips and black perforations run diagonally past a two-line cinema title." hidden>
+        <svg viewBox="0 0 1200 540" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs><pattern id="holes" width="45" height="40" patternUnits="userSpaceOnUse"><rect x="7" y="7" width="30" height="24" fill="var(--px-art-carbon)"/></pattern>
+            <g id="film"><path fill="currentColor" d="M0 0h1440v194H0Z"/><path fill="url(#holes)" d="M0 0h1440v40H0Z"/><path fill="var(--px-art-carbon)" d="M0 53h1440v100H0Z"/><path d="M0 103h1440" fill="none" stroke="currentColor" stroke-width="99" stroke-dasharray="4 124"/></g>
+          </defs>
+          <use href="#film" transform="translate(-240 425) rotate(-32)"/>
+          <use href="#film" transform="translate(447 631) rotate(-42)"/>
+        </svg>
+        <b>Last <br>Cut</b><span>03 / Shed Cinema</span>
+      </div>
+      <div class="caption">
+        <div aria-live="polite" aria-atomic="true"><h2 id="title" tabindex="-1">High Water</h2><p id="description">Pier A · An open-air concert. Parallel lines climb through the last note and spill across the paper.</p></div>
+        <div class="controls"><button id="prev" disabled>Previous print</button><button id="next">Next print</button><button id="save" aria-pressed="false">Collect print</button></div>
+      </div>
+      <p role="status" id="feedback"></p>
+    </section>
+    <section id="editions" aria-labelledby="index-title">
+      <h2 id="index-title">Print index</h2>
+      <div class="index">
+        <button aria-pressed="true"><span class="proof" aria-hidden="true"></span>01 &nbsp; High Water</button>
+        <button aria-pressed="false"><span class="proof" aria-hidden="true"></span>02 &nbsp; Bitter Orange</button>
+        <button aria-pressed="false"><span class="proof" aria-hidden="true"></span>03 &nbsp; Last Cut</button>
+      </div>
+      <details><summary>About the series</summary><p>For an imaginary festival on a working waterfront, three buildings became venues for a night. Each new print borrows a shape from the evening it announces. The inks stay the same when the gallery lights change.</p></details>
+    </section>
+    <section id="collection" aria-labelledby="collection-title">
+      <div><h2 id="collection-title" tabindex="-1">Your collection</h2><p>Reloading or closing this page clears the collection.</p></div>
+      <div><p id="empty">Choose a print and press Collect print to keep it here.</p><ul id="saved"></ul></div>
+    </section>
+  </main>
+  <footer>Poster Exchange · Dock series <a href="#top">Back to exhibition ↑</a></footer>
+</body>
+</html>

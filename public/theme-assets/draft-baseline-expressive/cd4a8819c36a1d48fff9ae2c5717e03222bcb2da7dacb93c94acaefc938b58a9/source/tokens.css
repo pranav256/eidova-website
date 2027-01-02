@@ -1,0 +1,63 @@
+/* design-systems/expressive/tokens.css
+ * Structured token bindings for Expressive.
+ * expressive design language with vibrant accents, roomy sections, and characterful cards.
+ */
+
+:root {
+  --bg: #fbf8ff;
+  --surface: #ffffff;
+  --surface-warm: #efe8ff;
+  --fg: #1f1730;
+  --fg-2: #4d425f;
+  --muted: #776b88;
+  --meta: #7c3aed;
+  --border: #ded4ee;
+  --border-soft: #efe8f7;
+  --accent: #7c3aed;
+  --accent-on: #ffffff;
+  --accent-hover: color-mix(in oklab, var(--accent), black 8%);
+  --accent-active: color-mix(in oklab, var(--accent), black 14%);
+  --success: #16a34a;
+  --warn: #f59e0b;
+  --danger: #ef4444;
+  --font-display: Inter, system-ui, sans-serif;
+  --font-body: Inter, system-ui, sans-serif;
+  --font-mono: "SF Mono", ui-monospace, Menlo, monospace;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2.25rem;
+  --text-3xl: 3.375rem;
+  --text-4xl: 4.75rem;
+  --leading-body: 1.52;
+  --leading-tight: 1.06;
+  --tracking-display: -0.025em;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --section-y-desktop: 6rem;
+  --section-y-tablet: 4.25rem;
+  --section-y-phone: 3rem;
+  --radius-sm: 0.625rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --radius-pill: 624.9375rem;
+  --elev-flat: none;
+  --elev-ring: 0 0 0 0.0625rem var(--border);
+  --elev-raised: 0 1.375rem 3.625rem rgba(87, 49, 139, 0.13);
+  --focus-ring: 0 0 0 0.25rem rgba(124, 58, 237, 0.24);
+  --motion-fast: 150ms;
+  --motion-base: 240ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --container-max: 73.75rem;
+  --container-gutter-desktop: 2.25rem;
+  --container-gutter-tablet: 1.5rem;
+  --container-gutter-phone: 1rem;
+}

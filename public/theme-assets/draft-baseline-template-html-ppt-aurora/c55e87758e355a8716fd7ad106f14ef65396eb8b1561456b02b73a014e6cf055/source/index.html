@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en" data-mode="dark" class="au-components">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Moving Ground | Plate boundary lab</title>
+  <meta name="description" content="Explore three plate boundaries, step through the changes and pin diagrams to compare in a field notebook.">
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="crust.css">
+  <script defer src="plates.js"></script>
+</head>
+<body>
+  <header><a href="#lab" class="brand"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M2 33L15 17L22 24L33 7L42 21M2 41L15 25L22 32L33 15L42 29"/></svg>Moving Ground</a>
+    <a href="#notes">Field notebook <span id="count">(0)</span></a><button id="day" aria-pressed="false">Daylight</button>
+  </header>
+  <main>
+    <section id="lab">
+      <aside>
+        <h1>Where plates meet</h1><p class="intro">Move the plates and compare the landforms they make.</p>
+        <nav aria-label="Boundary models">
+          <button aria-pressed="true">Collision</button><button aria-pressed="false">Spreading</button><button aria-pressed="false">Sliding</button>
+        </nav>
+      </aside>
+      <div class="screen">
+        <div class="line"><h2 id="model">Continents collide</h2><span id="stage">Stage 1 of 4</span></div>
+        <figure>
+          <svg viewBox="0 0 780 324" id="diagram" role="img" aria-label="Two continents pressing toward a mountain belt">
+            <g class="mountains">
+              <path class="core" d="M0 195H780V324H0Z"/>
+              <path class="far" d="M0 144L71 109L137 140L269 65L315 101L377 42L467 97L540 81L620 141L709 100L780 146V195H0Z"/>
+              <g class="fold">
+                <path class="rock" d="M0 150H135L237 108L284 122L340 65L369 91L416 20L483 117L535 100L636 151H780V324H0Z"/>
+                <path class="slate" d="M0 188Q154 203 215 164Q241 148 300 161T398 116Q446 83 498 147T780 197V324H0Z"/>
+                <path class="core" d="M0 245Q104 270 220 219T369 203Q427 145 480 204T780 254V324H0Z"/>
+                <path class="snow" d="M376 80L416 20L458 80L426 61L412 77L401 63Z"/>
+                <path class="thread" d="M0 213Q138 253 243 193T368 168Q435 112 490 181T780 227M0 290Q146 305 222 259T367 246Q424 194 490 247T780 289"/>
+              </g>
+              <path class="arrow" d="M55 86H200L175 66M200 86L175 106M725 86H580L605 66M580 86L605 106"/>
+            </g>
+            <g class="ridge" style="display:none">
+              <path class="sea" d="M0 44H780V324H0Z"/><path class="lava" d="M0 231L338 192L390 106L442 192L780 231V324H0Z"/>
+              <path class="rock west" d="M0 147L234 142L315 114L385 99L382 172L332 219L0 258Z"/>
+              <path class="rock east" d="M780 147L538 145L475 122L395 99L398 172L468 219L780 258Z"/>
+              <path class="arrow" d="M335 72H115L140 52M115 72L140 92M445 72H665L640 52M665 72L640 92"/>
+              <path class="thread" d="M390 294V206L372 224M390 206L408 224"/>
+            </g>
+            <g class="slip" style="display:none">
+              <g class="west"><path class="slate" d="M0-80H390V404H0Z"/><path class="stream" d="M-6 237Q117 239 186 170T390 152"/><path class="thread" d="M0 103L187 100L289 50L390 58M0 287L110 282L220 221L390 241"/></g>
+              <g class="east"><path class="rock" d="M390-80H780V404H390Z"/><path class="stream" d="M390 152Q512 156 559 124T790 132"/><path class="thread" d="M390 58L516 57L626 26L780 35M390 241L594 223L780 276"/></g>
+              <path class="fault" d="M390 0V324"/><path class="arrow" d="M322 243V76L300 101M322 76L344 101M458 76V243L436 218M458 243L480 218"/>
+            </g>
+          </svg>
+          <figcaption id="view">Side view of the crust</figcaption>
+        </figure>
+        <div class="tools"><button data-action id="advance">Move plates</button><button data-action id="pin">Pin diagram</button></div>
+        <p id="observation" aria-live="polite">The leading edges begin to buckle.</p>
+        <noscript>Enable JavaScript to step through the three models.</noscript>
+      </div>
+    </section>
+    <section id="notes"><div class="line"><h2>Field notebook</h2><a href="#lab">Explore models</a></div>
+      <p id="notice" role="status">Pin up to two stages to compare them here.</p><div id="pair"></div>
+    </section>
+    <section id="key"><h2>Read the diagrams</h2>
+      <div><p>Arrows show the direction the plates move. Collision and spreading show a cut through the crust. Sliding looks down on a stream crossing a fault.</p><p>The drawings exaggerate height and distance. Stages show a sequence of events without assigning a duration.</p></div>
+    </section>
+  </main>
+  <footer>Moving Ground<a href="#lab">Back to the lab</a></footer>
+</body>
+</html>

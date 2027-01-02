@@ -12,7 +12,7 @@ const pin = { buildId: 'explicit-test-build', indexRevision: index.revision, sel
 const candidate = (nextIndex = index, nextPin = pin) => candidateScenarios(nextIndex, ids, nextPin);
 test('a theme URL change cannot conceal an unchanged rendered theme or lost user field', () => {
   assert.doesNotThrow(() => assertObservation({ attributes: { 'data-site-theme': 'dithered' } }, { attribute: 'data-site-theme', value: 'dithered' }));
-  assert.throws(() => assertObservation({ attributes: { 'data-site-theme': 'eidova-default' } }, { attribute: 'data-site-theme', value: 'dithered' }));
+  assert.throws(() => assertObservation({ attributes: { 'data-site-theme': 'artulo-default' } }, { attribute: 'data-site-theme', value: 'dithered' }));
   const captures = new Map([['draft', 'An actual field note']]);
   assert.throws(() => assertObservation({ value: '' }, { kind: 'value', sameAs: 'draft' }, captures));
 });
@@ -44,11 +44,11 @@ test('candidate contract keeps unfinished sources and action-only timings from p
   assert.equal(config.expectedCandidateIdentity.buildId, pin.buildId);
   assert.equal(config.expectedCandidateIdentity.indexRevision, pin.indexRevision);
   const expectedRoutes = [
-    '/themes?q=dithered&theme=eidova-default&mode=light',
+    '/themes?q=dithered&theme=artulo-default&mode=light',
     '/themes?q=dithered&theme=dithered&mode=light',
     entries.find(entry => entry.id === 'dithered').previewUrl + '?theme=dithered',
   ];
-  for (const theme of ['eidova-default', 'artistic', 'doodle', 'dithered']) {
+  for (const theme of ['artulo-default', 'artistic', 'doodle', 'dithered']) {
     for (const path of ['/', '/themes', '/themes/dithered', '/docs']) {
       expectedRoutes.push(`${path}?theme=${theme}&mode=light`);
     }

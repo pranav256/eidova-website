@@ -1,0 +1,37 @@
+.theme-kit[data-design="matter-method"]{--background:#f6f5f0;--foreground:#202321;--card:#eeeee8;--card-foreground:#202321;--popover:#f6f5f0;--popover-foreground:#202321;--primary:#222824;--primary-foreground:#fafbf6;--secondary:#e1e4df;--secondary-foreground:#202321;--muted:#e6e8e1;--muted-foreground:#5a615b;--accent:#dce0d8;--accent-foreground:#202321;--border:#9aa399;--input:#fdfdf8;--ring:#526945;--destructive:#a22d25;--radius:.125rem;--font-sans:Inter,ui-sans-serif,system-ui,sans-serif;--mm-art-ground:#e4e8e1;--mm-metal-light:#f9faf5;--mm-metal-mid:#b7bfb8;--mm-metal-edge:#6a746c;color-scheme:light}
+.theme-kit[data-design="matter-method"][data-mode="dark"]{--background:#151a17;--foreground:#f0f2e9;--card:#202722;--card-foreground:#f0f2e9;--popover:#202722;--popover-foreground:#f0f2e9;--primary:#e4eade;--primary-foreground:#20271f;--secondary:#313a32;--secondary-foreground:#f0f2e9;--muted:#2c352e;--muted-foreground:#bec8bc;--accent:#3d493c;--accent-foreground:#f0f2e9;--border:#657261;--input:#121914;--ring:#c4d7ad;--destructive:#ffafa2;--mm-art-ground:#344038;--mm-metal-light:#667665;--mm-metal-mid:#344136;--mm-metal-edge:#0e1710;color-scheme:dark}
+.theme-kit[data-design="matter-method"] :where(.tk-card,.tk-dialog){position:relative;border:.0625rem solid var(--border);border-top:.25rem double var(--border);border-radius:1.25rem .125rem .125rem .125rem;box-shadow:.3rem .3rem 0 var(--muted)}
+.theme-kit[data-design="matter-method"] .tk-card::after{content:"";position:absolute;right:-.0625rem;top:-.25rem;width:1.25rem;height:1.25rem;background:linear-gradient(45deg,var(--mm-metal-edge),var(--mm-metal-light) 40%,var(--mm-metal-mid) 49%,var(--background) 51%);pointer-events:none}
+.theme-kit[data-design="matter-method"] .tk-card-footer{border-top:.25rem double var(--border);background:var(--muted)}
+.theme-kit[data-design="matter-method"] .tk-button{border-radius:.125rem;min-height:2.75rem;border:.0625rem solid var(--primary);box-shadow:inset 0 -.2rem 0 var(--mm-metal-edge);padding:.7rem 1.1rem;white-space:normal;overflow-wrap:anywhere;transition:background .15s,border-color .15s}
+.theme-kit[data-design="matter-method"] .tk-button[data-variant="secondary"]{border-color:var(--border);box-shadow:inset 0 -.18rem 0 var(--border)}
+.theme-kit[data-design="matter-method"] .tk-button[data-variant="quiet"]{border-color:transparent;box-shadow:none;text-decoration:underline;text-underline-offset:.3em}
+.theme-kit[data-design="matter-method"] .tk-button[data-variant="danger"]{border-color:var(--destructive);color:var(--background);box-shadow:none}
+.theme-kit[data-design="matter-method"] .tk-button:active:not(:disabled){transform:none;box-shadow:inset 0 .12rem 0 var(--mm-metal-edge)}
+.theme-kit[data-design="matter-method"] .tk-button:disabled{opacity:1;color:var(--muted-foreground);background:var(--muted);border:.0625rem dashed var(--border);box-shadow:none}
+.theme-kit[data-design="matter-method"] .tk-button[aria-pressed="true"]{background:var(--primary);color:var(--primary-foreground);border-color:var(--primary);text-decoration:underline;text-underline-offset:.3em;box-shadow:inset 0 -.2rem 0 var(--mm-metal-edge)}
+.theme-kit[data-design="matter-method"] :where(.tk-input,.tk-textarea,.tk-select){border-radius:.125rem;border:.0625rem solid var(--border);border-bottom:.2rem solid var(--border);box-shadow:inset .15rem .15rem 0 var(--muted);font-size:1rem}
+.theme-kit[data-design="matter-method"] :where(.tk-input,.tk-textarea,.tk-select):focus{box-shadow:inset 0 -.13rem 0 var(--ring)}
+.theme-kit[data-design="matter-method"] :where(.tk-input,.tk-textarea,.tk-select)[aria-invalid="true"]{border-color:var(--destructive);box-shadow:inset 0 -.13rem 0 var(--destructive)}
+.theme-kit[data-design="matter-method"] .tk-tabs{border-block:.25rem double var(--border);padding:.35rem;gap:.25rem}
+.theme-kit[data-design="matter-method"] .tk-tabs>[role="tab"]{border-radius:0;font-weight:400;border:.0625rem solid transparent}
+.theme-kit[data-design="matter-method"] .tk-tabs>[role="tab"][aria-selected="true"]{border-color:var(--primary);text-decoration:underline;text-underline-offset:.3em}
+.theme-kit[data-design="matter-method"] .tk-sidebar{border-right:.25rem double var(--border)}
+.theme-kit[data-design="matter-method"] .tk-sidebar nav{counter-reset:mm-chapter}
+.theme-kit[data-design="matter-method"] .tk-sidebar nav button{counter-increment:mm-chapter;border-radius:0;flex-wrap:wrap;overflow-wrap:anywhere}
+.theme-kit[data-design="matter-method"] .tk-sidebar nav button::before{content:counter(mm-chapter,decimal-leading-zero);font-size:.7rem;font-variant-numeric:tabular-nums}
+.theme-kit[data-design="matter-method"] .tk-sidebar nav button[aria-current="page"]{border:.0625rem solid var(--primary);text-decoration:underline;text-underline-offset:.3em}
+.theme-kit[data-design="matter-method"] .tk-badge{border-radius:.125rem;border-style:double;border-width:.1875rem}
+.theme-kit[data-design="matter-method"] .tk-alert{border:.1875rem double var(--border);border-radius:0}
+.theme-kit[data-design="matter-method"] .tk-table th{font-weight:500;text-transform:none;letter-spacing:0;border-bottom:.25rem double var(--border)}
+.theme-kit[data-design="matter-method"] .tk-dialog{border-radius:1.5rem .125rem .125rem .125rem;box-shadow:.5rem .5rem 0 var(--muted)}
+.theme-kit[data-design="matter-method"] .tk-check>span:first-of-type{border-radius:0}
+.theme-kit[data-design="matter-method"] .sp-project-card h3{overflow-wrap:anywhere}
+@media(max-width:40rem){.theme-kit[data-design="matter-method"] .tk-sidebar nav{grid-template-columns:repeat(2,minmax(0,1fr))}.theme-kit[data-design="matter-method"] .tk-sidebar nav button{min-width:0}.theme-kit[data-design="matter-method"] .sp-stat-strip>*{min-width:0;flex-wrap:wrap;overflow-wrap:anywhere}.theme-kit[data-design="matter-method"] .tk-card-header{flex-wrap:wrap}}
+@media(hover:hover) and (pointer:fine){.theme-kit[data-design="matter-method"] .tk-button:hover:not(:disabled){filter:none;box-shadow:inset 0 -.2rem 0 var(--mm-metal-edge)}.theme-kit[data-design="matter-method"] .tk-button[data-variant="quiet"]:hover{background:var(--muted);color:var(--foreground);box-shadow:none}}
+
+@media(max-width:40rem){.theme-kit[data-design="matter-method"] .sp-stat-note{white-space:normal;overflow-wrap:anywhere;min-width:0}.theme-kit[data-design="matter-method"] .sp-stat-strip>div{min-width:0}}
+
+@media(max-width:40rem){.theme-kit[data-design="matter-method"] .sp-stat-strip strong{flex-wrap:wrap}.theme-kit[data-design="matter-method"] .sp-stat-note{flex-basis:100%}}
+
+.theme-kit[data-design="matter-method"] :where(.tk-check,.tk-switch){min-height:2.75rem}

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Between Greys · An experiment in simultaneous contrast</title>
+  <meta name="description" content="See how the background changes the apparent brightness of a patch of grey.">
+  <link rel="stylesheet" href="chips.css">
+  <script defer src="chips.js"></script>
+</head>
+<body>
+<main><header><b>Between Greys</b><span>Plate 1 of 3</span></header>
+<h1>Can you match the two greys?</h1><p>Adjust the right square until it looks like the left one.</p>
+<figure><svg viewBox="0 0 840 320" role="img" aria-label="Two grey squares, each on a different background">
+<path fill="#bdbdbd" d="M0 0H840V320H0Z"/>
+<g id="surround"><rect width="420" height="320"/><rect x="420" width="420" height="320"/></g>
+<rect id="reference" x="144" y="94" width="132" height="132"/><rect id="sample" x="564" y="94" width="132" height="132"/></svg>
+<figcaption><span>Reference</span><span>Your square</span></figcaption></figure>
+<div class="controls"><label for="shade">Right square</label><input id="shade" type="range" min="0" max="255" value="116"><button id="lift">Lift backgrounds</button><button id="next">Next plate</button></div>
+<output></output>
+<details><summary>Why does the background matter?</summary><p>We judge brightness in context. A grey patch often looks lighter against a dark surround. Each number is the value of all three colour channels, from 0 for black to 255 for white.</p></details></main>
+</body>
+</html>

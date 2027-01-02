@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leaflight | Make a botanical sun print</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="studio.css">
+  <script defer src="print.js"></script>
+</head>
+<body class="ds" id="top">
+  <header>
+    <a class="brand" href="#top"><svg viewBox="0 0 36 36" width="34" height="34" aria-hidden="true"><circle cx="18" cy="18" r="12" fill="none" stroke="currentColor" stroke-width="10" stroke-dasharray="2 2.1888"/><circle cx="18" cy="18" r="5" fill="currentColor"/></svg>Leaflight</a>
+    <nav aria-label="Studio"><a href="#studio">Print studio</a><a href="#notes">Field notes</a></nav>
+  </header>
+  <main>
+    <section id="studio" aria-labelledby="title">
+      <div class="intro">
+        <p class="edition">Botanical studies / Series 01</p>
+        <h1 id="title">Make a <br>sun print.</h1>
+        <p>Arrange a botanical silhouette, choose the wash and sign your print. Take the finished artwork with you.</p>
+      </div>
+      <figure>
+        <svg id="plate" viewBox="0 0 500 600" width="1000" height="1200" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="description">
+          <title id="description">A fern on indigo paper</title>
+          <defs>
+            <linearGradient id="wash" x1="0" y1="1" x2="0.85" y2="0"><stop id="deep" stop-color="#052d64"/><stop offset="1" id="pale" stop-color="#268bd2"/></linearGradient>
+            <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".62" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+            <clipPath id="paper"><path d="M19 22L119 20 174 24 278 18 373 21 476 18 481 122 477 237 483 363 479 447 482 525 387 521 258 527 135 523 18 528 22 415 17 336 21 227 17 82Z"/></clipPath>
+            <path id="leaf" d="M0 0C12 -5 18 -26 38 -33Q48 -35 58 -42C51 -19 40 -6 0 0Z"/>
+            <g id="fan" stroke="currentColor" stroke-width="1.4" fill="currentColor">
+              <path d="M0 0Q-12 -26 -40 -61M0 0L-16 -73M0 0Q0 -62 7 -78M0 0L29 -68M0 0Q33 -43 51 -50M0 0L-58 -40M0 0L62 -30" fill="none"/>
+              <circle cx="-41" cy="-62" r="7"/><circle cx="-16" cy="-74" r="5"/><circle cx="7" cy="-78" r="7"/><circle cx="30" cy="-69" r="6"/><circle cx="51" cy="-50" r="7"/><circle cx="-58" cy="-40" r="5"/><circle cx="62" cy="-30" r="6"/>
+            </g>
+          </defs>
+          <rect width="500" height="600" fill="#fffdf1"/>
+          <g clip-path="url(#paper)">
+            <rect width="500" height="530" fill="url(#wash)"/>
+            <circle cx="337" cy="173" r="116" fill="#fdf6e3" opacity=".14"/>
+            <circle cx="337" cy="173" r="121" stroke="#fdf6e3" opacity=".54" fill="none"/>
+            <g id="exposure" fill="#fdf6e3" color="#fdf6e3">
+              <g id="fern"></g>
+              <g id="umbels" display="none">
+                <path d="M242 550Q201 366 278 161M232 506Q176 342 107 276M234 486Q289 368 383 306M245 284Q212 235 138 181" stroke="currentColor" stroke-width="5" fill="none"/>
+                <use href="#fan" transform="translate(278 161) rotate(13) scale(1.45)"/><use href="#fan" transform="translate(107 276) rotate(-29)"/><use href="#fan" transform="translate(383 306) rotate(31) scale(1.2)"/><use href="#fan" transform="translate(138 181) rotate(-34) scale(.73)"/>
+                <use href="#leaf" transform="translate(237 470) scale(-2.5 2.2)"/><use href="#leaf" transform="translate(233 421) rotate(-32) scale(2)"/><use href="#leaf" transform="translate(242 302) scale(1.6)"/><use href="#leaf" transform="translate(241 528) rotate(10) scale(3)"/>
+              </g>
+            </g>
+            <rect width="500" height="530" filter="url(#grain)" opacity=".23"/>
+          </g>
+          <g font-family="Georgia,serif" font-style="italic" fill="#073642">
+            <text id="signature" x="24" y="568" font-size="21">A walk in June</text>
+            <text id="number" x="476" y="568" text-anchor="end" font-size="17">Plate I</text>
+          </g>
+        </svg>
+        <figcaption id="caption" role="status">Fern · Indigo wash</figcaption>
+      </figure>
+      <form id="options">
+        <fieldset><legend>Specimen</legend>
+          <label><input type="radio" name="specimen" value="fern" checked>Fern</label>
+          <label><input type="radio" name="specimen" value="umbels">Wild carrot</label>
+          <label><input type="radio" name="specimen" value="pair">Both</label>
+        </fieldset>
+        <fieldset><legend>Ink wash</legend>
+          <label><input type="radio" name="ink" value="Indigo" checked>Indigo</label>
+          <label><input type="radio" name="ink" value="Lagoon">Lagoon</label>
+          <label><input type="radio" name="ink" value="Berry">Berry</label>
+        </fieldset>
+        <label class="inscribe" for="name">Inscription</label>
+        <input class="ds-input" id="name" type="text" value="A walk in June" maxlength="28" autocomplete="off">
+        <div class="actions"><button class="ds-button" type="submit">Download vector print <span aria-hidden="true">↓</span></button><button type="reset">Reset</button></div>
+        <noscript>Enable JavaScript to compose and download a print.</noscript>
+      </form>
+    </section>
+    <section id="notes" aria-labelledby="field">
+      <h2 id="field">Field notes</h2>
+      <article><h3>Why the pale leaves?</h3><p>On light-sensitive paper, a leaf shields the surface beneath it. Light reaches the gaps between the leaflets and turns the exposed paper blue. The silhouettes here are digital drawings of that effect.</p></article>
+      <article><h3>From screen to paper</h3><p>Indigo recalls a traditional cyanotype. Lagoon and Berry are digital tints. Your download uses the Scalable Vector Graphics (SVG) format. Open it in a browser and print at a 5 to 6 ratio. The frame and inscription are part of the artwork.</p></article>
+    </section>
+  </main>
+  <footer>Leaflight · Digital herbarium<a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

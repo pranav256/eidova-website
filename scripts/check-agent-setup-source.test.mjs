@@ -10,7 +10,7 @@ test('OpenCode consumer downloads use the current V2 HTTP and stdio contracts', 
   assert.equal(remote.$schema, 'https://opencode.ai/config.json');
   assert.equal(local.$schema, remote.$schema);
   assert.deepEqual(remote.mcp, { servers: { artulo: { type: 'remote', url: 'https://artulo.129.225.71.234.sslip.io/mcp' } } });
-  assert.deepEqual(local.mcp, { servers: { artulo: { type: 'local', command: ['node', 'C:/path/to/artulo client/node_modules/eidova-mcp/dist/stdio.js'] } } });
+  assert.deepEqual(local.mcp, { servers: { artulo: { type: 'local', command: ['node', 'C:/path/to/artulo client/node_modules/artulo-mcp/dist/stdio.js'] } } });
   await assert.rejects(read('public/mcp-config/opencode-v1-stdio.json'), { code: 'ENOENT' });
 });
 

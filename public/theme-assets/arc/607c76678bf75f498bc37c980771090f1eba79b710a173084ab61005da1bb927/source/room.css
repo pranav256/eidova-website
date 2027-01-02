@@ -1,0 +1,95 @@
+/* Hallmark · Arc by request · listening room · signal dial and station rail */
+/* The tuning surface stays separate from the fictional program notes. */
+:root {
+  color-scheme: dark;
+  --night:#17131e; --glass:#2a2331ed; --ink:#fff4ea; --quiet:#d4c6d6; --edge:#61546b;
+  --signal:#ffa18a; --light:#ffcc98; --orchid:#bf89f2; --haze:#723e63; --clear:transparent;
+  --gap:clamp(1rem,3.6vw,3.5rem);
+}
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+html,body { overflow-x:clip; scroll-padding-block:1rem }
+body {
+  margin:0 auto; max-width:95rem; display:grid; grid-template-columns:14rem minmax(0,1fr);
+  background:radial-gradient(ellipse at 86% 8%,var(--haze),var(--clear) 37rem),var(--night);
+  color:var(--ink); font:1rem/1.55 var(--font-body); overflow-wrap:anywhere; accent-color:var(--signal)
+}
+a { color:inherit; text-underline-offset:.25em; text-decoration-thickness:0.0625rem }
+a:hover,nav a:focus-visible { color:var(--signal) }
+:focus-visible { outline:0.1875rem solid var(--light); outline-offset:0.25rem }
+.skip { position:fixed; z-index:2; top:-10rem; padding:1rem; background:var(--night) }
+.skip:focus { top:1rem; left:1rem }
+header { position:sticky; top:0; padding:2rem 1.4rem; height:100dvh; overflow:auto; background:var(--glass); border-right:0.0625rem solid var(--edge) }
+.brand { display:flex; align-items:center; gap:.55rem; font:2rem var(--font-display); letter-spacing:-.045em; text-decoration:none }
+.brand i { width:1.8rem; height:1.8rem; background:repeating-radial-gradient(circle,var(--signal) 0 0.125rem,var(--clear) 0.125rem 0.3125rem); border-radius:50% }
+header p, #storage, #disclosure, footer, article>p:first-child { color:var(--quiet); font-size:.9rem }
+nav { display:grid; margin:4rem 0 2rem }
+nav a,#saved-link,footer a,.rooms a,.note a { display:flex; gap:.5rem; align-items:center; min-height:2.8rem }
+nav a { text-decoration:none; border-bottom:0.0625rem solid var(--edge) }
+#saved-link { color:var(--signal) }
+main { padding:0 var(--gap); min-width:0 }
+section { padding:var(--gap) 0; border-bottom:0.0625rem solid var(--edge) }
+h1,h2,h3 { margin:0; font:400 1.8rem/1.05 var(--font-display); letter-spacing:-.035em; text-wrap:balance; min-width:0; overflow-wrap:break-word }
+h1 { font-size:clamp(3.35rem,7vw,7.75rem); max-width:10ch }
+h2 { font-size:clamp(2.25rem,4vw,4.25rem); margin-bottom:1.75rem }
+p { max-width:60ch }
+.cover { display:grid; grid-template-columns:1.1fr minmax(0,1fr); align-items:center; min-height:22rem; gap:1rem; margin-bottom:2rem }
+.cover p { max-width:34ch; font-size:1.12rem; margin-bottom:0 }
+.dial { aspect-ratio:1; border-radius:50%; display:grid; place-items:center; background:repeating-conic-gradient(var(--quiet) 0 .25deg,var(--clear) .25deg 4deg); padding:3%; width:100%; max-width:27rem; justify-self:center }
+.dial div { width:100%; aspect-ratio:1; border-radius:50%; background:linear-gradient(160deg,var(--light),var(--accent) 42%,var(--orchid) 75%,var(--night)); overflow:hidden; position:relative }
+.dial div::after { content:''; position:absolute; inset:50% 0 0; background:repeating-linear-gradient(var(--night) 0 0.125rem,var(--clear) 0.125rem 0.5625rem),linear-gradient(var(--clear),var(--night)) }
+body[data-room=field] .dial div { transform:rotate(45deg) }
+body[data-room=long] .dial div { transform:rotate(120deg) }
+#desk,form,footer { display:flex; align-items:end; flex-wrap:wrap; gap:1rem }
+#desk { padding:1.35rem; border-radius:var(--radius-lg); background:var(--glass); border:0.0625rem solid var(--edge); box-shadow:var(--elev-raised) }
+#desk label,form label:not(.check) { flex:1 1 10rem }
+#status { margin:0; flex-basis:100%; color:var(--signal) }
+label,button,input,select { min-width:0; max-width:100%; font:inherit; color:inherit }
+label { font-size:.95rem }
+button,input,select { min-height:2.85rem; background:var(--night); border:0.0625rem solid var(--quiet); border-radius:var(--radius-md); padding:.5rem .8rem }
+button,select,input[type=range],.check { cursor:pointer }
+input:not([type=checkbox]),select { display:block; width:100%; margin:.4rem 0 0 }
+input[type=range] { padding:0 }
+.check { display:flex; align-items:center; gap:.35rem }
+output { float:right }
+button:hover,#play,button[aria-pressed=true] { background:var(--signal); color:var(--night); border-color:var(--signal) }
+#play:hover { background:var(--light) }
+button[aria-pressed=true]::before { content:'✓ ' }
+button:disabled { opacity:.75; cursor:wait }
+.rooms { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:var(--gap) }
+.rooms>div { display:flex; flex-direction:column; align-items:start }
+.rooms a { margin-top:auto }
+.rooms button { margin-top:.75rem }
+#shelf { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); column-gap:var(--gap) }
+article { grid-column:span 2; border-top:0.0625rem solid var(--edge); padding:1.5rem 0 2rem }
+article:nth-child(4n+1),article:nth-child(4n) { grid-column:span 3 }
+article>p:first-child { margin:0 0 .75rem; color:var(--signal) }
+article h3 { font-size:clamp(2rem,3.4vw,3.5rem) }
+article h3 a { text-decoration:none; display:block; min-height:2.75rem }
+article:target { grid-column:1/-1; background:var(--glass); padding:var(--gap); border-radius:var(--radius-lg) }
+.note p { font:1.35rem/1.6 var(--font-display) }
+.note button { margin:1rem 0 }
+.enhanced article:not(:target) .note { display:none }
+#shelf:has(article[hidden]) article { grid-column:1/-1 }
+footer { gap:1.5rem; padding:1.5rem 0 }
+@media(max-width:70rem) {
+  body { grid-template-columns:11rem minmax(0,1fr) }
+  header { padding:1.5rem 1rem }
+  .rooms { grid-template-columns:1fr }
+  .rooms>div+div { border-top:0.0625rem solid var(--edge); padding-top:1rem }
+}
+@media(max-width:56rem) {
+  body { display:block }
+  header { height:auto; position:static; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.5rem; border:0; padding:1rem }
+  nav { order:1; display:flex; flex-wrap:wrap; flex-basis:100%; justify-content:space-between; gap:.75rem; margin:0 }
+  header p { display:none }
+  #shelf { display:block }
+  .cover { min-height:0 }
+}
+@media(max-width:38rem) {
+  .cover { grid-template-columns:1fr; margin-bottom:1rem }
+  .dial { width:min(46%,12rem); padding:1.5% }
+  h1 { font-size:clamp(2.5rem,12vw,4rem) }
+  #desk,form { display:grid; grid-template-columns:minmax(0,1fr); gap:.75rem }
+  footer { gap:.75rem }
+}

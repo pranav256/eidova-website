@@ -1,0 +1,23 @@
+<!doctype html><html lang="en" class="ds" data-mode="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Afterflash | A thunder timeline</title><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="styles.css"><script defer src="script.js"></script>  <meta name="description" content="Estimate the distance to a fictional storm from the gap between lightning and thunder. Mark the first burst on each trace and compare the distances.">
+</head>
+<body><header>Afterflash <a href="#method">Distance rule</a></header>
+<main>
+ <section class="window"><div class="sky"><h1>How far was the storm?</h1><p>Move through a simulated recording. Count the seconds between the lightning and the first thunder.</p></div>
+ <svg viewBox="0 0 1000 420" aria-hidden="true" id="landscape">
+  <defs><linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#101c36"/><stop offset="1" stop-color="#639fe1"/></linearGradient><radialGradient id="glow"><stop stop-color="#b8e7ff" stop-opacity=".76"/><stop offset="1" stop-color="#a6e1ff" stop-opacity="0"/></radialGradient><path id="pine" d="M0 0l-16 48 8-6-16 38h48L8 42l8 6Z"/></defs>
+  <path d="M0 0h1000v420H0Z" fill="url(#dusk)"/><circle cx="694" cy="180" r="269" fill="url(#glow)"/>
+  <path d="M0 105Q100 30 228 119T435 115Q580 29 680 101Q783 20 939 73L1000 92V0H0Z" fill="#162849"/>
+  <path d="M0 210Q80 112 233 187T482 171Q595 93 722 150Q790 78 944 129L1000 137V0H0Z" fill="#142241" opacity=".65"/>
+  <path d="M739 124l-52 58h28l-45 44h23l-52 84 79-96h-22l46-41h-29l34-49Z" fill="#fff"/><path d="m706 187-43 14-17 23m60-9 33 13 26 33" fill="none" stroke="#fff" stroke-width="2"/>
+  <path d="M0 344 205 209l75 34 39-15 82 10 56 39 80-15 69 21 63-34 51 7 75-41 83 36 122-75v244H0Z" fill="#2f527c"/>
+  <path d="M0 257 125 291l105-36 224 81 169-47 115 18 158-57 104-19v189H0Z" fill="#1d3557"/>
+  <g fill="#10213a"><path d="M0 301q381 114 633 54 180-35 367-45v110H0Z"/><use href="#pine" x="178" y="268"/><use href="#pine" x="200" y="284"/><use href="#pine" x="845" y="263"/><use href="#pine" x="879" y="252"/><use href="#pine" x="911" y="262"/></g>
+  <path d="M386 363v-42l35-29 35 29v42" fill="#0a1629"/><path d="M400 326h12v14h-12zm30 0h12v14h-12z" fill="#ffdf9c"/>
+ </svg>
+ <div class="deck"><div class="reading"><label for="time">Time since lightning</label><output id="seconds" for="time"></output></div>
+  <svg id="trace" viewBox="0 0 900 90" role="img" aria-label="A quiet line followed by a burst of thunder"><path d="M0 45H900" stroke="currentColor" opacity=".45"/><path id="wave" fill="none" stroke="currentColor" stroke-width="2"/><path id="cursor" d="M0 1V89" stroke="#ffdc82" stroke-width="6"/></svg>
+  <input id="time" type="range" min="0" max="12" step="0.1" value="0"><div class="reading"><span>Lightning</span><span>12 seconds</span></div>
+  <div class="controls"><button id="mark">Mark first thunder</button><button id="clear">Reset marker</button><label>Recording <select id="record"><option>Valley</option><option>Reservoir</option><option>Hilltop</option></select></label></div><p id="result" role="status">Place the marker where the first large wave begins.</p>
+ </div></section>
+ <article id="method"><h2>Distance rule</h2><p>Light reaches the observer almost instantly. In this model sound travels 343 metres each second. A three-second gap puts the lightning about one kilometre away.</p><p>The traces here are drawings. Each recording starts at the lightning strike. Try a different one to compare the delay.</p></article>
+</main><footer>Weather studies / Sound in air</footer></body></html>

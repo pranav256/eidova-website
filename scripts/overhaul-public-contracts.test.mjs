@@ -25,7 +25,7 @@ function deliveryFixture() {
       typography: { display: 'Example Sans', body: 'Example Sans', mono: 'Example Mono' },
       materials: [], palette: { paper: '#fafafa', ink: '#161616' }, useCases: ['Publications'],
     },
-    verification: { standalone: 'unreviewed', eidova: 'unreviewed', humanApproved: false }, screenshots: [],
+    verification: { standalone: 'unreviewed', artulo: 'unreviewed', humanApproved: false }, screenshots: [],
     documentation: { setup: 'README.md', design: 'DESIGN.md' }, files: ['README.md', 'DESIGN.md'].map(path => ({ path, bytes: doc.length, sha256: digest })),
   } };
   const content = ['Theme identity', 'Original concept', 'Readers', 'Compare editions', 'Choose an edition', 'Two facing pages',
@@ -43,7 +43,7 @@ test('delivery gate rejects missing actual content, obsolete prompts and dishone
   assert.throws(() => inspectDetailDelivery(html.replace('Compare editions', ''), entry), /useful detail content/);
   assert.throws(() => inspectDetailDelivery(html.replace(`design://websites/example/${'a'.repeat(64)}`, 'design://websites/example'), entry), /revisioned source URI/);
   assert.throws(() => inspectDetailDelivery(html.replace('</main>', '<img src="/themes/example.webp" alt="current website"></main>'), entry), /unindexed or retained image/);
-  entry.expectedDetail.verification.eidova = 'passed';
+  entry.expectedDetail.verification.artulo = 'passed';
   assert.throws(() => inspectDetailDelivery(html, entry), /without captures/);
 });
 
@@ -176,14 +176,14 @@ test('website CI preserves the ten exact legacy definitions only for an explicit
   const id = 'plugin-examples-html-ppt-hermes-cyber-terminal';
   const source = mapped.find(entry => entry.id === id).expectedSource;
   assert.deepEqual(source, { kind: 'plugins', id: 'examples-html-ppt-hermes-cyber-terminal', entrypoint: 'open-design.json', previewPath: 'example.html' });
-  const palette = { sourceUri: `design://eidova/${source.kind}/${source.id}` };
+  const palette = { sourceUri: `design://artulo/${source.kind}/${source.id}` };
   const changed = { ...source, preview: { type: 'html', path: 'renamed.html' } };
   assert.throws(() => checkAlias(id, palette, { inherited: palette }, [changed]), /retained preview/);
   assert.throws(() => checkAlias(id, palette, { inherited: palette }, [{ ...changed, id: 'another' }]), /membership/);
 });
 
 async function buildFixture(t, { served = 'current-build', disk = 'current-build' } = {}) {
-  const directory = await mkdtemp(join(tmpdir(), 'eidova-build-currency-'));
+  const directory = await mkdtemp(join(tmpdir(), 'artulo-build-currency-'));
   const buildIdPath = join(directory, 'BUILD_ID');
   if (disk !== null) await writeFile(buildIdPath, disk + '\n', 'utf8');
   const server = createServer((request, response) => {
@@ -267,24 +267,24 @@ test('browser lab invokes currency guard before launching candidate measurements
 });
 
 test('stream payloads cannot make a client-only shell pass raw HTML checks', () => {
-  const html = `<html><script>window.payload='<main><h1>Hidden server content</h1>${'x'.repeat(300)}</main><a href="/themes/fake">Fake</a><link rel="canonical" href="https://eidova.test/">'</script><div id="root"></div></html>`;
-  const result = inspectPublicHtml(html, 'https://eidova.test/');
+  const html = `<html><script>window.payload='<main><h1>Hidden server content</h1>${'x'.repeat(300)}</main><a href="/themes/fake">Fake</a><link rel="canonical" href="https://artulo.test/">'</script><div id="root"></div></html>`;
+  const result = inspectPublicHtml(html, 'https://artulo.test/');
   assert.equal(result.mainTextCharacters, 0);
   assert.deepEqual(result.themeIdsLinked, []);
   assert.ok(result.failures.some(failure => failure.includes('Canonical mismatch')));
 });
 
 test('appearance canonicalization preserves meaningful pagination and query content', () => {
-  assert.equal(canonicalFor('https://eidova.test/themes?page=2&theme=atlas&mode=dark#list').href, 'https://eidova.test/themes?page=2');
-  const result = inspectPublicHtml(page('https://eidova.test/themes?page=2', '<a href="/themes/atlas?source=browse&amp;view=detail">Atlas</a>'), 'https://eidova.test/themes?page=2&theme=atlas');
+  assert.equal(canonicalFor('https://artulo.test/themes?page=2&theme=atlas&mode=dark#list').href, 'https://artulo.test/themes?page=2');
+  const result = inspectPublicHtml(page('https://artulo.test/themes?page=2', '<a href="/themes/atlas?source=browse&amp;view=detail">Atlas</a>'), 'https://artulo.test/themes?page=2&theme=atlas');
   assert.deepEqual(result.failures, []);
   assert.deepEqual(result.themeIdsLinked, ['atlas']);
-  assert.equal(result.links[0], 'https://eidova.test/themes/atlas?source=browse&view=detail');
+  assert.equal(result.links[0], 'https://artulo.test/themes/atlas?source=browse&view=detail');
 });
 
 test('selected asset checks include real external script tags and ignore embedded markup', () => {
-  const html = page('https://eidova.test/', '', '<link rel="stylesheet" href="/theme-assets/atlas/r1/site.css"><script src="/theme-assets/other/r2/site.js"></script><script>const text=\'<script src="/theme-assets/fake/r3/site.js">\';</script>');
-  const result = inspectPublicHtml(html, 'https://eidova.test/?theme=atlas', { selectedTheme: 'atlas' });
+  const html = page('https://artulo.test/', '', '<link rel="stylesheet" href="/theme-assets/atlas/r1/site.css"><script src="/theme-assets/other/r2/site.js"></script><script>const text=\'<script src="/theme-assets/fake/r3/site.js">\';</script>');
+  const result = inspectPublicHtml(html, 'https://artulo.test/?theme=atlas', { selectedTheme: 'atlas' });
   assert.deepEqual(result.implementationIds, ['atlas', 'other']);
   assert.ok(result.failures.some(failure => failure.includes('unselected')));
 });
@@ -315,7 +315,7 @@ test('all details can return 200 while missing ordinary reachability remains a f
 });
 
 test('registry source URLs require the same origin, exact theme ID and exact item path', () => {
-  const origin = 'https://eidova.test';
+  const origin = 'https://artulo.test';
   assert.deepEqual(registrySourceLink('/registry/linear-quality/button.json', 'linear-quality', origin),
     { url: origin + '/registry/linear-quality/button.json', id: 'linear-quality', item: 'button' });
   for (const link of [
@@ -323,12 +323,12 @@ test('registry source URLs require the same origin, exact theme ID and exact ite
     '/docs?source=/registry/linear-quality/button.json', '/api/registry/linear-quality/button.json',
     '/registry/linear-quality/button.json?preview=1', '/registry/linear-quality/button.json#source',
     '/registry/linear-quality/nested/button.json', '/registry/linear-quality/%62utton.json',
-    '/registry/linear-quality/../linear-quality/button.json', 'https://user@eidova.test/registry/linear-quality/button.json',
+    '/registry/linear-quality/../linear-quality/button.json', 'https://user@artulo.test/registry/linear-quality/button.json',
   ]) assert.equal(registrySourceLink(link, 'linear-quality', origin), null, link);
 });
 
 test('registry indexes, globals CSS and component files require relevant real contents', () => {
-  const target = item => registrySourceLink(`/registry/linear-quality/${item}.json`, 'linear-quality', 'https://eidova.test');
+  const target = item => registrySourceLink(`/registry/linear-quality/${item}.json`, 'linear-quality', 'https://artulo.test');
   assert.equal(inspectRegistrySource({ name: 'linear-quality-all', type: 'registry:block', files: [], registryDependencies: ['https://source.test/registry/linear-quality/globals.json'] }, target('all')).kind, 'index');
   assert.equal(inspectRegistrySource({ name: 'globals', type: 'registry:style', files: [], meta: { globalsCss: ':root { --background: #fff; --foreground: #222; }' } }, target('globals')).kind, 'css');
   assert.equal(inspectRegistrySource({ name: 'button', type: 'registry:ui', files: [{ path: 'components/ui/button.tsx', content: 'export function Button() { return <button>Choose a direction</button>; }' }] }, target('button')).kind, 'component');
@@ -388,7 +388,7 @@ test('live registry contract requires exact linked source responses and preserve
 });
 
 test('source aliases qualify only through the explicit kind, package, path and query contract', () => {
-  const origin = 'https://eidova.test', id = 'template-html-ppt-aurora';
+  const origin = 'https://artulo.test', id = 'template-html-ppt-aurora';
   const source = { kind: 'design-templates', id: 'html-ppt', entrypoint: 'SKILL.md', previewPath: 'docs/readme/_theme-cell.html' };
   const reader = '/resources?resource=html-ppt&resource-kind=design-templates';
   const preview = '/api/resources/design-templates/html-ppt/preview?path=docs%2Freadme%2F_theme-cell.html';
@@ -400,7 +400,7 @@ test('source aliases qualify only through the explicit kind, package, path and q
   for (const link of [reader, preview]) assert.equal(ordinarySourceLink(link, id, origin), null, 'Page links cannot authorize a package alias.');
   for (const link of [
     reader.replace('design-templates', 'plugins'), reader.replace('html-ppt', id), reader + '&preview=1', reader + '&resource=html-ppt', reader + '#source',
-    origin.replace('eidova.test', 'user@eidova.test') + reader, 'https://wrong.test' + reader,
+    origin.replace('artulo.test', 'user@artulo.test') + reader, 'https://wrong.test' + reader,
     preview.replace('_theme-cell.html', 'other.html'), preview + '&unused=true', preview + '&path=docs%2Freadme%2F_theme-cell.html',
     preview.replace('/design-templates/', '/plugins/'), preview.replace('/html-ppt/', '/wrong/'),
     preview.replace('/preview', '/nested/preview'), preview.replace('/preview', '/%70review'), preview.replace('/preview', '/../html-ppt/preview'),

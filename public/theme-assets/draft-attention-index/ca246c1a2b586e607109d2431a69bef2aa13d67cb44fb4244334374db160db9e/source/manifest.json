@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-attention-index",
+  "title": "Artulo Attention Index - Follow a Question",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Drift Notes",
+    "audience": "Curious walkers, natural history students and teachers introducing seed dispersal",
+    "purpose": "Recognize how fruit and seed structures support travel by wind, water, animals or released tension",
+    "primaryAction": "Study four specimens and follow the results to illustrated explanations"
+  },
+  "design": {
+    "summary": "An illustrated seed study pairs botanical plates and written clues on charcoal, then opens into an ivory field book with moss drawings and fine page edges.",
+    "composition": ["A centered question and progress indicator", "An annotated specimen beside four selectable explanations", "A linked review list leading into the field book", "A split Artulo masthead, centered title panel and framed preview strip"],
+    "typography": {"body":"Inter, ui-sans-serif, system-ui, sans-serif", "display":"Inter, ui-sans-serif, system-ui, sans-serif"},
+    "palette": {"background":"#e9e8e4", "foreground":"#232321", "surface":"#f7f6f0", "accent":"#2b4137", "study":"#161817", "diagram":"#99aaa1"},
+    "materials": ["Ruled charcoal workspace", "Dotted illustration plates", "Ivory pages with shallow shadows"],
+    "useCases": ["Natural history lessons", "Identification keys", "Classroom quizzes", "Museum learning guides"]
+  },
+  "entrypoint":"index.html",
+  "pages":[{"path":"index.html","title":"Drift Notes · How seeds travel"}],
+  "files":[
+    "index.html","styles.css","script.js","fonts.css","artulo.css","SETUP.md","DESIGN.md","NOTICE.txt","LICENSE",
+    "original/attention-index.css","original/LICENSE","original/catalog-LICENSE","original/Inter-LICENSE.txt",
+    "assets/maple.svg","assets/burdock.svg","assets/coconut.svg","assets/balsam.svg",
+    "assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2"
+  ],
+  "siteTheme":{"layout":"editorial","css":"artulo.css","fonts":["assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2"]},
+  "documentation":{"setup":"SETUP.md","design":"DESIGN.md"},
+  "provenance":{
+    "author":"Artulo contributors",
+    "license":"MIT for Drift Notes and the retained kit adaptation. Original component terms are in original/catalog-LICENSE. Inter is under OFL-1.1.",
+    "authored":["index.html","styles.css","script.js","fonts.css","artulo.css","SETUP.md","DESIGN.md","NOTICE.txt","LICENSE","assets/maple.svg","assets/burdock.svg","assets/coconut.svg","assets/balsam.svg"],
+    "upstream":[
+      {"source":"Retained Artulo Attention Index theme-lab kit stylesheet","license":"MIT for the adaptation with Apache-2.0-labelled terms for original component material","files":["original/attention-index.css"],"notices":["original/LICENSE","original/catalog-LICENSE","NOTICE.txt"],"note":"Exact CSS from design://artulo/design-templates/draft-attention-index/files/theme-lab/kit/attention-index.css"},
+      {"source":"Inter Latin font files supplied in the Attention Index package","url":"https://github.com/rsms/inter","license":"OFL-1.1","files":["assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2"],"notices":["original/Inter-LICENSE.txt","NOTICE.txt"]}
+    ],
+    "assets":[
+      {"path":"assets/maple.svg","author":"Artulo contributors","license":"MIT","source":"Original drawing of a winged maple fruit"},
+      {"path":"assets/burdock.svg","author":"Artulo contributors","license":"MIT","source":"Original cross-section of hooked bracts around a burr"},
+      {"path":"assets/coconut.svg","author":"Artulo contributors","license":"MIT","source":"Original coconut husk and shell diagram"},
+      {"path":"assets/balsam.svg","author":"Artulo contributors","license":"MIT","source":"Original drawing of a split capsule"},
+      {"path":"assets/inter-latin-400-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","source":"https://github.com/rsms/inter","notice":"original/Inter-LICENSE.txt"},
+      {"path":"assets/inter-latin-500-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","source":"https://github.com/rsms/inter","notice":"original/Inter-LICENSE.txt"},
+      {"path":"assets/inter-latin-600-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","source":"https://github.com/rsms/inter","notice":"original/Inter-LICENSE.txt"}
+    ],
+    "retainedNotices":["LICENSE","NOTICE.txt","original/LICENSE","original/catalog-LICENSE","original/Inter-LICENSE.txt"],
+    "redistributionNotes":"Preserve the adaptation, original component and font licenses. All four SVG illustrations were created for Drift Notes. No third-party reference media or framework runtime is bundled."
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "id": "duolingo",
+  "title": "Duolingo",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Peel Peek",
+    "audience": "Children and families learning to recognise fruit",
+    "purpose": "Identify four fruits by the shapes inside a cut slice.",
+    "primaryAction": "Match each slice to its whole fruit, using a clue to try again if needed."
+  },
+  "design": {
+    "summary": "A sliced fruit on a blue plate faces a tray of four illustrated fruit buttons. A green strip tracks the number matched.",
+    "composition": [
+      "Progress strip",
+      "Sliced fruit plate",
+      "Four whole fruit choices",
+      "Feedback and next slice",
+      "Fruit facts"
+    ],
+    "typography": {
+      "body": "\"Mona Sans\",\"Helvetica Neue\",system-ui,sans-serif",
+      "display": "\"Feather Bold\",\"DIN Round Pro\",\"Helvetica Neue\",sans-serif",
+      "mono": "\"JetBrains Mono\",ui-monospace,monospace"
+    },
+    "palette": {
+      "background": "#ffffff",
+      "surface": "#f7f7f7",
+      "foreground": "#3c3c3c",
+      "secondaryText": "#595959",
+      "accent": "#58cc02",
+      "accentText": "#16260b",
+      "border": "#e5e5e5"
+    },
+    "materials": [
+      "Bright green press edges",
+      "Glossy fruit skins",
+      "Raised white tiles"
+    ],
+    "useCases": [
+      "Early science",
+      "Family activities",
+      "Food vocabulary"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Peel Peek | Which fruit is this?"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 773,
+      "sha256": "bd1a7403da0979f4aee420c2ec2e1b5e33d58031a7872e3a2d0bf72507667263",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 406,
+      "sha256": "c979dcd9b97186f388304d000c8e97c7cac5cc4eef8bdfdb85d951f7d3fe4585",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 430,
+      "sha256": "2d1a60dde151d23065470af77766c42b4900e32801e4ad1b355ce3b6e423588c",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "app.js",
+      "bytes": 1916,
+      "sha256": "7eb8faa8953aaead840697f2ebdfebc5be38d84aa6390edef91c5543de58742a",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 3998,
+      "sha256": "ad97c7c0597981de82ec9aa8846fb0fbd98aefedde95a25d59cf2a9f559dc516",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 5568,
+      "sha256": "e1c2020fc0537753f067d37d673352b63e37cfb1d73a78960d7bebd3f96874a4",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2732,
+      "sha256": "cdbaa85d0b5ed61627a8d07529ee5743af9576b4fee886c960e5ca344b96113d",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 8800,
+      "sha256": "8c55f05248b53f384a132f358a42ed85f6074993081b71311a9e32fceca2a25b",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "style.css",
+      "bytes": 3173,
+      "sha256": "783afecbf3b1477d4d6a94c194a60554738f5c25703cdd4e386d1fd4ff64b3d6",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "NOTICE.txt",
+      "index.html",
+      "style.css",
+      "app.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-systems/duolingo",
+        "license": "Apache-2.0-labelled terms with modified sections 6 and 9",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "original/LICENSE",
+          "NOTICE.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "original/LICENSE",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Retain NOTICE.txt, the original license files and source credits."
+  },
+  "revision": "fff03fd9e8933147eba75d259b92dde6060fa5f01c8962840ea2c6f40fa88353",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 13991,
+    "sha256": "3d03a75bbfd133b69919c8aa55bc69717fbcdb8385b3203041739754d000c993",
+    "mimeType": "application/gzip"
+  }
+}

@@ -65,7 +65,7 @@ The first value appears in client setup instructions. The second tells [Next.js]
 | Layout, appearance or font loading | [src/site-theme](src/site-theme) and [theme selection](src/lib/theme-selection.ts) |
 | Public downloads or client examples | [public](public) and [the setup checks](scripts/check-agent-setup.mjs) |
 
-A shared URL can set `?theme=kami&mode=dark`. Explicit choices override saved preferences. Use `theme=eidova-default` to reset the site. The catalog ID `default` belongs to a separate design. Preserve filters, focus and navigation when switching themes. [DESIGN.md](DESIGN.md) explains the interaction rules.
+A shared URL can set `?theme=kami&mode=dark`. Explicit choices override saved preferences. Use `theme=artulo-default` to reset the site. The catalog ID `default` belongs to a separate design. Preserve filters, focus and navigation when switching themes. [DESIGN.md](DESIGN.md) explains the interaction rules.
 
 The MCP repository owns the original sources under `content/websites/<id>`. Regenerate the matching website and service artifacts together. Keep published revision directories immutable. The per-design `manifest.json` points to the current revision. Check a download against that revision's file hashes and keep its notices with it.
 

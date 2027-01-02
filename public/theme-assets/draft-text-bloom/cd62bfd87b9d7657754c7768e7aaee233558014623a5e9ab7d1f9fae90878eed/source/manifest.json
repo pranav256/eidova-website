@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-text-bloom",
+  "title": "Artulo Reading garden",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Repeat Bloom",
+    "audience": "Readers studying how repeated images connect a short text",
+    "purpose": "Follow a single word through five dated entries in an allotment diary.",
+    "primaryAction": "Look up a word to see it highlighted in context and narrow the journal to matching dates."
+  },
+  "design": {
+    "summary": "Seven painted blooms grow out of a word index. Across the fold, five small diary entries share the same margin for dates and coloured marks for matches.",
+    "composition": [
+      "Flower drawing",
+      "Word lookup",
+      "Matching date filter",
+      "Five seasonal observations"
+    ],
+    "typography": {
+      "display": "Inter medium",
+      "body": "Inter regular",
+      "mono": "Tabular date figures"
+    },
+    "palette": {
+      "background": "#f6f5ef",
+      "surface": "#fffef8",
+      "foreground": "#24382b",
+      "secondaryText": "#536151",
+      "accent": "#315c40",
+      "accentText": "#fffef8",
+      "border": "#74836e",
+      "focus": "#5e3d9b"
+    },
+    "materials": [
+      "Cream notebook",
+      "Garden green",
+      "Pressed petal colours"
+    ],
+    "useCases": [
+      "Close reading",
+      "Writing workshops",
+      "Nature journals"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Repeat Bloom · A garden word index"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "NOTICE.txt",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "catalog-themes.json",
+    "artulo.css",
+    "index.html",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/Template-MIT.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "notebook.css",
+    "notebook.js",
+    "original/tokens.css"
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "NOTICE.txt",
+      "README.md",
+      "artulo.css",
+      "index.html",
+      "notebook.css",
+      "notebook.js"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/draft-text-bloom",
+        "license": "MIT for the supplied adaptation",
+        "files": [
+          "catalog-themes.json",
+          "original/tokens.css"
+        ],
+        "notices": [
+          "licenses/Template-MIT.txt",
+          "THIRD_PARTY_NOTICES.txt"
+        ]
+      },
+      {
+        "source": "Open Design catalog",
+        "license": "Supplied Open Design terms including modified Apache-2.0 sections 6 and 9",
+        "files": [],
+        "notices": [
+          "licenses/original/LICENSE"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "NOTICE.txt",
+      "licenses/Template-MIT.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "All five journal entries and the flower drawing are original. Cream stock, green stems and petal colours follow Reading garden. Retain the original notices with the website."
+  }
+}

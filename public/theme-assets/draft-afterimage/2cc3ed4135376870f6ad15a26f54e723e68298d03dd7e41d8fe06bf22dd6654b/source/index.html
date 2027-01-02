@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proof Shift · Edition inspection workshop</title>
+  <meta name="description" content="Inspect six original two-colour impressions, identify print defects and decide which belong in the edition.">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#inspection">Skip to inspection</a>
+  <header>
+    <a href="#top" class="name"><img src="assets/mark.svg" width="36" height="36" alt="">Proof Shift</a>
+    <nav aria-label="Workshop"><a href="#inspection">Inspection table</a><a href="#guide">Defect guide</a><a href="#edition">Edition notes</a></nav>
+  </header>
+  <main>
+    <div class="opening">
+      <div><h1>Which proofs make the edition?</h1><p class="stamp">Print room / quality control</p></div>
+      <p>Six impressions came off the press. Inspect each for a defect, then decide whether to keep the sheet.</p>
+    </div>
+    <section id="inspection" aria-label="Impression inspection">
+      <div class="inspection-head"><div class="readout"><h2>Inspection table / batch 06</h2><span>Compare ink, edges and paper</span></div><p id="progress" role="status" aria-live="polite">0 of 6 inspected</p></div>
+      <div class="proof-grid">
+        <article class="proof-card" data-proof="1"><div class="proof-art scum" role="img" aria-label="Blue ink speckles the cream paper outside the red circle"></div><p class="proof-id">Proof 01 · upper margin</p><h3>Loose pigment</h3><label for="defect-1">Observed condition</label><select id="defect-1" data-answer="scumming"><option value="">Select a defect…</option><option value="scumming">Scumming — stray ink on non-image area</option><option value="hickey">Hickey — small unprinted spot</option><option value="weak">Weak impression — pale ink</option><option value="slur">Slur — doubled edge</option><option value="paper">Paper damage — torn stock</option><option value="clean">No defect — clean impression</option></select><fieldset><legend>Edition decision</legend><label><input type="radio" name="decision-1" value="reject"> Reject</label><label><input type="radio" name="decision-1" value="keep"> Keep</label></fieldset><p class="feedback" aria-live="polite"></p></article>
+        <article class="proof-card" data-proof="2"><div class="proof-art hickey" role="img" aria-label="A small cream void interrupts the blue ink inside a red circle"></div><p class="proof-id">Proof 02 · centre field</p><h3>Missing fleck</h3><label for="defect-2">Observed condition</label><select id="defect-2" data-answer="hickey"><option value="">Select a defect…</option><option value="scumming">Scumming — stray ink on non-image area</option><option value="hickey">Hickey — small unprinted spot</option><option value="weak">Weak impression — pale ink</option><option value="slur">Slur — doubled edge</option><option value="paper">Paper damage — torn stock</option><option value="clean">No defect — clean impression</option></select><fieldset><legend>Edition decision</legend><label><input type="radio" name="decision-2" value="reject"> Reject</label><label><input type="radio" name="decision-2" value="keep"> Keep</label></fieldset><p class="feedback" aria-live="polite"></p></article>
+        <article class="proof-card" data-proof="3"><div class="proof-art weak" role="img" aria-label="The right half of the red print is visibly lighter than the left"></div><p class="proof-id">Proof 03 · right column</p><h3>Fading vermilion</h3><label for="defect-3">Observed condition</label><select id="defect-3" data-answer="weak"><option value="">Select a defect…</option><option value="scumming">Scumming — stray ink on non-image area</option><option value="hickey">Hickey — small unprinted spot</option><option value="weak">Weak impression — pale ink</option><option value="slur">Slur — doubled edge</option><option value="paper">Paper damage — torn stock</option><option value="clean">No defect — clean impression</option></select><fieldset><legend>Edition decision</legend><label><input type="radio" name="decision-3" value="reject"> Reject</label><label><input type="radio" name="decision-3" value="keep"> Keep</label></fieldset><p class="feedback" aria-live="polite"></p></article>
+        <article class="proof-card" data-proof="4"><div class="proof-art slur" role="img" aria-label="A faint blue second edge trails the blue bands across the red circle"></div><p class="proof-id">Proof 04 · lower band</p><h3>Trailing edge</h3><label for="defect-4">Observed condition</label><select id="defect-4" data-answer="slur"><option value="">Select a defect…</option><option value="scumming">Scumming — stray ink on non-image area</option><option value="hickey">Hickey — small unprinted spot</option><option value="weak">Weak impression — pale ink</option><option value="slur">Slur — doubled edge</option><option value="paper">Paper damage — torn stock</option><option value="clean">No defect — clean impression</option></select><fieldset><legend>Edition decision</legend><label><input type="radio" name="decision-4" value="reject"> Reject</label><label><input type="radio" name="decision-4" value="keep"> Keep</label></fieldset><p class="feedback" aria-live="polite"></p></article>
+        <article class="proof-card" data-proof="5"><div class="proof-art paper" role="img" aria-label="A jagged tear removes a section of the cream paper edge"></div><p class="proof-id">Proof 05 · outside edge</p><h3>Broken stock</h3><label for="defect-5">Observed condition</label><select id="defect-5" data-answer="paper"><option value="">Select a defect…</option><option value="scumming">Scumming — stray ink on non-image area</option><option value="hickey">Hickey — small unprinted spot</option><option value="weak">Weak impression — pale ink</option><option value="slur">Slur — doubled edge</option><option value="paper">Paper damage — torn stock</option><option value="clean">No defect — clean impression</option></select><fieldset><legend>Edition decision</legend><label><input type="radio" name="decision-5" value="reject"> Reject</label><label><input type="radio" name="decision-5" value="keep"> Keep</label></fieldset><p class="feedback" aria-live="polite"></p></article>
+        <article class="proof-card" data-proof="6"><div class="proof-art clean" role="img" aria-label="Crisp red circle and blue bands with even ink and intact cream paper"></div><p class="proof-id">Proof 06 · centre field</p><h3>Even pull</h3><label for="defect-6">Observed condition</label><select id="defect-6" data-answer="clean"><option value="">Select a defect…</option><option value="scumming">Scumming — stray ink on non-image area</option><option value="hickey">Hickey — small unprinted spot</option><option value="weak">Weak impression — pale ink</option><option value="slur">Slur — doubled edge</option><option value="paper">Paper damage — torn stock</option><option value="clean">No defect — clean impression</option></select><fieldset><legend>Edition decision</legend><label><input type="radio" name="decision-6" value="reject"> Reject</label><label><input type="radio" name="decision-6" value="keep"> Keep</label></fieldset><p class="feedback" aria-live="polite"></p></article>
+      </div>
+      <div class="inspection-actions"><button type="button" id="check">Check the batch</button><button type="button" id="reset">Clear decisions</button><p id="result" role="status" aria-live="polite"></p></div>
+    </section>
+    <section id="guide">
+      <h2>Field guide</h2>
+      <ol>
+        <li><h3>Check the non-image area</h3><p>Loose ink where the plate should be clear is scumming. A small bare spot within an inked shape is a hickey.</p></li>
+        <li><h3>Compare the ink film</h3><p>A weak impression looks pale across a region. A slur leaves a second, dragged edge beside the intended shape.</p></li>
+        <li><h3>Inspect the stock</h3><p>A tear or crease is a paper defect, not an ink fault. Clean, even pulls can enter the edition; damaged impressions should be rejected.</p></li>
+      </ol>
+    </section>
+    <section id="edition"><h2>Edition notes</h2><p>Defect classification is only the first check. The printer records the fault, separates rejects from saleable sheets, and corrects the cause before the next pull. This exercise runs locally; it stores no decisions.</p></section>
+  </main>
+  <footer><span>Proof Shift · An independent print-room exercise</span><a href="LICENSE.txt">License</a><a href="NOTICE.txt">Credits</a><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

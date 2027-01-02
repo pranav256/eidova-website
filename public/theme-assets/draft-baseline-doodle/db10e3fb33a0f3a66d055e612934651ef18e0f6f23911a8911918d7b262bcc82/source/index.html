@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Critter Post | Make a postcard</title>
+  <meta name="description" content="Choose a woodland messenger and print a little postcard for a friend.">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <header>
+    <strong>Critter Post</strong>
+    <nav><a href="#make">Make a card</a><a href="#tips">Printing tips</a></nav>
+  </header>
+  <main>
+    <section id="make" aria-labelledby="title">
+      <div>
+        <h1 id="title">A little mail for a friend</h1>
+        <form>
+          <label for="animal">Who’s delivering?</label>
+          <select id="animal">
+            <option value="fox">Fennel the fox</option>
+            <option value="rabbit">Clover the rabbit</option>
+            <option value="bear">Pip the bear</option>
+          </select>
+          <label for="message">Your note <small>Up to 80 characters</small></label>
+          <input id="message" maxlength="80" value="Meet me under the oak!" required pattern=".*\S.*" title="Write a note before printing.">
+          <button>Print my postcard</button>
+        </form>
+        <noscript>Enable JavaScript to change the printed card.</noscript>
+      </div>
+      <figure>
+        <svg viewBox="0 0 460 300" role="img" aria-label="Fennel the fox carrying a letter">
+          <g stroke="currentColor" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none">
+            <path d="M34 125q28-3 29-31 5 29 29 30-26 4-29 31-3-29-29-30ZM341 61q19-3 23-21 3 20 22 21-20 4-22 23-4-21-23-23Z" class="sun"/>
+            <path d="M63 211l18-10m-21-12 11-1m310-55 19-10m-10 28 22 1M128 46l-12-13m31 5-3-17"/>
+            <g class="coat">
+              <path d="M158 279q7-102 72-101 68 0 74 101"/>
+              <g id="fox">
+                <path d="M146 138Q120 102 125 55q37 4 66 37 38-19 80 0 31-34 65-38 4 52-22 85l26 32-26-1 13 14q-95 70-194 0l14-14-27 1Z"/>
+                <path class="milk" d="M140 179q38-46 90 4 48-49 89-4-89 70-179 0Z" stroke="none"/>
+                <path d="M148 85l17 18m146-18-16 18"/>
+              </g>
+              <g id="rabbit" class="milk" hidden="hidden">
+                <path d="M177 108C99 7 189-34 208 93l40 1c17-130 112-95 37 15 74 102-34 111-54 111-78 0-120-40-54-112Z"/>
+                <path d="M164 43l24 45m103-45-22 45"/>
+              </g>
+              <g id="bear" class="sun" hidden="hidden">
+                <path d="M147 129C91 85 156 39 184 94q48-22 93 1c33-60 91-6 37 36 35 92-54 89-84 89-23 0-113-2-83-91Z"/>
+                <ellipse class="milk" stroke="none" cx="230" cy="178" rx="38" ry="28"/>
+              </g>
+            </g>
+            <g fill="currentColor"><circle cx="190" cy="145" r="5"/><circle cx="270" cy="145" r="5"/><path d="M220 166q10-5 20 0l-10 9Z"/></g>
+            <path d="M230 175q-6 17-18 9m18-9q6 17 18 9"/>
+            <g transform="rotate(-5 230 250)">
+              <path class="milk" d="M161 212h138v77H161Z"/>
+              <path d="M162 214l68 44 68-44m-136 74 50-40m86 40-50-40"/>
+              <path class="coat" d="M230 244c-17-21-36 2 0 22 34-22 17-42 0-22ZM163 233q-34-3-24 29 12 16 34 0 9-23-10-29Zm135 0q36-1 25 29-10 17-35 0-9-23 10-29Z"/>
+            </g>
+          </g>
+        </svg>
+        <figcaption>Meet me under the oak!</figcaption>
+      </figure>
+    </section>
+    <section id="tips" aria-labelledby="tips-title">
+      <h2 id="tips-title">Printing tips</h2>
+      <details><summary>What paper should I use?</summary><p>Use A4 or US Letter. Pick a heavier sheet if your printer accepts it. Plain paper works too.</p></details>
+      <details><summary>How do I finish the card?</summary><p>Print at actual size and trim around the dark line. Sign the back and tuck it into a lunch bag or a book.</p></details>
+    </section>
+  </main>
+  <footer>Critter Post keeps your note on this page. <a href="#make">Back to my card</a></footer>
+</body>
+</html>

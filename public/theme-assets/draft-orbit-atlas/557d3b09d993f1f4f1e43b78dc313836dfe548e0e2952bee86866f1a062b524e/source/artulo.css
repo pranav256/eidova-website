@@ -1,0 +1,19 @@
+.site-theme-frame[data-site-theme='draft-orbit-atlas']{--site-background:#f2efe6;--site-ink:#22302e;--site-surface:#faf8f1;--site-rule:#808a7d;--site-muted:#53605a;--site-action:#974527;--site-action-ink:#fff9ed;--site-font:Inter,sans-serif;--site-display:Inter,sans-serif;overflow-wrap:anywhere}
+.site-theme-frame[data-site-theme='draft-orbit-atlas'][data-appearance=dark]{--site-background:#162421;--site-ink:#f3efdf;--site-surface:#213530;--site-rule:#81917c;--site-muted:#c2cbb9;--site-action:#e8ac7c;--site-action-ink:#211d16}
+@media(prefers-color-scheme:dark){.site-theme-frame[data-site-theme='draft-orbit-atlas'][data-appearance=system]{--site-background:#162421;--site-ink:#f3efdf;--site-surface:#213530;--site-rule:#81917c;--site-muted:#c2cbb9;--site-action:#e8ac7c;--site-action-ink:#211d16}}
+.site-theme-frame[data-site-theme='draft-orbit-atlas'] .site-theme-header .header-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1.5rem}
+.site-theme-frame[data-site-theme='draft-orbit-atlas'] .site-theme-header nav{border-block:.25rem double var(--site-rule);padding-block:.8rem;justify-content:start}
+.site-theme-frame[data-site-theme='draft-orbit-atlas'] .site-theme-main{max-width:89rem;grid-template-columns:minmax(0,1fr);gap:2rem}
+.site-theme-frame[data-site-theme='draft-orbit-atlas'] .site-theme-main>*{grid-column:1/-1}
+.site-theme-frame[data-site-theme='draft-orbit-atlas'] .site-theme-hero{border-bottom:.24rem double var(--site-rule);padding-bottom:2rem}
+.site-theme-frame[data-site-theme='draft-orbit-atlas'] h1{font:600 clamp(2.65rem,5.4vw,5.6rem)/.97 Inter,sans-serif;letter-spacing:-.065em}
+.site-theme-frame[data-site-theme='draft-orbit-atlas'] .site-theme-primary{padding:clamp(1rem,3vw,3rem);background:var(--site-surface);border-radius:3.5rem .5rem .5rem .5rem}
+.site-theme-frame[data-site-theme='draft-orbit-atlas'] .site-theme-secondary{border-top:0;padding:1.4rem 0}
+.site-theme-frame[data-site-theme='draft-orbit-atlas'] .footer-top{display:flex;gap:2rem;flex-wrap:wrap;justify-content:space-around;border-block:.25rem double var(--site-rule);padding-block:2rem}
+@media(min-width:68rem){
+ .site-theme-frame[data-site-theme='draft-orbit-atlas'] .site-theme-main:has(.site-theme-hero){grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:1.45rem 4rem;align-items:start}
+ .site-theme-frame[data-site-theme='draft-orbit-atlas'] .site-theme-main:has(.site-theme-hero) :is(.site-theme-hero,.site-theme-secondary){grid-column:1}
+ .site-theme-frame[data-site-theme='draft-orbit-atlas'] .site-theme-main:has(.site-theme-hero) .site-theme-primary{grid-column:2;grid-row:1/span 2}
+ .site-theme-frame[data-site-theme='draft-orbit-atlas'] section[aria-label='Theme catalog']>ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.4rem}
+ .site-theme-frame[data-site-theme='draft-orbit-atlas'] section[aria-label='Theme catalog']>ul>li{min-width:0;padding:1.15rem;border-radius:2rem .3rem .3rem .3rem;border:.08rem solid var(--site-rule)}
+}

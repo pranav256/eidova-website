@@ -89,7 +89,7 @@ try {
   await expect(page.getByRole('navigation', { name: 'Theme catalog pages', exact: true }).getByRole('link', { name: 'Next page', exact: true })).toHaveAttribute('href', /theme=draft-prism-meadow.*mode=dark/);
 
   await page.goto(origin + '/playground', { waitUntil: 'networkidle' });
-  await expectTheme(page, 'eidova-default', 'system');
+  await expectTheme(page, 'artulo-default', 'system');
   await page.emulateMedia({ colorScheme: 'dark' });
   await expect(shell(page)).toHaveCSS('color-scheme', 'dark');
   await page.emulateMedia({ colorScheme: 'light' });
@@ -122,14 +122,14 @@ try {
   await page.getByRole('button', { name: 'Apply to website', exact: true }).click();
   await expectTheme(page, selected.id, 'system');
   await expect(shell(page)).toHaveAttribute('data-theme-revision', selected.revision);
-  const asset = page.locator(`link[data-eidova-theme-asset="${selected.id}"][rel="stylesheet"]`);
+  const asset = page.locator(`link[data-artulo-theme-asset="${selected.id}"][rel="stylesheet"]`);
   await expect(asset).toHaveAttribute('href', selected.siteTheme.css);
   const appliedUrl = new URL(page.url());
   assert.equal(appliedUrl.searchParams.get('q'), selected.id);
   assert.equal(appliedUrl.searchParams.get('preview'), selected.id);
   assert.equal(appliedUrl.hash, '#playground');
   await page.goBack();
-  await expectTheme(page, 'eidova-default', 'system');
+  await expectTheme(page, 'artulo-default', 'system');
   await expect(asset).toHaveCount(0);
   await page.goForward();
   await expectTheme(page, selected.id, 'system');
@@ -152,9 +152,9 @@ try {
   await expectTheme(page, selected.id, 'light');
   await settings.click();
   await page.getByRole('button', { name: 'Reset website design', exact: true }).click();
-  await expectTheme(page, 'eidova-default', 'light');
+  await expectTheme(page, 'artulo-default', 'light');
   await expect(asset).toHaveCount(0);
-  assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('eidova-site-appearance-v1')).themeId), null);
+  assert.equal(await page.evaluate(() => JSON.parse(localStorage.getItem('artulo-site-appearance-v1')).themeId), null);
 
   await page.goto(origin + '/?theme=recent-ovghzcw&mode=dark', { waitUntil: 'networkidle' });
   await expectTheme(page, 'recent-ovghzcw', 'dark');
@@ -215,8 +215,8 @@ try {
 
   for (const width of [390, 1440]) for (const appearance of ['light', 'dark']) {
     await page.setViewportSize({ width, height: 960 });
-    await page.goto(origin + '/comparison?theme=eidova-default&mode=' + appearance);
-    await expectTheme(page, 'eidova-default', appearance);
+    await page.goto(origin + '/comparison?theme=artulo-default&mode=' + appearance);
+    await expectTheme(page, 'artulo-default', appearance);
     await expect(page.getByRole('heading', { name: 'Results pending', exact: true })).toBeVisible();
     const details = page.locator('details.docs-capture-example');
     const summary = details.locator('summary');
@@ -289,7 +289,7 @@ try {
   const { violations } = await new AxeBuilder({ page: linked }).analyze();
   assert.deepEqual(violations.map(({ id, nodes }) => ({ id, targets: nodes.map(node => node.target) })), []);
   await linked.goto(origin + '/?theme=%21invalid&mode=dark', { waitUntil: 'networkidle' });
-  await expectTheme(linked, 'eidova-default', 'dark');
+  await expectTheme(linked, 'artulo-default', 'dark');
   await expect(linked.getByRole('alert').filter({ hasText: 'This theme link is not valid' })).toBeVisible();
   await blocked.close();
 

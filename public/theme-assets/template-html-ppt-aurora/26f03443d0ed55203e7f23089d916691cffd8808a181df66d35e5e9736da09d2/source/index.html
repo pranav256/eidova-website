@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blink Meadow | Firefly timing</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+<header><strong>Blink Meadow</strong><a href="#about">About fireflies</a></header>
+<main><section class="scene"><div><h1>Can you match the flashes?</h1><p>Move the blue dots until they line up with the green diamonds.</p></div>
+<svg viewBox="0 0 600 335" role="img" aria-label="Two swarms of glowing fireflies above tall reeds"><defs><radialGradient id="aura"><stop stop-color="currentColor" stop-opacity=".9"/><stop offset=".28" stop-color="currentColor" stop-opacity=".24"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></radialGradient><g id="fly"><circle r="39" fill="url(#aura)"/><path fill="currentColor" d="M0 0Q-17-17-15-3Q-11 4 0 0Q7-24 14-12Q17-6 0 0"/><ellipse cy="4" rx="4" ry="7" fill="#ffffcb"/></g><g id="reed"><path d="M1 0Q-6-102-34-157Q-10-127 3-44Q12-122 29-126Q8-100 6 0"/><path d="M4 0Q4-113 17-163" stroke="currentColor" fill="none" stroke-width="3"/><rect x="14" y="-189" width="9" height="38" rx="4" transform="rotate(9 17 -163)"/></g></defs>
+<path d="M0 295Q175 178 318 250T600 240V335H0" fill="#182c48"/><path d="M0 255Q110 201 271 282T600 232V335H0" fill="#0d1a33"/>
+<g color="#5ef2c6"><use href="#fly" x="110" y="93"/><use href="#fly" x="288" y="45"/><use href="#fly" x="180" y="188"/><use href="#fly" x="499" y="124"/></g><g color="#7aa2ff"><use href="#fly" x="227" y="105"/><use href="#fly" x="385" y="139"/><use href="#fly" x="313" y="220"/><use href="#fly" x="475" y="56"/></g>
+<g fill="#06091c" color="#06091c"><use href="#reed" x="38" y="335"/><use href="#reed" transform="translate(110 335) scale(.63)"/><use href="#reed" transform="translate(208 335) scale(.42)"/><use href="#reed" transform="translate(396 335) scale(.68)"/><use href="#reed" x="538" y="335"/></g></svg></section>
+<section class="score" aria-label="Timing controls"><div id="beats" role="img" aria-label="Eight beats"></div><div class="adjust"><label for="shift">Shift blue dots <span id="offset"></span><input id="shift" type="range" min="0" max="7" value="0"></label><output id="match"></output><button id="change">Try another pattern</button></div></section>
+<article id="about"><h2>About fireflies</h2><p>Some fireflies gather in large groups and flash together. Here a row shows eight beats of one repeating signal. A dot at the last beat can move around to the first.</p></article></main>
+</body>
+</html>

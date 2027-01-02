@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-kami",
+  "title": "kami (紙 / 纸) · Kin Leaves",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Kin Leaves",
+    "audience": "Readers learning to follow family trees",
+    "purpose": "Discover how a shared ancestor connects two people in a fictional family.",
+    "primaryAction": "Choose two relatives to trace their line and read the family connection."
+  },
+  "design": {
+    "summary": "The hand-drawn branches of a family tree meet a narrow paper margin of relationship notes. Selected names fill with blue ink.",
+    "composition": [
+      "Three generations",
+      "Two name selectors",
+      "Family connection note",
+      "Numbered book index"
+    ],
+    "typography": {
+      "body": "Charter,Georgia,serif",
+      "display": "Charter,Georgia,serif",
+      "mono": "Consolas, Courier New and monospace"
+    },
+    "palette": {
+      "background": "#f5f4ed",
+      "foreground": "#141413",
+      "card": "#faf9f5",
+      "primary": "#1b365d",
+      "primary-foreground": "#faf9f5",
+      "muted-foreground": "#504e49",
+      "border": "#b6b3a9"
+    },
+    "materials": [
+      "Ivory paper",
+      "Blue ink",
+      "Serif captions"
+    ],
+    "useCases": [
+      "Family history",
+      "Reading a diagram",
+      "Genealogy lessons"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Kin Leaves | Family connections"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "LICENSE.txt",
+    "NOTICE.txt",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "app.js",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "component-sources.json",
+    "artulo.css",
+    "index.html",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "licenses/retained-MIT.txt",
+    "style.css",
+    "tokens.css"
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "README.md",
+      "app.js",
+      "artulo.css",
+      "index.html",
+      "style.css"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/draft-baseline-kami",
+        "license": "MIT",
+        "files": [
+          "component-sources.json"
+        ],
+        "notices": [
+          "licenses/retained-MIT.txt",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt",
+          "licenses/lucide-react-LICENSE.txt"
+        ]
+      },
+      {
+        "source": "design://artulo/design-systems/kami/files/tokens.css",
+        "license": "Apache-2.0-labelled supplied terms with modified sections 6 and 9",
+        "files": [
+          "tokens.css"
+        ],
+        "notices": [
+          "licenses/original/LICENSE"
+        ]
+      },
+      {
+        "source": "Inter Latin from @fontsource/inter 5.3.0",
+        "license": "OFL-1.1",
+        "files": [
+          "assets/inter-latin-400-normal.woff2",
+          "assets/inter-latin-600-normal.woff2"
+        ],
+        "notices": [
+          "licenses/Inter-LICENSE.txt"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-baseline-kami/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-baseline-kami/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/retained-MIT.txt"
+    ],
+    "redistributionNotes": "Keep the supplied MIT and third-party notices together with the Inter OFL and original license. The supplied token source retains the Apache-2.0-labelled Open Design terms with modified sections 6 and 9."
+  }
+}

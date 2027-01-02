@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="attic-atlas">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fold Street | The print workshop</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="workshop.css">
+  <script src="press.js" defer></script>
+</head>
+<body>
+  <header><a class="mark" href="#studio">Fold Street</a><nav aria-label="Workshop"><a href="#press">Print desk</a><a href="#notes">Field guide</a><button id="light" hidden>Night shift</button></nav></header>
+  <main>
+    <section id="studio">
+      <div class="letter">
+        <h1>Meet the tiny print shop.</h1>
+        <p>Pick a pair of inks and pull your own landscape print.</p>
+        <a class="action" href="#press">Make a print</a>
+      </div>
+      <figure><img width="700" height="480" src="workshop.svg" alt="Cutaway drawing of a print workshop with a roller press, hanging proofs and a paper rack."><figcaption>Inside the workshop</figcaption></figure>
+      <aside><h2>Shop tour</h2><a href="#ink-note">01 &nbsp; Ink bench</a><a href="#press-note">02 &nbsp; Roller press</a><a href="#paper-note">03 &nbsp; Drying rack</a></aside>
+    </section>
+    <section id="press">
+      <div><h2>Print desk</h2><p>Slide the sun across the ridge and name your print.</p>
+        <form hidden>
+          <label for="inks">Ink pair</label>
+          <select id="inks"><option value="clay">Clay and graphite</option><option value="iris">Iris and pine</option><option value="sea">Sea glass and plum</option></select>
+          <div><output for="offset" id="position">50%</output><label for="offset">Sun position</label></div>
+          <input id="offset" type="range" value="50" min="0" max="100">
+          <label for="caption">Print title</label><input id="caption" maxlength="22" value="High water">
+          <div class="buttons"><button type="submit" class="action">Save vector print</button><button type="reset">Reset plates</button></div>
+          <p id="message" role="status"></p>
+        </form>
+        <noscript>Enable JavaScript to change the inks and download the print.</noscript>
+      </div>
+      <figure>
+        <svg id="proof" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" role="img" aria-label="Two-ink landscape proof">
+          <rect width="480" height="560" fill="#fcfbf7"/>
+          <g fill="#df7653" id="first"><circle cx="240" cy="186" r="94"/><path d="M36 303L124 221 180 256 321 139 444 237V402H36Z"/></g>
+          <g id="second" fill="#303d4c"><path d="M36 158L215 305 354 228 444 299V406H36Z"/>
+            <path d="M36 420H444V426H36ZM96 437H408V441H96ZM193 450H313V453H193Z"/>
+            <text x="36" y="519" font-family="sans-serif" font-size="28" id="title">High water</text>
+          </g>
+        </svg>
+        <figcaption>Proof on warm white paper</figcaption>
+      </figure>
+    </section>
+    <section id="notes"><h2>Field guide</h2>
+      <article id="ink-note"><h3>01 &nbsp; Ink bench</h3><p>Start with the palest ink. On a real bench, roll a thin patch on glass until it sounds like a zipper. Thick ink fills the little gaps between carved lines.</p><a href="#inks">Choose inks</a></article>
+      <article id="press-note"><h3>02 &nbsp; Roller press</h3><p>A pencil mark beside each corner helps the next sheet land in the same place. Printers call this registration. Here you can move the sun against a fixed ridge to compare its position.</p><a href="#offset">Move the sun</a></article>
+      <article id="paper-note"><h3>03 &nbsp; Drying rack</h3><p>Give each sheet its own shelf so the next proof stays clean. For your digital edition, save a copy after each change. The Scalable Vector Graphics (SVG) file keeps sharp edges at any print size.</p><a href="#press">Return to the desk</a></article>
+    </section>
+  </main>
+  <footer>Fold Street is a digital print workshop.<a href="DESIGN.md">Design</a><a href="SETUP.md">Setup</a><a href="NOTICE.txt">Credits</a></footer>
+</body>
+</html>

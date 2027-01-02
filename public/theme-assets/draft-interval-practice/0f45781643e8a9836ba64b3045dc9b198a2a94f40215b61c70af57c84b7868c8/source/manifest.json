@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-interval-practice",
+  "title": "Interval Practice",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Soundings · One tide at Reed Mouth",
+    "audience": "Field sketchers and geography students studying a tidal inlet",
+    "purpose": "Compare three observations of a sand spit against the same channel markers.",
+    "primaryAction": "Choose a tide and trace the low water line to locate the submerged pool."
+  },
+  "design": {
+    "summary": "An illustrated estuary floats above a tilted survey sheet. A narrow timetable changes the visible sand, while the dashed trace holds the morning shoreline in place for comparison.",
+    "composition": ["A small masthead leaves most of the first view to the map and its timetable.","The reed bed and orange posts stay fixed when the tide changes. Each waterline has a reading note.","The phone layout places times above the plate. Artulo uses offset catalog sheets and a split detail layout."],
+    "typography": {"body":"Inter 400 at 1rem with 1.5 line height", "display":"Inter 500 with close tracking and a 600 masthead", "mono":"Tabular Inter numerals align observations."},
+    "palette": {"paper":"#fafaf7","ink":"#252726","sage":"#e1e5db","rule":"#9a9e94","water":"#286263","focus":"#244ccc"},
+    "materials": ["The SVG plate separates rippled water, marsh and sand into registered shapes.","A fine frame and shallow shadow distinguish the backing sheet from the map."],
+    "useCases": ["Coastal field journals","Geography teaching aids","Landscape studies comparing seasonal change"]
+  },
+  "entrypoint":"index.html",
+  "pages":[{"path":"index.html","title":"One tide at Reed Mouth | Soundings"}],
+  "files":["index.html","shore.css","artulo.css","DESIGN.md","SETUP.md","NOTICE.txt","LICENSE","THIRD_PARTY_NOTICES.txt","fonts.css","assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2","licenses/original/LICENSE","licenses/Inter-LICENSE.txt","licenses/lucide-react-LICENSE.txt","licenses/react-LICENSE.txt","licenses/react-dom-LICENSE.txt"],
+  "siteTheme":{"layout":"atlas","css":"artulo.css","fonts":["assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2"]},
+  "documentation":{"setup":"SETUP.md","design":"DESIGN.md"},
+  "provenance":{
+    "author":"Artulo contributors, AI-assisted illustration, field notes and adapter",
+    "license":"MIT",
+    "authored":["index.html","shore.css","artulo.css","DESIGN.md","SETUP.md","NOTICE.txt"],
+    "upstream":[{"source":"content/artulo/design-templates/draft-interval-practice","license":"MIT for the kit, Apache-2.0 for the original catalog source","files":["fonts.css"],"notices":["LICENSE","THIRD_PARTY_NOTICES.txt","licenses/original/LICENSE"],"note":"The palette and focus treatments follow the Interval Practice light and dark tokens. The map and local controls are original."}],
+    "assets":[
+      {"path":"assets/inter-latin-400-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt", "source": "draft-interval-practice/assets/inter-latin-400-normal.woff2"},
+      {"path":"assets/inter-latin-500-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt", "source": "draft-interval-practice/assets/inter-latin-500-normal.woff2"},
+      {"path":"assets/inter-latin-600-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt", "source": "draft-interval-practice/assets/inter-latin-600-normal.woff2"}
+    ],
+    "retainedNotices":["NOTICE.txt","LICENSE","THIRD_PARTY_NOTICES.txt","licenses/original/LICENSE","licenses/Inter-LICENSE.txt","licenses/lucide-react-LICENSE.txt","licenses/react-LICENSE.txt","licenses/react-dom-LICENSE.txt"],
+    "redistributionNotes":"Preserve all supplied notices and the Inter font license with the illustrated study. The dependency notices describe the upstream preview."
+  }
+}

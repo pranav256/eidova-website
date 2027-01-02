@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-vfgog12",
+  "title": "Artulo Magnetic Field",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {"name":"Crossneedle", "audience":"Walkers learning to read bearings on a printed map", "purpose":"Explore four landmark bearings and learn to calculate the return angle.", "primaryAction":"Select a landmark and use the practice dial to check its return bearing."},
+  "design": {
+    "summary":"A dark map lesson pairs magnetically responsive labels with a large, luminous contour dial. Four plotted landmarks lead into a guided return-bearing exercise.",
+    "composition":["Four tags and a large numeric bearing share the left side of the opening.","The blue pointer sits inside an original circular contour drawing that moves between the controls and reading on small screens.","A short field guide precedes the self-check exercise.","The Artulo adapter places the navigation in a narrow instrument rail and pairs the introduction with a round viewport."],
+    "typography":{"body":"Arial at a generous line height","display":"Large medium-weight heading and tabular degree readings"},
+    "palette":{"night":"#090a0c","ink":"#f1f1f2","glass":"#121821","ice":"#a9c9ff","controls":"#151619","notes":"#ccc","pearl":"#e7e8eb","slate":"#121316"},
+    "materials":["Faint etched contours and tick marks","Ice-blue direction needle and selected tags","Soft-edged graphite control surface"],
+    "useCases":["Interactive geography lessons","Outdoor skills manuals","Technical articles with a working diagram"]
+  },
+  "entrypoint":"index.html",
+  "pages":[{"path":"index.html","title":"Crossneedle | Reading a bearing"}],
+  "files":["index.html","styles.css","script.js","artulo.css","README.md","DESIGN.md","LICENSE","LICENSE.txt"],
+  "siteTheme":{"layout":"studio","css":"artulo.css","fonts":[]},
+  "documentation":{"setup":"README.md","design":"DESIGN.md"},
+  "provenance":{
+    "author":"Artulo contributors, AI-assisted illustration and implementation",
+    "license":"MIT",
+    "authored":["index.html","styles.css","script.js","artulo.css","README.md","DESIGN.md"],
+    "upstream":[{"source":"design://artulo/design-templates/recent-vfgog12","license":"MIT","files":[],"notices":["LICENSE"],"note":"The original template describes the dark palette and pointer-driven tag behavior. Its visual source was Magnetic UI Web Interaction."}],
+    "assets":[],"retainedNotices":["LICENSE","LICENSE.txt"],
+    "redistributionNotes":"Keep both MIT notices. The inline compass drawing and practice text are original. No reference code or media are included."
+  }
+}

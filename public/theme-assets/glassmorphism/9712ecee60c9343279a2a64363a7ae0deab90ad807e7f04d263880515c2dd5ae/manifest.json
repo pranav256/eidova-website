@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "id": "glassmorphism",
+  "title": "Glassmorphism",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Thin Film",
+    "audience": "Maths students comparing areas and volumes",
+    "purpose": "See how the same air needs more film when divided into separate bubbles.",
+    "primaryAction": "Choose the number of bubbles and change the original radius."
+  },
+  "design": {
+    "summary": "A single large iridescent sphere faces a group of equal bubbles. The comparison floats above a cyan and violet wash on frosted glass.",
+    "composition": [
+      "The experiment begins with a question above the glass plate.",
+      "The smaller bubbles share a common scale with the original.",
+      "Artulo places a translucent navigation strip above a centred gallery with a wide lead preview in each group."
+    ],
+    "typography": {
+      "body": "Inter with system fallback",
+      "display": "Inter with a system sans-serif fallback"
+    },
+    "palette": {
+      "ground": "#eef6ff",
+      "surface": "#f7fbff",
+      "ink": "#102033",
+      "muted": "#34465f",
+      "rule": "#8193af",
+      "action": "#2659ab",
+      "actionInk": "#ffffff"
+    },
+    "materials": [
+      "Cyan light",
+      "Violet rims",
+      "Frosted control surface"
+    ],
+    "useCases": [
+      "Geometry lessons",
+      "Science exhibits",
+      "Surface area demonstrations"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Thin Film | Bubble experiment"
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 928,
+      "sha256": "dba2af055ffa6463cfa2dfcaf6f0a383b9e7fa53e7c04554578c6cdadccb1988",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 326,
+      "sha256": "84bb4f8d268363a60afabfbacb4ab07ea51dd48d2b2f77bc04c9e82d9843c932",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 347,
+      "sha256": "466b7113534dbe50081c02f13e85fbae35af1c335444ca09bdc61a839a7af60b",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "app.js",
+      "bytes": 1912,
+      "sha256": "3a9db24980a203192666dfde39f4f271c28952caf016cdd440bf2124479473f9",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 5305,
+      "sha256": "a8c2488caf167f9239222c4cda5913ea010e299db4d700cc287585f86cefc0c3",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 3197,
+      "sha256": "4447a522eb4b503e56b872c48308b9aeca9717b271ab400edc6e5c36dc9729a1",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3246,
+      "sha256": "8a87d20c880004ecdaefcdeb53a6ea0501ec34c355c3b79a210209d715c10849",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 1815,
+      "sha256": "469f6268f5912766d1d83804120c2bbc89687f4b873d3e027a62891acfb53781",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "style.css",
+      "bytes": 3176,
+      "sha256": "c79527a72a994341c725fc7558836e9d082638a8edbef24de8f1bfb773fef9df",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted original site, artwork and structural adapter)",
+    "license": "MIT for original work. Retained files use Apache-2.0-labelled bundled terms with modified sections 6 and 9.",
+    "authored": [
+      "DESIGN.md",
+      "README.md",
+      "app.js",
+      "artulo.css",
+      "index.html",
+      "style.css"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-systems/glassmorphism",
+        "license": "Apache-2.0-labelled bundled terms with modified sections 6 and 9",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "THIRD_PARTY_NOTICES.txt",
+          "original/LICENSE"
+        ],
+        "note": "The complete original Glassmorphism tokens and OpenDesign license are retained under original/. The bundled Apache-2.0-labelled license has modified sections 6 and 9."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt",
+      "original/LICENSE"
+    ],
+    "redistributionNotes": "Keep all supplied license files and notices. Artwork is original. The complete original Glassmorphism tokens and OpenDesign license are retained under original/. The bundled Apache-2.0-labelled license has modified sections 6 and 9."
+  },
+  "revision": "9712ecee60c9343279a2a64363a7ae0deab90ad807e7f04d263880515c2dd5ae",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 11616,
+    "sha256": "a9afc6c7e1637f3ea85142e680ca662dc57a2200c2bb726b092d340aa9ec395c",
+    "mimeType": "application/gzip"
+  }
+}

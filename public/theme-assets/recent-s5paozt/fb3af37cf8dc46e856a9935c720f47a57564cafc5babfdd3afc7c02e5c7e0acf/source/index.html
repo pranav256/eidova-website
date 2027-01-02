@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Measure a ring’s inside diameter, calculate its circumference and compare two readings.">
+  <title>Forma Circular | A guide to measuring rings</title>
+  <link rel="stylesheet" href="forma.css"><script defer src="forma.js"></script>
+</head><body id="top">
+<header><a href="#top" class="name">Forma Circular</a><a href="#method">Measuring guide</a></header>
+<main>
+  <section class="plate" aria-labelledby="heading">
+    <div class="title"><h1 id="heading">Measure<br> a ring</h1><p>Start with a band that fits. Measure across its centre from one inside edge to the other.</p></div>
+    <figure>
+      <svg viewBox="0 0 480 520" role="img" aria-label="Polished silver band with a line marking the diameter of its opening">
+        <defs>
+          <linearGradient id="metal" x1="0" x2="1" y1=".28" y2=".73">
+            <stop stop-color="#383838"/><stop offset=".06" stop-color="#d1d1ce"/><stop offset=".18" stop-color="#fdfdfb"/><stop offset=".24" stop-color="#696d70"/><stop offset=".28" stop-color="#232322"/><stop offset=".38" stop-color="#e0ded9"/><stop offset=".45" stop-color="#fff"/><stop offset=".6" stop-color="#8c8d8a"/><stop offset=".71" stop-color="#373834"/><stop offset=".78" stop-color="#101211"/><stop offset=".9" stop-color="#d9d7d2"/><stop offset="1" stop-color="#fcfaf7"/>
+          </linearGradient>
+          <linearGradient id="inside" x1=".17" x2=".82" y2=".93"><stop stop-color="#151618"/><stop offset=".14" stop-color="#abaeaa"/><stop offset=".36" stop-color="#fdfcfa"/><stop offset=".53" stop-color="#b7b5b1"/><stop offset=".79" stop-color="#4b4d50"/><stop offset="1" stop-color="#fafafa"/></linearGradient>
+          <radialGradient id="shade"><stop stop-opacity=".32"/><stop offset="1" stop-opacity="0"/></radialGradient>
+        </defs>
+        <ellipse cx="240" cy="475" rx="205" ry="22" fill="url(#shade)"/>
+        <g id="band" transform="translate(240 249)">
+          <circle r="185" fill="none" stroke="url(#metal)" stroke-width="45"/>
+          <circle r="174" fill="none" stroke="url(#inside)" stroke-width="23"/>
+          <circle r="186" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="2"/>
+          <circle r="205" fill="none" stroke="#222" stroke-opacity=".3"/>
+          <path d="M-162 0H162m-162-9v18M162-9V9" stroke="#191817" stroke-width="2"/>
+          <path d="M-163 0l13 5v-10Zm326 0-13-5V5Z"/>
+          <text id="dimension" text-anchor="middle" y="-23" font-family="Georgia,serif" font-size="32">17.5 mm</text>
+        </g>
+      </svg>
+      <figcaption>Illustration only. Use a ruler for scale.</figcaption>
+    </figure>
+    <div class="readings">
+      <label for="diameter">Inside diameter in mm</label>
+      <div class="control"><button id="less" aria-label="Decrease diameter">−</button><input id="diameter" type="number" inputmode="decimal" min="12" max="26" value="17.5" step="0.1" required aria-describedby="range"><button id="more" aria-label="Increase diameter">+</button></div>
+      <p id="range">12 to 26 mm, to one decimal place</p>
+      <label for="length">Inside circumference</label><output id="length" for="diameter">55.0 mm</output>
+      <button id="keep">Keep this reading</button>
+      <p id="comparison" role="status"></p>
+      <noscript>Multiply your diameter by π. Enable JavaScript to compare two rings.</noscript>
+    </div>
+  </section>
+  <section id="method"><h2>Measuring guide</h2>
+    <ol><li><h3>Choose the band</h3><p>Use a round ring that fits the intended finger. Match the width of the band you plan to wear.</p></li>
+    <li><h3>Find the centre</h3><p>Lay the ring flat. Read the widest part of the opening in millimetres. Leave out the metal on both sides.</p></li>
+    <li><h3>Compare the fit</h3><p>Keep your first reading, then enter the second. The difference is the change in circumference. Check the maker’s size chart before choosing a size.</p></li></ol>
+  </section>
+</main><footer><a href="#top">Back to the ring</a><a href="NOTICE.txt">Credits</a></footer>
+</body></html>

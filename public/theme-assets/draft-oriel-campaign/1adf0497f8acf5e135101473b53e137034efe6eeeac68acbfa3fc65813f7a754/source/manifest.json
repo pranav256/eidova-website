@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-oriel-campaign",
+  "title": "Artulo Oriel Campaign",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Sideways",
+    "purpose": "Publish two evenings of contemporary dance and help visitors make a personal running order.",
+    "primaryAction": "Choose performances across both nights and download a schedule",
+    "audience": "Dance audiences planning a weekend at a converted swimming pool"
+  },
+  "design": {
+    "summary": "A dancer crosses a cream spotlight beside a split title on rose. Beneath the festival poster, ruled performances and a dark-rimmed personal programme guide a visit to the Lido.",
+    "composition": ["Two-line poster title and original leaping figure", "Day index beside the running order", "Tinted personal schedule", "Venue notes", "Paired campaign and action panels on Artulo"],
+    "typography": { "body": "Inter 400 with Inter 500 times", "display": "Inter 600 with tightly spaced poster lettering" },
+    "palette": { "ground": "#f1ecef", "rose": "#e9bad8", "ink": "#24101e", "spotlight": "#fff5da", "ribbon": "#b71f58" },
+    "materials": ["Rose poster stock", "Polished dark frames", "Tinted wells", "Pressed capsule controls"],
+    "useCases": ["Dance festivals", "Theatre seasons", "Cultural programmes with personal itineraries"]
+  },
+  "entrypoint": "index.html",
+  "pages": [{ "path": "index.html", "title": "Sideways | A dance weekend at the Lido" }],
+  "files": ["index.html", "styles.css", "script.js", "artulo.css", "README.md", "DESIGN.md", "NOTICE.txt", "LICENSE.txt", "licenses/Template-MIT.txt", "licenses/Catalog-Apache.txt", "fonts.css", "licenses/Inter-LICENSE.txt", "assets/inter-latin-400-normal.woff2", "assets/inter-latin-500-normal.woff2", "assets/inter-latin-600-normal.woff2"],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "artulo.css",
+    "fonts": ["assets/inter-latin-400-normal.woff2", "assets/inter-latin-500-normal.woff2", "assets/inter-latin-600-normal.woff2"]
+  },
+  "documentation": { "setup": "README.md", "design": "DESIGN.md" },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": ["index.html", "styles.css", "script.js", "artulo.css", "README.md", "DESIGN.md", "NOTICE.txt", "LICENSE.txt"],
+    "upstream": [
+      { "source": "Pranav, Oriel Campaign materials. Visual reference recorded as Meta x Kylie Glasses Campaign.", "url": "https://recent.design/i/hrny21x-editorial-campaign-concepts", "license": "MIT", "files": ["fonts.css"], "notices": ["licenses/Template-MIT.txt"], "note": "Only the authored palette and control materials inform styles.css and artulo.css. The reference media are excluded." },
+      { "source": "Open Design catalog lineage", "license": "Apache-2.0-labelled supplied terms with modified sections 6 and 9", "files": [], "notices": ["licenses/Catalog-Apache.txt", "NOTICE.txt"] }
+    ],
+    "assets": [
+      { "path": "assets/inter-latin-400-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "notice": "licenses/Inter-LICENSE.txt", "source": "https://github.com/rsms/inter" },
+      { "path": "assets/inter-latin-500-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "notice": "licenses/Inter-LICENSE.txt", "source": "https://github.com/rsms/inter" },
+      { "path": "assets/inter-latin-600-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "notice": "licenses/Inter-LICENSE.txt", "source": "https://github.com/rsms/inter" }
+    ],
+    "retainedNotices": ["licenses/Catalog-Apache.txt", "licenses/Template-MIT.txt", "NOTICE.txt", "licenses/Inter-LICENSE.txt", "LICENSE.txt"],
+    "redistributionNotes": "Preserve the MIT, supplied catalog and Inter notices. The festival illustration and inline mark are original MIT work."
+  }
+}

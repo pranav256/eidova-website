@@ -1,0 +1,5 @@
+# Apex Twelve
+
+Open `index.html` in a browser. Enable JavaScript to use the interactive controls. It works offline without installing dependencies. Set the lap after which the car stops and select the tyre wear rate. The result compares against twelve continuous laps. Find best stop searches all eleven choices. Times are illustrative.
+
+Appearance follows the system. Append `?mode=light` or `?mode=dark` to override it. The Artulo atlas adapter lives in `artulo.css`. Keep the notices listed in NOTICE.txt with this folder.

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Find the bell, oral arms and short tentacles of a moon jelly in a labelled drawing.">
+  <title>Moon Drift | Aquarium field guide</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header><b>Moon Drift</b><a href="#visit">Observation tip</a></header>
+<main><figure>
+  <svg viewBox="0 0 480 460" role="img" aria-labelledby="description"><title id="description"></title>
+    <defs><path id="arm" d="M0 0Q-38 29 -10 61T-8 124Q-35 155 5 198Q-6 164 15 143Q44 113 13 70Q-6 45 25 0Z"/></defs>
+    <g class="bubbles"><circle cx="52" cy="90" r="10"/><circle cx="75" cy="57" r="4"/><circle cx="405" cy="317" r="8"/><circle cx="387" cy="354" r="16"/><circle cx="409" cy="384" r="5"/></g>
+    <g id="arms"><use href="#arm" transform="translate(158 204) rotate(9)"/><use href="#arm" transform="translate(211 204) scale(1 1.15)"/><use href="#arm" transform="translate(271 204) scale(-1 .9)"/><use href="#arm" transform="translate(324 204) rotate(-9) scale(-1 1.06)"/></g>
+    <g id="fringe"><path d="M60 205q-8 18 0 32t0 18"/><path d="M75 205q-8 18 0 32t0 24"/><path d="M90 205q-8 18 0 32t0 30"/><path d="M105 205q-8 18 0 32t0 36"/><path d="M120 205q-8 18 0 32t0 18"/><path d="M135 205q-8 18 0 32t0 24"/><path d="M150 205q-8 18 0 32t0 30"/><path d="M165 205q-8 18 0 32t0 36"/><path d="M180 205q-8 18 0 32t0 18"/><path d="M195 205q-8 18 0 32t0 24"/><path d="M210 205q-8 18 0 32t0 30"/><path d="M225 205q-8 18 0 32t0 36"/><path d="M240 205q-8 18 0 32t0 18"/><path d="M255 205q-8 18 0 32t0 24"/><path d="M270 205q-8 18 0 32t0 30"/><path d="M285 205q-8 18 0 32t0 36"/><path d="M300 205q-8 18 0 32t0 18"/><path d="M315 205q-8 18 0 32t0 24"/><path d="M330 205q-8 18 0 32t0 30"/><path d="M345 205q-8 18 0 32t0 36"/><path d="M360 205q-8 18 0 32t0 18"/><path d="M375 205q-8 18 0 32t0 24"/><path d="M390 205q-8 18 0 32t0 30"/><path d="M405 205q-8 18 0 32t0 36"/><path d="M420 205q-8 18 0 32t0 18"/></g>
+    <g id="bell"><path d="M52 205C63 -27 417 -27 428 205Q395 233 366 211Q334 233 301 211Q268 233 238 211Q204 233 176 211Q143 233 112 211Q83 233 52 205Z"/><path class="ribs" d="M112 211C114 4 365 4 366 211M176 211C180 -3 300 -3 301 211M238 211V42M55 190Q242 135 425 190"/></g>
+  </svg><figcaption id="caption"></figcaption>
+</figure>
+<section><h1>The moon jelly</h1><p id="intro">Choose a part to see where it is and what it does.</p>
+  <div role="group" aria-label="Body parts"><button data-primary>Bell</button><button>Oral arms</button><button>Tentacles</button></div>
+  <div role="status"><h2 id="part"></h2><p id="note"></p></div>
+</section>
+<aside id="visit"><h2>Observation tip</h2><p>Watch the lower edge of the bell as it contracts. The short fringe follows the rim while the long, folded arms hang from the centre.</p></aside></main>
+</body>
+</html>

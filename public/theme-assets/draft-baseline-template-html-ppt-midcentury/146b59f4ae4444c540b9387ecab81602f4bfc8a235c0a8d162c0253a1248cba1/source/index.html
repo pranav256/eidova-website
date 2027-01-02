@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Citrus Hour | The soda fountain</title>
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="fountain.css"><script defer src="tasting.js"></script>
+</head>
+<body id="top">
+  <header><span>Alcohol-free sodas</span><h1>Citrus Hour</h1><a href="#menu">All six drinks ↓</a></header>
+  <main>
+    <section class="counter" aria-labelledby="finder">
+      <div class="order">
+        <h2 id="finder">Find your fizz</h2><p>Pick a fruit and a finish to meet your soda.</p>
+        <label for="fruit">Fruit</label>
+        <select id="fruit"><option>Orange</option><option>Lemon</option><option>Lime</option></select>
+        <label for="finish">Finish</label>
+        <select id="finish"><option>Spiced</option><option>Herbal</option></select>
+        <button id="swap">Try the other finish</button>
+      </div>
+      <svg id="glass" viewBox="0 0 340 430" aria-hidden="true">
+        <ellipse cx="182" cy="392" rx="129" ry="13" class="shadow"/>
+        <circle cx="166" cy="198" r="148" class="sun"/>
+        <path d="M196 111 248 20 307 35" fill="none" class="straw" stroke-width="14"/>
+        <path d="M79 107H267L234 377Q178 397 112 377Z" class="cream" stroke="currentColor" stroke-width="4"/>
+        <path d="M94 152Q155 139 251 152L222 368Q174 383 124 368Z" class="juice"/>
+        <g class="cream"><path d="m129 188 44-13 11 40-43 9zm59 63 29-9 6 28-29 7z" opacity=".73"/><circle cx="202" cy="195" r="8"/><circle cx="159" cy="321" r="6"/><circle cx="218" cy="171" r="5"/><circle cx="191" cy="300" r="4"/><circle cx="160" cy="277" r="9"/></g>
+        <g transform="translate(99 109) rotate(-12)">
+          <circle r="78" class="cream"/><circle r="73" class="juice"/>
+          <g fill="none" class="peel" stroke-width="5"><circle r="62"/><path d="M0 -62V62M-62 0H62M-44 -44 44 44M-44 44 44 -44"/></g><circle r="9" class="cream"/>
+        </g>
+        <g id="herbs" hidden><path class="leaf" d="M210 150Q189 92 128 95 140 152 210 150M210 150Q200 76 281 66 275 130 210 150"/><path d="M151 105 210 150 263 86" fill="none" stroke="currentColor" stroke-width="2"/></g>
+        <g id="spice"><path d="M212 158 165 51M228 151 199 51" class="bark" stroke-width="15"/><path d="M210 146 172 59M226 143 205 62" fill="none" stroke="currentColor" stroke-width="2"/></g>
+        <path d="M46 240Q48 276 74 277 47 277 46 316 43 277 18 277 43 276 46 240M282 194Q284 225 311 227 284 229 282 262 278 229 254 227 278 225 282 194"/>
+      </svg>
+      <div class="ticket" role="status"><span id="number"></span><h2 id="name"></h2><p id="note"></p><p id="alternate"></p></div>
+      <noscript>Enable JavaScript to browse the six sodas.</noscript>
+    </section>
+    <section id="menu" aria-labelledby="tasting"><h2 id="tasting">The tasting menu</h2><p>Choose a name to see it at the fountain.</p><ol></ol></section>
+  </main>
+  <footer>Citrus Hour · Soda fountain<a href="#top">Back to the counter ↑</a></footer>
+</body>
+</html>

@@ -1,0 +1,55 @@
+/* Hallmark · theme: Security Layers · shape: app screen · nav: bench index · footer: imprint · signature: exploded tray */
+/* Critique: reserve drawing space while the user revises sizes so inputs stay under the pointer. */
+:root{--paper:#fcfdff;--blue:#243fae;--caption:#494e60;--clear:transparent;--face:Arial,Helvetica,sans-serif;--serif:Georgia,serif;--mono:'Courier New',monospace;--gutter:clamp(1.1rem,6vw,6rem)}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+body{margin:auto;max-width:100rem;padding-inline:var(--gutter);background:var(--bg);color:var(--fg);font:1rem/1.5 var(--face)}
+header,footer,nav,.brand,figcaption,.row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem 1.4rem}
+header,footer{padding-block:1rem;border-bottom:.0625rem solid var(--line)}
+footer{border-top:.0625rem solid var(--line);font-family:var(--mono)}
+.brand{font-weight:600;font-size:1.35rem;letter-spacing:-.04em;gap:.55rem;text-decoration:none}
+.brand svg{width:2.25rem;stroke:var(--blue);fill:none;stroke-width:3}
+a{display:inline-flex;min-height:2.75rem;align-items:center;color:inherit;text-underline-offset:.27rem}
+a:hover,summary:hover{color:var(--blue)}
+button,select,input{min-height:2.9rem;font:inherit;color:inherit;border:.0625rem solid var(--caption);padding:.65rem .9rem;background:var(--paper);border-radius:.2rem}
+button,select,summary{cursor:pointer}
+button{border-radius:2rem;padding-inline:1.25rem;background:var(--clear)}
+.action,button[aria-pressed=true]{background:var(--blue);color:var(--paper);border-color:var(--blue)}
+button:hover{box-shadow:0 0 0 .12rem var(--accent)}
+button:active{background:var(--fg);color:var(--paper)}
+:focus-visible{outline:.18rem solid var(--blue);outline-offset:.25rem}
+h1,h2,h3,figure,p,ol{margin:0;padding:0;min-width:0;overflow-wrap:break-word}
+h1,h2{font:400 clamp(2.8rem,7vw,5.625rem)/1.03 var(--serif);letter-spacing:-.055em;text-wrap:balance}
+h1{margin:clamp(2rem,4vw,4rem) 0 1rem}
+h2{font-size:clamp(2.4rem,4.5vw,4rem)}
+h3{font:400 1.5rem/1.2 var(--serif)}
+#size>p{font-size:1.12rem;color:var(--caption)}
+.drawing{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:var(--gutter);margin-block:1.5rem var(--gutter);align-items:center}
+#model{display:block;width:100%;height:auto}
+figcaption,#pieces span,#pieces output{font:1rem/1.4 var(--mono);font-variant-numeric:tabular-nums}
+figcaption{padding-top:1rem;border-top:.0625rem solid var(--line);color:var(--caption);font-size:.92rem}
+figcaption button{font-family:var(--face)}
+form{display:flex;flex-wrap:wrap;gap:1rem .7rem;align-items:center;align-content:center}
+label,legend{font-size:.95rem;font-weight:600}
+form>label,fieldset,#hint{flex-basis:100%;min-width:0}
+form>label{display:grid;grid-template-columns:minmax(0,1fr) minmax(6rem,40%);align-items:center;gap:.75rem}
+fieldset{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;padding:0 0 1.5rem;margin:0;border:0;border-bottom:.0625rem solid var(--line)}
+legend{font-size:1.18rem;padding:0;margin-bottom:1rem}
+input,select{display:block;min-width:0;width:100%;font-weight:400;font-size:1rem;font-variant-numeric:tabular-nums}
+input{margin-top:.4rem;padding:.55rem}
+#hint{color:var(--caption);font-size:.95rem}
+form:invalid #hint{font-weight:600;color:var(--fg)}
+#list,#join{padding-block:var(--gutter);scroll-margin-top:1rem;border-top:.0625rem solid var(--line)}
+#summary{margin-block:1.25rem 2rem}
+#pieces{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}
+#pieces li{display:grid;gap:1rem;background:var(--paper);padding:clamp(1rem,2.2vw,2.25rem);border-top:.16rem solid var(--accent)}
+#pieces output{font-size:clamp(1.16rem,1.9vw,1.75rem);color:var(--blue)}
+#pieces span{font-size:.9rem;color:var(--caption)}
+#join{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:var(--gutter)}
+details{border-bottom:.0625rem solid var(--line)}
+summary{font-size:1.2rem;padding:1rem 0}
+details p{max-width:60ch;padding-bottom:1.5rem}
+[hidden]{display:none!important}
+@media(max-width:56rem){.drawing,#join{grid-template-columns:minmax(0,1fr)}.drawing{margin-block:1.15rem 3rem}figure{max-width:35rem;margin:auto;width:100%}#list,#join{padding-block:3rem}}
+@media(max-width:43rem){#pieces{grid-template-columns:minmax(0,1fr)}header{gap:.25rem}nav{width:100%}figcaption{justify-content:center}#pieces li{gap:.5rem}}
+@media(max-width:22rem){fieldset,form>label{grid-template-columns:minmax(0,1fr)}nav{gap:.25rem}}

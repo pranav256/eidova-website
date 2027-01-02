@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Civic Pencil | Edit a pool notice</title>
+  <meta name="description" content="Practice plain English by shortening a neighbourhood pool announcement and comparing the revised notice.">
+  <link rel="stylesheet" href="desk.css">
+  <script defer src="edit.js"></script>
+</head>
+<body>
+  <header>
+    <strong>Civic Pencil</strong>
+    <nav aria-label="Lesson"><a href="#lesson">Exercise</a><a href="#notes">Style notes</a></nav>
+    <p>Public writing school</p>
+  </header>
+  <main>
+    <section id="lesson" aria-labelledby="heading">
+      <img class="art" src="pool.svg" width="840" height="210" alt="A swimmer in a blue cap passes the lane flags and a high diving chair.">
+      <h1 id="heading">Trim the notice</h1>
+      <p>Replace the underlined phrases to make this pool notice clearer.</p>
+      <article>
+        <h2>Maple Pool · Tuesday closure</h2>
+        <p id="notice"><button type="button" class="edit" data-revision="We’ll close">We will be closing</button> Maple Pool on Tuesday <button type="button" class="edit" data-revision="to">in order to</button> <button type="button" class="edit" data-revision="repair">carry out repairs to</button> the steps. Please use Oak Pool <button type="button" class="edit" data-revision="until">until such time as</button> we reopen on Wednesday.</p>
+      </article>
+      <div class="bar"><output id="result"></output><button type="button" id="reset">Start over</button></div>
+      <details><summary>Compare drafts</summary><h3>Original</h3><p id="before"></p><h3>Revision</h3><p id="after"></p></details>
+    </section>
+    <aside id="notes" aria-labelledby="rules">
+      <h2 id="rules">Style notes</h2>
+      <dl>
+        <dt>01 · Lead with the action</dt><dd>Use the simple future when announcing a closure. A contraction suits a neighborhood notice.</dd>
+        <dt>02 · Explain why</dt><dd>The word “to” can introduce the reason on its own.</dd>
+        <dt>03 · Pick a verb</dt><dd>“Repair” tells readers what the crew will do.</dd>
+        <dt>04 · Keep the date</dt><dd>Readers need to know when they can return. Keep Wednesday in the sentence.</dd>
+      </dl>
+      <p>Select a revised phrase again to undo it. The draft stays on this page.</p>
+    </aside>
+  </main>
+  <footer>Practice notice for a fictional pool <a href="#lesson">Return to exercise ↑</a></footer>
+</body>
+</html>

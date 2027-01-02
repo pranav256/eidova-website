@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Word Passage | Borrowed words</title><meta name="description" content="Match six English words to the languages they came from, then read a short origin story for each one.">
+  <link rel="stylesheet" href="reading.css"><script defer src="origins.js"></script>
+</head>
+<body id="start">
+  <header><a class="brand" href="#start"><svg width="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M1 3C9 2 13 5 15 8 17 5 21 2 29 3V24Q19 23 15 28 11 23 1 24Z" fill="currentColor"/><path d="M15 8V28" stroke="white"/></svg>Word Passage</a><a href="#index">Reading index ↓</a></header>
+  <main>
+    <article aria-labelledby="headline">
+      <h1 id="headline">Borrowed words</h1>
+      <p>Which language gave English each of these six words?</p>
+      <svg class="ribbon" viewBox="0 0 740 142" aria-hidden="true">
+        <defs><path id="strand" d="M4 102C104 102 110 18 197 18S302 123 389 123 490 19 567 19 666 74 736 74"/></defs>
+        <g stroke="currentColor" fill="none" stroke-width="1.5">
+          <use href="#strand"/><use href="#strand" y="4"/><use href="#strand" y="8"/><use href="#strand" y="12"/>
+          <g transform="translate(0 142) scale(1 -1)"><use href="#strand"/><use href="#strand" y="4"/><use href="#strand" y="8"/><use href="#strand" y="12"/></g>
+          <circle cx="194" cy="70" r="26"/><circle cx="389" cy="70" r="26"/><circle cx="567" cy="70" r="26"/>
+        </g>
+        <g fill="currentColor"><circle cx="194" cy="70" r="17"/><path d="M389 46 412 70 389 94 366 70Z"/><path d="M551 54h32v32h-32z"/></g>
+      </svg>
+      <div class="page">
+        <p id="position"></p><h2 id="word" tabindex="-1"></h2><p id="sentence"></p>
+        <div role="group" aria-label="Source language"><button type="button">German</button><button type="button">Italian</button><button type="button">Japanese</button></div>
+        <p id="response" role="status">Choose a language to reveal the story.</p>
+        <button id="next" hidden>Next word →</button>
+        <noscript>Enable JavaScript to match words and see their histories.</noscript>
+      </div>
+    </article>
+    <section id="index" aria-labelledby="list"><h2 id="list" tabindex="-1">Reading index</h2><p id="progress">Your matches will appear here.</p><dl></dl><button id="again" hidden>Start again</button></section>
+    <aside><h2>How a word travels</h2><p>In English we can go to an opera or read a haiku without switching languages. A word borrowed this way can keep its old meaning, pick up a new one or even change from a plural to a singular. Each entry here follows the last step into English.</p></aside>
+  </main>
+  <footer><span>Word Passage · Language notes</span><a href="#start">Back to the words ↑</a></footer>
+</body>
+</html>

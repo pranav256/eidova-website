@@ -1,0 +1,43 @@
+/* Hallmark · Artulo Dreamvision · Paper Signal · Reed & Coil */
+/* Each added mark has the same value wherever it appears. */
+:root { --background:#f5f4f1; --surface:#ffffff; --ink:#242421; --muted:#5c5b55; --rule:#847f72; --action:#705a35; --action-ink:#ffffff; --face:Inter,sans-serif; --book:Georgia,serif; }
+@media(prefers-color-scheme:dark) { :root { --background:#171817; --surface:#222321; --ink:#f1f0eb; --muted:#c3c1b7; --rule:#87877f; --action:#dfc88d; --action-ink:#21221f; color-scheme:dark;  } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0; background:var(--background); color:var(--ink); font:1rem/1.5 var(--face) }
+h1,h2,p,figure { margin:0 }
+h1,h2 { line-height:1.06; overflow-wrap:break-word; min-width:0; text-wrap:balance; font-weight:600 }
+a { color:inherit; text-underline-offset:.24em; min-height:2.85rem; display:inline-flex; align-items:center }
+button,input,select,textarea { font:inherit; color:inherit; min-height:2.85rem }
+button,summary,select { cursor:pointer }
+button { background:var(--surface); border:.1rem solid var(--rule); padding:.5rem .9rem }
+button:disabled { cursor:default; color:var(--muted) }
+button:enabled:active { transform:translateY(.1rem) }
+button:enabled:hover,a:hover,summary:hover { text-decoration:underline; text-underline-offset:.18em }
+:focus-visible { outline:.2rem solid var(--action); outline-offset:.25rem }
+svg { display:block; max-width:100% }
+[hidden] { display:none }
+body { max-width:75rem; padding:0 5%; margin:auto }
+header,aside { display:flex; gap:1rem; flex-wrap:wrap; align-items:center; justify-content:space-between; padding-block:1.1rem; border-bottom:.08rem solid var(--rule) }
+header b,h1,h2,#key b,[role=status] { font:400 1.65rem/1.1 var(--book) }
+h1 { font-size:clamp(2.8rem,6.8vw,6.5rem); letter-spacing:-.055em; margin:2rem 0 .75rem }
+.desk { display:grid; grid-template-columns:1fr 2.2fr; border-block:.08rem solid var(--rule); margin-top:2rem }
+.task,section { padding:1.8rem }
+.task { padding-inline-start:0; align-self:center }
+#step { color:var(--muted) }
+.task h2 { margin-top:1rem }
+#target { display:block; font-size:clamp(4rem,9vw,8rem); color:var(--action); line-height:1; letter-spacing:-.06em }
+section { background:var(--surface); border-inline-start:.07rem solid var(--rule) }
+#writing { min-height:5rem; display:flex; align-items:center; flex-wrap:wrap; border-bottom:.08rem solid var(--rule) }
+#writing:empty::before { content:'Your signs will appear here.'; color:var(--muted) }
+svg { width:2.8rem; margin:.2rem 0; stroke:var(--action); stroke-width:4; stroke-linecap:round; fill:none }
+[role=status] { margin:1rem 0; font-size:1.4rem }
+.actions { display:flex; gap:.6rem; flex-wrap:wrap }
+button:disabled { background:var(--background); border-style:dashed; cursor:default }
+#next:enabled { background:var(--action); color:var(--action-ink) }
+#key { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.1rem; margin:1.25rem 0 }
+#key button { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.5rem; padding:1rem }
+#key b { color:var(--action) }
+aside { align-items:baseline; border-block:.08rem solid var(--rule); margin-bottom:2rem; padding-block:2rem }
+aside p { font:1.17rem/1.65 var(--book); max-width:52ch }
+@media(max-width:46rem) { header { padding:.5rem 0 } .desk { grid-template-columns:minmax(0,1fr); margin-top:1rem } .task,section { padding:1rem } .task { display:flex; align-items:center; justify-content:space-between; padding-inline:0 } .task h2 { margin:0 } #target { display:inline; font-size:2.6rem } section { border:0 } #key { gap:.4rem } #key button { flex-direction:column; font-size:.9rem; padding:.5rem .15rem } .actions button { padding-inline:.55rem } #writing { min-height:3.2rem } svg { width:2rem } }

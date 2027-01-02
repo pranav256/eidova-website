@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="identity-desk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Costume loans | The Hem Room</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="desk.css">
+  <script defer src="desk.js"></script>
+</head>
+<body id="top">
+  <header>
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 48 36" width="48" height="36" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><path d="M18 10a6 6 0 1 1 6 6v3L3 31h42L24 19"/></svg>
+      The Hem Room
+    </a>
+    <a href="#notes">Wardrobe notes</a>
+  </header>
+  <main>
+    <div class="title"><h1>Costume loans</h1><p>Check every piece before handing over the costume.</p></div>
+    <section class="desk" aria-label="Wardrobe desk">
+      <div class="rail">
+        <h2>On the rail</h2>
+        <button type="button" aria-pressed="true" aria-controls="kit" data-id="courier"><span>01</span><b>Courier</b><small>Available</small></button>
+        <button type="button" aria-pressed="false" aria-controls="kit" data-id="keeper"><span>02</span><b>Beekeeper</b><small>Available</small></button>
+        <button type="button" aria-pressed="false" aria-controls="kit" data-id="minstrel"><span>03</span><b>Minstrel</b><small>Available</small></button>
+      </div>
+      <div id="kit">
+        <div class="tray">
+          <figure>
+            <svg viewBox="0 0 300 300" aria-hidden="true" class="drawing">
+              <defs>
+                <pattern id="weave" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 2H6M2 0V6" fill="none" stroke="#fff" opacity=".14"/></pattern>
+                <pattern id="mesh" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 0L8 8M8 0L0 8" fill="none" stroke="#43534a" opacity=".65"/></pattern>
+                <path id="coat" d="M110 56L66 74L23 193L59 205L91 139L73 268L149 275L157 239L164 275L227 268L210 136L241 205L278 193L233 74L190 56Z"/>
+              </defs>
+              <ellipse cx="150" cy="278" rx="103" ry="8" fill="#3b3731" opacity=".13"/>
+              <g id="courier">
+                <use href="#coat" fill="#385849"/><use href="#coat" fill="url(#weave)"/>
+                <path fill="#243d36" d="M107 56L119 35H181L193 56L182 100L150 148L122 94ZM92 142L75 95L63 179ZM207 131L227 98L237 188Z"/>
+                <path fill="#e6dfc4" d="M118 38L150 92L182 38L168 82L150 123L130 78Z"/>
+                <path fill="#789581" d="M120 36L96 75L121 82L107 94L149 148ZM180 36L204 75L179 82L192 94L150 148Z"/>
+                <path d="M148 149V274M80 254L143 263M169 263L221 254M29 180L66 193M233 192L270 181" fill="none" stroke="#eed294" stroke-width="3"/>
+                <path d="M80 73L215 192" stroke="#592d22" stroke-width="18"/>
+                <path d="M80 73L215 192" stroke="#cc8151" stroke-width="13"/>
+                <rect x="160" y="164" width="86" height="68" rx="6" fill="#8b492c" transform="rotate(-10 203 198)"/>
+                <path fill="#c77644" d="M155 172L239 157L235 182L202 200L166 195Z"/>
+                <path fill="#693527" d="M197 174L206 173L215 213L204 215Z"/>
+                <g fill="#eac575"><circle cx="204" cy="194" r="6"/><circle cx="136" cy="162" r="4"/><circle cx="136" cy="185" r="4"/><circle cx="136" cy="208" r="4"/></g>
+                <path d="M113 237L123 245L134 237M169 237L179 245L190 237" stroke="#ead381" stroke-width="2.5" fill="none"/>
+              </g>
+              <g id="keeper" hidden>
+                <path d="M93 102L54 136L19 214L49 232L93 171L79 260Q145 287 221 260L207 171L251 232L281 214L246 136L207 102Z" fill="#d6a03d"/>
+                <path d="M94 102Q150 79 206 102L211 245Q150 262 89 245Z" fill="#ecc76c"/>
+                <path d="M94 102Q150 79 206 102L211 245Q150 262 89 245Z" fill="url(#weave)"/>
+                <path d="M150 147V257M103 186H138V218H103ZM162 186H197V218H162Z" fill="none" stroke="#95622e" stroke-width="4"/>
+                <path d="M31 191L68 214L49 239L15 217ZM269 191L232 214L251 239L285 217Z" fill="#445649"/>
+                <path d="M81 72L95 143Q150 176 205 143L219 72Z" fill="#cbd0bb" stroke="#455446" stroke-width="6"/>
+                <path d="M81 72L95 143Q150 176 205 143L219 72Z" fill="url(#mesh)"/>
+                <path d="M93 73Q91 25 150 23Q209 25 207 73Z" fill="#cf8e31"/>
+                <ellipse cx="150" cy="71" rx="95" ry="14" fill="#9d6425"/><ellipse cx="150" cy="66" rx="95" ry="14" fill="#efbf54"/>
+                <path d="M99 49Q151 60 201 49" stroke="#415346" stroke-width="9" fill="none"/>
+              </g>
+              <g id="minstrel" hidden>
+                <path d="M109 63L69 82L21 178L47 208L91 151L68 265L150 278L232 265L209 151L253 208L279 178L231 82L191 63Z" fill="#873e40"/>
+                <path d="M109 63L69 82L21 178L47 208L91 151L68 265L150 278L232 265L209 151L253 208L279 178L231 82L191 63Z" fill="url(#weave)"/>
+                <path d="M110 63L89 80L79 127L111 153L150 126L189 153L221 127L211 80L190 63Z" fill="#c6654f"/>
+                <path d="M111 63L150 114L189 63L165 47H135Z" fill="#572f39"/>
+                <path d="M96 60L117 46L150 105L183 46L204 60L181 108L150 123L119 108Z" fill="#f4d3a1"/>
+                <path d="M87 172Q150 186 213 172M74 249L150 262L226 249M31 160L64 189M269 160L236 189" fill="none" stroke="#e2ac63" stroke-width="9"/>
+                <path d="M91 222L115 199L138 231L163 205L186 232L210 205" fill="none" stroke="#da9062" stroke-width="5"/>
+                <path d="M210 77L94 215" stroke="#53313a" stroke-width="10"/>
+                <ellipse cx="124" cy="198" rx="30" ry="45" transform="rotate(37 124 198)" fill="#deb271"/>
+                <circle cx="135" cy="185" r="11" fill="#4d3b30"/><path d="M101 228L209 77" stroke="#ffda8b" stroke-width="3"/>
+              </g>
+            </svg>
+            <figcaption><span id="tag">Rail 01</span><strong id="role">Courier</strong></figcaption>
+          </figure>
+        </div>
+        <form>
+          <h2 id="task">Pack the costume</h2>
+          <fieldset aria-labelledby="task">
+            <label><input type="checkbox" required><span>Green coat</span></label>
+            <label><input type="checkbox" required><span>Leather satchel</span></label>
+            <label><input type="checkbox" required><span>Collar insert</span></label>
+          </fieldset>
+          <p id="progress" role="status">0 of 3 pieces checked</p>
+          <button type="submit">Record loan</button>
+        </form>
+      </div>
+    </section>
+    <section id="notes">
+      <h2>Wardrobe notes</h2>
+      <p>Choose a costume to see its pieces. You can switch costumes halfway through a check. When a costume comes back, count the pieces again and record its return.</p>
+      <p>This practice desk keeps the rail in this tab. Reload to start a new session.</p>
+    </section>
+  </main>
+  <footer><span>The Hem Room</span><a href="#top">Back to the rail</a></footer>
+</body>
+</html>

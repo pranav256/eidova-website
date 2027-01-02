@@ -1,0 +1,35 @@
+@font-face { font-family:X33Inter; src:url('assets/inter-latin-400-normal.woff2') format('woff2'); font-weight:400; font-display:swap }
+@font-face { font-family:X33Inter; src:url('assets/inter-latin-500-normal.woff2') format('woff2'); font-weight:500; font-display:swap }
+@font-face { font-family:X33Inter; src:url('assets/inter-latin-600-normal.woff2') format('woff2'); font-weight:600; font-display:swap }
+.site-theme-frame[data-site-theme='playstation'] {
+  --site-background:#f5f7fa; --site-surface:#ffffff; --site-ink:#000000; --site-muted:#414549; --site-rule:#acb7c0; --site-action:#0070cc; --site-action-ink:#ffffff;
+  --site-font:SST,'Playstation SST',X33Inter,Arial,Helvetica,sans-serif; --site-display:var(--site-font);
+  --background:var(--site-background); --foreground:var(--site-ink); --card:var(--site-surface); --card-foreground:var(--site-ink);
+  --border:var(--site-rule); --muted-foreground:var(--site-muted); --primary:var(--site-action); --primary-foreground:var(--site-action-ink); --ring:var(--site-action);
+  --font-sans:var(--site-font); --font-display:var(--site-display);
+}
+.site-theme-frame[data-site-theme='playstation'][data-appearance='dark'] { --site-background:#000000; --site-surface:#101923; --site-ink:#ffffff; --site-muted:#cccccc; --site-rule:#4e6476; --site-action:#0070cc; --site-action-ink:#ffffff; }
+@media(prefers-color-scheme:dark) {
+  .site-theme-frame[data-site-theme='playstation'][data-appearance='system'] { --site-background:#000000; --site-surface:#101923; --site-ink:#ffffff; --site-muted:#cccccc; --site-rule:#4e6476; --site-action:#0070cc; --site-action-ink:#ffffff; }
+}
+.site-theme-frame[data-site-theme='playstation'] { --site-section-gap:2rem; --frost:color-mix(in srgb,var(--site-action) 18%,var(--site-surface)) }
+.site-theme-frame[data-site-theme='playstation'] .site-theme-main { grid-template-columns:100%; gap:2rem }
+.site-theme-frame[data-site-theme='playstation'] .site-theme-hero { grid-column:1/-1 }
+.site-theme-frame[data-site-theme='playstation'] .home-hero { display:flex; flex-direction:column; min-height:0; padding:0; gap:0; background:var(--frost); border-radius:1.25rem; overflow:clip }
+.site-theme-frame[data-site-theme='playstation'] .home-hero-copy { padding:1.75rem; max-width:none }
+.site-theme-frame[data-site-theme='playstation'] .home-hero h1 { font:700 clamp(2.5rem,4.5vw,5rem)/1 var(--site-display); letter-spacing:-.06em }
+.site-theme-frame[data-site-theme='playstation'] .theme-wall { margin:0; height:clamp(16rem,25vw,24rem); min-height:0; width:100%; overflow:clip }
+.site-theme-frame[data-site-theme='playstation'] :is(.lustre-editions,[aria-label='Theme catalog']>ul,.footer-top) { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(15rem,100%),1fr)); gap:1.25rem }
+.site-theme-frame[data-site-theme='playstation'] .site-theme-secondary { padding:1.25rem; background:var(--frost); border-radius:1rem }
+.site-theme-frame[data-site-theme='playstation'] .site-theme-secondary :is(.lustre-connect,.lustre-index) { display:grid; grid-template-columns:100%; gap:1.5rem }
+.site-theme-frame[data-site-theme='playstation'] .docs-layout { display:grid; grid-template-columns:100%; gap:1.5rem; max-width:54rem; margin:auto }
+.site-theme-frame[data-site-theme='playstation'] .docs-navigation { display:flex; gap:1rem; flex-wrap:wrap; position:static; border-radius:1rem; background:var(--frost); padding:1.5rem }
+.site-theme-frame[data-site-theme='playstation'] .site-theme-footer { padding:2rem var(--site-gutter); border-top:.0625rem solid var(--site-rule) }
+@media(min-width:72rem) {
+ .site-theme-frame[data-site-theme='playstation'] { grid-template-columns:13rem minmax(0,1fr) }
+ .site-theme-frame[data-site-theme='playstation'] .site-theme-header { background:var(--site-background); padding:1.5rem 1rem; border-right:.0625rem solid var(--site-rule) }
+ .site-theme-frame[data-site-theme='playstation'] .site-theme-main:has(.site-theme-secondary) { grid-template-columns:minmax(0,1fr) 17rem; align-items:start }
+ .site-theme-frame[data-site-theme='playstation'] .home-hero-copy { display:grid; grid-template-columns:1.3fr 1fr; gap:1rem 2rem; align-items:center }
+ .site-theme-frame[data-site-theme='playstation'] .home-hero h1 { grid-row:span 2 }
+ .site-theme-frame[data-site-theme='playstation'] .site-theme-secondary { grid-column:2 }
+}

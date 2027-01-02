@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-mongodb",
+  "title": "Artulo MongoDB",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Field Reel",
+    "audience": "Field recordists and small documentary crews",
+    "purpose": "Estimate how much uncompressed audio fits on a recorder’s remaining storage.",
+    "primaryAction": "Set available space and recording format to calculate hours and minutes."
+  },
+  "design": {
+    "summary": "A green duration reading and a drawn waveform sit beside a compact recorder panel. The panel updates the time and hourly storage rate together, with the calculation explained below.",
+    "composition": [
+      "Serif question above a ruled work surface",
+      "Time display facing four recording settings",
+      "Method and channel explanation below the panel",
+      "Artulo keeps navigation on a studio rail and uses a second column for setup and reference material"
+    ],
+    "typography": {
+      "display": "MongoDB Value Serif with Times New Roman and Georgia fallbacks",
+      "body": "Euclid Circular A with Segoe UI and Helvetica fallbacks",
+      "mono": "Source Code Pro with local monospace fallbacks"
+    },
+    "palette": {
+      "forest": "#001e2b",
+      "panel": "#1c2d38",
+      "signal": "#00ed64",
+      "text": "#e8edeb"
+    },
+    "materials": [
+      "Deep teal enamel",
+      "Green meter markings",
+      "Thin engraved rules"
+    ],
+    "useCases": [
+      "Audio production calculators",
+      "Field equipment guides",
+      "Technical reference consoles"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Field Reel | Recording time calculator"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 909,
+      "sha256": "c87a76fb1c55a2bfdc7bbaa71ae06902ffd7c10f07d9f3fe1e474b7afa7215a0",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "SETUP.md",
+      "bytes": 704,
+      "sha256": "f7b923d5df31e143a0b6cc4883144dda7fe06768dcc60fe8df283e7cf0615a63",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 7566,
+      "sha256": "0ba3a4a754c299731f63ece49d187b4c86080b936b714834e3b755238ac2a9a1",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 3178,
+      "sha256": "680bc0df06f5cca2fb73a782424546412793d2e059c5ec40208d5c1135c893e3",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "main.js",
+      "bytes": 1045,
+      "sha256": "e3caa80191f8c349f3f1705888ff9490567ca6b0b24ea4b56020a03148785a52",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3631,
+      "sha256": "7c76228f5e93890dd48de383e2335a320be6cf56351c3bf3236891adc07a8365",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "retained/LICENSE",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "retained/THIRD_PARTY_NOTICES.txt",
+      "bytes": 786,
+      "sha256": "8aa2535b39bc588f2f68f67ddfa8cc14c2611d880eef3b474dae08dc546160cd",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "retained/licenses/Inter-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "retained/licenses/lucide-react-LICENSE.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "retained/licenses/original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "retained/licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "retained/licenses/react-dom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "style.css",
+      "bytes": 2814,
+      "sha256": "6861febe2dee1c4ce247868421113eeca8274074c2a1f9e50dac7b278be784a6",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "style.css",
+      "main.js",
+      "artulo.css",
+      "DESIGN.md",
+      "SETUP.md",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/draft-baseline-mongodb",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "retained/LICENSE",
+          "retained/THIRD_PARTY_NOTICES.txt",
+          "retained/licenses/Inter-LICENSE.txt",
+          "retained/licenses/lucide-react-LICENSE.txt",
+          "retained/licenses/react-LICENSE.txt",
+          "retained/licenses/react-dom-LICENSE.txt"
+        ],
+        "note": "Reference template and dependency notices preserved separately from the new calculator."
+      },
+      {
+        "source": "design://artulo/design-systems/mongodb",
+        "license": "Apache-2.0",
+        "files": [],
+        "notices": [
+          "retained/licenses/original/LICENSE"
+        ],
+        "note": "Palette and declared font stack adapted from the catalog system. See the full supplied license terms."
+      }
+    ],
+    "assets": [
+      {
+        "path": "index.html",
+        "source": "Original inline waveform illustration",
+        "author": "Artulo contributors",
+        "license": "MIT",
+        "notice": "LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "retained/LICENSE",
+      "retained/THIRD_PARTY_NOTICES.txt",
+      "retained/licenses/Inter-LICENSE.txt",
+      "retained/licenses/lucide-react-LICENSE.txt",
+      "retained/licenses/react-LICENSE.txt",
+      "retained/licenses/react-dom-LICENSE.txt",
+      "retained/licenses/original/LICENSE"
+    ],
+    "redistributionNotes": "Keep the calculator license and retained notices together. Proprietary fonts are named as local preferences only. The project supplies no font binaries or reference component code."
+  },
+  "revision": "8f90c48b0c5e697662e8f94b4ecc27b6625b08e455397ecdf9cd4e8a6c33cd01",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 14113,
+    "sha256": "efed85324a6e8941ac88a3d0b2ecbf2a9b589e1166985d4f06c87a0df063bc4e",
+    "mimeType": "application/gzip"
+  }
+}

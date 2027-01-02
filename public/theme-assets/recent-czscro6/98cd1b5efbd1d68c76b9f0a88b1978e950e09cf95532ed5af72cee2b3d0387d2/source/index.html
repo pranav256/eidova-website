@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>First Letters | An acrostic desk</title>
+  <meta name="description" content="A folded sheet on a warm desk opens into a letter and its margin. A small brass key reveals the word made from the first letter of each line.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+<header><strong>First Letters</strong><a href="#lesson">Writing exercise</a></header>
+<main><section id="desk"><h1>Hide a word</h1><p>Start each line with one letter of your word.</p>
+<div class="sheet"><label>Your letter<textarea rows="8" maxlength="640" spellcheck="false">Keep the window open tonight.
+I left a spool beside the sill.
+The wind is coming from the east.
+Even the string wants to fly.</textarea></label>
+<aside><svg viewBox="0 0 145 70" aria-hidden="true"><g fill="none" stroke="var(--brass)" stroke-width="8"><circle cx="34" cy="35" r="24"/><path d="M59 35H134V55M111 36V50M94 35V44"/></g><circle cx="34" cy="35" r="8" fill="var(--brass)"/></svg><output role="status"></output></aside></div>
+<div class="tools"><button type="button" id="open" aria-pressed="false">Reveal initials</button><a id="save" download="letter.txt">Save letter</a></div></section>
+<article id="lesson"><h2>The margin trick</h2><p>Read down the left edge. A word made from the first letters of several lines is called an acrostic. Try the name of a place you miss.</p><p>Use English letters. Blank lines and opening punctuation do not count. The saved letter keeps your original lines.</p><button type="button" id="other">Try another letter</button></article></main><footer><a href="#top">Writing desk</a></footer>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Horizon Desk | Perspective drawing</title>
+  <link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head><body id="top">
+<header><strong>Horizon Desk</strong><a href="#lesson">Drawing notes</a></header><main><section><div class="intro"><h1>One point</h1><p>Place the vanishing point on the street.</p></div>
+<svg id="street" viewBox="0 0 800 440" role="img" aria-label="Street in one-point perspective"><defs><linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#171e2d"/><stop offset="1" stop-color="#ed8d68"/></linearGradient></defs><rect width="800" height="440" fill="url(#dusk)"/><g id="blocks"></g><g id="guides" stroke="#ff976a" stroke-width="1.8"><path id="lines" stroke-dasharray="7 5" fill="none"/><circle id="point" r="10" fill="#ff6e3d" stroke="#fff"/></g></svg>
+<div class="controls"><label for="x">Across <output id="xval" for="x"></output><input type="range" id="x" min="20" max="80" value="50"></label><label for="y">Horizon <output id="yval" for="y"></output><input type="range" id="y" min="25" max="75" value="50"></label><button id="hide">Hide guides</button><button id="reset">Centre point</button></div></section>
+<article id="lesson"><h2>Drawing notes</h2><p>The two kerbs are parallel in the street. On paper their edges meet at a point on the horizon. Extend the roof lines to find the same point.</p><p>Raise the horizon to see more pavement. Move the point sideways and compare the widths of the two building fronts. Vertical edges stay vertical.</p></article></main>
+<noscript>Enable JavaScript to use Horizon Desk.</noscript>
+<footer><a href="#top">Back to top</a><a href="NOTICE.txt">Credits</a></footer>
+</body></html>

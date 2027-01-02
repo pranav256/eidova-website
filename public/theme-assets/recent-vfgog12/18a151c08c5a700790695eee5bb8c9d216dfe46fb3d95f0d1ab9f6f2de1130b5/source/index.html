@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crossneedle | Reading a bearing</title>
+  <meta name="description" content="Learn to read a compass bearing with four illustrated walks and a practice dial.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+  <header><a class="brand" href="#top"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" fill="none" stroke="currentColor"/><path fill="currentColor" d="m30 5-8 17-17 9 9-18Z"/><circle cx="18" cy="18" r="3" fill="#090a0c"/></svg>Crossneedle</a>
+    <nav aria-label="Field guide"><a href="#guide">Field guide</a><a href="#practice">Practice</a></nav>
+  </header>
+  <main>
+    <section class="lesson" aria-labelledby="title">
+      <div class="intro"><p>Map skills &nbsp; / &nbsp; Lesson 01</p><h1 id="title">Reading a bearing</h1>
+        <p>Choose a landmark. The blue pointer shows the direction from the center of the map.</p>
+      </div>
+      <div class="tags" role="group" aria-label="Choose a landmark">
+        <button aria-pressed="true"><span>Lookout</span></button>
+        <button aria-pressed="false"><span>Cove</span></button>
+        <button aria-pressed="false"><span>Footbridge</span></button>
+        <button aria-pressed="false"><span>Pines</span></button>
+      </div>
+      <div class="instrument">
+        <svg class="map" viewBox="0 0 480 480" aria-hidden="true">
+          <defs>
+            <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#a9c9ff" stroke-width=".6" opacity=".35"/></pattern>
+            <radialGradient id="glass"><stop stop-color="#213347"/><stop offset="1" stop-color="#101218"/></radialGradient>
+            <path id="ridge" d="M-4 291Q37 174 109 177C228 183 194 7 335 8S415 124 494 61"/>
+            <clipPath id="lens"><circle cx="240" cy="240" r="217"/></clipPath>
+          </defs>
+          <circle cx="240" cy="240" r="236" fill="url(#glass)" stroke="#55555d"/>
+          <g clip-path="url(#lens)">
+            <g stroke="#438cb1" fill="none" opacity=".65">
+              <use href="#ridge"/><use href="#ridge" y="14"/><use href="#ridge" y="28"/><use href="#ridge" y="42"/><use href="#ridge" y="56"/><use href="#ridge" y="70"/>
+              <g transform="rotate(180 240 240)"><use href="#ridge"/><use href="#ridge" y="18"/><use href="#ridge" y="36"/><use href="#ridge" y="54"/><use href="#ridge" y="72"/></g>
+            </g>
+            <rect width="480" height="480" fill="url(#grid)"/>
+          </g>
+          <g fill="none" stroke="#a9c9ff">
+            <circle cx="240" cy="240" r="222" stroke-width="8" stroke-dasharray="1.2 8.49"/>
+            <circle cx="240" cy="240" r="154" stroke-dasharray="2 5"/>
+            <path d="M240 69v342M69 240h342" stroke-dasharray="5 6"/>
+          </g>
+          <g fill="#f1f1f2" font-family="Arial,sans-serif" font-size="23" text-anchor="middle"><text x="240" y="57">N</text><text x="430" y="248">E</text><text x="240" y="438">S</text><text x="50" y="248">W</text></g>
+          <g fill="#a9c9ff" stroke="#090a0c" stroke-width="3"><path d="M349 117l12 22h-24Z"/><circle cx="389" cy="280" r="9"/><path d="M153 363h20v21h-20Z"/><path d="m91 189 11 11-11 11-11-11Z"/></g>
+          <g id="pointer" transform="rotate(45 240 240)"><path d="M240 99l22 141-22 101-22-101Z" fill="#090a0c" stroke="#a9c9ff" stroke-width="2"/><path d="M240 99l22 141h-44Z" fill="#78c6e3"/><path d="M240 99v141h-22Z" fill="#184fff"/></g>
+          <circle cx="240" cy="240" r="10" fill="#f1f1f2" stroke="#090a0c" stroke-width="4"/>
+        </svg>
+      </div>
+      <div class="reading" aria-live="polite" aria-atomic="true"><h2 id="bearing">045°</h2><p id="place">Lookout · Northeast</p><p id="route">Find the triangle halfway between north and east. The path climbs across six contour lines.</p></div>
+    </section>
+    <article id="guide">
+      <div><p>01 / The dial</p><h2>Start at north.</h2></div>
+      <div><p>A bearing is an angle measured clockwise from north. A quarter turn gives you east at 090°. Half a turn points south at 180°. Keep going another quarter and you face west at 270°.</p><p>The pointer is an illustration of the selected landmark bearing. It does not use your phone's compass; the map stays north up.</p></div>
+    </article>
+    <section id="practice" aria-labelledby="task">
+      <div><p>02 / The return</p><h2 id="task">Find your way back.</h2><p>Imagine standing at <strong id="from">the lookout</strong>. Turn the dial to face the center of the map.</p></div>
+      <div class="exercise">
+        <label for="dial">Return bearing <output for="dial">000°</output></label>
+        <input id="dial" type="range" min="0" max="345" step="15" value="0">
+        <button id="check">Check bearing</button>
+        <p role="status" id="result"></p>
+        <details><summary>How to reverse a bearing</summary><p>Make half a turn. Add 180° if your bearing is below 180°. Otherwise subtract 180°. The point directly opposite north is south.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer>Crossneedle · Illustrated map lessons <a href="#top">Choose another landmark ↑</a></footer>
+</body>
+</html>

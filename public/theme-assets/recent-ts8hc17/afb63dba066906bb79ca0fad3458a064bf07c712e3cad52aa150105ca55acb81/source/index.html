@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Five Elbows · A puzzle in fifteen squares</title>
+  <meta name="description" content="Cover a four by four board with five bent pieces around one missing square.">
+  <link rel="stylesheet" href="elbows.css">
+  <script defer src="elbows.js"></script>
+</head>
+<body>
+<main><section><h1>Five Elbows</h1><p>Choose three squares that make an L. Cover every square except the one marked ×.</p>
+<ol aria-label="Five pieces"><li data-piece="1">1</li><li data-piece="2">2</li><li data-piece="3">3</li><li data-piece="4">4</li><li data-piece="5">5</li></ol><p id="count"></p></section>
+<div class="board" role="group" aria-label="Four by four puzzle board"><button aria-label="Row 1, column 1"></button><button aria-label="Row 1, column 2"></button><button aria-label="Row 1, column 3"></button><button aria-label="Row 1, column 4"></button><button aria-label="Row 2, column 1"></button><button aria-label="Row 2, column 2"></button><button aria-label="Row 2, column 3"></button><button aria-label="Row 2, column 4"></button><button aria-label="Row 3, column 1"></button><button aria-label="Row 3, column 2"></button><button aria-label="Row 3, column 3"></button><button aria-label="Row 3, column 4"></button><button aria-label="Row 4, column 1"></button><button aria-label="Row 4, column 2"></button><button aria-label="Row 4, column 3"></button><button aria-label="Row 4, column 4"></button></div>
+<div class="tools"><output></output><button id="undo">Undo</button><button id="restart">Start over</button><button id="new">Move the gap</button>
+<details><summary>Hint</summary><p>Split the board into four smaller squares. Place one bent piece in the middle so it touches each section without a gap. That leaves one L in each section.</p></details></div></main>
+</body>
+</html>

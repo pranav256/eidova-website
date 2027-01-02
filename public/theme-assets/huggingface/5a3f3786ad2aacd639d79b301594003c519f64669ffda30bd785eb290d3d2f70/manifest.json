@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "id": "huggingface",
+  "title": "Hugging Face",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Bee Parcel",
+    "audience": "Families exploring honeybee communication",
+    "purpose": "Decode a honeybee’s direction relative to the sun.",
+    "primaryAction": "Read a dance bearing and find the correct flower on a compass."
+  },
+  "design": {
+    "summary": "A bee sits in the centre of a yellow compass, surrounded by four labelled flowers. Read the dance bearing and choose the flower in that direction.",
+    "composition": [
+      "Wide title and field key",
+      "Illustrated direction dial",
+      "Three dance clues in a dark notebook",
+      "Tabbed catalog beneath a divided Artulo masthead"
+    ],
+    "typography": {
+      "body": "\"Source Sans Pro\",Inter,system-ui,sans-serif",
+      "display": "\"IBM Plex Mono\",ui-monospace,monospace",
+      "mono": "System monospace"
+    },
+    "palette": {
+      "background": "#fafafa",
+      "surface": "#ffffff",
+      "foreground": "#0d1117",
+      "secondaryText": "#374151",
+      "accent": "#ffd21e",
+      "accentText": "#0d1117",
+      "border": "#c3c9d0"
+    },
+    "materials": [
+      "Golden compass paper",
+      "Ink outlines",
+      "Ruled notebook"
+    ],
+    "useCases": [
+      "Nature lessons",
+      "Museum exhibits",
+      "Compass practice"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Bee Parcel | Read the waggle dance"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 535,
+      "sha256": "92adced868bff06fc15a29bd202ba6491aa66c53dbe1966fd7949968ce9d6442",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 414,
+      "sha256": "ee30ed16c2e60d7f5cdab039ec80924a11f315d119f0bbd198a64060dde0b942",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 425,
+      "sha256": "a00c5253e72e06126d429ed39e535295fd3c5e8bff8f748c4631393bf8f42e18",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "app.js",
+      "bytes": 1184,
+      "sha256": "0d642a6dce0990b39197bd590dabd0caaef9c1a6229a46252a2e332986cd1bac",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 3592,
+      "sha256": "149b6a4bb73263565c73fbc202bcd103bbd9b0f46a48673b6cd803a2bbe4c2d4",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 2922,
+      "sha256": "4548c25b357c8232c713cc687285d59d5e9a908130bf72f2f2c1bbfd777d4019",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2714,
+      "sha256": "f59a69512bcef7ec3c4a4050fb5044afc1baae9d215d621eff6e3b56bbd74465",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 8104,
+      "sha256": "93e36f24b0158a576428cc72c51317533cb82122f036e649fda603e2a6a31522",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "style.css",
+      "bytes": 2171,
+      "sha256": "61cd20d89183465e6e2e75716f8851686a62086749ef0b8c6aaaf92cf1478625",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "NOTICE.txt",
+      "index.html",
+      "style.css",
+      "app.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-systems/huggingface",
+        "license": "Apache-2.0-labelled terms with modified sections 6 and 9",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "original/LICENSE",
+          "NOTICE.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "original/LICENSE",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Retain NOTICE.txt, the original license files and source credits."
+  },
+  "revision": "5a3f3786ad2aacd639d79b301594003c519f64669ffda30bd785eb290d3d2f70",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 12035,
+    "sha256": "9ba51396e05cb80225f7df250cb04334b1742c17749308abe23634520d4da25b",
+    "mimeType": "application/gzip"
+  }
+}

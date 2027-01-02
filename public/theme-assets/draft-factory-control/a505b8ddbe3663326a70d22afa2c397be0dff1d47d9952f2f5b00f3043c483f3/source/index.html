@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Selvedge Works | Pattern loom</title>
+  <meta name="description" content="Punch a six-by-six card, see it repeat across a piece of woven cloth and save your own pattern.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header>
+    <a class="brand" href="#top"><svg aria-hidden="true" viewBox="0 0 48 40"><path d="M2 4h44v8H2zM2 16h44v8H2zM2 28h44v8H2z"/><path d="M12 0v40M24 0v40M36 0v40"/></svg>Selvedge Works</a>
+    <nav aria-label="Workshop"><a href="#loom">Loom</a><a href="#guide">Weaving notes</a></nav>
+  </header>
+  <main>
+    <div class="heading"><h1>Pattern loom</h1><p>Press a square to change the cloth.</p></div>
+    <noscript>Enable JavaScript to edit and export a pattern.</noscript>
+    <section id="loom" aria-label="Practice loom">
+      <figure>
+        <div class="bench">
+          <svg class="machine" viewBox="0 0 800 640" role="img" aria-label="Front view of a steel loom feeding a sheet of patterned cloth over a lower roller.">
+            <defs>
+              <linearGradient id="steel" x2="0" y2="1"><stop stop-color="#72777a"/><stop offset=".22" stop-color="#e6e6e1"/><stop offset=".48" stop-color="#fffcf3"/><stop offset=".74" stop-color="#a5a5a1"/><stop offset="1" stop-color="#686c70"/></linearGradient>
+              <linearGradient id="upright"><stop stop-color="#92928c"/><stop offset=".3" stop-color="#fffef6"/><stop offset="1" stop-color="#aaa9a3"/></linearGradient>
+              <linearGradient id="fold" x2="0" y2="1"><stop stop-color="#000" stop-opacity=".36"/><stop offset=".08" stop-color="#fff" stop-opacity=".3"/><stop offset=".22" stop-color="#fff" stop-opacity="0"/><stop offset=".9" stop-color="#000" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient>
+              <pattern id="reed" width="8" height="16" patternUnits="userSpaceOnUse"><rect width="8" height="16" fill="#eee7d5"/><path d="M2 0V16M5 0V16" stroke="#a59982" stroke-width="1"/></pattern>
+              <pattern id="repeat" patternUnits="userSpaceOnUse" width="60" height="60" x="190" y="332"></pattern>
+              <g id="bolt"><circle r="7" fill="url(#steel)"/><path d="m-3 3 6-6"/></g>
+              <g id="pillar">
+                <path fill="url(#upright)" d="M63 98H145V532H63Z"/>
+                <path fill="url(#steel)" d="M41 508H164V552H41Z"/>
+                <rect x="50" y="86" width="110" height="54" rx="6" fill="url(#steel)"/>
+                <path d="M75 160H133V291H75Z" fill="#45494d"/>
+                <path d="M83 172H125V282H83Z" fill="url(#reed)"/>
+                <use href="#bolt" x="75" y="114"/><use href="#bolt" x="135" y="114"/><use href="#bolt" x="82" y="490"/><use href="#bolt" x="127" y="490"/>
+                <rect x="55" y="322" width="99" height="90" rx="4" fill="url(#upright)"/>
+                <circle cx="105" cy="367" r="35" fill="#34373c"/><circle cx="105" cy="367" r="26" fill="url(#steel)"/><circle cx="105" cy="367" r="15" class="thread"/><use href="#bolt" x="105" y="367"/>
+              </g>
+            </defs>
+            <g stroke-linejoin="round" stroke="#33363a" stroke-width="2">
+              <ellipse cx="400" cy="554" rx="385" ry="30" fill="#33363a" opacity=".12" stroke="none"/>
+              <path d="M120 112H681V503H120Z" fill="#494d50"/>
+              <rect x="111" y="450" width="582" height="48" rx="4" fill="url(#steel)"/>
+              <rect x="73" y="57" width="654" height="43" rx="7" fill="url(#steel)"/>
+              <path d="M188 73H612V349H188Z" fill="url(#reed)"/>
+              <path d="M179 47H621V105H179Z" class="thread"/>
+              <path d="M188 56H612V96H188Z" fill="url(#reed)"/>
+              <rect x="162" y="37" width="22" height="78" rx="4" fill="url(#upright)"/>
+              <rect x="616" y="37" width="22" height="78" rx="4" fill="url(#upright)"/>
+              <path d="M120 172H680V228H120Z" fill="url(#steel)"/>
+              <path d="M163 184H637V215H163Z" fill="#272b30"/>
+              <path d="M182 199H618" class="stripe" stroke-width="12" stroke-dasharray="21 4"/>
+              <path d="M150 250H650V278H150Z" fill="url(#steel)"/>
+              <rect x="108" y="322" width="584" height="90" rx="12" fill="url(#steel)"/>
+              <use href="#pillar"/><use href="#pillar" transform="translate(800) scale(-1 1)"/>
+              <rect x="181" y="313" width="438" height="291" fill="#ede4c6"/>
+              <rect x="190" y="315" width="420" height="287" stroke="none" fill="url(#repeat)"/>
+              <rect x="181" y="313" width="438" height="291" stroke="none" fill="url(#fold)"/>
+              <path d="M185 611H616" stroke="#aa9679" stroke-width="14" stroke-dasharray="2 3"/>
+            </g>
+          </svg>
+        </div>
+        <figcaption><span>Cloth preview</span><span id="count" role="status"></span></figcaption>
+      </figure>
+      <div class="panel">
+        <h2>Punch card</h2>
+        <div class="grid" role="group" aria-label="Six rows of six switches" aria-describedby="keys"></div>
+        <p id="keys">Arrow keys move. Space flips a square.</p>
+        <fieldset><legend>Thread</legend>
+          <label><input type="radio" name="thread" value="clay" checked>Clay</label>
+          <label><input type="radio" name="thread" value="iris">Iris</label>
+          <label><input type="radio" name="thread" value="lake">Lake</label>
+        </fieldset>
+        <div class="actions"><button type="button" id="undo" disabled>Undo</button><button type="button" id="reset">Reset card</button></div>
+        <a class="save" download="selvedge.svg">Save pattern</a>
+      </div>
+    </section>
+    <section id="guide">
+      <h2>Weaving notes</h2>
+      <div><h3>A single repeat</h3><p>Each punched square brings the coloured thread to the surface. Leave a square closed for the natural yarn. The loom repeats the six rows in both directions.</p></div>
+      <div><h3>Try a twill</h3><p>Make a diagonal line from corner to corner. Add a second line beside it. Watch the ends meet along the edges of each repeat.</p></div>
+      <div><h3>Keep the cloth</h3><p>Save a scalable image with twelve repeats across and eight down. You can open the file in your browser or a vector editor.</p></div>
+    </section>
+  </main>
+  <footer>Selvedge Works / Textile study room<a href="#top">Back to the loom</a></footer>
+</body>
+</html>

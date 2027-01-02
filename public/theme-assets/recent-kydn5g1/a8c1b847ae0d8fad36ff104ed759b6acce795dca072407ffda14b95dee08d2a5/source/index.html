@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Clasp Club | Enamel pin exchange</title>
+  <meta name="description" content="Trade illustrated enamel pins on a local swap board. Keep a trio or undo an exchange to try a new arrangement.">
+  <link rel="stylesheet" href="styles.css"><script defer src="script.js"></script>
+</head>
+<body>
+  <svg class="art" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <g id="kite"><path fill="#ef5340" d="M46 11L86 33L61 73L14 46Z"/><path fill="#ffd668" d="M46 11L61 73L14 46Z"/><path d="M14 46L86 33M61 73Q47 93 30 79T11 88" fill="none"/><path fill="#84d9ce" d="M28 70L39 87L21 83L39 73Z"/></g>
+      <g id="toast"><path fill="#d18235" d="M19 48Q-1 17 39 11Q89 3 91 36Q91 42 83 49V82H19Z"/><path fill="#ffdb87" d="M16 48Q-6 16 43 14Q91 13 75 48V86H16Z"/><path fill="#ffeeb0" d="M28 39L53 32L60 56L35 62Z"/><path d="M31 71H51"/></g>
+      <g id="duck"><path fill="#ffcf46" d="M22 49Q10 14 39 13Q69 11 59 45Q74 54 90 38Q95 86 52 86H30Q-1 76 22 49Z"/><path fill="#fa5743" d="M7 32L22 34L27 44L9 45Z"/><circle cx="37" cy="30" r="3"/><path fill="#fff3c8" d="M36 58Q53 45 70 60Q59 83 36 69Z"/></g>
+      <g id="radio"><path fill="none" d="M25 42V22H73V42M62 31L87 5"/><rect fill="#92b1f4" x="9" y="32" width="82" height="50" rx="8"/><circle cx="35" cy="57" r="17" fill="#f5efe4"/><path d="M23 53H47M23 62H47M61 46H80"/><circle cx="71" cy="65" r="7" fill="#ef5340"/></g>
+      <g id="sock"><path fill="#f4bedd" d="M39 9H79V57Q82 81 59 86L21 86Q-1 75 17 53L39 47Z"/><path fill="#f55c42" d="M39 19H79V32H39ZM16 54Q32 57 31 86H21Q0 74 16 54ZM80 61Q58 56 57 86Q80 85 80 61Z"/></g>
+      <g id="whale"><path fill="#81d6cb" d="M10 56Q25 12 62 48L73 60Q82 55 75 33L87 40L95 32Q100 76 64 82Q13 92 10 56Z"/><path d="M11 61Q30 74 42 55M35 28Q25 14 17 22M40 24Q44 7 53 16" fill="none"/><circle cx="27" cy="50" r="3"/></g>
+    </defs>
+  </svg>
+  <header><a href="#board" class="brand">Clasp Club</a><a href="#rules">Exchange rules</a></header>
+  <main>
+    <section id="board" aria-labelledby="title">
+      <div class="intro"><h1 id="title">Pin swap</h1><p>Pick one pin from each side to trade.</p></div>
+      <div class="trays">
+        <section><h2>Your jacket</h2><div id="jacket" class="tray"></div></section>
+        <div id="counter"><p id="choice" role="status" aria-live="polite">Choose your first pin.</p><button id="swap" disabled>Swap pins</button><button id="undo" disabled>Undo</button></div>
+        <section><h2>Club board</h2><div id="club" class="tray"></div></section>
+      </div>
+      <noscript>Enable JavaScript to trade pins.</noscript>
+    </section>
+    <section class="ledger"><h2>Swap history</h2><div><p id="empty">Your first exchange will appear here.</p><ol></ol></div></section>
+    <details id="rules"><summary>Exchange rules</summary><p>Trade one for one. Choose any pin from your jacket and any pin from the club. Select a different pin to change your offer. Undo takes back your last exchange. This is a fictional club board. All swaps stay on this page until reload.</p></details>
+  </main>
+  <footer>Clasp Club · Series 01<a href="#board">Back to pins</a></footer>
+</body>
+</html>

@@ -1,0 +1,22 @@
+/* Hallmark · theme: Artulo Wallet Passage · shape: interactive site */
+/* Critique: keep controls in reading order and adapt the illustration to the available measure. */
+:root{--face:Arial,Helvetica,sans-serif;--gap:clamp(1rem,4vw,4rem);--clear:transparent}
+*{box-sizing:border-box}html,body{overflow-x:clip}
+body{margin:0 auto;background:var(--bg);color:var(--ink);font:400 1rem/1.55 var(--face)}
+h1,h2,h3,p,figure,dl,dd,ol,ul{margin:0;min-width:0;overflow-wrap:break-word}
+h1,h2,h3{line-height:1.07;letter-spacing:-.04em;font-weight:500;text-wrap:balance}
+button,input,select,textarea{font:inherit;color:inherit;min-width:0;max-width:100%}
+a,button,select,summary{cursor:pointer;color:inherit;text-underline-offset:.26rem}
+a,button,select,input{min-height:2.8rem}a,button{display:inline-flex;align-items:center;justify-content:center}
+button,select{border:.0625rem solid var(--sub);background:var(--paper);padding:.6rem 1rem}
+button:enabled:hover,button[aria-pressed=true],.primary{background:var(--action);color:var(--on);border-color:var(--action)}
+button:active:enabled{box-shadow:inset 0 0 0 .16rem var(--rule)}button:disabled{cursor:default;color:var(--sub);border-color:var(--rule)}
+:focus-visible{outline:.2rem solid var(--focus);outline-offset:.23rem}
+svg{display:block;max-width:100%}[hidden]{display:none!important}
+:root{--bg:#fff;--ink:#161616;--paper:#f4f5f7;--sub:#555;--rule:#9298a9;--action:#315eea;--on:#fff;--focus:#161616;--red:#fc6546;--lime:#c6df52;--leaf:#367955;--gold:#ffac32;--shadow:#dce3f6}
+body{width:min(91%,76rem)}header,figcaption,dl,dl div,#hand,#coins{display:flex;gap:.65rem 1.1rem;align-items:center;justify-content:space-between;flex-wrap:wrap}header{padding-block:1rem;border-bottom:.0625rem solid var(--rule)}header strong{font-size:1.5rem;letter-spacing:-.05em;color:var(--action);margin-right:auto}button{border-radius:.8rem}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--gap);padding-block:var(--gap);align-items:center}h1{font-size:clamp(3.2rem,6vw,6.4rem);letter-spacing:-.065em;line-height:.95;font-weight:600}h2{font-size:clamp(2rem,3vw,3.1rem)}.intro{margin-block:1rem;color:var(--sub)}
+figure{max-width:27rem;margin:auto}svg{width:100%}figcaption{padding:.6rem 1rem;font-weight:600}.receipt{padding-top:1rem;border-top:.09rem dashed var(--rule)}#round{color:var(--sub)}dl{justify-content:start;gap:.6rem 2rem}dd,output{font-size:clamp(1.6rem,2.5vw,2.4rem);font-weight:600;letter-spacing:-.04em}
+#till{padding:clamp(1.15rem,3vw,3rem);border-radius:2rem;background:var(--paper)}#coins{margin-block:1.5rem;justify-content:start;gap:.6rem}#coins button{border:.22rem double var(--action);color:var(--action);background:var(--bg);width:clamp(3rem,5.2vw,4.7rem);aspect-ratio:1;padding:0;border-radius:50%;font-size:1.2rem;font-weight:600}#coins button:enabled:hover{color:var(--on);background:var(--action)}#coins button:disabled{border-color:var(--rule);color:var(--sub)}
+#hand{border-top:.0625rem solid var(--rule);padding-top:1rem}output{display:block}#list,#message{margin-block:1rem}#check{width:100%;min-height:3.6rem;font-size:1.2rem}#help{grid-column:1/-1;padding-top:2rem;border-top:.0625rem solid var(--rule)}#help p{max-width:52ch;margin-block:1rem}
+@media(max-width:52rem){main{grid-template-columns:minmax(0,1fr)}#stall figure{max-width:17rem}header{gap:.5rem .8rem}header button{padding-inline:.7rem}#coins{gap:.45rem}#coins button{flex:0 1 3rem}}

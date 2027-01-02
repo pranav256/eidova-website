@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-lucid-orbit",
+  "title": "Artulo Lucid Orbit · Seed Lending Library",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Seed Lending Library",
+    "audience": "Gardeners choosing seeds for a shared neighborhood plot",
+    "purpose": "Match a packet to its sowing season and available plot",
+    "primaryAction": "Filter seed packets and add one to a plot plan"
+  },
+  "design": {
+    "summary": "A community seed cupboard lets gardeners compare packet timing and assign a choice to a neighborhood plot.",
+    "composition": [
+      "Two columns of illustrated seed packets sit beside a garden plan with three beds. On narrow screens the plan follows the packets.",
+      "Changing the season filters the cupboard and keeps the planted beds in view. Reloading clears the practice plan.",
+      "On wide screens Artulo places the title beside the featured themes. Double rules separate the catalog entries and chapter links. Rounded sections above the footer echo the garden beds."
+    ],
+    "typography": {
+      "body": "Local Inter Latin for packet details",
+      "display": "Georgia greenhouse heading and forest-green crop labels"
+    },
+    "palette": {
+      "Leaf": "#eae9e2",
+      "Green": "#293b30",
+      "Paper": "#f4f3ed",
+      "Moss": "#55614f",
+      "Amber": "#c6aa64"
+    },
+    "materials": [
+      "Recycled cream paper contrasts with forest ink.",
+      "Packet labels behave like replaceable greenhouse markers."
+    ],
+    "useCases": [
+      "Community gardens",
+      "Seed libraries",
+      "Seasonal planting plans"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Seed Lending Library | Briar Lane Gardens"
+    }
+  ],
+  "files": [
+    {
+      "path": "APACHE.txt",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "DESIGN.md",
+      "bytes": 1140,
+      "sha256": "9c8a69837a6dcb40265542350ed757d8b0ffa3861a74583fe561ec0e3bf93789",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "FONT.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "REFERENCE.txt",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "SETUP.md",
+      "bytes": 500,
+      "sha256": "c661ede382465e5400193140f964ff1e44f489150420e0c10de4b5f63ac044cb",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 6614,
+      "sha256": "1b3edbc7303e9032f92ca2c82780af2308781a59d1795d8569c82a7b9f08c281",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 9571,
+      "sha256": "e1b14593e79d1159c2b4ae1fa121d9452a8efe5ec9c241a388f9344b950916d9",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "inter-400.woff2",
+      "bytes": 23664,
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "inter-600.woff2",
+      "bytes": 24452,
+      "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 4022,
+      "sha256": "19d9059c564e5ccbbd70cb67d2ca90c911e9c6157bb77c7d8b1cb7b47a7cd6f0",
+      "mimeType": "application/json",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": [
+      "inter-400.woff2",
+      "inter-600.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original artwork, site and adapter",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "artulo.css",
+      "SETUP.md",
+      "DESIGN.md",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Inter Latin",
+        "license": "OFL-1.1",
+        "files": [
+          "inter-400.woff2",
+          "inter-600.woff2"
+        ],
+        "notices": [
+          "FONT.txt"
+        ]
+      },
+      {
+        "source": "content/artulo/design-templates/draft-lucid-orbit/licenses/original/LICENSE",
+        "license": "Apache-2.0",
+        "files": [
+          "APACHE.txt"
+        ],
+        "notices": [
+          "APACHE.txt"
+        ]
+      },
+      {
+        "source": "content/artulo/design-templates/draft-lucid-orbit",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "REFERENCE.txt"
+        ],
+        "note": "Retained palette and type direction. Original composition, artwork, interactions and writing."
+      }
+    ],
+    "assets": [
+      {
+        "path": "inter-400.woff2",
+        "author": "Inter project authors",
+        "source": "draft-lucid-orbit/assets/inter-latin-400-normal.woff2",
+        "license": "OFL-1.1",
+        "notice": "FONT.txt"
+      },
+      {
+        "path": "inter-600.woff2",
+        "author": "Inter project authors",
+        "source": "draft-lucid-orbit/assets/inter-latin-600-normal.woff2",
+        "license": "OFL-1.1",
+        "notice": "FONT.txt"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "REFERENCE.txt",
+      "APACHE.txt",
+      "FONT.txt"
+    ],
+    "redistributionNotes": "Original work under MIT. Keep LICENSE.txt, REFERENCE.txt, APACHE.txt, FONT.txt with the package; retained material remains under its own terms."
+  },
+  "revision": "1d9beba1456b6ec576553fd311d69f0229da59dc1a8d56d4fa4c25380cb518c3",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 63249,
+    "sha256": "5ed7e8ee3bf5b8ce731bca774bf087fdfd6c0d18e00a091bbccd3b010c1e24b7",
+    "mimeType": "application/gzip"
+  }
+}

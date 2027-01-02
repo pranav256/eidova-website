@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-kraken",
+  "title": "Artulo Kraken",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Lot Theory",
+    "audience": "Economics students comparing auction rules",
+    "purpose": "Explore how the winning bidder pays different prices under two auction rules",
+    "primaryAction": "Submit a simulated sealed bid and compare the settlement prices"
+  },
+  "design": {
+    "summary": "A stage prop auction pairs an illustrated lot with a sealed bidding desk. Revealing the offers draws a ranked ledger and shows both settlement prices for the same bids.",
+    "composition": [
+      "The lot illustration and bidding controls sit across the top of a dense market board.",
+      "The lower board aligns the bid bars with a table of prices and personal outcomes.",
+      "Artulo becomes a compact trading desk. A thin utility header leads to a narrow title column and a broad preview. Five catalog columns sit above a divided footer. Docs opens with a horizontal index and the Playground has a fixed-width tools column."
+    ],
+    "typography": {
+      "body": "Inter,Arial,sans-serif",
+      "display": "Inter,Arial,sans-serif",
+      "mono": "\"Roboto Mono\",\"SF Mono\",ui-monospace,Menlo,monospace"
+    },
+    "palette": {
+      "paper": "#f5f7fc",
+      "ink": "#0b1020",
+      "panel": "#ffffff",
+      "sub": "#4b5770",
+      "rule": "#9aa6bf",
+      "action": "#5f32d4",
+      "on": "#ffffff"
+    },
+    "materials": [
+      "Navy board",
+      "Violet controls",
+      "Monospaced price figures"
+    ],
+    "useCases": [
+      "Economics classes",
+      "Auction theory",
+      "Classroom simulations"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Lot Theory | Sealed bids in practice"
+    }
+  ],
+  "files": [
+    "index.html",
+    "styles.css",
+    "script.js",
+    "artulo.css",
+    "README.md",
+    "DESIGN.md",
+    "NOTICE.txt",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.txt",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "original/tokens.css",
+    "fonts.css"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original Lot Theory site and artwork",
+    "license": "MIT for new work, OFL-1.1 for Inter and original token terms in licenses/original/LICENSE",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/draft-baseline-kraken",
+        "license": "Retained Open Design token terms in licenses/original/LICENSE. MIT for font declarations.",
+        "files": [
+          "original/tokens.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/original/LICENSE",
+          "NOTICE.txt"
+        ],
+        "note": "The retained original/tokens.css, fonts.css, Inter Latin font files, LICENSE, THIRD_PARTY_NOTICES.txt and licenses directory come from content/artulo/design-templates/draft-baseline-kraken. Keep the original catalog terms including sections 6 and 9 of licenses/original/LICENSE and the OFL in licenses/Inter-LICENSE.txt. Historical runtime notices describe the source preview."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Preserve the bundled notices. The theatre prop drawings, bid bars and sample offers is original to Lot Theory."
+  }
+}

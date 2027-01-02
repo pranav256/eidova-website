@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Long Edge · Follow a paper edge</title>
+  <meta name="description" content="Find out when the two long sides of a strip become one continuous edge.">
+  <link rel="stylesheet" href="rim.css">
+  <script defer src="rim.js"></script>
+</head>
+<body>
+<main><header><b>Paper geometry</b><span>Study 01</span></header><h1>The Long Edge</h1><p>Follow a paper loop. How many laps bring you back to the start?</p>
+<figure><svg viewBox="0 0 780 228" role="img" aria-label="Flattened paper strip with a traced edge and a guide to the joined ends">
+<path fill="#c8c6ba" d="M36 78L566 58L603 174L65 201Z"/><path fill="#f8f7f1" d="M23 50H565V176H23Z"/>
+<g fill="none" stroke="#918d7c" stroke-width="4"><path id="upper" d="M23 50H565"/><path id="lower" d="M23 176H565"/><path id="join" stroke-dasharray="7 7"/></g>
+<g fill="#385c52"><circle cx="23" cy="50" r="10"/><circle id="dot" cx="23" cy="50" r="13"/></g><path stroke="#a9a495" stroke-width="2" stroke-dasharray="7 5" d="M57 50V176M532 50V176"/>
+<g font-family="monospace" font-size="24" fill="#272722"><text x="80" y="92">A</text><text x="80" y="151">B</text><text id="first" x="478" y="92"></text><text id="last" x="478" y="151"></text></g></svg>
+<figcaption>Imagine joining the matching letters at the two ends.</figcaption></figure>
+<section aria-label="Paper loop"><label>Join the strip<select><option>No twist</option><option selected>Half twist</option><option>Full twist</option></select></label><button id="lap">Trace one lap</button><button id="reset">Clear line</button></section><output></output>
+<footer><h2>Try it with paper</h2><p>Tape the short ends together after a half twist. Run a finger along the rim. You can reach both long sides without lifting it.</p></footer></main>
+</body>
+</html>

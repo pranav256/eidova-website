@@ -98,7 +98,7 @@
 .lustre-index-links small { display: block; color: var(--site-muted); font-size: .9rem; }
 .lustre-index-links a > span:last-child { font: .875rem var(--font-mono); white-space: nowrap; }
 /* The hero and library can be much narrower than the viewport beside a rail. */
-.lustre-home:not([data-site-theme='eidova-default']) #main-content {
+.lustre-home:not([data-site-theme='artulo-default']) #main-content {
   .site-theme-hero { container: hero / inline-size; }
   .home-hero { flex-direction: column; }
   .home-hero > * { grid-row: auto; order: 0; }
@@ -166,7 +166,7 @@
   .home-stats dd { font-size: clamp(1.5rem, 7vw, 2.25rem); }
 }
 
-.lustre-home[data-site-theme='eidova-default'] {
+.lustre-home[data-site-theme='artulo-default'] {
   .site-theme-main { padding-top: 0; gap: 0; }
   .home-hero { grid-template-columns: minmax(0,1.1fr) minmax(0,1fr); gap: 0; padding-block: clamp(2.75rem,5vw,5rem); }
   .home-hero-copy { position: relative; z-index: 1; }

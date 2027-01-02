@@ -11,8 +11,8 @@ export function ResourcePreview({ url, type, name, onClose }: { url: string; typ
   useEffect(() => {
     const receive = (event: MessageEvent) => {
       if (event.source !== iframe.current?.contentWindow) return;
-      if (event.data?.type === 'eidova-preview-ready') setFrameLoaded(true);
-      else if (event.data?.type === 'eidova-preview-escape') onClose();
+      if (event.data?.type === 'artulo-preview-ready') setFrameLoaded(true);
+      else if (event.data?.type === 'artulo-preview-escape') onClose();
     };
     window.addEventListener('message', receive);
     return () => window.removeEventListener('message', receive);

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Three Squares · Squares on a triangle</title>
+  <meta name="description" content="Explore why the areas of two smaller squares add up to the area of a third on a right triangle.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="original/assets/themes/solarized-light.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+<header><b>Three Squares</b><a href="#proof">Read the proof ↓</a></header>
+<main><section><figure><svg viewBox="0 0 490 490" role="img" aria-label="Three squares sharing the sides of a right triangle">
+<g id="model"><polygon/><polygon/><polygon/><path fill="var(--surface)"/><path fill="none"/></g></svg><figcaption>Areas in square units</figcaption></figure>
+<div><h1>Squares on a triangle</h1><p>Change either leg. Watch the two smaller areas add up.</p>
+<label>Base <output>3</output><input type="range" min="2" max="9" value="3"></label>
+<label>Height <output>4</output><input type="range" min="2" max="9" value="4"></label>
+<p role="status"></p><button>Swap legs</button></div></section>
+<article id="proof"><h2>Why the areas agree</h2><p>Take four copies of the triangle. Lay them around the corners of a square whose side is the base plus the height. The space in the middle is the tilted square on the longest side.</p><p>Pair the same four triangles into two rectangles in opposite corners. The spaces left over are the base square and the height square. The outside edge and the four triangles stayed the same, so the two leftover areas agree.</p><a href="#top">Return to the diagram ↑</a></article></main>
+</body>
+</html>

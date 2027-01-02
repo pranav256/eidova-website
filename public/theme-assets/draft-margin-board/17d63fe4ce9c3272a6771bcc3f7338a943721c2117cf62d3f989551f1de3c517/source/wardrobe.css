@@ -1,0 +1,82 @@
+/* Hallmark · theme: Margin Board (by request) · shape: app screen · nav: work rail · footer: return · signature: four movable costume patterns */
+/* Critique: keep rack names outside the art and give each change a visible number after every move. */
+:root { --sans:Inter,system-ui,sans-serif; --clear:transparent; --space:clamp(1rem,3.2vw,3rem); color-scheme:dark }
+:root[data-mode=light] { color-scheme:light }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { max-width:94rem; margin:auto; padding-inline:var(--space); font:400 1rem/1.5 var(--sans); background:var(--background); color:var(--foreground) }
+h1,h2,p,ol,pre { margin:0; padding:0; min-width:0; overflow-wrap:break-word }
+h1,h2 { font-weight:400; line-height:1.03; text-wrap:balance; letter-spacing:-.055em }
+h1 { font-size:clamp(2.9rem,5.6vw,5.3rem) }
+h2 { font-size:clamp(1.65rem,2.7vw,2.45rem) }
+a { color:inherit; text-underline-offset:.32rem; text-decoration-thickness:.08rem; display:inline-flex; align-items:center; min-height:2.75rem }
+a:hover,summary:hover { color:var(--primary) }
+button,select,textarea { border:.0625rem solid var(--border); border-radius:var(--radius); background:var(--secondary); color:var(--foreground); padding:.65rem .95rem; min-height:2.85rem; font:500 .94rem/1.45 var(--sans); cursor:pointer }
+button:hover:enabled,select:hover,textarea:hover { border-color:var(--primary) }
+button:active:enabled { background:var(--accent) }
+button:disabled { background:var(--background); color:var(--muted-foreground); cursor:default; border-style:dashed }
+[hidden] { display:none }
+:focus-visible { outline:.2rem solid var(--ring); outline-offset:.26rem }
+.skip { position:absolute; top:0; padding:.75rem; background:var(--card); transform:translateY(-120%) }
+.skip:focus { transform:none }
+header,nav,footer,.rail-head,.tools,.tools>div,.exports { display:flex; flex-wrap:wrap; align-items:center; gap:.7rem 1.2rem }
+header,footer,.rail-head,.tools { justify-content:space-between }
+header,footer { padding-block:1rem; font-size:.94rem }
+header { border-bottom:.0625rem solid var(--border) }
+.brand { gap:.6rem; margin-right:auto; font-weight:600; font-size:1.5rem; letter-spacing:-.05em; text-decoration:none }
+.brand svg { fill:none; stroke:var(--primary); stroke-width:3.3; stroke-linejoin:round; width:2.65rem }
+#paper[aria-pressed=true],#save { background:var(--primary); color:var(--primary-foreground); border-color:var(--primary) }
+.opening { display:grid; grid-template-columns:minmax(0,1fr) minmax(13rem,19rem); align-items:end; gap:1rem; margin-block:clamp(2.2rem,4.5vw,4rem) }
+.opening p,.tools p,#sheet>div>p,footer { color:var(--muted-foreground) }
+.opening p { padding-bottom:.2rem; max-width:32ch }
+.rail-head { padding-bottom:1rem }
+.rail-head h2 { letter-spacing:-.025em; font-size:1.3rem; font-weight:500 }
+#reset { background:var(--clear) }
+#rail {
+  display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:clamp(.85rem,2.2vw,2rem); list-style:none;
+  background-color:var(--input); border:.0625rem solid var(--border); padding:var(--space); scroll-margin-block:2rem;
+  background-image:linear-gradient(var(--mb-grid) .0625rem,var(--clear) .0625rem),linear-gradient(90deg,var(--mb-grid) .0625rem,var(--clear) .0625rem);
+  background-size:1.75rem 1.75rem; box-shadow:inset 0 .2rem .65rem var(--mb-shadow)
+}
+.look { position:relative; width:100%; height:100%; display:grid; grid-template-rows:auto auto 1fr; background:var(--card); box-shadow:.34rem .4rem 0 var(--mb-shadow); padding:.55rem; text-align:left; touch-action:none; user-select:none; cursor:grab; overflow-wrap:anywhere }
+.look img { width:100%; height:auto; display:block; pointer-events:none }
+.number { position:absolute; top:.9rem; left:.9rem; min-width:2rem; min-height:2rem; display:grid; place-items:center; font-size:1.1rem; background:var(--background); color:var(--foreground); border:.0625rem solid var(--foreground) }
+.look strong { font-size:clamp(1rem,1.65vw,1.55rem); font-weight:500; letter-spacing:-.03em; padding:.75rem .32rem .15rem }
+.rack { padding:0 .32rem .35rem; color:var(--muted-foreground); font-weight:400; font-size:.92rem }
+.look[aria-pressed=true] { border-color:var(--primary); box-shadow:0 0 0 .08rem var(--primary),.35rem .45rem 0 var(--mb-shadow) }
+.look[aria-pressed=true] .number { background:var(--primary); color:var(--primary-foreground); border-color:var(--primary-foreground) }
+.moving { z-index:2; pointer-events:none; opacity:.83; cursor:grabbing }
+.target { outline:.16rem dashed var(--ring); outline-offset:.25rem }
+.tools { margin:1.25rem 0 var(--space) }
+.tools p { max-width:52ch; font-size:.94rem }
+.tools>div { gap:.6rem }
+#edit,#sheet { padding-block:var(--space); display:grid; align-items:start; gap:var(--space); border-block-start:.0625rem solid var(--border); scroll-margin-top:1rem }
+#edit { grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.5fr) }
+#active { color:var(--primary); margin-top:.65rem }
+label { font-size:.94rem; display:grid; gap:.6rem }
+textarea,select { width:100%; font-size:1rem; font-weight:400; background:var(--input); box-shadow:inset 0 .1rem .2rem var(--mb-shadow) }
+textarea { resize:vertical; min-height:6rem; cursor:text }
+#sheet { grid-template-columns:repeat(2,minmax(0,1fr)); border-bottom:.0625rem solid var(--border) }
+#sheet>div>p { margin-top:.75rem; max-width:40ch }
+.exports #state { flex-basis:100%; max-width:none; margin:0; font-size:.94rem }
+#preview { grid-column:1/-1; background:var(--card); padding:.75rem 1.4rem }
+summary { padding:.65rem 0; cursor:pointer }
+pre { white-space:pre-wrap; font:inherit; padding-block:1.2rem; overflow-wrap:anywhere }
+@media (max-width:55rem) {
+  .opening,#sheet { grid-template-columns:minmax(0,1fr) }
+  .opening p { max-width:none }
+  #rail,#edit { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  #edit label:last-child { grid-column:1/-1 }
+}
+@media (max-width:37rem) {
+  nav { order:1; width:100% }
+  header { gap:.25rem .75rem }
+  #rail { padding:.82rem }
+  .look { padding:.35rem }
+  .look strong,.rack { padding-inline:.12rem }
+  .number { top:.5rem; left:.5rem; min-width:1.45rem; min-height:1.45rem; font-size:.9rem }
+  #edit { grid-template-columns:minmax(0,1fr) }
+  .tools button { padding-inline:.65rem }
+  .rail-head { align-items:start; flex-direction:column; gap:.85rem }
+}
+@media (max-width:20rem) { #rail { grid-template-columns:minmax(0,1fr) } }

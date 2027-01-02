@@ -12,7 +12,7 @@ export type ThemeScreenshot = {
   width?: number;
   height?: number;
   retained: boolean;
-  view?: 'standalone' | 'eidova';
+  view?: 'standalone' | 'artulo';
   mode?: 'light' | 'dark';
   sourceRevision?: string;
   bytes?: number;
@@ -67,7 +67,7 @@ export type ThemeRecord = {
     adapterAvailable: boolean;
     rendered: boolean;
     screenshots: ThemeScreenshot[];
-    reviews?: { standalone: 'unreviewed' | 'passed'; eidova: 'unreviewed' | 'passed'; humanApproved: false };
+    reviews?: { standalone: 'unreviewed' | 'passed'; artulo: 'unreviewed' | 'passed'; humanApproved: false };
   };
 };
 

@@ -1,0 +1,31 @@
+/* Hallmark · theme: Matcha Orbital · shape: arranging bench · nav: making guide · footer: workshop return · signature: numbered willow hoop */
+/* Critique: keep touch targets outside the stems and reserve the centre for the shape of the wreath. */
+:root{--face:Inter,system-ui,sans-serif;--willow:#ae7b4f;--stem:#593f28;--green:#295c39;--sage:#619654;--pale:#d2e69e;--hip:#ac422f;--blush:#ffb6b0;--pink:#b7535a;--gold:#f1be47;--milk:#fffdfa;--oat:#e3dbb9;--honey:#b57323}
+*{box-sizing:border-box}html,body{overflow-x:clip}
+body{margin:auto;max-width:92rem;padding-inline:clamp(1rem,5vw,5rem);font:400 1.05rem/1.6 var(--face)}
+header,nav,footer,.tools{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.7rem 1.3rem}
+header,footer{padding-block:1rem;border-bottom:.0625rem solid var(--border)}nav,footer{font-size:.98rem}
+a,button,select{display:inline-flex;justify-content:center;align-items:center;min-height:2.85rem;cursor:pointer;color:inherit;font:inherit;text-underline-offset:.28rem}
+.brand{gap:.7rem;font-weight:600;font-size:1.4rem;text-decoration:none;letter-spacing:-.045em}.brand svg{width:2.6rem;stroke:var(--primary);stroke-width:2.4;fill:var(--mt-light)}
+button,select,#save{background:var(--card);border:.0625rem solid var(--muted-foreground);border-radius:2rem;font-weight:500;padding:.7rem 1.25rem}
+button:disabled{color:var(--muted-foreground);background:var(--secondary);border-color:var(--border);cursor:default}
+button:enabled:hover,button[aria-pressed=true],#save{color:var(--primary-foreground);background:var(--primary);border-color:var(--primary)}
+button:enabled:active,#save:active{box-shadow:inset 0 0 0 .2rem var(--mt-orbit)}
+:focus-visible{outline:.2rem solid var(--mt-focus);outline-offset:.23rem}
+h1,h2,h3,p,dl,dd,ol{margin:0;min-width:0;overflow-wrap:break-word}
+h1,h2,h3{font-weight:500;letter-spacing:-.053em;line-height:1.06;text-wrap:balance}
+h1{font-size:clamp(3.4rem,6.7vw,6.9rem);max-width:10ch}h2{font-size:clamp(2.4rem,4.4vw,4.4rem)}h3{font-size:1.5rem}
+p{margin-top:1rem}.intro{max-width:32ch;color:var(--muted-foreground)}
+.bench{display:grid;grid-template-columns:minmax(0,.84fr) minmax(0,1.2fr);align-items:center;gap:clamp(1rem,4vw,4rem);padding:clamp(2rem,4vw,4rem) 0}
+.kit{max-width:29rem}label{display:block;margin-block:1.65rem .4rem;font-size:.96rem;font-weight:600}
+select{width:100%;border-radius:var(--radius);background:var(--input)}
+.tools{justify-content:start;margin-top:1rem;gap:.65rem}.tools button{padding-block:.58rem}
+#message{font-size:.98rem;min-height:3.2rem}#save{text-decoration:none;padding-inline:1.65rem}#save[hidden]{display:none}
+#save:hover{text-decoration:underline}
+.mount{position:relative;aspect-ratio:1;max-width:43rem;width:100%;margin:auto;border-radius:50%;background:radial-gradient(circle,var(--mt-surface) 25%,var(--mt-mount) 26% 58%,var(--mt-surface) 58.2%);box-shadow:inset 0 0 0 .09rem var(--mt-orbit-track)}
+#art{display:block;width:100%}
+#places button{position:absolute;transform:translate(-50%,-50%);width:2.85rem;height:2.85rem;font-weight:600;padding:0;box-shadow:0 .25rem 1.1rem var(--mt-shadow)}
+#list{background:var(--mt-rail);color:var(--mt-rail-text);border-radius:clamp(1rem,4vw,4rem) clamp(1rem,4vw,4rem) var(--radius) var(--radius);display:grid;align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);padding:clamp(1.5rem,4vw,4rem);gap:2rem}
+dl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5rem 1.2rem}dt,dd{border-bottom:.0625rem solid var(--mt-edge);padding-block:.3rem}dd{font-variant-numeric:tabular-nums;font-weight:600}
+#finish{padding-block:clamp(2.5rem,6vw,6rem);border-bottom:.0625rem solid var(--border)}ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.5rem;padding:2.5rem 0 0 1.5rem}li{padding-left:.6rem}li::marker{color:var(--primary);font-weight:600}li p{max-width:36ch}
+@media(max-width:51rem){.bench,#list,ol{grid-template-columns:minmax(0,1fr);gap:1.6rem}.bench{display:flex;flex-direction:column;align-items:stretch}.kit{display:contents}h1{max-width:none;font-size:clamp(2.75rem,9vw,4rem)}.intro,label,select,.tools,#message{margin:0}.intro{max-width:none}.mount{order:2;max-width:27rem;width:94%}.tools{order:3}#message{order:4;min-height:auto}#save{order:5;align-self:start}nav{order:3;width:100%}.bench{gap:1rem}.tools{justify-content:center}#places button{font-size:1rem}ol{padding-top:1.5rem}}

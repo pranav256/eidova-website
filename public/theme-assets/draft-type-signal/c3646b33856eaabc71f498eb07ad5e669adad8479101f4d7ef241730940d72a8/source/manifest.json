@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-type-signal",
+  "title": "Artulo Type Signal - A Reading Room",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "After the Bell",
+    "audience": "Poetry tutors and students reading aloud",
+    "purpose": "Hear how line endings change the sense of a short playground poem.",
+    "primaryAction": "Select the last words of lines and compare the result with the first draft."
+  },
+  "design": {
+    "summary": "A ruled olive reading sheet places the poem itself under the reader’s control. The highlighted words mark the ends of lines.",
+    "composition": [
+      "A small ringing bell introduces a wide type specimen.",
+      "The comparison opens below the editable poem.",
+      "Artulo uses a centered reading column, a strip of examples and ruled entries."
+    ],
+    "typography": {
+      "body": "Local Inter, regular and medium",
+      "display": "Inter medium with tight spacing"
+    },
+    "palette": {
+      "ground": "#eeeee8",
+      "surface": "#f5f5ef",
+      "ink": "#23271f",
+      "muted": "#5c6454",
+      "rule": "#828a77",
+      "action": "#354622",
+      "actionInk": "#ffffff"
+    },
+    "materials": [
+      "Olive rules",
+      "Soft green line markers",
+      "Open paper"
+    ],
+    "useCases": [
+      "Writing workshops",
+      "Poetry clubs",
+      "Reading practice"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "After the Bell | A poem in lines"
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "app.js",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "artulo.css",
+    "fonts.css",
+    "index.html",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "style.css",
+    "tokens.css"
+  ],
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted original site, artwork and structural adapter)",
+    "license": "MIT for original work. Retained files use MIT and OFL-1.1.",
+    "authored": [
+      "DESIGN.md",
+      "README.md",
+      "app.js",
+      "artulo.css",
+      "index.html",
+      "style.css"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/draft-type-signal",
+        "license": "MIT and OFL-1.1",
+        "files": [
+          "fonts.css",
+          "assets/inter-latin-400-normal.woff2",
+          "assets/inter-latin-500-normal.woff2",
+          "assets/inter-latin-600-normal.woff2",
+          "tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/original/LICENSE",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt"
+        ],
+        "note": "Both opening token rules from theme-lab/kit/type-signal.css and the local Inter files are preserved. Historical reference https://anoma.ly/notes/opencode-reloaded/"
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "@fontsource/inter 5.3.0",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "@fontsource/inter 5.3.0",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "@fontsource/inter 5.3.0",
+        "notice": "licenses/Inter-LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt"
+    ],
+    "redistributionNotes": "Keep all supplied license files and notices. Artwork is original. Both opening token rules from theme-lab/kit/type-signal.css and the local Inter files are preserved. Historical reference https://anoma.ly/notes/opencode-reloaded/"
+  }
+}

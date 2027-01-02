@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Basin Six · A contour model</title>
+  <meta name="description" content="Read six elevation contours on a fictional valley and compare water depth with stored volume.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="theme-lab/kit/contour-index.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top" class="theme-kit" data-design="contour-index">
+<header><b>Basin Six</b><a href="#model">Volume table ↓</a></header>
+<main><div class="heading"><h1>Fill the valley</h1><p>Sheet 06 / Kettle Reach</p></div>
+<section><figure><svg viewBox="0 0 600 430" role="img" aria-label="Contour map showing a reservoir inside an irregular valley">
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M15 20h10M20 15v10" stroke="currentColor" opacity=".26"/></pattern></defs>
+<rect width="600" height="430" fill="url(#grid)"/>
+<g transform="translate(304 214) rotate(-16)"><g id="curves"></g><path id="shore"/><path id="old"/></g>
+<path d="M549 86V39l-9 22 9-4 9 4-9-22M27 397h112M27 390v14M83 390v14M139 390v14" fill="none" stroke="currentColor" stroke-width="2"/><text x="542" y="32">N</text><text x="26" y="377">100 m</text></svg>
+<figcaption>Solid line · Current shore</figcaption></figure>
+<div class="gauge"><label>Water level<input type="range" min="1" max="6" value="3"></label><div role="status"><h2></h2><p id="volume"></p><p id="difference"></p></div>
+<button aria-pressed="false">Show old shore</button><p>Old shore at 4 m. Switch it on to compare the dashed outline.</p></div></section>
+<article id="model"><h2>Volume table</h2><p>Each step adds a metre of depth. The valley widens towards the rim, so each new layer holds more water. These figures describe an imaginary basin.</p><table><thead><tr><th>Depth</th><th>Stored volume</th><th>Share of capacity</th></tr></thead><tbody></tbody></table><a href="#top">Return to map ↑</a></article></main>
+</body>
+</html>

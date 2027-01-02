@@ -1,0 +1,30 @@
+/* Hallmark | Penny Lock | A canal puzzle */
+/* A panoramic canal cutaway fills the page between a compact trip heading and the controls. */
+:root {
+  color-scheme:light; --paper:#ffffff; --ink:#171923; --panel:#eef1ff; --sub:#4f5875; --rule:#96a1c6; --action:#1555d4; --on:#ffffff;
+  --type:Arial,sans-serif; --display:var(--type); --mono:ui-monospace,monospace;
+  --river:#1555d4;--night:#251743;--sky:#eceaf5;--pool:#5a7bec;
+}
+@media(prefers-color-scheme:dark) { :root { color-scheme:dark; --paper:#171923; --ink:#f6f7ff; --panel:#262e4b; --sub:#d0d9f9; --rule:#7784ac; --action:#a7c2ff; --on:#171923; } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0 auto; background:var(--paper); color:var(--ink); font:1rem/1.55 var(--type); overflow-wrap:anywhere }
+[hidden] { display:none !important }
+svg { display:block; max-width:100% }
+h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset { margin:0 }
+h1,h2,h3 { font-family:var(--display); font-weight:500; line-height:1.09; text-wrap:balance; min-width:0; overflow-wrap:break-word }
+fieldset { padding:0; border:0; min-width:0 }
+legend { padding:0 }
+button,input,select,textarea { color:inherit; font:inherit; max-width:100%; min-width:0; accent-color:var(--action) }
+a,button,input,select,summary { min-height:2.8rem; cursor:pointer }
+a { display:inline-flex; align-items:center; color:inherit; text-underline-offset:.24em }
+button,select { background:var(--panel); border:.075rem solid var(--sub); padding:.55rem .95rem }
+button:enabled:hover,select:hover { outline:.08rem solid var(--ink); outline-offset:.1rem }
+button:enabled:active { transform:translateY(.06rem) }
+button:disabled { cursor:default; color:var(--sub); background:var(--paper); border-style:dashed }
+:focus-visible { outline:.18rem solid var(--ink); outline-offset:.23rem }
+body {max-width:86rem;padding:0 4%}header,.sign,.log {display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}header {padding:.9rem 0}header strong {color:var(--action);font-size:1.6rem;letter-spacing:-.065em}.sign {margin:1.8rem 0}h1 {font-size:clamp(2.7rem,6vw,6rem);letter-spacing:-.07em;font-weight:700}.sign p {margin-top:.7rem;font-size:1.14rem}#count {font:700 clamp(1.4rem,3vw,2.7rem) var(--type);color:var(--action);letter-spacing:-.055em}
+svg {width:100%;border-radius:2.5rem 2.5rem 0 0}.switches {background:var(--panel);padding:1.25rem;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem;border-radius:0 0 1.6rem 1.6rem}button {border-radius:3rem;font-weight:600;background:var(--paper);padding:.9rem}#move {color:var(--on);background:var(--action);border-color:var(--action)}.log {padding:1.5rem 0}.log strong {font-size:1.2rem}.log p {color:var(--sub);margin-top:.3rem}#restart {font-weight:400;padding:.6rem 1rem}
+#move:disabled {background:var(--paper);color:var(--sub);border-color:var(--sub)}
+article {display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:2rem;padding:2rem 0;border-block:.08rem solid var(--rule)}h2 {font-weight:700;letter-spacing:-.05em;font-size:2rem}footer {padding:1.5rem 0}
+@media(max-width:52rem){article {grid-template-columns:1fr;gap:1rem}.switches {grid-template-columns:1fr 1fr;gap:.65rem;padding:1rem}.switches button {font-size:.95rem;padding:.6rem .4rem}svg {border-radius:1rem 1rem 0 0}.sign {margin:1rem 0}.sign p {font-size:1rem}#count {font-size:1.2rem}.log strong {font-size:1.05rem}}

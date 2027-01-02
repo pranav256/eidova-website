@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Draw Bracken Quay · Slipway Sketch Club</title>
+  <meta name="description" content="Build a sketch walk through a fictional harbour. Pick from six illustrated stops, put them in order and take the drawing prompts with you.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="theme-lab/kit/gatherform.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="theme-kit" data-design="gatherform" id="board">
+  <header>
+    <nav aria-label="Sketch club">
+      <a href="#board" class="brand">
+        <svg width="41" height="38" viewBox="0 0 41 38" aria-hidden="true"><path d="m1 7 11-6 14 6 13-6v29l-13 6-14-6-11 6Z" fill="currentColor"/><path d="M12 1V30M26 7V36M5 24 19 13 29 20 35 10" fill="none" stroke="var(--card)" stroke-width="2"/></svg>
+        Slipway Sketch Club
+      </a>
+      <a href="#walk" class="walk-link" hidden>Your walk <span id="count">0</span></a>
+    </nav>
+  </header>
+  <main>
+    <section aria-labelledby="title">
+      <div class="intro">
+        <div><h1 id="title">Draw Bracken Quay</h1><p>Choose a spot to sketch.</p></div>
+        <div class="views" role="group" aria-label="View the six stops" hidden>
+          <button type="button" aria-pressed="true" data-view="board">Picture board</button>
+          <button type="button" aria-pressed="false" data-view="guide">Field guide</button>
+        </div>
+      </div>
+      <noscript>These six drawing studies are ready to use. Enable JavaScript to plan your walk.</noscript>
+      <div class="studies" data-view="guide">
+        <article class="blue" id="light">
+          <svg viewBox="0 0 360 220" role="img" aria-label="Striped lighthouse at the end of a rocky breakwater with gulls overhead">
+            <circle cx="242" cy="88" r="69" fill="#f1bc64"/>
+            <path class="paper" d="M0 82Q16 56 45 68Q67 27 106 64Q129 58 149 82ZM256 31Q280 5 300 27Q338 0 360 17V32Z"/>
+            <path d="M0 164Q29 156 65 143L99 144 129 119 177 122 217 145 268 141 316 151 360 148V220H0Z"/>
+            <path class="paper" d="M128 136 141 46H175L190 139Z"/>
+            <path fill="#d35b44" d="M133 100 179 66 182 83 130 118ZM123 51H190L157 26Z"/>
+            <path d="M139 51H176V73H139ZM127 72H188V78H127ZM151 109H165V137H151Z"/>
+            <path fill="#f9df8e" d="M146 55H154V68H146ZM160 55H169V68H160Z"/>
+            <path class="line" d="M48 35q10-4 16 7 7-12 20-12M78 53q12-1 14 6 6-10 17-10M260 69q13-7 24 6 12-10 26-6M157 32V17"/>
+            <path class="foam" d="M-4 190Q10 179 47 185T102 183M65 200Q119 191 165 201T227 197M163 164H249M228 171Q249 166 270 172T334 172M287 188H360M15 211H48M250 210H341M71 162 99 152 108 156 121 143"/>
+          </svg>
+          <div class="caption"><h2>North Light</h2><p><span>01</span> · <time datetime="PT15M">15 min</time></p><p class="prompt">Stand at the end of the jetty. Leave the paper bare for the white bands and draw the sky around them.</p></div>
+          <button type="button" hidden>Add to walk</button>
+        </article>
+        <article class="rose" id="market">
+          <svg viewBox="0 0 360 220" role="img" aria-label="Fruit stall beneath a striped canopy and market arches">
+            <path d="M0 147V62Q50-20 108 62V147H124V62Q180-20 235 62V147H251V62Q310-20 360 62V220H0Z"/>
+            <path class="paper" d="M17 106V70Q52 15 90 70V106ZM143 106V70Q179 15 217 70V106ZM268 106V70Q310 15 343 70V106Z"/>
+            <path fill="#b84f3c" d="M29 69H331L360 111Q340 139 320 111Q300 139 280 111Q260 139 240 111Q220 139 200 111Q180 139 160 111Q140 139 120 111Q100 139 80 111Q60 139 40 111Q20 139 0 111Z"/>
+            <path fill="#fff2ce" d="M64 69H97L80 111Q60 139 40 111ZM132 69H164L160 111Q140 139 120 111ZM196 69H228L240 111Q220 139 200 111ZM263 69H296L320 111Q300 139 280 111Z"/>
+            <g fill="#e5a53c"><circle cx="73" cy="150" r="15"/><circle cx="43" cy="163" r="16"/><circle cx="80" cy="170" r="16"/><circle cx="111" cy="160" r="16"/></g>
+            <path fill="#699453" d="M150 176Q121 130 177 145Q200 107 210 153Q239 121 225 176ZM246 173Q221 143 260 151Q270 114 290 152Q327 133 318 172Z"/>
+            <path fill="#edc888" d="M8 170H135V216H8ZM143 170H236V216H143ZM244 170H348V216H244Z"/>
+            <path stroke="#733932" stroke-width="4" d="M11 181H133M11 201H133M146 191H234M248 181H344M248 201H344"/>
+            <path class="line" d="M35 25H74M161 25H202M287 25H326"/>
+          </svg>
+          <div class="caption"><h2>Market arcade</h2><p><span>02</span> · <time datetime="PT20M">20 min</time></p><p class="prompt">Look across the lane from the fountain. Count the arches first, then break their rhythm with the striped awning.</p></div>
+          <button type="button" hidden>Add to walk</button>
+        </article>
+        <article class="green" id="tram">
+          <svg viewBox="0 0 360 220" role="img" aria-label="Yellow streetcar descending the hill between rows of houses">
+            <path class="paper" d="M0 32 48 16 93 32V129L0 158ZM107 69 135 53 158 68V130H107ZM255 83 308 35 360 60V178L255 150Z"/>
+            <path d="M0 30 47 8 98 30 95 39 48 21 0 42ZM14 57H34V85H14ZM60 57H80V85H60ZM283 84H297V106H283ZM312 76H337V106H312ZM0 164 164 113 360 147V220H0Z"/>
+            <path class="foam" d="M-3 207 178 125M151 219 212 132M-5 187 164 123M211 220 235 136"/>
+            <path class="line" d="M0 12 360 55M0 69 360 9M165 69 188 37 210 66M104 37V129M274 22V147"/>
+            <path fill="#efb344" stroke="#264836" stroke-width="5" d="M119 88Q119 72 140 69L204 63 249 79V154L203 176H123Z"/>
+            <path fill="#254b3e" d="M131 92H201V132H131ZM211 87 240 92V132L211 137ZM115 78 124 63 207 55 250 71V81L206 68Z"/>
+            <path fill="#fff4cf" d="M136 96H160V123H136ZM167 96H193V123H167ZM217 94 236 98V126L217 128Z"/>
+            <circle cx="164" cy="152" r="10" fill="#fff4cf"/><path d="M113 172H209V182H113Z" fill="#254b3e"/>
+            <path fill="#599070" d="M278 174Q249 134 296 120Q266 67 316 76Q347 47 360 76V188Z"/>
+          </svg>
+          <div class="caption"><h2>Hill tram</h2><p><span>03</span> · <time datetime="PT5M">5 min</time></p><p class="prompt">From the post office steps, catch the shape of one passing tram. Give yourself three lines for the overhead wires.</p></div>
+          <button type="button" hidden>Add to walk</button>
+        </article>
+        <article class="ochre" id="basin">
+          <svg viewBox="0 0 360 220" role="img" aria-label="Two sails against a low sun, reflected on the water">
+            <circle cx="98" cy="80" r="59" fill="#df7047"/>
+            <path d="M0 131 48 120 96 123 155 110 205 126 260 114 360 84V146H0Z"/>
+            <path fill="#3b7371" d="M0 139H360V220H0Z"/>
+            <path class="paper" d="M171 26 103 134H171ZM185 49 192 134H245ZM285 66 251 148H285ZM295 87 299 148H338Z"/>
+            <path class="line" d="M178 18V141M290 61V154"/>
+            <path fill="#263e43" d="M93 137H257L219 160H119ZM239 151H347L324 167H262Z"/>
+            <path fill="#ecae61" d="M178 19 212 25 178 34Z"/>
+            <path stroke="#fae7b1" stroke-width="4" d="M12 154H66M0 165H79M46 176H139M159 169H214M130 179H205M166 188H235M259 178H333M290 188H321M20 198H88M122 206H205M264 212H360"/>
+            <path class="line" d="M26 60Q41 56 50 65Q59 51 73 55M76 84Q90 79 98 89Q104 76 117 76"/>
+          </svg>
+          <div class="caption"><h2>Tidal basin</h2><p><span>04</span> · <time datetime="PT10M">10 min</time></p><p class="prompt">Face the moorings from the lock. Draw one sail in a single stroke, then make its reflection with broken horizontal marks.</p></div>
+          <button type="button" hidden>Add to walk</button>
+        </article>
+        <article class="green" id="palm">
+          <svg viewBox="0 0 360 220" role="img" aria-label="A domed glasshouse framed by palm leaves and pink flowers">
+            <path class="paper" d="M0 202V119L61 89H91Q104 19 180 19T269 89H300L360 119V202Z"/>
+            <path class="line" d="M0 118 61 88H299L360 118M92 199V88Q104 19 180 19T268 88V199M132 199V88Q144 19 180 19T228 88V199M180 11V110M0 119H360M0 147H360M60 89V199M300 89V199M111 53H249M151 199V136Q180 96 209 136V199"/>
+            <path d="M0 45Q64 61 87 135Q40 126 15 78Q42 139 105 166Q97 121 136 97Q149 144 121 177L151 220H0ZM360 39Q298 44 267 119Q330 97 344 65Q334 113 268 151Q276 143 247 106Q217 149 251 179L210 220H360Z"/>
+            <path fill="#51846a" d="M0 113Q50 125 46 184Q77 140 133 199L155 220H0ZM360 92Q333 87 316 163Q289 121 272 169Q253 146 228 220H360Z"/>
+            <path fill="#df7560" d="M45 190Q8 150 38 149Q60 112 68 153Q99 154 45 190ZM297 191Q263 153 291 151Q314 112 316 157Q353 164 297 191Z"/>
+            <path class="foam" d="M34 218 59 168M281 218 305 167M0 197 34 210M335 189 294 198"/>
+          </svg>
+          <div class="caption"><h2>Palm house</h2><p><span>05</span> · <time datetime="PT25M">25 min</time></p><p class="prompt">Sit on the garden bench. Start with the darkest leaves. Let the ribs of the glass roof disappear behind them.</p></div>
+          <button type="button" hidden>Add to walk</button>
+        </article>
+        <article class="blue" id="bridge">
+          <svg viewBox="0 0 360 220" role="img" aria-label="Stone arches of a footbridge beside a row of terracotta roofs">
+            <path class="paper" d="M0 17H62Q99 18 110 46H0ZM154 59Q164 29 193 36Q211 6 243 39Q277 31 294 59Z"/>
+            <path fill="#efbf79" d="M0 110V61H63V83H119V57H159V99H203V71H244V91H304V46H360V129Z"/>
+            <path fill="#ad4c38" d="M0 62 28 37 70 62ZM104 57 138 31 172 57ZM192 72 228 47 261 72ZM291 48 336 23 360 39V48Z"/>
+            <path d="M15 73H30V95H15ZM38 73H54V95H38ZM130 65H144V82H130ZM216 78H233V100H216ZM314 60H332V80H314Z"/>
+            <path fill="#6493a1" d="M0 133H360V220H0Z"/>
+            <path d="M0 107Q168 62 360 107V181H318C318 106 209 99 209 181H151C151 99 42 106 42 181H0Z"/>
+            <path class="foam" d="M0 120Q168 75 360 120M34 164Q57 96 123 124M236 124Q301 96 327 164M0 190H68M125 201H225M74 171H131M224 171H285M297 194H360M12 213H105M235 215H351"/>
+            <path class="line" d="M48 103V69M299 100V61M179 94V63"/>
+            <g fill="#ffe6a2"><circle cx="48" cy="68" r="7"/><circle cx="299" cy="61" r="7"/><circle cx="179" cy="62" r="7"/></g>
+          </svg>
+          <div class="caption"><h2>Twin arches</h2><p><span>06</span> · <time datetime="PT15M">15 min</time></p><p class="prompt">Look upstream from the ferry steps. Block in the water beneath each arch before you add the rooftops.</p></div>
+          <button type="button" hidden>Add to walk</button>
+        </article>
+      </div>
+    </section>
+    <section id="walk" aria-labelledby="walk-title" hidden>
+      <div class="walk-heading">
+        <h2 id="walk-title">Your walk</h2>
+        <p id="total" role="status"></p>
+      </div>
+      <ol></ol>
+      <template>
+        <li>
+          <div><h3></h3><p></p></div>
+          <div class="order"><button type="button">Move earlier</button><button type="button">Move later</button><button type="button">Remove stop</button></div>
+        </li>
+      </template>
+      <div class="tools">
+        <a href="#board" id="return">Back to sketches</a>
+        <a id="save" class="tk-button" data-variant="primary" download="bracken-quay.txt" hidden>Download walk (.txt)</a>
+      </div>
+    </section>
+  </main>
+  <footer>Slipway Sketch Club · A field guide to an imaginary harbour</footer>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Longplay | Audiobook planner</title><link rel="stylesheet" href="style.css"><script defer src="main.js"></script></head>
+<body><header><strong>Longplay</strong><a href="#shelf">Bookshelf</a><a href="#guide">Listening guide</a></header>
+<main><h1>Finish the book<br>on your commute.</h1><p>Pick a story and set your listening pace.</p>
+<section id="shelf" aria-label="Bookshelf">
+<div id="cover"><span>Audio edition</span><h2>Glass Orchard</h2><small>By June Lea</small></div>
+<div id="controls"><label for="book">Story</label><select id="book"><option value="465">Glass Orchard</option><option value="240">The Long Desk</option><option value="675">A Minor Planet</option></select><label for="pace">Playback speed</label><select id="pace"><option value="1">Normal</option><option value="1.25">1.25 times</option><option value="1.5">1.5 times</option><option value="2">Double</option></select><label for="trip">Minutes per trip</label><input id="trip" type="range" min="10" max="90" step="5" value="30"><span id="minutes">30 minutes</span></div>
+<div id="plan"><h2>Listening plan</h2><output>16 trips</output><p id="last">15 minutes on the final trip</p><p id="length">Original length: 465 minutes</p></div></section>
+<details id="guide"><summary>How are trips counted?</summary><p>We divide each fictional book’s running time by your playback speed. Each listening trip uses the minutes you chose. The final trip rounds up to a whole minute.</p></details></main><footer>Longplay reading room <a href="#shelf">Choose another book</a></footer></body></html>

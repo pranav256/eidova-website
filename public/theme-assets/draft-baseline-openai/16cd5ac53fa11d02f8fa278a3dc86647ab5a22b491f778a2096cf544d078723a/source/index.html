@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Time in Line · One line or two?</title>
+  <meta name="description" content="Compare how long people wait at two counters with separate lines and a shared line.">
+  <link rel="stylesheet" href="counters.css">
+  <script defer src="counters.js"></script>
+</head>
+<body>
+<main><header><b>Time in Line</b><a href="#rules">Model rules</a></header><h1>One line or two?</h1>
+<p class="lead">Six people arrive together. How long will each one wait?</p>
+<section class="tickets" aria-label="Service durations"><label for="length">First ticket</label><select id="length"><option value="2">2 minutes</option><option value="5">5 minutes</option><option value="8" selected>8 minutes</option><option value="10">10 minutes</option></select><p></p></section>
+<div class="schedules"><section><h2>Two separate lines</h2><output></output><div class="track"></div><div class="track"></div><div class="axis"></div></section><section><h2>One shared line</h2><output></output><div class="track"></div><div class="track"></div><div class="axis"></div></section></div>
+<p>Each row shows one counter. The numbers on the bars are ticket numbers.</p>
+<details><summary>Show individual waits</summary><table><caption>Wait before service in minutes</caption><thead><tr><th>Ticket</th><th>Separate</th><th>Shared</th></tr></thead><tbody></tbody></table></details>
+<footer id="rules"><h2>Model rules</h2><p>Separate lines send odd tickets to the first counter and even tickets to the second. In a shared line, the next ticket goes to the first free counter. When both are free, counter one goes first. Service takes the same time at either counter.</p></footer></main>
+</body>
+</html>

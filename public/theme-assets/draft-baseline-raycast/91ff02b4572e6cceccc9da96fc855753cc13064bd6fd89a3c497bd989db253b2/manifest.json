@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-raycast",
+  "title": "Artulo Raycast",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Overlap Lab",
+    "audience": "Art and physics students studying additive colour",
+    "purpose": "Learn how independent channels of light combine into a target colour.",
+    "primaryAction": "Adjust three light levels and check the centre of the diagram against a named target."
+  },
+  "design": {
+    "summary": "Three luminous discs overlap on a black optical grid beside a target swatch and a compact bank of controls. Numerical hints give each channel a precise correction.",
+    "composition": [
+      "Spectral diagram and adjacent controls",
+      "Independent red, green and blue channel levels",
+      "Two-column guide to additive colour",
+      "Artulo tool rail and paired preview records"
+    ],
+    "typography": {
+      "body": "Inter 500 with system sans fallbacks",
+      "display": "Inter 600",
+      "mono": "GeistMono and system monospace"
+    },
+    "palette": {
+      "background": "#07080a",
+      "surface": "#101111",
+      "ink": "#f9f9f9",
+      "red": "#ff6363",
+      "focus": "#57c0ff"
+    },
+    "materials": [
+      "Black measuring field",
+      "Glowing intersections",
+      "Fine glass control rings"
+    ],
+    "useCases": [
+      "Colour exercises",
+      "Optics demonstrations",
+      "Interactive art lessons"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Overlap Lab | Mix light"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 988,
+      "sha256": "99fa364798a479548a7b5c5dee2374cb28ff102e13a0207018d116197e1eb837",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 735,
+      "sha256": "3240bdf9988667b0fe403b95ef25ccd33661d3e5b056f64174f7adc81fb18442",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 979,
+      "sha256": "75ec0d1f33ac2b5eb35dafed6710490203b2225e448ba7c43deb5d3f9a7f805d",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 786,
+      "sha256": "8aa2535b39bc588f2f68f67ddfa8cc14c2611d880eef3b474dae08dc546160cd",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 8086,
+      "sha256": "bd764c2490a67b45160bf54a951e051b0ff4255184156f210aedb360df401193",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "assets/inter-latin-500-normal.woff2",
+      "bytes": 24272,
+      "sha256": "f3779f1efccc4bdcdf9c0a02ab95bf6bd092ed09c48c08cedc725889edd1d19f",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-600-normal.woff2",
+      "bytes": 24452,
+      "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "component-sources.json",
+      "bytes": 7546,
+      "sha256": "0b37c6148585e318aa1dfe18a7ff042cfedb5502d36c0e2598c1b5b932f9a501",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 4469,
+      "sha256": "92a1546d4c9f2ca1b2953ce2b0430fcf7ebf3b30f15bd8df414e5868edfe114e",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/Inter-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/lucide-react-LICENSE.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-dom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/retained-MIT.txt",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "light.css",
+      "bytes": 4270,
+      "sha256": "7480c6ea3476d8707b548f8110a77acd7cbc2d2e2c933d38a6801f6795d57006",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "light.js",
+      "bytes": 1684,
+      "sha256": "66958718ae35ad8d11e45c0ac6adbc10216b5c2b4831719ca3e1037c9a656e8c",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3750,
+      "sha256": "dd229ddc8f9258224de673e0aea96ed41c1603f813e42e7424c6eb0df24ffe65",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "rgb.js",
+      "bytes": 441,
+      "sha256": "7893a8012e7bf680b7fd199743eead1d5a1a7d6e8107f165965690a8120ea91f",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "task.test.cjs",
+      "bytes": 529,
+      "sha256": "c3362980851b76bc59dc395814c3222e0d0f08c9d7e3ab3f8fa10d2e4062a9c2",
+      "mimeType": "application/octet-stream",
+      "binary": false
+    },
+    {
+      "path": "tokens.css",
+      "bytes": 8774,
+      "sha256": "567d7c4ddce864dc7d233dc545e8b9443270a0e123302729e3cb8fad72179082",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "light.css",
+      "light.js",
+      "rgb.js",
+      "task.test.cjs",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/draft-baseline-raycast",
+        "license": "MIT",
+        "files": [
+          "component-sources.json"
+        ],
+        "notices": [
+          "licenses/retained-MIT.txt",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt",
+          "licenses/lucide-react-LICENSE.txt"
+        ]
+      },
+      {
+        "source": "design://artulo/design-systems/raycast/files/tokens.css",
+        "license": "Apache-2.0-labelled supplied terms with modified sections 6 and 9",
+        "files": [
+          "tokens.css"
+        ],
+        "notices": [
+          "licenses/original/LICENSE",
+          "NOTICE.txt"
+        ]
+      },
+      {
+        "source": "Inter Latin from @fontsource/inter 5.3.0",
+        "license": "OFL-1.1",
+        "files": [
+          "assets/inter-latin-500-normal.woff2",
+          "assets/inter-latin-600-normal.woff2"
+        ],
+        "notices": [
+          "licenses/Inter-LICENSE.txt"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-baseline-raycast/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-baseline-raycast/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "NOTICE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/retained-MIT.txt",
+      "licenses/original/LICENSE",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "LICENSE.txt"
+    ],
+    "redistributionNotes": "Keep the MIT site, Open Design token terms, original notices and Inter OFL together. The diagram and exercise are original work."
+  },
+  "revision": "91ff02b4572e6cceccc9da96fc855753cc13064bd6fd89a3c497bd989db253b2",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 72582,
+    "sha256": "1b7f7f81191a228830e6bd402daeb23c4d322a364770cc664c9febb6f742cf72",
+    "mimeType": "application/gzip"
+  }
+}

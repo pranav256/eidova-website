@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Rise & Run | Miniature stair drawings</title>
+  <meta name="description" content="A ruled drawing sheet shows a side view of a miniature staircase. Dimension marks follow each change and the title block lists the model measurements.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+<header><b>Rise &amp; Run</b><a href="#print">Printing at scale</a></header>
+<main><h1>Miniature stairs</h1><p>Size a paper staircase for a model room.</p>
+<section id="desk" aria-label="Drawing desk"><form>
+<label>Steps <output id="stepsOut" for="steps"></output><input type="range" id="steps" min="3" max="16" value="9"></label>
+<label>Rise per step <output id="riseOut" for="rise"></output><input type="range" id="rise" min="130" max="220" step="5" value="180"></label>
+<label>Tread depth <output id="depthOut" for="depth"></output><input type="range" id="depth" min="190" max="340" step="5" value="265"></label>
+<label>Model scale<select id="scale"><option value="12">1 in 12</option><option value="24">1 in 24</option><option value="48">1 in 48</option></select></label>
+<a id="save" download="miniature.svg">Save elevation</a><button type="reset">Reset drawing</button></form>
+<figure><svg viewBox="0 0 760 500" role="img" aria-labelledby="title"><title id="title">Stair elevation</title>
+<defs><pattern id="hatch" width="11" height="11" patternUnits="userSpaceOnUse"><path d="M0 11L11 0" stroke="var(--blue)" opacity=".45"/></pattern></defs>
+<path id="flight" fill="url(#hatch)" stroke="var(--blue)" stroke-width="4"/>
+<path id="dims" fill="none" stroke="var(--letter)" stroke-width="1.6"/>
+<g text-anchor="middle" fill="var(--letter)"><text id="vertical"></text><text id="horizontal" y="478"></text></g></svg>
+<figcaption><span>Side elevation</span><strong id="size" role="status"></strong></figcaption></figure></section>
+<article id="print"><h2>Printing at scale</h2><p>Each step has one vertical rise and one flat tread. Multiply each measurement by the number of steps, then divide by the scale number.</p><p>Print the saved outline at actual size. Check the width against the drawing before cutting a paper model.</p></article></main><footer><a href="#top">Drawing desk</a></footer>
+</body>
+</html>

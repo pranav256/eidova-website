@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Common Measure is a demonstration independent press. Read original short books about the places and objects we pass every day, and make a local reading desk.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'self'; base-uri 'none'; object-src 'none'">
+  <title>Common Measure: A small press for a closer look</title>
+  <link rel="icon" type="image/svg+xml" href="assets/threshold-plan.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the books</a>
+  <header class="masthead">
+    <a class="wordmark" href="#top">Common <i>Measure</i><span>A small press for a closer look</span></a>
+    <nav aria-label="Main navigation"><a href="#catalogue">Publications</a><a href="#reading-room">Reading room</a><a href="#press">The press</a><a href="#desk">Reading desk <span id="desk-count">0</span></a></nav>
+    <label class="appearance" for="appearance">Appearance<select id="appearance" hidden><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select><span id="appearance-fallback">System</span></label>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="opening" id="top" aria-labelledby="opening-title">
+      <div class="opening-line"><h1 id="opening-title">There is more<br>to the ordinary.</h1><p>Short books about the overlooked work of rooms, objects and public places. Open one. Stay a little longer.</p></div>
+      <div class="opening-spread">
+        <article class="title-page" aria-labelledby="featured-title">
+          <h2 id="featured-title">The interval<br><i>between</i></h2>
+          <p class="book-subtitle">On doorways, thresholds<br>and the space before a room</p>
+          <img src="assets/threshold-plan.svg" width="520" height="280" alt="A plan drawing of two rooms connected by a doorway, with the door swing and the threshold marked">
+          <p class="title-byline">A short book by <strong>Mara Venn</strong></p>
+        </article>
+        <div class="extract-page">
+          <div class="running-head"><span>The interval between</span><span>Opening extract</span></div>
+          <p class="opening-paragraph">A doorway begins before the door. You slow down, shift the bag to your other hand, and decide whether to knock. The room has already changed your behaviour.</p>
+          <p>We often draw a threshold as a line. In use, it has a depth. Rain falls from a coat onto the step. A visitor pauses, making a small negotiation between outside and in.</p>
+          <p>This book looks at that depth. Not the grand entrance, but the ordinary edge that offers a place to stop, to turn, or to let someone else pass.</p>
+          <div class="extract-close"><a href="#book-interval">Continue reading</a><span>Common Measure / Places</span></div>
+        </div>
+        <aside class="publication-note" aria-label="Featured publication details"><p>One place.<br>Many ways in.</p><dl><div><dt>Subject</dt><dd>Places</dd></div><div><dt>Length</dt><dd>48 pages</dd></div><div><dt>Reading time</dt><dd>About 35 minutes</dd></div></dl><button type="button" data-save="interval" hidden>Add to reading desk</button><small>A fictional publication. Read the extracts here; no ordering or payment is offered.</small></aside>
+      </div>
+    </section>
+
+    <section class="catalogue" id="catalogue" aria-labelledby="catalogue-title">
+      <header class="section-heading"><h2 id="catalogue-title">The publications</h2><p>A shelf of small investigations.<br>Each begins with a different question.</p></header>
+      <form class="catalogue-filters" id="catalogue-filters" action="#catalogue" method="get">
+        <label for="book-search">Find a title or subject<input id="book-search" name="q" type="search" placeholder="Try “light” or “places”" autocomplete="off"></label>
+        <label for="subject">Subject<select id="subject" name="subject"><option value="all">All subjects</option><option value="places">Places</option><option value="objects">Objects</option><option value="light">Light</option></select></label>
+        <button type="reset">Reset catalogue</button>
+        <p id="catalogue-status" role="status" aria-atomic="true">Six publications. Every extract is available below.</p>
+      </form>
+      <noscript><p>All six publications and their extracts are available below. Search and the local reading desk need JavaScript.</p></noscript>
+      <div class="book-shelf" id="book-shelf">
+        <article class="publication" id="book-interval" data-book="interval" data-subject="places" data-title="The interval between" data-author="Mara Venn">
+          <div class="book-cover cover-interval" aria-hidden="true"><span>The interval<br><i>between</i></span><span class="cover-door"></span><small>Mara Venn</small></div>
+          <div class="book-body"><p class="book-meta">Places · 48 pages</p><h3>The interval between</h3><p>On doorways, thresholds and the space before a room. How a small change in level becomes an invitation, a pause or a barrier.</p><details><summary>Read the extract</summary><div class="book-extract"><p>There is a step outside the corner shop that is too shallow to sit on and too deep to ignore. The shopkeeper keeps it clear. People use it to close an umbrella, fold a list, or settle the weight of a bag before entering.</p><p>In a drawing, the step belongs to the building. In the street, it belongs to a sequence of actions. Its usefulness is measured in those few unhurried seconds.</p><p>At another doorway, the mat is set to one side. Visitors miss it. The floor records their wet shoes and the person who cleans it is asked to solve what began as a question of position.</p><p>Looking at thresholds means looking at this distribution of effort. Who waits? Who reaches? Who has enough room to turn? The answers are written in ordinary movements, and ordinary movements deserve a careful reader.</p></div></details><button type="button" data-save="interval" hidden>Add to reading desk</button></div>
+        </article>
+        <article class="publication" id="book-window" data-book="window" data-subject="light" data-title="The work of a window" data-author="Emil Rowe">
+          <div class="book-cover cover-window" aria-hidden="true"><span>The work<br>of a <i>window</i></span><span class="window-grid"></span><small>Emil Rowe</small></div>
+          <div class="book-body"><p class="book-meta">Light · 56 pages</p><h3>The work of a window</h3><p>A window does more than let light in. This close reading follows reflection, privacy, weather and the changing hours of one room.</p><details><summary>Read the extract</summary><div class="book-extract"><p>The same window can be clear at noon and a mirror after supper. Nothing in the frame has moved. The room and the sky have exchanged their places in the glass.</p><p>A curtain changes that exchange again. Drawn halfway, it can lend privacy to a seated person without taking the view from someone standing. The compromise depends on a body, a height, a direction of light.</p><p>When we call a room bright, we compress all these decisions into one word. Bright where, and at what hour? Across the table or into the eyes? A useful window offers differences, not simply more.</p><p>For a week, we followed the light across an empty wall. The record contains no dramatic sunset, just a patient series of edges. The edges describe a room that its plan cannot show.</p></div></details><button type="button" data-save="window" hidden>Add to reading desk</button></div>
+        </article>
+        <article class="publication" id="book-edges" data-book="edges" data-subject="objects" data-title="Useful edges" data-author="Nadia Hale">
+          <div class="book-cover cover-edges" aria-hidden="true"><span>Useful<br><i>edges</i></span><span class="edge-lines"></span><small>Nadia Hale</small></div>
+          <div class="book-body"><p class="book-meta">Objects · 40 pages</p><h3>Useful edges</h3><p>Handles, lips, seams and ledges: the parts of an object where a hand learns how it is meant to work.</p><details><summary>Read the extract</summary><div class="book-extract"><p>A cup has a rim before it has a name. You learn its thickness without looking, and remember it the next time you reach into the cupboard.</p><p>The edge is where an object explains itself. A handle offers a grip. A lip promises that something can be lifted. A seam tells you where two pieces meet and perhaps where they can come apart.</p><p>Some of these explanations are fluent. Others ask the hand to work too hard. We become used to a stubborn lid and stop noticing the small argument it starts every morning.</p><p>This is an invitation to notice again. Put three familiar objects on a table. Follow their edges slowly. Ask which decisions meet your hand and which decisions merely happen to be there.</p></div></details><button type="button" data-save="edges" hidden>Add to reading desk</button></div>
+        </article>
+        <article class="publication" id="book-rooms" data-book="rooms" data-subject="places" data-title="A room with two doors" data-author="Iris Dane">
+          <div class="book-cover cover-rooms" aria-hidden="true"><span>A room<br>with <i>two doors</i></span><span class="room-plan"></span><small>Iris Dane</small></div>
+          <div class="book-body"><p class="book-meta">Places · 64 pages</p><h3>A room with two doors</h3><p>How routes through a room change the conversations, furniture and small rituals that can happen inside it.</p><details><summary>Read the extract</summary><div class="book-extract"><p>Move a chair a little to the left and a route appears. Move it back and the same room asks for a conversation. Floor area is unchanged; possibility is not.</p><p>A room with two doors is always partly a passage. Its occupants learn the path before they arrange the furniture. The shortest line becomes the quiet author of everything around it.</p><p>But people rarely take only the shortest line. They turn towards light, follow another person, pause at a shelf. A plan that records movement needs room for these small detours.</p><p>In the rooms we describe here, no arrangement is final. The useful question is not where the chair belongs, but what the chair makes possible today.</p></div></details><button type="button" data-save="rooms" hidden>Add to reading desk</button></div>
+        </article>
+        <article class="publication" id="book-shade" data-book="shade" data-subject="light" data-title="A little shade" data-author="Leon Fell">
+          <div class="book-cover cover-shade" aria-hidden="true"><span>A little<br><i>shade</i></span><span class="shade-circle"></span><small>Leon Fell</small></div>
+          <div class="book-body"><p class="book-meta">Light · 32 pages</p><h3>A little shade</h3><p>A study of the awning, the lampshade and the places where less light allows us to see more comfortably.</p><details><summary>Read the extract</summary><div class="book-extract"><p>The brightest seat is not always the one you choose. In the afternoon, a narrow band of shade can make an otherwise empty bench useful again.</p><p>Shade is often described as an absence. Yet making it takes material, position and care. The edge of an awning has to know something about the moving sun and the person below it.</p><p>Inside, a lampshade does a related job. It lets the table hold the light while the room keeps its depth. The object is small, but the difference is made at the scale of the room.</p><p>We begin with these modest shelters. Each asks what should be illuminated, what can remain quiet, and who gets to decide.</p></div></details><button type="button" data-save="shade" hidden>Add to reading desk</button></div>
+        </article>
+        <article class="publication" id="book-repair" data-book="repair" data-subject="objects" data-title="The second life of a chair" data-author="Ada Moss">
+          <div class="book-cover cover-repair" aria-hidden="true"><span>The second life<br>of a <i>chair</i></span><span class="repair-lines"></span><small>Ada Moss</small></div>
+          <div class="book-body"><p class="book-meta">Objects · 52 pages</p><h3>The second life of a chair</h3><p>Repair as a way of reading: joints, patches and the traces that tell us how an everyday object has been used.</p><details><summary>Read the extract</summary><div class="book-extract"><p>The chair was repaired with a different wood. Its new rail is lighter than the legs, and someone has resisted the temptation to make the difference disappear.</p><p>That choice leaves two dates visible in one object. The repair is a record of attention rather than a return to the beginning.</p><p>A worn surface can be useful evidence. It tells the repairer where a hand rests, where a foot pushes, which joint has carried more than its share. Removing every mark would also remove part of the explanation.</p><p>This book follows the second life without pretending it is the last. A good repair leaves the next person something they can understand.</p></div></details><button type="button" data-save="repair" hidden>Add to reading desk</button></div>
+        </article>
+      </div>
+      <div class="no-results" id="no-results" hidden><h3>No publication matches that search.</h3><p>Try a shorter word or another subject. Your reading desk is still here.</p><button type="button" id="clear-search">Show all publications</button></div>
+    </section>
+
+    <section class="reading-room" id="reading-room" aria-labelledby="room-title">
+      <h2 id="room-title">A place to<br><i>read slowly.</i></h2>
+      <div><p class="reading-lead">A small book can make a large subject approachable. We begin with one ordinary thing, give it our full attention, and follow the questions it opens.</p><p>The extracts on this site are complete pieces of original demonstration writing. Open a publication above to read without leaving the page. Your reading desk keeps the books you want to return to.</p><p>There is no correct order. A doorway can lead to a window; a window can lead to shade. Follow the connection that catches your eye.</p><a class="text-link" href="#catalogue">Choose a publication</a></div>
+    </section>
+
+    <section class="desk" id="desk" aria-labelledby="desk-title"><header class="section-heading"><h2 id="desk-title">Your reading desk</h2><p>A few books to come back to.<br>Saved on this device when possible.</p></header><p id="desk-message" role="status" aria-atomic="true">Enable JavaScript to keep a local reading desk. Every extract above is still available.</p><ul id="desk-list" class="desk-list"></ul><div class="desk-actions" id="desk-actions" hidden><a id="export-desk" download="common-measure-reading-list.txt" hidden>Download reading list</a><button type="button" id="clear-desk" disabled>Clear reading desk</button></div></section>
+
+    <section class="press" id="press" aria-labelledby="press-title"><h2 id="press-title">About the press</h2><div><p>Common Measure is a fictional independent press created for the Artulo Editorial Serif theme. Its books, authors, writing and cover designs are original demonstration material.</p><p>The website is a complete local experience: browse, read and make a reading list. It does not sell books, collect contact details or send messages. Your reading choices stay in this browser.</p><p>Playfair Display is retained under its Open Font License. The underlying theme palette keeps its original attribution. <a href="PROVENANCE.md">Read the source and asset notices</a>.</p></div></section>
+  </main>
+  <footer class="colophon"><p>Common <i>Measure</i><span>For a closer look.</span></p><nav aria-label="Footer"><a href="#catalogue">Publications</a><a href="#desk">Your reading desk</a><a href="#top">Back to the opening</a></nav><small>A fictional press. An original Artulo website study.</small></footer>
+</body>
+</html>

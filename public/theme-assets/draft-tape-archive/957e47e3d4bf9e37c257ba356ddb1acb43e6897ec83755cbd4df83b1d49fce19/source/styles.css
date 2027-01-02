@@ -1,0 +1,30 @@
+/* Hallmark | The Quiet Cut | A radio mystery */
+/* A broad newspaper headline introduces the mystery. */
+:root {
+  color-scheme:light; --paper:#e8e7e0; --ink:#242723; --panel:#f5f3e9; --sub:#565c53; --rule:#9a9f92; --action:#303c17; --on:#f2f8df;
+  --type:Inter,Arial,sans-serif; --display:Georgia,serif; --mono:Courier New,monospace;
+  --machine:#292c28;--signal:#d9f27c;--metal:#d5d6cb;--spool:#181b18;
+}
+@media(prefers-color-scheme:dark) { :root { color-scheme:dark; --paper:#20231e; --ink:#f2f1e7; --panel:#292c28; --sub:#cbcfc2; --rule:#74786c; --action:#d9f27c; --on:#242723; } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0 auto; background:var(--paper); color:var(--ink); font:1rem/1.55 var(--type); overflow-wrap:anywhere }
+[hidden] { display:none !important }
+svg { display:block; max-width:100% }
+h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset { margin:0 }
+h1,h2,h3 { font-family:var(--display); font-weight:500; line-height:1.09; text-wrap:balance; min-width:0; overflow-wrap:break-word }
+fieldset { padding:0; border:0; min-width:0 }
+legend { padding:0 }
+button,input,select,textarea { color:inherit; font:inherit; max-width:100%; min-width:0; accent-color:var(--action) }
+a,button,input,select,summary { min-height:2.8rem; cursor:pointer }
+a { display:inline-flex; align-items:center; color:inherit; text-underline-offset:.24em }
+button,select { background:var(--panel); border:.075rem solid var(--sub); padding:.55rem .95rem }
+button:enabled:hover,select:hover { outline:.08rem solid var(--ink); outline-offset:.1rem }
+button:enabled:active { transform:translateY(.06rem) }
+button:disabled { cursor:default; color:var(--sub); background:var(--paper); border-style:dashed }
+:focus-visible { outline:.18rem solid var(--ink); outline-offset:.23rem }
+body {max-width:82rem;padding:0 4%}header,article div,#keys,#answers {display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}header {border-bottom:.12rem solid var(--ink);padding:.8rem 0}header b {font-size:1.05rem}h1 {letter-spacing:-.055em;font-size:clamp(3.1rem,9vw,8.5rem);margin:1.65rem 0 .75rem}main>p {font-size:1.15rem;max-width:56ch}
+#spread {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin:2rem 0;gap:.6rem}article,.machine {padding:clamp(1.3rem,3.3vw,3.25rem)}.machine {background:var(--machine);color:var(--metal);border-radius:.65rem;display:grid;align-content:center;gap:1rem}.machine svg {width:100%}#keys {flex-wrap:nowrap;gap:.55rem}button {font-weight:500;border-radius:.2rem}#keys button {flex:1;background:var(--spool);color:var(--metal);font:1.3rem var(--mono);padding:.6rem .3rem}#keys button:focus-visible,#keys button:hover {outline-color:var(--signal)}#keys [aria-pressed=true] {background:var(--signal);color:var(--spool);text-decoration:underline}
+article {display:flex;flex-direction:column;gap:1.5rem;background:var(--panel);border:.08rem solid var(--rule)}h2 {font-size:clamp(1.75rem,3vw,3rem)}#transcript,#read {font-family:var(--mono)}#transcript {line-height:1.65;font-size:clamp(1.05rem,1.65vw,1.45rem);white-space:pre-line}article div {margin-top:auto;border-top:.08rem dashed var(--rule);padding-top:1rem}
+#guess {display:grid;grid-template-columns:1fr 1.5fr;gap:1rem;padding:2rem 0;border-block:.18rem double var(--ink)}#guess h2,#guess p:first-of-type {grid-column:1}#answers {grid-area:1/2;justify-content:start;gap:.6rem}#answers button[aria-pressed=true] {background:var(--action);color:var(--on)}#reply {font-weight:500}details,footer {padding:1.5rem 0}details p {max-width:55ch}
+@media(max-width:49rem){#spread,#guess {grid-template-columns:1fr}#answers {grid-area:auto}#spread {margin:1.35rem 0}#answers button {flex:auto;padding-inline:.6rem}article {gap:1rem}}

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-dithered",
+  "title": "Artulo Dithered",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Endleaf Press",
+    "audience": "Readers, bookbinders and small lending libraries",
+    "purpose": "Make a printable ownership label for the inside cover of a book.",
+    "primaryAction": "Set the reader’s name, choose an animal and ink, and save the bookplate as an SVG."
+  },
+  "design": {
+    "summary": "A cream printer’s bench pairs a typesetting column with a full-size owl or moth proof. Checker screens, dark square rules and a spot ink frame the work.",
+    "composition": ["Type case beside a working bookplate", "Ruled fitting and printing guide", "Right-hand Artulo index with checker-edged sheets and compact catalog blocks"],
+    "typography": { "body": "Inter with system sans fallback", "display": "Courier New with monospace fallback" },
+    "palette": { "background": "#fff4cf", "paper": "#fffaf0", "ink": "#2a1810", "vermilion": "#d24b1f", "fern": "#3d8f4f" },
+    "materials": ["Ordered checker screen", "Two-ink woodcuts", "Hard offset shadow", "Square type wells"],
+    "useCases": ["Bookplate workshops", "Library label tools", "Small personalised stationery makers"]
+  },
+  "entrypoint": "index.html",
+  "pages": [{ "path": "index.html", "title": "Endleaf Press | Make a bookplate" }],
+  "files": ["index.html", "press.css", "press.js", "tokens.css", "artulo.css", "README.md", "DESIGN.md", "NOTICE.txt", "LICENSE.txt", "component-sources.json", "THIRD_PARTY_NOTICES.txt", "assets/inter-latin-400-normal.woff2", "assets/inter-latin-600-normal.woff2", "licenses/retained-MIT.txt", "licenses/original/LICENSE", "licenses/Inter-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/react-dom-LICENSE.txt", "licenses/lucide-react-LICENSE.txt"],
+  "siteTheme": { "layout": "studio", "css": "artulo.css", "fonts": ["assets/inter-latin-400-normal.woff2", "assets/inter-latin-600-normal.woff2"] },
+  "documentation": { "setup": "README.md", "design": "DESIGN.md" },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)", "license": "MIT",
+    "authored": ["index.html", "press.css", "press.js", "artulo.css", "README.md", "DESIGN.md", "NOTICE.txt", "LICENSE.txt"],
+    "upstream": [
+      { "source": "design://artulo/design-templates/draft-baseline-dithered", "license": "MIT", "files": ["component-sources.json"], "notices": ["licenses/retained-MIT.txt", "THIRD_PARTY_NOTICES.txt", "licenses/react-LICENSE.txt", "licenses/react-dom-LICENSE.txt", "licenses/lucide-react-LICENSE.txt"] },
+      { "source": "design://artulo/design-systems/dithered/files/tokens.css", "license": "Apache-2.0-labelled terms with modified sections 6 and 9", "files": ["tokens.css"], "notices": ["licenses/original/LICENSE", "NOTICE.txt"] },
+      { "source": "Inter Latin from @fontsource/inter 5.3.0", "license": "OFL-1.1", "files": ["assets/inter-latin-400-normal.woff2", "assets/inter-latin-600-normal.woff2"], "notices": ["licenses/Inter-LICENSE.txt"] }
+    ],
+    "assets": [
+      { "path": "assets/inter-latin-400-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "notice": "licenses/Inter-LICENSE.txt", "source": "draft-baseline-dithered/assets/inter-latin-400-normal.woff2" },
+      { "path": "assets/inter-latin-600-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "notice": "licenses/Inter-LICENSE.txt", "source": "draft-baseline-dithered/assets/inter-latin-600-normal.woff2" }
+    ],
+    "retainedNotices": ["NOTICE.txt", "licenses/retained-MIT.txt", "THIRD_PARTY_NOTICES.txt", "licenses/original/LICENSE", "licenses/Inter-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/react-dom-LICENSE.txt", "licenses/lucide-react-LICENSE.txt", "LICENSE.txt"],
+    "redistributionNotes": "Keep the supplied token, font and historical notices with the MIT website. The two original animal woodcuts are embedded in index.html."
+  }
+}

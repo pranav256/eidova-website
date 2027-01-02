@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-qyj74f8",
+  "title": "Artulo Hidden Room",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Quiet Type",
+    "audience": "Copy editors comparing visually similar text",
+    "purpose": "Locate invisible spaces and separate combining marks in short strings.",
+    "primaryAction": "Enter text and step through its Unicode code points."
+  },
+  "design": {
+    "summary": "A single glyph and its Courier code sit between two arrows. A strip of selectable characters exposes hidden spaces.",
+    "composition": [
+      "The centred viewer shows one code point at a time.",
+      "Examples reveal two forms of an accent and three kinds of spaces.",
+      "Artulo keeps the main action above a monochrome strip and uses compact catalog rows."
+    ],
+    "typography": {
+      "body": "Arial, sans-serif",
+      "display": "Arial, sans-serif",
+      "mono": "Courier New, monospace"
+    },
+    "palette": {
+      "paper": "#ffffff",
+      "ink": "#36363d",
+      "grey": "#8c8b94",
+      "rule": "#cccccc"
+    },
+    "materials": [
+      "Unboxed type",
+      "Hairline dividers",
+      "Monospaced readout"
+    ],
+    "useCases": [
+      "Proofreading",
+      "Unicode lessons"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Quiet Type · Unicode inspector"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "NOTICE.txt",
+    "SETUP.md",
+    "artulo.css",
+    "index.html",
+    "script.js",
+    "styles.css"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "LICENSE",
+      "NOTICE.txt",
+      "SETUP.md",
+      "artulo.css",
+      "index.html",
+      "script.js",
+      "styles.css"
+    ],
+    "upstream": [
+      {
+        "source": "Artulo Hidden Room design guidance",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "LICENSE",
+          "NOTICE.txt"
+        ],
+        "note": "Personal Site Easter Egg informed the small centered readout and monochrome type."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Keep the MIT license and reference notice with the website."
+  }
+}

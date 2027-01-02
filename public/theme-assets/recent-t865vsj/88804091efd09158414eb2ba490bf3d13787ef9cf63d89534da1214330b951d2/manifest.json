@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-t865vsj",
+  "title": "Artulo First Creation",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Cueberry",
+    "audience": "New filmmakers learning to prepare short subtitle tracks",
+    "purpose": "Turn a short script into evenly timed captions with an illustrated preview.",
+    "primaryAction": "Write one line per cue, preview the timing and build a WebVTT track."
+  },
+  "design": {
+    "summary": "A caption editor faces an illustrated train journey. The author can step through the script and inspect the actual subtitle file beside a compact guide.",
+    "composition": [
+      "Workshop masthead",
+      "Writing and timing controls",
+      "Caption preview over a railway illustration",
+      "Narrow file guide",
+      "Persistent navigation rail and paired records on Artulo"
+    ],
+    "typography": {
+      "display": "Inter variable at weight 610",
+      "body": "Inter with Arial fallback",
+      "mono": "System monospace for WebVTT"
+    },
+    "palette": {
+      "background": "#f6f6f5",
+      "surface": "#ffffff",
+      "foreground": "#20211f",
+      "secondaryText": "#595957",
+      "accent": "#514cbc",
+      "accentText": "#ffffff",
+      "border": "#d5d5d1",
+      "focus": "#514cbc"
+    },
+    "materials": [
+      "White editing surface",
+      "Charcoal caption block",
+      "Illustrated violet hills"
+    ],
+    "useCases": [
+      "Caption workshops",
+      "Media onboarding",
+      "Short film education"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Cueberry | Make a subtitle track"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 663,
+      "sha256": "79cf726f7aa175bea5dd052e615dabc753f0ee2a29e5b7dd121ad93dd7e09d18",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 569,
+      "sha256": "38a0068752a21cc95179316edf2fdd87a95edecd3388bbf2a6f1845c74e0ad71",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 1045,
+      "sha256": "b6976a4ed7a73a509364224549cd76b30deb0d905ef4cff6207c00203b0c721e",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 4656,
+      "sha256": "1fed201829d58a50fe08c931080aada50ea584a77af3e0086a6cd82f77dad69d",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "assets/LICENSE.Inter.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "assets/inter.woff2",
+      "bytes": 48256,
+      "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "cues.js",
+      "bytes": 2619,
+      "sha256": "5335279b8e6011331b39dd1c28c8020f7947bb4f749af1e6fabe812e2764c856",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 2959,
+      "sha256": "475376ccccedf2aee7b0c8a2859ae678c0502d3a549c6b54ae2dce37a221897a",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2585,
+      "sha256": "1bf0e5f3b7f61a1e06877338323191ac6e1fb8348ca2693654855a755bb7ebd9",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "studio.css",
+      "bytes": 3822,
+      "sha256": "087022182e05ba640890ba7632c1c7dc3b601c70b08df9b1f59d4469b400191c",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "valley.svg",
+      "bytes": 1675,
+      "sha256": "d184c6ca91bba0041831e76c39ad5b2de00a5e83a93a5b72d6ae759ca7227d64",
+      "mimeType": "image/svg+xml",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "studio.css",
+      "cues.js",
+      "valley.svg",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Artulo First Creation onboarding study",
+        "url": "https://recent.design/i/t865vsj-krea-agent-onboarding",
+        "license": "MIT for the supplied adaptation",
+        "files": [],
+        "notices": [
+          "LICENSE",
+          "NOTICE.txt"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "valley.svg",
+        "author": "Artulo contributors (AI-assisted)",
+        "license": "MIT",
+        "notice": "LICENSE"
+      },
+      {
+        "path": "assets/inter.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "assets/LICENSE.Inter.txt",
+        "source": "https://github.com/rsms/inter"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "NOTICE.txt",
+      "assets/LICENSE.Inter.txt"
+    ],
+    "redistributionNotes": "The railway illustration is MIT artwork. Retain the supplied study and Inter font notices."
+  },
+  "revision": "88804091efd09158414eb2ba490bf3d13787ef9cf63d89534da1214330b951d2",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 60344,
+    "sha256": "1a890827b58fe847ed53272fb54ffdfe3c1ee530e10b2c0cab6c90850a07cc4e",
+    "mimeType": "application/gzip"
+  }
+}

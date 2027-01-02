@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="baseline-template-html-ppt-blueprint" data-mode="dark">
+<head>
+  <title>Downpipe | Rainwater estimate</title>
+  <meta name="description" content="Estimate how much water a roof can collect in one rainstorm and compare a tank’s capacity with the resulting runoff.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><strong>Downpipe</strong><a href="#formula">Calculation</a><button id="paper" aria-pressed="false">Paper view</button></header>
+  <main>
+    <h1>Will the tank fill?</h1><p class="intro">Enter the roof area and rainfall to estimate overflow.</p>
+    <section id="drawing">
+      <form>
+        <label>Roof area (m²)<input type="number" required min="1" max="500" step="1" value="60"></label>
+        <label>Rainfall (mm)<input type="number" required min="0" max="250" step="1" value="12"></label>
+        <label>Tank size (litres)<input type="number" required min="1" max="20000" step="1" value="500"></label>
+        <button data-action type="reset">Reset example</button>
+      </form>
+      <figure>
+        <svg viewBox="0 0 750 360" role="img" aria-labelledby="level">
+          <title id="level">A roof feeds a rainwater tank</title>
+          <defs><pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 10L10 0" stroke="currentColor" opacity=".65"/></pattern></defs>
+          <g stroke="currentColor" stroke-width="3" fill="none">
+            <path d="M13 315H737M50 315V150L208 60L365 150V315M29 148L208 43L390 148L383 161L208 60L37 160ZM102 315V210H174V315M239 202H317V260H239ZM278 202V260M239 231H317"/>
+            <path d="M387 143H423V182H487M388 155H411V194H487M485 315V115H655V315M471 115V100H669V115ZM655 128H703V277H728M655 141H690V289H728"/>
+            <path d="M454 115V315M443 115H465M443 315H465M455 165H465M455 215H465M455 265H465" stroke-width="2"/>
+            <path d="M224 8L215 27M270 14L255 44M317 30L299 66M362 51L343 89M407 65L383 113" stroke-dasharray="8 6"/>
+          </g>
+          <path fill="url(#hatch)" d="M50 315H365V297H50ZM485 115H655V126H485Z"/>
+          <rect id="water" x="488" width="164" y="128" height="185" fill="var(--water)"/><path id="spill" d="M729 284Q748 287 740 312" fill="none" stroke="var(--water)" stroke-width="8"/>
+        </svg>
+        <figcaption id="reading" role="status"></figcaption>
+      </figure>
+    </section>
+    <dl><div><dt>Captured</dt><dd></dd></div><div><dt>In the tank</dt><dd></dd></div><div><dt>Overflow</dt><dd></dd></div></dl>
+    <section id="formula"><h2>How it adds up</h2><p>One millimetre of rain on one square metre gives one litre of water. This exercise uses an empty tank and assumes 80% of the rain reaches it. The rest is lost to wet surfaces and splashing.</p><p>Enter whole numbers. Try roof areas from 1 to 500 m², rainfall from 0 to 250 mm and tank capacities from 1 to 20,000 litres.</p><a href="#drawing">Change dimensions</a></section>
+  </main>
+</body>
+</html>

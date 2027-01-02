@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "id": "raycast",
+  "title": "Raycast",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Keywell",
+    "audience": "Keyboard learners and beginning programmers",
+    "purpose": "Build familiarity with paired symbols, punctuation and operators.",
+    "primaryAction": "Type twelve symbols and review the fewest misses for each drill"
+  },
+  "design": {
+    "summary": "A single highlighted symbol sits above six dimensional keys. Sparse red accents and cool focus markings stand out against a near-black typing instrument.",
+    "composition": [
+      "Centred drill prompt",
+      "Twelve-position type line",
+      "Six raised keys",
+      "Vertical Artulo navigation bank"
+    ],
+    "typography": {
+      "body": "Inter and SF Pro Text with system fallback",
+      "display": "Inter headings and GeistMono or Consolas symbols"
+    },
+    "palette": {
+      "canvas": "#07080a",
+      "surface": "#101111",
+      "ink": "#f9f9f9",
+      "signal": "#ff6363",
+      "focus": "#57c2ff"
+    },
+    "materials": [
+      "Inset borders",
+      "Stacked key edges",
+      "Blue cursor block"
+    ],
+    "useCases": [
+      "Keyboard training",
+      "Coding lessons",
+      "Symbol reference tools"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Keywell | Symbol practice"
+    }
+  ],
+  "files": [
+    {
+      "path": "CATALOG.txt",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "DESIGN.md",
+      "bytes": 775,
+      "sha256": "09e4fa808857c0b37169f266820b52880c80405e52f2f58d8a4fe4e1aa9bada6",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 511,
+      "sha256": "3a5624dcbcd889220d41620ec5a848bdc62782137e9a38da514befe66f214bd5",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 3265,
+      "sha256": "6d2e98bb511d0dd3166d141d6755b5c4fa50e0f3695094b18b276ae885ce14b0",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 1911,
+      "sha256": "2735a5d1e192254ba94ba1c62e38465bfec4bce3e66f13c9e78bfedf66b0086b",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 1993,
+      "sha256": "d18ba9e8b646f7ab2657006c802403c88e14f1981db0238b29b498b830f53021",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 3391,
+      "sha256": "dd4a5acd7e84a3a3d2826a4549ae3fd9c75b1b82556ba4fb44921490871497b0",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 3572,
+      "sha256": "0e75d89e2854c2a4c3b71f67b54025756b4fa0247d3574ef15ca8194692dbd98",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Open Design contributors, bundled Raycast design system. Adapted palette, key geometry and font stacks.",
+        "license": "Apache-2.0 per catalog, supplied terms retained",
+        "files": [],
+        "notices": [
+          "CATALOG.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "CATALOG.txt",
+      "LICENSE.txt"
+    ],
+    "redistributionNotes": "Preserve CATALOG.txt for the Open Design lineage and LICENSE.txt for the original drills and interface. No Raycast assets are distributed."
+  },
+  "revision": "f91681613f1e02103787889d8c580f00b746fa327b60e1cdb15e221fad27789e",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 10338,
+    "sha256": "62a01d372ce3f0ce59cb14ba3975d2c3d26aeabbbb9710572518b5b1468c42a5",
+    "mimeType": "application/gzip"
+  }
+}

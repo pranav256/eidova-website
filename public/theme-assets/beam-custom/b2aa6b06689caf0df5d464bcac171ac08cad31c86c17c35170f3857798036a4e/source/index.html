@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" class="ds">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Design an eight-pick repeat for a four-shaft loom. See each crossing and take the lift plan to your loom.">
+  <title>Night Shuttle | Four-shaft weaving studio</title>
+  <link rel="stylesheet" href="studio.css">
+  <script defer src="loom.js"></script>
+</head>
+<body>
+  <header>
+    <a href="#studio" class="brand"><svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><path d="M3 21 21 3m-18 28 28-28M8 36 36 8M18 36l18-18M4 8l9 9m6 6 10 10M9 3l9 9m6 6 10 10"/></svg>Night Shuttle</a>
+    <nav aria-label="Studio"><a href="#card">Loom card</a><a href="#guide">Field notes</a></nav>
+  </header>
+  <main id="studio">
+    <h1>Weave a repeat</h1>
+    <p>Press a key to raise or lower a thread.</p>
+    <noscript>The loom card and field notes work without JavaScript. Enable it to edit the cloth.</noscript>
+    <div class="bench" hidden>
+      <section class="console" aria-labelledby="plan-title">
+        <h2 id="plan-title">Lift plan</h2>
+        <div class="plans" role="group" aria-label="Starting patterns">
+          <button type="button" data-plan="0">Twill</button>
+          <button type="button" data-plan="1">Plain</button>
+          <button type="button" data-plan="2">Steps</button>
+        </div>
+        <table aria-label="Raise or lower a shaft for each pick">
+          <thead><tr><th scope="col">Pick</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th></tr></thead>
+          <tbody></tbody>
+        </table>
+        <div class="tools" role="group" aria-label="Edit pick order"><button id="undo" disabled>Undo</button><button id="reverse">Reverse picks</button></div>
+        <p id="validation" role="alert"></p>
+        <a class="jump" href="#cloth-title">View cloth</a>
+      </section>
+      <section class="cloth" aria-labelledby="cloth-title">
+        <div class="line"><h2 id="cloth-title">Cloth preview</h2><button id="face" aria-pressed="false">Show reverse</button></div>
+        <canvas width="960" height="640" aria-label="Woven sample on straight threading. The loom card lists every crossing by shaft." role="img"></canvas>
+        <div class="line yarns">
+          <label>Warp thread<select id="warp"></select></label>
+          <button id="swap">Swap yarns</button>
+          <label>Weft thread<select id="weft"></select></label>
+        </div>
+        <p id="status" role="status"></p>
+        <a class="jump" href="#plan-title">Edit lift plan</a>
+      </section>
+    </div>
+    <section id="card" aria-labelledby="card-title">
+      <div class="line"><h2 id="card-title">Loom card</h2><a id="save" download="night-shuttle.txt" hidden>Download card</a></div>
+      <p id="threading">Straight threading, shafts 1 to 4. Warp in rose and weft in ink.</p>
+      <ol id="picks" aria-label="Raised shafts for picks one through eight">
+        <li>1 + 2</li><li>2 + 3</li><li>3 + 4</li><li>1 + 4</li>
+        <li>1 + 2</li><li>2 + 3</li><li>3 + 4</li><li>1 + 4</li>
+      </ol>
+    </section>
+    <section id="guide" aria-labelledby="guide-title">
+      <h2 id="guide-title">Field notes</h2>
+      <details><summary>How do I read the card?</summary><p>Thread a rising-shed loom in the order 1, 2, 3, 4 and repeat across the warp. Each numbered pick is one pass of the weft. Lift only the shafts listed for that pick. After pick eight, start again at one.</p></details>
+      <details><summary>Why does a thread run across the cloth?</summary><p>A float forms when a thread passes over several others in a row. Lower one of the lit shafts to break a long vertical float. Check both faces. The preview shows the crossing order at equal spacing. Sample your yarn to judge the feel.</p></details>
+      <details><summary>What changes when I turn the cloth over?</summary><p>The reverse view flips left to right and shows the other thread at each crossing. It leaves the lift plan alone. Reverse picks changes the weaving order itself. You can undo the last 100 edits until you reload.</p></details>
+    </section>
+  </main>
+  <footer><span>Night Shuttle</span><a href="#studio">Back to the loom</a></footer>
+</body>
+</html>

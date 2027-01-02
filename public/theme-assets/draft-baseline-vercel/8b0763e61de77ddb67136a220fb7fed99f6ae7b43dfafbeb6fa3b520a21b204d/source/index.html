@@ -1,0 +1,19 @@
+<!doctype html><html lang="en" data-mode="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Parcel Desk | Museum tray planner</title><script src="appearance.js"></script><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="styles.css"><script defer src="script.js"></script></head>
+<body id="top"><header><span class="mark">Parcel Desk</span><a href="#method">Packing rules</a></header>
+<main>
+ <section class="intro"><h1>Will it fit?</h1><p>Plan a single layer of boxed specimens in a 60 × 40 cm museum tray. Compare a quarter turn before packing the rest.</p></section>
+ <section class="station" aria-label="Tray planner">
+  <form><h2>Specimen box</h2><p>Outside dimensions in centimetres</p>
+   <label>Width<input id="width" type="number" min="1" max="100" required value="14"></label>
+   <label>Length<input id="height" type="number" min="1" max="100" required value="9"></label>
+   <label>Boxes to pack<input id="count" type="number" min="1" max="500" required value="35"></label>
+   <button>Calculate trays</button><button type="button" id="sample">Restore example</button>
+  </form>
+  <figure><figcaption>Tray 01 <span>60 × 40 cm</span></figcaption>
+   <svg viewBox="0 0 600 400" role="img" aria-label="Top view of specimen boxes placed in the first tray"><defs><pattern id="paper" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M0 0H20V20" fill="none" stroke="currentColor" opacity=".25"/></pattern></defs><rect width="600" height="400" fill="url(#paper)"/><g id="parcels"></g></svg>
+   <div class="turns"><button id="flat" aria-pressed="true">As entered</button><button id="rotated" aria-pressed="false">Quarter turn</button></div>
+  </figure>
+ </section>
+ <section id="report" aria-live="polite"><div>Boxes per tray <strong id="capacity"></strong></div><div>Trays needed <strong id="trays"></strong></div><div>Last tray <strong id="last"></strong></div><p id="advice"></p></section>
+ <article id="method"><h2>Packing rules</h2><p>The diagram shows the first tray from above. Unfilled grid squares are space left over. Each box includes its protective sleeve.</p><p>Every box faces the same way. The planner compares two rectangular grids and starts with the one that fits more boxes. A mixed arrangement may fit more.</p></article>
+</main><footer>Collection care tools <a href="#top">Back to the planner</a></footer></body></html>

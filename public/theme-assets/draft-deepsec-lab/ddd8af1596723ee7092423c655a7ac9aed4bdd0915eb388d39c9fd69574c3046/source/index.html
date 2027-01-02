@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Settling Column | A grain-size experiment</title>
+<meta name="description" content="Compare two mineral grains settling through still water. Make a prediction, run a simple model, and read the calculated depths in a diagram and table.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="styles.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<a class="skip" href="#experiment">Skip to experiment</a>
+<header><strong>Settling Column</strong><span>Fieldroom / 04</span><nav aria-label="Page"><a href="#experiment">Experiment</a><a href="#method">Model &amp; limits</a></nav></header>
+<main>
+<section class="intro"><p class="eyebrow">Sediment notebook · Still water</p><h1>Small grains.<br>Different journeys.</h1><p>Two spherical mineral grains begin at the water surface. Keep the reference grain fixed; change the other grain and predict which will sink farther.</p></section>
+<section class="workspace" id="experiment" aria-labelledby="experiment-title">
+<div class="bench"><h2 id="experiment-title">Set up a comparison</h2><p>Reference A is always 20 micrometres (µm) across.</p>
+<form id="experiment-form">
+<label for="diameter">Grain B diameter</label><select id="diameter" name="diameter"><option value="10">10 µm · half the reference</option><option value="20">20 µm · same as reference</option><option value="40" selected>40 µm · twice the reference</option></select>
+<label for="duration">Observe after</label><select id="duration" name="duration"><option value="60">1 minute</option><option value="300" selected>5 minutes</option><option value="600">10 minutes</option></select>
+<label for="prediction">Your prediction</label><select id="prediction" name="prediction"><option value="" selected>Choose before running</option><option value="a">A sinks farther</option><option value="same">They sink equally far</option><option value="b">B sinks farther</option></select>
+<div class="actions"><button type="submit" id="run">Run comparison</button><button type="reset">Reset bench</button></div>
+</form><p id="feedback" role="status">Choose a prediction, then run the comparison. No result has been calculated yet.</p></div>
+<figure class="column"><svg viewBox="0 0 480 480" role="img" aria-labelledby="column-title column-description"><title id="column-title">A one-metre settling column</title><desc id="column-description">Both grains start at the surface. Run a comparison to calculate their depths; the same results appear in the table below.</desc><defs><pattern id="grid" width="40" height="80" patternUnits="userSpaceOnUse"><path d="M0 80V0H40" fill="none" stroke="var(--rule)" stroke-width=".7"/></pattern></defs><rect x="90" y="40" width="280" height="400" rx="12" fill="var(--water)" stroke="var(--action)"/><rect x="90" y="40" width="280" height="400" fill="url(#grid)"/><g fill="var(--muted)" font-size="15"><text x="18" y="46">0 cm</text><text x="18" y="126">20</text><text x="18" y="206">40</text><text x="18" y="286">60</text><text x="18" y="366">80</text><text x="18" y="446">100</text><text x="160" y="25">A</text><text x="280" y="25">B</text></g><path d="M170 40V440M290 40V440" fill="none" stroke="var(--rule)" stroke-dasharray="3 7"/><circle id="grain-a" cx="170" cy="40" r="7" fill="var(--action)"/><path id="grain-b" d="M290 30L300 40L290 50L280 40Z" fill="var(--grain)"/></svg><figcaption>Depth increases downwards. Blue circle: A. Ochre diamond: B. Grain symbols are enlarged; their drawn sizes do not represent diameter.</figcaption></figure>
+</section>
+<section class="results" aria-labelledby="results-title"><h2 id="results-title">Observation sheet</h2><p id="run-label">The table will show model results after you run a comparison.</p><div class="table-wrap"><table><caption>Calculated speed and depth from the surface</caption><thead><tr><th scope="col">Grain</th><th scope="col">Diameter</th><th scope="col">Speed</th><th scope="col">Depth</th></tr></thead><tbody><tr><th scope="row">A · reference</th><td>20 µm</td><td id="speed-a">Not run</td><td id="depth-a">Not run</td></tr><tr><th scope="row">B · comparison</th><td id="size-b">40 µm</td><td id="speed-b">Not run</td><td id="depth-b">Not run</td></tr></tbody></table></div><p id="relationship">Try doubling the diameter. Does the settling speed double too?</p></section>
+<section class="method" id="method" aria-labelledby="method-title"><div><p class="eyebrow">Read the model</p><h2 id="method-title">Diameter enters twice.</h2></div><div><p>For a small isolated sphere at terminal speed, Stokes’ law gives <strong>v = (ρgrain − ρwater) × g × d² / (18 × μ)</strong>. Doubling diameter gives four times the speed under these assumptions.</p><p>This exercise uses grain density 2,650 kg/m³, water density 1,000 kg/m³, gravity 9.81 m/s² and dynamic viscosity 0.001 Pa·s. Diameter is converted from micrometres to metres before calculation.</p><p>Depth is speed multiplied by elapsed time, capped at the 100 cm base. A grain at the base has stopped in this model. The table reports terminal speed in the water, not its speed after reaching the base.</p><p>These ideal spheres have no turbulence, collisions or changing water temperature. All offered sizes remain in the low-Reynolds-number range for this simplified model. Natural sediment is irregular and may clump; these results are a teaching illustration, not a field prediction.</p><p><a href="#experiment">Change one variable and compare again ↑</a></p></div></section>
+</main><footer>Settling Column is an original fictional learning exercise by Artulo contributors. All calculations run locally; nothing is submitted or saved.</footer>
+<noscript><p>The interactive calculation needs JavaScript. The model explanation remains readable: doubling diameter gives four times terminal speed. At five minutes, a 20 µm sphere descends about 10.8 cm and a 40 µm sphere about 43.2 cm under the stated assumptions.</p></noscript>
+</body>
+</html>

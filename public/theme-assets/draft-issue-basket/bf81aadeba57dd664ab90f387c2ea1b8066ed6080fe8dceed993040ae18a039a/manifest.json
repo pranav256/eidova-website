@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-issue-basket",
+  "title": "Issue Basket · Index Clerk",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Index Clerk",
+    "audience": "Book editors preparing an index",
+    "purpose": "Turn a list of page references into one typeset back-of-book index entry.",
+    "primaryAction": "Enter a term and page numbers to sort, deduplicate and collapse consecutive references."
+  },
+  "design": {
+    "summary": "The input slip and a facing proof form a small open book. A blue index tab repeats the first letter of the term, and fine page edges run along the bottom.",
+    "composition": [
+      "Reference slip",
+      "Facing proof",
+      "Range conventions",
+      "Numbered catalog"
+    ],
+    "typography": {
+      "body": "Inter,Arial,sans-serif",
+      "display": "Georgia,serif",
+      "mono": "Consolas, Courier New and monospace"
+    },
+    "palette": {
+      "background": "#f4f0e7",
+      "foreground": "#28261f",
+      "card": "#fffcf4",
+      "primary": "#304978",
+      "primary-foreground": "#fffaf0",
+      "muted-foreground": "#686052",
+      "border": "#958975"
+    },
+    "materials": [
+      "Bound paper",
+      "Ink blue",
+      "Recessed rules"
+    ],
+    "useCases": [
+      "Book indexing",
+      "Editorial production",
+      "Page proofing"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Index Clerk | Page range editor"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 623,
+      "sha256": "446d10f5b5cad82f66339b5f5757fe896e655527e2d6bbd34a1c75903a7ee5f8",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 736,
+      "sha256": "573aea96d7df9769dc3ae73927576ffe0aa20231adeeed117ff8443a86734076",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 499,
+      "sha256": "fc9f1e8fff1fb2676b1a9c9b75722c169718643147a3b2a93f3e563039ef6f90",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 568,
+      "sha256": "5eb205d7fca0488e31dd0707f4f8d7425057fb90d4bada6c4dc4a44d07a5b0d5",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "app.js",
+      "bytes": 1831,
+      "sha256": "540056ae947a9dee20ec87ddf80a48cb419fa382ce03a96c894c872bb1963c10",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 4763,
+      "sha256": "9346fda7ac6e90cf749e1dbe779e82d739f95f8661ab1437df0e7f565f0be568",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "assets/inter-latin-400-normal.woff2",
+      "bytes": 23664,
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-600-normal.woff2",
+      "bytes": 24452,
+      "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "index.html",
+      "bytes": 1658,
+      "sha256": "265e28d399190112b3e260a89db088c5c5fa07db3bb52627ce4852f3ce10f5a9",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/Inter-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/lucide-react-LICENSE.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-dom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/retained-MIT.txt",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 4626,
+      "sha256": "c1fa71f69e45e9083737c056dc485d58a6739a04ea47f54f08481f3c70b6873e",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "style.css",
+      "bytes": 3273,
+      "sha256": "7edf99eed9bff48688c1e88fd696d93b0165bec6c1b44558dab8cbe09d6c0c24",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "tokens.css",
+      "bytes": 1231,
+      "sha256": "ddf665792af81e4de544e2b026317f1d2c4d5d2f3d9ad2814d59bc7e580cc03d",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "README.md",
+      "app.js",
+      "artulo.css",
+      "index.html",
+      "style.css"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/draft-issue-basket",
+        "license": "MIT",
+        "files": [
+          "tokens.css"
+        ],
+        "notices": [
+          "licenses/retained-MIT.txt",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt",
+          "licenses/lucide-react-LICENSE.txt"
+        ]
+      },
+      {
+        "source": "Retained original catalog notice for Issue Basket · Index Clerk",
+        "license": "Apache-2.0-labelled supplied terms with modified sections 6 and 9",
+        "files": [],
+        "notices": [
+          "licenses/original/LICENSE"
+        ]
+      },
+      {
+        "source": "Inter Latin from @fontsource/inter 5.3.0",
+        "license": "OFL-1.1",
+        "files": [
+          "assets/inter-latin-400-normal.woff2",
+          "assets/inter-latin-600-normal.woff2"
+        ],
+        "notices": [
+          "licenses/Inter-LICENSE.txt"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-issue-basket/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-issue-basket/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/retained-MIT.txt"
+    ],
+    "redistributionNotes": "Keep the supplied MIT and third-party notices together with the Inter OFL and original license. The earlier example’s runtime notices describe its supplied dependencies."
+  },
+  "revision": "bf81aadeba57dd664ab90f387c2ea1b8066ed6080fe8dceed993040ae18a039a",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 64827,
+    "sha256": "3fa37df2720c88d3208837541e83483bb120e1a935b86712090ed810673587fe",
+    "mimeType": "application/gzip"
+  }
+}

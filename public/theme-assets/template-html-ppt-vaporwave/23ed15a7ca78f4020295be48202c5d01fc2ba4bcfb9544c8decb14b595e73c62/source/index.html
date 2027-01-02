@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Axle Pop | Roller skate designer</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+  <header><strong>Axle Pop</strong><nav aria-label="Skate studio"><a href="#parts">Choose parts</a><a href="#build">Build sheet</a></nav></header>
+  <main>
+    <section class="studio">
+      <div class="intro"><h1>Rink kit</h1><p>Design a pair of roller skates. Match a boot to your favourite wheels and laces.</p></div>
+      <figure>
+        <svg viewBox="0 0 680 490" role="img" aria-labelledby="drawing">
+          <title id="drawing">Pink skate with cyan wheels and yellow laces</title>
+          <defs>
+            <linearGradient id="sundown" x2="0" y2="1"><stop stop-color="#ffd166"/><stop offset="1" stop-color="#ff6ec7"/></linearGradient>
+            <linearGradient id="leather" x2=".6" y2="1"><stop stop-color="white"/><stop offset=".24" stop-color="var(--boot)"/><stop offset=".72" stop-color="var(--boot)"/><stop offset="1" stop-color="#6a1f98"/></linearGradient>
+            <radialGradient id="gel"><stop stop-color="#fff"/><stop offset=".65" stop-color="var(--wheel)"/><stop offset="1" stop-color="#7f33c7"/></radialGradient>
+            <g id="roller" stroke="#230b40" stroke-width="6"><rect x="-69" y="-52" width="120" height="104" rx="50" fill="#723fa1"/><circle r="53" fill="url(#gel)"/><circle r="27" fill="#421773" stroke="var(--wheel)"/><circle r="12" fill="#fff4e5"/></g>
+            <g id="spark" fill="#fffad5"><path d="M0-28Q3 0 19 0 2 2 0 28-3 2-19 0-2-2 0-28Z"/></g>
+            <pattern id="slits" width="480" height="22" patternUnits="userSpaceOnUse"><path fill="#fff" d="M0 0h480v17H0z"/></pattern>
+            <mask id="sun"><path d="M0 0h680v490H0Z" fill="url(#slits)"/></mask>
+          </defs>
+          <circle cx="382" cy="228" r="201" fill="url(#sundown)" mask="url(#sun)" opacity=".8"/>
+          <g fill="none" stroke="#a45bfa" opacity=".72" stroke-width="2"><path d="M0 354H680M0 368H680M0 390H680M0 423H680M0 471H680M15 490 213 354M165 490 261 354M340 490V354M515 490 419 354M665 490 467 354"/></g>
+          <ellipse cx="335" cy="450" rx="258" ry="23" fill="#190c36"/>
+          <g transform="rotate(-10 330 245)">
+            <path d="M125 264H303L290 341H121Z" fill="#3e195d" stroke="#160932" stroke-width="8"/>
+            <path d="M123 337H549L516 375H139Z" fill="#b4a5f6" stroke="#200c48" stroke-width="8"/>
+            <path d="m515 364 33 27m-6 16 31-20" stroke="#f6ddfc" stroke-width="15"/>
+            <path d="m534 419 51-33" stroke="var(--wheel)" stroke-width="21"/>
+            <use href="#roller" x="207" y="384"/><use href="#roller" x="454" y="384"/>
+            <path d="M137 268Q103 255 132 164L122 45Q113 15 182 33L309 74Q325 184 409 228L531 263Q599 279 554 333L380 329Q339 296 270 292L128 289Z" fill="url(#leather)" stroke="#210d42" stroke-width="9"/>
+            <path d="M125 48Q203 89 310 86L305 55Q243 67 135 23Z" fill="#fff0fc" stroke="#2d1948" stroke-width="6"/>
+            <path d="M125 255Q221 231 314 273T569 307L555 336 389 339Q315 290 128 291Z" fill="#ffefd2" stroke="#321149" stroke-width="7"/>
+            <path d="M187 143 269 122 237 175 292 163 189 239 218 186 166 196Z" fill="var(--wheel)" stroke="#36145d" stroke-width="6"/>
+            <path d="M296 81Q289 199 391 250" stroke="#4a226b" stroke-width="32" fill="none"/>
+            <path d="m277 96 46 1m-40 26 48-4m-41 31 52-10m-41 38 55-15m-41 41 57-21m-38 47 63-26m-37 43 50-22" stroke="var(--lace)" stroke-linecap="round" stroke-width="12"/>
+            <path d="M447 244q-47 19-48 60M151 86q13 60-5 111" stroke="#fffcfa" stroke-dasharray="7 5" fill="none" stroke-width="4"/>
+          </g>
+          <use href="#spark" x="78" y="237"/><use href="#spark" x="537" y="98"/><use href="#spark" x="605" y="172"/>
+        </svg>
+      </figure>
+      <div id="parts"><h2>Choose parts</h2>
+        <label for="boot">Boot colour</label><select id="boot"><option value="pink">Bubblegum</option><option value="cyan">Glacier</option><option value="yellow">Mango</option></select>
+        <label for="wheel">Wheels</label><select id="wheel"><option value="cyan">Glacier · indoor</option><option value="pink">Bubblegum · outdoor</option><option value="yellow">Mango · outdoor</option></select>
+        <label for="lace">Laces</label><select id="lace"><option value="yellow">Mango</option><option value="cyan">Glacier</option><option value="pink">Bubblegum</option></select>
+        <button id="flip" type="button" aria-pressed="false">Show left skate</button>
+      </div>
+    </section>
+    <section id="build"><h2>Build sheet</h2><div aria-live="polite"><p id="spec"></p><strong id="price"></strong><p>Outdoor wheels add $18 to the $138 base pair. Prices are illustrative.</p></div><button id="reset" type="button">Reset colours</button></section>
+    <section id="floor"><h2>Where will you roll?</h2><p>For a smooth rink, try the firm Glacier set. For rough paths, the softer outdoor sets take some of the vibration out of the ride.</p></section>
+  </main>
+  <footer>Axle Pop design studio <a href="#top">Back to the skate</a></footer>
+</body>
+</html>

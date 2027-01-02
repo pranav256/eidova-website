@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Estimate the photo count, final shutter time and playback length before setting up a camera.">
+  <title>Frame Run | Time-lapse planner</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header><b>Frame Run</b><a href="#timing">How timing works</a></header>
+<main>
+  <section class="settings"><h1>Time-lapse planner</h1>
+    <p id="intro">Set the time between photos to see how long your clip will run.</p>
+    <label for="duration">Shoot for <b id="minutes"></b></label>
+    <input type="range" id="duration" value="30" min="1" max="120">
+    <label for="interval">Take a photo every</label>
+    <select id="interval"><option value="1">1 second</option><option value="2">2 seconds</option><option value="5" selected>5 seconds</option><option value="7">7 seconds</option><option value="10">10 seconds</option><option value="30">30 seconds</option><option value="60">60 seconds</option></select>
+    <label for="rate">Playback speed</label><select id="rate"><option value="24">24 frames per second</option><option value="25">25 frames per second</option><option value="30">30 frames per second</option></select>
+    <button data-primary>Reset settings</button>
+  </section>
+  <section class="monitor" aria-label="Projected clip">
+    <svg class="library" width="0" height="0" aria-hidden="true"><defs><g id="roofs"><path d="M0 75L37 55L64 85H85V75H92V42H98V15H101V42H108V68H117V85L149 72V51H160V72H180V132H0Z"/><path d="M0 98H44V108H66L108 87L131 110H180V132H0Z"/><path d="M10 118H29M36 118H45M62 123H77M105 108H115M141 119H151M160 119H170"/></g></defs></svg>
+    <h2>Playback length</h2><div role="status"><strong id="seconds"></strong><span id="count"></span></div>
+    <div class="frames">
+      <figure><svg viewBox="0 0 180 132" aria-hidden="true"><path class="sky" d="M0 0H180V132H0Z"/><circle cx="30" cy="19" r="14"/><use href="#roofs"/></svg><figcaption></figcaption></figure>
+      <figure><svg viewBox="0 0 180 132" aria-hidden="true"><path class="sky" d="M0 0H180V132H0Z"/><circle cx="60" cy="23" r="14"/><use href="#roofs"/></svg><figcaption></figcaption></figure>
+      <figure><svg viewBox="0 0 180 132" aria-hidden="true"><path class="sky" d="M0 0H180V132H0Z"/><circle cx="90" cy="35" r="14"/><use href="#roofs"/></svg><figcaption></figcaption></figure>
+      <figure><svg viewBox="0 0 180 132" aria-hidden="true"><path class="sky" d="M0 0H180V132H0Z"/><circle cx="120" cy="55" r="14"/><use href="#roofs"/></svg><figcaption></figcaption></figure>
+      <figure><svg viewBox="0 0 180 132" aria-hidden="true"><path class="sky" d="M0 0H180V132H0Z"/><circle cx="150" cy="83" r="14"/><use href="#roofs"/></svg><figcaption></figcaption></figure>
+    </div>
+    <p id="last"></p>
+    <p>Illustrated sunset at sample times in minutes and seconds.</p>
+  </section>
+  <aside id="timing"><h2>How timing works</h2><p>The camera starts at zero and stops just before the end of the shoot. Divide the number of photos by the playback speed to find the clip length.</p></aside>
+</main>
+</body>
+</html>

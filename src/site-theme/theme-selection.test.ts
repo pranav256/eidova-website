@@ -7,7 +7,7 @@ const revision = 'a'.repeat(64);
 const saved = { version: 1 as const, themeId: 'research-journal', appearance: 'dark' as const };
 const descriptor = {
   id: 'research-journal', title: 'Research Journal', revision, layout: 'editorial',
-  css: `/theme-assets/research-journal/${revision}/source/eidova.css`,
+  css: `/theme-assets/research-journal/${revision}/source/artulo.css`,
   fonts: [`/theme-assets/research-journal/${revision}/source/assets/body.woff2`], status: 'original',
 };
 
@@ -32,7 +32,7 @@ test('sharing and canonicalization preserve content identity, pagination, search
   const href = themeSelectionHref('/themes/research-journal?page=2&q=book#source', saved);
   assert.equal(href, '/themes/research-journal?page=2&q=book&theme=research-journal&mode=dark#source');
   assert.equal(canonicalContentHref(href), '/themes/research-journal?page=2&q=book');
-  assert.equal(shareThemeHref('https://eidova.test/docs?section=setup#codex', saved), 'https://eidova.test/docs?section=setup&theme=research-journal&mode=dark#codex');
+  assert.equal(shareThemeHref('https://artulo.test/docs?section=setup#codex', saved), 'https://artulo.test/docs?section=setup&theme=research-journal&mode=dark#codex');
   assert.equal(canonicalContentHref('/docs?theme=example&mode=dark&page-theme=old#setup'), '/docs');
   assert.equal(themeNavigationHref('/comparison#method', { theme: 'kami', mode: 'light' }), '/comparison?theme=kami&mode=light#method');
   assert.equal(canonicalContentHref('/comparison?theme=kami&mode=light#method'), '/comparison');
@@ -50,7 +50,7 @@ test('blocked or corrupt storage leaves URL operation available', () => {
 
 test('asset paths reject another entry, revision, traversal and encoded paths', () => {
   const prefix = `/theme-assets/research-journal/${revision}/source/`;
-  assert.equal(isThemeAssetPath(prefix + 'eidova.css', descriptor.id, revision), true);
+  assert.equal(isThemeAssetPath(prefix + 'artulo.css', descriptor.id, revision), true);
   for (const path of [prefix + '../secret', prefix + '%2e%2e/secret', prefix + 'a\\b', prefix + 'x.css?secret=1', prefix + 'x.css#fragment', prefix + '/x.css', 'https://external.test/a.css', descriptor.css.replace('research-journal', 'another-theme'), descriptor.css.replace(revision, 'b'.repeat(64))]) {
     assert.equal(isThemeAssetPath(path, descriptor.id, revision), false, path);
   }
@@ -251,7 +251,7 @@ test('a refused history commit after successful loading disposes candidate asset
   const originalDocument = globalThis.document;
   type FakeLink = { rel?: string; media?: string; onload?: (() => void) | null; onerror?: (() => void) | null; removed: boolean; dataset: Record<string, string>; remove: () => void };
   const links: FakeLink[] = [];
-  const currentLink: FakeLink = { rel: 'stylesheet', media: 'all', removed: false, dataset: { eidovaThemeAsset: 'current-ready-design' }, remove() { currentLink.removed = true; } };
+  const currentLink: FakeLink = { rel: 'stylesheet', media: 'all', removed: false, dataset: { artuloThemeAsset: 'current-ready-design' }, remove() { currentLink.removed = true; } };
   links.push(currentLink);
   globalThis.document = {
     createElement() { const link: FakeLink = { removed: false, dataset: {}, remove() { link.removed = true; } }; return link; },

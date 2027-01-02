@@ -1,0 +1,51 @@
+/* Hallmark · Artulo Folio Sheets · Half Sheet */
+/* Keep the outline in a fixed proportion so the cut lines can be compared. */
+:root { --background:#f5f4ef; --surface:#faf9f5; --ink:#181a19; --muted:#565952; --rule:#787d70; --action:#202321; --action-ink:#faf9f5; --face:Inter,sans-serif; --paper:#fffef8; --pencil:#242724; --tint:#dedfd4; }
+@media(prefers-color-scheme:dark) { :root { --background:#1d201e; --surface:#242824; --ink:#f0f0e8; --muted:#c3c6bc; --rule:#92998a; --action:#e5e8d8; --action-ink:#202321; color-scheme:dark;  } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0; background:var(--background); color:var(--ink); font:1rem/1.5 var(--face) }
+h1,h2,p,figure { margin:0 }
+h1,h2 { line-height:1.06; overflow-wrap:break-word; min-width:0; text-wrap:balance; font-weight:600 }
+a { color:inherit; text-underline-offset:.24em; min-height:2.85rem; display:inline-flex; align-items:center }
+button,input,select,textarea { font:inherit; color:inherit; min-height:2.85rem }
+button,summary,select { cursor:pointer }
+button { background:var(--surface); border:.1rem solid var(--rule); padding:.5rem .9rem }
+button:disabled { cursor:default; color:var(--muted) }
+button:enabled:active { transform:translateY(.1rem) }
+button:enabled:hover,a:hover,summary:hover { text-decoration:underline; text-underline-offset:.18em }
+:focus-visible { outline:.2rem solid var(--action); outline-offset:.25rem }
+svg { display:block; max-width:100% }
+[hidden] { display:none }
+body { margin:auto; padding:0 6%; max-width:75rem }
+header,section { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem; padding:1.25rem 0; border-bottom:.08rem solid var(--rule) }
+main { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); padding-block:3rem; gap:3rem 10% }
+h1 { font-size:clamp(3rem,7vw,6rem); letter-spacing:-.07em; margin-bottom:1rem }
+fieldset { border:0;border-block:.08rem solid var(--rule);margin:1rem 0;padding:1rem 0;display:grid;gap:.5rem }
+legend { padding-right:.5rem;font-weight:600 }
+label { display:flex;align-items:center;gap:.6rem;min-height:2.85rem }
+select { width:100%;background:var(--surface);border:.08rem solid var(--rule);padding:.5rem }
+input[type=radio] { min-height:0;width:1.15rem;height:1.15rem;accent-color:var(--action) }
+button { font-weight:500 }
+button[type=submit] { width:100%;margin-top:1rem;background:var(--action);color:var(--action-ink) }
+.actions { display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.75rem }
+#feedback { border:.2rem solid var(--rule);padding:.6rem .8rem;margin-top:1rem }
+#target { margin-top:1rem;font-weight:600 }
+.eyebrow { font-size:.8rem;letter-spacing:.06em;margin-bottom:.75rem }
+.skip { position:absolute;top:-10rem;background:var(--surface);padding:.5rem }
+.skip:focus { top:.5rem }
+figure { width:100%; max-width:26rem; justify-self:center }
+.stock { aspect-ratio:420/594;background:var(--tint);border:.1rem dashed var(--pencil);position:relative }
+#piece { position:absolute;top:0;left:0;background:var(--paper);color:var(--pencil);border:.1rem solid var(--pencil);box-shadow:.3rem .35rem var(--pencil);display:grid;place-items:center }
+#layer-mark { font-size:clamp(1rem,3vw,2.2rem) }
+#dimensions, #layer-mark { font-variant-numeric:tabular-nums }
+.diagram-note { font-size:.9rem;color:var(--muted);margin-top:.8rem }
+figcaption { margin-top:1.2rem; text-align:right }
+section { grid-column:1/-1; border-block:.08rem solid var(--rule) }
+.record { display:block }
+.record ol { padding-left:1.5rem }
+.record li { margin:.65rem 0 }
+#measure { align-items:start }
+#measure p+p { margin-top:.8rem }
+section p { max-width:50ch }
+@media(max-width:44rem) { main { grid-template-columns:minmax(0,1fr); gap:1.5rem; padding:1rem 0 } button { padding:.5rem } figure { max-width:17rem } }

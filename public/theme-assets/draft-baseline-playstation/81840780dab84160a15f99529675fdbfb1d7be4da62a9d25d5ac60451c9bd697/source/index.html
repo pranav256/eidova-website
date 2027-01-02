@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drift Dock | Orbital tug school</title>
+  <meta name="description" content="Pilot a little orbital tug to three berths in a turn-based game about inertia.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <strong><svg viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="12"/><ellipse cx="21" cy="21" rx="22" ry="6" transform="rotate(-38 21 21)"/></svg> Drift Dock</strong>
+    <a href="#manual">Flight manual</a>
+  </header>
+  <main>
+    <section class="console" aria-labelledby="title">
+      <div class="mission">
+        <div><h1 id="title">Bring the tug home</h1><p>Stop at the blue ring with zero speed.</p></div>
+        <label>Mission <select id="mission"><option>01 · Dawn</option><option>02 · Far side</option><option>03 · On the move</option></select></label>
+      </div>
+      <figure>
+        <svg class="space" viewBox="0 0 1060 330" role="img" aria-label="Orbital tug approaching a blue docking ring above a banded planet">
+          <defs>
+            <linearGradient id="sky" x2=".3" y2="1"><stop stop-color="#030922"/><stop offset="1" stop-color="#00407a"/></linearGradient>
+            <linearGradient id="planet" x2="0" y2="1"><stop stop-color="#eff7ff"/><stop offset=".12" stop-color="#75baff"/><stop offset=".4" stop-color="#276ab7"/><stop offset="1" stop-color="#09265a"/></linearGradient>
+            <radialGradient id="halo"><stop stop-color="#69b5ff" stop-opacity=".75"/><stop offset="1" stop-color="#0070cc" stop-opacity="0"/></radialGradient>
+            <pattern id="stars" width="262" height="119" patternUnits="userSpaceOnUse"><g fill="#fff"><circle cx="30" cy="45" r="1.4"/><circle cx="172" cy="33" r="2"/><circle cx="84" cy="74" r="1.1"/><circle cx="207" cy="69" r="1.3"/><circle cx="145" cy="76" r=".7"/><circle cx="72" cy="15" r="1"/></g></pattern>
+          </defs>
+          <rect width="1060" height="330" fill="url(#sky)"/><rect width="1060" height="330" fill="url(#stars)"/>
+          <g id="moon"><circle cx="875" cy="70" r="39" fill="#9fc8fa"/><circle cx="887" cy="60" r="36" fill="#132659"/></g>
+          <g transform="translate(0 32)"><path fill="url(#planet)" d="M-10 321Q422 148 1080 294V350H-10Z"/>
+          <path fill="#0e468d" opacity=".6" d="M10 343Q424 167 1050 314Q419 224 260 330Z"/>
+          <path fill="none" stroke="#81c7ff" stroke-width="3" d="M0 313Q422 146 1060 285"/></g>
+          <path d="M50 149H1010" stroke="#d0e7ff" stroke-dasharray="5 8"/>
+          <g id="marks" fill="#eef6ff"/>
+          <g id="berth"><circle r="88" fill="url(#halo)"/><circle r="46" fill="#002252" stroke="#cbe5ff" stroke-width="7"/><circle r="36" fill="none" stroke="#57aeff" stroke-width="4" stroke-dasharray="12 7"/><path d="M-20 -60H20L11 -49H-11ZM-20 60H20L11 49H-11Z" fill="white"/></g>
+          <g id="tug" stroke="#061c3c" stroke-linejoin="round" stroke-width="2.5">
+            <path d="M-23 -14L-28 -36H-9L8 -12M-23 14L-28 36H-9L8 12" fill="#3d91f1"/>
+            <path d="M-15 -11L-36 -16V16L-15 11Z" fill="#ebaa4f"/>
+            <path d="M-23 -18H7Q24 -17 39 0Q24 17 7 18H-23Z" fill="#fff"/>
+            <path d="M6 -11Q20 -10 28 0Q20 10 6 11Z" fill="#0070cc"/>
+            <path d="M-16 -11V11M-9 -11V11" stroke="#b8cadf" stroke-width="4"/>
+          </g>
+        </svg>
+        <figcaption><span>Position <b id="position"></b></span><span>Berth <b id="target"></b></span><span>Speed <b id="speed"></b></span><span>Turns left <b id="turns"></b></span></figcaption>
+      </figure>
+      <div class="panel">
+        <div class="commands" role="group" aria-label="Change speed for this turn"><button>−1 speed</button><button>Coast</button><button>+1 speed</button></div>
+        <div class="history" hidden><button id="undo">Undo</button><button id="restart">Restart</button></div>
+      </div>
+      <div class="report"><p role="status"></p><button id="next" hidden>Next mission</button></div>
+    </section>
+    <section id="manual"><h2>Flight manual</h2><div><h3>Speed carries over</h3><p>Choose +1 to increase speed or −1 to decrease it. Positive speeds move right, negative speeds move left. Coast keeps your current speed.</p></div><div><h3>Plan your stop</h3><p>Each turn changes speed first, then moves the tug by that many marks. At speed +1, choose −1 to stay where you are. Undo a turn if you pass the berth.</p></div></section>
+  </main>
+  <footer><strong>Drift Dock</strong><a href="#title">Back to the tug ↑</a></footer>
+</body>
+</html>

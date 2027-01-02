@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Keep a lighthouse the same apparent size and compare the mountain ridge as camera distance and focal length change.">
+  <title>Far Bank | Camera perspective lesson</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+<header><strong>Far Bank</strong><a href="#lesson">Field exercise</a></header>
+<main><div class="title"><h1>Step back, zoom in</h1><p>Keep the lighthouse the same size. Watch the mountains as you move away.</p></div>
+<figure><svg viewBox="0 0 1120 398" role="img" aria-labelledby="desc" preserveAspectRatio="xMidYMid slice"><title id="desc">A lighthouse at the foot of a snowy mountain</title>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#323639"/><stop offset=".76" stop-color="#b9bdbb"/><stop offset="1" stop-color="#53585a"/></linearGradient><linearGradient id="haze" x2="0" y2="1"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#ebebeb" stop-opacity=".67"/></linearGradient><pattern id="sea" width="138" height="18" patternUnits="userSpaceOnUse"><path d="M3 4h43m8 0h29M72 14h63" stroke="#3a4144" stroke-width="1.5"/></pattern></defs>
+<path fill="url(#sky)" d="M0 0H1120V398H0Z"/><circle cx="393" cy="126" r="57" fill="#f5f4ec"/>
+<g id="peaks"><path fill="#575f64" d="M-500 210 -300 285 35 195 71 204 154 155 217 194 299 164 460 223 555 201 607 160 646 171 699 126 749 163 768 151 895 196 1043 137 1370 298 1680 165V312H-500Z"/><path fill="#313739" d="M-500 225 -250 312 176 218 240 235 301 214 412 239 540 203 584 219 654 148 671 156 717 100 750 129 779 119 861 185 887 177 1062 255 1400 259 1680 215V312H-500Z"/><path fill="#e0e1df" d="M592 212 654 148 671 156 717 100 750 129 779 119 856 181 791 142 811 169 766 143 739 156 727 126 710 144 711 128 645 205 657 171Z"/><path fill="#929995" d="M655 214 703 156 695 181 712 158 703 197 676 226ZM751 154 768 149 795 176 773 169 792 208Z"/></g>
+<path fill="url(#haze)" d="M0 167H1120V287H0Z"/><path fill="#969c9d" d="M0 287H1120V398H0Z"/><path fill="url(#sea)" d="M0 287H1120V398H0Z"/>
+<g id="tower" fill="#161a1c"><path d="M0 398V334L203 313 241 328 370 306 419 285 520 273 605 284 676 319 794 328 818 342 904 363 1120 389V398Z"/><path fill="#f6f7f2" d="M481 287 495 142H525L538 287Z"/><path d="M513 142H525L538 287H520ZM490 195H530L533 223H487ZM503 278V251Q509 241 516 251V278ZM487 135H533V147H487ZM494 135V111H526V135ZM486 111 508 92V79H512V92L534 111Z"/><path fill="#ffffed" d="M499 116H511V132H499Z"/><path fill="#ddd" d="M538 280V247H603V284Z"/><path d="M530 250 552 233H590L611 250ZM565 264H576V282H565ZM588 264H595V273H588Z"/></g>
+<path d="M34 66V34H66M1054 34H1086V66M34 332V364H66M1054 364H1086V332" fill="none" stroke="white" stroke-width="2"/></svg>
+<figcaption><label for="distance">Camera distance <b id="meters"></b><input type="range" id="distance" min="50" max="200" step="5" value="100" aria-describedby="comparison"></label><output id="lens"></output><output id="comparison" aria-live="polite"></output><button id="reset" type="button">Near view</button></figcaption></figure>
+<article id="lesson"><h2>Field exercise</h2><p>Choose a landmark with a distant ridge behind it. Take a wide picture, walk back and use a longer lens to match the landmark’s height in the frame.</p><p>From farther away, the extra distance to the ridge matters less. The ridge looks larger beside the landmark. Zooming from the same spot alone would enlarge both equally.</p><a href="#top">Back to the viewfinder</a></article></main>
+</body>
+</html>

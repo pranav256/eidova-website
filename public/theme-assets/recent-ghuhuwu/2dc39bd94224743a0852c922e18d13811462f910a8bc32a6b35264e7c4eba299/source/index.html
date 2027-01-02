@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Open and close two switches to see which lamps stay lit in series and parallel circuits."><title>Current Yard | Which lamp stays on?</title>
+  <link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head>
+<body id="top">
+<header><b>Current Yard</b><a href="#why">Circuit notes ↓</a></header><main><div id="panel"><h1>Which lamp stays on?</h1><p>Open a switch. Compare the path through two lamps in series and in parallel.</p><label for="mode">Circuit</label><select id="mode"><option>Series</option><option>Parallel</option></select>
+ <div class="toggles"><button id="a" aria-pressed="true">Switch A closed</button><button id="b" aria-pressed="true">Switch B closed</button></div><button id="reset">Reset circuit</button></div>
+ <figure><svg viewBox="0 0 610 390" role="img" aria-labelledby="state"><defs><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.15" fill="#abafaa"/></pattern></defs><rect width="610" height="390" fill="url(#dots)"/>
+ <g fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"><path d="M55 175V90H155M21 175H89M36 209H74M455 90H550V300H455M229 90H380M229 300H380"/><path id="branch"/></g><text x="14" y="155" font-size="28">+</text>
+ <g transform="translate(0 90)"><path id="switchA" d="M155 0H229" fill="none" stroke="#684598" stroke-width="9"/><circle cx="155" r="8" fill="#1b2020"/><circle cx="229" r="8" fill="#1b2020"/><circle id="lampA" cx="418" r="39" stroke="#1b2020" stroke-width="5"/><path d="M392 -26L444 26M444 -26L392 26" fill="none" stroke="#1b2020" stroke-width="5"/><text x="193" y="49" font-size="25" text-anchor="middle">A</text></g><g transform="translate(0 300)"><path id="switchB" d="M155 0H229" fill="none" stroke="#684598" stroke-width="9"/><circle cx="155" r="8" fill="#1b2020"/><circle cx="229" r="8" fill="#1b2020"/><circle id="lampB" cx="418" r="39" stroke="#1b2020" stroke-width="5"/><path d="M392 -26L444 26M444 -26L392 26" fill="none" stroke="#1b2020" stroke-width="5"/><text x="193" y="49" font-size="25" text-anchor="middle">B</text></g></svg>
+ <figcaption id="state" role="status"></figcaption></figure></main><details id="why"><summary>Why the paths matter</summary><p>In series the lamps share a single loop. Either open switch stops the current everywhere. In parallel each lamp has a separate path across the cell. A break in one branch leaves the other branch available. This diagram compares on and off states only.</p></details>
+<noscript>Enable JavaScript to use Current Yard.</noscript>
+</body>
+</html>

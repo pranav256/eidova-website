@@ -15,7 +15,7 @@ function index(): GeneratedThemeIndex {
     entries: retained.map(theme => ({
       id: theme.id, title: theme.title, classification: theme.kind, status: 'inherited', revision: null,
       concept: null, design: null, provenance: null, manifestUrl: null, previewUrl: null, downloadUrl: null,
-      siteTheme: null, screenshots: [], verification: { integrity: 'pending', standalone: 'unreviewed', eidova: 'unreviewed', humanApproved: false },
+      siteTheme: null, screenshots: [], verification: { integrity: 'pending', standalone: 'unreviewed', artulo: 'unreviewed', humanApproved: false },
     })),
   };
 }
@@ -27,9 +27,9 @@ function original(value: GeneratedThemeIndex, id: string): Entry {
     status: 'implemented', revision,
     concept: { name: 'A supplied original concept', audience: 'A recorded audience', purpose: 'A recorded purpose', primaryAction: 'A recorded action' },
     design: { summary: 'A supplied design description.', composition: ['A recorded composition decision.'], typography: { body: 'system-ui', display: 'Georgia' }, palette: { background: '#ffffff' }, materials: ['Paper'], useCases: ['Research publications'] },
-    provenance: { author: 'Eidova', license: 'MIT', redistributionNotes: 'Original source; no third-party imagery.', retainedNotices: ['LICENSE.txt'], upstream: [] },
+    provenance: { author: 'Artulo', license: 'MIT', redistributionNotes: 'Original source; no third-party imagery.', retainedNotices: ['LICENSE.txt'], upstream: [] },
     manifestUrl: prefix + 'manifest.json', previewUrl: prefix + 'source/index.html', downloadUrl: prefix + 'source.tar.gz',
-    siteTheme: { id, title: entry.title, revision, layout: 'editorial', css: prefix + 'source/eidova.css', fonts: [], status: 'original' }, verification: { integrity: 'passed', standalone: 'unreviewed', eidova: 'unreviewed', humanApproved: false },
+    siteTheme: { id, title: entry.title, revision, layout: 'editorial', css: prefix + 'source/artulo.css', fonts: [], status: 'original' }, verification: { integrity: 'passed', standalone: 'unreviewed', artulo: 'unreviewed', humanApproved: false },
   });
   return entry;
 }
@@ -49,12 +49,12 @@ test('versioned projection activates only authored entries and leaves every othe
   assert.equal(kami.downloadHref, `/theme-assets/kami/${revision}/source.tar.gz`);
   assert.equal(kami.description, 'A supplied design description.');
   assert.equal(kami.design.summary, 'A supplied design description.');
-  assert.equal(kami.provenance.author, 'Eidova');
+  assert.equal(kami.provenance.author, 'Artulo');
   assert.equal(merged.filter(theme => theme.implementation.status === 'pending').length, 451);
   assert.deepEqual(kami.implementation.screenshots, []);
 });
 
-test('authored source without an adapter cannot inherit a retained appearance or claim an Eidova review', () => {
+test('authored source without an adapter cannot inherit a retained appearance or claim an Artulo review', () => {
   const generated = index();
   const entry = original(generated, 'kami');
   const legacy = retained.map<ThemeRecord>(theme => theme.id === 'kami' ? {
@@ -65,16 +65,16 @@ test('authored source without an adapter cannot inherit a retained appearance or
   assert.equal(theme.siteTheme, undefined);
   assert.equal(theme.implementation.adapterAvailable, false);
   assert.equal(theme.sourceUri, `design://websites/kami/${revision}`);
-  entry.verification.eidova = 'passed';
+  entry.verification.artulo = 'passed';
   assert.throws(() => mergeGeneratedThemes(legacy, generated), /Missing reviewed site-theme/);
 });
 
-test('capture labels distinguish the original concept from Eidova and do not turn captures into approval', () => {
+test('capture labels distinguish the original concept from Artulo and do not turn captures into approval', () => {
   const generated = index();
   const entry = original(generated, 'kami');
   entry.title = 'Catalog theme identity';
   entry.concept!.name = 'Original publication';
-  entry.screenshots = (['standalone', 'eidova'] as const).map((view, index) => ({
+  entry.screenshots = (['standalone', 'artulo'] as const).map((view, index) => ({
     sourceRevision: revision, view, mode: 'dark', viewport: { width: 390, height: 844, deviceScaleFactor: 2 },
     url: `/theme-assets/kami/${revision}/screenshots/${String(index + 1).repeat(64)}.webp`,
     sha256: String(index + 1).repeat(64), bytes: 100,
@@ -204,8 +204,8 @@ test('strict merges reject stale captures while runtime keeps the sibling and on
   const sibling = original(generated, 'ant');
   for (const theme of [entry, sibling]) {
     theme.status = 'verified';
-    theme.verification.standalone = theme.verification.eidova = 'passed';
-    theme.screenshots = (['standalone', 'eidova'] as const).map((view, i) => {
+    theme.verification.standalone = theme.verification.artulo = 'passed';
+    theme.screenshots = (['standalone', 'artulo'] as const).map((view, i) => {
       const sha256 = String(i + 1).repeat(64);
       return { view, sourceRevision: revision, mode: 'light', viewport: { width: 390, height: 844, deviceScaleFactor: 2 },
         url: `/theme-assets/${theme.id}/${revision}/screenshots/${sha256}.png`, sha256, bytes: 100 };
@@ -219,8 +219,8 @@ test('strict merges reject stale captures while runtime keeps the sibling and on
     const runtime = mergeGeneratedThemes(retained, generated, 'runtime');
     assert.deepEqual(runtime.find(theme => theme.id === sibling.id), expected);
     const result = runtime.find(theme => theme.id === entry.id)!.implementation;
-    assert.deepEqual(result.screenshots.map(shot => shot.view), ['eidova']);
-    assert.deepEqual(result.reviews, { standalone: 'unreviewed', eidova: 'passed', humanApproved: false });
+    assert.deepEqual(result.screenshots.map(shot => shot.view), ['artulo']);
+    assert.deepEqual(result.reviews, { standalone: 'unreviewed', artulo: 'passed', humanApproved: false });
     assert.equal(result.rendered, false);
     assert.equal(result.status, 'implemented');
   }
@@ -234,8 +234,8 @@ test('verified status requires both rendered views and records their real viewpo
   entry.status = 'verified';
   assert.throws(() => mergeGeneratedThemes(retained, generated), /Missing rendered evidence/);
   entry.verification.standalone = 'passed';
-  entry.verification.eidova = 'passed';
-  entry.screenshots = (['standalone', 'eidova'] as const).map((view, index) => ({ sourceRevision: revision, view, mode: 'light', viewport: { width: 390, height: 844, deviceScaleFactor: 2 }, url: `/theme-assets/kami/${revision}/screenshots/${String(index + 1).repeat(64)}.webp`, sha256: String(index + 1).repeat(64), bytes: 100 }));
+  entry.verification.artulo = 'passed';
+  entry.screenshots = (['standalone', 'artulo'] as const).map((view, index) => ({ sourceRevision: revision, view, mode: 'light', viewport: { width: 390, height: 844, deviceScaleFactor: 2 }, url: `/theme-assets/kami/${revision}/screenshots/${String(index + 1).repeat(64)}.webp`, sha256: String(index + 1).repeat(64), bytes: 100 }));
   const theme = mergeGeneratedThemes(retained, generated).find(theme => theme.id === 'kami')!;
   assert.equal(theme.implementation.rendered, true);
   assert.equal(theme.implementation.screenshots.length, 2);
@@ -247,11 +247,11 @@ test('a captured image remains separate from a passed review and must use its di
   const generated = index();
   const entry = original(generated, 'kami');
   const digest = 'd'.repeat(64);
-  entry.screenshots = [{ sourceRevision: revision, view: 'eidova', mode: 'dark', viewport: { width: 1440, height: 1000, deviceScaleFactor: 1 }, url: `/theme-assets/kami/${revision}/screenshots/${digest}.png`, sha256: digest, bytes: 4321 }];
+  entry.screenshots = [{ sourceRevision: revision, view: 'artulo', mode: 'dark', viewport: { width: 1440, height: 1000, deviceScaleFactor: 1 }, url: `/theme-assets/kami/${revision}/screenshots/${digest}.png`, sha256: digest, bytes: 4321 }];
   const theme = mergeGeneratedThemes(retained, generated).find(theme => theme.id === 'kami')!;
   assert.equal(theme.implementation.rendered, false);
-  assert.deepEqual(theme.implementation.reviews, { standalone: 'unreviewed', eidova: 'unreviewed', humanApproved: false });
-  assert.equal(theme.implementation.screenshots[0].view, 'eidova');
+  assert.deepEqual(theme.implementation.reviews, { standalone: 'unreviewed', artulo: 'unreviewed', humanApproved: false });
+  assert.equal(theme.implementation.screenshots[0].view, 'artulo');
   assert.equal(theme.implementation.screenshots[0].mode, 'dark');
   assert.equal(theme.implementation.screenshots[0].sourceRevision, revision);
   assert.equal(theme.implementation.screenshots[0].bytes, 4321);

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Understory | A drawing walk</title><meta name="description" content="Take a short drawing walk through three studies of one fallen leaf. Record what you notice for each sketch and download your observations as a plain text notebook.">
+<style>
+@font-face{font-family:Inter;src:url(inter-400.woff2);font-weight:400}@font-face{font-family:Inter;src:url(inter-600.woff2);font-weight:600}
+:root{--paper:#f7f5ef;--ink:#282e27;--leaf:#344f40;--rule:#c9cbc2;--card:#fffdf7;--tint:#e4ebd8}*{box-sizing:border-box}body{margin:auto;max-width:76rem;padding:1.4rem clamp(1rem,4vw,4rem);background:var(--paper);color:var(--ink);font:1rem/1.6 Inter,sans-serif;overflow-wrap:anywhere}header,footer,.bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.8rem}a{color:var(--leaf);text-underline-offset:.25em;padding:.55rem 0}header{border-block:.22rem double var(--leaf);padding:.6rem 0}header strong{letter-spacing:-.06em;font-size:1.5rem}main{display:grid;grid-template-columns:minmax(13rem,1fr) minmax(0,2fr);gap:clamp(2rem,6vw,5rem);padding-block:3rem}h1,h2{margin:0;font-size:clamp(2.4rem,5vw,4.1rem);letter-spacing:-.065em;line-height:1.05;font-weight:600}h2{font-size:clamp(1.65rem,3vw,2.4rem)}p{max-width:54ch}button,textarea{font:inherit;color:inherit}button{cursor:pointer;border:.075rem solid var(--leaf);border-radius:.1875rem;padding:.65rem 1rem;background:transparent}button:hover{background:var(--tint)}button[aria-pressed=true],#save{background:var(--leaf);color:var(--paper)}:focus-visible{outline:.2rem solid #42694e;outline-offset:.2rem}nav{display:grid;gap:.65rem;margin-top:2rem}nav button{text-align:left}nav button[aria-pressed=true]:after{content:' ✓'}article{border:.0625rem solid var(--rule);padding:clamp(1rem,3vw,2.4rem);background:var(--card);box-shadow:.48rem .48rem var(--tint)}figure{margin:0 0 1.6rem;border-bottom:.1rem dashed var(--leaf);padding-bottom:1rem}svg{width:100%;max-height:15rem;display:block}figcaption{font-size:.9rem;text-align:center;color:var(--leaf)}label{display:block;margin-top:1.4rem;font-weight:600}textarea{background:repeating-linear-gradient(transparent 0 1.92rem,var(--rule) 1.92rem 2rem);width:100%;padding:0;line-height:2rem;resize:vertical;border:0;margin:.55rem 0 1rem}output{color:var(--leaf)}section{border-top:.2rem double var(--leaf);padding-block:2rem}li{border-bottom:.08rem dashed var(--rule);padding:.6rem 0;white-space:pre-wrap}details{margin-top:2rem}summary{cursor:pointer;color:var(--leaf);min-height:2.75rem}footer{padding-top:1rem;border-top:.08rem solid var(--rule)}@media(max-width:45rem){main{grid-template-columns:minmax(0,1fr);padding:1.6rem 0}nav{display:flex;flex-wrap:wrap;margin-top:1rem}nav button{padding:.65rem .55rem;flex:1}}
+a{min-height:2.75rem}
+</style></head><body id="top"><header><strong>Understory</strong><a href="#book">Walk notes</a><a href="#kit">What to bring</a></header>
+<main><aside><h1>A drawing walk</h1><p>Three small studies for a pause beneath a tree. Draw on paper and record what surprised you here.</p>
+<nav aria-label="Choose a study"><button aria-pressed="true">Edge</button><button aria-pressed="false">Veins</button><button aria-pressed="false">Shadow</button></nav>
+<details id="kit"><summary>What to bring</summary><p>A soft pencil, a folded sheet and a hard cover to lean on. Look for leaves on the ground. Leave them in place when you finish.</p></details></aside>
+<article><figure><svg viewBox="0 0 500 210" role="img" aria-label="Ink study of a leaf with a pointed tip and branching veins"><defs><path id="leaf" d="M86 155Q96 80 189 50Q245 38 284 43T418 19Q374 122 287 151Q186 192 86 155Z"/></defs><use id="shadow" href="#leaf" transform="translate(21 20)" fill="#c9cbc2"/>
+<use id="blade" href="#leaf" fill="#e4ebd8" stroke="#344f40" stroke-width="4"/><g id="veins" fill="none" stroke="#344f40" stroke-linecap="round" stroke-width="2"><path d="M33 186Q92 144 194 116T405 28" stroke-width="4"/><path d="M110 146l44-68m-18 59 57 29m-26-41 35-68m3 56 52 39m-21-49 31-51m-19 47 63 32m-21-47 22-37m-4 31 46 18m-14-33 27-24"/></g></svg><figcaption id="caption">Study 1 of 3 / five minutes</figcaption></figure>
+<h2 id="prompt">Follow the outer edge.</h2><p id="instruction">Start where the stem joins the blade. Let your eye lead the pencil around every tiny notch. Try a second outline without looking down.</p>
+<label for="note">What did you notice?</label><textarea id="note" rows="3" maxlength="500" aria-describedby="prompt state" autocomplete="off"></textarea><div class="bar"><button id="save">Record observation</button><output id="state">Drafts last until reload.</output></div></article></main>
+<section id="book"><h2>Walk notes</h2><p id="count">No observations recorded yet.</p><ol id="entries"></ol><button id="download" hidden>Download notes</button><p>Keep a text copy before leaving the page.</p></section><footer>Understory field school<a href="#top">Return to the studies</a></footer>
+<script>
+const el=id=>document.getElementById(id),buttons=[...document.querySelectorAll('nav button')],drafts=['','',''],notes=new Map();let active=0;
+const studies=[[el('prompt').textContent,el('instruction').textContent,'five'],['Trace the branches.','Draw only the midrib and its side veins. Compare the angle near the stem with the angle close to the tip. Leave the outside edge open.','three'],['Fill the shadow.','Tilt a fallen leaf above your page. Use the side of the pencil to shade only its shadow. Compare its shape with the leaf itself.','four']];
+buttons.forEach((b,i)=>b.onclick=()=>{
+ active=i;buttons.forEach((item,j)=>item.setAttribute('aria-pressed',String(j===i)));
+ const [heading,instruction,time]=studies[i];el('prompt').textContent=heading;el('instruction').textContent=instruction;el('caption').textContent=`Study ${i+1} of 3 / ${time} minutes`;
+ el('veins').setAttribute('opacity',i===2?'.2':'1');el('blade').setAttribute('opacity',i===0?'1':'.35');el('shadow').setAttribute('fill',i===2?'#344f40':i===1?'none':'#c9cbc2');
+ el('note').value=drafts[i];el('state').textContent=notes.get(i)===drafts[i]?'Recorded.':'Drafts last until reload.';
+ document.querySelector('svg').setAttribute('aria-label',['Leaf outline tapering to a point at the upper right','Side veins branch from a curved central rib','A dark leaf shadow falls below and to the right'][i]);
+});
+el('note').oninput=e=>{drafts[active]=e.target.value;el('state').textContent='Draft until recorded.'};
+el('save').onclick=()=>{
+ if(!drafts[active].trim()){el('state').textContent='Write an observation first.';el('note').focus();return}
+ notes.set(active,drafts[active]);el('entries').replaceChildren();
+ for(const [i,text] of notes){const line=document.createElement('li');line.textContent=buttons[i].textContent+' / '+text;el('entries').append(line)}
+ el('count').textContent=`${notes.size} of 3 studies recorded.`;el('state').textContent='Recorded in Walk notes.';el('download').hidden=false;
+};
+el('download').onclick=()=>{
+ const link=document.createElement('a');
+ const text=[...el('entries').children].map(i=>i.textContent).join('\n\n');
+ link.href='data:text/plain;charset=utf-8,'+encodeURIComponent(text);
+ link.download='understory.txt';link.click();
+};
+</script></body></html>

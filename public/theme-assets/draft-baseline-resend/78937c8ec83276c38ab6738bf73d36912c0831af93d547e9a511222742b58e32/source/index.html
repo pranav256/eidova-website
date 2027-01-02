@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spine Check · ISBN check digit workbook</title>
+  <meta name="description" content="Reconstruct the final digit of an ISBN from the other twelve digits.">
+  <link rel="stylesheet" href="spine.css">
+  <script defer src="spine.js"></script>
+</head>
+<body>
+<header><b>Spine Check</b><a href="#method">How it works</a></header>
+<main><section><div><h1>Check a book number</h1><p>Enter 12 digits to find the last one. Include all 13 to check a printed number.</p>
+<label for="number">Book number</label><input id="number" type="text" inputmode="numeric" value="978-0-306-40615" aria-describedby="help"><small id="help">Spaces and hyphens are fine.</small>
+<button>Use example</button></div>
+<article aria-label="Calculation slip"><h2>Final digit</h2><strong></strong><output></output><div id="columns"></div><p id="sum"></p></article></section>
+<footer id="method"><h2>How it works</h2><p>Start at the left. Multiply the first digit by one, the second by three and repeat. Add the twelve products. The final digit brings that sum up to a multiple of ten. If the sum ends in zero, use zero.</p><p>This checks the arithmetic. A book can pass without a registered International Standard Book Number (ISBN).</p></footer></main>
+</body>
+</html>

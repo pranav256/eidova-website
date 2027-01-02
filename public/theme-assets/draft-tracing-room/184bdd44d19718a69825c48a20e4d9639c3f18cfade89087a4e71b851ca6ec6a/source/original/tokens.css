@@ -1,0 +1,154 @@
+/* Tracing Room: layered sheets, registration marks and exposed ink edges. */
+.theme-kit[data-design="tracing-room"]{--background:#eeeee5;--foreground:#303a31;--card:#faf9f0;--card-foreground:#303a31;--popover:#faf9f0;--popover-foreground:#303a31;--primary:#365842;--primary-foreground:#fafbed;--secondary:#e2e6d8;--secondary-foreground:#303a31;--muted:#e2e6d8;--muted-foreground:#54604e;--accent:#d5deca;--accent-foreground:#303a31;--border:#858f7b;--input:#f7f8ed;--ring:#365842;--destructive:#a43732;--destructive-foreground:#fff8ef;--radius:0.0625rem;--font-sans:Inter,ui-sans-serif,system-ui,sans-serif;--tr-vellum:#fffef1e6;--tr-sheet:#e0e4d1;--tr-pencil:#829078;--tr-shadow:#28392b24;--tr-backdrop:#0c180eaa;--tr-guide:#87967b}
+.theme-kit[data-design="tracing-room"][data-mode=dark]{--background:#18211c;--foreground:#edf0de;--card:#28362d;--card-foreground:#edf0de;--popover:#28362d;--popover-foreground:#edf0de;--primary:#c3d8ac;--primary-foreground:#243729;--secondary:#344735;--secondary-foreground:#edf0de;--muted:#344735;--muted-foreground:#bfccb6;--accent:#41563c;--accent-foreground:#edf0de;--border:#819778;--input:#233127;--ring:#c3d8ac;--destructive:#ffb7a8;--destructive-foreground:#4a211c;--tr-vellum:#2c3e30e8;--tr-sheet:#394f36;--tr-pencil:#9bac8a;--tr-shadow:#0007;--tr-guide:#91a47f}
+.theme-kit[data-design="tracing-room"] .tk-button{min-height:2.75rem;border-radius:0.0625rem;border:0.0625rem solid currentColor;box-shadow:0.125rem 0.125rem 0 var(--background),0.1875rem 0.1875rem 0 var(--border);font-weight:500;transition:background .16s,border-color .16s}
+.theme-kit[data-design="tracing-room"] .tk-button[data-variant=quiet]{border-color:transparent;box-shadow:none;text-decoration:underline;text-underline-offset:.25em}
+.theme-kit[data-design="tracing-room"] .tk-button[data-variant=danger]{color:var(--destructive-foreground)}
+.theme-kit[data-design="tracing-room"] .tk-button:active{transform:none}
+.theme-kit[data-design="tracing-room"] :is(.tk-button,.tk-input,.tk-select,.tk-textarea):disabled{opacity:1;color:var(--muted-foreground);background:var(--muted);border:0.0625rem dashed var(--border);box-shadow:none}
+.theme-kit[data-design="tracing-room"] :is(.tk-input,.tk-select,.tk-textarea){border-radius:0;border-width:0 0 0.0625rem;box-shadow:inset 0.1875rem 0 var(--border);background:var(--input)}
+.theme-kit[data-design="tracing-room"] :is(.tk-input,.tk-textarea)::placeholder{opacity:1;color:var(--muted-foreground)}
+.theme-kit[data-design="tracing-room"] :is(.tk-input,.tk-select,.tk-textarea)[aria-invalid=true]{box-shadow:inset 0.1875rem 0 var(--destructive);border-color:var(--destructive)}
+.theme-kit[data-design="tracing-room"] .tk-card{position:relative;border-radius:0.0625rem 1.125rem 0.0625rem 0.0625rem;border:0.0625rem solid var(--border);box-shadow:0.3125rem 0.3125rem 0 var(--background),0.375rem 0.375rem 0 var(--border);background:linear-gradient(100deg,var(--card),color-mix(in srgb,var(--card) 86%,var(--secondary)))}
+.theme-kit[data-design="tracing-room"] .tk-card-header{border-top:0.3125rem solid var(--secondary)}
+.theme-kit[data-design="tracing-room"] .tk-card-footer{border-top:0.0625rem dashed var(--border);background:var(--secondary);border-radius:0}
+.theme-kit[data-design="tracing-room"] :is(.tk-badge,.tk-stamp){border-radius:0;border:0.0625rem solid var(--border);background:var(--secondary);color:var(--foreground)}
+.theme-kit[data-design="tracing-room"] .tk-tabs{gap:.5rem;flex-wrap:wrap}
+.theme-kit[data-design="tracing-room"] .tk-tabs>[role=tab]{border-radius:0;border:0.0625rem solid transparent;min-height:2.75rem;box-shadow:none}
+.theme-kit[data-design="tracing-room"] .tk-tabs>[role=tab][aria-selected=true]{border-color:var(--border);border-bottom:0.1875rem solid var(--primary);background:var(--card);color:var(--foreground)}
+.theme-kit[data-design="tracing-room"] .tk-sidebar{border-right:0.0625rem dashed var(--border)}
+.theme-kit[data-design="tracing-room"] .tk-sidebar nav button{border-radius:0;min-height:2.75rem;color:var(--foreground);border:0.0625rem solid transparent}
+.theme-kit[data-design="tracing-room"] .tk-sidebar nav button[aria-current=page]{border-color:var(--border);background:var(--secondary);color:var(--foreground)}
+.theme-kit[data-design="tracing-room"] .tk-table th{border-bottom:0.0625rem dashed var(--border);letter-spacing:.025em}
+.theme-kit[data-design="tracing-room"] .tk-alert{border-radius:0;border-style:dashed;box-shadow:0.1875rem 0.1875rem 0 var(--background),0.25rem 0.25rem 0 var(--border)}
+.theme-kit[data-design="tracing-room"] .tk-dialog{border-radius:0.0625rem 1.125rem 0.0625rem 0.0625rem;box-shadow:0.5rem 0.5rem 0 var(--background),0.5625rem 0.5625rem 0 var(--border),0 1.75rem 5rem var(--tr-shadow)}
+.theme-kit[data-design="tracing-room"] .tk-dialog::backdrop{background:var(--tr-backdrop);backdrop-filter:blur(0.1875rem)}
+.theme-kit[data-design="tracing-room"] .sp-project-card h3{overflow-wrap:anywhere}
+.theme-kit[data-design="tracing-room"] .sp-stat-strip>div{min-width:0;overflow-wrap:anywhere}
+.theme-kit[data-design="tracing-room"] .sp-stat-strip strong{flex-wrap:wrap;white-space:normal}
+.theme-kit[data-design="tracing-room"] .sp-details summary{min-height:2.75rem;padding-block:.75rem}
+@media(hover:hover) and (pointer:fine){.theme-kit[data-design="tracing-room"] .tk-button:hover:not(:disabled){filter:none;border-color:currentColor;box-shadow:0.125rem 0.125rem 0 var(--background),0.1875rem 0.1875rem 0 var(--foreground)}.theme-kit[data-design="tracing-room"] .tk-button[data-variant=quiet]:hover:not(:disabled){background:var(--secondary);color:var(--foreground);box-shadow:none}.theme-kit[data-design="tracing-room"] .tk-sidebar nav button:hover:not([aria-current]){border-color:var(--border)}}
+@media(max-width:48rem){.theme-kit[data-design="tracing-room"] .sp-stat-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.theme-kit[data-design="tracing-room"] .tk-sidebar nav button,.theme-kit[data-design="tracing-room"] .tk-sidebar nav button>span{min-width:0;overflow-wrap:anywhere}.theme-kit[data-design="tracing-room"] .sp-sidebar nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.theme-kit[data-design="tracing-room"] .sp-sidebar nav button{padding-inline:.3rem;gap:.3rem}}
+@media(prefers-reduced-motion:reduce){.theme-kit[data-design="tracing-room"] *{transition:none!important;animation:none!important}}
+
+/* The specimen uses the drawing table's two real layers; labels stay still as the vellum lifts. */
+.theme-kit.sp-workspace[data-design="tracing-room"] {
+  --tr-register-ink:var(--tr-guide);
+  --tr-registration:linear-gradient(var(--tr-register-ink),var(--tr-register-ink)) .375rem .75rem / 1rem .0625rem no-repeat,
+    linear-gradient(var(--tr-register-ink),var(--tr-register-ink)) .75rem .375rem / .0625rem 1rem no-repeat,
+    linear-gradient(var(--tr-register-ink),var(--tr-register-ink)) calc(100% - .375rem) calc(100% - .75rem) / 1rem .0625rem no-repeat,
+    linear-gradient(var(--tr-register-ink),var(--tr-register-ink)) calc(100% - .75rem) calc(100% - .375rem) / .0625rem 1rem no-repeat;
+}
+.theme-kit.sp-workspace[data-design="tracing-room"] :is(.tk-card,.tk-dialog) {
+  position:relative;isolation:isolate;border:0;border-radius:0;background:var(--tr-sheet);box-shadow:none;
+}
+.theme-kit.sp-workspace[data-design="tracing-room"] :is(.tk-card,.tk-dialog)::before,
+.theme-kit.sp-workspace[data-design="tracing-room"] :is(.tk-card,.tk-dialog)::after {
+  content:"";position:absolute;pointer-events:none;
+}
+.theme-kit.sp-workspace[data-design="tracing-room"] :is(.tk-card,.tk-dialog)::before {
+  inset:0;z-index:-2;background:var(--tr-registration);border:.0625rem solid var(--border);
+}
+.theme-kit.sp-workspace[data-design="tracing-room"] :is(.tk-card,.tk-dialog)::after {
+  inset:.625rem 0 0 .625rem;z-index:-1;border:.0625rem solid var(--border);background:var(--tr-vellum);
+  transform-origin:top left;transition:transform .2s,background .2s;
+}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-card:focus-within::after {
+  transform:translate(-.25rem,-.25rem);background:color-mix(in srgb,var(--tr-vellum) 82%,transparent);
+}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-card-header {border-top:0;padding-top:1.5rem}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-card-footer {
+  margin-left:.625rem;border-top:.0625rem dashed var(--border);background:transparent;
+}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-dialog {padding:2rem 1.5rem 1.5rem 2rem}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-dialog::after {background:var(--card)}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-dialog-header {border-bottom:.0625rem dashed var(--border);padding-bottom:1rem}
+
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-button {
+  --tr-control-face:var(--primary);position:relative;isolation:isolate;border:0;border-radius:0;
+  min-height:2.75rem;padding:.75rem 1.125rem;background:var(--tr-sheet);color:var(--primary-foreground);
+  box-shadow:none;filter:none;transform:none;white-space:normal;
+}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-button::after {
+  content:"";position:absolute;inset:0 .25rem .25rem 0;z-index:-1;pointer-events:none;
+  background:var(--tr-control-face);border:.0625rem solid currentColor;transition:transform .16s,background .16s;
+}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-button[data-variant=secondary] {
+  --tr-control-face:var(--tr-vellum);color:var(--foreground);
+}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-button[data-variant=danger] {
+  --tr-control-face:var(--destructive);color:var(--destructive-foreground);
+}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-button[data-variant=quiet] {
+  background:transparent;color:var(--foreground);box-shadow:none;
+}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-button[data-variant=quiet]::after {content:none}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-button:active:not(:disabled)::after {transform:translate(.25rem,.25rem)}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-button[aria-pressed=true] {
+  --tr-control-face:var(--tr-vellum);background:var(--tr-registration),var(--tr-sheet);color:var(--foreground);
+}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-button[aria-pressed=true]::after {inset:.3125rem 0 0 .3125rem}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-button:disabled {
+  --tr-control-face:var(--muted);background:var(--tr-sheet);color:var(--muted-foreground);opacity:1;box-shadow:none;border:0;
+}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-button:disabled::after {border:.0625rem dashed var(--border)}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-button[aria-busy=true]::before {position:absolute;right:.875rem;top:calc(50% - .375rem)}
+.theme-kit.sp-workspace[data-design="tracing-room"] :is(.sp-form,.tk-alert)>.tk-button {padding-right:2.75rem}
+.theme-kit.sp-workspace[data-design="tracing-room"] .sp-form>.tk-button>svg {position:absolute;right:.875rem;top:calc(50% - .4375rem)}
+
+/* A printed register stays on the backing while focus uncovers more of it. */
+.theme-kit.sp-workspace[data-design="tracing-room"] :is(.tk-input,.tk-select,.tk-textarea) {
+  --tr-field-inset:.5rem;--tr-field-bottom:.3125rem;border:.0625rem solid var(--border);border-radius:0;box-shadow:none;
+  background:linear-gradient(var(--tr-vellum),var(--tr-vellum)) var(--tr-field-inset) 0 / calc(100% - var(--tr-field-inset)) calc(100% - var(--tr-field-bottom)) no-repeat,
+    repeating-linear-gradient(90deg,var(--tr-register-ink) 0 .0625rem,transparent .0625rem .5rem) 0 100% / 100% .25rem no-repeat,
+    repeating-linear-gradient(0deg,var(--tr-register-ink) 0 .0625rem,transparent .0625rem .5rem) 0 0 / .3125rem 100% no-repeat,var(--tr-sheet);
+  padding-left:1.125rem;transition:background-position .16s,background-size .16s,border-color .16s;
+}
+.theme-kit.sp-workspace[data-design="tracing-room"] :is(.tk-input,.tk-select,.tk-textarea):focus {
+  --tr-field-inset:.75rem;--tr-field-bottom:.5rem;border-color:var(--ring);
+}
+.theme-kit.sp-workspace[data-design="tracing-room"] :is(.tk-input,.tk-select,.tk-textarea)[aria-invalid=true] {
+  --tr-register-ink:var(--destructive);border-color:var(--destructive);box-shadow:none;
+}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-tabs {border-bottom:.0625rem dashed var(--border);padding-bottom:.5rem}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-tabs>[role=tab] {
+  position:relative;isolation:isolate;border:0;background:transparent;padding:.75rem 1rem;color:var(--foreground);
+}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-tabs>[aria-selected=true] {
+  border:0;background:var(--tr-registration),var(--tr-sheet);color:var(--foreground);box-shadow:none;
+}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-tabs>[aria-selected=true]::after {
+  content:"";position:absolute;inset:.3125rem 0 0 .3125rem;z-index:-1;background:var(--tr-vellum);
+  border:.0625rem solid var(--border);pointer-events:none;
+}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-sidebar nav button[aria-current=page] {
+  background:var(--tr-registration),var(--tr-vellum);border:.0625rem solid var(--border);box-shadow:none;
+}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-alert {
+  --tr-register-ink:var(--border);border:.0625rem dashed var(--border);background:var(--tr-registration),var(--card);box-shadow:none;
+}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-alert[data-status=error] {--tr-register-ink:var(--destructive);border-color:var(--destructive)}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-badge {background:var(--tr-vellum);border:0;border-bottom:.0625rem solid var(--border)}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-stamp {background:transparent;border:0;border-block:.0625rem dashed var(--border)}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-progress {height:.375rem;border-radius:0}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-progress::-webkit-progress-bar,
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-progress::-webkit-progress-value {border-radius:0}
+.theme-kit.sp-workspace[data-design="tracing-room"] :is(.sp-avatar,.sp-stat-avatars i) {min-width:2.2em;min-height:2.2em}
+.theme-kit.sp-workspace[data-design="tracing-room"] .sp-stat-avatars {flex-wrap:wrap;gap:.25rem}
+.theme-kit.sp-workspace[data-design="tracing-room"] .tk-card-footer {flex-wrap:wrap}
+@media(hover:hover) and (pointer:fine) {
+  .theme-kit.sp-workspace[data-design="tracing-room"] .tk-card:hover::after {transform:translate(-.25rem,-.25rem);background:color-mix(in srgb,var(--tr-vellum) 82%,transparent)}
+  .theme-kit.sp-workspace[data-design="tracing-room"] .tk-button:hover:not(:disabled) {filter:none;box-shadow:none}
+  .theme-kit.sp-workspace[data-design="tracing-room"] .tk-button:hover:not(:disabled):not([aria-pressed=true]):not(:active)::after {transform:translate(-.125rem,-.125rem)}
+  .theme-kit.sp-workspace[data-design="tracing-room"] .tk-button[data-variant=quiet]:hover:not(:disabled) {background:var(--secondary);color:var(--foreground)}
+}
+@media(max-width:48rem) {
+  .theme-kit.sp-workspace[data-design="tracing-room"] .sp-form-pair {grid-template-columns:minmax(0,1fr)}
+  .theme-kit.sp-workspace[data-design="tracing-room"] .sp-topbar-actions {flex-wrap:wrap;gap:.5rem}
+  .theme-kit.sp-workspace[data-design="tracing-room"] .sp-topbar-actions>.tk-button {max-width:100%}
+  .theme-kit.sp-workspace[data-design="tracing-room"] .sp-dialog-actions {flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:reduce) {
+  .theme-kit.sp-workspace[data-design="tracing-room"] *::before,
+  .theme-kit.sp-workspace[data-design="tracing-room"] *::after {transition:none!important;animation:none!important}
+}

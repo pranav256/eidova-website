@@ -80,11 +80,11 @@ test('server catalog links and native GET fields preserve appearance with search
   const rendered = nodes(content.CatalogResults({ catalog, searchParams }));
   const links = rendered.filter(node => node.type === 'a');
   for (const link of links) {
-    const url = new URL(link.props.href, 'https://eidova.test');
+    const url = new URL(link.props.href, 'https://artulo.test');
     assert.equal(url.searchParams.get('theme'), 'artistic', link.props.href);
     assert.equal(url.searchParams.get('mode'), 'dark', link.props.href);
   }
-  const next = new URL(links.find(link => link.props.rel === 'next').props.href, 'https://eidova.test');
+  const next = new URL(links.find(link => link.props.rel === 'next').props.href, 'https://artulo.test');
   assert.equal(next.searchParams.get('page'), '3');
   assert.equal(next.searchParams.get('q'), 'book');
   assert.equal(next.searchParams.has('kind'), false);
@@ -113,7 +113,7 @@ test('server detail navigation carries appearance but raw source and download UR
     content.ThemeUsage({ theme, searchParams }),
   ]);
   for (const node of rendered.filter(node => node.type === 'a')) {
-    const url = new URL(node.props.href, 'https://eidova.test');
+    const url = new URL(node.props.href, 'https://artulo.test');
     if (url.pathname.startsWith('/theme-assets/')) assert.equal(node.props.href, theme.downloadHref);
     else {
       assert.equal(url.searchParams.get('mode'), 'dark', node.props.href);
@@ -127,11 +127,11 @@ test('in-place switches and reset update inherited links and search fields inste
   const navigation = load('site-theme/ThemeNavigation.tsx');
   active = { theme: { id: 'cosmic' }, appearance: 'light' };
   assert.equal(navigation.ThemeNavigationLink({ href: '/docs#setup', searchParams }).props.href, '/docs?theme=cosmic&mode=light#setup');
-  active = { theme: { id: 'eidova-default' }, appearance: 'system' };
-  assert.equal(navigation.ThemeNavigationLink({ href: '/themes', searchParams }).props.href, '/themes?theme=eidova-default&mode=system');
+  active = { theme: { id: 'artulo-default' }, appearance: 'system' };
+  assert.equal(navigation.ThemeNavigationLink({ href: '/themes', searchParams }).props.href, '/themes?theme=artulo-default&mode=system');
   assert.equal(navigation.ThemeNavigationLink({ href: '/themes' }).props.href, '/themes');
   const fields = nodes(navigation.ThemeNavigationFields({ searchParams })).filter(node => node.type === 'input');
-  assert.deepEqual(Object.fromEntries(fields.map(node => [node.props.name, node.props.value])), { theme: 'eidova-default', mode: 'system' });
+  assert.deepEqual(Object.fromEntries(fields.map(node => [node.props.name, node.props.value])), { theme: 'artulo-default', mode: 'system' });
 });
 
 test('source pagination, breadcrumbs and return links retain appearance and content canonicals stay clean', async () => {
@@ -144,22 +144,22 @@ test('source pagination, breadcrumbs and return links retain appearance and cont
   const rendered = await render();
   const links = rendered.filter(node => node.type === 'a');
   for (const link of links.filter(node => node.props.href.startsWith('/themes/'))) {
-    const url = new URL(link.props.href, 'https://eidova.test');
+    const url = new URL(link.props.href, 'https://artulo.test');
     assert.equal(url.searchParams.get('theme'), 'artistic', link.props.href);
     assert.equal(url.searchParams.get('mode'), 'dark', link.props.href);
   }
-  const next = new URL(links.find(node => node.props.children === 'Next files').props.href, 'https://eidova.test');
+  const next = new URL(links.find(node => node.props.children === 'Next files').props.href, 'https://artulo.test');
   assert.equal(next.searchParams.get('file-page'), '3');
   assert.equal(next.searchParams.get('q'), 'field notes');
   assert.deepEqual(next.searchParams.getAll('tag'), ['one', 'two']);
-  const first = new URL(links.find(node => node.props.children === 'Previous files').props.href, 'https://eidova.test');
+  const first = new URL(links.find(node => node.props.children === 'Previous files').props.href, 'https://artulo.test');
   assert.equal(first.searchParams.has('file-page'), false);
   assert.equal(first.searchParams.get('q'), 'field notes');
   assert.deepEqual(first.searchParams.getAll('tag'), ['one', 'two']);
   active = { theme: { id: 'cosmic' }, appearance: 'light' };
   const switched = (await render()).filter(node => node.type === 'a' && ['Next files', 'Previous files'].includes(node.props.children));
   for (const link of switched) {
-    const url = new URL(link.props.href, 'https://eidova.test');
+    const url = new URL(link.props.href, 'https://artulo.test');
     assert.equal(url.searchParams.get('theme'), 'cosmic');
     assert.equal(url.searchParams.get('mode'), 'light');
     assert.equal(url.searchParams.get('q'), 'field notes');
@@ -177,7 +177,7 @@ test('catalog and detail route entrypoints forward appearance while their metada
   for (const route of [listing, detail]) {
     const links = nodes(await route.default(props)).filter(node => node.type === 'a');
     assert.ok(links.length > 0);
-    for (const link of links) assert.equal(new URL(link.props.href, 'https://eidova.test').searchParams.get('mode'), 'dark', link.props.href);
+    for (const link of links) assert.equal(new URL(link.props.href, 'https://artulo.test').searchParams.get('mode'), 'dark', link.props.href);
   }
   assert.equal((await listing.generateMetadata(props)).alternates.canonical, model.themeListingHref(catalog.filters));
   assert.equal((await detail.generateMetadata(props)).alternates.canonical, model.themeDetailHref(theme.id));
@@ -225,7 +225,7 @@ function mountProvider(href, initialTheme, initialAppearance, resolveSiteTheme =
       if (name === './ThemeNavigation') return { ThemeNavigationLink: 'a' };
       if (name.includes('/components/ui/')) return { Button: 'button', Input: 'input' };
       if (name.endsWith('theme-selection')) return selection;
-      if (name === './types') return { defaultSiteTheme: { id: 'eidova-default', title: 'Artulo' } };
+      if (name === './types') return { defaultSiteTheme: { id: 'artulo-default', title: 'Artulo' } };
       if (name === './font-preloads') return load('site-theme/font-preloads.ts');
       if (name === './assets') return {
         parseSiteTheme: input => input,
@@ -270,16 +270,16 @@ function mountProvider(href, initialTheme, initialAppearance, resolveSiteTheme =
 
 test('Forward to the default clears the alert from a failed Back and allows another retry', async () => {
   let unavailable = true;
-  const view = mountProvider('https://eidova.test/docs?theme=artistic&mode=dark', { id: 'artistic' }, 'dark', async id => {
+  const view = mountProvider('https://artulo.test/docs?theme=artistic&mode=dark', { id: 'artistic' }, 'dark', async id => {
     if (unavailable) throw new Error('Design unavailable');
     return { id };
   });
   await view.value.resetTheme();
   await view.travel(-1);
-  assert.equal(view.value.theme.id, 'eidova-default');
+  assert.equal(view.value.theme.id, 'artulo-default');
   assert.equal(view.value.error, 'Design unavailable');
   await view.travel(1);
-  assert.equal(view.value.theme.id, 'eidova-default');
+  assert.equal(view.value.theme.id, 'artulo-default');
   assert.equal(view.value.error, null);
   unavailable = false;
   await view.travel(-1);
@@ -287,7 +287,7 @@ test('Forward to the default clears the alert from a failed Back and allows anot
 });
 
 test('a refused appearance change keeps the old selection and reports a recoverable error', () => {
-  const href = 'https://eidova.test/docs?theme=artistic&mode=light';
+  const href = 'https://artulo.test/docs?theme=artistic&mode=light';
   const view = mountProvider(href, { id: 'artistic' }, 'light');
   const { history } = view.window;
   const replace = history.replaceState;
@@ -332,7 +332,7 @@ function copyFeedback(view) {
 }
 
 test('Reset reports pending without disabling keyboard focus and Back cancels the commit', async () => {
-  const href = 'https://eidova.test/docs?theme=artistic&mode=dark';
+  const href = 'https://artulo.test/docs?theme=artistic&mode=dark';
   const loading = Promise.withResolvers();
   const requested = [];
   const view = mountProvider(href, { id: 'artistic' }, 'dark', undefined, {
@@ -343,7 +343,7 @@ test('Reset reports pending without disabling keyboard focus and Back cancels th
   const resetting = view.value.resetTheme();
   try {
     const button = view.controls().find(node => node.props?.children === 'Reset website design');
-    assert.equal(view.value.pending, 'eidova-default');
+    assert.equal(view.value.pending, 'artulo-default');
     assert.equal(view.value.theme.id, 'artistic');
     assert.equal(button.props.disabled, false);
     assert.equal(button.props['aria-busy'], true);
@@ -365,7 +365,7 @@ test('Reset reports pending without disabling keyboard focus and Back cancels th
 
 for (const timing of ['stay on Copy', 'move before rejection', 'move before frame', 'blur before frame']) {
   test(`manual link respects focus at the scheduled frame: ${timing}`, async () => {
-    const href = 'https://eidova.test/docs?theme=artistic&mode=light';
+    const href = 'https://artulo.test/docs?theme=artistic&mode=light';
     const view = mountProvider(href, { id: 'artistic' }, 'light');
     const reset = view.controls().find(node => node.props?.children === 'Reset website design');
     const finish = pendingCopy(view);
@@ -393,7 +393,7 @@ for (const timing of ['stay on Copy', 'move before rejection', 'move before fram
 }
 
 test('manual copy never offers a stale link after a mode or theme change', async () => {
-  const view = mountProvider('https://eidova.test/docs?theme=artistic&mode=light#workflow', { id: 'artistic' }, 'light');
+  const view = mountProvider('https://artulo.test/docs?theme=artistic&mode=light#workflow', { id: 'artistic' }, 'light');
   const field = () => view.controls().find(node => node.type === 'input' && node.props.readOnly);
   const stale = [];
   for (const change of [() => view.value.setAppearance('dark'), () => view.value.applyTheme({ id: 'cosmic' })]) {
@@ -411,7 +411,7 @@ test('manual copy never offers a stale link after a mode or theme change', async
 
 for (const outcome of ['resolve', 'reject']) {
   test(`late clipboard ${outcome} preserves the newer manual link after switching designs`, async () => {
-    const view = mountProvider('https://eidova.test/docs?theme=artistic&mode=light#workflow', { id: 'artistic' }, 'light');
+    const view = mountProvider('https://artulo.test/docs?theme=artistic&mode=light#workflow', { id: 'artistic' }, 'light');
     const first = pendingCopy(view);
     await view.value.applyTheme({ id: 'cosmic' });
     assert.equal(view.window.location.searchParams.get('theme'), 'cosmic');
@@ -425,9 +425,9 @@ for (const outcome of ['resolve', 'reject']) {
   });
 
   test(`Reset during Apply dismisses a late clipboard ${outcome} even on the same URL`, async () => {
-    const href = 'https://eidova.test/docs?theme=eidova-default&mode=system';
+    const href = 'https://artulo.test/docs?theme=artulo-default&mode=system';
     const load = Promise.withResolvers();
-    const view = mountProvider(href, { id: 'eidova-default' }, 'system', () => load.promise);
+    const view = mountProvider(href, { id: 'artulo-default' }, 'system', () => load.promise);
     const first = pendingCopy(view);
     const applying = view.value.applyTheme('artistic');
     view.render();
@@ -442,12 +442,12 @@ for (const outcome of ['resolve', 'reject']) {
     view.value.setAppearance('dark');
     const fresh = pendingCopy(view);
     await fresh('reject');
-    assert.equal(copyFeedback(view).link, 'https://eidova.test/docs?theme=eidova-default&mode=dark');
+    assert.equal(copyFeedback(view).link, 'https://artulo.test/docs?theme=artulo-default&mode=dark');
   });
 }
 
 test('a late rejection cannot replace newer success for the same link', async () => {
-  const view = mountProvider('https://eidova.test/docs?theme=artistic&mode=dark', { id: 'artistic' }, 'dark');
+  const view = mountProvider('https://artulo.test/docs?theme=artistic&mode=dark', { id: 'artistic' }, 'dark');
   const first = pendingCopy(view);
   const second = pendingCopy(view);
   await second('resolve');
@@ -459,12 +459,12 @@ test('a late rejection cannot replace newer success for the same link', async ()
 });
 
 test('Forward to an invalid design warns after fallback and Back restores the valid design', async () => {
-  const href = 'https://eidova.test/docs?theme=artistic&mode=dark';
+  const href = 'https://artulo.test/docs?theme=artistic&mode=dark';
   const view = mountProvider(href, { id: 'artistic' }, 'dark');
   view.window.history.pushState(null, '', '?theme=%2F&mode=light');
   await view.travel(-1);
   await view.travel(1);
-  assert.equal(view.value.theme.id, 'eidova-default');
+  assert.equal(view.value.theme.id, 'artulo-default');
   assert.match(view.value.error, /link is not valid/);
   await view.travel(-1);
   assert.equal(view.value.error, null);
@@ -474,20 +474,20 @@ test('Forward to an invalid design warns after fallback and Back restores the va
 
 for (const blocked of [false, true]) {
   test(`correcting an invalid link clears its warning with storage ${blocked ? 'blocked' : 'available'}`, () => {
-    const view = mountProvider('https://eidova.test/docs?theme=%2F&mode=light', { id: 'eidova-default' }, 'light');
+    const view = mountProvider('https://artulo.test/docs?theme=%2F&mode=light', { id: 'artulo-default' }, 'light');
     view.render();
     assert.match(view.value.error, /link is not valid/);
     if (!blocked) Object.defineProperty(view.window, 'localStorage', { value: { setItem() {} } });
     view.value.setAppearance('dark');
     view.render();
-    assert.equal(view.window.location.href, 'https://eidova.test/docs?theme=eidova-default&mode=dark');
+    assert.equal(view.window.location.href, 'https://artulo.test/docs?theme=artulo-default&mode=dark');
     if (blocked) assert.match(view.value.error, /could not remember/);
     else assert.equal(view.value.error, null);
   });
 }
 
 test('same-design history restoration keeps the storage warning until a save succeeds', async () => {
-  const view = mountProvider('https://eidova.test/docs?theme=eidova-default&mode=light', { id: 'eidova-default' }, 'light');
+  const view = mountProvider('https://artulo.test/docs?theme=artulo-default&mode=light', { id: 'artulo-default' }, 'light');
   await view.value.applyTheme({ id: 'artistic', css: '/theme-assets/artistic/styles.css' });
   view.render();
   assert.match(view.value.error, /could not remember/);
@@ -504,7 +504,7 @@ test('same-design history restoration keeps the storage warning until a save suc
 });
 
 test('provider back, forward and refresh restore explicit choices with localStorage blocked', async () => {
-  const view = mountProvider('https://eidova.test/themes?theme=artistic&mode=dark&page=2', { id: 'artistic' }, 'dark');
+  const view = mountProvider('https://artulo.test/themes?theme=artistic&mode=dark&page=2', { id: 'artistic' }, 'dark');
   await view.value.applyTheme({ id: 'cosmic' });
   view.render();
   view.value.setAppearance('light');
@@ -525,7 +525,7 @@ test('provider back, forward and refresh restore explicit choices with localStor
 
 test('provider keeps the design usable and discloses failed preference saves until a later save works', async () => {
   for (const failure of ['unavailable', 'quota']) {
-    const view = mountProvider('https://eidova.test/docs?page=2&theme=artistic&mode=system#workflow', { id: 'artistic' }, 'system');
+    const view = mountProvider('https://artulo.test/docs?page=2&theme=artistic&mode=system#workflow', { id: 'artistic' }, 'system');
     if (failure === 'quota') Object.defineProperty(view.window, 'localStorage', { value: { getItem: () => null, setItem() { throw new Error('Quota exceeded'); } } });
     assert.equal(await view.value.applyTheme({ id: 'cosmic' }), true, failure);
     view.render();
@@ -535,7 +535,7 @@ test('provider keeps the design usable and discloses failed preference saves unt
     assert.equal(view.value.appearance, 'system');
     assert.match(view.value.error, /applied.*could not remember/i);
     assert.match(view.value.error, /Copy design link/);
-    assert.equal(view.window.location.href, 'https://eidova.test/docs?page=2&theme=cosmic&mode=system#workflow');
+    assert.equal(view.window.location.href, 'https://artulo.test/docs?page=2&theme=cosmic&mode=system#workflow');
 
     view.value.setAppearance('light');
     view.render();
@@ -543,8 +543,8 @@ test('provider keeps the design usable and discloses failed preference saves unt
     assert.match(view.value.error, /could not remember/i);
     assert.equal(await view.value.resetTheme(), true);
     view.render();
-    assert.equal(view.value.theme.id, 'eidova-default');
-    assert.equal(view.window.location.searchParams.get('theme'), 'eidova-default');
+    assert.equal(view.value.theme.id, 'artulo-default');
+    assert.equal(view.window.location.searchParams.get('theme'), 'artulo-default');
 
     const saved = new Map();
     Object.defineProperty(view.window, 'localStorage', { value: { getItem: key => saved.get(key) ?? null, setItem: (key, value) => saved.set(key, value) } });
@@ -556,7 +556,7 @@ test('provider keeps the design usable and discloses failed preference saves unt
 });
 
 test('preference feedback keeps a load error visible and successful apply retry still clears that error', async () => {
-  const view = mountProvider('https://eidova.test/docs?theme=artistic&mode=system', { id: 'artistic' }, 'system');
+  const view = mountProvider('https://artulo.test/docs?theme=artistic&mode=system', { id: 'artistic' }, 'system');
   const font = '/theme-assets/cosmic/unreviewed/source/custom.woff2';
   const theme = { id: 'cosmic', css: '/theme-assets/cosmic/styles.css', fonts: [font] };
   assert.equal(await view.value.applyTheme(theme), true);
@@ -586,7 +586,7 @@ test('preference feedback keeps a load error visible and successful apply retry 
   assert.equal(view.value.readiness, 'ready');
   assert.equal(view.value.error, null);
 
-  const fontView = mountProvider('https://eidova.test/docs?theme=cosmic&mode=light', theme, 'light');
+  const fontView = mountProvider('https://artulo.test/docs?theme=cosmic&mode=light', theme, 'light');
   Object.defineProperty(fontView.window, 'localStorage', { value: { getItem: () => null, setItem() {} } });
   const initialFont = nodes(fontView.tree).find(node => node.type === 'link' && node.props.as === 'font');
   assert.equal(initialFont.props.href, font);

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Low Water | Three poems in retreat</title>
+  <meta name="description" content="Read three poems from the night shore. Draw the tide out to uncover a second voice in the gaps.">
+  <link rel="stylesheet" href="styles.css"><script defer src="script.js"></script>
+</head>
+<body id="top">
+  <header><h1>Low Water</h1><a href="#colophon">Reading notes</a></header>
+  <main>
+    <section class="book" aria-label="Three poems">
+      <div class="index"><p>Draw the tide out to find a second poem.</p>
+        <nav aria-label="Choose a poem"><button aria-pressed="true">The ferry</button><button aria-pressed="false">Soundings</button><button aria-pressed="false">Last light</button></nav>
+      </div>
+      <div class="reader" aria-live="polite">
+        <article><h2>The ferry</h2>
+          <p>At the last bell <i>we</i> tuck our hands away<br>and <i>leave</i> the coins to warm each other.</p>
+          <p>A deckhand pulls <i>the</i> slack rope in.<br>Even the <i>shore</i> begins to move.</p>
+          <p>The wake keeps writing <i>in</i> a white hand<br>the lengths of <i>our</i> two names.</p>
+          <p>On the bench between us, two wet <i>coats.</i></p>
+        </article>
+        <article hidden><h2>Soundings</h2>
+          <p>Under the bridge <i>my</i> brother counts<br>the strokes of a <i>father</i> rowing home.</p>
+          <p>The river <i>keeps</i> the oars a moment,<br>then gives them up to <i>the</i> air.</p>
+          <p>Through the old <i>blue</i> paint I can see<br>the ghost of another <i>boat.</i></p>
+        </article>
+        <article hidden><h2>Last light</h2>
+          <p>The harbour wall is warm at <i>night</i><br>when someone <i>folds</i> a paper chart.</p>
+          <p>Across <i>the</i> inlet, kitchens close<br>and one by one the <i>windows</i> go.</p>
+          <p>A spoon slips <i>into</i> the washing bowl.<br>The moon comes down in <i>pieces.</i></p>
+        </article>
+      </div>
+      <div class="tide">
+        <svg viewBox="0 0 500 86" aria-hidden="true" fill="none" stroke="currentColor">
+          <defs><path id="wave" d="M0 43Q46 22 99 38T194 36T299 40T404 41T500 36"/></defs>
+          <circle cx="375" cy="32" r="21"/>
+          <g id="sea"><use href="#wave"/><use href="#wave" y="6"/><use href="#wave" y="12"/><use href="#wave" y="18"/><use href="#wave" y="24"/><use href="#wave" y="30"/><use href="#wave" y="36"/></g>
+        </svg>
+        <div class="rule"><label for="height">Tide</label><output for="height" id="state">Full text</output></div>
+        <input type="range" id="height" min="0" max="4" value="0">
+        <button id="turn">Reveal shorter poem</button>
+      </div>
+    </section>
+    <section id="colophon"><h2>Reading notes</h2><div>
+      <p>Three scenes follow the same stretch of water from a ferry crossing to the closing of a kitchen. Each one holds a second voice.</p>
+      <p>The tide takes a few words at a time. At low water, read the words that remain from left to right, then down the page. The gaps keep the rhythm of the longer poem.</p>
+      <p>Change poems at any tide. Restore the full text when you want to hear the harbour again.</p>
+    </div></section>
+  </main>
+  <footer><span>Low Water</span><a href="#top">Return to the poems</a></footer>
+</body>
+</html>

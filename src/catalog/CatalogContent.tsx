@@ -119,7 +119,7 @@ function DesignNotes({ title, notes, missing }: { title: string; notes: string[]
 export function ThemeDesign({ theme, searchParams }: { theme: ThemeRecord; searchParams?: ThemeNavigationParams }) {
   const screenshots = theme.implementation.screenshots;
   const standalone = screenshots.filter(shot => shot.view === 'standalone');
-  const appearance = screenshots.filter(shot => shot.view === 'eidova');
+  const appearance = screenshots.filter(shot => shot.view === 'artulo');
   const { guide } = theme.design;
   const guideContent = guide && <>
     <p className={styles.supporting}>From <a href={guide.href}>{guide.path}</a> in this source revision. These notes describe the implementation; review status is recorded separately.</p>
@@ -224,7 +224,7 @@ export function ThemeUsage({ theme, applyAction, searchParams }: { theme: ThemeR
         <dt>Rendered review</dt><dd>{theme.implementation.rendered ? 'Both internal reviews recorded for this revision' : theme.implementation.reviews ? 'Internal review incomplete' : 'Not recorded for a replacement revision'}</dd>
         {theme.implementation.reviews && <>
           <dt>Standalone review</dt><dd>{theme.implementation.reviews.standalone === 'passed' ? 'Internal review recorded for this revision' : 'Pending'}</dd>
-          <dt>{brand.name} review</dt><dd>{theme.implementation.reviews.eidova === 'passed' ? 'Internal review recorded for this revision' : 'Pending'}</dd>
+          <dt>{brand.name} review</dt><dd>{theme.implementation.reviews.artulo === 'passed' ? 'Internal review recorded for this revision' : 'Pending'}</dd>
           <dt>Human visual approval</dt><dd>Not recorded</dd>
         </>}
         {theme.implementation.revision && <><dt>Revision</dt><dd><code>{theme.implementation.revision}</code></dd></>}

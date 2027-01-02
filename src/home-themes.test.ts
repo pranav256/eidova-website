@@ -16,7 +16,7 @@ function resolve(screenshots: ThemeScreenshot[], passed = true) {
   return (key: string): ThemeRecord | undefined => key === id ? {
     ...current, concept: { name: 'Under Canvas', audience: 'Visitors', purpose: 'Explore the travelling ring.', primaryAction: 'Choose a show' },
     implementation: { ...current.implementation, revision, screenshots,
-      reviews: { standalone: passed ? 'passed' : 'unreviewed', eidova: 'unreviewed', humanApproved: false } },
+      reviews: { standalone: passed ? 'passed' : 'unreviewed', artulo: 'unreviewed', humanApproved: false } },
   } : undefined;
 }
 test('unreviewed features use the corresponding illustrated covers and current catalog content', () => {
@@ -40,7 +40,7 @@ test('an eligible current screenshot replaces the shared illustration and captio
 });
 test('unreviewed, retained, wrong-view, stale and incomplete screenshots never replace the cover', () => {
   const variants = [
-    { ...shot, retained: true }, { ...shot, view: 'eidova' as const },
+    { ...shot, retained: true }, { ...shot, view: 'artulo' as const },
     { ...shot, sourceRevision: 'b'.repeat(64) }, { ...shot, caption: '' },
     { ...shot, alt: ' ' }, { ...shot, url: '' },
   ];

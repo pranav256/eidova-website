@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>One tide at Reed Mouth | Soundings</title>
+  <meta name="description" content="Compare three illustrated water levels at Reed Mouth and trace the sand spit as an illustrative tide rises.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="shore.css">
+</head>
+<body id="top">
+   <header><strong>Soundings</strong><span>Estuary studies / 04</span><nav aria-label="Study"><a href="#notes">Field notes ↓</a></nav></header>
+  <main>
+    <article aria-labelledby="title">
+      <div class="margin">
+        <div>
+          <p>October / Reed Mouth</p>
+          <h1 id="title">One tide</h1>
+          <p>Follow the sand spit as the water rises. Trace its low edge to see which part disappears first.</p>
+        </div>
+        <fieldset>
+          <legend>Choose a tide</legend>
+          <label><input type="radio" id="low" name="tide" checked>Low <time>06:18</time></label>
+          <label><input type="radio" id="flood" name="tide">Rising <time>09:27</time></label>
+          <label><input type="radio" id="high" name="tide">High <time>12:36</time></label>
+        </fieldset>
+        <label class="trace"><input type="checkbox" id="trace">Trace low water</label>
+      </div>
+      <figure>
+        <svg viewBox="0 0 780 580" role="img" aria-labelledby="plate description">
+          <title id="plate">Reed Mouth seen from above</title>
+          <desc id="description">A looping sand spit curls from the north bank. Two orange posts mark the shallow channel. At high water only a small island is visible beyond the bend.</desc>
+          <defs>
+            <pattern id="ripples" patternUnits="userSpaceOnUse" width="96" height="29" patternTransform="rotate(-21)">
+              <path d="M0 10q24 -9 48 0t48 0M12 19q15 -4 31 0M62 24h22" fill="none" stroke="#ecf2dc" stroke-width="1"/>
+            </pattern>
+            <pattern id="grass" width="16" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(17)">
+              <path d="M2 2l3 9 2-6m5 6 1 6" stroke="#b6b98a" fill="none" stroke-width="1.5"/>
+            </pattern>
+            <path id="spit" d="M-20 25C95 81 198 52 307 131S626 211 632 326S448 475 403 379Q510 430 536 341C564 243 299 303 204 228S54 232 -20 207Z"/>
+            <path id="marsh" d="M-10 323Q126 262 174 318T328 403Q234 434 254 533H-10Z"/>
+            <clipPath id="edge"><path d="M0 0H704V492H0Z"/></clipPath>
+          </defs>
+          <g transform="translate(83 18) rotate(6)">
+            <path fill="#d6d9cd" stroke="#889282" d="M0 0H680V480H0Z"/>
+            <path fill="none" stroke="#899581" d="M0 0L680 480M0 480L680 0M340 0V480M0 240H680"/>
+          </g>
+          <g transform="translate(16 67) rotate(-4)" clip-path="url(#edge)">
+            <path fill="#286263" d="M0 0H704V492H0Z"/>
+            <path fill="#568c84" d="M0 0H704V139C500 19 382 145 409 184S713 267 666 408Q616 503 400 447L0 348Z"/>
+            <path fill="#87aca0" d="M0 0H394Q248 58 528 206T447 436L0 303Z"/>
+            <path fill="url(#ripples)" opacity=".38" d="M0 0H704V492H0Z"/>
+            <use href="#spit" fill="#d8b677" class="bar"/>
+            <path class="ridge" fill="#f6dfad" d="M0 46C177 86 202 53 343 172S572 212 609 310Q545 228 362 242T0 135Z M507 389Q588 393 598 334Q600 402 507 389"/>
+            <path fill="#eee1bd" d="M0 0H244Q163 48 378 195C240 211 172 101 0 115Z M472 212Q535 219 554 244Q488 247 472 212"/>
+            <use href="#marsh" fill="#353f2d"/>
+            <use href="#marsh" fill="url(#grass)"/>
+            <path d="M-2 442Q70 382 122 402T198 355M85 488Q118 442 134 403" fill="none" stroke="#568c84" stroke-width="9"/>
+            <use class="line" href="#spit" fill="none" stroke="#182221" stroke-width="6"/>
+            <use class="line" href="#spit" fill="none" stroke="#fff" stroke-dasharray="8 5" stroke-width="3"/>
+            <g fill="#ef612b" stroke="#fafaf7" stroke-width="3"><circle cx="380" cy="332" r="8"/><circle cx="341" cy="373" r="8"/></g>
+            <path stroke="#fafaf7" fill="none" stroke-width="2" d="M646 88V30l-10 20 10-6 10 6-10-20M605 450h68m-68-5v10m34-10v10m34-10v10"/>
+          </g>
+        </svg>
+        <figcaption>
+          <span class="dawn">01 / Dawn. The hook shelters a pool behind the two channel posts.</span>
+          <span class="mid">02 / Midmorning. Water cuts through the tip and leaves a crescent of dry sand.</span>
+          <span class="noon">03 / Noon. A pale island and the pair of posts mark the old bend.</span>
+        </figcaption>
+      </figure>
+    </article>
+    <section id="notes" aria-labelledby="field">
+      <h2 id="field">Field notes</h2>
+      <div><h3>Read the green bank</h3><p>The reed beds sit above all three waterlines. Use the fork in the creek as a fixed point while comparing the three drawings.</p></div>
+      <div><h3>Read the sand</h3><p>Ochre marks wet sand. The finer, pale deposits on the crest stay dry longest. Switch on the trace at noon to find the flooded pool.</p></div>
+    </section>
+  </main>
+  <footer><span>Illustrated study of a fictional inlet. Times are illustrative.</span><a href="#top">Back to the map ↑</a></footer>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="heavy-cursor">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pull a proof | Wader Press</title>
+  <meta name="description" content="Try two-colour relief printing at Wader Press. Move the red block into register and inspect an illustrated oystercatcher through a loupe.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="theme-lab/kit/heavy-cursor.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#bench">Skip to the proof</a>
+  <header>
+    <a class="name" href="#top">
+      <svg aria-hidden="true" viewBox="0 0 48 48" width="44" height="44">
+        <circle cx="24" cy="24" r="17" fill="none" stroke="currentColor" stroke-width="3"/>
+        <path d="M24 0v48M0 24h48" stroke="currentColor" stroke-width="3"/>
+        <path d="M27 22V8a14 14 0 0 1 14 14Z" fill="var(--hc-red)"/>
+      </svg>Wader Press
+    </a>
+    <nav aria-label="Workshop"><a href="#bench">Proof table</a><a href="#comparison">Compare prints</a><a href="#notes">Press notes</a></nav>
+  </header>
+  <main>
+    <div class="title">
+      <h1>Pull a proof<span>.</span></h1>
+      <p>Two blocks, one bird. Slide the red ink until the crosses line up.</p>
+    </div>
+    <section id="bench" aria-label="Proof table">
+      <figure>
+        <div class="bed">
+          <svg id="sheet" viewBox="0 0 800 518" role="img" aria-labelledby="proof-title proof-desc">
+            <title id="proof-title">Oystercatcher on the mudflats</title>
+            <desc id="proof-desc">A black and white shorebird faces right. A second printing block supplies the rust-red bill, eye, legs and sun. Crosses in the corners indicate alignment.</desc>
+            <defs>
+              <pattern id="cut" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(21)">
+                <path d="M1 0v8" stroke="currentColor" stroke-width="2.8"/>
+              </pattern>
+              <pattern id="cuts" width="40" height="9" patternUnits="userSpaceOnUse">
+                <path d="M0 2h25l15 2H0Zm3 4h32l-10 1H3Z"/>
+              </pattern>
+              <path id="mark" d="M-15 0h30M0-15v30" stroke="currentColor" stroke-width="2.8" fill="none"/>
+              <g id="crosses"><use href="#mark" x="48" y="48"/><use href="#mark" x="752" y="48"/><use href="#mark" x="48" y="470"/><use href="#mark" x="752" y="470"/></g>
+              <g id="reed">
+                <path d="M0 0Q-16-75-44-107Q-20-99 0-33Q-2-83 7-152Q10-108 6-36Q25-96 45-110Q22-63 5 0ZM4-136Q-4-148 6-180Q20-161 10-137Z"/>
+              </g>
+              <g id="black-block" fill="currentColor">
+                <use href="#crosses"/>
+                <path d="M85 348Q140 331 189 347L250 366L171 363Q100 358 85 348ZM490 377L598 353L723 359L724 369ZM556 323L637 305L716 317L724 325Z"/>
+                <path d="M81 404H722V419H81ZM120 430H659V443H120ZM197 451H479V460H197Z" fill="url(#cuts)"/>
+                <path d="M84 394L209 372L286 389L194 385ZM465 400L582 367L649 386L716 380L716 398Z" fill="url(#cut)"/>
+                <use href="#reed" transform="translate(128 377) scale(.86)"/><use href="#reed" transform="translate(174 370) scale(.49)"/>
+                <use href="#reed" transform="translate(671 378) scale(-.67 .67)"/><use href="#reed" transform="translate(708 389) scale(-.45 .45)"/>
+                <path d="M178 210L280 220Q335 197 402 200Q448 200 463 151Q473 108 520 107Q568 105 579 153L566 174Q541 190 534 237Q521 319 437 351Q360 363 287 296L250 264L165 262L218 244Z"/>
+                <path fill="var(--stock)" d="M261 257Q334 294 392 271Q437 247 479 261Q519 269 532 238Q512 327 429 345Q355 344 298 292ZM235 231L304 227L251 242ZM531 129Q552 135 551 156Q540 143 531 129Z"/>
+                <path d="M259 246Q378 181 461 224Q434 287 270 281L299 266L231 273Z"/>
+                <path d="M286 248Q372 208 434 224M301 256Q367 225 411 230M311 264Q356 245 395 239M325 270L367 258M276 250L251 256M478 165Q454 210 469 225M485 175L477 203M489 191L485 211M499 153L514 160M498 146L511 150" fill="none" stroke="var(--stock)" stroke-width="3.5"/>
+                <circle cx="532" cy="151" r="12" fill="var(--stock)"/>
+                <path d="M338 316L349 341M426 338L429 357" fill="none" stroke="currentColor" stroke-width="9"/>
+                <path d="M110 139Q127 134 135 147Q151 131 166 138Q147 139 135 155Q123 142 110 139ZM161 111Q174 106 183 117Q192 103 202 109Q192 111 183 125Q171 113 161 111Z"/>
+              </g>
+              <g id="red-block" fill="currentColor">
+                <use href="#crosses"/>
+                <circle cx="310" cy="133" r="77"/>
+                <path d="M220 119L332 116L298 121ZM275 142L404 139L393 143ZM232 166L335 169L308 171ZM274 192L363 188L356 193Z" fill="var(--stock)"/>
+                <path d="M574 146L718 155L717 164L564 174L575 159Z"/>
+                <path d="M579 158L687 158L580 161Z" fill="var(--stock)"/>
+                <circle cx="532" cy="151" r="9"/><circle cx="532" cy="151" r="4" fill="var(--block)"/>
+                <path d="M349 339L334 363L343 403L369 405M343 403L324 407M428 353L450 375L485 395L509 392M486 396L498 403" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="bevel"/>
+                <path d="M219 381L299 378L297 381ZM508 423L583 420L625 423ZM260 433L341 430L435 434ZM342 371L426 370L428 373Z"/>
+              </g>
+              <g id="impression">
+                <rect width="800" height="518" fill="var(--stock)"/>
+                <use href="#black-block" color="var(--block)"/>
+                <use id="red" href="#red-block" color="var(--rust)" x="12" y="-8"/>
+              </g>
+              <clipPath id="lens"><circle r="83"/></clipPath>
+            </defs>
+            <use href="#impression"/>
+            <g id="loupe" aria-hidden="true" visibility="hidden">
+              <circle r="86" fill="var(--stock)" stroke="var(--block)" stroke-width="7"/>
+              <g clip-path="url(#lens)"><use id="magnified" href="#impression"/></g>
+            </g>
+          </svg>
+        </div>
+        <figcaption><span>Oystercatcher</span><span>Relief print, two inks</span></figcaption>
+      </figure>
+      <div class="controls">
+        <h2>Red block</h2>
+        <noscript>Enable JavaScript to move the red block and use the magnifier.</noscript>
+        <div id="adjust" hidden>
+          <label for="horizontal">Horizontal <span id="x-value"></span></label>
+          <input type="range" min="-16" max="16" value="12" id="horizontal">
+          <label for="vertical">Vertical <span id="y-value"></span></label>
+          <input type="range" min="-16" max="16" value="-8" id="vertical">
+          <p role="status" id="result"></p>
+          <div class="actions"><button type="button" id="align">Align blocks</button><button type="button" id="reset">Reset</button></div>
+          <label class="lens-switch"><input type="checkbox" id="inspect" aria-describedby="help">Magnify the print</label>
+          <p id="help" hidden>Move over the print, tap a detail or use the arrow keys here. The lens starts at the eye.</p>
+        </div>
+      </div>
+    </section>
+    <section id="comparison" aria-labelledby="compare-title">
+      <div><h2 id="compare-title">The eye tells all.</h2><p>Look at the red ring. When the blocks line up, it sits inside the white circle.</p></div>
+      <figure>
+        <svg viewBox="460 96 150 110" role="img" aria-label="First proof with the red eye above and to the right of its white socket">
+          <use href="#black-block" color="var(--block)"/><use href="#red-block" color="var(--rust)" x="12" y="-8"/>
+        </svg>
+        <figcaption>First proof</figcaption>
+      </figure>
+      <figure>
+        <svg viewBox="460 96 150 110" role="img" aria-label="Detail of the eye in the current proof"><use href="#impression"/></svg>
+        <figcaption>Current proof</figcaption>
+      </figure>
+    </section>
+    <section id="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">Press notes</h2>
+      <div>
+        <details open><summary>Why print twice?</summary><p>Each block carries a single ink. Black gives the bird its shape. Iron red supplies the legs, the bill and a low sun. We carve out the belly on both blocks so the paper shows through.</p></details>
+        <details><summary>What are the little crosses?</summary><p>We cut a cross in each corner of both blocks. When the red and black crosses coincide, the print is in register. A paper guide helps us place the next sheet in the same spot.</p></details>
+        <details><summary>Can a slip be worth keeping?</summary><p>Yes. Move the red block down a few steps and look at the white gap along the bill. That bright edge can suggest a glint of light. Compare it with the first proof before you decide.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer><span>Wader Press · A digital print workshop</span><a href="#bench">Return to the proof ↑</a></footer>
+</body>
+</html>

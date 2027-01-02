@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-roster-room",
+  "title": "Artulo Roster Room",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Four Aloft",
+    "audience": "New bell ringers practising called changes",
+    "purpose": "Follow six calls by swapping two neighbouring bells at a time.",
+    "primaryAction": "Read the call and choose the two places to swap."
+  },
+  "design": {
+    "summary": "Four coloured bells hang from one beam above three exchange keys. Practise six calls by swapping the named bells in adjacent positions. The ringing record shows each new order.",
+    "composition": [
+      "The active call appears beside the tower. A written record shows the rows already rung and the order needed next.",
+      "Artulo starts with a full-width tools row. A wide introduction stands next to a narrow selection panel. The catalog forms a four-column board with numbered headers and a strip of related links below. Guides place their index on the right."
+    ],
+    "typography": {
+      "body": "Inter labels the position keys.",
+      "display": "Large tabular figures show each bell in its new place."
+    },
+    "palette": {
+      "background": "#f7f6f8",
+      "surface": "#ffffff",
+      "ink": "#29262e",
+      "muted": "#61596a",
+      "rule": "#7c7184",
+      "action": "#4c3c65",
+      "action-ink": "#ffffff"
+    },
+    "materials": [
+      "Plum paint",
+      "Brass bells",
+      "Numbered tabs"
+    ],
+    "useCases": [
+      "Campanology",
+      "Pattern practice",
+      "Group rehearsal"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Four Aloft | Bell order practice"
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original Four Aloft graphics, interaction, writing and website adapter",
+    "license": "MIT for the new work. Bundled fonts use OFL-1.1.",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "app.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/draft-roster-room",
+        "license": "MIT adaptation with retained Apache-2.0 catalog notice.",
+        "files": [
+          "original/tokens.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "licenses/original/LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Reference declarations from theme-lab/kit/roster-room.css preserved separately. The active sheet names accessible companion colours."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-roster-room/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-roster-room/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-roster-room/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep all licenses, font notices and attribution. The original drawings are embedded locally."
+  },
+  "files": [
+    "original/tokens.css",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "LICENSE",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-dom-LICENSE.txt",
+    "licenses/react-LICENSE.txt",
+    "THIRD_PARTY_NOTICES.txt",
+    "fonts.css",
+    "index.html",
+    "styles.css",
+    "app.js",
+    "artulo.css",
+    "README.md",
+    "DESIGN.md"
+  ]
+}

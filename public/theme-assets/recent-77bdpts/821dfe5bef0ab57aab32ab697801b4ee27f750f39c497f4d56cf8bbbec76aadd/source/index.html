@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Draw a rosette by turning a single ellipse around a shared centre.">
+  <title>Orbit Ink | Ellipse studies</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header><b>Orbit Ink</b><a href="#method">Drawing method</a></header>
+<main><div class="tools"><h1>Ellipse studies</h1><p id="intro">Turn one ellipse to draw a rosette.</p>
+  <label for="count">Ellipses <b></b></label><input id="count" type="range" min="3" max="72" value="36">
+  <label for="width">Width <b></b></label><input id="width" type="range" min="12" max="320" value="148">
+  <label for="angle">Start angle <b></b></label><input id="angle" type="range" min="0" max="179" value="12">
+  <button id="trace" data-primary aria-pressed="false">Mark first ellipse</button><button id="reset">Reset</button></div>
+  <figure><svg viewBox="-220 -220 440 440" role="img" aria-label="Rosette made of overlapping ellipses"><path d="M-220 -200H-186M-200 -220V-186M186 -200H220M200 -220V-186M-220 200H-186M-200 220V186M186 200H220M200 220V186"/><g></g></svg>
+  <figcaption role="status"></figcaption></figure>
+  <aside id="method"><h2>Drawing method</h2><p>An ellipse looks the same after half a turn. Divide 180 degrees by the number of ellipses to find the angle between lines.</p></aside>
+</main>
+</body>
+</html>

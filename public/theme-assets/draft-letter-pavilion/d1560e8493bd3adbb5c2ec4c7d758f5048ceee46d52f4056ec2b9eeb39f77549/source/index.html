@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Frontage | Neighbourhood sign workshop</title><meta name="description" content="Design and print a paper shop sign by choosing its name, paint and letter spacing, then follow the street-hanging guide.">
+<style>
+@font-face{font-family:Inter;src:url('inter-400.woff2');font-weight:400}@font-face{font-family:Inter;src:url('inter-600.woff2');font-weight:600}
+:root{--cream:#f2efe5;--ink:#20241f;--blue:#007e91;--sun:#f4a72f;--pool:#b9e8e7;--paper:#fffdf5;--line:#5e6258}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:1rem/1.5 Inter,sans-serif;overflow-wrap:anywhere}header,main,footer{max-width:94rem;margin:auto;padding:1rem clamp(1rem,5vw,6rem)}header,nav,footer,.title{display:flex;justify-content:space-between;align-items:center;gap:.75rem 1.5rem;flex-wrap:wrap}header{border-bottom:.1rem solid;font-weight:600}header strong{font-size:1.55rem;letter-spacing:-.05em}a{padding:.55rem 0;color:inherit;text-underline-offset:.25rem}h1{font-size:clamp(2.35rem,5vw,5rem);letter-spacing:-.065em;line-height:1;margin:0}.title{padding:2rem 0}.title p{max-width:31ch;margin:0}figure{margin:0;background:var(--pool);border:.12rem solid var(--ink);border-radius:5rem 5rem 0 0;overflow:hidden}svg{display:block;width:100%}#sign{--board:var(--blue);--type:var(--paper)}#sign.gold{--board:var(--sun);--type:var(--ink)}#sign.ink{--board:var(--ink);--type:var(--pool)}#name{font-weight:600}form{display:grid;grid-template-columns:1.4fr 1fr 1fr auto;align-items:end;gap:1rem;padding:1.5rem 0}label{display:grid;gap:.45rem;min-width:0}input,button,select{min-width:0;width:100%;font:inherit;border:.1rem solid var(--ink);border-radius:.35rem;background:var(--paper);color:var(--ink);min-height:3rem;padding:.5rem}button{cursor:pointer;font-weight:600;background:var(--sun);padding-inline:1.45rem}button:hover{background:var(--pool)}:focus-visible{outline:.18rem solid var(--blue);outline-offset:.18rem}output{display:block;color:#37483d}section{border-top:.12rem solid;margin-top:3rem;padding:2rem 0;display:grid;grid-template-columns:1fr 2fr;gap:2rem}h2{font-size:2rem;line-height:1.1;margin:0;letter-spacing:-.04em}ol{margin:0;padding-left:1.4rem;max-width:60ch}li{margin-bottom:1rem}footer{border-top:.1rem solid}#reset{background:transparent;width:auto;font-weight:400;font-size:.95rem}
+@media(max-width:58rem){form{grid-template-columns:repeat(2,minmax(0,1fr))}figure{border-radius:2rem 2rem 0 0}}
+a{min-height:2.75rem}
+@media(max-width:34rem){form,section{grid-template-columns:minmax(0,1fr)}.title{padding:1rem 0}section{gap:1rem}figure svg{aspect-ratio:2.2}}
+@media print{body{background:white;print-color-adjust:exact}header,footer,form,section,output,#reset,.title{display:none}figure svg{aspect-ratio:auto}figure{border:0;border-radius:0}}
+</style></head><body id="top">
+<header><strong>Frontage</strong><nav><a href="#proof">Sign maker</a><a href="#guide">Hanging guide</a></nav></header>
+<main><div class="title"><h1>Give the shop a name.</h1><p>Choose the lettering and paint for your shop sign, then print a paper model.</p></div>
+<figure id="proof"><svg id="sign" viewBox="0 0 1200 390" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="description"><title id="description">Corner shop with a teal Orchard sign</title>
+<defs><pattern id="tiles" width="64" height="36" patternUnits="userSpaceOnUse"><rect width="64" height="36" fill="#fffdf5" stroke="#dedbd0"/></pattern><pattern id="stripe" width="80" height="50" patternUnits="userSpaceOnUse"><rect width="80" height="50" fill="#fffdf5"/><rect width="40" height="50" fill="#f4a72f"/></pattern></defs>
+<circle cx="1040" cy="79" r="60" fill="#f4a72f"/><path d="M0 140H260V370H0ZM972 185h228v185H972Z" fill="#f2efe5"/>
+<g stroke="#20241f" stroke-width="4" stroke-linejoin="round">
+<path d="M206 65V24H994V368H206Z" fill="url(#tiles)"/><path d="M192 34H1008V20H192Z" fill="#fffdf5"/>
+<rect x="230" y="48" width="740" height="136" rx="14" fill="var(--board)"/>
+<rect x="245" y="60" width="710" height="112" rx="8" stroke="var(--type)" stroke-width="2" fill="none"/>
+<text x="600" y="147" fill="var(--type)" stroke="none" font-size="94" text-anchor="middle" id="name">Orchard</text>
+<path d="M251 212H760V369H251ZM795 369V213H952V369Z" fill="#007e91"/><path d="M266 225H744V349H266ZM809 227H938V326H809Z" fill="#b9e8e7"/>
+<path d="M315 225l-49 49m145-49L287 349m358-124L521 349M910 227l-98 98" stroke="#fffdf5" stroke-width="12"/>
+<path d="M266 326H744M506 225V349M819 278v22"/><path d="M237 197H774L802 238H210Z" fill="url(#stripe)"/>
+<g fill="#f4a72f"><circle cx="400" cy="304" r="21"/><circle cx="443" cy="304" r="21"/><circle cx="421" cy="269" r="21"/></g>
+<path d="M562 325v-52h118v52Zm10-52v-18h98v18Z" fill="#f2efe5"/><path d="M0 370H1200"/>
+<g fill="#007e91"><path d="M113 370V293M1076 370V282"/><circle cx="113" cy="217" r="79"/><circle cx="1076" cy="217" r="71"/></g></g></svg></figure>
+<form id="controls"><label>Shop name<input id="copy" value="Orchard" maxlength="22" autocomplete="off"></label><label>Paint<select id="paint"><option value="teal">Lagoon</option><option value="gold">Apricot</option><option value="ink">Charcoal</option></select></label><label>Letter spacing<select id="space"><option value="0">Natural</option><option value="-3">Close</option><option value="8">Wide</option></select></label><button type="submit">Print proof</button></form>
+<div class="title"><output id="status" aria-live="polite">Orchard in Lagoon</output><button id="reset">Restore sample</button></div>
+<noscript>Enable JavaScript to personalise the name. The sample shop can be printed from your browser.</noscript>
+<section id="guide"><h2>Hang a paper street.</h2><ol><li>Choose a name that a passerby could read at a glance. Longer names shrink to fit the sign.</li><li>Open Print proof. Choose landscape, then fit the drawing to your paper. You can also save a PDF if your browser offers it.</li><li>Trim along the pavement, leaving the sky above the roof. Fold that margin back to make a hanging tab. Line up the pavements when you hang several shops.</li></ol></section></main>
+<footer>Frontage paper workshop<a href="#top">Back to the shop</a></footer>
+<script>
+const get=id=>document.getElementById(id),sign=get('sign'),nameplate=get('name');
+function proof(){
+ const text=get('copy').value.trim(),paint=get('paint').selectedOptions[0];
+ nameplate.textContent=text||'Open';sign.setAttribute('class',paint.value);
+ nameplate.setAttribute('font-size',94);
+ nameplate.setAttribute('letter-spacing',0);
+ const letters=nameplate.getComputedTextLength();
+ nameplate.setAttribute('letter-spacing',get('space').value);
+ const gaps=nameplate.getComputedTextLength()-letters;
+ const size=Math.floor(94*Math.min(1,(648-gaps)/Math.max(1,letters)));
+ nameplate.setAttribute('font-size',size);
+ nameplate.setAttribute('y',116+size*.33);
+ get('description').textContent=`Shop with ${nameplate.textContent} sign in ${paint.text}`;
+ get('status').textContent=text?`${text} in ${paint.text}`:'An empty sign reads Open.';
+}
+get('controls').oninput=proof;get('controls').onsubmit=e=>{e.preventDefault();window.print()};get('reset').onclick=()=>{get('controls').reset();proof()};document.fonts.ready.then(proof);
+</script></body></html>

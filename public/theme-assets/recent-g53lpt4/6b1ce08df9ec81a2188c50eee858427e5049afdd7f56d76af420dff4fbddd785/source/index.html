@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="One of nine discs is heavier. Choose which discs to weigh, compare the pans twice and make your pick."><title>Odd Weight | Find the heavier disc</title>
+  <link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head>
+<body id="top">
+<header><b>Odd Weight</b><button id="new">New puzzle</button></header>
+ <main><div class="intro"><h1>Find the heavier disc</h1><p>One of nine discs weighs more. Use the balance twice, then name that disc.</p></div>
+ <section><div id="balance"><div class="line"><h2>Balance</h2><span id="turn">0 of 2 used</span></div>
+ <svg viewBox="0 0 560 280" role="img" aria-label="Two hanging pans on a balance. Results appear below."><defs><pattern id="ticks" width="20" height="8" patternUnits="userSpaceOnUse"><path d="M1 0V8" stroke="#53535e" stroke-width="2"/></pattern></defs>
+ <rect x="20" y="244" width="520" height="8" fill="url(#ticks)"/>
+ <path d="M280 65L247 236H313Z" fill="#2a2a30" stroke="#676776" stroke-width="2"/><path d="M216 239H344" stroke="#aaaab8" stroke-width="7" stroke-linecap="round"/>
+ <path id="beam" d="M109 70H451" stroke="#f6f4f7" stroke-width="5" stroke-linecap="round"/><circle cx="280" cy="70" r="12" fill="#eac740" stroke="#09090b" stroke-width="4"/>
+ <g id="left" color="#cb63e7"><path d="M25 176L109 70L193 176Z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M24 176H194Q177 204 109 204Q41 204 24 176" fill="currentColor"/><circle cx="109" cy="70" r="6" fill="currentColor"/></g>
+ <g id="right" color="#49baff"><path d="M367 176L451 70L535 176Z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M366 176H536Q519 204 451 204Q383 204 366 176" fill="currentColor"/><circle cx="451" cy="70" r="6" fill="currentColor"/></g>
+ <g font-size="20" font-family="monospace" font-weight="bold" text-anchor="middle" fill="#f6f4f7"><text id="a" x="109" y="159"></text><text id="b" x="451" y="159"></text></g></svg>
+ <p id="status" role="status"></p><ol id="history" aria-label="Previous weighings"></ol></div>
+ <div id="deck"><h2>Place the discs</h2><p>Press a disc to cycle through bench, left pan and right pan.</p><div id="discs"></div>
+ <div class="line"><button id="empty">Empty pans</button><button id="weigh">Weigh discs</button></div></div></section>
+ <div id="guess"><label for="choice">Which disc is heavier?</label><select id="choice"></select><button id="submit">Check answer</button><strong id="result" role="status" tabindex="-1"></strong></div>
+ <details><summary>How to narrow it down</summary><p>Start with three discs on each side. If the pans balance, the heavy disc is on the bench. Otherwise it is in the lower pan. Take the three suspects and compare just two of them, one on each side. If they balance, the third is heavier.</p></details></main>
+<noscript>Enable JavaScript to use Odd Weight.</noscript>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lift Table | Scissor geometry</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+<header><strong>Lift Table</strong><a href="#triangle">Triangle rule</a></header>
+<main><section><div class="controls"><h1>Scissor lift</h1><p>Raise the angle of a 100 cm bar. Watch the base narrow.</p>
+<label for="angle">Bar angle <b id="degrees"></b></label><input type="range" min="10" max="75" id="angle" value="30">
+<label for="stages">Stages</label><select id="stages"><option value="1">Single</option><option value="2" selected>Double</option></select></div>
+<figure><svg viewBox="0 0 480 490" role="img" aria-labelledby="desc"><title id="desc">Crossed bars on a base</title><defs><g id="joint" stroke="var(--key)" fill="var(--paper)" stroke-width="2"><circle r="8"/><circle r="3" fill="var(--key)"/></g><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8L8 0" stroke="currentColor"/></pattern></defs>
+<path d="M220 12V433" stroke="var(--accent-2)" stroke-dasharray="12 5 2 5"/><path d="M65 423H375V438H65Z" fill="url(#hatch)" stroke="currentColor" stroke-width="2"/><g id="deck"><path d="M65-23H375V-9H65Z" fill="var(--panel)" stroke="currentColor" stroke-width="3"/><path d="M78-16H362" stroke="var(--accent-2)" stroke-dasharray="4 5"/></g>
+<g id="arms"></g><g fill="none" stroke="var(--accent-3)" stroke-width="2"><path id="rise"/><path id="span"/></g><g font-size="18" fill="var(--accent-3)" text-anchor="middle"><text id="vertical"></text><text id="horizontal" x="220" y="481"></text></g></svg></figure>
+<div class="measure"><div>Lift height<output id="height"></output></div><div>Base span<output id="width"></output></div></div></section>
+<article id="triangle"><h2>Triangle rule</h2><p>One bar forms the long side of a right triangle. Its height is 100 times the sine of the angle. Its span is 100 times the cosine. Stacking a second stage doubles the height.</p></article></main>
+</body>
+</html>

@@ -1,0 +1,31 @@
+:root { --paper:#07101b; --panel:#0d1b2b; --ink:#f5f5f3; --quiet:#acb5c7; --line:#415266; --key:#79d9ff; --on:#07101b;  }
+* { box-sizing:border-box }
+html { font:100%/1.55 Arial,Helvetica,sans-serif; background:var(--paper); color:var(--ink); color-scheme:dark }
+body,h1,h2,h3,p,figure,fieldset,dl,dd { margin:0 }
+button,select,input,textarea,a { color:inherit; font:inherit; min-height:2.875rem }
+button,label,a { display:inline-flex; align-items:center; gap:.625rem; min-height:2.875rem }
+button,a,select,input,label { cursor:pointer }
+button { justify-content:center }
+button:disabled { opacity:.55; cursor:default }
+a,button { text-underline-offset:.25rem }
+button:enabled:hover,a:hover { text-decoration:underline }
+:focus-visible { outline:.1875rem solid var(--key); outline-offset:.25rem }
+[hidden] { display:none }
+body { width:min(90%,90rem); margin:auto }
+header,article { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; padding:1.25rem 0; gap:1rem }
+header { border-bottom:.0625rem solid var(--line) }
+strong { font:1.5rem Georgia,serif }
+h1 { font:400 clamp(3rem,7.25vw,7.5rem)/1 Georgia,serif; letter-spacing:-.05em; margin:2rem 0 .875rem; text-align:center }
+p { max-width:38ch; font-size:1.125rem; color:var(--quiet) }
+main>p { margin:auto; text-align:center }
+section { display:grid; grid-template-columns:1fr 1.8fr 1fr; align-items:center; gap:3vw; margin:1.5rem 0 }
+h2 { font:400 1.5rem Georgia,serif }
+.origin { display:grid; grid-template-columns:100% }
+label { justify-content:space-between; margin-top:.75rem; color:var(--quiet) }
+b { color:var(--ink); font-weight:400; font-variant-numeric:tabular-nums }
+input { accent-color:var(--key); width:100%; margin:0 }
+svg { width:100%; display:block; max-height:33rem; background:radial-gradient(closest-side,var(--panel),transparent) }
+output { font:400 clamp(2.5rem,4.75vw,5rem)/1.07 Georgia,serif; color:var(--key); display:block; white-space:pre-line; margin:1rem 0 }
+button { border:.0625rem solid var(--key); border-radius:3rem; background:transparent; padding:.625rem 1.75rem; color:var(--key) }
+article { border-top:.0625rem solid var(--line); align-items:start; padding:2.25rem 0 }
+@media(max-width:52rem) { section { grid-template-columns:100%; gap:1rem } figure { grid-row:1 } svg { max-height:15rem } .result { display:grid; grid-template-columns:1fr auto; align-items:center } .result h2 { grid-column:1/-1 } output { margin:.5rem 0 } label { margin:0 } button { padding:.5rem .875rem } h1 { margin-top:1rem } }

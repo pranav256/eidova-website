@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Three Up | Cascade rehearsal</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header><b>Three Up</b><a href="#lesson">Cascade notes</a></header>
+<main><figure>
+  <svg viewBox="0 0 600 490" role="img" aria-labelledby="drawing"><title id="drawing">The right hand starts with balls one and three. The left holds ball two.</title>
+    <defs><g id="hand"><path d="M3 148L61 110Q78 83 112 85L190 75Q207 73 211 81Q213 91 181 101L151 108L219 110Q254 116 216 126L172 133Q140 159 84 148L20 187Z"/><path d="M75 124Q107 104 152 108M91 144Q113 126 143 124M31 130L58 162"/></g></defs>
+    <path class="guide" d="M36 238H564M300 25V456"/>
+    <use href="#hand" transform="translate(16 270)"/><use href="#hand" transform="translate(584 270) scale(-1 1)"/>
+    <path id="arc" d="M412 305Q278 -165 139 285M133 260L139 285L160 269"/>
+    <g class="ball"><circle r="35"/><text>1</text></g><g class="ball"><circle r="35"/><text>2</text></g><g class="ball"><circle r="35"/><text>3</text></g>
+    <text x="161" y="465">Left</text><text x="439" y="465">Right</text>
+  </svg>
+  <figcaption>Follow the dotted line across your body.</figcaption>
+</figure>
+<section><h1>Three-ball cascade</h1><p id="intro">Which hand throws next?</p>
+  <div id="track" aria-hidden="true"></div><p id="cue" role="status">Start with ball 1 in your right hand.</p>
+  <div class="choices"><button data-primary>Left hand</button><button>Right hand</button></div>
+  <button id="repeat">Start over</button>
+</section>
+<aside id="lesson"><h2>Cascade notes</h2><p>Hold two balls on the right and one on the left. Toss the first across. As it reaches its peak, throw the next ball from the other hand. The same three balls cross back in reverse directions.</p></aside></main>
+</body>
+</html>

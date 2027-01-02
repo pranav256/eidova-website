@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Lane Nine | Ten-pin scorekeeper</title>
+  <meta name="description" content="Keep score for one bowler over ten frames. Record pins, undo a roll and see when strikes and spares earn their bonuses.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><strong>Lane Nine</strong><a href="#card">Scorecard</a><a href="#rules">Scoring rules</a><button type="button" id="reset">New game</button></header>
+  <main>
+    <section id="lane">
+      <h1>Ten-pin bowling</h1><p class="intro">Choose how many pins fell on each roll.</p>
+      <div class="stage">
+        <div><h2 id="frame">Frame 1</h2><p id="roll">Roll 1</p></div>
+        <svg viewBox="0 0 500 275" role="img" aria-labelledby="standing">
+          <title id="standing">Ten pins standing</title>
+          <defs>
+            <g id="pin">
+              <path d="M-9 0Q-20-21-9-40Q-4-51-10-68C-17-95 17-95 10-68Q4-51 9-40Q20-21 9 0Z" fill="var(--ink)" stroke="var(--bg)" stroke-width="2"/>
+              <path d="M-8-60H8M-8-52H8" stroke="var(--action)" stroke-width="5"/>
+            </g>
+          </defs>
+          <path d="M86 109H414L496 275H4Z" fill="var(--track)"/>
+          <path d="M86 109L4 275M414 109L496 275" stroke="var(--action)" stroke-width="5"/>
+          <path d="M157 110L112 275M202 110L181 275M298 110L319 275M343 110L388 275" stroke="var(--violet)" stroke-width="2"/>
+          <g id="rack"><use href="#pin" x="145" y="121"/><use href="#pin" x="215" y="121"/><use href="#pin" x="285" y="121"/><use href="#pin" x="355" y="121"/><use href="#pin" x="180" y="157"/><use href="#pin" x="250" y="157"/><use href="#pin" x="320" y="157"/><use href="#pin" x="215" y="193"/><use href="#pin" x="285" y="193"/><use href="#pin" x="250" y="229"/></g>
+        </svg>
+        <div><h2 id="total">0</h2><p>Confirmed score</p></div>
+      </div>
+      <div id="pad" role="group" aria-label="Pins knocked down"></div>
+      <div class="status"><p id="prompt" role="status"></p><button type="button" data-action id="undo" disabled>Undo roll</button></div>
+    </section>
+    <section id="card"><h2>Scorecard</h2><ol></ol></section>
+    <section id="rules"><h2>Scoring rules</h2><p>A strike (X) earns ten plus your next two rolls. A spare (/) earns ten plus the next roll. A dash means no pins fell. Scores stay blank until all bonuses are known.</p><p>In frame ten a strike earns two extra rolls. A spare earns one. The display shows how many pins remain, without tracking their exact positions.</p><a href="#lane">Back to the lane</a></section>
+  </main>
+</body>
+</html>

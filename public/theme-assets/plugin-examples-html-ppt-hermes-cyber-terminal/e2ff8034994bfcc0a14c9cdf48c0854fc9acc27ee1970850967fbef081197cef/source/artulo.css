@@ -1,0 +1,26 @@
+.site-theme-frame[data-site-theme='plugin-examples-html-ppt-hermes-cyber-terminal'] {
+  --site-background:#0a0c10;--site-surface:#12141a;--site-ink:#e4e2d8;--site-muted:#a8a6ae;--site-rule:rgba(126,211,164,.32);--site-action:#7ed3a4;--site-action-ink:#0a0c10;
+  --site-font:'Geist',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;--site-display:'JetBrains Mono',SFMono-Regular,Menlo,monospace;
+  --signal:#64dfdf;--meter:#e9c58a;--site-section-gap:clamp(1.5rem,3vw,3rem);overflow-wrap:anywhere;
+}
+.site-theme-frame[data-site-theme='plugin-examples-html-ppt-hermes-cyber-terminal'][data-appearance=light]{--site-background:#f6f9f6;--site-surface:#e9f0ed;--site-ink:#12141a;--site-muted:#4e5b5b;--site-rule:#86a79a;--site-action:#155736;--site-action-ink:#fff;--signal:#096667;--meter:#815816}
+@media(prefers-color-scheme:light){.site-theme-frame[data-site-theme='plugin-examples-html-ppt-hermes-cyber-terminal'][data-appearance=system]{--site-background:#f6f9f6;--site-surface:#e9f0ed;--site-ink:#12141a;--site-muted:#4e5b5b;--site-rule:#86a79a;--site-action:#155736;--site-action-ink:#fff;--signal:#096667;--meter:#815816}}
+.site-theme-frame[data-site-theme='plugin-examples-html-ppt-hermes-cyber-terminal'] .site-theme-header{font-family:var(--site-display);border-bottom:.125rem solid var(--site-action)}
+.site-theme-frame[data-site-theme='plugin-examples-html-ppt-hermes-cyber-terminal'] .desktop-navigation a[aria-current=page]{color:var(--signal);text-decoration:underline;text-underline-offset:.35em}
+.site-theme-frame[data-site-theme='plugin-examples-html-ppt-hermes-cyber-terminal'] .site-theme-main{grid-template-columns:minmax(0,1fr);max-width:95rem;gap:var(--site-section-gap)}
+.site-theme-frame[data-site-theme='plugin-examples-html-ppt-hermes-cyber-terminal'] .site-theme-hero{max-width:none;border-block:.0625rem solid var(--site-rule);padding-block:1.25rem}
+.site-theme-frame[data-site-theme='plugin-examples-html-ppt-hermes-cyber-terminal'] h1{font-family:var(--site-font);font-size:clamp(2.4rem,5vw,5rem);letter-spacing:-.055em;line-height:1.04;max-width:21ch}
+.site-theme-frame[data-site-theme='plugin-examples-html-ppt-hermes-cyber-terminal'] .site-theme-primary::before{content:'';display:block;height:.9rem;border-bottom:.0625rem solid var(--site-rule);margin-bottom:1.5rem;background:repeating-linear-gradient(90deg,var(--site-rule) 0 .0625rem,transparent .0625rem 2.5%),repeating-linear-gradient(90deg,var(--meter) 0 .125rem,transparent .125rem 25%)}
+.site-theme-frame[data-site-theme='plugin-examples-html-ppt-hermes-cyber-terminal'] .site-theme-secondary{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1.6rem;align-items:start;padding:clamp(1rem,2.5vw,2.5rem);background:var(--site-surface);border-block:.0625rem solid var(--site-rule)}
+.site-theme-frame[data-site-theme='plugin-examples-html-ppt-hermes-cyber-terminal'] .site-theme-controls{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;font-family:var(--site-display)}
+.site-theme-frame[data-site-theme='plugin-examples-html-ppt-hermes-cyber-terminal'] .site-theme-button{border-radius:.25rem;font-family:var(--site-display)}
+.site-theme-frame[data-site-theme='plugin-examples-html-ppt-hermes-cyber-terminal'] .footer-top{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:1rem 2rem}
+.site-theme-frame[data-site-theme='plugin-examples-html-ppt-hermes-cyber-terminal'] .footer-statement{grid-column:1/-1;color:var(--signal);font:1.3rem var(--site-display)}
+@media(min-width:64rem){
+  .site-theme-frame[data-site-theme='plugin-examples-html-ppt-hermes-cyber-terminal'][data-layout=studio]{grid-template-columns:15rem minmax(0,1fr)}
+  .site-theme-frame[data-site-theme='plugin-examples-html-ppt-hermes-cyber-terminal'] .site-theme-header{border:0;border-right:.0625rem solid var(--site-rule);padding:1.5rem 1rem}
+  .site-theme-frame[data-site-theme='plugin-examples-html-ppt-hermes-cyber-terminal'] .site-theme-header .header-inner{gap:1.5rem;align-items:stretch}
+  .site-theme-frame[data-site-theme='plugin-examples-html-ppt-hermes-cyber-terminal'] .desktop-navigation{border-block:.0625rem solid var(--site-rule);padding-block:1rem}
+  .site-theme-frame[data-site-theme='plugin-examples-html-ppt-hermes-cyber-terminal'] .desktop-navigation a[aria-current=page]{color:var(--site-action-ink);text-decoration:none}
+  .site-theme-frame[data-site-theme='plugin-examples-html-ppt-hermes-cyber-terminal'][data-page=catalog] section[aria-label='Theme catalog']>ul>li{display:grid;grid-template-columns:minmax(10rem,.65fr) minmax(0,1.35fr);gap:1.5rem;align-items:center}
+}

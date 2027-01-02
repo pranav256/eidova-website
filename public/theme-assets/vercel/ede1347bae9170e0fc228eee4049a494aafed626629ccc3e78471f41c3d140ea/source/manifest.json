@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "id": "vercel",
+  "classification": "system",
+  "status": "implemented",
+  "title": "Vercel",
+  "concept": {
+    "name": "Slice Order",
+    "audience": "Computing students comparing scheduling policies",
+    "purpose": "Compare when three jobs finish on a single processor under two scheduling policies.",
+    "primaryAction": "Set the length of each job and a time slice, then run both schedules on the same timeline."
+  },
+  "design": {
+    "summary": "A white workspace groups the inputs above two processor traces. Blue marks the same job in each run.",
+    "composition": [
+      "The two traces share one time scale and a completion table. On phones each job keeps its own adjustment row.",
+      "The product uses a ruled engineering grid. A narrow setup column adjoins a larger wall, while a four-column catalog aligns to the same guides."
+    ],
+    "typography": {
+      "body": "Geist,\"Geist Sans\",-apple-system,\"Segoe UI\",Arial,sans-serif",
+      "display": "Geist,\"Geist Sans\",-apple-system,\"Segoe UI\",Arial,sans-serif"
+    },
+    "palette": {
+      "background": "#ffffff",
+      "ink": "#171717",
+      "surface": "#fafafa",
+      "muted": "#666666",
+      "rule": "#d8d8d8",
+      "action": "#171717",
+      "action-ink": "#ffffff"
+    },
+    "materials": [
+      "Shadow outlines",
+      "White graph paper",
+      "Blue time markers"
+    ],
+    "useCases": [
+      "Operating systems courses",
+      "Scheduling comparisons"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Slice Order · Share a processor"
+    }
+  ],
+  "files": [
+    "index.html",
+    "style.css",
+    "app.js",
+    "artulo.css",
+    "README.md",
+    "DESIGN.md",
+    "NOTICE.txt",
+    "fonts.css",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "licenses/fontsource-geist-LICENSE.txt",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "licenses/react-LICENSE.txt",
+    "original/tokens.css",
+    "licenses/original/LICENSE"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted original work)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "style.css",
+      "app.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/draft-baseline-vercel",
+        "license": "MIT",
+        "files": [
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "NOTICE.txt",
+          "THIRD_PARTY_NOTICES.txt"
+        ]
+      },
+      {
+        "source": "Open Design catalog Vercel design tokens",
+        "license": "Apache-2.0 label with supplied wording",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "licenses/original/LICENSE"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "https://github.com/rsms/inter",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "https://github.com/rsms/inter",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "https://github.com/rsms/inter",
+        "notice": "licenses/Inter-LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "NOTICE.txt",
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/fontsource-geist-LICENSE.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "licenses/original/LICENSE"
+    ],
+    "redistributionNotes": "Keep all supplied licenses and notices with the source. The bundled fonts retain their SIL Open Font License."
+  }
+}

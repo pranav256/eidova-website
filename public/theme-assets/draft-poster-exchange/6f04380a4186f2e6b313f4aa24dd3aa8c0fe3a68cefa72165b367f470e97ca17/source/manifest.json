@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-poster-exchange",
+  "title": "Artulo Poster Exchange",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {"name":"Three nights at the docks", "audience":"Print collectors and graphic design students", "purpose":"Compare three festival posters made for a fictional concert, market supper and cinema screening.", "primaryAction":"Browse editions and collect prints for the current visit."},
+  "design": {
+    "summary":"A graphic exhibition pairs an oversized poster with a small edition strip and an editable collection. A tide of lines, an orange label and pink film stock give each night its own visual identity.",
+    "composition":["The featured print fills the width between the issue number and its caption.","Three smaller ink studies give direct access to the editions.","A two-column collection lets visitors revisit and remove their selections.","Artulo uses a cobalt introduction over a preview strip and a catalog of prints with alternating registration colors."],
+    "typography":{"body":"Inter 400 and 500 for captions and controls","display":"Inter 600 in tightly stacked poster titles with individual rotations and sizes"},
+    "palette":{"paper":"#eceee8","ink":"#21291f","blue":"#1836c1","acid":"#d9ff76","stock":"#ede9d6","green":"#284e36","red":"#b83721","carbon":"#19191c","pink":"#f2a7d8"},
+    "materials":["Cobalt stock with line interference","A two-color fruit label on cream","Pink film perforations cut through black stock"],
+    "useCases":["Independent print exhibitions","Festival visual identities","Graphic design comparison collections"]
+  },
+  "entrypoint":"index.html",
+  "pages":[{"path":"index.html","title":"Poster Exchange | Three nights at the docks"}],
+  "files":["index.html","styles.css","script.js","artulo.css","README.md","DESIGN.md","LICENSE.txt","LICENSE","tokens.css","fonts.css","assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2","THIRD_PARTY_NOTICES.txt","licenses/Inter-LICENSE.txt","licenses/lucide-react-LICENSE.txt","licenses/react-dom-LICENSE.txt","licenses/react-LICENSE.txt","licenses/original/LICENSE"],
+  "siteTheme":{"layout":"atlas","css":"artulo.css","fonts":["assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2"]},
+  "documentation":{"setup":"README.md","design":"DESIGN.md"},
+  "provenance":{
+    "author":"Artulo contributors, AI-assisted original exhibition graphics and code",
+    "license":"MIT for original work, OFL-1.1 for Inter",
+    "authored":["index.html","styles.css","script.js","artulo.css","README.md","DESIGN.md"],
+    "upstream":[{"source":"content/artulo/design-templates/draft-poster-exchange","license":"MIT for Poster Exchange with original catalog terms retained separately","files":["tokens.css","fonts.css"],"notices":["LICENSE","THIRD_PARTY_NOTICES.txt","licenses/original/LICENSE","licenses/Inter-LICENSE.txt"],"note":"Both token blocks are extracted from theme-lab/kit/poster-exchange.css. The earlier guide cites Quartr Posters Web as a visual reference."}],
+    "assets":[
+      {"path":"assets/inter-latin-400-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt", "source": "draft-poster-exchange/assets/inter-latin-400-normal.woff2"},
+      {"path":"assets/inter-latin-500-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt", "source": "draft-poster-exchange/assets/inter-latin-500-normal.woff2"},
+      {"path":"assets/inter-latin-600-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt", "source": "draft-poster-exchange/assets/inter-latin-600-normal.woff2"}
+    ],
+    "retainedNotices":["LICENSE","LICENSE.txt","THIRD_PARTY_NOTICES.txt","licenses/Inter-LICENSE.txt","licenses/lucide-react-LICENSE.txt","licenses/react-dom-LICENSE.txt","licenses/react-LICENSE.txt","licenses/original/LICENSE"],
+    "redistributionNotes":"Keep the original MIT terms and notices with the supplied Inter assets. React and Lucide notices document the source preview. The inline vector prints and smaller ink studies are original to this exhibition."
+  }
+}

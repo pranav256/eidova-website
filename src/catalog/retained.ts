@@ -346,7 +346,7 @@ function retainedRecord(entry: Resource, kind: ThemeRecord['kind'], palette?: Pa
     kind,
     category: palette?.category ?? (kind === 'website' ? 'Website themes' : entry.category),
     resourceKind: entry.kind,
-    sourceUri: palette?.sourceUri ?? (registry ? `design://systems/${id}/design.md` : `design://eidova/${entry.kind}/${entry.id}`),
+    sourceUri: palette?.sourceUri ?? (registry ? `design://systems/${id}/design.md` : `design://artulo/${entry.kind}/${entry.id}`),
     sourceHref,
     ...(designGuideHref ? { designGuideHref } : {}),
     previewHref: palette?.sourcePreviewUrl ?? (entry.preview ? sourceHref + '&view=preview' : undefined),
@@ -381,7 +381,7 @@ export function getRetainedThemes(): ThemeRecord[] {
     .map(entry => retainedRecord(entry, 'website'));
 
   for (const [id, palette] of Object.entries(paletteRecords)) {
-    const sourceKey = palette.sourceUri?.replace('design://eidova/', '');
+    const sourceKey = palette.sourceUri?.replace('design://artulo/', '');
     const entry = resourceByKey.get(sourceKey ?? `design-systems/${id}`);
     const family = families.find(family => family.representative === id || family.variants.includes(id));
     const description = family?.description ?? `${palette.title} retains its ${palette.scheme} source palette, typography and component geometry.`;

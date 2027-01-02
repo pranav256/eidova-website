@@ -196,8 +196,8 @@ export function SiteThemeProvider({ initialTheme = defaultSiteTheme, initialAppe
   if (invalidLink && (!error || error === preferenceSaveFeedback)) feedback = 'This theme link is not valid. The default website design is available below.';
   if (appearanceFailed) feedback = 'This browser could not change the appearance. Your previous choice is still active. Try again.';
   return <SiteThemeContext.Provider value={{ theme, appearance, readiness, pending, error: feedback, selectionExplicit, applyTheme, resetTheme: () => applyTheme(defaultSiteTheme), setAppearance }}>
-    {theme.css && <link key={`${theme.css}:${assetGeneration}`} rel="stylesheet" href={theme.css} data-eidova-theme-asset={theme.id} onLoad={activeStylesLoaded} onError={() => activeAssetFailed('This design’s styles could not load. Reset the website design or try applying it again.')} />}
-    {fontPreloads.map(font => <link key={`${font}:${assetGeneration}`} rel="preload" as="font" href={font} crossOrigin="anonymous" data-eidova-theme-asset={theme.id} onError={() => activeAssetFailed('This design’s fonts could not load. Reset the website design or try applying it again.')} />)}
+    {theme.css && <link key={`${theme.css}:${assetGeneration}`} rel="stylesheet" href={theme.css} data-artulo-theme-asset={theme.id} onLoad={activeStylesLoaded} onError={() => activeAssetFailed('This design’s styles could not load. Reset the website design or try applying it again.')} />}
+    {fontPreloads.map(font => <link key={`${font}:${assetGeneration}`} rel="preload" as="font" href={font} crossOrigin="anonymous" data-artulo-theme-asset={theme.id} onError={() => activeAssetFailed('This design’s fonts could not load. Reset the website design or try applying it again.')} />)}
     {children}
   </SiteThemeContext.Provider>;
 }

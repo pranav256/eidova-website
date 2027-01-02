@@ -1,0 +1,59 @@
+* { box-sizing:border-box }
+body { line-height:1.55; padding:0 clamp(1rem,5vw,5rem) }
+header,main,footer { margin:auto; max-width:78rem }
+header,nav,footer { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap }
+header,footer { padding:1.3rem 0; font-size:.92rem }
+footer { border-top:.0625rem solid var(--border) }
+a { color:inherit; text-underline-offset:.25rem }
+a:not([hidden]) { display:inline-flex; align-items:center; min-height:2.75rem }
+a:hover { text-decoration-thickness:.15rem }
+.identity { display:flex; gap:.55rem; align-items:center; text-decoration:none; font-weight:600; font-size:1.05rem }
+.identity span { font-size:2rem; line-height:1 }
+nav { gap:1.8rem }
+:focus-visible { outline:.2rem solid var(--ring); outline-offset:.25rem }
+#programme { background:var(--ah-machine); border:.0625rem solid var(--border); box-shadow:inset 0 .12rem var(--ah-rim),var(--ah-shadow); padding:clamp(1rem,3.5vw,3.5rem); border-radius:2rem; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); align-items:center; gap:clamp(1rem,4vw,4rem) }
+.dial { text-align:center; padding:1rem 0 }
+svg { display:block; width:100%; max-width:32rem; margin:auto; filter:drop-shadow(0 .6rem .5rem #17221f38) }
+.dial-label,.eyebrow { font-size:.875rem; font-weight:600; font-variant-numeric:tabular-nums }
+.dial-label { display:inline-block; margin:1.5rem 0 0; border-radius:2rem; padding:.5rem 1.2rem; color:var(--primary-foreground); background:var(--primary) }
+h1,h2,p { margin:0 }
+h1 { font-size:clamp(2.6rem,5.1vw,5rem); line-height:1.12; letter-spacing:-.065em; margin:.55rem 0 .8rem; font-weight:600 }
+h2 { font-size:clamp(1.5rem,3vw,2.25rem); letter-spacing:-.045em; font-weight:600 }
+.schedule p { max-width:44ch }
+form { margin-top:1.4rem }
+fieldset { border:0; min-width:0; margin:0 0 .9rem; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(12rem,100%),1fr)); gap:.55rem }
+legend { font-weight:600; padding:0 0 .35rem; font-variant-numeric:tabular-nums }
+legend span { font-size:.88rem; margin-left:.6rem; font-weight:400 }
+label { display:grid; grid-template-columns:auto minmax(0,1fr); align-items:center; padding:.6rem .8rem; gap:0 .65rem; font-size:.95rem; font-weight:500; background:var(--ah-metal); border:.0625rem solid var(--border); border-radius:var(--radius); box-shadow:inset 0 .08rem var(--ah-rim); cursor:pointer }
+label:has(input:checked) { background:var(--ah-paper); color:var(--ah-ink); border-color:var(--ring); box-shadow:inset 0 0 0 .07rem var(--ring) }
+label:has(input:focus-visible) { outline:.18rem solid var(--ring); outline-offset:.13rem }
+input { grid-row:span 2; margin:0; width:1.1rem; height:1.1rem; accent-color:#314e25 }
+small { font-weight:400; font-size:.81rem }
+button { width:100%; background:var(--primary); color:var(--primary-foreground); font:inherit; font-weight:600; border-radius:var(--radius); border:0; padding:.9rem; cursor:pointer }
+button:hover { text-decoration:underline; text-underline-offset:.2em }
+#pass { background:var(--ah-paper); color:var(--ah-ink); box-shadow:var(--ah-shadow); margin:2rem auto; max-width:70rem; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) auto; gap:1rem; align-items:center; padding:0 2rem; scroll-margin:2rem }
+#pass>div,#route { margin:0; padding:1.6rem 0 }
+#status { color:var(--ah-paper-muted); font-size:.9rem }
+#route { list-style:none; line-height:2; font-size:.92rem }
+#route strong { font-variant-numeric:tabular-nums; margin-right:.4rem }
+#pass .stub { display:grid; align-content:center; gap:1rem; align-self:stretch; padding-left:1.6rem; border-left:.12rem dashed var(--border) }
+#save { font-weight:600 }
+#visit { margin:4rem auto; max-width:52rem }
+details { border-bottom:.0625rem solid var(--border) }
+summary { padding:1.25rem 0; cursor:pointer; font-weight:500 }
+details p { padding:0 0 1.5rem; max-width:67ch }
+@media (max-width:58rem) {
+  #programme { grid-template-columns:100%; gap:.5rem; border-radius:1.2rem }
+  #programme button { border-radius:.2rem }
+  .dial { display:flex; flex-direction:column; align-items:center; padding:0 }
+  svg { width:min(58vw,18rem) }
+  .dial-label { margin:.5rem auto 1rem; font-size:.7rem }
+  #pass { grid-template-columns:100%; padding:1rem 1.25rem; gap:0 }
+  #pass .stub { border-left:0; border-top:.12rem dashed var(--border); padding:.9rem 0 }
+  #pass>div,#route { padding:.8rem 0 }
+  #route:empty { display:none }
+}
+@media(prefers-color-scheme:dark){
+  body.theme-kit[data-design='after-hours-pass']:not([data-mode]) { --background:#141714; --foreground:#f0f2e4; --primary:#dfdfac; --primary-foreground:#292d20; --ah-machine:linear-gradient(#454e3e,#222b1c); --ah-metal:linear-gradient(#59634d,#343e2b); --ah-rim:#dce7cb2e; --ring:#e1e8b6; color-scheme:dark }
+  #pass :focus-visible { outline-color:#314e25 }
+}

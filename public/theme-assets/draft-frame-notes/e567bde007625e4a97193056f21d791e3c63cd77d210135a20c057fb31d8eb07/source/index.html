@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sight Pair | Survey triangulation</title>
+  <link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head><body id="top">
+<header><strong>Sight Pair</strong><a href="#notes">Field notes</a></header>
+<main><h1>Find the field marker</h1><p>Turn the sights at A and B. Get the dot within one metre of the ring’s centre.</p>
+<div class="spread"><figure><svg viewBox="0 0 480 430" role="img" aria-labelledby="plan"><title id="plan">Survey plan with a 100 metre baseline. The field book lists both positions.</title>
+  <defs><pattern id="paper" width="36" height="36" x="60" y="22" patternUnits="userSpaceOnUse"><path d="M0 36V0H36" fill="none" stroke="var(--fn-grid)" stroke-width="2"/></pattern></defs>
+  <rect width="480" height="430" fill="url(#paper)"/>
+  <g stroke="currentColor" fill="none"><path d="M26 71V29L19 42M26 29L33 42M60 346H420M60 366V384M420 366V384M60 375H183M297 375H420" stroke-width="2"/>
+  <path id="rays" stroke-width="3"/><path id="drop" stroke-dasharray="5 6" stroke-width="1.5"/>
+  <circle id="goal" r="17" stroke-width="3" stroke-dasharray="6 5"/>
+  <path d="M44 346H76M60 330V362M404 346H436M420 330V362" stroke-width="4"/>
+  </g>
+  <g fill="currentColor" font-family="var(--mono)" font-size="23" text-anchor="middle"><text x="26" y="99">N</text><text x="29" y="354">A</text><text x="450" y="354">B</text><text x="240" y="383">100 m</text><circle id="mark" r="7"/></g>
+</svg><figcaption>Field plan. Each square is 10 metres wide.</figcaption></figure>
+<section aria-label="Field book"><label for="target">Field marker</label><select id="target"><option>Orchard gate</option><option>Water tower</option><option>Willow post</option></select>
+<p id="aim"></p><div class="sight"><label for="a">Angle at A</label><span id="alpha"></span></div><input id="a" type="range" min="15" max="60" value="35">
+<div class="sight"><label for="b">Angle at B</label><span id="beta"></span></div><input id="b" type="range" min="15" max="60" value="55">
+<div role="status"><h2>Intersection</h2><p id="reading"></p><p id="result"></p></div><button>Reset sights</button></section></div>
+<article id="notes"><h2>Field notes</h2><p>Station A is the origin. B lies 100 metres east of A. At A, measure the angle north from east. At B, measure north from west. The two lines meet at the dot.</p><p>Equal angles place the dot halfway across the field. Increase both angles to move it north. Get within one metre of the marker to finish a survey.</p></article></main>
+<noscript>Enable JavaScript to use Sight Pair.</noscript>
+<footer><a href="#top">Back to top</a><a href="NOTICE.txt">Credits</a></footer>
+</body></html>

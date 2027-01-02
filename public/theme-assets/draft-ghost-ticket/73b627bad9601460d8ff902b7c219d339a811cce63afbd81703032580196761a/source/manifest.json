@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-ghost-ticket",
+  "title": "Artulo Ghost Ticket · Fern Fair",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Fern Fair",
+    "audience": "Garden club volunteers rehearsing a fair",
+    "purpose": "Rehearse a raffle with twenty numbered stubs and no repeat winners.",
+    "primaryAction": "Draw a stub for each plant."
+  },
+  "design": {
+    "summary": "The winner appears on a tear-off slip beside a botanical cutting. Ruled lines below hold the draw history.",
+    "composition": [
+      "Ticket across the middle of the page",
+      "Prize record in a ruled list",
+      "Artulo pairs a perforated preview panel with an inset notes column"
+    ],
+    "typography": {
+      "body": "Inter, Arial, sans-serif",
+      "display": "Inter labels with large tabular ticket numbers"
+    },
+    "palette": {
+      "paper": "#f4f5ed",
+      "ink": "#233e33",
+      "stock": "#fdfdf7",
+      "pine": "#315d4b",
+      "tint": "#dce8d9"
+    },
+    "materials": [
+      "Cream ticket stock",
+      "Die-cut holes",
+      "Pine ink"
+    ],
+    "useCases": [
+      "Club events",
+      "Probability demonstrations"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Fern Fair | Garden club prize draw"
+    }
+  ],
+  "files": [
+    "index.html",
+    "style.css",
+    "main.js",
+    "artulo.css",
+    "DESIGN.md",
+    "SETUP.md",
+    "LICENSE.txt",
+    "fonts.css",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "retained/LICENSE",
+    "retained/THIRD_PARTY_NOTICES.txt",
+    "retained/licenses/Inter-LICENSE.txt",
+    "retained/licenses/lucide-react-LICENSE.txt",
+    "retained/licenses/original/LICENSE",
+    "retained/licenses/react-LICENSE.txt",
+    "retained/licenses/react-dom-LICENSE.txt"
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "style.css",
+      "main.js",
+      "artulo.css",
+      "DESIGN.md",
+      "SETUP.md",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/draft-ghost-ticket",
+        "license": "MIT",
+        "files": [
+          "fonts.css"
+        ],
+        "notices": [
+          "retained/LICENSE",
+          "retained/THIRD_PARTY_NOTICES.txt",
+          "retained/licenses/Inter-LICENSE.txt",
+          "retained/licenses/lucide-react-LICENSE.txt",
+          "retained/licenses/original/LICENSE",
+          "retained/licenses/react-LICENSE.txt",
+          "retained/licenses/react-dom-LICENSE.txt"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "retained/licenses/Inter-LICENSE.txt", "source": "draft-ghost-ticket/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "retained/licenses/Inter-LICENSE.txt", "source": "draft-ghost-ticket/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "retained/licenses/Inter-LICENSE.txt", "source": "draft-ghost-ticket/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "retained/LICENSE",
+      "retained/THIRD_PARTY_NOTICES.txt",
+      "retained/licenses/Inter-LICENSE.txt",
+      "retained/licenses/lucide-react-LICENSE.txt",
+      "retained/licenses/original/LICENSE",
+      "retained/licenses/react-LICENSE.txt",
+      "retained/licenses/react-dom-LICENSE.txt"
+    ],
+    "redistributionNotes": "Keep the license and all accompanying notices with Fern Fair. Original illustrations are part of the page source."
+  }
+}

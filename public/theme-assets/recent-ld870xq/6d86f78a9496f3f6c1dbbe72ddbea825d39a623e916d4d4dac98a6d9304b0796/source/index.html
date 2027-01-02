@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Snow Forms | The Winter Cabinet</title>
+  <meta name="description" content="Compare three illustrated snow crystals, separate their six arms and read field notes on hexagonal growth.">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="exhibit.js"></script>
+</head>
+<body id="top">
+  <header><a href="#top" class="mark"><svg aria-hidden="true" width="28" height="32" viewBox="0 0 28 32"><path fill="currentColor" fill-rule="evenodd" d="M14 0L28 8V24L14 32L0 24V8ZM14 4L4 10V22L14 28L24 22V10ZM14 10L19 13V19L14 22L9 19V13Z"/></svg>The Winter Cabinet</a><a href="#notes">Field notes</a></header>
+  <main>
+    <section class="exhibit" aria-labelledby="heading">
+      <h1 id="heading">Snow forms</h1>
+      <p>Pull apart a snow crystal to see its sixfold symmetry.</p>
+      <div class="bench">
+        <fieldset>
+          <legend>Choose a crystal</legend>
+          <label><input type="radio" name="sample" value="fern" checked>Fern</label>
+          <label><input type="radio" name="sample" value="plate">Plate</label>
+          <label><input type="radio" name="sample" value="star">Star</label>
+        </fieldset>
+        <figure>
+          <svg id="crystal" viewBox="-260 -254 520 508" aria-labelledby="description" role="img">
+            <title id="description">Six fernlike arms around a common centre</title>
+            <defs>
+              <linearGradient id="metal" x2="1" y2=".23"><stop stop-color="#3f5059"/><stop offset=".29" stop-color="#effaff"/><stop offset=".47" stop-color="#8398a1"/><stop offset=".52" stop-color="#fff"/><stop offset=".78" stop-color="#9dafb9"/><stop offset="1" stop-color="#30373a"/></linearGradient>
+              <linearGradient id="shine" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#e5f7ff"/><stop offset=".26" stop-color="#63727b"/><stop offset=".72" stop-color="#c6d4db"/><stop offset="1" stop-color="#26323a"/></linearGradient>
+              <path id="leaf" d="M0 0L32-38L47-42L44-30Z" fill="url(#metal)" stroke="#b5c6d3" stroke-width=".8"/>
+              <g id="bough">
+                <use href="#leaf" y="-101"/><use href="#leaf" transform="translate(0 -128) scale(.68)"/>
+                <use href="#leaf" transform="translate(0 -149) scale(.47)"/>
+                <path d="M3-58L52-103L55-129L61-112L76-117L72-101L45-88L5-45ZM21-74L31-107L36-109L35-87ZM35-78L63-85L59-78L30-68Z" fill="url(#shine)" stroke="#d8e9ef" stroke-width=".8"/>
+                <path d="M8-55L71-110M5-103L44-39V-40" fill="none" stroke="#eefaff" stroke-width="1"/>
+              </g>
+              <g id="fern">
+                <use href="#bough"/><use href="#bough" transform="scale(-1 1)"/>
+                <path d="M0 0L-10-56L-5-169L0-191L6-169L10-56Z" fill="url(#metal)" stroke="#e2f3ff"/>
+                <path d="M0 0L-25-46L0-76L25-46Z" fill="url(#shine)" stroke="#ccdde6"/><path d="M0-15L-16-45L0-65L16-45Z" fill="none" stroke="#e9fdff"/>
+                <path d="M0-189V0" stroke="#e5f7ff"/>
+              </g>
+              <g id="plate">
+                <path d="M0 0L-87-151L87-151Z" fill="url(#shine)" stroke="#dce4e8"/>
+                <path d="M0 0L87-151L0-125L-87-151Z" fill="url(#metal)" opacity=".7"/>
+                <path d="M-81-141H81L0-10ZM-68-118H68L0-25ZM-46-80H46L0-3ZM-36-62H36L0-17Z" fill="none" stroke="#fff" stroke-opacity=".7"/>
+                <path d="M0-124L-18-151H18Z" fill="#e8f2fa"/>
+              </g>
+              <g id="star">
+                <path d="M0 0L-40-69L-14-149L0-190L14-149L40-69Z" fill="url(#metal)" stroke="#dce4e8"/>
+                <path d="M0-184L-28-74L0-29L28-74Z" fill="url(#shine)" stroke="#ebf3fb"/>
+                <path d="M0-2L-40-69L0-29L40-69Z" fill="#5e717e"/><path d="M0-36V-180M-30-74H30L0-38ZM-17-99L0-138L17-99Z" fill="none" stroke="#fcfeff"/>
+              </g>
+            </defs>
+            <g fill="none" stroke="#899ca6" stroke-opacity=".43"><circle r="236" stroke-dasharray="1 8.27"/><circle r="223" stroke-width=".55"/><path d="M-249 0h35M214 0h35M0-249v35M0 214v35"/></g>
+            <g class="rays">
+              <g><use href="#fern"/></g><g transform="rotate(60)"><use href="#fern"/></g>
+              <g transform="rotate(120)"><use href="#fern"/></g><g transform="rotate(180)"><use href="#fern"/></g>
+              <g transform="rotate(240)"><use href="#fern"/></g><g transform="rotate(300)"><use href="#fern"/></g>
+            </g>
+          </svg>
+          <figcaption><button type="button" aria-controls="crystal" id="split">Separate the arms</button></figcaption>
+        </figure>
+        <div class="caption" aria-live="polite">
+          <h2 id="name">Fern</h2>
+          <p id="observation">Look for tiny branches growing from larger ones. The same fork repeats as you move toward the tip.</p>
+        </div>
+      </div>
+    </section>
+    <section id="notes">
+      <h2>Field notes</h2>
+      <div><h3>Why six?</h3><p>Water molecules in ordinary ice arrange themselves in a hexagonal lattice. This structure gives a snow crystal six equivalent directions to grow.</p></div>
+      <div><h3>What changes the outline?</h3><p>As a crystal drifts through a cloud, temperature and available water vapour change how its edges grow. The conditions each arm encounters are similar, so their patterns often echo each other.</p></div>
+      <div><h3>What am I seeing?</h3><p>These illustrations repeat one sector six times. Separating the pieces helps you compare the shapes. Under a real microscope you would find small differences between the arms.</p></div>
+    </section>
+  </main>
+  <footer><span>The Winter Cabinet</span><a href="#top">Back to the crystals</a></footer>
+</body>
+</html>

@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-cursor",
+  "title": "Artulo Cursor",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Slate Room",
+    "audience": "Film students aligning sound with picture",
+    "purpose": "Line up the sound of a clapperboard with the frame where it closes in three film takes.",
+    "primaryAction": "Shift the sound until the orange peak sits on the picture mark."
+  },
+  "design": {
+    "summary": "A black and ivory film slate sits above a strip of recorded sound. An orange line marks the clap.",
+    "composition": [
+      "An editor’s bench pairs the picture and sound diagram with a frame control. The sync sheet below keeps each correction in frames.",
+      "Artulo places a quiet navigation column beside a large feature with a compact caption. Three equal tracks run through the catalog and footer. The guide has its own horizontal index."
+    ],
+    "typography": {
+      "body": "Inter labels the editing controls.",
+      "display": "Large tabular readings show the frame shift and cue positions."
+    },
+    "palette": {
+      "background": "#f2f1ed",
+      "surface": "#fafafa",
+      "ink": "#26251e",
+      "muted": "#57564e",
+      "rule": "#797970",
+      "action": "#26251e",
+      "action-ink": "#ffffff"
+    },
+    "materials": [
+      "Ivory leader",
+      "Orange cue",
+      "Charcoal slate"
+    ],
+    "useCases": [
+      "Film editing",
+      "Audio workshops",
+      "Media classrooms"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Slate Room | Sound synchronization"
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original Slate Room graphics, interaction, writing and website adapter",
+    "license": "MIT for the new work. Bundled fonts use OFL-1.1.",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "app.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/draft-baseline-cursor",
+        "license": "MIT adaptation with retained Apache-2.0 catalog notice.",
+        "files": [
+          "original/tokens.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "licenses/original/LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Reference declarations from original/tokens.css preserved separately. The active sheet names accessible companion colours."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-baseline-cursor/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-baseline-cursor/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-baseline-cursor/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep all licenses, font notices and attribution. The original drawings are embedded locally."
+  },
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 781,
+      "sha256": "13752f36bff73afbb18be72241c6d4ea365795190a2acd90180279e503bc5059",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 600,
+      "sha256": "3c88405c3385f7018bac0361c79643f9d88deec062fc5337e707d2673777da5e",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 786,
+      "sha256": "8aa2535b39bc588f2f68f67ddfa8cc14c2611d880eef3b474dae08dc546160cd",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "app.js",
+      "bytes": 2385,
+      "sha256": "cded2e5a6f36c4b494eada5ab9eecc7dfb8026378e5603b943c1fe9e5ff53c49",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 3421,
+      "sha256": "f7b2690dcc1f4d08ba9fe7b27d64b13106fd12f95987182d0e8ba634ed661ea5",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "assets/inter-latin-400-normal.woff2",
+      "bytes": 23664,
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-500-normal.woff2",
+      "bytes": 24272,
+      "sha256": "f3779f1efccc4bdcdf9c0a02ab95bf6bd092ed09c48c08cedc725889edd1d19f",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-600-normal.woff2",
+      "bytes": 24452,
+      "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "fonts.css",
+      "bytes": 578,
+      "sha256": "2291d6113784959a00f858197dd0ee1b8de147e7396f8507f59385c746576a18",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 4342,
+      "sha256": "7234012e4b57551769cca7da5e403fb319bfbc2620607c82dfe7a2f273e0b00a",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/Inter-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/lucide-react-LICENSE.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-dom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 4576,
+      "sha256": "b1e310ad7ff8357fa5e06c434592cf0a9ed69a15c44da73c3053d310a6e2e582",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 13017,
+      "sha256": "6dac6685f91e0dbb262f3fe697442ebaf0bc86c6a8adc7a4915981f7cb3d94aa",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 3637,
+      "sha256": "83bb7c42edcf41ecb700c03448b0ca9a1fbdddf6e2b0fc8d88b0798c6abeb4b3",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "revision": "259ba4ecb272e41ea2489c24e433f0ab2fee484381b207eaadd72eb9b2765581",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 94123,
+    "sha256": "9ae097b47d20c58f5b0bc011cbefe19d1227f44722d635a47d5f4700f7de21c3",
+    "mimeType": "application/gzip"
+  }
+}

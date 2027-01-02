@@ -1,0 +1,39 @@
+/* Hallmark · theme: Security Layers · shape: technical plate · nav: drawing index · footer: register · signature: terraced proof wall */
+/* Critique: use the three-level rhythm on the Home wall while leaving individual catalog cards aligned. */
+.site-theme-frame[data-site-theme='recent-t0cseav']{
+  --site-background:#eef2f9;--site-surface:#fcfdff;--site-ink:#17191b;--site-muted:#494e60;--site-rule:#b4bacb;--site-action:#243fae;--site-action-ink:#fff;--tray-accent:#4e6ef2;
+  --site-font:Arial,Helvetica,sans-serif;--site-display:Georgia,serif;--tray-mono:'Courier New',monospace;--site-gutter:clamp(1.2rem,6vw,6rem);--site-section-gap:clamp(2rem,5vw,5rem);
+  --background:var(--site-background);--foreground:var(--site-ink);--card:var(--site-surface);--card-foreground:var(--site-ink);--muted:var(--site-background);--muted-foreground:var(--site-muted);--border:var(--site-rule);--primary:var(--site-action);--primary-foreground:var(--site-action-ink);--ring:var(--site-action);--font-sans:var(--site-font);--font-display:var(--site-display);
+  background:var(--site-background);color:var(--site-ink);font:1rem/1.5 var(--site-font);overflow-wrap:anywhere;color-scheme:light
+}
+.site-theme-frame[data-site-theme='recent-t0cseav'][data-appearance='dark']{--site-background:#10182c;--site-surface:#182342;--site-ink:#eef2f9;--site-muted:#c2cbe0;--site-rule:#627197;--site-action:#becaff;--site-action-ink:#17191b;--tray-accent:#93a9ff;color-scheme:dark}
+@media(prefers-color-scheme:dark){.site-theme-frame[data-site-theme='recent-t0cseav'][data-appearance='system']{--site-background:#10182c;--site-surface:#182342;--site-ink:#eef2f9;--site-muted:#c2cbe0;--site-rule:#627197;--site-action:#becaff;--site-action-ink:#17191b;--tray-accent:#93a9ff;color-scheme:dark}}
+.site-theme-frame[data-site-theme='recent-t0cseav']{
+  & :focus-visible{outline:.18rem solid var(--site-action);outline-offset:.25rem}
+  & .site-theme-main{max-width:100rem;grid-template-columns:minmax(0,1fr)}
+  & .site-theme-main h1{font:400 clamp(2.8rem,7vw,5.625rem)/1.03 var(--site-display);letter-spacing:-.055em;max-width:21ch}
+  & .site-theme-main h2{font:400 clamp(2rem,4vw,3.6rem)/1.07 var(--site-display);letter-spacing:-.04em}
+  & .site-theme-controls{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-block:.0625rem solid var(--site-rule)}
+  & :is(.site-theme-controls label,.footer-meta,.docs-navigation,.site-eyebrow){font-family:var(--tray-mono)}
+  & .home-hero{display:grid;grid-template-columns:minmax(0,1fr);justify-items:start;text-align:left;min-height:auto;gap:2rem;padding:0}
+  & .home-hero-copy{max-width:none;width:100%}
+  & .theme-wall{width:100%;height:clamp(15rem,26vw,26rem);margin:0;border-block:.0625rem solid var(--site-rule)}
+  & .theme-wall-track img{border:.45rem solid var(--site-surface);border-radius:0;box-shadow:0 .38rem 0 var(--tray-accent)}
+  & [aria-label='Theme catalog']>ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:1.6rem}
+  & [aria-label='Theme catalog']>ul>li{min-width:0;padding:1.2rem;background:var(--site-surface);border-top:.16rem solid var(--tray-accent)}
+  & .site-theme-secondary{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,23rem),1fr));gap:2rem;border-top:.0625rem solid var(--site-rule);padding-top:2rem}
+  & .docs-layout{grid-template-columns:minmax(0,1fr);display:grid;gap:2.5rem}
+  & .docs-navigation{position:static;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));max-height:none;gap:1rem;border-block:.0625rem solid var(--site-rule);padding-block:1.2rem}
+  & .footer-top{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:2rem}
+  & .footer-statement{font:400 2.4rem/1.13 var(--site-display);max-width:19ch}
+  @media(min-width:68rem){
+    & .header-inner{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:1rem;align-items:center}
+    & .desktop-navigation{margin-inline:auto;gap:2rem}
+    & .home-hero-copy{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:1rem 3rem;align-items:center}
+    & .home-hero-copy h1{grid-row:1/span 3}
+    & .theme-wall-column:nth-child(2){translate:0 2.5rem}
+    &:is([data-page='detail'],[data-page='setup']) .site-theme-main:has(.site-theme-secondary){grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);align-items:start}
+    &:is([data-page='detail'],[data-page='setup']) .site-theme-hero{grid-column:1/-1}
+  }
+  @media(prefers-reduced-motion:reduce){& .theme-wall-track{animation:none}}
+}

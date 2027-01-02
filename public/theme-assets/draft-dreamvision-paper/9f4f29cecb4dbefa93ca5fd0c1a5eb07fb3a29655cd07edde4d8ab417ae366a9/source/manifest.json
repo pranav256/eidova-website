@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-dreamvision-paper",
+  "title": "Artulo Dreamvision · Paper Signal",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Reed & Coil",
+    "audience": "School groups visiting an ancient history collection",
+    "purpose": "Learn three signs used to write numbers in ancient Egypt by adding strokes, heel bones and rope coils.",
+    "primaryAction": "Write a prompted number with the three signs and check the total."
+  },
+  "design": {
+    "summary": "Brass line drawings of three ancient number signs form a museum teaching sheet. Arrange the signs to write a number and check its value.",
+    "composition": [
+      "A large serif question sits beside an inscription space. A numbered key with individual sign controls runs below it. Reading notes explain how repeated signs add together.",
+      "The host has a two-level masthead and a broad text column with narrow marginal notes. Catalog entries pair a numbered gutter with a single large print. Guides put the contents below the introduction and above a narrow reading measure."
+    ],
+    "typography": {
+      "body": "Inter gives the key a compact, even rhythm.",
+      "display": "Georgia sets the museum titles, prompts and totals."
+    },
+    "palette": {
+      "background": "#f5f4f1",
+      "surface": "#ffffff",
+      "ink": "#242421",
+      "muted": "#5c5b55",
+      "rule": "#847f72",
+      "action": "#705a35",
+      "action-ink": "#ffffff"
+    },
+    "materials": [
+      "Ivory sheet",
+      "Brass engraving",
+      "Fine rules"
+    ],
+    "useCases": [
+      "Museum learning",
+      "Ancient history",
+      "Arithmetic lessons"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Reed & Coil | Egyptian numbers"
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original Reed & Coil graphics, interaction, writing and website adapter",
+    "license": "MIT for the new work. Bundled fonts use OFL-1.1.",
+    "authored": [
+      "index.html",
+      "app.js",
+      "styles.css",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/draft-dreamvision-paper",
+        "license": "MIT adaptation. Apache-2.0 catalog notice retained.",
+        "files": [
+          "original/tokens.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "licenses/original/LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Reference declarations from theme-lab/kit/dreamvision-paper.css preserved separately. The active sheet names the retained colours and accessible companion values."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-dreamvision-paper/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-dreamvision-paper/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-dreamvision-paper/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep the included license and notices. All illustrations are original and embedded locally."
+  },
+  "files": [
+    "original/tokens.css",
+    "LICENSE",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-dom-LICENSE.txt",
+    "licenses/react-LICENSE.txt",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "fonts.css",
+    "index.html",
+    "styles.css",
+    "app.js",
+    "artulo.css",
+    "README.md",
+    "DESIGN.md"
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-folio-sheets",
+  "title": "Artulo Folio Sheets",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Half Sheet",
+    "audience": "Paper workshop learners exploring dimensions and folded layers",
+    "purpose": "Reason through cuts and folds to meet a paper-piece brief",
+    "primaryAction": "Choose operations, inspect dimensions and layers, then check the resulting piece"
+  },
+  "design": {
+    "summary": "A retained paper rectangle sits beside an ordered cut-and-fold workshop, with exact dimensions, layer counts and a readable sequence.",
+    "composition": [
+      "Native operation controls sit left of a proportional paper outline; the sequence and measuring notes follow.",
+      "Artulo opens with a full-width introduction, followed by the collection and directory. The catalog arranges numbered sheets in four columns. The manual lists topics above a single reading column."
+    ],
+    "typography": {
+      "body": "Inter labels the edges of the diagram.",
+      "display": "Inter headings pair with tabular measurements and layer counts."
+    },
+    "palette": {
+      "background": "#f5f4ef",
+      "surface": "#faf9f5",
+      "ink": "#181a19",
+      "muted": "#565952",
+      "rule": "#787d70",
+      "action": "#202321",
+      "action-ink": "#faf9f5"
+    },
+    "materials": [
+      "Uncoated white paper",
+      "Cut marks",
+      "Sage registration tint"
+    ],
+    "useCases": [
+      "Print workshops",
+      "Book arts",
+      "School stationery"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Half Sheet | Cut or fold?"
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original Half Sheet graphics, interaction, writing and website adapter",
+    "license": "MIT for the new work. Bundled fonts use OFL-1.1.",
+    "authored": [
+      "index.html",
+      "app.js",
+      "styles.css",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/draft-folio-sheets",
+        "license": "MIT adaptation. Apache-2.0 catalog notice retained.",
+        "files": [
+          "original/tokens.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "licenses/original/LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Reference declarations from theme-lab/kit/folio-sheets.css preserved separately. The active sheet names the retained colours and accessible companion values."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-folio-sheets/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-folio-sheets/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-folio-sheets/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep the included license and notices. All illustrations are original and embedded locally."
+  },
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 1284,
+      "sha256": "e4c0373de291bf52467232bb5a1d0b2309b6e88e141df2e68b808e98ae39c9d8",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 1335,
+      "sha256": "1f0f6636475856cc9548ce2ffc1c9c8f581a823578a1f3667dfe34ec3f315a0e",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 568,
+      "sha256": "5eb205d7fca0488e31dd0707f4f8d7425057fb90d4bada6c4dc4a44d07a5b0d5",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "app.js",
+      "bytes": 3817,
+      "sha256": "e90e98c9df7ffd00e74308f6c088e73f8dfd96eca7475b56194593428d00eb90",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 4999,
+      "sha256": "d9f908657df658fefb3f8be636d2e0808379467f10edc77396d54977b100c869",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "assets/inter-latin-400-normal.woff2",
+      "bytes": 23664,
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-500-normal.woff2",
+      "bytes": 24272,
+      "sha256": "f3779f1efccc4bdcdf9c0a02ab95bf6bd092ed09c48c08cedc725889edd1d19f",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-600-normal.woff2",
+      "bytes": 24452,
+      "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "fonts.css",
+      "bytes": 578,
+      "sha256": "2291d6113784959a00f858197dd0ee1b8de147e7396f8507f59385c746576a18",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 3081,
+      "sha256": "66e0fd917098a96aa06324626a3a29734a36c8d80447425fddeb1c136b0f35e4",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/Inter-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/lucide-react-LICENSE.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-dom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 4780,
+      "sha256": "ab54a482d3204485113ff0bdf25a133e67c619a9bdbcbdc31dfbd5ef167feef1",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 1153,
+      "sha256": "ea87ee72610b507b11dfc80cd7bb5753682d06ae33c2d3b04956bde86ecc61cc",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 3815,
+      "sha256": "e46e0361bf025da05706991ccdbc81cf75ce39b9f2ec66adb6507e1cea159f4d",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "revision": "092b66c3aa2d89a15c105109adbebeccdc979f23d6244da0b522849f9fff1fe5",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 91528,
+    "sha256": "7a04df2b030bed0dcbffb5c81927ad5ef441c496616c1c35d66dd858cfd1e18c",
+    "mimeType": "application/gzip"
+  }
+}

@@ -1,0 +1,9 @@
+:root{--paper:#ffffff;--ink:#3c3c3c;--leaf:#58cc02;--deep:#397000;--mist:#f7f7f7}
+*{box-sizing:border-box}
+body{margin:0;font:1rem/1.5 "Arial Rounded MT Bold", Arial, sans-serif;color:var(--ink);background:var(--paper)}
+a,button,input,select,textarea{font:inherit;color:inherit}
+button,summary,select,input[type=range]{cursor:pointer}
+button,select,summary{min-height:2.75rem}
+svg{display:block;max-width:100%;height:auto}
+:focus-visible{outline:.2rem solid currentColor;outline-offset:.2rem}
+body{max-width:66rem;margin:auto;padding:1.5rem 5vw;text-align:center}header{display:flex;align-items:center;justify-content:space-between;gap:1rem;color:var(--deep);font-weight:bold}progress{flex:1;width:1rem;accent-color:var(--leaf);height:2rem}h1{font-size:clamp(2rem,5vw,4rem);margin:8vh 0 0;letter-spacing:-.04em;line-height:1.1}section{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:3rem 0 2rem}button{border:.15rem solid var(--deep);border-radius:1.3rem;box-shadow:0 .32rem var(--deep);background:var(--paper);font-weight:bold;padding:.8rem 1.2rem}button:hover:enabled{background:var(--mist)}button:disabled{background:var(--leaf);color:#243314;cursor:default;box-shadow:none}svg{margin:auto;width:100%}[role=status]{margin:1rem 0;color:var(--deep);font-weight:bold}details{margin:3rem auto;max-width:35rem;text-align:left;padding-top:1rem;border-top:.15rem solid var(--leaf)}summary{font-weight:bold}@media(max-width:44rem){section{grid-template-columns:1fr 1fr;margin:1.5rem 0}h1{margin-top:2rem}button{padding:.65rem}}

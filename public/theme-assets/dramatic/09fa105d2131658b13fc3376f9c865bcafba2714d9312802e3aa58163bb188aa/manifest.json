@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "id": "dramatic",
+  "title": "Dramatic",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Plate Pair",
+    "audience": "Visitors at a public observatory",
+    "purpose": "Spot a moving asteroid against fixed stars in a pair of simulated exposures.",
+    "primaryAction": "Switch between two plates and identify the letter where a point of light moves."
+  },
+  "design": {
+    "summary": "Four lettered fields of blue starlight share a single frame. A narrow control column switches the exposure and invites a guess.",
+    "composition": [
+      "Exposure counter",
+      "Star plate",
+      "Letter choices",
+      "Coordinates and explanation"
+    ],
+    "typography": {
+      "display": "Inter or system sans",
+      "body": "System sans",
+      "mono": "Monospaced coordinates"
+    },
+    "palette": {
+      "background": "#090b12",
+      "surface": "#121722",
+      "foreground": "#f8fafc",
+      "secondaryText": "#cbd5e1",
+      "accent": "#60a5fa",
+      "accentText": "#06101d",
+      "border": "#94a3b8",
+      "focus": "#fbbf24"
+    },
+    "materials": [
+      "Dark glass",
+      "Cold white points",
+      "Blue sight lines"
+    ],
+    "useCases": [
+      "Astronomy clubs",
+      "Museum exhibits",
+      "Data comparison lessons"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Plate Pair · Find a moving asteroid"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 487,
+      "sha256": "d9e873b34f1cd9e9e31980eb0e489c12aeb94417957abcd80c8999f6b0cab02b",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 486,
+      "sha256": "2066c3a5dd963fb504bfd07c417960d180e10d2c2f19865c7a163f0063781833",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 591,
+      "sha256": "e4a1bc13bf19bef61f8dd76ec197ec33b35a80344b72f66feeb4e78ecb11eb4a",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 2683,
+      "sha256": "326ec56881390203007c8088829c8f331d6e18c88c785885334a90ea68aa83f8",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 12423,
+      "sha256": "7f1d4c4fd96ec365ae5de8da7bf72b42179f55dccc51d7970dfe08dd6af399c2",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3114,
+      "sha256": "e50c1393c6432ca7b43a8033b71dcb28acbb2ec317cd7c7a56688da13dfa776c",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "original/design-tokens.json",
+      "bytes": 20278,
+      "sha256": "566f18e219159f474f82c1a4c340a57898a2c2b21a720aa1d8e17a8d0fbcf263",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/source/tokens.source.json",
+      "bytes": 7462,
+      "sha256": "e2a8db7ac56d930543fc842e616f1e58dd2295643f8b544b6268ee5c802a7913",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/system/tokens.default.json",
+      "bytes": 247,
+      "sha256": "d5dde42f913bf305c22508a0585ef9cca236a06eca4174f22abaaa863d0c575e",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 1721,
+      "sha256": "decfcbd84135924bdea372055dcad36b5c81ad3d09a22ded91604c40b243fae1",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "plates.css",
+      "bytes": 2276,
+      "sha256": "ae5817ed16a43dbee0630a5994621f23534caf2c648d5d5f126ac8c6a2b5641f",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "plates.js",
+      "bytes": 1677,
+      "sha256": "7543ed3b47f367be6a8030ddca9b90261c2b8e60b82ceaab23844d95a3115562",
+      "mimeType": "text/javascript",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "NOTICE.txt",
+      "README.md",
+      "artulo.css",
+      "index.html",
+      "plates.css",
+      "plates.js"
+    ],
+    "upstream": [
+      {
+        "source": "Open Design Dramatic system",
+        "url": "https://github.com/nexu-io/open-design/tree/b4ec310921f49ae512de1f0a1f3a4e7ce3d05f2f/design-systems/dramatic",
+        "license": "Bundled Apache-2.0 terms including modified sections 6 and 9",
+        "files": [
+          "original/tokens.css",
+          "original/design-tokens.json",
+          "original/system/tokens.default.json",
+          "original/source/tokens.source.json"
+        ],
+        "notices": [
+          "original/LICENSE",
+          "NOTICE.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "NOTICE.txt",
+      "original/LICENSE"
+    ],
+    "redistributionNotes": "All simulated stars, plate coordinates and teaching content are original. The Dramatic palette follows the supplied Open Design system. Retain the original notices with the website."
+  },
+  "revision": "09fa105d2131658b13fc3376f9c865bcafba2714d9312802e3aa58163bb188aa",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 14029,
+    "sha256": "4e3181c0bec87bef24c19ca0b909b7ca448fd8dfeb55d0d6b2fab9ffa4bfac9b",
+    "mimeType": "application/gzip"
+  }
+}

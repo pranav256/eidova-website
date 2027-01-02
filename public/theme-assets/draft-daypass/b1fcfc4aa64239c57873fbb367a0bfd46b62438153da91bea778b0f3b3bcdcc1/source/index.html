@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="daypass">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ink Ferry | Print fair crossings</title>
+  <meta name="description" content="Plan an Ink Ferry printmaking crossing, compare departure details and keep a temporary wallet of selected trips.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#sailings">Skip to crossings</a>
+  <header>
+    <a href="#top" class="brand">
+      <svg viewBox="0 0 42 38" width="42" height="38" fill="currentColor" aria-hidden="true">
+        <path d="M3 5 32 0l7 10-29 5zm0 11 6 4 25-5 5 6-29 5zm0 11 6 4 25-5 5 6-29 5z"/>
+      </svg>Ink Ferry
+    </a>
+    <nav aria-label="Visit"><a href="#guide">Pier guide</a><a href="#wallet">Wallet <span id="count">0</span></a></nav>
+  </header>
+  <main>
+    <section id="sailings" aria-labelledby="title">
+      <div class="board">
+        <h1 id="title">Print fair <br>by ferry</h1>
+        <p>Pick a crossing from Paper Pier for Saturday 12 June.</p>
+        <fieldset>
+          <legend>Departures</legend>
+          <label data-tone="sky"><input type="radio" name="trip" value="mill" checked>
+            <time>09:30</time><span>Mill Island</span><small>Woodcuts</small>
+          </label>
+          <label data-tone="apricot"><input type="radio" name="trip" value="salt">
+            <time>12:00</time><span>Salt House</span><small>Linocuts</small>
+          </label>
+          <label data-tone="lilac"><input type="radio" name="trip" value="bell">
+            <time>14:30</time><span>Bell Point</span><small>Etching</small>
+          </label>
+        </fieldset>
+      </div>
+      <article class="pass" data-tone="sky" aria-labelledby="stop">
+        <div class="scene">
+          <svg viewBox="0 0 640 302" role="img" aria-label="A two-deck ferry sails past a lighthouse and print sheds beneath a round sun.">
+            <defs>
+              <pattern id="water" width="92" height="22" patternUnits="userSpaceOnUse"><path d="M2 3h53m12 0h13M26 14h13m9 0h42" stroke="var(--tint)" stroke-width="2"/></pattern>
+              <pattern id="windows" width="23" height="29" patternUnits="userSpaceOnUse"><rect x="3" width="15" height="21" rx="2" fill="currentColor"/></pattern>
+              <pattern id="press" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(23)"><path d="M0 0v5" stroke="currentColor" stroke-width="2"/></pattern>
+              <path id="gull" d="M0 3q10-2 15 6Q16 0 29 0" fill="none" stroke="currentColor" stroke-width="3"/>
+            </defs>
+            <circle class="sun" cx="484" cy="114" r="83"/>
+            <g fill="currentColor">
+              <use href="#gull" x="130" y="68"/><use href="#gull" x="85" y="83"/><use href="#gull" x="163" y="45"/>
+              <path opacity=".27" d="M0 122q64-2 146 49t161 38q61-8 124-40t209-64v129H0z"/>
+              <path fill="url(#press)" d="m0 167 62-4 80 25 109 39H0zm366 62 92-48 62-6 120-51v105z"/>
+              <path d="M0 198h13v-37l22-22 22 22v43h6v-27l21-17 19 17v28h9v-21l19-15 19 15v28l48 20H0zm466 26 54-37h14l11-76h22l10 70h16v-20l18-14 21 14v22h8v49H464z"/>
+              <path d="M540 106h31v7h-31zm3-19 13-10 13 10zm3 2h19v15h-19z"/>
+              <path class="paper" d="M549 92h13v9h-13zm-7 34h28l3 18h-34zM23 164h8v13h-8zm16 0h8v13h-8zm36 20h9v12h-9zm47 5h8v10h-8zm479-20h14v10h-14z"/>
+              <path d="M0 228h640v74H0z"/><path class="sea" fill="url(#water)" d="M0 237h640v65H0z"/>
+              <path class="paper" d="M151 192h22v-25h26v-33h85v-32h76v33h38v32h29v22h46l-35 47H177z"/>
+              <path d="M190 131h215v6H190zm84-33h94v6h-94zm34-32h5v34h-5zm-70 33h24v34h-24zM161 162h273v6H161zm-23 30h271l72-10-32 55H178z"/>
+              <path class="signal" d="M313 66h51l-12 10 12 10h-51zm-75 40h24v13h-24zm-68 115h288l-5 9H177z"/>
+              <path fill="url(#windows)" d="M288 116h64v14h-64zm-84 29h188v14H204zm-22 29h234v14H182z"/>
+              <g fill="none" stroke-width="6" class="buoys"><circle cx="219" cy="202" r="9"/><circle cx="378" cy="202" r="9"/></g>
+              <path class="paper" d="m80 236 106-6h269l69 7-97 4H202zM245 250h151v3H245zm28 11h102v4H273zm-69 13h84v3h-84z"/>
+            </g>
+          </svg>
+        </div>
+        <div class="stub">
+          <div class="destination"><h2 id="stop">Mill Island</h2><span id="berth">Gate A</span></div>
+          <p id="activity">Ink a pearwood block with the mill printers and pull a river scene by hand.</p>
+          <dl>
+            <div><dt>Board by</dt><dd id="board">09:20</dd></div>
+            <div><dt>Depart</dt><dd id="depart">09:30</dd></div>
+            <div><dt>Back at pier</dt><dd id="back">11:30</dd></div>
+          </dl>
+          <button id="save" type="button" hidden>Add to wallet</button>
+          <noscript>The wallet needs JavaScript. All three return trips take two hours.</noscript>
+        </div>
+      </article>
+    </section>
+    <section class="strip" id="wallet" aria-labelledby="wallet-heading">
+      <h2 id="wallet-heading">Your wallet</h2>
+      <div>
+        <p id="status" role="status">Add a crossing to keep its gate and times here.</p>
+        <ul id="saved"></ul>
+        <p class="note">Demo only. No bookings. Reloading clears your wallet.</p>
+      </div>
+    </section>
+    <section class="strip" id="guide" aria-labelledby="guide-heading">
+      <h2 id="guide-heading">Pier guide</h2>
+      <div>
+        <details><summary>How do I find my gate?</summary><p>Take the riverside path from the tram stop. At the blue clock, turn left for Gate A or right for Gate B. Both pontoons have step-free ramps.</p></details>
+        <details><summary>What should I bring?</summary><p>Wear something you can get ink on. The studios supply tools, paper and a flat envelope for the ride home.</p></details>
+        <details><summary>Can I visit all three studios?</summary><p>Yes. Each boat brings you back to Paper Pier half an hour before the next departure. Follow the gate on each pass when you change boats.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer><span>Ink Ferry, Paper Pier</span><a href="#top">Back to departures</a></footer>
+</body>
+</html>

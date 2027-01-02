@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Create fair round-robin pairings from a roster of two to twelve names.">
+  <title>Pair Parade | Conversation partners</title>
+  <link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head><body id="top">
+<header><a href="#top">Pair Parade</a><a href="#rules">How it works</a></header>
+<main><div class="intro"><h1>Meet everyone</h1><svg viewBox="0 0 220 95" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4"><ellipse cx="79" cy="47" rx="74" ry="38" transform="rotate(-12 79 47)"/><ellipse cx="142" cy="47" rx="74" ry="38" transform="rotate(12 142 47)"/><path d="M60 38v9m14-9v9m70-9v9m14-9v9M48 54q18 23 39 0m43 0q19 23 40 0"/></svg></div>
+<div class="spread"><form><label for="names">Names</label><p>Enter 2 to 12 names, one per line.</p><textarea rows="6" id="names" maxlength="450">Eden
+June
+Omar
+Lin
+Mina
+Teo</textarea><button>Make pairs</button><p id="error" role="alert"></p></form>
+<section aria-labelledby="round"><h2 id="round" aria-live="polite"></h2><ul></ul><div class="controls"><button id="prev">Previous</button><button id="next">Next round</button></div></section></div>
+<aside id="rules"><h2>How it works</h2><p>Each person meets everyone else once. In an odd group, the break moves to a different person each round. Edit the names and make pairs again to restart.</p></aside></main>
+<noscript>Enable JavaScript for the interactive conversation partners.</noscript>
+<footer><a href="#top">Back to top</a><a href="NOTICE.txt">Credits</a></footer>
+</body></html>

@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-vgpu",
+  "title": "Artulo Prism Signal Studio",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Line Drift",
+    "audience": "Astronomy club visitors reading their first spectrum",
+    "purpose": "Measure the redshift of three simulated galaxies using four hydrogen emission lines.",
+    "primaryAction": "Stretch the reference spectrum until its four lines match the observation."
+  },
+  "design": {
+    "summary": "A glass prism splits a fine beam of light above a pair of hydrogen spectra. Luminous bars move on a fixed black scale as the reader changes the wavelength.",
+    "composition": [
+      "A slim masthead leads into a question beside an original spectral drawing.",
+      "An instrument puts measured light beside one adjustment dial. A field guide explains the calculation below the readout.",
+      "Artulo places navigation in a narrow left column. A split introduction leads to a ruled catalog with the first record spanning both columns. A compact secondary column shares the work area on wide screens. Documentation uses a narrow contents rail and the footer follows the instrument width."
+    ],
+    "typography": {
+      "body": "Inter,system-ui,sans-serif",
+      "display": "Inter,system-ui,sans-serif"
+    },
+    "palette": {
+      "background": "#e9e9e5",
+      "ink": "#16171d",
+      "surface": "#f5f4ef",
+      "muted": "#5e616a",
+      "rule": "#9da2a9",
+      "action": "#167995",
+      "actionInk": "#fff"
+    },
+    "materials": [
+      "Spectral edges",
+      "Charcoal instrument panel",
+      "Etched measurement scale"
+    ],
+    "useCases": [
+      "School astronomy clubs",
+      "Spectroscopy exercises",
+      "Museum exhibits"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Line Drift | Measure a galaxy’s redshift"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 961,
+      "sha256": "365912ac1efbd8e030be92747c3e7b41a640aba6021ea6522399a50fde3ca2ae",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1131,
+      "sha256": "a933d1b43dcf8231562e6053c3a662aad8bc476eb538cf2611b36f62719b56a9",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 662,
+      "sha256": "8735fb93262ae5564c6237e442c14cd33cf2a15f661752d155599be8a611a355",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 568,
+      "sha256": "5eb205d7fca0488e31dd0707f4f8d7425057fb90d4bada6c4dc4a44d07a5b0d5",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 5624,
+      "sha256": "cc0e1776d23a5d25a4d51ad5a2beacdb496538fd496f73eee4f2b7198eb01147",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "assets/inter-latin-400-normal.woff2",
+      "bytes": 23664,
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-500-normal.woff2",
+      "bytes": 24272,
+      "sha256": "f3779f1efccc4bdcdf9c0a02ab95bf6bd092ed09c48c08cedc725889edd1d19f",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-600-normal.woff2",
+      "bytes": 24452,
+      "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "fonts.css",
+      "bytes": 578,
+      "sha256": "2291d6113784959a00f858197dd0ee1b8de147e7396f8507f59385c746576a18",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 5471,
+      "sha256": "c98be849fe936a82bc0192c3c7fcd25ac73fbb84b0a7779b4dac0199cb945f6f",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/Inter-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/lucide-react-LICENSE.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-dom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 5115,
+      "sha256": "7d53c7e248fc1fce1330b35093daa671855d03b336374f46f9d640f1257fc08a",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 2320,
+      "sha256": "71eee32cef4a264533fb4e66102cb1baff2ef575acb487ce195df3fda2c581bf",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 4202,
+      "sha256": "e14e2cf96882fbeffbafab14af11f0f649eb5c418d40fef4a86a82493632a0b2",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "tokens.css",
+      "bytes": 1008,
+      "sha256": "9afc697a437c64c79f6b31bcda9b1e5f600984743c8509b31fdee8a80a80fd43",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original writing, diagrams and code",
+    "license": "MIT for authored work, OFL-1.1 for fonts",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/draft-vgpu",
+        "license": "MIT for the draft with original terms retained in licenses/original",
+        "files": [
+          "fonts.css",
+          "tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/original/LICENSE",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt"
+        ],
+        "note": "Preserves the two appearance blocks of theme-lab/kit/vgpu.css in their original dark then light order, Inter weights 400, 500 and 600, and the draft notices. The prism, measurements, controls and host composition are new. No reference media are used."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-vgpu/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-vgpu/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-vgpu/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt"
+    ],
+    "redistributionNotes": "Preserve the listed notices with Line Drift. The illustrations and interaction code are original to this edition."
+  },
+  "revision": "76dc6158eda1f325a0998b0ac2764208d3f1eec62ff0395e4c69834f38e52912",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 91113,
+    "sha256": "8d84f2c071b8b0fd82b157c4af40a543c5fc987d62668b2134fd6fc5768197a4",
+    "mimeType": "application/gzip"
+  }
+}

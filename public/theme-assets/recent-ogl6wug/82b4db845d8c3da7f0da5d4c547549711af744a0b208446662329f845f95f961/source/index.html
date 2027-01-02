@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Moss Court | A garden in three walks</title>
+  <meta name="description" content="Take a short illustrated walk through an imaginary hillside garden. Visit the tea pavilion, pond and pine shelter at your own pace.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+  <header><a class="brand" href="#top"><svg viewBox="0 0 42 42" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="21" cy="21" r="19"/><path d="M3 18h36M4 26h34M9 33h24M8 17q16-17 27 0M14 17q9-9 15 0"/></svg>Moss Court</a><nav aria-label="Garden guide"><a href="#walk">Choose a walk</a><a href="#almanac">Garden calendar</a></nav></header>
+  <main>
+    <section id="walk" aria-labelledby="heading">
+      <div class="title"><h1 id="heading">A garden in <em>three walks</em></h1><p>Follow the path from the low gate. Choose how long you’d like to stay.</p></div>
+      <figure>
+        <svg id="landscape" viewBox="0 0 1320 460" role="img" aria-labelledby="panorama">
+          <title id="panorama">At Moss Court a tea pavilion overlooks a footbridge, a reed pond and a pine shelter. The selected stop is circled.</title>
+          <defs>
+            <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#d4dbcf"/><stop offset=".6" stop-color="#f6f2e7"/></linearGradient>
+            <linearGradient id="pond" x2="0" y2="1"><stop stop-color="#768981"/><stop offset="1" stop-color="#c5cebb"/></linearGradient>
+            <pattern id="screens" width="12" height="24" patternUnits="userSpaceOnUse"><rect width="12" height="24" fill="#ede5cf"/><path d="M0 0H12V24" stroke="#544e3e" fill="none" stroke-width="2.6"/></pattern>
+            <pattern id="water" width="156" height="34" patternUnits="userSpaceOnUse"><path d="M0 7h83m17 0h35M39 18h79M0 28h37m17 0h33m26 0h43" fill="none" stroke="#fffbe9" stroke-width="1.6"/></pattern>
+            <g id="pine">
+              <path d="M-8 0Q10-49-9-109L-45-140-13-125-8-175 7-131 49-152 10-113 8-65 53-81 8-54 6 0Z" fill="#4c4d3d"/>
+              <g fill="currentColor"><path d="M-85-126Q-97-143-78-153Q-66-183-29-161Q-8-164-4-140L-20-129Z"/><path d="M-17-143Q-16-179 12-179Q18-202 53-183Q83-186 90-155L66-144Z"/><path d="M14-75Q9-91 23-102Q39-133 72-115Q92-114 99-91Z"/><path d="M-53-172Q-59-199-35-203Q-13-239 14-210Q42-213 42-186Z"/></g>
+            </g>
+            <g id="shrub" fill="currentColor"><ellipse rx="43" ry="24"/><circle cx="24" cy="-19" r="22"/><circle cx="50" cy="-8" r="17"/></g>
+            <g id="stones" fill="#747668"><path d="m0 0 17-31 35-5L74 0ZM59 0l16-20 20 5L108 0Z"/><path d="m17-31 35-5-22 15-30 21Z" fill="#b2b09d"/></g>
+          </defs>
+          <rect width="1320" height="460" fill="url(#sky)"/><circle cx="827" cy="104" r="67" fill="#fbf6e9"/>
+          <path d="M0 91Q92 42 184 102T384 116Q441 58 527 143Q603 177 689 118T810 137Q862 175 956 105T1147 102Q1204 146 1320 51V292H0Z" fill="#bac5b6"/>
+          <path d="M0 60Q99 65 173 148T381 179Q473 135 577 184T784 184Q863 121 944 145T1157 87L1320 98V304H0Z" fill="#92a292"/>
+          <path d="M0 125Q171 105 310 177T541 211Q689 162 861 200T1100 170Q1176 99 1320 127V316H0Z" fill="#748879"/>
+          <use href="#pine" transform="translate(565 257) scale(.6)" color="#576e5f"/><use href="#pine" transform="translate(898 257) scale(-.8 .8)" color="#506557"/>
+          <path fill="#aab095" d="M0 250Q240 217 422 266T814 241Q1022 205 1320 225V460H0Z"/>
+          <path fill="url(#pond)" d="M405 299Q578 261 726 290T959 286Q1102 274 1129 319L1261 460H201Q550 399 405 299Z"/>
+          <path fill="url(#water)" opacity=".58" d="M499 310H955L1138 455H336Z"/>
+          <g transform="translate(110 98)">
+            <path d="M0 68H329V201H0Z" fill="#554f40"/><path d="M13 81H165V183H13ZM173 81H316V183H173Z" fill="url(#screens)"/>
+            <path d="M94 81h49v102H94ZM226 81h69v102h-69Z" fill="#4c5147"/><path d="M232 81h9v102h-9Zm20 0h6v102h-6Zm18 0h4v102h-4Z" fill="#acaa91"/>
+            <path d="M-52 71Q21 50 66 0H263Q303 48 381 71Z" fill="#373f38"/><path d="M-49 71H379M52 2h225M-20 191h370M-31 200h397" stroke="#30362e" stroke-width="8" fill="none"/>
+            <path d="M80 10 31 57M114 10 83 57M151 10 136 57M187 10 193 57M222 10 246 57M256 10 301 57" stroke="#6d7261" stroke-width="2.5"/>
+          </g>
+          <path d="M0 307Q255 277 454 320L539 344 376 403 254 460H0ZM982 319Q1093 227 1320 258V460H1178L1110 378Z" fill="#687956"/>
+          <path d="M1019 241h126v63h-126z" fill="#666853"/><path d="M1028 251h46v53h-46Zm55 0h52v53h-52Z" fill="#dad4c0"/><path d="M978 246 1056 194H1113L1187 246Z" fill="#38443b"/>
+          <path d="M0 400Q210 326 405 335T515 322L479 313Q255 294 0 359ZM918 292Q1063 312 1083 306Q1175 304 1320 325V366Q1129 315 969 318Z" fill="#d9ceb4"/>
+          <path d="M488 343Q674 216 898 312" fill="none" stroke="#52493c" stroke-width="17"/><path d="M483 303Q665 179 904 272M487 298v48m72-87v44m76-69v48m80-51v48m86-42v51m87-24v47" fill="none" stroke="#645849" stroke-width="5"/>
+          <use href="#pine" transform="translate(49 343) scale(1.5)" color="#374e3e"/><use href="#pine" transform="translate(1211 295) scale(-1.4 1.4)" color="#3f5647"/>
+          <use href="#shrub" x="435" y="308" color="#495d43"/><use href="#shrub" x="945" y="296" color="#52674b"/><use href="#shrub" transform="translate(121 323) scale(1.4)" color="#435941"/>
+          <use href="#stones" x="421" y="370"/><use href="#stones" transform="translate(964 371) scale(1.4)"/>
+          <path d="M0 455Q159 387 290 413T432 460H0ZM891 460Q942 410 1020 421T1175 378Q1275 345 1320 392V460Z" fill="#435943"/>
+          <use href="#shrub" x="170" y="449" color="#35483a"/><use href="#shrub" x="302" y="454" color="#627746"/><use href="#shrub" transform="translate(1230 438) scale(1.8)" color="#334735"/>
+          <g id="marker" transform="translate(285 214)"><circle r="30" fill="#faf9f6" stroke="#303c34" stroke-width="3"/><circle r="20" fill="none" stroke="#899486" stroke-width="2"/><circle r="7" fill="#303c34"/></g>
+        </svg>
+        <figcaption><span>View from the low gate</span><span id="location">Tea pavilion</span></figcaption>
+      </figure>
+      <div class="planner">
+        <fieldset><legend>Time in the garden</legend>
+          <label><input type="radio" name="time" value="1" checked>10 minutes</label>
+          <label><input type="radio" name="time" value="2">25 minutes</label>
+          <label><input type="radio" name="time" value="3">45 minutes</label>
+        </fieldset>
+        <div class="guide">
+          <div aria-live="polite">
+            <p id="progress">Stop 1 of 1</p>
+            <article data-point="285 214"><h2>Tea pavilion</h2><p>Cross the gravel to the open screen. Sit on the cedar step and look through the doorway. A beam divides the view into two small gardens.</p></article>
+            <article data-point="680 303" hidden><h2>Reed pond</h2><p>Turn right at the stones and follow the curve of the bridge. Pause in the middle. The reflected pines meet the reeds along the far bank.</p></article>
+            <article data-point="1084 267" hidden><h2>Pine shelter</h2><p>Beyond the bridge, take the pale path uphill. Rest beneath the eaves. From here the roof of the pavilion looks like another fold in the hill.</p></article>
+          </div>
+          <button type="button" id="previous" hidden>← Previous stop</button>
+          <button type="button" id="next">Finish walk →</button>
+          <p id="end" hidden>Follow the path back to the low gate. Your walk ends here.</p>
+        </div>
+      </div>
+    </section>
+    <section id="almanac" aria-labelledby="calendar"><h2 id="calendar">Garden calendar</h2>
+      <dl>
+        <div><dt>March to May</dt><dd>The first green tips of the reeds make a fine line along the water.</dd></div>
+        <div><dt>June to August</dt><dd>On warm mornings, watch for dragonflies above the bridge rail.</dd></div>
+        <div><dt>September to November</dt><dd>The late light reaches under the eaves and warms the cedar step.</dd></div>
+        <div><dt>December to February</dt><dd>A dusting of snow picks out the curved edge of the pavilion roof.</dd></div>
+      </dl>
+    </section>
+  </main>
+  <footer><span>Moss Court is an illustrated garden you can visit here.</span><a href="#top">Return to the gate ↑</a></footer>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>At the Pass | Kitchen timing board</title>
+  <meta name="description" content="A small menu of four dishes feeds a kitchen ticket. The ticket lists start times in order and marks any work that falls on the previous day.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+<header><strong>At the Pass</strong><a href="#notes">Ticket guide</a></header>
+<main><div class="lead"><h1>Serve dinner together</h1><p>Pick dishes to see when to start each one.</p>
+<label>Serve at <input id="time" type="time" value="19:00" required></label></div>
+<section id="plan" aria-label="Meal plan"><div id="menu" role="group" aria-label="Choose dishes">
+<button data-min="55"><svg viewBox="0 0 160 95" aria-hidden="true"><ellipse cx="80" cy="51" rx="71" ry="36"/><g fill="var(--sauce)"><path d="M31 55Q38 7 68 29Q81 53 31 55ZM89 19Q131 37 121 54Q85 61 89 19ZM62 65Q98 33 104 68Q83 90 62 65Z"/></g></svg><b>Roast squash</b><span>55 min</span></button>
+<button data-min="30"><svg viewBox="0 0 160 95" aria-hidden="true"><path d="M13 43Q32 97 80 86Q128 97 147 43Z"/><ellipse cx="80" cy="43" rx="67" ry="22"/><path d="M28 42Q40 4 68 21Q100 -3 131 42Q91 67 28 42"/><path d="M51 34L66 31M92 24L106 31M79 43L92 39"/></svg><b>Lemon rice</b><span>30 min</span></button>
+<button data-min="12"><svg viewBox="0 0 160 95" aria-hidden="true"><ellipse cx="80" cy="51" rx="69" ry="33"/><g fill="var(--leaf)"><path d="M25 46Q62 -12 94 40Q54 68 25 46ZM59 65Q79 26 137 42Q113 81 59 65Z"/></g></svg><b>Green beans</b><span>12 min</span></button>
+<button data-min="5"><svg viewBox="0 0 160 95" aria-hidden="true"><path d="M25 27H119V60Q110 90 72 86Q35 90 25 60ZM119 34Q161 23 146 58L118 66Z"/><ellipse cx="72" cy="27" rx="47" ry="17"/><ellipse cx="72" cy="31" rx="36" ry="10" fill="var(--leaf)"/></svg><b>Mint tea</b><span>5 min</span></button></div>
+<aside><h2>Start times</h2><div role="status" id="status"></div><ol></ol><button id="reset">Reset menu</button></aside></section>
+<article id="notes"><h2>Using the ticket</h2><p>Choose a line to mark a dish started. Choose it again to undo. The list runs from the earliest start to the latest.</p><p>These sample times assume the dishes can cook side by side. Leave extra time if you share a burner or need to chop vegetables first.</p></article></main><footer><a href="#top">Dinner menu</a></footer>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Hedge Ledger | A pocket leaf key</title>
+  <meta name="description" content="Identify oak, hazel and beech leaves with a branching key, then trace each leaf on its own drawing plate.">
+  <link rel="stylesheet" href="styles.css"><script defer src="script.js"></script>
+</head>
+<body id="top">
+  <header><span>Field booklet № 4</span><a href="#key">Identify a leaf</a></header>
+  <main>
+    <section class="cover">
+      <h1>Hedge Ledger</h1>
+      <p>Three leaves from an English lane</p>
+    </section>
+    <section class="sheets" aria-label="Tracing book">
+      <div class="index" role="group" aria-label="Leaf plates">
+        <button type="button" aria-pressed="true">1. Oak</button><button type="button" aria-pressed="false">2. Hazel</button><button type="button" aria-pressed="false">3. Beech</button>
+      </div>
+      <figure>
+        <svg id="paper" viewBox="0 0 380 360" role="img" aria-label="Leaf outline on tracing paper">
+          <defs>
+            <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(29)"><path d="M0 0V5" stroke="currentColor" stroke-width="1.2" opacity=".55"/></pattern>
+            <g id="oak"><path d="M190 302Q182 324 163 310C135 300 172 277 136 271S78 226 115 225Q151 224 116 205C49 179 66 134 109 153Q156 170 120 130C65 68 121 62 146 93Q174 127 158 79C144 24 188 12 190 30"/><path d="M190 274L121 235M190 218L90 163M190 165L122 97M190 100L169 53" fill="none"/></g>
+            <g id="hazel"><path d="M190 280Q133 319 101 272L106 269 82 255 88 249 62 228 71 226 58 199 65 203 54 165 61 170 64 133 70 144 78 113 79 119 95 91 96 99 116 77 118 81 146 67 142 62Q178 56 190 23"/><path d="M190 264Q135 251 104 270M190 232L70 217M190 193L62 166M190 150L82 115M190 113L111 84M190 76L146 63" fill="none"/></g>
+            <g id="beech"><path d="M190 296Q133 276 119 245Q100 226 99 196Q86 174 100 149Q96 124 121 98Q133 70 155 60L190 26"/><path d="M190 261Q148 258 119 245M190 234Q134 217 99 196M190 202Q129 183 100 149M190 164Q152 140 121 98M190 119L155 60M190 78L175 42" fill="none"/></g>
+          </defs>
+          <g id="guide" transform="rotate(13 190 180)" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" fill="url(#hatch)">
+            <use href="#oak"/><use href="#oak" transform="translate(380 0) scale(-1 1)"/>
+            <path d="M190 26V293Q190 322 180 341L184 342Q193 326 191 296Z" fill="currentColor"/>
+          </g>
+          <g id="marks" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none"></g>
+        </svg>
+        <figcaption aria-live="polite"><h2 id="species">English oak</h2><i>Quercus robur</i><p>Rounded lobes flank a strong midrib. Look for two small ears where the blade meets its short stalk.</p></figcaption>
+      </figure>
+      <div class="tray">
+        <p>Trace the leaf on the plate with a finger or pencil. Each drawing stays on its own page until you reload.</p>
+        <label>Pencil <select id="grade"><option value="1.6">Fine</option><option value="4">Soft</option></select></label>
+        <button type="button" id="toggle">Hide outline</button><button type="button" id="undo" disabled>Undo stroke</button><button type="button" id="clear" disabled>Clear plate</button>
+      </div>
+    </section>
+    <section id="key">
+      <h2>A pocket key</h2><p>Compare a fallen leaf with these three specimens.</p>
+      <div id="question">
+        <p id="prompt">Does the leaf have deep, rounded lobes?</p>
+        <div><button type="button" id="yes">Rounded lobes</button><button type="button" id="no">No deep lobes</button></div>
+      </div>
+      <p role="status" id="result"></p>
+      <a href="#paper" id="view" hidden>See the matching plate</a>
+      <button type="button" id="restart" hidden>Restart key</button>
+    </section>
+  </main>
+  <footer>Lane studies &nbsp; · &nbsp; Autumn <a href="#top">Back to the cover</a></footer>
+</body>
+</html>

@@ -1,0 +1,32 @@
+:root { color-scheme:dark; --page:#10100f; --raised:#191918; --ink:#f1eee8; --muted:#9b9991; --line:#ffffff26; --accent:#d4aa69; --mono:ui-monospace,SFMono-Regular,Consolas,monospace }
+@media(prefers-color-scheme:light) {
+  :root { color-scheme:light; --page:#f2eee6; --raised:#e8e3d8; --ink:#171715; --muted:#66645e; --line:#17171532; --accent:#805b29 }
+}
+* { box-sizing:border-box }
+body { margin:auto; padding:0 clamp(1rem,5vw,4rem); max-width:82rem; background:var(--page); color:var(--ink); font:400 1rem/1.55 system-ui,sans-serif }
+header,footer,.actions,li { display:flex; justify-content:space-between; gap:1rem; align-items:center; flex-wrap:wrap }
+header,footer { padding:.75rem 0; font:1rem var(--mono) }
+header { border-bottom:.0625rem solid var(--line) }
+strong::before { content:'// '; color:var(--accent) }
+a { color:inherit; text-underline-offset:.3em; display:inline-flex; align-items:center; min-height:2.75rem }
+h1 { font-size:clamp(3.75rem,12vw,10.5rem); font-weight:500; line-height:1; letter-spacing:-.085em; margin:2rem 0 .75rem }
+h1 span,output { color:var(--accent) }
+p { margin:0; max-width:45ch }
+main > p { font:1.3rem/1.4 Georgia,serif }
+.desk { display:grid; grid-template-columns:1fr 1.25fr; margin:2.5rem 0; gap:clamp(2rem,7vw,7rem); align-items:start }
+h2 { margin:0 0 1rem; font-size:1.35rem; font-weight:500; letter-spacing:-.035em }
+label { display:grid; grid-template-columns:1fr minmax(0,10rem); gap:.5rem; align-items:center; padding:.75rem 0; border-top:.0625rem solid var(--line) }
+input,button { min-width:0; min-height:3rem; padding:.65rem .75rem; border:.0625rem solid var(--muted); font:1rem var(--mono); background:var(--page); color:var(--ink) }
+button { font-family:inherit; cursor:pointer; padding-inline:1rem }
+button:hover { text-decoration:underline }
+button[type=submit] { background:var(--ink); color:var(--page); border-color:var(--ink); flex:auto }
+.actions { margin-top:1.25rem }
+:focus-visible { outline:.1875rem solid var(--accent); outline-offset:.25rem }
+.desk section { padding:clamp(1rem,3vw,2.5rem); background:var(--raised); border-top:.1875rem solid var(--accent); font:1rem/1.5 var(--mono) }
+.desk h2 { font:500 1.35rem system-ui,sans-serif }
+ol { list-style:none; padding:0; margin:1rem 0 0; counter-reset:jobs }
+li { padding:.5rem 0; border-top:.0625rem solid var(--line); counter-increment:jobs }
+li::before { content:counter(jobs,decimal-leading-zero); color:var(--muted) }
+time { margin-left:auto; font-weight:600 }
+#how { display:grid; grid-template-columns:1fr 1fr 1fr; gap:2rem; border-block:.0625rem solid var(--line); padding:2rem 0 }
+@media(max-width:46rem) { .desk,#how { grid-template-columns:1fr; gap:1.5rem } label { grid-template-columns:1fr minmax(0,9.25rem) } header,footer { font-size:.875rem } }

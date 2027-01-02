@@ -1,0 +1,24 @@
+{
+  "schemaVersion":1,"id":"draft-kei-fieldnotes","title":"Artulo Fieldnotes · Tessera Care","classification":"website","status":"implemented",
+  "concept":{"name":"Tessera Care","audience":"Museum visitors learning how conservators read mosaic fragments","purpose":"Reconstruct the orientation of three displaced tiles from a fictional Roman bath.","primaryAction":"Turn each numbered fragment until the swallow and reeds line up."},
+  "design":{
+    "summary":"A mineral-colored floor drawing dominates a pale survey sheet. Three numbered joints turn in place beside an angle record and a short excavation report.",
+    "composition":["Spare survey heading","Large measured drawing beside alignment notes","Four-column site record","Variable-width plate register on Artulo"],
+    "typography":{"display":"Inter medium","body":"Inter regular with Arial fallback","mono":"Inter tabular figures"},
+    "palette":{"background":"#fcfcf9","surface":"#f0f1eb","foreground":"#252a26","secondaryText":"#545b51","accent":"#3e5140","accentText":"#fcfcf9","border":"#cbd0c4","focus":"#4d6945"},
+    "materials":["Chalk paper","Grouted glass squares","Ochre and forest pigments"],"useCases":["Conservation studios","Museum activities","Archaeology field guides"]
+  },
+  "entrypoint":"index.html","pages":[{"path":"index.html","title":"Tessera Care | The swallow floor"}],
+  "files":["index.html","survey.css","survey.js","floor.svg","artulo.css","README.md","DESIGN.md","NOTICE.txt","LICENSE","original/tokens.css","catalog-themes.json","THIRD_PARTY_NOTICES.txt","licenses/Template-MIT.txt","licenses/original/LICENSE","licenses/Inter-LICENSE.txt","licenses/lucide-react-LICENSE.txt","licenses/react-LICENSE.txt","licenses/react-dom-LICENSE.txt","assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2"],
+  "siteTheme":{"layout":"atlas","css":"artulo.css","fonts":["assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2"]},"documentation":{"setup":"README.md","design":"DESIGN.md"},
+  "provenance":{
+    "author":"Artulo contributors (AI-assisted)","license":"MIT","authored":["index.html","survey.css","survey.js","floor.svg","artulo.css","README.md","DESIGN.md","NOTICE.txt"],
+    "upstream":[{"source":"design://artulo/design-templates/draft-kei-fieldnotes","license":"MIT for the supplied adaptation","files":["catalog-themes.json","original/tokens.css"],"notices":["licenses/Template-MIT.txt","licenses/original/LICENSE","THIRD_PARTY_NOTICES.txt"]}],
+    "assets":[{"path":"floor.svg","author":"Artulo contributors (AI-assisted)","license":"MIT","notice":"LICENSE"},
+      {"path":"assets/inter-latin-400-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt","source":"https://github.com/rsms/inter"},
+      {"path":"assets/inter-latin-500-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt","source":"https://github.com/rsms/inter"},
+      {"path":"assets/inter-latin-600-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt","source":"https://github.com/rsms/inter"}],
+    "retainedNotices":["LICENSE","NOTICE.txt","THIRD_PARTY_NOTICES.txt","licenses/Template-MIT.txt","licenses/original/LICENSE","licenses/Inter-LICENSE.txt","licenses/lucide-react-LICENSE.txt","licenses/react-LICENSE.txt","licenses/react-dom-LICENSE.txt"],
+    "redistributionNotes":"Keep the supplied Fieldnotes study and Inter notices with the new MIT reconstruction."
+  }
+}

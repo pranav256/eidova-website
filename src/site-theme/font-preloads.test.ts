@@ -8,7 +8,7 @@ const id = 'draft-beam-wayfinding';
 const revision = '7c71c82ec4795e093f268ea7299c580dfbb15f83e930c8f5cc2607f557d4f6bb';
 const prefix = `/theme-assets/${id}/${revision}/source/`;
 const fonts = ['400', '500', '600'].map(weight => `${prefix}assets/inter-latin-${weight}-normal.woff2`);
-const theme: SiteTheme = { id, revision, title: 'Beam', layout: 'studio', css: `${prefix}eidova.css`, fonts, status: 'original' };
+const theme: SiteTheme = { id, revision, title: 'Beam', layout: 'studio', css: `${prefix}artulo.css`, fonts, status: 'original' };
 type Link = { href: string; rel: string; media: string; dataset: Record<string, string>; removed: boolean; onload?: (() => void) | null; onerror?: (() => void) | null; remove(): void };
 
 test('only reviewed revisions and already loaded matching normal weights omit package preloads', () => {

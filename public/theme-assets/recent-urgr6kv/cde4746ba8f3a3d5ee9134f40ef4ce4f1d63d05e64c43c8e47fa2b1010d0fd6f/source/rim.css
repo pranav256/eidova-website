@@ -1,0 +1,19 @@
+:root {
+  --background:#e7e5dd;
+  --surface:#f8f7f1;
+  --foreground:#272722;
+  --secondaryText:#545249;
+  --accent:#385c52;
+  --accentText:#ffffff;
+  --border:#77766e;
+  --focus:#272722;
+}
+* { box-sizing:border-box }
+body { margin:0; background:var(--background); color:var(--foreground); font-family:Georgia,serif; line-height:1.5 }
+button, select, input, textarea { color:inherit; font:inherit; max-width:100% }
+button, select, summary, input[type=range], input[type=checkbox] { cursor:pointer }
+button, select { min-height:2.75rem }
+:focus-visible { outline:.1875rem solid var(--foreground); outline-offset:.25rem }
+a { display:inline-flex; align-items:center; min-height:2.75rem; color:inherit; text-underline-offset:.22em }
+svg { display:block; max-width:100%; height:auto }
+main{width:min(90%,62rem);margin:auto;text-align:center}header,section{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;justify-content:center}header{justify-content:space-between;border-bottom:.0625rem solid var(--border);padding:1.2rem 0;font:.9rem 'Courier New',monospace}h1{font-weight:400;font-size:clamp(2.9rem,8vw,7rem);letter-spacing:-.055em;margin:2.25rem 0 0;line-height:1.1}p{max-width:43ch;margin:1rem auto;font-size:1.2rem}figure{margin:2rem 0}svg{width:100%}figcaption,footer p{color:var(--secondaryText)}select,button{background:none;border:.07rem solid var(--border);padding:.7rem 1rem}select{margin-inline-start:.6rem}#lap{background:var(--accent);color:var(--accentText)}.ink{stroke:var(--accent);stroke-width:10}output{display:block;margin:1.25rem 0;background:var(--surface);padding:1rem;font-size:1.2rem}footer{padding:1.5rem 0 3rem;border-top:.07rem solid var(--border)}h2{font-weight:400;margin:0}@media(max-width:40rem){figure svg text{font-size:2.5rem}}

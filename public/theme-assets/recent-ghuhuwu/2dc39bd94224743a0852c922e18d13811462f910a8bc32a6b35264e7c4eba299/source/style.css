@@ -1,0 +1,13 @@
+:root{--bg:#f2f1ed;--surface:#e8e7e1;--ink:#1b2020;--muted:#555d5c;--accent:#ee805c;--on:#1b2020;--line:#868986;--text:Inter,Arial,sans-serif;--heading:Inter,Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 var(--text)}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+button,select,input{font:inherit;min-height:2.75rem;max-width:100%;accent-color:var(--accent)}
+button,select{background:var(--surface);color:var(--ink);border:.08rem solid var(--line);padding:.6rem 1rem;cursor:pointer}
+button:disabled{cursor:default}
+a{display:inline-flex;align-items:center;min-height:2.75rem;color:inherit;text-underline-offset:.25em}
+:focus-visible{outline:.19rem solid var(--ink);outline-offset:.21rem}
+svg{display:block;max-width:100%}
+[hidden]{display:none!important}
+@media(hover:hover) and (pointer:fine){button:enabled:hover,a:hover{text-decoration:underline;text-underline-offset:.25em}}
+body{width:min(92%,76rem);margin:auto;--violet:#af8cdf}header,main,.toggles{display:flex;gap:1rem;align-items:center;justify-content:space-between;flex-wrap:wrap}header{padding:1.15rem 0;border-block:.1rem solid var(--line);font:1rem 'Courier New',monospace}header b{font-size:1.15rem}main{padding:3rem 0;gap:clamp(1.5rem,4vw,4rem)}#panel{flex:1 1 18rem}figure{flex:1.8 1 25rem;background:var(--surface)}h1{font-size:clamp(2.5rem,4.6vw,4.8rem);line-height:1;letter-spacing:-.055em;font-weight:500;margin-bottom:1rem}p{color:var(--muted);max-width:55ch}label,select{display:block;width:100%}label{margin:1.4rem 0 .5rem}select,button{border-color:var(--ink)}.toggles{margin-top:1rem;gap:.6rem}.toggles button{flex:1;padding:.65rem .4rem}.toggles [aria-pressed=true]{background:var(--violet)}#reset{margin-top:1rem;background:transparent}svg{width:100%}figcaption{padding:1.2rem;border-top:.08rem solid var(--line);font:600 1rem/1.6 'Courier New',monospace}details{border-top:.08rem solid var(--line);padding:1.3rem 0 3rem}summary{line-height:2.75rem;cursor:pointer}@media(max-width:49rem){main{padding-block:1.5rem}figure{order:-1}header{gap:.4rem}figcaption{padding:.8rem}}

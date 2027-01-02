@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fourth Wheel | A watchmaker’s looking glass</title>
+  <meta name="description" content="Move a glass loupe across an original drawing of a mechanical watch. Trace the mainspring, wheel train and balance.">
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="styles.css"><script defer src="script.js"></script>
+</head>
+<body>
+  <header><a href="#plate" class="brand">Fourth Wheel</a><span>Watchmaking studies</span><a href="#reading">Field notes</a></header>
+  <main>
+    <div class="caption"><h1>Inside a hand-wound watch</h1><p>Plate I <span>Movement, back view</span></p></div>
+    <section id="plate" aria-label="Movement inspection">
+      <figure>
+        <svg id="drawing" viewBox="0 0 640 530" tabindex="0" role="group" aria-label="Watch movement with a movable magnifying glass" aria-describedby="directions">
+          <defs>
+            <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(36)"><path d="M1 0V6" stroke="currentColor" stroke-width=".65"/></pattern>
+            <pattern id="paper" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M0 30V0H30" fill="none" stroke="currentColor" opacity=".24"/></pattern>
+            <linearGradient id="rim" x2=".55" y2="1"><stop stop-color="#858994"/><stop offset=".25" stop-color="#fff"/><stop offset=".53" stop-color="#bcc0ce"/><stop offset=".82" stop-color="#fafafa"/><stop offset="1" stop-color="#626978"/></linearGradient>
+            <radialGradient id="glass" cx="42%" cy="38%" r="62%"><stop offset=".48" stop-color="#fff" stop-opacity="0"/><stop offset=".86" stop-color="#7182af" stop-opacity=".12"/><stop offset="1" stop-color="#3e4563" stop-opacity=".45"/></radialGradient>
+            <g id="screw" stroke="currentColor" stroke-width="1.8"><circle r="11" class="stock"/><circle r="8" fill="none"/><path d="M-6 4L6 -4"/></g>
+            <g id="wheel" stroke="currentColor" fill="none">
+              <circle r="62" stroke-width="9" stroke-dasharray="3.25 3.2426"/><circle r="57" stroke-width="2.4"/><circle r="50" stroke-width="1.4"/>
+              <path d="M0 -50V50M-43.3 -25L43.3 25M-43.3 25L43.3 -25" stroke-width="6"/><circle r="13" class="stock" stroke-width="2"/><circle r="7" stroke-width="3"/>
+            </g>
+            <g id="movement" stroke="currentColor" stroke-width="1.5" fill="none">
+              <rect width="640" height="530" stroke="none" class="stock"/><rect x="18" y="12" width="604" height="506" fill="url(#paper)"/>
+              <path d="M9 12H27M18 3V21M613 12H631M622 3V21M9 518H27M18 509V527M613 518H631M622 509V527M303 0V530M28 265H605" opacity=".55" stroke-dasharray="5 4"/>
+              <g transform="translate(303 265)"><circle r="238" class="stock" stroke-width="3"/><circle r="231"/><circle r="222" stroke-width="10" stroke-dasharray="1.1 6.649"/><circle r="213" stroke-width="2"/><circle r="209"/></g>
+              <path d="M526 246H559V230H591Q609 265 591 300H559V284H526Z" fill="url(#hatch)" stroke-width="3"/><path d="M563 230V300M589 230V300M571 230V300M581 230V300"/>
+              <path d="M121 167Q184 44 332 63L353 94L326 123Q256 80 201 124L159 177ZM103 312Q163 352 206 325L242 371L210 436Q132 396 103 312ZM386 85Q517 161 504 285L466 301L456 233Q464 172 369 132Z" fill="url(#hatch)" stroke-width="2"/>
+              <g transform="translate(206 225)">
+                <circle r="94" stroke-width="8" stroke-dasharray="3.65 3.733"/><circle r="89" class="stock" stroke-width="2"/><circle r="83"/>
+                <path d="M0 0C-6 -4 -13 0 -12 9C-11 30 25 27 25 0C25 -37 -26 -39 -36 -6C-52 47 24 68 45 19C77 -53 -21 -87 -55 -28C-98 49 24 111 64 35C94 -21 51 -76 -9 -75L-19 -81" stroke-width="4"/>
+                <circle r="14" class="stock"/><use href="#screw"/>
+              </g>
+              <use href="#wheel" transform="translate(356 180)"/><use href="#wheel" transform="translate(420 267) scale(.74)"/>
+              <use href="#wheel" transform="translate(353 291) scale(.46)"/>
+              <path d="M353 292L338 322L366 347L379 315M329 317L345 325M360 346L373 350" stroke-width="5"/>
+              <g transform="translate(300 383)">
+                <circle r="78" stroke-width="5"/><circle r="71"/><circle r="74" stroke-width="6" stroke-dasharray="1 18.373"/>
+                <path d="M0 0C-3 9 12 13 14 1C17 -20 -16 -24 -21 -2C-28 28 21 39 30 7C42 -37 -24 -53 -40 -9C-60 55 37 74 52 11C60 -20 45 -48 7 -56" stroke-width="2"/>
+                <path d="M-67 20L67 -20M-20 -67L20 67" stroke-width="7"/><circle r="20" class="stock"/><use href="#screw"/>
+              </g>
+              <path d="M182 88L214 107L194 121M447 346Q424 369 393 404L412 421Q458 391 487 325L458 313Z" fill="url(#hatch)"/>
+              <use href="#screw" x="165" y="140"/><use href="#screw" x="310" y="86"/><use href="#screw" x="469" y="186"/><use href="#screw" x="436" y="375"/><use href="#screw" x="166" y="384"/>
+              <g class="ruby"><circle cx="206" cy="225" r="5"/><circle cx="356" cy="180" r="6"/><circle cx="420" cy="267" r="5"/><circle cx="300" cy="383" r="5"/></g>
+            </g>
+            <clipPath id="aperture"><circle r="86"/></clipPath>
+          </defs>
+          <use href="#movement"/>
+          <g id="lens" transform="translate(206 225)">
+            <circle r="93" cy="6" fill="#151825" opacity=".22"/>
+            <circle r="94" fill="url(#rim)" stroke="#727785" stroke-width="1.6"/>
+            <g clip-path="url(#aperture)"><use id="magnified" href="#movement" transform="scale(2) translate(-206 -225)"/></g>
+            <circle r="86" fill="url(#glass)" stroke="#767f95" stroke-width="2"/>
+            <path d="M-75 -31Q-52 -86 13 -79" stroke="#fff" stroke-width="5" fill="none" opacity=".8" stroke-linecap="round"/>
+          </g>
+        </svg>
+        <figcaption id="directions">Drag the glass, tap the drawing or use the arrow keys.</figcaption>
+      </figure>
+      <div class="index">
+        <h2>Parts index</h2>
+        <div class="parts" role="group" aria-label="Inspect a part">
+          <button data-x="206" data-y="225" aria-pressed="true"><span>01</span>Mainspring</button>
+          <button data-x="356" data-y="180" aria-pressed="false"><span>02</span>Wheel train</button>
+          <button data-x="300" data-y="383" aria-pressed="false"><span>03</span>Balance</button>
+        </div>
+        <p id="explanation" role="status">The coiled strip stores energy as the crown turns. It unwinds slowly and turns the barrel around it.</p>
+        <div class="scale"><label for="zoom">Magnification</label><select id="zoom"><option value="2">2×</option><option value="3">3×</option><option value="4">4×</option></select></div>
+      </div>
+    </section>
+    <section id="reading"><h2>Field notes</h2><div><p>Start with the spiral inside the large barrel. Follow the teeth on its rim to the smaller wheels along the right edge. Each pair trades turning force for speed.</p><p>At the bottom of the plate a second, finer spiral brings the balance back towards centre. Its oscillation sets the rate at which the escapement releases the train.</p><p>This study simplifies the bridges and leaves out the dial so the energy path is visible.</p></div></section>
+    <noscript>Enable JavaScript to move the glass.</noscript>
+  </main>
+  <footer>Fourth Wheel · Plate I<a href="#plate">Return to the drawing</a></footer>
+</body>
+</html>

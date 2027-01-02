@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-hkdxzbf",
+  "title": "Artulo Moving Index",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Missing Cases",
+    "audience": "Travellers practising a lost property search at a fictional airport",
+    "purpose": "Match an item in an arrivals register using luggage shape, colour and a distinguishing feature.",
+    "primaryAction": "Filter the register, inspect a bag and keep its reference for the desk."
+  },
+  "design": {
+    "summary": "A cobalt airport register pairs a large, ribbed suitcase on a conveyor with a short search form. The selected item changes the illustration and inspection ticket.",
+    "composition": [
+      "A search counter and a slatted conveyor share the top of the page.",
+      "Full-width reference rows precede an inspection ticket and desk instructions.",
+      "Artulo uses a cobalt control rail, horizontal preview strip and indexed rows."
+    ],
+    "typography": {
+      "body": "Inter or Arial with tabular counts",
+      "display": "Large medium-weight titles with tight spacing"
+    },
+    "palette": {
+      "shell": "#244dff",
+      "paper": "#f0f0ee",
+      "ink": "#101418",
+      "steel": "#b8c6cc"
+    },
+    "materials": [
+      "Moulded shell ridges",
+      "Diagonal rubber belt slats",
+      "Pale paper baggage tag"
+    ],
+    "useCases": [
+      "Lost property registers",
+      "Airport training",
+      "Equipment recovery desks"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Missing Cases | Arrivals desk"
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "arrivals.js",
+    "belt.css",
+    "artulo.css",
+    "index.html",
+    "tokens.css"
+  ],
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted original site, vector illustrations and structural composition)",
+    "license": "MIT for original work. Retained sources use MIT.",
+    "authored": [
+      "DESIGN.md",
+      "README.md",
+      "THIRD_PARTY_NOTICES.txt",
+      "arrivals.js",
+      "belt.css",
+      "artulo.css",
+      "index.html"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/recent-hkdxzbf",
+        "license": "MIT",
+        "files": [
+          "tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "The opening rule of style.css retains the original material tokens. Historical visual reference: Guillaume Portfolio. No reference artwork or portfolio content is included."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Distribute all notices with the source. All illustrations are original inline SVG. The opening rule of style.css retains the original material tokens. Historical visual reference: Guillaume Portfolio. No reference artwork or portfolio content is included."
+  }
+}

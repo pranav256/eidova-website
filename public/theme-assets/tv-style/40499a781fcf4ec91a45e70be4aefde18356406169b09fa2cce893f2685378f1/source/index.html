@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Call Time | Rehearsal clock</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="clock.css">
+  <script defer src="clock.js"></script>
+</head>
+<body id="top">
+  <header>
+    <a class="brand" href="#top"><svg aria-hidden="true" width="46" height="36" viewBox="0 0 46 36" fill="currentColor"><path d="M1 2H13V17H1ZM17 2H29V17H17ZM33 2H45V17H33ZM1 19H13V34H1ZM17 19H29V34H17ZM33 19H45V34H33Z"/><path fill="#141414" d="M5 7L10 12L5 16ZM21 7L26 12L21 16ZM37 7L42 12L37 16Z"/></svg>Call Time</a>
+    <nav aria-label="Page"><a href="#sheet">Cue sheet</a><a href="#help">Clock guide</a></nav>
+  </header>
+  <main>
+    <h1>Rehearsal clock</h1>
+    <form>
+      <section class="desk" aria-label="Rehearsal timer">
+        <div class="board">
+          <div class="readout" role="timer" aria-label="Time left" aria-live="off" aria-atomic="true">
+            <span>0</span><span>2</span><strong>:</strong><span>0</span><span>0</span>
+          </div>
+          <div class="keys">
+            <button id="run" type="submit">Start clock</button>
+            <button id="skip" type="button">Next cue</button>
+            <button id="reset" type="button">Reset clock</button>
+          </div>
+        </div>
+        <div class="monitor" role="status">
+          <svg viewBox="0 0 320 134" aria-hidden="true">
+            <defs><linearGradient id="beam" x1="0" y1="0" x2=".1" y2="1"><stop stop-color="currentColor" stop-opacity=".72"/><stop offset="1" stop-color="currentColor" stop-opacity=".04"/></linearGradient></defs>
+            <path d="M2 9H318M2 119H318M52 9V20M160 9V20M268 9V20" fill="none" stroke="currentColor" stroke-width="2"/>
+            <g fill="currentColor"><path d="M40 17h23v17H40zM148 17h24v17h-24zM257 17h23v17h-23z"/></g>
+            <g fill="url(#beam)"><path d="M40 34H63L161 119H17Z"/><path d="M148 34H172L224 119H96Z"/><path d="M257 34H280L303 119H159Z"/></g>
+            <g fill="currentColor"><ellipse cx="89" cy="119" rx="72" ry="5"/><ellipse cx="160" cy="119" rx="64" ry="5"/><ellipse cx="231" cy="119" rx="72" ry="5"/></g>
+          </svg>
+          <p id="status">Ready</p><h2 id="name">Sound check</h2><p id="upcoming">Next up is Stage walk</p>
+        </div>
+      </section>
+      <section id="sheet" aria-labelledby="sheet-title">
+        <div><h2 id="sheet-title">Cue sheet</h2><p>Set each cue in seconds. The next cue starts automatically.</p></div>
+        <fieldset>
+          <legend>Three cues in running order</legend>
+          <div class="row" aria-current="step"><b>01</b><input aria-label="First cue name" required maxlength="32" pattern=".*\S.*" value="Sound check"><input type="number" aria-label="First cue seconds" min="1" max="5999" value="120" required><span>sec</span></div>
+          <div class="row"><b>02</b><input aria-label="Second cue name" required maxlength="32" pattern=".*\S.*" value="Stage walk"><input type="number" aria-label="Second cue seconds" min="1" max="5999" value="300" required><span>sec</span></div>
+          <div class="row"><b>03</b><input aria-label="Third cue name" required maxlength="32" pattern=".*\S.*" value="Final bows"><input type="number" aria-label="Third cue seconds" min="1" max="5999" value="60" required><span>sec</span></div>
+        </fieldset>
+      </section>
+    </form>
+    <section id="help"><h2>Clock guide</h2><div>
+      <details><summary>How do I change a cue?</summary><p>Edit the names and times before you start. Each cue lasts from 1 to 5,999 seconds. Reset the clock to unlock the sheet. Your edits stay until you reload.</p></details>
+      <details><summary>What happens at zero?</summary><p>The next cue starts without a pause. After the final cue, the clock stops at zero. Use Run again to repeat the sheet from the beginning. The clock is silent.</p></details>
+    </div></section>
+  </main>
+  <footer><span>Call Time</span><a href="#top">Back to the clock</a></footer>
+</body>
+</html>

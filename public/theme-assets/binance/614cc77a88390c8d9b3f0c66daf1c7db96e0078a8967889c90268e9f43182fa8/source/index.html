@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pressrun · Art print cost planner</title>
+  <meta name="description" content="Plan a small art edition. Compare digital and risograph printing costs and calculate how many prints need to sell.">
+  <link rel="stylesheet" href="original/tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header><div class="wrap">
+    <a class="brand" href="#plan"><span aria-hidden="true"></span>Pressrun</a>
+    <nav aria-label="Planner"><a href="#plan">Planner</a><a href="#rates">Rate sheet</a></nav>
+  </div></header>
+  <main>
+    <div class="wrap" id="plan">
+      <div class="intro">
+        <div><p class="eyebrow">Edition planner / A3 prints</p><h1>Price a print run.</h1>
+        <p>Compare two presses and see how many copies cover the bill.</p></div>
+        <svg class="poster" viewBox="0 0 320 160" aria-hidden="true">
+          <defs><pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.6" fill="#1e2026"/></pattern></defs>
+          <g transform="rotate(-12 110 80)"><rect x="55" y="14" width="100" height="137" fill="#1e2026"/><circle cx="105" cy="63" r="38" fill="#f0b90b"/><path stroke="white" stroke-width="4" d="M69 113h70m-70 10h70m-70 10h35"/></g>
+          <g transform="rotate(3 165 80)"><rect x="115" y="8" width="100" height="138" fill="#f0b90b"/><circle cx="165" cy="54" r="38" fill="url(#dots)"/><path d="m120 137 45-65 45 65Z" fill="#1e2026"/></g>
+          <g transform="rotate(15 226 80)"><rect x="175" y="14" width="100" height="135" fill="white" stroke="#1e2026" stroke-width="2"/><path d="M180 144V52l90 92Z" fill="#f0b90b"/><circle cx="225" cy="65" r="39" fill="url(#dots)"/><path d="M183 124h54m-54 9h29" stroke="#1e2026" stroke-width="4"/></g>
+        </svg>
+      </div>
+      <noscript>Enable JavaScript for comparisons. The rate sheet below also gives the cost formula.</noscript>
+      <form id="brief" hidden>
+        <label>Copies<input id="copies" type="number" min="1" max="5000" required value="100"></label>
+        <label>Paper<select id="paper"><option value="35">Smooth · 170 gsm</option><option value="65">Heavy · 250 gsm</option></select></label>
+        <label>Ink colors<select id="inks"><option value="1">One</option><option value="2" selected>Two</option><option value="3">Three</option></select></label>
+        <label>Sale price (USD)<input id="price" type="number" min="0.01" max="10000" step="0.01" required value="8.00"></label>
+        <button>Calculate cost</button>
+      </form>
+      <div class="feedback"><p id="status" role="status"></p><button hidden type="button" class="outline" id="reset">Reset inputs</button></div>
+    </div>
+    <section class="band" aria-labelledby="result-title" hidden>
+      <div class="wrap">
+        <div class="summary"><h2 id="result-title">Lowest cost</h2><p id="method"></p><strong id="total"></strong></div>
+        <div><h3>Cost per print</h3><strong id="unit"></strong><p>Rounded to the nearest cent</p></div>
+        <div><h3>Break-even sales</h3><strong id="cover"></strong><p id="remaining"></p></div>
+        <div><h3>If every copy sells</h3><strong id="balance"></strong><p>Sales less printing costs</p></div>
+      </div>
+    </section>
+    <section class="wrap" id="compare" hidden>
+      <h2>Compare runs</h2>
+      <p id="basis"></p>
+      <table>
+        <caption>Choose a quantity to update the plan. The lower total in each row is underlined.</caption>
+        <thead><tr><th scope="col">Copies</th><th scope="col">Digital</th><th scope="col">Risograph</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+    <section id="rates"><div class="wrap">
+      <h2>Rate sheet</h2><p>Illustrative US dollar rates for a single-sided A3 print. Add setup once, then add paper and printing for each copy.</p>
+      <dl>
+        <div><dt>Digital</dt><dd>$8 setup and $1.25 per copy, with all colors included.</dd></div>
+        <div><dt>Risograph</dt><dd>$22 setup per ink and $0.18 per ink per copy. Each color takes a separate pass.</dd></div>
+        <div><dt>Paper</dt><dd>$0.35 per smooth sheet or $0.65 per heavy sheet. One sheet makes one print.</dd></div>
+      </dl>
+      <p>Break-even sales round up to a whole print. Allow separately for labor, shipping, taxes, spoilage and selling fees.</p>
+      <a href="#plan">Back to the planner ↑</a>
+    </div></section>
+  </main>
+  <footer class="wrap">Pressrun · A planning tool for independent printmakers</footer>
+</body>
+</html>

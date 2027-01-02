@@ -1,0 +1,11 @@
+# Read the fault through the cloth
+
+Treadle School is a loom clinic, not a weave editor. A case-note rail explains one concrete fault. The two yellow plates share the same scale and twelve numbered ends, so the viewer can trace the broken diagonal before choosing a correction on the mint form. The threading record and lift sequence explain why the result changes. A whole-row lift mistake is deliberately outside this case.
+
+Preserve Method Shelf's deep-green ground, mint type, acid-yellow stock, small corners and offset edges. Local Inter 400, 500 and 600 carries both technical numbers and the large two-line case title. Green warp and cream weft have separate highlights, not external photography. SVG diagrams are independently authored and generated from the shaft model. The only selectable controls are native labelled selects, buttons, a hint disclosure and real fragment links. Feedback is a persistent polite status, not a toast or celebration.
+
+At 1440 CSS pixels the case rail, stacked comparison plates and correction bench form three uneven columns. Below 1088 the note moves above the paired bench. Below 704 everything follows the reading order: brief, reference, faulty cloth, correction, setup record and terms. Numbered records fit without a horizontal scrolling trap. The faulty setup is fixed; every trial resets to it before changing one end. This keeps the reasoning recoverable after a wrong answer.
+
+On Artulo the retained structural adapter turns teaching notes into a vertical navigation rail, mounts previews on yellow stock, steps catalog rows across the reading column, wraps Docs links into a shelf and pairs setup instructions with content. Its light and dark variables follow the host appearance. Shared product routes, preferences, actions and content stay under host ownership. These structures differ from the standalone diagnosis form; fictional workshop copy never enters the host.
+
+Do not add weave presets, editable crossings, repeat exports or free-form lift plans. Those duplicate the separate Night Shuttle product. When adapting the lesson, preserve an inspectable reference, a concrete defect, a reversible test and an explanation tied to the actual model.

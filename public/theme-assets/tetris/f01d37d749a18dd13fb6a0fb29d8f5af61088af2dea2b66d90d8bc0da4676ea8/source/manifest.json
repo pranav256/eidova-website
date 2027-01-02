@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "id": "tetris",
+  "title": "Artulo Tetris",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Peg Drop",
+    "audience": "Students building an intuition for equally likely paths",
+    "purpose": "Discover all 64 paths through six rows of pegs and compare how often each bin can be reached.",
+    "primaryAction": "Choose left or right at each peg to make a new path."
+  },
+  "design": {
+    "summary": "A lemon marble draws a bright route down a triangular board. Seven bins share the lower edge with a chart of possible paths.",
+    "composition": [
+      "A wide scoreboard sits above the game. Six rows of square pegs separate the cyan controls from a violet histogram.",
+      "Each complete sequence earns one entry in its bin. The comparison shows how many distinct paths remain in each column.",
+      "The host puts the introduction beside a tall preview, then gives the first catalog entry a double-width slot and stacks installation steps in a second band. A ruled Docs strip runs across the page."
+    ],
+    "typography": {
+      "body": "Inter",
+      "display": "Press Start 2P with Arial Black fallback"
+    },
+    "palette": {
+      "background": "#050816",
+      "surface": "#10162a",
+      "ink": "#f8fafc",
+      "muted": "#cbd5e1",
+      "rule": "#26324f",
+      "action": "#00f0f0",
+      "action-ink": "#061018"
+    },
+    "materials": [
+      "Midnight board",
+      "Fluorescent cyan",
+      "Violet histogram"
+    ],
+    "useCases": [
+      "Probability lessons",
+      "Counting puzzles",
+      "School maths clubs"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Peg Drop | Probability playground"
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original work",
+    "license": "MIT for original work. Inter is OFL-1.1. All upstream notices are retained.",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "DESIGN.md",
+      "README.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/draft-baseline-tetris",
+        "license": "MIT baseline and Apache-2.0 catalog",
+        "files": [
+          "fonts.css",
+          "original/tokens.css"
+        ],
+        "notices": [
+          "LICENSE.txt",
+          "NOTICE.txt",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/Template-MIT.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/original/LICENSE",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt"
+        ],
+        "note": "The Tetris system palette is retained at original/tokens.css. Its catalog includes the Apache-2.0 license in licenses/original/LICENSE. No affiliation with the named brand is implied."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "@fontsource/inter/files/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "@fontsource/inter/files/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "@fontsource/inter/files/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/Template-MIT.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt"
+    ],
+    "redistributionNotes": "Keep all included licenses, notices and credits with the source."
+  },
+  "files": [
+    "DESIGN.md",
+    "LICENSE.txt",
+    "NOTICE.txt",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "artulo.css",
+    "fonts.css",
+    "index.html",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/Template-MIT.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "original/tokens.css",
+    "script.js",
+    "styles.css"
+  ]
+}

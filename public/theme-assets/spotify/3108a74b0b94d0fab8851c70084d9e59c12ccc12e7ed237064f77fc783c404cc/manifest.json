@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "id": "spotify",
+  "title": "Spotify",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Beat Orchard",
+    "audience": "Musicians sketching a percussion loop in the browser",
+    "purpose": "Build short beats, hear edits in real time and compare rhythmic patterns.",
+    "primaryAction": "Edit a step and play the loop."
+  },
+  "design": {
+    "summary": "The record sleeve doubles as a circular score. Green steps on charcoal keep the music controls distinct from the bright artwork.",
+    "composition": [
+      "A generative cover faces an eight-step instrument, tempo slider and playback controls.",
+      "The pattern rack keeps three tracks within reach above a compact playing guide.",
+      "Artulo uses a side navigation rail, a square theme wall, compact edition shelves and a separate action column on wide detail pages."
+    ],
+    "typography": {
+      "body": "System sans-serif fallbacks from the supplied music kit",
+      "display": "Bold compact pattern titles with tight tracking"
+    },
+    "palette": {
+      "ground": "#121212",
+      "panel": "#181818",
+      "control": "#1f1f1f",
+      "active": "#1ed760",
+      "secondary": "#b3b3b3"
+    },
+    "materials": [
+      "Charcoal control surface",
+      "Printed record sleeves",
+      "Green sequencer pads"
+    ],
+    "useCases": [
+      "Music workshops",
+      "Interactive record catalogs",
+      "Loop creation tools"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Beat Orchard | Percussion loops"
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css"
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted instrument, cover artwork and adapter",
+    "license": "MIT for authored work. Retained token source carries the supplied OpenDesign terms.",
+    "authored": [
+      "index.html",
+      "script.js",
+      "styles.css",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "OpenDesign curated Spotify design-system tokens",
+        "license": "Apache-2.0-labelled catalog terms with modified sections 6 and 9",
+        "files": [
+          "original/spotify-tokens.css"
+        ],
+        "notices": [
+          "licenses/Catalog-Apache.txt",
+          "NOTICE.txt"
+        ],
+        "note": "Exact source tokens retained. Live sizes use relative units. Font family names use local fallbacks. No commercial recordings or proprietary font files are included."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "licenses/Catalog-Apache.txt"
+    ],
+    "redistributionNotes": "Preserve the supplied catalog license and token attribution alongside the original instrument license."
+  },
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 1294,
+      "sha256": "cf427a0ced0b0fb44588e5af2d944a4e1ff2c78fadcdfb71698380a0bdf5a928",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 720,
+      "sha256": "53351965395c297daa92bde997d92b8ac689c9200c02179373212e8261d7fafe",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 838,
+      "sha256": "63c72988b05a64b59abe1888a1e4a3ea2cf5d9b7f194071cee2fe26596adb9d7",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 5803,
+      "sha256": "9a17c769fbf40a9dcc69ca4cb019b2ab8cc748098853fc7215905519191b6c50",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 4135,
+      "sha256": "3e7eda8d674c87d62145d0a544a22cc12e7202ad243d7e878f7b1d4ba0a52eda",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/Catalog-Apache.txt",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2614,
+      "sha256": "58d14d2b00a690dbbcc83684a47477c211c213b04d968bd654e20decc4ab7cec",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/spotify-tokens.css",
+      "bytes": 8005,
+      "sha256": "d3e41ef3e2fdbff7e4297aa75b0780c1bc7e52691291765f99b7c4238ce0ff87",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 4676,
+      "sha256": "17a0c37ad1308a7382549c6aabce0020de7b6db9f2ae1df0b61ec9b667cf375d",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 5155,
+      "sha256": "7a241dc157f8e19139104779dd31f52a3dd8629e9ec35684a79d6402da57c3b8",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "revision": "3108a74b0b94d0fab8851c70084d9e59c12ccc12e7ed237064f77fc783c404cc",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 15261,
+    "sha256": "2aae2dbc395a5bc19d555a81277c00580db722026fca9c4760244d994aeb4888",
+    "mimeType": "application/gzip"
+  }
+}

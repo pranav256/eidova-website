@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "id": "kami",
+  "title": "kami (紙 / 纸)",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Between Lines",
+    "audience": "Translators, independent publishers and readers interested in close reading",
+    "purpose": "Read an original fictional journal issue about translation, editorial decisions and small editions",
+    "primaryAction": "Read the opening essay, open the issue articles and build a local reading route"
+  },
+  "design": {
+    "summary": "A complete journal of translation on warm parchment, with Charter-led serif type, ink-blue navigation, a facing-page language proof, an author rail and an expandable article index.",
+    "composition": [
+      "An unequal three-column periodical masthead leads into a large issue title beside a compact contents slip.",
+      "An original facing-page language proof compares three newly authored sentences, making editorial emphasis the main visual material.",
+      "The opening essay sits beside an author rail. Five complete pieces follow as a filterable native disclosure index.",
+      "A local reading-route desk derives a list from real article metadata, then offers a browser-controlled text download.",
+      "The Artulo adapter changes masthead structure, navigation, reading rail, two-column catalog index and colophon while retaining genuine product content."
+    ],
+    "typography": {
+      "body": "Charter, Georgia, Palatino, Times New Roman, serif; 1.0625rem with 1.55 line height; no font files required",
+      "display": "The same serif stack at normal weight, up to 6rem, without synthetic bold or italic",
+      "mono": "System monospace for source and measurement data only"
+    },
+    "palette": {
+      "paper": "#f5f4ed",
+      "ivory": "#faf9f5",
+      "ink": "#141413",
+      "secondary ink": "#504e49",
+      "ink blue": "#1b365d",
+      "sand": "#e8e6dc"
+    },
+    "materials": [
+      "Warm paper surfaces and thin full rules, with no glass, gradients or decorative shadows.",
+      "An authored editorial proof of original sentences replaces borrowed photography or quotation.",
+      "A warm charcoal Artulo adaptation preserves the same typographic and compositional hierarchy in dark mode."
+    ],
+    "useCases": [
+      "Independent journals and small research publications",
+      "Literary journals, translation reviews and small-press catalogs",
+      "Reading-led institutional websites with careful provenance",
+      "Source catalogs that benefit from a document-like index"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Between Lines: The words we carry"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 4157,
+      "sha256": "f1d06d90763e86126e15bdff5863e1e468cb59856aa90ce4111ec0943f0dcdfd",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "SETUP.md",
+      "bytes": 2359,
+      "sha256": "d7557151a3ff7579e32568cd4ff6a99530acc23c777b1aa589581582a1d0e61a",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 14560,
+      "sha256": "c4fa02d67dd2f1bea240e7c1d384ffe593de86346b78864101acd9ac987c545e",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "assets/translation-proof-mobile.svg",
+      "bytes": 1316,
+      "sha256": "fb09d42ebf630d7da63a115e5f021b7c50bd4b90f0073ca3cdbb743f7d34b7bd",
+      "mimeType": "image/svg+xml",
+      "binary": false
+    },
+    {
+      "path": "assets/translation-proof.svg",
+      "bytes": 1494,
+      "sha256": "399a4d0a10f0e09dfc80b8ada58c7246f61522c634377308fe8613022ed0403b",
+      "mimeType": "image/svg+xml",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 14460,
+      "sha256": "1ba2cf80f34356b1e982ac30abce58089105efb57a37fe0d08fadf0ccbc1d12b",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 4714,
+      "sha256": "31b95383f2958d074e9fd00489b5bf1f935847fca09486d976976cbcf40dd70a",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 6546,
+      "sha256": "da00f2f3e98395df351e91cb0e32a71ae7631de35c1bde3b74416b41ea5872f4",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 10628,
+      "sha256": "339843209667bf16b284f1807d0f4f6e8f767e385e6091fd256f2fa99090e546",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "assets/translation-proof.svg",
+      "assets/translation-proof-mobile.svg",
+      "SETUP.md",
+      "DESIGN.md",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Kami retained palette and design documentation in the Artulo catalog",
+        "license": "Apache-2.0",
+        "files": [],
+        "notices": [],
+        "note": "The stable factual identity, palette values and documented system font stack are retained as design characteristics. This implementation, writing and diagram are original; no upstream code, font binaries or imagery are copied. Original source remains credited at design://artulo/design-systems/kami."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/translation-proof.svg",
+        "author": "Artulo contributors",
+        "license": "MIT",
+        "source": "Original editorial proof comparing three newly authored English sentences",
+        "notice": "LICENSE.txt"
+      },
+      {
+        "path": "assets/translation-proof-mobile.svg",
+        "author": "Artulo contributors",
+        "license": "MIT",
+        "source": "Original narrow-screen stacked rendering of the same editorial proof",
+        "notice": "LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt"
+    ],
+    "redistributionNotes": "The complete new source, fictional editorial text, original example sentences and editorial proof are MIT licensed. Kami's stable name and palette/font characteristics are credited separately to the retained catalog. No third-party quotations, photographs or font binaries are redistributed. Keep Georgia in the font stack so the journal has a serif fallback on devices without Charter."
+  },
+  "revision": "48ebf8f62c04ad4614c7131951da8dee5b88a0293d0cee3ebd2edb67dcd4502d",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 18167,
+    "sha256": "a4d7c222268e0d0be466a5b3449b3df4ca2e0826cc794c11cd49132e4e84d30f",
+    "mimeType": "application/gzip"
+  }
+}

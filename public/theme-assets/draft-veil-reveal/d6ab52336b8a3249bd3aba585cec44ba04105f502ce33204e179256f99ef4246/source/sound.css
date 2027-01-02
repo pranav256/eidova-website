@@ -1,0 +1,62 @@
+/* Hallmark · theme: Veil Reveal · shape: app screen · nav: hide · footer: field index · signature: the moving waterline */
+/* Critique: move the lens below the illustration on narrow screens so no bird is hidden. */
+:root { --face:Inter,system-ui,sans-serif; --clear:transparent; --gap:clamp(1rem,3vw,3rem); --veil:linear-gradient(135deg,var(--vr-pigment-b),var(--vr-pigment-c)) }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:auto; width:min(92%,87rem); font:400 1rem/1.6 var(--face) }
+h1,h2,h3,p { margin:0; min-width:0; overflow-wrap:break-word }
+h1,h2 { font-weight:400; letter-spacing:-.045em; line-height:1.13; text-wrap:balance }
+h1 { font-size:clamp(2.1rem,4.5vw,4.8rem); text-align:center }
+h2 { font-size:clamp(1.8rem,3vw,3rem) }
+h3 { font-size:1.3rem; font-weight:500 }
+header,footer,nav,.ends,.mark,#counts>div { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.55rem 1rem }
+header,footer { padding-block:1.25rem }
+header { margin-bottom:var(--gap) }
+.mark { font-size:1.28rem; letter-spacing:-.05em; font-weight:600; text-decoration:none; gap:.5rem }
+.mark svg { stroke:currentColor; fill:none; stroke-width:3; stroke-linecap:round }
+a { display:inline-flex; align-items:center; min-height:2.75rem; color:inherit; text-underline-offset:.28rem }
+button,.primary { display:inline-grid; place-items:center; min-height:2.8rem; padding:.6rem 1rem; font:500 .94rem/1.4 var(--face); border:.0625rem solid var(--border); background:var(--card); color:var(--foreground); border-radius:.75rem; cursor:pointer; text-decoration:none }
+.primary,button[aria-pressed=true] { background:var(--primary); color:var(--primary-foreground); border-color:var(--primary) }
+button:hover:enabled,.primary:hover { box-shadow:0 0 0 .12rem var(--ring) }
+button:active:enabled,.primary:active { box-shadow:inset 0 0 0 .12rem var(--vr-rim) }
+button:disabled { background:var(--muted); color:var(--muted-foreground); border-style:dashed; cursor:default }
+:focus-visible { outline:.18rem solid var(--ring); outline-offset:.25rem }
+.lead,.caption { text-align:center; color:var(--muted-foreground); margin:1rem auto var(--gap) }
+.caption { font-size:.91rem }
+.stage { position:relative; display:grid; align-items:center; padding:clamp(2rem,6vw,6rem); border-radius:var(--radius); box-shadow:var(--vr-shadow); background:var(--vr-field); isolation:isolate; overflow:clip; min-height:min(44vw,39rem) }
+.scene { position:absolute; inset:0; z-index:-1; width:100%; height:100% }
+[data-mode=dark] .scene { filter:brightness(.69) saturate(.8) hue-rotate(15deg) }
+.lens { width:min(100%,21rem); padding:1.7rem; background:var(--vr-frost); border:.125rem solid var(--vr-rim); border-radius:var(--radius); box-shadow:var(--vr-shadow),0 0 0 .45rem var(--vr-hatch) }
+.lens p { margin:1rem 0 1.6rem; min-height:4.9em }
+.lens label { font-weight:500 }
+#tide { display:block; width:100%; height:2.75rem; margin:0; accent-color:var(--ring); cursor:pointer }
+.ends { font-size:.875rem; color:var(--muted-foreground); margin-bottom:1.4rem }
+#birds,#log { padding-block:clamp(2.5rem,6vw,5rem); border-bottom:.0625rem solid var(--border) }
+.species { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:var(--gap); margin-top:2rem }
+article { display:grid; gap:.8rem; justify-items:start; grid-template-rows:auto auto 1fr auto }
+article svg { width:100%; height:12rem; background:repeating-linear-gradient(135deg,var(--vr-hatch) 0 .07rem,var(--clear) .07rem .35rem),var(--veil); border-radius:var(--radius); padding:1rem }
+article p,#log p { max-width:35ch; color:var(--muted-foreground) }
+#log { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:var(--gap) }
+#log p { margin-top:1rem }
+#counts>div { padding-block:.75rem; gap:.55rem; border-bottom:.0625rem solid var(--border) }
+#counts button { min-width:2.8rem; padding:.4rem; font-size:1.25rem }
+#counts button:first-child { margin-left:auto }
+#counts span { min-width:1.6rem; text-align:center; font-variant-numeric:tabular-nums }
+#total { display:block; margin-top:1rem; font-size:1.35rem }
+@media(max-width:65rem) {
+  .stage { padding:0; background:var(--vr-field) }
+  .scene { position:static; height:auto }
+  .lens { width:auto; margin:1rem; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.5rem 1.5rem; align-items:center }
+  .lens p { min-height:0; margin:0; grid-column:1; grid-row:2/4 }
+  .lens .primary { grid-column:1/-1; justify-self:start }
+  .ends { margin-bottom:0 }
+}
+@media(max-width:45rem) {
+  nav { order:2; width:100%; justify-content:center }
+  .lens,.species,#log { grid-template-columns:minmax(0,1fr) }
+  .lens { padding:1.25rem; gap:.4rem }
+  .lens p { grid-row:auto; margin-bottom:.6rem }
+  .lens .primary { margin-top:.65rem }
+  .species { gap:2.4rem }
+  .scene { width:145%; max-width:none; margin-left:-43% }
+}

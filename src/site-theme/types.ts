@@ -22,7 +22,7 @@ export type SiteThemeSlots = {
 };
 
 export const defaultSiteTheme: SiteTheme = {
-  id: 'eidova-default',
+  id: 'artulo-default',
   title: `${brand.name} Atlas`,
   revision: '1',
   layout: 'atlas',

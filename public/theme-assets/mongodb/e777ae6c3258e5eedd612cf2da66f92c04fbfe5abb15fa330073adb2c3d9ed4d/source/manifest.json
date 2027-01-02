@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "mongodb",
+  "title": "MongoDB",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Burrow Survey",
+    "audience": "Natural history visitors reading a section drawing",
+    "purpose": "Explore three paths through a fictional rabbit warren and compare underground depths.",
+    "primaryAction": "Select a numbered route and compare the depth readings."
+  },
+  "design": {
+    "summary": "A wide geological section traces three passages below a line of turf. Bright green identifies the chosen route beside the selected depth.",
+    "composition": [
+      "Open with the survey title and a short reading instruction.",
+      "Follow the diagram with measurements and an optional depth comparison.",
+      "The host places a narrow navigation rail beside a broad horizontal preview, a vertical catalog of records and an inspector for related details."
+    ],
+    "typography": {
+      "body": "\"Euclid Circular A\",\"Segoe UI\",Helvetica,Arial,sans-serif",
+      "display": "\"MongoDB Value Serif\",\"Times New Roman\",Georgia,serif"
+    },
+    "palette": {
+      "background": "#e8edeb",
+      "ink": "#001e2b",
+      "surface": "#fff",
+      "muted": "#3d4f58",
+      "rule": "#b8c4c2",
+      "action": "#00684a",
+      "actionInk": "#fff"
+    },
+    "materials": [
+      "Cut earth",
+      "Survey contours",
+      "Green selected route"
+    ],
+    "useCases": [
+      "Natural history exhibits",
+      "Geology teaching",
+      "Interactive section drawings"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Burrow Survey | Under Clover Bank"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "LICENSE.txt",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "artulo.css",
+    "index.html",
+    "original/LICENSE",
+    "original/tokens.css",
+    "script.js",
+    "styles.css"
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original writing, diagrams and code",
+    "license": "MIT for authored work, bundled terms for original/tokens.css",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "OpenDesign bundled MongoDB system in content/artulo/design-systems/mongodb",
+        "license": "Apache-2.0-labelled bundled terms with modified sections 6 and 9",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "THIRD_PARTY_NOTICES.txt",
+          "original/LICENSE"
+        ],
+        "note": "Bundled MongoDB tokens preserved byte-for-byte. Active styles adapt the type stacks and dark palette."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "original/LICENSE"
+    ],
+    "redistributionNotes": "Preserve the listed notices with Burrow Survey. The illustrations and interaction code are original to this edition."
+  }
+}

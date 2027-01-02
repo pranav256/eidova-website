@@ -1,0 +1,19 @@
+:root {
+  --background:#090b12;
+  --surface:#121722;
+  --foreground:#f8fafc;
+  --secondaryText:#cbd5e1;
+  --accent:#60a5fa;
+  --accentText:#06101d;
+  --border:#94a3b8;
+  --focus:#fbbf24;
+}
+* { box-sizing:border-box }
+body { margin:0; background:var(--background); color:var(--foreground); font-family:Inter,system-ui,sans-serif; line-height:1.5 }
+button, select, input, textarea { color:inherit; font:inherit; max-width:100% }
+button, select, summary, input[type=range], input[type=checkbox] { cursor:pointer }
+button, select { min-height:2.75rem }
+:focus-visible { outline:.1875rem solid var(--focus); outline-offset:.25rem }
+a { display:inline-flex; align-items:center; min-height:2.75rem; color:inherit; text-underline-offset:.22em }
+svg { display:block; max-width:100%; height:auto }
+header,main{width:min(92%,78rem);margin:auto}header,main>div,section{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}header{border-bottom:.07rem solid var(--border);padding-block:1.2rem;color:var(--secondaryText)}main>div{padding:1.8rem 0}h1{font-size:clamp(3.1rem,7vw,6.2rem);line-height:1;letter-spacing:-.065em;margin:0}p{font-size:1.15rem;margin:.25rem 0}section{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(19rem,1fr);background:var(--surface);gap:0}figure{margin:0;border:.08rem solid var(--border)}svg{width:100%}figcaption{padding:1rem;font:1rem monospace;color:var(--secondaryText)}.panel{padding:clamp(1rem,2.5vw,2.5rem)}button{border:.07rem solid var(--border);background:var(--background);padding:.7rem;border-radius:.5rem;font-weight:600}#swap,#next{width:100%}#swap{background:var(--accent);color:var(--accentText)}button:disabled{opacity:.65;cursor:default}h2{font-size:1.1rem;margin:1.75rem 0 .75rem}.letters{display:grid;grid-template-columns:repeat(4,1fr);gap:.55rem}button[aria-pressed=true]{border-color:var(--focus);color:var(--focus)}output{display:block;color:var(--secondaryText);margin:1.2rem 0;min-height:3em}summary,footer{padding:1.2rem 0}ul{padding-left:1.2rem;font:1rem/2 monospace}footer{border-top:.07rem solid var(--border);color:var(--secondaryText);max-width:69ch;margin-bottom:1rem}@media(max-width:54rem){section{grid-template-columns:1fr}.panel{padding:1rem}h2{margin-top:1rem}output{min-height:0}}

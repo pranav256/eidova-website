@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Afterlight | Compare evening light in three gardens</title>
+  <link rel="stylesheet" href="light.css">
+  <script defer src="compare.js"></script>
+</head>
+<body id="top">
+  <header>
+    <strong><svg aria-hidden="true" viewBox="0 0 40 40"><path d="M1 21a19 19 0 0 1 38 0ZM4 25h32v4H4zm6 8h20v4H10Z"/></svg>Afterlight</strong>
+    <span>Summer study / Sample readings</span>
+    <a href="#guide">Reading guide ↓</a>
+  </header>
+  <main>
+    <div class="intro">
+      <h1>Find the <em>last light</em></h1>
+      <p>Compare two gardens as the sun sets.</p>
+    </div>
+    <section aria-label="Light comparison" class="instrument" hidden>
+      <div class="meters">
+        <div class="roof"><span>Roof garden</span><strong id="roof"></strong></div>
+        <div class="other">
+          <label for="garden">Compare with</label>
+          <select id="garden"><option value="orchard">Old orchard</option><option value="terrace">West terrace</option></select>
+          <strong id="other"></strong>
+        </div>
+      </div>
+      <div class="plot">
+        <div class="axis" aria-hidden="true"><span>1,000 lx</span><span>500</span><span>0</span></div>
+        <svg viewBox="0 0 960 300" preserveAspectRatio="none" role="img" aria-labelledby="chart-label">
+          <title id="chart-label">Light levels at fifteen-minute intervals. All values appear in the table below.</title>
+          <path class="grid" d="M0 0H960M0 150H960M0 300H960M120 0V300M240 0V300M360 0V300M480 0V300M600 0V300M720 0V300M840 0V300"/>
+          <polyline id="roof-line"/>
+          <polyline id="other-line"/>
+        </svg>
+        <div class="cursor" aria-hidden="true"><i></i><b></b></div>
+      </div>
+      <div class="dial">
+        <label for="time">Time <output for="time" id="chosen"></output></label>
+        <div class="track">
+          <input id="time" type="range" min="0" max="8" step="1" value="4">
+          <div aria-hidden="true"><span>18:00</span><span>18:30</span><span>19:00</span><span>19:30</span><span>20:00</span></div>
+        </div>
+      </div>
+      <p role="status" id="verdict"></p>
+    </section>
+    <section id="guide" aria-labelledby="how">
+      <h2 id="how">Reading the lines</h2>
+      <p>A lux reading tells you how much light falls on a surface. Imagine a sketchbook lying flat on a bench. Taller points mean more light reaches the paper.</p>
+      <p>These numbers describe an invented midsummer evening. The orchard loses light early under its canopy. The west terrace catches a late gap between two roofs.</p>
+    </section>
+    <details>
+      <summary>All nine readings</summary>
+      <table>
+        <caption>Light on the bench in lux, every 15 minutes</caption>
+        <thead><tr><th scope="col">Time</th><th scope="col">Roof garden</th><th scope="col" id="orchard">Old orchard</th><th scope="col" id="terrace">West terrace</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">18:00</th><td>945</td><td>720</td><td>610</td></tr>
+          <tr><th scope="row">18:15</th><td>870</td><td>585</td><td>570</td></tr>
+          <tr><th scope="row">18:30</th><td>785</td><td>405</td><td>510</td></tr>
+          <tr><th scope="row">18:45</th><td>600</td><td>355</td><td>560</td></tr>
+          <tr><th scope="row">19:00</th><td>550</td><td>250</td><td>680</td></tr>
+          <tr><th scope="row">19:15</th><td>405</td><td>180</td><td>595</td></tr>
+          <tr><th scope="row">19:30</th><td>345</td><td>85</td><td>385</td></tr>
+          <tr><th scope="row">19:45</th><td>170</td><td>50</td><td>170</td></tr>
+          <tr><th scope="row">20:00</th><td>55</td><td>20</td><td>30</td></tr>
+        </tbody>
+      </table>
+    </details>
+  </main>
+  <footer>Afterlight · Garden studies <a href="#top">Compare gardens ↑</a></footer>
+</body>
+</html>

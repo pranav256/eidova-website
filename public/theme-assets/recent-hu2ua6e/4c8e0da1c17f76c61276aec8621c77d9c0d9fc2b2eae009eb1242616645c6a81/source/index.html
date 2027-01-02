@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Arrange three stones in a dry garden and change the rake pattern to explore the space between them."><title>Still Rake | A garden in three stones</title><link rel="stylesheet" href="styles.css"><script defer src="script.js"></script></head>
+<body><div class="sheet"><header>Still Rake <a href="#practice">Garden exercises</a></header>
+<main><section class="intro"><h1>A garden in three stones</h1><p>Drag a stone or tap it and then tap the sand. You can also focus a stone and move it with the arrow keys.</p></section>
+<section class="plot" aria-label="Stone arrangement">
+ <div id="bed" data-pattern="lines">
+  <button aria-label="Move slate" class="stone" id="slate"><svg viewBox="0 0 120 90" aria-hidden="true"><path fill="#47595f" d="M7 46Q9 30 32 16L76 7 109 36 115 61 86 80 38 84 10 67Z"/><path fill="#78898b" d="M7 46 32 16 76 7 62 40 17 58Z"/><path fill="#a1adaa" d="M76 7 109 36 62 40Z"/><path fill="#35464e" d="M10 67 62 40 115 61 86 80 38 84Z"/></svg></button>
+  <button aria-label="Move sandstone" class="stone" id="sandstone"><svg viewBox="0 0 120 90" aria-hidden="true"><path fill="#987b5f" d="M12 58Q7 26 43 12T107 36Q124 78 83 81T12 58"/><path fill="#c9ae8c" d="M12 58Q7 26 43 12T107 36Q74 23 55 42T12 58"/><path d="M22 48Q50 37 61 28T104 30M43 66Q69 42 95 48" stroke="#e0cbb1" stroke-width="3" fill="none"/></svg></button>
+  <button aria-label="Move moss stone" class="stone" id="moss"><svg viewBox="0 0 120 90" aria-hidden="true"><path fill="#526250" d="M6 54Q21 14 60 7L100 24 114 60Q88 88 35 80Z"/><path fill="#82986e" d="M6 54Q21 14 60 7L100 24 49 45 35 80Z"/><path fill="#a8b586" d="M27 25 60 7 97 24 63 33Z"/><path fill="#394939" d="M35 80 73 49 114 60Q88 88 35 80Z"/></svg></button>
+ </div>
+ <div class="tools"><label>Rake pattern <select id="pattern"><option value="lines">Parallel lines</option><option value="arcs">Concentric arcs</option><option value="slant">Diagonal lines</option></select></label><p role="status" id="status">Three stones on the sand</p><button id="reset">Restore garden</button></div>
+</section>
+<article id="practice"><h2>Two garden exercises</h2><p>Move the two smaller stones close to the slate. Notice how a large area of empty sand makes the group feel like an island.</p><p>Now spread the stones into a triangle. Switch to concentric arcs. Does your eye settle on a stone or follow the grooves?</p></article></main>
+<footer>Garden studies / Sand and stone</footer></div></body></html>

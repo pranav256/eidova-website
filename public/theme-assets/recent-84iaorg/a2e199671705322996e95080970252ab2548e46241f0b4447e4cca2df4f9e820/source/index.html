@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Line Choir | Make an entrance together</title>
+  <meta name="description" content="A silent rehearsal desk for staggered ensemble entrances. Set your pace, follow four voice cues and take a score to rehearsal.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#rehearsal">Skip to rehearsal</a>
+<header><a class="brand" href="#top"><span class="mark" aria-hidden="true">≋</span> Line Choir</a><nav aria-label="Main"><a href="#rehearsal">Rehearse</a><a href="#practice">Practice notes</a></nav><span class="edition">Field exercise / 01</span></header>
+<main>
+  <section class="intro" aria-labelledby="title"><p class="eyebrow">Four voices. One shared breath.</p><h1 id="title">A little space.<br>A better entrance.</h1><div class="intro-note"><span aria-hidden="true">↳</span><p>A silent entrance exercise for small ensembles. Find your cue, join the room and listen.</p></div></section>
+  <section id="rehearsal" aria-labelledby="score-title">
+    <div class="score-heading"><div><p class="eyebrow">The rehearsal desk</p><h2 id="score-title">Enter, then listen.</h2></div><span class="badge">16 beats · 4 voices · silent</span></div>
+    <div class="desk">
+      <aside class="settings" aria-label="Rehearsal settings"><span class="number">01 / Set the room</span><label for="tempo">Pace <output id="tempoValue" for="tempo">72 beats/min</output></label><input id="tempo" type="range" min="48" max="120" step="4" value="72"><label for="gap">Space between entries</label><select id="gap"><option value="2">2 beats · close weave</option><option value="3" selected>3 beats · room to listen</option><option value="4">4 beats · long breath</option></select><p>Hold a vowel to beat 16, or follow silently.</p><button id="start" type="button">Start rehearsal <span aria-hidden="true">↗</span></button><button id="reset" type="button" class="quiet">Back to start</button></aside>
+      <div class="score"><div class="score-meta"><span>02 / FOLLOW THE ENTRANCES</span><span id="position">Ready / 16</span></div><div class="beat-ruler" aria-hidden="true"><span></span><div><span>01</span><span>05</span><span>09</span><span>13</span><span>16</span></div></div><div id="voices"></div><div class="conductor"><div class="pulse" id="pulse" aria-hidden="true">+</div><div><p id="cue" role="status">Take a breath. Voice I begins on beat 1.</p><p class="hint">The cue moves one beat at a time. Pause whenever the room needs it.</p></div></div></div>
+    </div>
+    <div class="score-footer"><p><span aria-hidden="true">↳</span> Bring the same starting point to your next rehearsal.</p><a id="save" download="line-choir-entrance-score.svg" href="#rehearsal">Download score <span aria-hidden="true">↓</span></a></div>
+  </section>
+  <section id="practice" aria-labelledby="practice-title"><div class="practice-heading"><p class="eyebrow">Less to count. More to hear.</p><h2 id="practice-title">Three ways into the room.</h2></div><div class="notes"><article><span class="number">1 / Arrive</span><h3>Let the pulse settle.</h3><p>Run once in silence. Everyone follows the beat; only the voice being cued takes a breath. Knowing when not to enter is part of the exercise.</p></article><article><span class="number">2 / Join</span><h3>Leave space for the next voice.</h3><p>Choose one comfortable pitch together. Voice 1 starts, then the others join at their cues. Keep the sound light enough to hear each new arrival.</p></article><article><span class="number">3 / Listen</span><h3>Change places, not volume.</h3><p>Swap who takes each number. Try a wider gap, then bring the voices closer. Finish together after beat 16 and notice how the room changed.</p></article></div></section>
+</main>
+<footer><a class="brand" href="#top">Line Choir</a><p>An original, offline rehearsal exercise.<br>No microphone, audio or account required.</p><a href="NOTICE.txt">Credits &amp; license</a></footer>
+</body>
+</html>

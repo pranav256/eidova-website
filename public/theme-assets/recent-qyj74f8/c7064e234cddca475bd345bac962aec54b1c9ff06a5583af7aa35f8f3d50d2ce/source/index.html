@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Inspect Unicode code points to reveal invisible spaces and combining accents in short text."><title>Quiet Type · Unicode inspector</title><link rel="stylesheet" href="styles.css"><script defer src="script.js"></script></head>
+<body><main><header><h1>Quiet Type</h1><p>Look inside a line of text.</p></header>
+<section aria-label="Code point viewer"><div class="dial"><button id="back" aria-label="Previous code point">←</button><output aria-live="polite"><bdi id="glyph"></bdi><span id="code"></span><small id="position"></small></output><button id="forward" aria-label="Next code point">→</button></div>
+<label for="text">Your text</label><textarea id="text" rows="2" maxlength="160" spellcheck="false" dir="auto">cafe&#769; · café</textarea>
+<div id="strip" role="group" aria-label="Jump to a code point"></div></section>
+<nav aria-label="Examples"><button id="spaces">Hidden spaces</button><button id="accents">Two accents</button><button id="clear">Clear</button></nav>
+<details><summary>Why does one letter take two steps?</summary><p>Some letters combine a base with a separate mark. In the accents example, the first é uses e and a combining acute accent. The last é uses a single code point. Both may look identical.</p><p>The space example puts an ordinary space, a nonbreaking space and a zero-width space between four letters. Select a dot or step with the arrows to read the value.</p></details></main>
+<footer>Processed here in your browser · <a href="NOTICE.txt">Credits</a></footer></body></html>

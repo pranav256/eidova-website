@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-margin-walks",
+  "title": "Artulo Margin Walks",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Footfall Fieldbook",
+    "audience": "Walkers estimating the length of a path without a GPS receiver",
+    "purpose": "Calibrate step length on a measured course, then estimate the distance of a longer walk.",
+    "primaryAction": "Log repeated 20 metre walks and apply the combined step length to a new count."
+  },
+  "design": {
+    "summary": "A printed trail winds through a green margin beside two numbered field exercises. Each logged crossing adds a row to the fieldbook.",
+    "composition": [
+      "An illustrated trail runs through a green margin beside two numbered exercises; logged crossings form a fieldbook beneath the step-count entry.",
+      "Artulo keeps a narrow contents area in a wide margin and alternates catalog images and text across unequal columns, with a notebook rule beneath each entry."
+    ],
+    "typography": {
+      "display": "Inter semibold",
+      "body": "Inter regular",
+      "mono": "Tabular Inter for distances"
+    },
+    "palette": {
+      "background": "#e9e8e1",
+      "surface": "#faf7ed",
+      "foreground": "#25362f",
+      "secondaryText": "#59665b",
+      "accent": "#375b4b",
+      "accentText": "#ffffff",
+      "border": "#88978a",
+      "focus": "#25362f"
+    },
+    "materials": [
+      "Cream notebook stock",
+      "Green contour lines",
+      "Ruled entries"
+    ],
+    "useCases": [
+      "Field work",
+      "Outdoor maths",
+      "Walking instruction"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Footfall Fieldbook · Measure your step"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 665,
+      "sha256": "fe9650234b1ef4c5a0d8479c0bec639034b9c4e815863a050b78a807f8c91c37",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 692,
+      "sha256": "2a73fcc3cdeae11c4b438d8e0b4da3a01a8da9a506c9d6f952beb7ae14961ff0",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 618,
+      "sha256": "7be5764575645733153a74c0416adcdf0850a9a66edc22d7b9ee9c9a8dfd5c9d",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 568,
+      "sha256": "5eb205d7fca0488e31dd0707f4f8d7425057fb90d4bada6c4dc4a44d07a5b0d5",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 3296,
+      "sha256": "ce789dba7b57e3f0e5a5e3d4fb7926428af2da2dc0f6e11524d75731ee7e41b4",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "assets/inter-latin-400-normal.woff2",
+      "bytes": 23664,
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-500-normal.woff2",
+      "bytes": 24272,
+      "sha256": "f3779f1efccc4bdcdf9c0a02ab95bf6bd092ed09c48c08cedc725889edd1d19f",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-600-normal.woff2",
+      "bytes": 24452,
+      "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "catalog-themes.json",
+      "bytes": 3519,
+      "sha256": "f29671499e48c0dc0be9eb55a4ef2bf4822a49e489691409633287ddf4ca85fd",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 3143,
+      "sha256": "e0bd1ccd148c8477c0ea793dff883e1608399780259f35f2448527b3c85e72a1",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/Inter-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/Template-MIT.txt",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/lucide-react-LICENSE.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-dom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 4761,
+      "sha256": "53c296d50e07423d6e3a99b3ffd7bfced31958d08547154757a6b50d54578a72",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 5996,
+      "sha256": "8fc2b09de4222c62c2ee0d2f4d88001e60c752c3eaf1ce956dd5715f357a562a",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "pace.css",
+      "bytes": 2737,
+      "sha256": "bf779efd01c3347d80cc0fa48f4db2c1243c8ed4eb16b607b382a52a778278e5",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "pace.js",
+      "bytes": 1407,
+      "sha256": "32ac1ed14b2cab5538718ddde455386f8c737343a7e52c666d110a454e78c6c2",
+      "mimeType": "text/javascript",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "NOTICE.txt",
+      "README.md",
+      "artulo.css",
+      "index.html",
+      "pace.css",
+      "pace.js"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/draft-margin-walks",
+        "license": "MIT for the supplied adaptation",
+        "files": [
+          "catalog-themes.json",
+          "original/tokens.css"
+        ],
+        "notices": [
+          "licenses/Template-MIT.txt",
+          "THIRD_PARTY_NOTICES.txt"
+        ]
+      },
+      {
+        "source": "Open Design catalog",
+        "license": "Supplied Open Design terms including modified Apache-2.0 sections 6 and 9",
+        "files": [],
+        "notices": [
+          "licenses/original/LICENSE"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "NOTICE.txt",
+      "licenses/Template-MIT.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Original path, contours and field exercises use the Margin Walks palette and local Inter family. Retain the original notices with the website."
+  },
+  "revision": "99fb514a7ecca063b10426ba6429bc2755a2896f79d5b362bdcbf2ed447944b2",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 90344,
+    "sha256": "f6c41d80bce6d473054f39a77ce8c2992efd35c65b1a3d45a1448cbeb934c457",
+    "mimeType": "application/gzip"
+  }
+}

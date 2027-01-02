@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-plugin-examples-html-ppt-hermes-cyber-terminal",
+  "title": "Artulo Hermes Cyber Terminal",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Zenith Desk",
+    "audience": "First-time observers planning a winter outing",
+    "purpose": "Rehearse three sky observations and budget time outside",
+    "primaryAction": "Assemble a timed field list from a schematic sky chart"
+  },
+  "design": {
+    "summary": "A mint sight ring moves across a dark winter sky as the observer builds a short practice session. A separate field list adds up observing time.",
+    "composition": [
+      "A circular chart shares the top row with a target selector and one observation exercise. The ring and the adjacent exercise always show the same target.",
+      "A ruled list keeps planned minutes separate from the chart. Fieldcraft notes explain the limits of this schematic.",
+      "On Artulo the main task occupies the left column. A framed secondary console spans the heading and main content on wide screens."
+    ],
+    "typography": {
+      "body": "Geist with system and Helvetica fallbacks",
+      "display": "JetBrains Mono, SFMono-Regular, Menlo and monospace for targets and readouts"
+    },
+    "palette": {
+      "Space": "#0a0c10",
+      "Console": "#12141a",
+      "Text": "#e4e2d8",
+      "Sight": "#7ed3a4"
+    },
+    "materials": [
+      "Mint strokes mark a sight on a concentric SVG chart.",
+      "A subtle square grid and double rules distinguish the host controls."
+    ],
+    "useCases": [
+      "Astronomy workshops",
+      "Observation checklists",
+      "Exhibit guides"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Zenith Desk | First night outside"
+    }
+  ],
+  "files": [
+    {
+      "path": "APACHE.txt",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "DESIGN.md",
+      "bytes": 1477,
+      "sha256": "83fcce1dec8ca9a21586fddba60dd14a42d1ea3a59b5aec842c7e7b6ed65342a",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "REFERENCE.txt",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "SETUP.md",
+      "bytes": 670,
+      "sha256": "f637b7d441b3931ed3d3545fa7eae44fc7ff40ab5934157f167e8d032b76d8cb",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 10088,
+      "sha256": "6cd154dd2fd4d357969437a8e7cba64383be7ba2ebbd85ce8e74bbd72caad926",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 7241,
+      "sha256": "48b81d07460fffbc61b488152992ac43116e14b408c1f9a64692d11253c804fa",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3499,
+      "sha256": "6884e2ea68badfac5e310662c33ec84804b4427e8722dc57df7ebc80ca12c6d7",
+      "mimeType": "application/json",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "artulo.css",
+      "SETUP.md",
+      "DESIGN.md",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Underlying Hermes Cyber Terminal palette and native Geist and JetBrains Mono stacks catalog reference",
+        "license": "Apache-2.0",
+        "files": [
+          "APACHE.txt"
+        ],
+        "notices": [
+          "APACHE.txt"
+        ],
+        "note": "Reference license retained separately. No original component implementation is shipped."
+      },
+      {
+        "source": "design://artulo/design-templates/draft-baseline-plugin-examples-html-ppt-hermes-cyber-terminal",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "REFERENCE.txt"
+        ],
+        "note": "Hermes Cyber Terminal palette and native Geist and JetBrains Mono stacks. Only design characteristics inform this original site. The catalog identifies the reference as MIT."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "REFERENCE.txt",
+      "APACHE.txt"
+    ],
+    "redistributionNotes": "Original Zenith Desk website and Artulo presentation released under MIT. Preserve LICENSE.txt, REFERENCE.txt, APACHE.txt when redistributing. No upstream demo code or imagery is included."
+  },
+  "revision": "95e62dc3a36fbedc6e7542b33d11b95f687b31e9ee5010aace2e51b8111f7a04",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 11179,
+    "sha256": "5f885b8fdbf3c8db61f245ed057a4b4058a405abd3d91cbdd5185996ca86bfb9",
+    "mimeType": "application/gzip"
+  }
+}

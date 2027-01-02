@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paw Roll | Trick certificates</title>
+  <meta name="description" content="Create a printable dog trick certificate by entering a name and choosing learned skills.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+<header><strong>Paw Roll</strong><a href="#steps">Training notes</a></header>
+<main><section class="maker"><div><h1>One proud pup</h1><p>Make a trick certificate for your dog.</p>
+<label for="pet">Dog’s name</label><input id="pet" maxlength="32" value="Pip" autocomplete="off">
+<fieldset><legend>Tricks learned</legend><label><input type="checkbox" value="Sit" checked>Sit</label><label><input type="checkbox" value="Spin">Spin</label><label><input type="checkbox" value="High five" checked>High five</label><label><input type="checkbox" value="Roll over">Roll over</label></fieldset>
+<button type="button" id="print" aria-describedby="hint">Print certificate</button><p role="status" aria-live="polite" id="hint"></p></div>
+<article aria-label="Certificate"><span>Paw Roll trick club</span>
+<svg viewBox="0 0 310 218" role="img" aria-label="Happy puppy wearing a purple graduation cap">
+<g stroke="#343044" stroke-width="4" stroke-linejoin="round"><circle cx="155" cy="118" r="96" fill="#efeaff" stroke="none"/><path fill="#c4774c" d="M103 65Q49 49 41 112T72 182L113 121M211 65q59-11 62 64t-44 45l-37-72Z"/>
+<path fill="#ffeecc" d="M78 143Q64 48 149 46 242 40 234 146C234 225 81 226 78 143Z"/><path fill="#c4774c" stroke="none" d="M173 64Q224 48 231 114C220 163 154 151 173 64Z"/>
+<path fill="#8173c8" d="M104 48v32q54-23 106 0V44ZM58 37l95-31 101 29-97 31Z"/><path d="M249 37v45"/><circle cx="249" cy="85" r="7" fill="#ffc850"/>
+<g fill="#343044"><circle cx="122" cy="113" r="6"/><circle cx="191" cy="113" r="6"/><path d="M144 136q12-7 25 0-11 24-25 0Z"/></g><path fill="#f992a0" d="M143 156q13-18 26 0v13q-12 18-26 0Z"/><path fill="none" d="M124 146q16 20 32 0 17 20 33 0"/></g>
+<path fill="#8173c8" d="m26 34 4 11 12 4-12 5-4 11-4-11-12-5 12-4Zm249 138 5 12 13 5-13 5-5 13-5-13-12-5 12-5Z"/></svg>
+<h2 id="name">Pip</h2><p>has mastered</p><output id="skills"></output></article></section>
+<section id="steps"><h2>Training notes</h2><p>Practise one trick at a time in a quiet spot. Mark each small success with a favourite reward and stop for a break while your dog is still keen.</p><a href="#top">Back to the certificate</a></section></main>
+</body>
+</html>

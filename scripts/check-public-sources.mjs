@@ -19,7 +19,7 @@ aliases.set('plugin-examples-html-ppt-hermes-cyber-terminal', {
 
 export function checkAlias(id, palette, descriptor, resources) {
   const source = aliases.get(id);
-  const uri = `design://eidova/${source.kind}/${source.id}`;
+  const uri = `design://artulo/${source.kind}/${source.id}`;
   assert.equal(palette.sourceUri, uri, `${id} retained source URI`);
   assert.equal(descriptor.inherited.sourceUri, uri, `${id} generated source URI`);
   const rows = resources.filter(row => row.kind === source.kind && row.id === source.id);
@@ -100,7 +100,7 @@ export function inspectDetailDelivery(html, entry) {
   const images = elements(main, 'img');
   for (const shot of detail.screenshots) {
     assert.equal(shot.sourceRevision, revision, `${id}: stale screenshot source revision.`);
-    assert.ok(['standalone', 'eidova'].includes(shot.view) && ['light', 'dark'].includes(shot.mode), `${id}: invalid screenshot view or mode.`);
+    assert.ok(['standalone', 'artulo'].includes(shot.view) && ['light', 'dark'].includes(shot.mode), `${id}: invalid screenshot view or mode.`);
     assert.ok(shot.url.startsWith(prefix + 'screenshots/'), `${id}: screenshot is outside selected revision.`);
     const image = images.find(image => image.src === shot.url);
     assert.ok(image, `${id}: indexed screenshot missing from actual HTML.`);
@@ -113,7 +113,7 @@ export function inspectDetailDelivery(html, entry) {
     assert.ok(caption.includes(detail.verification[shot.view] === 'passed' ? 'Internal review recorded' : 'Internal review pending'), `${id}: screenshot caption misstates review status.`);
     assert.ok(caption.includes('Human visual approval is not recorded'), `${id}: screenshot caption lacks approval boundary.`);
   }
-  for (const view of ['standalone', 'eidova']) {
+  for (const view of ['standalone', 'artulo']) {
     const shots = detail.screenshots.filter(shot => shot.view === view);
     assert.ok(detail.verification[view] !== 'passed' || shots.length, `${id}: passed ${view} review without captures.`);
     if (!shots.length) assert.ok(text.includes(view === 'standalone'

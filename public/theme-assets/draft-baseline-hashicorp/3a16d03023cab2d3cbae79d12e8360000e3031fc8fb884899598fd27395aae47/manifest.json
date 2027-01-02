@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-hashicorp",
+  "title": "Artulo HashiCorp",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Framevault",
+    "audience": "Editors planning storage for a video production",
+    "purpose": "Check how much footage fits before booking archive storage.",
+    "primaryAction": "Enter the recording plan and compare retention across one, two and three copies."
+  },
+  "design": {
+    "summary": "A video archive calculator pairs recording inputs with a segmented capacity meter and copy comparison. The Artulo adapter arranges navigation and controls in a rail beside compact catalog rows.",
+    "composition": [
+      "The recording schedule sits beside a report that leads with required storage.",
+      "A segmented bar shows available capacity and text identifies the full shortfall.",
+      "A table compares the same footage with one, two or three copies.",
+      "Artulo places navigation in a desktop rail, previews in horizontal rows and the Docs directory in a compact grid."
+    ],
+    "typography": {
+      "body": "System UI, Segoe UI, Helvetica or Arial for input labels and explanatory text",
+      "display": "Locally available HashiCorp Sans or Inter, then the platform sans-serif stack",
+      "mono": "System monospace, SF Mono, JetBrains Mono, Menlo, Monaco or Consolas for quantities"
+    },
+    "palette": {
+      "charcoal": "#15181e",
+      "panel": "#0d0e12",
+      "ink": "#efeff1",
+      "blue": "#1060ff",
+      "secondary": "#b2b6bd"
+    },
+    "materials": [
+      "Dark neutral equipment panels with thin separators",
+      "Blue calculation control and segmented capacity scale",
+      "Half-rem corners and aligned monospaced figures"
+    ],
+    "useCases": [
+      "Post-production storage planning",
+      "Technical capacity estimators",
+      "Archive management tools"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Framevault · Video archive capacity"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 1687,
+      "sha256": "b034f630065d2cbac2abd2dc5d6862d201fc8b95dd310930053371386fa8da8a",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "SETUP.md",
+      "bytes": 1128,
+      "sha256": "a14852a6db1ae640b7b77c42e4f84df3a3dd47ff43a99e9b25582b9c5ab4a350",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 786,
+      "sha256": "8aa2535b39bc588f2f68f67ddfa8cc14c2611d880eef3b474dae08dc546160cd",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 13801,
+      "sha256": "db9c9892e227567c473178ef7d056849160b3fee4481a547b201922655c70ee8",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 3951,
+      "sha256": "e34f7a92f12f719f5698fc82d559d21fef487df76c3e9c1462557b36c8c6e3d8",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/Inter-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/lucide-react-LICENSE.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-dom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/retained-MIT.txt",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 4394,
+      "sha256": "ea230631b143ba52107d9bd58243db33a3276ab0769b98135d47a21d7fe25145",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 1944,
+      "sha256": "dc707e7cfa535f1957a012ddec061f36f6beb2014fce6cf8225fe4e185d8cca5",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 5673,
+      "sha256": "a9776c4786dfdd8a5c5a94587e1a7deb079ff034fb60cdbd178b0c6ff3973d2d",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "LICENSE.txt",
+      "SETUP.md",
+      "artulo.css",
+      "index.html",
+      "script.js",
+      "styles.css"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/draft-baseline-hashicorp",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt",
+          "licenses/retained-MIT.txt"
+        ],
+        "note": "Retained baseline theme direction, appearance tokens and typography. Dependency notices describe that upstream package. The new standalone uses native browser controls and no third-party JavaScript."
+      },
+      {
+        "source": "design://artulo/design-systems/hashicorp",
+        "license": "Apache-2.0",
+        "files": [],
+        "notices": [
+          "licenses/original/LICENSE"
+        ],
+        "note": "Open Design contributors supplied the palette, spacing and type direction. The original notice is preserved."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/retained-MIT.txt"
+    ],
+    "redistributionNotes": "Keep the MIT license for this original implementation and the separate upstream notices. The type stacks use locally installed fonts and system fallbacks. No proprietary font files or reference images are included."
+  },
+  "revision": "3a16d03023cab2d3cbae79d12e8360000e3031fc8fb884899598fd27395aae47",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 16649,
+    "sha256": "673597afe907dcf8e5688d86bb2dff0ebf95d9c977be51a369b28860808654ef",
+    "mimeType": "application/gzip"
+  }
+}

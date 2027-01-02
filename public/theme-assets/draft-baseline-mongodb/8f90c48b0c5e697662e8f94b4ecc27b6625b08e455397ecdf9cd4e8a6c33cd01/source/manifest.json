@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1, "id": "draft-baseline-mongodb", "title": "Artulo MongoDB", "classification": "website", "status": "implemented",
+  "concept": {"name": "Field Reel", "audience": "Field recordists and small documentary crews", "purpose": "Estimate how much uncompressed audio fits on a recorder’s remaining storage.", "primaryAction": "Set available space and recording format to calculate hours and minutes."},
+  "design": {
+    "summary": "A green duration reading and a drawn waveform sit beside a compact recorder panel. The panel updates the time and hourly storage rate together, with the calculation explained below.",
+    "composition": ["Serif question above a ruled work surface", "Time display facing four recording settings", "Method and channel explanation below the panel", "Artulo keeps navigation on a studio rail and uses a second column for setup and reference material"],
+    "typography": {"display": "MongoDB Value Serif with Times New Roman and Georgia fallbacks", "body": "Euclid Circular A with Segoe UI and Helvetica fallbacks", "mono": "Source Code Pro with local monospace fallbacks"},
+    "palette": {"forest": "#001e2b", "panel": "#1c2d38", "signal": "#00ed64", "text": "#e8edeb"},
+    "materials": ["Deep teal enamel", "Green meter markings", "Thin engraved rules"],
+    "useCases": ["Audio production calculators", "Field equipment guides", "Technical reference consoles"]
+  },
+  "entrypoint": "index.html", "pages": [{"path": "index.html", "title": "Field Reel | Recording time calculator"}],
+  "files": ["index.html", "style.css", "main.js", "artulo.css", "DESIGN.md", "SETUP.md", "LICENSE.txt", "retained/LICENSE", "retained/THIRD_PARTY_NOTICES.txt", "retained/licenses/Inter-LICENSE.txt", "retained/licenses/lucide-react-LICENSE.txt", "retained/licenses/react-LICENSE.txt", "retained/licenses/react-dom-LICENSE.txt", "retained/licenses/original/LICENSE"],
+  "siteTheme": {"layout": "studio", "css": "artulo.css", "fonts": []},
+  "documentation": {"setup": "SETUP.md", "design": "DESIGN.md"},
+  "provenance": {
+    "author": "Artulo contributors", "license": "MIT",
+    "authored": ["index.html", "style.css", "main.js", "artulo.css", "DESIGN.md", "SETUP.md", "LICENSE.txt"],
+    "upstream": [
+      {"source": "design://artulo/design-templates/draft-baseline-mongodb", "license": "MIT", "files": [], "notices": ["retained/LICENSE", "retained/THIRD_PARTY_NOTICES.txt", "retained/licenses/Inter-LICENSE.txt", "retained/licenses/lucide-react-LICENSE.txt", "retained/licenses/react-LICENSE.txt", "retained/licenses/react-dom-LICENSE.txt"], "note": "Reference template and dependency notices preserved separately from the new calculator."},
+      {"source": "design://artulo/design-systems/mongodb", "license": "Apache-2.0", "files": [], "notices": ["retained/licenses/original/LICENSE"], "note": "Palette and declared font stack adapted from the catalog system. See the full supplied license terms."}
+    ],
+    "assets": [{"path": "index.html", "source": "Original inline waveform illustration", "author": "Artulo contributors", "license": "MIT", "notice": "LICENSE.txt"}],
+    "retainedNotices": ["LICENSE.txt", "retained/LICENSE", "retained/THIRD_PARTY_NOTICES.txt", "retained/licenses/Inter-LICENSE.txt", "retained/licenses/lucide-react-LICENSE.txt", "retained/licenses/react-LICENSE.txt", "retained/licenses/react-dom-LICENSE.txt", "retained/licenses/original/LICENSE"],
+    "redistributionNotes": "Keep the calculator license and retained notices together. Proprietary fonts are named as local preferences only. The project supplies no font binaries or reference component code."
+  }
+}

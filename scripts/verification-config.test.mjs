@@ -39,11 +39,11 @@ test('browser executable rejects empty, malformed and URL overrides', () => {
 });
 
 test('MCP default is the repository sibling, independent of cwd', () => {
-  assert.equal(mcpFile('content/eidova/index.json', {}).href, new URL('../../eidova-mcp/content/eidova/index.json', import.meta.url).href);
+  assert.equal(mcpFile('content/artulo/index.json', {}).href, new URL('../../artulo-mcp/content/artulo/index.json', import.meta.url).href);
   const cwd = process.cwd();
   try {
     process.chdir(fixtureRoot);
-    assert.equal(mcpFile('scripts/browser-contrast.mjs', {}).href, new URL('../../eidova-mcp/scripts/browser-contrast.mjs', import.meta.url).href);
+    assert.equal(mcpFile('scripts/browser-contrast.mjs', {}).href, new URL('../../artulo-mcp/scripts/browser-contrast.mjs', import.meta.url).href);
   } finally { process.chdir(cwd); }
 });
 

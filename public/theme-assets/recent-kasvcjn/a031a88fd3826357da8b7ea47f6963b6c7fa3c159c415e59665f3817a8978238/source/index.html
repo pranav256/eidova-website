@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Missing Ink · A colour memory game</title>
+  <meta name="description" content="Remember the colours in an abstract print and identify the ink removed from a single shape.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+<header><b>Missing Ink</b><a href="#rules">How to play ↓</a></header>
+<main><section><figure><svg viewBox="0 0 600 510" role="img" aria-label="Abstract print with four shapes">
+<path d="M0 0H600V510H0Z" fill="#ebe7dd"/>
+<g class="art"><path d="M47 45H247V225H47Z"/><circle cx="429" cy="135" r="110"/><path d="M33 465L148 263 277 465Z"/><path d="M323 277H555V343H409V404H555V470H323Z"/></g></svg>
+<figcaption>Print 01</figcaption></figure>
+<div class="play"><p id="score">0 correct in 0 rounds</p><h1>Remember the colour</h1><p role="status">Study the painting. When you’re ready, hide one colour.</p>
+<button id="begin">Start round</button><div class="options" hidden><button style="--ink:var(--ink-0)">Violet</button><button style="--ink:var(--ink-1)">Mint</button><button style="--ink:var(--ink-2)">Blue</button><button style="--ink:var(--ink-3)">Pink</button></div>
+<button id="next" hidden>New painting</button><button id="reset">Reset score</button></div></section>
+<article id="rules"><h2>How to play</h2><p>Each print uses four inks. Study the shapes before starting a round. One shape will lose its colour. Pick the missing ink to reveal the original. You get one guess per print and as much time as you like.</p><a href="#top">Return to print ↑</a></article></main>
+</body>
+</html>

@@ -13,9 +13,9 @@ export type ThemeSelection = SavedThemeSelection & {
   invalidTheme: boolean;
 };
 
-export const themeSelectionKey = 'eidova-site-appearance-v1';
-export const defaultThemeId = 'eidova-default';
-const internalOrigin = 'https://eidova.invalid';
+export const themeSelectionKey = 'artulo-site-appearance-v1';
+export const defaultThemeId = 'artulo-default';
+const internalOrigin = 'https://artulo.invalid';
 
 export function isThemeId(value: unknown): value is string {
   return typeof value === 'string' && /^[a-z0-9][a-z0-9_-]{0,80}$/.test(value);

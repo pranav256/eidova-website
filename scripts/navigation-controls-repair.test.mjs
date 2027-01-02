@@ -47,13 +47,13 @@ test('applying a theme keeps settings in a closed menu, including while another 
 
 test('design-controls catalog link renders the current appearance in server HTML and follows apply/reset state', () => {
   const { ThemeControls } = load(resolve(root, 'site-theme/ThemeControls.tsx'));
-  for (const [id, appearance] of [['artistic', 'dark'], ['cosmic', 'light'], ['eidova-default', 'system']]) {
+  for (const [id, appearance] of [['artistic', 'dark'], ['cosmic', 'light'], ['artulo-default', 'system']]) {
     selection = { theme: { id, title: id }, appearance, pending: null };
     const html = renderToStaticMarkup(React.createElement(ThemeControls));
     const anchor = html.match(/<a\b[^>]*class="site-theme-catalog-link"[^>]*>Browse all themes<\/a>/)?.[0];
     assert.ok(anchor, 'Exercise the actual ThemeControls catalog anchor');
     const href = anchor.match(/href="([^"]+)"/)[1].replaceAll('&amp;', '&');
-    const url = new URL(href, 'https://eidova.test');
+    const url = new URL(href, 'https://artulo.test');
     assert.equal(url.pathname, '/themes');
     assert.equal(url.searchParams.get('theme'), id);
     assert.equal(url.searchParams.get('mode'), appearance);

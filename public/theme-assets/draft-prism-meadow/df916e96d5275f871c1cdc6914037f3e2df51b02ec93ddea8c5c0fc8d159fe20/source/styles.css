@@ -1,0 +1,84 @@
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body { width: min(91%,85rem); margin-inline: auto; overflow-wrap: anywhere }
+h1,h2,p,ul { margin: 0 }
+button,a,select,summary { color: inherit; font: inherit; cursor: pointer; min-height: 2.75rem }
+button { border: 0; padding: 0; background: transparent }
+a { display: inline-flex; align-items: center; text-underline-offset: .26em }
+summary:hover,a:hover,#saved button:hover { text-decoration-thickness: .13em; color: var(--ring) }
+:focus-visible { outline: .2rem solid var(--ring); outline-offset: .25rem }
+.skip { position: absolute; top: -10rem; left: 1rem; background: var(--pm-panel); padding: .55rem }
+.skip:focus { top: .5rem }
+header,nav,.brand,footer,#saved li,#filter { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem 1.6rem }
+header,footer,#saved li { justify-content: space-between }
+header,footer { padding-block: 1.25rem; font-size: .92rem }
+header { border-bottom: .0625rem solid var(--pm-line) }
+header a { text-decoration: none; font-weight: 500 }
+header a:hover { text-decoration: underline }
+.brand { font-size: 1.3rem; font-weight: 600; gap: .6rem; letter-spacing: -.045em }
+.list-link { gap: .6rem }
+#count { min-width: 1.7rem; padding: .12rem .45rem; border-radius: 2rem; background: var(--pm-deep); color: var(--pm-on); text-align: center }
+#index { text-align: center; padding: clamp(1.5rem,2.5vw,3rem) 0 1.65rem }
+h1,h2 { font-weight: 500; text-wrap: balance; letter-spacing: -.055em; line-height: 1.1 }
+h1 { font-size: clamp(2.25rem,5vw,4.6rem); color: var(--pm-deep) }
+h2 { font-size: clamp(1.9rem,3vw,3.1rem) }
+#index > p,#storage,#empty,i,#saved p { color: var(--pm-muted) }
+#index > p { margin-top: .8rem; font-size: clamp(1rem,1.4vw,1.18rem) }
+#filter { justify-content: center; margin: 1.2rem auto 0; font-size: .92rem; gap: .6rem .85rem }
+#soil { background: var(--pm-panel); border: .0625rem solid var(--pm-muted); border-radius: 2rem; padding: .45rem 1rem; font-weight: 500; min-width: 8rem }
+#matches { font-variant-numeric: tabular-nums; color: var(--pm-muted) }
+#flowers { display: flex; justify-content: center; align-items: center; gap: clamp(1rem,2.3vw,2.4rem); margin-block: 1.25rem 1.55rem }
+#flowers button { flex: 0 1 19%; min-width: 0; display: grid; justify-items: center; align-content: start; gap: .9rem; font-weight: 500; line-height: 1.35; border-radius: 1rem; text-wrap: balance }
+#flowers button:nth-child(3) { flex-basis: 22% }
+#flowers button:is(:first-child,:last-child) { flex-basis: 15%; align-self: flex-start }
+#flowers button:nth-child(even) { margin-top: 3% }
+#flowers:has(button:first-child[hidden]) button:not([hidden]) { flex-basis: clamp(8rem,18vw,15rem) }
+#flowers button[aria-pressed='true'] { font-weight: 600; text-decoration: underline; text-underline-offset: .32em }
+.aperture { display: block; width: 100%; aspect-ratio: 1; padding: clamp(.28rem,.6vw,.6rem); border-radius: 50%; background: var(--pm-rim); box-shadow: inset 0 .12rem var(--pm-highlight),0 .55rem 1rem -.65rem var(--pm-muted) }
+.aperture svg { width: 100%; display: block; border-radius: 50%; border: .17rem solid var(--pm-highlight) }
+#flowers button[aria-pressed='true'] .aperture { outline: .12rem solid var(--pm-deep); outline-offset: .33rem }
+#flowers button:hover .aperture { box-shadow: inset 0 .15rem var(--pm-highlight),0 .55rem 1.35rem -.35rem var(--pm-muted) }
+#entries { display: grid; gap: 1rem }
+article { display: grid; grid-template-columns: minmax(0,1.3fr) minmax(0,1fr) minmax(0,1.6fr); text-align: left; align-items: center; gap: 2rem; padding: 1.1rem 0; border-block: .0625rem solid var(--pm-line) }
+article h2 { font-size: clamp(1.5rem,2.35vw,2.3rem); margin-bottom: .25rem }
+article p:first-of-type { font-weight: 500; color: var(--pm-deep) }
+#index #save { margin-top: 1.1rem; min-width: 12rem }
+#index #save:hover { text-decoration: underline; text-underline-offset: .25em }
+#index #feedback { min-height: 1.6rem; font-size: .95rem }
+#list,#notes { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.65fr); gap: 2rem; padding: clamp(1.5rem,4vw,4rem) }
+#list { background: var(--pm-soft); border-radius: var(--radius) }
+#storage,#empty { margin-top: .65rem; max-width: 33ch }
+#saved { padding: 0; list-style: none }
+#saved li { padding-block: .9rem; border-bottom: .0625rem solid var(--pm-line); gap: .35rem 1rem }
+#saved li:first-child { padding-top: 0 }
+#saved li div { flex: 1 1 13rem }
+#saved strong { display: block; font-weight: 600 }
+#saved i,#saved p { font-size: .93rem }
+#saved button { text-decoration: underline; text-underline-offset: .3em }
+#list a { margin-top: .8rem; font-weight: 500 }
+details { border-bottom: .0625rem solid var(--pm-line); padding-block: .5rem }
+summary { font-weight: 500; padding-block: .6rem }
+details p { padding-block: .25rem 1.15rem; max-width: 57ch }
+footer { border-top: .0625rem solid var(--pm-line) }
+@media (max-width: 50rem) {
+  header { justify-content: center; padding-block: .8rem }
+  nav { justify-content: center; gap: .15rem 1rem; font-size: .88rem }
+  #flowers { flex-wrap: wrap; gap: 1.2rem 1rem; align-items: stretch }
+  #flowers button:nth-child(n) { flex-basis: 27%; margin: 0; align-self: stretch; font-size: .9rem; gap: .7rem }
+  #list,#notes,article { grid-template-columns: minmax(0,1fr); gap: 1rem }
+  article { text-align: center; justify-items: center; gap: .8rem; padding-block: 1.2rem }
+  article p { max-width: 42ch }
+  #storage { max-width: none }
+}
+@media (max-width: 28rem) {
+  #matches { flex-basis: 100% }
+  #flowers button:nth-child(n) { flex-basis: 29%; font-size: .86rem }
+  #flowers { gap: 1rem .75rem }
+}
+@media (prefers-color-scheme: dark) {
+  html.theme-kit[data-design='prism-meadow'] {
+    --pm-bg: #111a18; --pm-panel: #1c2825; --pm-ink: #f0f4ed; --pm-muted: #b5c4ba; --pm-line: #71887b;
+    --pm-soft: #293b33; --pm-deep: #dfede3; --pm-on: #19332a; --pm-highlight: #6d8175; --ring: #bfd9c9;
+    --pm-rim: linear-gradient(132deg,#758eb4,#d1d9c3 24%,#94718b 45%,#446d61 72%,#b3a17b); color-scheme: dark;
+  }
+}

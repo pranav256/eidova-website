@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "cosmic",
+  "title": "Cosmic",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Night Assembly",
+    "audience": "First-time sky watchers exploring a public observing programme",
+    "purpose": "Offer a welcoming, readable observatory website with a sample schedule, observing guide and honest local planning tools",
+    "primaryAction": "Choose a sample evening and download a calendar reminder"
+  },
+  "design": {
+    "summary": "A violet-on-ink observatory publication with a circular observing diagram, generous Inter typography, a ruled programme and practical reading sections.",
+    "composition": ["Asymmetric invitation beside an original circular sky diagram", "Native programme selection rows with a smaller calendar surface", "Large reading anchors beside a disclosure-based field guide", "Whole-site Artulo adapter with a three-part masthead, appearance band, twelve-column content field and full-width footer"],
+    "typography": { "body": "Inter 400", "display": "Inter 600", "mono": "System monospace for optional data only" },
+    "palette": { "background": "#070711", "surface": "#111126", "warmSurface": "#1e1540", "foreground": "#f8f7ff", "secondaryText": "#d6ccff", "accent": "#c084fc", "accentText": "#13051f", "border": "#34265e" },
+    "materials": ["Near-black ink", "Luminous violet actions", "Thin orbital geometry", "Softly rounded controls"],
+    "useCases": ["Community science programmes", "Observatory guides", "Evening event publications", "Readable technical resource collections"]
+  },
+  "entrypoint": "index.html",
+  "pages": [{ "path": "index.html", "title": "Night Assembly: A little closer to the sky" }],
+  "files": ["index.html", "styles.css", "script.js", "artulo.css", "cosmic-tokens.css", "field-notes.txt", "night-assembly.ics", "SETUP.md", "DESIGN.md", "NOTICE.txt", "LICENSE.txt", "licenses/Cosmic-Apache-2.0.txt", "licenses/Inter-OFL.txt", "assets/inter-400.woff2", "assets/inter-600.woff2"],
+  "siteTheme": { "layout": "atlas", "css": "artulo.css", "fonts": ["assets/inter-400.woff2", "assets/inter-600.woff2"] },
+  "documentation": { "setup": "SETUP.md", "design": "DESIGN.md" },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted original showcase)",
+    "license": "MIT",
+    "authored": ["index.html", "styles.css", "script.js", "artulo.css", "field-notes.txt", "night-assembly.ics", "SETUP.md", "DESIGN.md", "NOTICE.txt", "LICENSE.txt"],
+    "upstream": [{ "source": "Retained curated OpenDesign/Eidova Cosmic token fixture", "license": "Apache-2.0-labelled upstream terms; modified sections 6 and 9", "files": ["cosmic-tokens.css"], "notices": ["licenses/Cosmic-Apache-2.0.txt", "NOTICE.txt"], "note": "Actual packaged token and supplied license bytes match OpenDesign commit b4ec310921f49ae512de1f0a1f3a4e7ce3d05f2f. The supplied Apache-2.0-labelled terms modify sections 6 and 9; original text and copyright are retained. Older bundle design prose conflicts with these tokens; this original showcase uses the retained Inter and violet token identity. No upstream demo composition copied." }],
+    "assets": [{ "path": "assets/inter-400.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "source": "https://github.com/rsms/inter", "notice": "licenses/Inter-OFL.txt" }, { "path": "assets/inter-600.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "source": "https://github.com/rsms/inter", "notice": "licenses/Inter-OFL.txt" }],
+    "retainedNotices": ["licenses/Cosmic-Apache-2.0.txt", "licenses/Inter-OFL.txt", "NOTICE.txt", "LICENSE.txt"],
+    "redistributionNotes": "Original showcase code and content MIT; retained Cosmic tokens keep the supplied Apache-2.0-labelled terms with modified sections 6 and 9; font files OFL-1.1 with exact notices. No third-party photographs or logos. When adapting the sample programme, keep observing times in Coordinated Universal Time so they match the calendar reminders."
+  }
+}

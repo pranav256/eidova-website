@@ -1,0 +1,22 @@
+/* Open Studio: clear folio rims, restrained reflections and cobalt reading marks. */
+.theme-kit[data-design="open-studio"]{--background:#f4f5f1;--foreground:#202827;--card:#fafcf7;--card-foreground:#202827;--popover:#fafcf7;--popover-foreground:#202827;--primary:#244de3;--primary-foreground:#fff;--secondary:#e6ebe8;--secondary-foreground:#202827;--muted:#e4e8e4;--muted-foreground:#515f5f;--accent:#dce3df;--accent-foreground:#202827;--border:#82908d;--input:#fafcf7;--ring:#244de3;--destructive:#a32d2b;--destructive-foreground:#fff;--radius:.75rem;--os-rim:#e4eae68c;--os-rim-edge:#b4bdb8;--os-reflection:#ffffffdb;--os-shadow:#26333326;--os-cord:#303b39;--os-paper:#f8faf5;--os-paper-ink:#202827;--os-paper-blue:#2445ce}
+.theme-kit[data-design="open-studio"][data-mode="dark"]{--background:#1c2628;--foreground:#edf2ee;--card:#283438;--card-foreground:#edf2ee;--popover:#283438;--popover-foreground:#edf2ee;--primary:#b4caff;--primary-foreground:#162b63;--secondary:#334247;--secondary-foreground:#edf2ee;--muted:#2d3b3f;--muted-foreground:#b9c9c6;--accent:#3b4b50;--accent-foreground:#edf2ee;--border:#7f9694;--input:#253237;--ring:#b4caff;--destructive:#ffb3aa;--destructive-foreground:#4b1f1b;--os-rim:#7d959126;--os-rim-edge:#7d9691;--os-reflection:#b7c9c54d;--os-shadow:#0005;--os-cord:#b0bdb8}
+.theme-kit[data-design="open-studio"] .tk-button{border-radius:999rem;min-height:2.75rem;border:.0625rem solid transparent;box-shadow:inset 0 .0625rem 0 var(--os-reflection);font-weight:500;transition:background .16s,border-color .16s}
+.theme-kit[data-design="open-studio"] .tk-button[data-variant="secondary"]{border-color:var(--border);background:var(--card);box-shadow:inset 0 .0625rem 0 var(--os-reflection),0 .125rem .25rem var(--os-shadow)}
+.theme-kit[data-design="open-studio"] .tk-button[data-variant="quiet"]{box-shadow:none}
+.theme-kit[data-design="open-studio"] .tk-button[data-variant="danger"]{background:var(--destructive);color:var(--destructive-foreground)}
+.theme-kit[data-design="open-studio"] .tk-button:disabled{opacity:1;background:var(--muted);color:var(--muted-foreground);border-color:var(--border);border-style:dashed;box-shadow:none}
+.theme-kit[data-design="open-studio"] :is(.tk-input,.tk-select,.tk-textarea){border-radius:calc(var(--radius) - .25rem);border:.0625rem solid var(--border);box-shadow:inset 0 .125rem .1875rem var(--os-shadow)}
+.theme-kit[data-design="open-studio"] :is(.tk-input,.tk-select,.tk-textarea):focus{border-color:var(--ring);box-shadow:inset 0 .125rem .1875rem var(--os-shadow),0 0 0 .0625rem var(--ring)}
+.theme-kit[data-design="open-studio"] .tk-card{border:.1875rem double var(--border);border-radius:var(--radius);box-shadow:inset 0 0 0 .25rem var(--background),.25rem .375rem .75rem var(--os-shadow)}
+.theme-kit[data-design="open-studio"] .tk-card-header{padding-top:1.625rem}
+.theme-kit[data-design="open-studio"] .tk-card-footer{background:var(--secondary);border-top:.0625rem solid var(--border);border-radius:0 0 calc(var(--radius) - .1875rem) calc(var(--radius) - .1875rem)}
+.theme-kit[data-design="open-studio"] .tk-badge{border:.0625rem solid var(--border);background:var(--secondary);color:var(--secondary-foreground);font-weight:500}
+.theme-kit[data-design="open-studio"] .tk-tabs>[role=tab]{border-radius:999rem;min-height:2.75rem;border:.0625rem solid transparent}
+.theme-kit[data-design="open-studio"] .tk-tabs>[role=tab][aria-selected=true]{border-color:var(--primary);box-shadow:inset 0 .0625rem 0 var(--os-reflection)}
+.theme-kit[data-design="open-studio"] .tk-table th{background:var(--secondary)}
+.theme-kit[data-design="open-studio"] .tk-alert{border:.1875rem double var(--border);box-shadow:inset 0 0 0 .25rem var(--background)}
+.theme-kit[data-design="open-studio"] .tk-sidebar nav button{border-radius:999rem;min-height:2.75rem}
+.theme-kit[data-design="open-studio"] .tk-stamp{border-radius:999rem;padding:.3125rem .625rem;letter-spacing:.03em}
+@media(hover:hover) and (pointer:fine){.theme-kit[data-design="open-studio"] .tk-button:hover:not(:disabled){filter:none;box-shadow:inset 0 .0625rem 0 var(--os-reflection);border-color:currentColor}.theme-kit[data-design="open-studio"] .tk-button[data-variant="quiet"]:hover:not(:disabled){background:var(--muted);color:var(--foreground);box-shadow:none;border-color:var(--border)}}
+@media(max-width:22.5rem){.theme-kit[data-design="open-studio"] .sp-sidebar nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.theme-kit[data-design="open-studio"] .sp-sidebar nav button{padding-inline:.3125rem;gap:.3125rem}}

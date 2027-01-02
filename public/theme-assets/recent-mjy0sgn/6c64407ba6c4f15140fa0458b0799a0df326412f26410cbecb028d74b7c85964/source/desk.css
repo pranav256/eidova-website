@@ -1,0 +1,49 @@
+/* Hallmark | Keycraft | Daymark | A dark mechanical desk calendar on warm paper */
+/* Keep the printed date readable independently of the decorative mechanism. */
+:root {
+  color-scheme:light; --ink:#232322; --soft:#777571; --paper:#faf9f6; --line:#e7e5e1; --accent:#17191b; --nav:#eeedeb; --muted:#575653;
+  --display:Georgia,'Times New Roman',serif; --body:Arial,Helvetica,sans-serif; --mono:'Courier New',monospace;
+  --shell:#17191b; --black:#090a0a; --white:#fff; --card:#f5f1e6; --edge:#aaa79e; --metal:#505253; --shine:#bab9b2; --shade:#18161240; --reflection:#ffffff40; --deep:#0008;
+}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--ink:#f5f1e6;--paper:#282724;--line:#545350;--accent:#f5f1e6;--nav:#373735;--muted:#c9c8c4}}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+body{max-width:78rem;padding-inline:clamp(1rem,5vw,4.5rem);margin:auto;background:var(--paper);color:var(--ink);font:1rem/1.55 var(--body)}
+a{display:inline-flex;align-items:center;min-height:2.75rem;text-underline-offset:.25rem;color:inherit}
+a:hover{text-decoration-thickness:.15rem}
+:focus-visible{outline:.18rem solid var(--ink);outline-offset:.25rem}
+header,nav,footer,.brand,.controls:not([hidden]),figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;justify-content:center}
+header,footer{padding-block:1.25rem;justify-content:space-between}
+.brand{font-size:1.25rem;letter-spacing:-.035em;text-decoration:none;font-weight:600;gap:.55rem}
+.brand span{width:1.2rem;aspect-ratio:1;border-radius:.3rem;background:linear-gradient(var(--metal),var(--black) 48%,var(--shine) 49%,var(--shell) 56%);box-shadow:0 .15rem .25rem var(--shade)}
+nav{background:var(--nav);border-radius:3rem;padding:0 1.25rem;gap:1.5rem}
+nav a{text-decoration:none;font-size:.95rem}
+nav a:hover{text-decoration:underline}
+#calendar{text-align:center;padding:clamp(2rem,5vw,4rem) 0}
+h1,h2{min-width:0;overflow-wrap:break-word;margin:0;font:400 clamp(2.5rem,5.5vw,5rem)/1.05 var(--display);letter-spacing:-.055em}
+#calendar>p{margin:1rem 0 1.6rem;font-size:1.15rem;color:var(--muted)}
+input,button{font:inherit;min-height:2.85rem;border-radius:2rem;padding:.5rem 1rem;cursor:pointer;color:var(--ink);background:var(--nav);border:.0625rem solid var(--line)}
+input{width:11rem;max-width:100%;background:var(--paper);border-color:var(--soft);font-family:var(--mono)}
+#today,button:enabled:hover{background:var(--accent);color:var(--paper)}
+#today:hover{text-decoration:underline}
+button:disabled{opacity:.5;cursor:default}
+figure{margin:clamp(2rem,4vw,3.5rem) auto 0;max-width:48rem}
+.machine{position:relative;container-type:inline-size;width:100%;padding:2.5% 5% 3%;filter:drop-shadow(0 1.3rem 1rem var(--shade));color:var(--card)}
+.spine{position:absolute;top:48%;left:0;width:100%;height:19%;border-radius:.8rem;background:repeating-linear-gradient(90deg,transparent 0 .25rem,var(--deep) .25rem .32rem),linear-gradient(var(--shell),var(--shine) 20%,var(--metal) 40%,var(--black) 95%)}
+.housing{display:grid;position:relative;align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr) minmax(0,1fr);padding:8% 4% 10%;gap:4%;border-radius:4cqi;background:linear-gradient(154deg,var(--metal),var(--shell) 43%,var(--black));box-shadow:inset 0 .42cqi .4cqi var(--reflection),inset 0 -.6cqi 1cqi var(--black),0 1cqi var(--black);z-index:1}
+.pin{position:absolute;width:1.3cqi;aspect-ratio:1;top:9%;left:4%;border-radius:50%;background:linear-gradient(125deg,var(--metal),var(--edge) 40%,var(--black) 40% 56%,var(--shine) 56%,var(--metal))}
+.pin:nth-child(even){left:auto;right:4%}
+.pin:nth-child(n+3){top:auto;bottom:10%}
+.roller{padding:2cqi 0;background:linear-gradient(var(--black),var(--metal) 25%,var(--shell) 70%,var(--black));font:2.85cqi var(--mono);box-shadow:0 0 0 .5cqi var(--black),0 .6cqi .2cqi var(--reflection);border-radius:.4cqi}
+.leaves{display:grid;grid-template-columns:1fr 1fr;gap:.7cqi;padding:1cqi;background:var(--black);border-radius:1.45cqi;box-shadow:0 .3cqi .6cqi var(--reflection)}
+.leaves span{font:600 19cqi/1.18 var(--body);color:var(--shell);background:linear-gradient(var(--white),var(--card) 47%,var(--edge) 49% 51%,var(--white) 51%,var(--card) 77%,var(--shine));border-radius:.9cqi}
+.side{display:grid;gap:2cqi}
+.etch{position:absolute;inset:auto 0 5%;font:italic 2.2cqi var(--display);color:var(--shine)}
+.foot{margin:0 auto;width:95%;height:3.25cqi;background:linear-gradient(var(--black),var(--metal),var(--shell));border-radius:0 0 1cqi 1cqi;box-shadow:0 .8cqi .9cqi var(--shade)}
+figcaption{margin-top:1.6rem;justify-content:space-between}
+output{font:1.125rem/1.5 var(--mono)}
+#mechanism{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem;border-block:.0625rem solid var(--line);padding:clamp(2rem,6vw,5rem) 0}
+h2{font-size:clamp(2rem,4vw,3rem)}
+h3{font-size:1.125rem;margin:0}
+#mechanism p{max-width:48ch;color:var(--muted);margin:.65rem 0 1.5rem}
+@media(max-width:43rem){header{justify-content:center;padding-block:1rem}figcaption{justify-content:center}output{order:-1;flex-basis:100%;margin-bottom:.5rem;font-size:1rem}.controls label{flex-basis:100%}#mechanism{grid-template-columns:minmax(0,1fr)}.controls:not([hidden]){gap:.6rem}button{padding-inline:.8rem}}

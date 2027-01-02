@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "id": "hashicorp",
+  "title": "HashiCorp",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Octet House",
+    "audience": "Computing students and museum visitors learning character encoding",
+    "purpose": "Show how binary switches turn into uppercase ASCII letters.",
+    "primaryAction": "Switch bits and enter four matching letters to spell CODE."
+  },
+  "design": {
+    "summary": "Eight weighted switches sit under a dot-matrix display. Saved letters glow white while the current character appears in blue.",
+    "composition": [
+      "Central instrument with two readouts",
+      "Eight binary switches in descending order",
+      "An alphabet table on white paper",
+      "Inset media and tiled index on Artulo"
+    ],
+    "typography": {
+      "body": "System UI, Segoe UI, Helvetica, Arial",
+      "display": "HashiCorp Sans with Inter and system fallbacks",
+      "mono": "UI monospace or Menlo"
+    },
+    "palette": {
+      "background": "#15181e",
+      "surface": "#0d0e12",
+      "foreground": "#efeff1",
+      "secondaryText": "#b2b6bd",
+      "accent": "#1060ff",
+      "accentText": "#ffffff",
+      "border": "#606670"
+    },
+    "materials": [
+      "Charcoal control deck",
+      "Blue indicator lamps",
+      "Five by seven pixel alphabet",
+      "White reference sheet"
+    ],
+    "useCases": [
+      "Computing exhibits",
+      "Binary lessons",
+      "Interactive science guides"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Octet House | The letter machine"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 602,
+      "sha256": "33cfa68ca0b0ef2eca3ea0c34814a3f11f5a7d6c3fd6270913cd681b743a99be",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 469,
+      "sha256": "5006d4171832f68d1c4e25fc310092b033b84a985114b9107c89614410abb77b",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 529,
+      "sha256": "3db999c932baca72158126b0fae4742f0018bfaa60ccdb244431efef6e9ebd62",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 4064,
+      "sha256": "e1c750708630466190893e77743df9872fd3f90a1a53f691c84ff673fdbd06aa",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "bits.js",
+      "bytes": 3654,
+      "sha256": "9340062f234f439b571497009e0bd23b974529b145afd770c577e4bb70056166",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "desk.css",
+      "bytes": 3350,
+      "sha256": "cd32e520babd3a4f53d484993580da08559a818b5b6f3a630f40151d000d12ce",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 2179,
+      "sha256": "887e8dd07e07b008aad64010775de500b6c1597573fb7fd399528e51f7282676",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2206,
+      "sha256": "afbc5604120d3b5c721d02c35dc98a966ec8575f98b112d7ddd7c04e1581c86a",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 16566,
+      "sha256": "5761a645c4158e7488d36bc60944a8ce210f147b68a559519afd1dfe05010772",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "desk.css",
+      "bits.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt",
+      "LICENSE"
+    ],
+    "upstream": [
+      {
+        "source": "Open Design curated HashiCorp fixture at design://artulo/design-systems/hashicorp",
+        "license": "Apache-2.0-labelled terms with modified sections 6 and 9",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "original/LICENSE",
+          "NOTICE.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "original/LICENSE",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Keep the supplied token sheet and full license with the MIT letter machine."
+  },
+  "revision": "5075827d7b247ab7a1c9bef9947acc94d8c67fccb55dd6a6ff1f1b4e6c941cc4",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 16009,
+    "sha256": "b758ffa93f601f1aae62b1ced7eb2cf19b191559d01901511c5e68a36e8fcca9",
+    "mimeType": "application/gzip"
+  }
+}

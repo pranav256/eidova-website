@@ -1,0 +1,33 @@
+/* Hallmark | Rise & Run | Miniature stair drawings */
+/* The drawing occupies the right side of the desk, with a fixed set of tools to its left. */
+:root {
+  color-scheme:light; --paper:#f6f7fa; --ink:#171d2b; --panel:#ffffff; --sub:#536077; --rule:#8895ad; --action:#2549dd; --on:#ffffff;
+  --type:Inter,Arial,sans-serif; --display:var(--type); --mono:ui-monospace,monospace;
+  --blue:#2549dd;--sheet:#fff;--grid:#e3e9ff;--letter:#202b43;
+}
+@media(prefers-color-scheme:dark) { :root { color-scheme:dark; --paper:#131927; --ink:#f6f7fa; --panel:#202b43; --sub:#d1d9ed; --rule:#7386a4; --action:#abc3ff; --on:#172039; } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0 auto; background:var(--paper); color:var(--ink); font:1rem/1.55 var(--type); overflow-wrap:anywhere }
+[hidden] { display:none !important }
+svg { display:block; max-width:100% }
+h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset { margin:0 }
+h1,h2,h3 { font-family:var(--display); font-weight:500; line-height:1.09; text-wrap:balance; min-width:0; overflow-wrap:break-word }
+fieldset { padding:0; border:0; min-width:0 }
+legend { padding:0 }
+button,input,select,textarea { color:inherit; font:inherit; max-width:100%; min-width:0; accent-color:var(--action) }
+a,button,input,select,summary { min-height:2.8rem; cursor:pointer }
+a { display:inline-flex; align-items:center; color:inherit; text-underline-offset:.24em }
+button,select { background:var(--panel); border:.075rem solid var(--sub); padding:.55rem .95rem }
+button:enabled:hover,select:hover { outline:.08rem solid var(--ink); outline-offset:.1rem }
+button:enabled:active { transform:translateY(.06rem) }
+button:disabled { cursor:default; color:var(--sub); background:var(--paper); border-style:dashed }
+:focus-visible { outline:.18rem solid var(--ink); outline-offset:.23rem }
+body {max-width:98rem;padding:0 4%}
+header,figcaption,form label {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+header {padding:1rem 0;border-bottom:.25rem solid var(--action)}header b {letter-spacing:-.05em;font-size:1.6rem}header b::before {content:'';display:inline-block;width:1.25rem;height:1.25rem;margin-right:.7rem;background:var(--action);clip-path:polygon(0 100%,0 66%,33% 66%,33% 33%,66% 33%,66% 0,100% 0,100% 100%)}
+h1 {font-size:clamp(2.35rem,4vw,4.2rem);letter-spacing:-.055em;margin:2.2rem 0 .5rem}#desk {margin:2rem 0;display:grid;grid-template-columns:minmax(16rem,1fr) minmax(0,2.65fr);border:.08rem solid var(--rule);background:var(--panel)}
+form {padding:1.4rem;display:grid;align-content:center;gap:1rem}output,strong {font-variant-numeric:tabular-nums;color:var(--action)}input,select {display:block;width:100%;margin:0}#save {background:var(--action);color:var(--on);text-decoration:none;justify-content:center;font-weight:600;padding:.8rem}
+figure {display:grid;grid-template-rows:1fr auto;background:linear-gradient(var(--grid) .06rem,transparent .06rem),linear-gradient(90deg,var(--grid) .06rem,transparent .06rem),var(--sheet);background-size:1.35rem 1.35rem}
+svg {width:100%;align-self:center;font:1.625rem var(--mono)}figcaption {background:var(--panel);padding:1rem;border-top:.08rem solid var(--rule)}article {display:grid;grid-template-columns:1fr 1.4fr 1.4fr;gap:2rem;padding:1rem 0 2rem;border-bottom:.08rem solid var(--rule)}footer {padding-block:1.25rem}
+@media(max-width:47rem){#desk,article {grid-template-columns:minmax(0,1fr);gap:1rem}figure {grid-row:1}form {padding:1rem;gap:.85rem}h1{margin-top:1.5rem}figcaption {font-size:.92rem}figure svg{font-size:2.125rem}}

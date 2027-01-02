@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Roomtone | Picture edit</title><meta name="description" content="Cut or restore sound cues in a picture edit and inspect how each change updates the sequence timecodes.">
+  <link rel="stylesheet" href="styles.css"><script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><svg viewBox="0 0 44 40" aria-hidden="true"><path d="M3 16V24M10 8V32M17 2V38M24 12V28M31 6V34M38 16V24" stroke="currentColor" stroke-width="4"/></svg>roomtone</div>
+    <nav aria-label="Project"><a href="#cues">Cue sheet</a><a href="#assembly">Edit list</a></nav>
+  </header>
+  <main>
+    <section class="project">
+      <div><p>Short film / Picture edit 03</p><h1>The last tram</h1></div>
+      <div class="totals" role="status"><div>Source <b>02:00</b></div><div>Removed <b id="removed">00:00</b></div><div>New run time <b id="duration">02:00</b></div></div>
+    </section>
+    <section class="deck" aria-labelledby="sequence">
+      <h2 id="sequence">Source timeline</h2>
+      <div class="ticks" aria-hidden="true"><span>00:00</span><span>00:30</span><span>01:00</span><span>01:30</span><span>02:00</span></div>
+      <div id="timeline" aria-label="Select a cue by number" role="group"></div>
+      <p>Choose a cue to read the sound notes. Cut whole cues to shorten the film.</p>
+    </section>
+    <div class="work">
+      <section id="cues">
+        <h2>Cue sheet</h2>
+        <ol>
+          <li><button>Depot doors</button><time>00:18</time></li>
+          <li><button>Ticket punch</button><time>00:24</time></li>
+          <li><button>Rain on glass</button><time>00:16</time></li>
+          <li><button>River crossing</button><time>00:26</time></li>
+          <li><button>Last passenger</button><time>00:14</time></li>
+          <li><button>Power down</button><time>00:22</time></li>
+        </ol>
+      </section>
+      <section class="inspector" aria-label="Sound notes">
+        <div aria-live="polite"><p id="source"></p><h2 id="cue"></h2><p id="note"></p></div>
+        <button id="cut">Cut this cue</button>
+      </section>
+    </div>
+    <section id="assembly">
+      <div class="bar"><h2>Edit list</h2><button id="restore" disabled>Restore all cues</button></div>
+      <p id="summary"></p>
+      <details><summary>Show new cue times</summary><ol id="list"></ol></details>
+    </section>
+  </main>
+  <footer>Local practice project. The waveform is an illustration. Reload to restore the original cut.</footer>
+</body>
+</html>

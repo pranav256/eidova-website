@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Field Reel | Recording time calculator</title>
+<link rel="stylesheet" href="style.css"><script defer src="main.js"></script></head>
+<body>
+<header><strong>Field Reel</strong><nav><a href="#recorder">Calculator</a><a href="#method">Method</a></nav></header>
+<main>
+  <h1>How long can I record?</h1>
+  <form id="recorder">
+    <section aria-labelledby="result">
+      <h2 id="result">Estimated recording time</h2>
+      <output for="space rate depth channels" aria-live="polite">30 h 51 min</output>
+      <svg viewBox="0 0 600 100" aria-hidden="true" fill="none" stroke="currentColor">
+        <path stroke-dasharray="2 8" d="M0 50H600"/>
+        <path stroke-width="4" d="M5 44v12m10-16v20m10-28v36m10-47v58m10-48v38m10-29v20m10-14v8m10-16v24m10-42v60m10-62v64m10-76v88m10-69v50m10-47v44m10-35v26m10-21v16m10-12v8m10-15v22m10-18v14m10-10v6m10-8v10m10-15v20m10-29v38m10-40v42m10-50v58m10-66v74m10-60v46m10-36v26m10-23v20m10-15v10m10-17v24m10-38v52m10-58v64m10-55v46m10-33v20m10-15v10m10-10v10m10-15v20m10-24v28m10-42v56m10-68v80m10-85v90m10-73v56m10-52v48m10-37v26m10-21v16m10-13v10m10-8v6m10-13v20m10-22v24m10-30v36m10-41v46m10-43v40m10-34v28m10-22v16m10-18v20m10-17v14m10-12v10m10-8v6m10-5v4"/>
+      </svg>
+      <p id="usage">1.037 GB per hour</p>
+    </section>
+    <fieldset>
+      <legend>Recorder settings</legend>
+      <label for="space">Free space (GB)</label>
+      <input type="number" id="space" required min="0.1" max="10000" step="0.1" value="32" aria-describedby="error">
+      <p id="error" role="alert" hidden>Enter 0.1 to 10,000 GB in steps of 0.1.</p>
+      <label for="rate">Sample rate</label><select id="rate"><option value="44100">44.1 kHz</option><option value="48000" selected>48 kHz</option><option value="96000">96 kHz</option><option value="192000">192 kHz</option></select>
+      <label for="depth">Bit depth</label><select id="depth"><option value="16">16 bit</option><option value="24" selected>24 bit</option><option value="32">32 bit</option></select>
+      <label for="channels">Channels</label><select id="channels"><option value="1">Mono</option><option value="2" selected>Stereo</option><option value="4">Four tracks</option><option value="8">Eight tracks</option></select>
+      <button type="reset">Restore defaults</button>
+    </fieldset>
+  </form>
+  <section id="method"><h2>How the estimate works</h2><div><p>Field Reel multiplies samples per second by bytes per sample and channel count. It divides free bytes by that rate and rounds down to whole minutes.</p><p>Use uncompressed pulse-code modulation (PCM) audio and decimal gigabytes. Allow room for file headers, metadata and extra takes. Check battery life separately.</p>
+    <details><summary>Why does stereo take twice the space?</summary><p>Stereo stores one sample for each of two channels at every instant. Switching to mono keeps one channel and doubles the available recording time at the same rate and depth.</p></details></div>
+  </section>
+</main><footer>Field Reel <a href="#recorder">Check another setup</a></footer></body></html>

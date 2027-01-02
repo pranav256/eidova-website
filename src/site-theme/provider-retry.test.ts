@@ -19,7 +19,7 @@ test('validated retry clears candidate preloads only after commit while initial 
       useState(value: unknown) { const state = { initial: value, writes: [] as unknown[] }; states.push(state); return [value, (next: unknown) => state.writes.push(next)]; },
     },
     'react/jsx-runtime': { jsx, jsxs: jsx },
-    '../lib/theme-selection': { defaultThemeId: 'eidova-default' },
+    '../lib/theme-selection': { defaultThemeId: 'artulo-default' },
     './types': { defaultSiteTheme: initial },
     './font-preloads': { themeFontPreloads: () => candidate.fonts },
     './assets': {

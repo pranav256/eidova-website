@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Apex Twelve | Pit strategy</title>
+  <meta name="description" content="Compare one pit stop with a continuous run over twelve laps of a fictional circuit.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+<header><b>Apex Twelve</b><a href="#model">Timing rules</a></header>
+<main><div class="circuit"><div><small>Strategy practice / 12 laps</small><h1>When to pit?</h1><p>Choose a stop and see if fresh tyres make up the time you lose in the pits.</p></div>
+<svg viewBox="0 0 600 310" role="img" aria-label="North bend, a fictional loop with a tight infield hairpin">
+<defs><pattern id="carbon" width="8" height="8" patternUnits="userSpaceOnUse"><path stroke="#342a24" d="M0 8L8 0"/></pattern>
+<path id="track" d="M126 257Q26 257 50 191L109 69Q130 18 186 46L352 128Q382 144 406 114L468 48C530 -11 589 76 537 123L370 270Q332 299 301 256L223 151Q197 121 167 157L125 204Q102 232 138 233L245 233Q269 233 269 257Z"/></defs>
+<rect width="600" height="310" fill="url(#carbon)"/><g fill="none" stroke-linejoin="round"><use href="#track" stroke="#fffaf0" stroke-width="17"/><use href="#track" stroke="#dc0000" stroke-width="12"/><path stroke="#a89f91" stroke-width="5" d="M133 258L160 284H246L265 257"/></g><path fill="#fffaf0" d="M184 241H194V273H184Z"/><circle cx="210" cy="256" r="10" stroke="#dc0000" stroke-width="3" fill="#fffaf0"/></svg></div>
+<section class="timing"><div class="choices"><label for="lap">Stop after lap <b id="number"></b></label><input id="lap" type="range" min="1" max="11" value="4"><label for="wear">Extra time per lap of tyre wear</label><select id="wear"><option value="3">Low · 0.3 seconds</option><option value="6" selected>Medium · 0.6 seconds</option><option value="9">High · 0.9 seconds</option></select><button>Find best stop</button></div>
+<div role="status"><small>Finish gap</small><h2></h2><p id="time"></p><ol aria-label="Time lost to wear and pit stop"></ol></div></section>
+<section id="model"><h2>Timing rules</h2><p>Each fresh set starts with a 75-second lap. Every lap on the same tyres adds the selected amount to the previous lap. One stop costs 18 seconds. The bars show the extra time on each lap, including that stop. This practice circuit has no traffic or weather changes.</p></section></main>
+</body>
+</html>

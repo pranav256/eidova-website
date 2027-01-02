@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" class="ds" data-mode="dark">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bellmetal | Five notes in a single strike</title>
+  <link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="styles.css"><script defer src="script.js"></script>
+</head>
+<body id="top">
+<header><strong>Bellmetal</strong><a href="#reading">How to listen</a></header>
+<main>
+  <section class="room">
+    <div class="intro">
+      <h1>One strike, five notes</h1>
+      <p>Each tone inside a bell’s ring is called a partial. Pick one below to hear what it adds to the whole.</p>
+    </div>
+    <figure>
+      <svg viewBox="0 0 620 484" aria-hidden="true" fill="none" stroke="currentColor">
+        <defs>
+          <linearGradient id="brass"><stop stop-color="#684524"/><stop offset=".23" stop-color="#f9c564"/><stop offset=".37" stop-color="#ad7334"/><stop offset=".68" stop-color="#563316"/><stop offset=".9" stop-color="#8b5923"/><stop offset="1" stop-color="#ffda80"/></linearGradient>
+          <radialGradient id="mouth"><stop stop-color="#201709"/><stop offset=".68" stop-color="#22130b"/><stop offset="1" stop-color="#965929"/></radialGradient>
+        </defs>
+        <g stroke-dasharray="3 8" opacity=".5"><circle cx="310" cy="242" r="226"/><circle cx="310" cy="242" r="205"/><path d="M310 0v484M0 242h620"/></g>
+        <g stroke-width="2" id="sound"></g>
+        <g transform="rotate(-13 310 242)" stroke="#ffc664" stroke-linejoin="round">
+          <ellipse cx="310" cy="83" rx="25" ry="34" stroke="url(#brass)" stroke-width="17"/>
+          <path fill="url(#brass)" d="M118 348Q116 339 141 321C210 273 166 111 266 103L274 92Q310 82 346 92L354 103C454 111 410 273 479 321Q504 339 502 348Z"/>
+          <g opacity=".84"><path d="M224 131Q310 115 396 131M217 144Q310 127 403 144M215 148Q310 131 405 148M176 270Q310 231 444 270M172 281Q310 241 448 281M151 313Q310 267 469 313"/>
+          <path stroke-width="3" d="M221 137Q310 121 399 137M180 263Q310 225 440 263M168 289Q310 248 452 289"/></g>
+          <path fill="none" stroke-width="2" d="M270 105C195 124 241 223 189 302M280 104C216 134 250 250 209 296" opacity=".4"/>
+          <ellipse cx="310" cy="346" rx="192" ry="45" fill="url(#brass)"/>
+          <ellipse cx="310" cy="347" rx="177" ry="37" fill="url(#mouth)"/>
+          <path d="M304 323h16v61h-16z" fill="url(#brass)"/>
+          <circle cx="312" cy="384" r="26" fill="url(#brass)"/>
+        </g>
+      </svg>
+      <figcaption>Five partials of a model bell</figcaption>
+    </figure>
+    <div class="transport">
+      <button id="strike" class="ds-btn ds-btn-primary">Strike bell</button>
+      <button id="stop" class="ds-btn" disabled>Stop</button>
+      <p id="status" role="status">Sound starts when you strike the bell.</p>
+    </div>
+  </section>
+  <section class="console" aria-label="Tone selection">
+    <div id="tones" role="group" aria-label="Choose a partial">
+      <button aria-pressed="true">All five</button>
+      <button aria-pressed="false">Hum<span>110 Hz</span></button>
+      <button aria-pressed="false">Prime<span>220 Hz</span></button>
+      <button aria-pressed="false">Tierce<span>264 Hz</span></button>
+      <button aria-pressed="false">Quint<span>330 Hz</span></button>
+      <button aria-pressed="false">Nominal<span>440 Hz</span></button>
+    </div>
+    <div class="analysis">
+      <div aria-live="polite"><h2 id="name"></h2><p id="explain"></p></div>
+      <div><svg viewBox="0 0 600 140" aria-hidden="true"><path d="M0 70h600" stroke="currentColor" opacity=".3"/><path id="trace" fill="none" stroke="currentColor" stroke-width="2.5"/></svg><p>First 30 milliseconds of the wave</p></div>
+    </div>
+  </section>
+  <article id="reading">
+    <h2>How to listen</h2>
+    <p>Strike the bell with all five tones. Listen for a low sound that lingers after the bright edge fades. Choose Hum and strike again to hear that sound on its own.</p>
+    <p>Now compare Prime with Nominal. The second line travels up and down twice as often. The higher tone is one octave above the first. Real bells have many more partials. This model uses five simple waves.</p>
+  </article>
+</main>
+<footer>Acoustics study / 01 <a href="#top">Return to the bell</a></footer>
+</body></html>

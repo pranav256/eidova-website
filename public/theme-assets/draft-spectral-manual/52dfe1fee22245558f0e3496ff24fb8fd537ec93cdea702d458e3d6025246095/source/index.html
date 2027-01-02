@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ink Gauge | A field guide to text contrast</title>
+  <meta name="description" content="A botanical admission ticket doubles as a type specimen. A margin guide reports the contrast ratio and separate results for the title and the small print.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+<header><b>Ink Gauge</b><nav aria-label="Contents"><a href="#study">Colour study</a><a href="#guide">Reading guide</a></nav></header>
+<main><h1>Check text contrast</h1><p>Enter two six-digit colours to test the ticket.</p>
+<section id="study" aria-label="Colour study"><div id="editor"><div class="pair">
+<label>Ink<input id="ink" type="text" value="#133a29" maxlength="7" autocomplete="off" spellcheck="false" aria-describedby="help"></label>
+<button id="swap">Swap colours</button><label>Paper<input id="paper" type="text" value="#e4efca" maxlength="7" autocomplete="off" spellcheck="false" aria-describedby="help"></label></div>
+<div id="help">Use digits 0 to 9 and letters A to F. The leading # is optional.</div>
+<div id="sample" aria-label="Ticket sample"><div><strong>Fern house</strong><span>Garden admission</span><span>West gate, 10&nbsp;am to 4&nbsp;pm</span></div>
+<svg viewBox="0 0 220 240" aria-hidden="true"><defs><path id="pin" d="M0 0Q13-21 56-18Q35 4 0 0Z"/></defs>
+<path d="M33 232Q72 157 95 115T180 12" fill="none" stroke="currentColor" stroke-width="3"/>
+<g fill="currentColor"><use href="#pin" transform="translate(50 198) rotate(8) scale(1.7)"/><use href="#pin" transform="translate(64 171) rotate(9) scale(1.85)"/><use href="#pin" transform="translate(80 143) rotate(13) scale(1.8)"/><use href="#pin" transform="translate(95 115) rotate(15) scale(1.6)"/><use href="#pin" transform="translate(112 91) rotate(10) scale(1.3)"/><use href="#pin" transform="translate(129 69) scale(1.1)"/><use href="#pin" transform="translate(150 44) rotate(-5) scale(.8)"/>
+<use href="#pin" transform="translate(54 190) rotate(-99) scale(1.18)"/><use href="#pin" transform="translate(69 161) rotate(-94) scale(1.4)"/><use href="#pin" transform="translate(84 133) rotate(-89) scale(1.46)"/><use href="#pin" transform="translate(102 105) rotate(-85) scale(1.33)"/><use href="#pin" transform="translate(119 81) rotate(-78) scale(1.1)"/><use href="#pin" transform="translate(139 57) rotate(-71) scale(.86)"/><use href="#pin" transform="translate(158 35) rotate(-28) scale(.66)"/></g></svg></div></div>
+<aside><h2>Contrast ratio</h2><div id="answer" role="status"><strong id="ratio"></strong><div id="verdicts"><div>Small print <b id="small"></b></div><div>Large title <b id="large"></b></div></div></div>
+<h2>Try examples</h2><div id="examples"><button>Fern</button><button>Fog</button><button>Ink wash</button></div></aside></section>
+<article id="guide"><h2>Reading the result</h2><p>Ordinary text needs a ratio of at least 4.5 to 1. Large text needs 3 to 1. Large means 18 points or more, or 14 points in bold.</p><p>Swapping the colours keeps the ratio. The result uses the full value before rounding. A plain colour check cannot predict contrast over photographs or transparent layers.</p></article>
+<details><summary>How the ratio works</summary><p>Convert each red, green and blue channel to linear light. Combine them using weights of 0.2126, 0.7152 and 0.0722. Add 0.05 to each colour’s luminance and divide the lighter result by the darker one.</p><p>The thresholds come from section 1.4.3 of the Web Content Accessibility Guidelines 2.2. Level double A (AA) is the accessibility conformance level used for these text checks.</p></details></main><footer><a href="#top">Back to the study</a></footer>
+</body>
+</html>

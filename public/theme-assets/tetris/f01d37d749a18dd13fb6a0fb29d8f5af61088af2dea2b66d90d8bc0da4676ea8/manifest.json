@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "id": "tetris",
+  "title": "Artulo Tetris",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Peg Drop",
+    "audience": "Students building an intuition for equally likely paths",
+    "purpose": "Discover all 64 paths through six rows of pegs and compare how often each bin can be reached.",
+    "primaryAction": "Choose left or right at each peg to make a new path."
+  },
+  "design": {
+    "summary": "A lemon marble draws a bright route down a triangular board. Seven bins share the lower edge with a chart of possible paths.",
+    "composition": [
+      "A wide scoreboard sits above the game. Six rows of square pegs separate the cyan controls from a violet histogram.",
+      "Each complete sequence earns one entry in its bin. The comparison shows how many distinct paths remain in each column.",
+      "The host puts the introduction beside a tall preview, then gives the first catalog entry a double-width slot and stacks installation steps in a second band. A ruled Docs strip runs across the page."
+    ],
+    "typography": {
+      "body": "Inter",
+      "display": "Press Start 2P with Arial Black fallback"
+    },
+    "palette": {
+      "background": "#050816",
+      "surface": "#10162a",
+      "ink": "#f8fafc",
+      "muted": "#cbd5e1",
+      "rule": "#26324f",
+      "action": "#00f0f0",
+      "action-ink": "#061018"
+    },
+    "materials": [
+      "Midnight board",
+      "Fluorescent cyan",
+      "Violet histogram"
+    ],
+    "useCases": [
+      "Probability lessons",
+      "Counting puzzles",
+      "School maths clubs"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Peg Drop | Probability playground"
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original work",
+    "license": "MIT for original work. Inter is OFL-1.1. All upstream notices are retained.",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "DESIGN.md",
+      "README.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/draft-baseline-tetris",
+        "license": "MIT baseline and Apache-2.0 catalog",
+        "files": [
+          "fonts.css",
+          "original/tokens.css"
+        ],
+        "notices": [
+          "LICENSE.txt",
+          "NOTICE.txt",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/Template-MIT.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/original/LICENSE",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt"
+        ],
+        "note": "The Tetris system palette is retained at original/tokens.css. Its catalog includes the Apache-2.0 license in licenses/original/LICENSE. No affiliation with the named brand is implied."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "@fontsource/inter/files/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "@fontsource/inter/files/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "@fontsource/inter/files/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/Template-MIT.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt"
+    ],
+    "redistributionNotes": "Keep all included licenses, notices and credits with the source."
+  },
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 871,
+      "sha256": "bb59bcad2b7d6343a59ab3155738631c53e41895447bcb8ee19eb3a80f3dcf06",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 667,
+      "sha256": "af470315036dbcc3d3bacde257c87b6439d7696660b3fc085ed0216dce738995",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 599,
+      "sha256": "a189b7120369f0a873be38c3c6eb17e28e96162b5e35e218c045ee5be271518f",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 786,
+      "sha256": "8aa2535b39bc588f2f68f67ddfa8cc14c2611d880eef3b474dae08dc546160cd",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 4313,
+      "sha256": "7cfe6d798d53b08ee5864ba1b3c775a1f7afd5771085f425b0d5c260f1331b0a",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "assets/inter-latin-400-normal.woff2",
+      "bytes": 23664,
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-500-normal.woff2",
+      "bytes": 24272,
+      "sha256": "f3779f1efccc4bdcdf9c0a02ab95bf6bd092ed09c48c08cedc725889edd1d19f",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-600-normal.woff2",
+      "bytes": 24452,
+      "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "fonts.css",
+      "bytes": 578,
+      "sha256": "2291d6113784959a00f858197dd0ee1b8de147e7396f8507f59385c746576a18",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 1752,
+      "sha256": "4a50c6575d0f61c12b34da7e22e9c94f2417d3f5bcaad99ad0116b525d05a085",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/Inter-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/Template-MIT.txt",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/lucide-react-LICENSE.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-dom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 5034,
+      "sha256": "1df28f3215fbea55b321c5ec85c205bf6d744a200db2fb58285a0685ec96e185",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 1703,
+      "sha256": "9e7daf1c97cadacde24613ab8ef779cd356f1a1f602f46fd6a2036828a8431fa",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 2801,
+      "sha256": "957158a0a3d4d9204c37029d29fb7ef7d14da0b51e1c7710788ec5bddc25e939",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 3112,
+      "sha256": "9068d1590d60de6b29d6fd583bd40a14f958dc6750d065913a03ef6b99e63b4f",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "revision": "f01d37d749a18dd13fb6a0fb29d8f5af61088af2dea2b66d90d8bc0da4676ea8",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 90379,
+    "sha256": "812586e09046f41d038c853809b3c16c7612d60e54afe0efe66deb162c86a0b4",
+    "mimeType": "application/gzip"
+  }
+}

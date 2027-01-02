@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-fieldbreak",
+  "title": "Artulo Fieldbreak",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Jack & Gravel",
+    "audience": "Two pétanque triples keeping score at the court",
+    "purpose": "Track each end and settle a game to thirteen with a reversible score history.",
+    "primaryAction": "Choose the scoring side and its points, then record the end."
+  },
+  "design": {
+    "summary": "A moulded pocket counter holds two large scores above a bank of keys. The score slip records how each end changed the game.",
+    "composition": [
+      "A small court scene separates the teams from the scoring controls.",
+      "A running score slip sits beside the counter on a wide screen.",
+      "Artulo uses a left reading column and a recessed right-hand index with a continuous register of entries."
+    ],
+    "typography": {
+      "body": "Inter regular for the score slip",
+      "display": "Inter semibold with tabular figures for scores"
+    },
+    "palette": {
+      "field": "#eee9da",
+      "case": "#c9b487",
+      "screen": "#354c3c",
+      "sun": "#f6b56e"
+    },
+    "materials": [
+      "Raised field keys",
+      "Recessed score glass",
+      "Paper score slip"
+    ],
+    "useCases": [
+      "Club scorekeeping",
+      "Outdoor equipment",
+      "Tournament practice"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Jack & Gravel | Pétanque scores"
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original Jack & Gravel graphics, content, interaction and website adapter",
+    "license": "MIT for original work. Inter uses OFL-1.1.",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "app.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/draft-fieldbreak",
+        "license": "MIT adaptation with Apache-2.0 source notice retained.",
+        "files": [
+          "tokens.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "licenses/original/LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Retained the light and dark token blocks from theme-lab/kit/fieldbreak.css."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-fieldbreak/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-fieldbreak/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-fieldbreak/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep the bundled license and third-party notices with the website. The inline illustrations are original."
+  },
+  "files": [
+    "index.html",
+    "styles.css",
+    "app.js",
+    "artulo.css",
+    "README.md",
+    "DESIGN.md",
+    "tokens.css",
+    "fonts.css",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "LICENSE",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-dom-LICENSE.txt",
+    "licenses/react-LICENSE.txt",
+    "THIRD_PARTY_NOTICES.txt"
+  ]
+}

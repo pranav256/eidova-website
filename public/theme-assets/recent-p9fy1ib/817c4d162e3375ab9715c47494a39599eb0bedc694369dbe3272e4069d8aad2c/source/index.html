@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Glance Garden | Dot estimation</title>
+  <link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head><body id="top">
+<div class="field"><header><strong>Glance Garden</strong><a href="#rules">How to play</a></header><main><section id="board"><p id="round">Round 1 of 5</p><h1>How many?</h1><svg viewBox="0 0 720 315" id="dots" role="img" aria-label="Practice dot field" hidden></svg><div id="ready"><p>Take one look, then guess the number of dots.</p><div class="row"><label>View for <select id="speed"><option value="1200">1.2 seconds</option><option value="3000">3 seconds</option><option value="0">As long as I like</option></select></label><button id="show">Show dots</button></div></div><button id="cover" hidden>Cover dots</button><form hidden><label for="guess">Your estimate</label><div class="row"><input type="number" id="guess" required min="1" max="30" step="1"><button>Check guess</button></div></form><div id="answer" role="status"></div><button id="next" hidden>Next round</button></section></main></div>
+<section id="rules"><h2>How to play</h2><p>Try grouping the dots into twos or threes. Each round has a new arrangement. Choose a longer look or cover the dots yourself.</p><p>After five rounds, compare your guesses. Your average miss is the average distance between each guess and its actual count. Zero means a perfect match.</p></section>
+<noscript>Enable JavaScript to use Glance Garden.</noscript>
+<footer><a href="#top">Back to top</a><a href="NOTICE.txt">Credits</a></footer>
+</body></html>

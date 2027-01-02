@@ -12,7 +12,7 @@ export function assertCatalogIdentity({ palettes, entries, families, generated }
   const grouped = families.flatMap(family => [family.representative, ...family.variants]);
   assert.equal(new Set(grouped).size, grouped.length, 'Each selectable theme belongs to one live family');
   assert.deepEqual([...grouped].sort(), Object.keys(palettes).sort(), 'Live family metadata covers exactly the approved themes');
-  assert.ok(!Object.hasOwn(palettes, 'eidova-default'), 'The base appearance URL value is reserved');
+  assert.ok(!Object.hasOwn(palettes, 'artulo-default'), 'The base appearance URL value is reserved');
   assert.equal(Object.keys(palettes).length, 61, 'Only the 61 approved themes are selectable');
   assert.ok(!Object.hasOwn(palettes, 'airtable'), 'The Maybe selection remains excluded');
   const systems = entries.filter(entry => entry.kind === 'design-systems');

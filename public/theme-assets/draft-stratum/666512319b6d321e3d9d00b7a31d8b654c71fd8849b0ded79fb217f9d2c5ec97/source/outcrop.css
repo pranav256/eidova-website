@@ -1,0 +1,36 @@
+@font-face { font-family:'Rift Ledger Inter'; font-weight:400; font-display:swap; src:url('assets/inter-latin-400-normal.woff2') format('woff2') }
+@font-face { font-family:'Rift Ledger Inter'; font-weight:500; font-display:swap; src:url('assets/inter-latin-500-normal.woff2') format('woff2') }
+@font-face { font-family:'Rift Ledger Inter'; font-weight:600; font-display:swap; src:url('assets/inter-latin-600-normal.woff2') format('woff2') }
+:root {
+  --background:#e8e5d9;
+  --surface:#f5f1e6;
+  --foreground:#202820;
+  --secondaryText:#4c574d;
+  --accent:#36584c;
+  --accentText:#ffffff;
+  --border:#8d9281;
+  --focus:#17271e;
+}
+* { box-sizing:border-box }
+body { margin:0; background:var(--background); color:var(--foreground); font-family:'Rift Ledger Inter',Arial, sans-serif; line-height:1.5 }
+button, select, input, textarea { color:inherit; font:inherit; max-width:100% }
+button, select, summary, input[type=range], input[type=checkbox] { cursor:pointer }
+button, select { min-height:2.75rem }
+:focus-visible { outline:.1875rem solid var(--focus); outline-offset:.25rem }
+a { display:inline-flex; align-items:center; min-height:2.75rem; color:inherit; text-underline-offset:.22em }
+svg { display:block; max-width:100%; height:auto }
+main { width:min(92%,78rem);margin:auto;padding-bottom:3rem }
+header,.tools,#events { display:flex;align-items:center;flex-wrap:wrap;gap:.7rem }
+header { justify-content:space-between;padding:1.25rem 0;border-bottom:.1rem solid var(--accent);font-weight:600 }
+h1 { font-size:clamp(2.6rem,6vw,5.5rem);letter-spacing:-.065em;margin:2rem 0 0;line-height:1.1 }
+p,figcaption { color:var(--secondaryText);max-width:60ch }
+figure { margin:2rem 0 }
+svg { width:100% }
+figcaption { margin-top:.75rem }
+button { border:.07rem solid var(--accent);padding:.75rem 1.1rem;background:var(--surface) }
+button:disabled { border-color:var(--border);color:var(--secondaryText);cursor:default;background:none }
+#check:enabled { background:var(--accent);color:var(--accentText) }
+ol { display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem;list-style-position:inside;padding:0;margin:1.5rem 0 }
+li { border-block:.125rem solid var(--accent);padding:.8rem 0;overflow-wrap:anywhere;font-weight:600 }
+output { max-width:40ch }
+@media(max-width:45rem){ol{grid-template-columns:1fr 1fr}button{padding-inline:.7rem}}

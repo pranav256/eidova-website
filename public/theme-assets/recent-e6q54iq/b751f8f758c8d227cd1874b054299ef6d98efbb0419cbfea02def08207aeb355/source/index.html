@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Glasshouse Lane | Build a tiny habitat</title>
+  <link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+<meta name="description" content="Choose a fern, moss or Haworthia and match its soil and container to the moisture and drainage it needs."></head>
+<body id="top">
+<header><b>Glasshouse Lane</b><a href="#care">Care notes ↓</a></header><main><h1>Build a tiny habitat</h1><p>Choose a plant. Match its soil and vessel to the way it grows.</p><section>
+ <div class="plants"><h2>01 / Plant</h2><button type="button">Fern</button><button type="button">Moss</button><button type="button">Haworthia</button></div>
+ <figure><svg viewBox="0 0 360 385" role="img" aria-label="A plant in the chosen container"><defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1.2" fill="#505050"/></pattern><path id="leaf" d="M180 261Q116 187 178 93Q237 179 180 261Z"/></defs><rect width="360" height="385" fill="url(#dots)"/>
+ <ellipse cx="180" cy="339" rx="137" ry="15" fill="#090909"/><g id="vessel" stroke="#b6e9fb" fill="#26404a" fill-opacity=".42" stroke-width="3"><path id="jar" d="M102 61V102Q62 126 62 159V300Q62 337 99 337H261Q298 337 298 300V159Q298 126 258 102V61Z"/><path id="pot" d="M59 245H301L266 337H94Z" hidden/></g><path id="soil" d="M82 253Q170 230 278 253L258 326H102Z" fill="#83583a"/>
+ <g id="fern" fill="#79b971"><use href="#leaf"/><use href="#leaf" transform="rotate(-42 180 261) scale(.89) translate(22 35)"/><use href="#leaf" transform="rotate(42 180 261) scale(.89) translate(22 35)"/><path d="M180 256V130M180 256 100 175M180 256 260 175" stroke="#234837" stroke-width="3"/></g>
+ <g id="moss" fill="#adcd65" hidden><circle cx="135" cy="221" r="44"/><circle cx="200" cy="204" r="61"/><circle cx="247" cy="229" r="30"/></g>
+ <path id="aloe" fill="#73b790" hidden d="M175 267 69 194 151 218 119 131 169 187 178 94 207 187 261 124 224 215 292 180 204 267Z"/>
+ <path id="lid" stroke="#55cfff" stroke-width="13" d="M91 58H269"/><path id="drain" hidden stroke="#55cfff" stroke-width="5" d="M138 341v16m42-16v16m42-16v16"/></svg><figcaption id="label"></figcaption></figure>
+ <div class="settings"><h2>02 / Conditions</h2><label for="container">Vessel</label><select id="container"><option>Closed jar</option><option>Open pot</option><option>Drainage pot</option></select><label for="mix">Soil</label><select id="mix"><option>Moist loam</option><option>Gritty mix</option></select><button type="button" id="check">Check habitat</button><p id="advice" role="status"></p></div></section>
+ <footer id="care"><h2>Care notes</h2><p>Give moss a humid jar in indirect light. An open, well-drained pot lets a fern breathe. Haworthia stores water in its leaves and needs a gritty mix that dries between drinks.</p><a href="#top">Back to plants ↑</a></footer></main>
+<noscript>Enable JavaScript to use Glasshouse Lane.</noscript>
+</body>
+</html>

@@ -29,7 +29,7 @@ test('shared template source identity does not overwrite distinct palette identi
   const blueprint = records.find(theme => theme.id === 'template-html-ppt-blueprint');
   assert.equal(aurora?.title, 'Aurora');
   assert.equal(blueprint?.title, 'Blueprint');
-  assert.equal(aurora?.sourceUri, 'design://eidova/design-templates/html-ppt');
+  assert.equal(aurora?.sourceUri, 'design://artulo/design-templates/html-ppt');
   assert.equal(blueprint?.sourceUri, aurora?.sourceUri);
   assert.match(aurora?.sourceHref ?? '', /resource=html-ppt&resource-kind=design-templates/);
   assert.notEqual(themeDetailHref(aurora!.id), themeDetailHref(blueprint!.id));

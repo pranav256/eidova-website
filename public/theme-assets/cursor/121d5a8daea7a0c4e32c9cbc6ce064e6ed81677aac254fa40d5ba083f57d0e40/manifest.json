@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "id": "cursor",
+  "title": "Cursor",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Gather Press",
+    "audience": "Small publishers and students preparing a folded zine",
+    "purpose": "Work out the page pairs for a nested booklet before committing paper to a print run.",
+    "primaryAction": "Lay out the sheets and save the front and back page pairs."
+  },
+  "design": {
+    "summary": "A warm print desk pairs a tightly set title with serif instructions and an interactive folded sheet. A ruled register carries the page numbers into a downloadable print order.",
+    "composition": [
+      "A narrow setup column alongside a dotted proofing bed",
+      "Full-width page register followed by a three-step binding lesson",
+      "Artulo uses a studio rail, broad proof area, ruled catalog and a separate notes strip"
+    ],
+    "typography": {
+      "display": "System sans with tight tracking",
+      "body": "Palatino or Georgia",
+      "mono": "System monospace for sheet data"
+    },
+    "palette": {
+      "background": "#f2f1ed",
+      "foreground": "#26251e",
+      "surface": "#e6e5e0",
+      "accent": "#f54e00"
+    },
+    "materials": [
+      "Cream paper",
+      "Orange registration marks",
+      "Dotted work surface"
+    ],
+    "useCases": [
+      "Book arts workshops",
+      "Print production calculators",
+      "Editorial proofing tools"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Gather Press — Booklet planner"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 934,
+      "sha256": "14c5da677456a19795f1ec8ce2cd35bb24d4ed291e6a7693d554513a08272027",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1218,
+      "sha256": "e7134900a1d162c2f01f8006d5a2b2bd8ec7ccde4feb86f6d2a00535b07a56d2",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 681,
+      "sha256": "e7e0707736ffbe5af32a40fe14c92a063d82529be5ee3a261050789a904fa308",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "SETUP.md",
+      "bytes": 1150,
+      "sha256": "1a6051c7903d9c249db5364b59487a9250a94e60bee0cf05b0a8c566f9e38e99",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 5069,
+      "sha256": "f688867cf76fa89d0a4c7b87ef1ccf2cb79b649b36b038d8a83625daedf23cc5",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 3193,
+      "sha256": "86102cd32e39f7de9deb4522a0baccfba50437963e3c71cd19d47c1796393455",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/Cursor-Apache-2.0.txt",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2496,
+      "sha256": "a8d2eba56584ccbfd1e8ddaa3c8f6b1deea3c8438b55e7e37d3f003523243323",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 2431,
+      "sha256": "4957ae16a85069e5b3361254cf25a520f73744d476c7f5fb2e8def3b7dbc1539",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 4248,
+      "sha256": "aa7a0e6d4f879c4688139dcb057d57ec4176b7f91a88b750ca565fb3b7de1352",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "tokens.css",
+      "bytes": 13059,
+      "sha256": "26e9ebece7308416f9d2a14820c74dcb6614ec4105d1795158c645351f59bfd4",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "DESIGN.md",
+      "SETUP.md",
+      "NOTICE.txt",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "OpenDesign Cursor token fixture, content/artulo/design-systems/cursor/tokens.css",
+        "license": "Apache-2.0-labelled terms with modified sections 6 and 9",
+        "files": [
+          "tokens.css"
+        ],
+        "notices": [
+          "NOTICE.txt",
+          "licenses/Cursor-Apache-2.0.txt"
+        ],
+        "note": "Token CSS and license retained byte for byte."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "NOTICE.txt",
+      "licenses/Cursor-Apache-2.0.txt",
+      "LICENSE.txt"
+    ],
+    "redistributionNotes": "Keep the supplied terms with the original tokens and LICENSE.txt with the calculator. The fold illustration is native HTML and CSS. No external fonts are bundled."
+  },
+  "revision": "121d5a8daea7a0c4e32c9cbc6ce064e6ed81677aac254fa40d5ba083f57d0e40",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 16143,
+    "sha256": "040900942436e8368cc622d2019a95b56ce028c2118d3fadd6fd6376bc409867",
+    "mimeType": "application/gzip"
+  }
+}

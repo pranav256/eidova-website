@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Iris Venn’s stage lighting for theatre, opera and dance. Compare the opening and closing cues of each production."><title>Iris Venn | Lighting for the stage</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#repertory">Skip to productions</a>
+  <header><h1>Iris Venn</h1><p>Lighting for the stage</p><nav aria-label="Portfolio"><a href="#repertory">Productions</a><a href="#profile">Profile</a></nav></header>
+  <main>
+    <section id="repertory" aria-label="Production archive">
+      <div class="index">
+        <h2>Selected work</h2>
+        <button aria-pressed="true" type="button" data-play="door">Last tenant <span>Play</span></button>
+        <button aria-pressed="false" type="button" data-play="sun">After solstice <span>Opera</span></button>
+        <button aria-pressed="false" type="button" data-play="tide">Soundings <span>Dance</span></button>
+      </div>
+      <figure data-play="door" data-cue="opening">
+        <svg viewBox="0 0 880 560" role="img" aria-labelledby="art-title">
+          <title id="art-title">Last tenant. A chair and a tall open door in a shaft of amber light.</title>
+          <defs>
+            <linearGradient id="haze" x2="0" y2="1"><stop stop-color="var(--night)"/><stop offset="1" stop-color="var(--lit)"/></linearGradient>
+            <linearGradient id="floor" x2="0" y2="1"><stop stop-color="var(--lit)" stop-opacity=".54"/><stop offset="1" stop-color="var(--night)" stop-opacity=".1"/></linearGradient>
+            <linearGradient id="beam" x2="0" y2="1"><stop stop-color="var(--lamp)" stop-opacity=".76"/><stop offset="1" stop-color="var(--lit)" stop-opacity=".01"/></linearGradient>
+            <radialGradient id="pool"><stop stop-color="var(--lamp)"/><stop offset="1" stop-color="var(--lit)" stop-opacity="0"/></radialGradient>
+            <pattern id="boards" patternUnits="userSpaceOnUse" width="80" height="19"><path stroke="#080809" stroke-opacity=".25" d="M0 1h80"/></pattern>
+            <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".83" numOctaves="3" stitchTiles="stitch"/></filter>
+            <g id="dancer" fill="#100f17"><circle cx="0" cy="-93" r="9"/><path d="m-5-83 12 1 15 29 24 12-2 4-26-8L8-59l4 19L-1 0h-6l5-38-25 22-16 2 1-5 11-3 20-34-2-14-27 14-16-9 3-4 13 5Z"/></g>
+          </defs>
+          <rect width="880" height="410" fill="url(#haze)"/>
+          <rect y="410" width="880" height="150" fill="url(#floor)"/>
+          <g id="door">
+            <path fill="url(#beam)" d="M320 0h50l330 455H129Z"/>
+            <path fill="#0e0d10" d="M0 0h102l55 410H0zm875 0H670l-6 410h216Z"/>
+            <rect x="475" y="88" width="189" height="322" fill="#0e0d10"/>
+            <path fill="var(--lamp)" d="M485 100h168v310H485Z"/>
+            <path fill="var(--lamp)" opacity=".68" d="M485 410h168L340 560H0Z"/>
+            <path fill="#191216" d="m652 101-94 46v272l94-9Z"/>
+            <circle cx="571" cy="296" r="4" fill="var(--lamp)"/>
+            <ellipse cx="310" cy="448" rx="173" ry="35" fill="url(#pool)"/>
+            <path stroke="#110f11" stroke-width="9" fill="none" d="M280 454V324h62v125m-63-100h65m-62 43h86m-3-4v70m-24-69 22-7"/>
+            <path d="m280 396 87-1-20 10h-42v53h-7v-52z" fill="#110f11"/>
+            <path fill="#110f11" opacity=".6" d="m307 451-70 106h-35l80-106zm57 1-15 106h-17l25-106Z"/>
+          </g>
+          <g id="sun">
+            <circle cx="440" cy="225" r="221" fill="url(#pool)"/>
+            <circle cx="440" cy="220" r="147" fill="var(--lamp)"/>
+            <path fill="#18121b" d="M0 410V120h90v118h83v51h84v42h101v42h164v-42h101v-42h84v-51h83V120h90v290Z"/>
+            <path fill="url(#beam)" d="M126 0h41l383 447H387zm594 0h37L475 447H328Z"/>
+            <ellipse cx="440" cy="448" rx="322" ry="65" fill="url(#pool)"/>
+            <path d="M417 391l12-85h22l12 85z" fill="#110d18"/><circle cx="440" cy="294" r="10" fill="#110d18"/>
+          </g>
+          <g id="tide">
+            <path d="M0 67Q261 370 880 115v74Q399 391 0 132zM0 275q370-202 880 23v57Q306 148 0 348z" fill="var(--lamp)" opacity=".35"/>
+            <path fill="url(#beam)" d="M42 0h22l318 405H156zm160 0h22l330 450H330zm166 0h22l307 444H489zm166 0h22l301 440H655Z"/>
+            <ellipse cx="460" cy="432" rx="417" ry="80" fill="url(#pool)"/>
+            <use href="#dancer" transform="translate(321 427) scale(1.28)"/><use href="#dancer" transform="translate(490 453) scale(-1.68 1.68)"/><use href="#dancer" transform="translate(673 409)"/>
+          </g>
+          <rect y="410" width="880" height="150" fill="url(#boards)"/>
+          <rect width="880" height="560" filter="url(#grain)" opacity=".095"/>
+        </svg>
+        <figcaption>
+          <div class="switch" aria-label="Lighting cue" role="group"><button type="button" data-cue="opening" aria-pressed="true">Opening</button><button type="button" data-cue="final" aria-pressed="false">Final cue</button></div>
+          <p id="note" role="status">Last tenant opens at dusk. The hall light still falls across his empty chair.</p>
+        </figcaption>
+      </figure>
+    </section>
+    <section id="profile"><h2>Profile</h2><div><p>I design light for plays, opera and dance. My sketches start with a question for the director. Where should the audience look when nobody speaks?</p><p>I bring a pair of colour studies to the first rehearsal. We try them against the set, then mark the moments when the room should change.</p></div></section>
+  </main>
+  <footer><span>Iris Venn, lighting studies</span><a href="#top">Back to productions</a></footer>
+</body>
+</html>

@@ -1,0 +1,53 @@
+:root { --lime: #d7ff72; --ink: #080b0f; --panel: #111; --key: #b4f435; --white: #eaf1ee; --muted: #a0a9a6; --line: #5a625f; --ice: #74d4ff; --amber: #ffab57; color-scheme: dark }
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body { width: min(92%,81rem); margin: auto; background: var(--ink); color: var(--white); font: 1rem/1.5 Arial,sans-serif; overflow-wrap: anywhere }
+h1,h2,h3,p,fieldset { margin: 0 }
+header,nav,footer,.marquee,.sign,fieldset,.switches { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem 1.5rem }
+header,footer,.marquee { justify-content: space-between }
+header,footer { padding-block: 1rem }
+header,#notes,footer { border-bottom: .0625rem solid var(--line) }
+a { display: inline-flex; align-items: center; color: inherit; text-underline-offset: .3em; min-height: 2.75rem }
+a:hover,h3,.sign { color: var(--lime) }
+.sign { font-size: 1.45rem; font-weight: 700; gap: .65rem; text-decoration: none; letter-spacing: -.04em }
+.marquee { padding-block: 1.45rem; align-items: baseline }
+h1,h2 { line-height: 1; letter-spacing: -.055em }
+h1 { font-size: clamp(3rem,5.4vw,5.5rem) }
+h2 { font-size: clamp(2rem,3.6vw,3rem) }
+.marquee p,legend,.slider label,output,h3 { font: 600 .95rem/1.35 'Courier New',monospace }
+.marquee p,legend,.slider label,footer { color: var(--muted) }
+.stage { color: var(--lime); border-block: .0625rem solid var(--line); background: radial-gradient(ellipse at 50% 80%,var(--panel),var(--ink)) }
+.stage svg { width: 100%; max-height: 55vh; display: block; margin-inline: auto }
+#beams { mix-blend-mode: screen }
+.off .powered { display: none }
+form { display: grid; grid-template-columns: auto minmax(10rem,1fr) auto; align-items: end; gap: 2rem; padding-block: 1.25rem .7rem }
+fieldset { min-width: 0; border: 0; padding: 0; gap: .5rem }
+legend { padding: 0; margin-bottom: .55rem }
+button,fieldset label { background: var(--panel); color: var(--white); border: .0625rem solid var(--muted); display: flex; align-items: center; justify-content: center; gap: .5rem; min-height: 2.9rem; padding: .55rem 1rem; font: 600 1rem/1.4 Arial,sans-serif; cursor: pointer }
+input { margin: 0; accent-color: var(--key); cursor: pointer }
+fieldset label:hover,button:hover { border-color: var(--key); color: var(--key) }
+fieldset label:has(:checked),#power[aria-pressed='true'] { background: var(--lime); color: var(--ink); border-color: var(--key) }
+fieldset label:has(:checked) input { accent-color: var(--ink) }
+.slider { display: grid; grid-template-columns: 1fr auto; gap: .55rem }
+output { color: var(--lime) }
+input[type='range'] { width: 100%; height: 2.9rem; grid-column: 1/-1 }
+.switches { gap: .5rem }
+#power::before { content: ''; width: .62rem; height: .62rem; border-radius: 50%; background: currentColor }
+:focus-visible,fieldset label:has(:focus-visible) { outline: .19rem solid var(--lime); outline-offset: .25rem }
+#readout { color: var(--lime); margin-bottom: 2rem }
+#notes { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 2rem; padding-block: 2.25rem 3rem; border-top: .0625rem solid var(--line) }
+#notes h2 { grid-column: 1/-1 }
+article p { margin-top: .65rem; max-width: 40ch }
+@media (max-width: 63rem) {
+  form { grid-template-columns: 1fr auto; gap: 1rem }
+  fieldset { grid-column: 1/-1 }
+  fieldset label { flex: 1 1 7rem }
+}
+@media (max-width: 42rem) {
+  form,#notes { grid-template-columns: minmax(0,1fr) }
+  nav { gap: 1rem }
+  #notes { gap: 1.4rem }
+  .switches button { flex: 1 }
+  fieldset label { padding-inline: .4rem; font-size: .94rem; flex-basis: 6.2rem }
+  .stage { margin-inline: -4vw }
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion":1,"id":"draft-baseline-artistic","classification":"website","title":"Artulo Artistic","status":"implemented",
+  "concept":{"name":"Paper Wings Theatre","audience":"Readers, paper theatre enthusiasts and families exploring how scenery works","purpose":"Reveal the construction of a harbour scene, read a miniature play and assemble a paper set","primaryAction":"Remove and restore the stage layers, then open the printable scenery"},
+  "design":{
+    "summary":"A Georgia playbill faces a cut-paper harbour in indigo, gold and oxblood. The audience can lift the wings, uncover the town and take the scenery to a worktable.",
+    "composition":["A theatre programme pairs a short title and cast of scenery controls with a layered SVG stage.","A warm inset sheet presents the story in two paragraphs beside its title.","Three workshop columns lead to a dedicated landscape pattern with fold lines.","Artulo uses double rules, alternating gallery spreads, a right-hand reading index and a four-part colophon."],
+    "typography":{"body":"Inter regular and semibold with medium controls","display":"Georgia, Times New Roman, serif"},
+    "palette":{"paper":"#fbf6ee","warm":"#f1e3cf","ink":"#201914","sienna":"#9b5b32","night":"#18334a","velvet":"#6c2022"},
+    "materials":["Cut-paper harbour silhouettes","Warm inset story stock","Single-ink printable fold lines"],"useCases":["Small theatre programmes","Museum object studies","Illustrated learning resources with printable activities"]
+  },
+  "entrypoint":"index.html","pages":[{"path":"index.html","title":"The Last Ferry | Paper Wings Theatre"},{"path":"pattern.html","title":"Printable scenery | Paper Wings Theatre"}],
+  "files":["index.html","pattern.html","styles.css","artulo.css","README.md","DESIGN.md","NOTICE.txt","LICENSE","THIRD_PARTY_NOTICES.txt","original/tokens.css","fonts.css","assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2","licenses/Inter-LICENSE.txt","licenses/original/LICENSE","licenses/lucide-react-LICENSE.txt","licenses/react-LICENSE.txt","licenses/react-dom-LICENSE.txt"],
+  "siteTheme":{"layout":"editorial","css":"artulo.css","fonts":["assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2"]},
+  "documentation":{"setup":"README.md","design":"DESIGN.md"},
+  "provenance":{
+    "author":"Artulo contributors, AI-assisted original theatre, pattern and adapter","license":"MIT for new work, OFL-1.1 for Inter and retained Open Design terms for the Artistic source tokens",
+    "authored":["index.html","pattern.html","styles.css","artulo.css","README.md","DESIGN.md","NOTICE.txt"],
+    "upstream":[{"source":"content/artulo/design-templates/draft-baseline-artistic/original/tokens.css","license":"Open Design contributors' retained license, catalog label Apache-2.0 with upstream wording in sections 6 and 9","files":["original/tokens.css"],"notices":["licenses/original/LICENSE","THIRD_PARTY_NOTICES.txt","NOTICE.txt"]},{"source":"content/artulo/design-templates/draft-baseline-artistic/fonts.css","license":"MIT","files":["fonts.css"],"notices":["LICENSE","THIRD_PARTY_NOTICES.txt"]}],
+    "assets":[
+      {"path":"assets/inter-latin-400-normal.woff2","author":"The Inter Project Authors","source":"https://github.com/rsms/inter","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt"},
+      {"path":"assets/inter-latin-500-normal.woff2","author":"The Inter Project Authors","source":"https://github.com/rsms/inter","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt"},
+      {"path":"assets/inter-latin-600-normal.woff2","author":"The Inter Project Authors","source":"https://github.com/rsms/inter","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt"}],
+    "retainedNotices":["LICENSE","NOTICE.txt","THIRD_PARTY_NOTICES.txt","licenses/Inter-LICENSE.txt","licenses/original/LICENSE","licenses/lucide-react-LICENSE.txt","licenses/react-LICENSE.txt","licenses/react-dom-LICENSE.txt"],
+    "redistributionNotes":"Keep the original token license, package and font notices intact. Both illustrations are original inline SVG. System serif fonts are referenced only."
+  }
+}

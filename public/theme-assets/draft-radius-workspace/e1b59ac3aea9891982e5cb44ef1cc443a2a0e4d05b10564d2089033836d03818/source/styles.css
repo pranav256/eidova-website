@@ -1,0 +1,53 @@
+/* Hallmark · Artulo Fieldroom Workspace · Frame Run */
+/* The preview samples the selected sequence and labels each frame by elapsed shooting time. */
+:root { --background:#f3f4f1; --surface:#ffffff; --ink:#202321; --muted:#555c58; --rule:#717874; --action:#215d3b; --action-ink:#ffffff; --face:Inter,sans-serif; --dusk:#9db6d6; --roof:#202c3b; --windows:#f8dfb0; --well:#0c0e0d; --sun:#ffe4a9; --evening:#484958; }
+@media(prefers-color-scheme:dark) { :root { --background:#101211; --surface:#171918; --ink:#eef0ef; --muted:#9a9d9b; --rule:#737b77; --action:#98d3ad; --action-ink:#101a13; color-scheme:dark;  } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0; background:var(--background); color:var(--ink); font:1rem/1.5 var(--face) }
+h1,h2,p,figure { margin:0 }
+h1,h2 { line-height:1.06; overflow-wrap:break-word; min-width:0; text-wrap:balance; font-weight:600 }
+a { color:inherit; text-underline-offset:.24em; min-height:2.85rem; display:inline-flex; align-items:center }
+button,input,select,textarea { font:inherit; color:inherit; min-height:2.85rem }
+button,summary,select { cursor:pointer }
+button { background:var(--surface); border:.1rem solid var(--rule); padding:.5rem .9rem }
+button:disabled { cursor:default; color:var(--muted) }
+button:enabled:active { transform:translateY(.1rem) }
+button:enabled:hover,a:hover,summary:hover { text-decoration:underline; text-underline-offset:.18em }
+:focus-visible { outline:.2rem solid var(--action); outline-offset:.25rem }
+svg { display:block; max-width:100% }
+[hidden] { display:none }
+body { margin:auto; padding:0 4%; max-width:88rem; font-variant-numeric:tabular-nums }
+header,label,aside { display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; align-items:center }
+header { padding:.75rem 0; border-bottom:.08rem solid var(--rule) }
+header b { font-size:1.3rem; letter-spacing:-.04em }
+main { display:grid; grid-template-columns:minmax(17rem,1fr) minmax(0,2.4fr); margin:2rem 0; gap:1.25rem }
+h1 { font-size:clamp(2rem,3.5vw,3.3rem); letter-spacing:-.055em; margin-bottom:1rem }
+.settings,.monitor { padding:clamp(1rem,2.3vw,2.5rem); border:.08rem solid var(--rule); border-radius:.4rem; background:var(--surface) }
+label { margin:1.35rem 0 .5rem; font-weight:500 }
+input,select,button { width:100%; border-radius:.3rem; margin:0; accent-color:var(--action) }
+select { background:var(--background); border:.08rem solid var(--rule); padding:.5rem }
+button { margin-top:2rem }
+.monitor { display:flex; flex-direction:column; justify-content:center }
+.library { position:absolute }
+h2 { font-size:1.25rem; font-weight:500 }
+[role=status] { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:.5rem; margin-block:1rem }
+strong { font-size:clamp(2.75rem,6vw,6rem); letter-spacing:-.065em; line-height:1.1; color:var(--action) }
+#count { font-size:1.35rem }
+.frames { display:flex; gap:.4rem; padding-block:1.1rem; border-top:.12rem solid var(--action); margin:1.5rem 0 }
+figure { flex:1; min-width:0; max-width:10rem; position:relative }
+figure::before { content:''; position:absolute; inset:-1.1rem auto auto 0; height:.6rem; width:.14rem; background:var(--action) }
+figure svg { width:100%; fill:var(--sun) }
+.sky { fill:var(--dusk) }
+figure:nth-child(2) .sky { fill:color-mix(in srgb,var(--dusk) 80%,var(--evening)) }
+figure:nth-child(3) .sky { fill:color-mix(in srgb,var(--dusk) 55%,var(--evening)) }
+figure:nth-child(4) .sky { fill:color-mix(in srgb,var(--dusk) 25%,var(--evening)) }
+figure:last-child .sky { fill:var(--evening) }
+#roofs path { fill:var(--roof) }
+#roofs path:nth-child(2) { fill:var(--well) }
+#roofs path:last-child { stroke:var(--windows); stroke-width:4 }
+figcaption { font-size:clamp(.75rem,1.3vw,1rem); margin-top:.5rem }
+.monitor p:last-child { color:var(--muted); margin-top:.5rem }
+aside { grid-column:1/-1; padding:1.5rem 0; border-top:.08rem solid var(--rule) }
+aside p { max-width:58ch }
+@media(max-width:48rem) { main { grid-template-columns:minmax(0,1fr); gap:1rem; margin:1rem 0 } label { margin:.7rem 0 .3rem } button { margin-top:.8rem } .frames { gap:.2rem; margin:.5rem 0 } }

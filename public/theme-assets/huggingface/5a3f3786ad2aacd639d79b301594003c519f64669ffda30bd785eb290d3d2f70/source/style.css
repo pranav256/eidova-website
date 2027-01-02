@@ -1,0 +1,13 @@
+:root{--bg:#fafafa;--surface:#ffffff;--ink:#0d1117;--muted:#374151;--accent:#ffd21e;--on:#0d1117;--line:#c3c9d0;--text:"Source Sans Pro",Inter,system-ui,sans-serif;--heading:"IBM Plex Mono",ui-monospace,monospace;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 var(--text)}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+button,select,input{font:inherit;min-height:2.75rem;max-width:100%;accent-color:var(--accent)}
+button,select{background:var(--surface);color:var(--ink);border:.08rem solid var(--line);padding:.6rem 1rem;cursor:pointer}
+button:disabled{cursor:default}
+a{display:inline-flex;align-items:center;min-height:2.75rem;color:inherit;text-underline-offset:.25em}
+:focus-visible{outline:.19rem solid var(--ink);outline-offset:.21rem}
+svg{display:block;max-width:100%}
+[hidden]{display:none!important}
+@media(hover:hover) and (pointer:fine){button:enabled:hover,a:hover{text-decoration:underline;text-underline-offset:.25em}}
+header,main{width:min(91%,70rem);margin:auto}header,aside{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding:1.3rem 0;border-bottom:.08rem solid var(--line)}header b{font:600 1.4rem var(--heading)}h1{font:600 clamp(2rem,4.4vw,4rem)/1.08 var(--heading);letter-spacing:-.065em;margin:2rem 0 1rem}section{display:grid;grid-template-columns:1.25fr 1fr;margin:2rem 0;border-radius:.6rem;overflow:hidden}figure{background:var(--accent);display:grid;align-items:center;padding:1rem}figure svg{width:100%}.key{background:var(--ink);color:var(--surface);padding:clamp(1.4rem,4vw,4rem);display:grid;align-content:center;gap:1.4rem}.key h2{font:500 clamp(1.35rem,2.6vw,2.25rem)/1.2 var(--heading)}#flowers{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}button{border-radius:.4rem;font-weight:600;padding:.85rem .4rem}#round,#reply{color:var(--accent)}#next{background:var(--accent);border:0}.key :focus-visible{outline-color:var(--surface)}aside p{max-width:54ch}aside{border-top:.08rem solid var(--line);margin-bottom:2rem}@media(max-width:44rem){section{grid-template-columns:1fr}header b{font-size:1.1rem}.key{gap:1rem}button{font-size:.9rem}}

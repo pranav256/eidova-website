@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Watchfloor | A pulsar’s quiet clock</title>
+  <meta name="description" content="Adjust a fictional radio observation window and estimate the pulsar peaks in its simulated signal.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="main.js"></script>
+</head>
+<body>
+<header><b>Watchfloor <span>Observation · 04</span></b><a href="#instrument">Instrument note</a></header><main><h1>The quiet clock of a star.</h1>
+<p>A timed observation of a fictional pulsar. Every violet peak marks one predicted radio pulse.</p>
+<section aria-label="Simulated radio signal"><svg viewBox="0 0 960 260" role="img" aria-labelledby="chart-title"><title id="chart-title">A simulated pulsar radio signal with peaks spaced at the 0.8-second period</title><defs><pattern id="grid" width="48" height="40" patternUnits="userSpaceOnUse"><path d="M48 0H0V40" fill="none" stroke="#4a3c64" stroke-width="1"/></pattern><filter id="glow"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="960" height="260" fill="#070711"/><rect width="960" height="260" fill="url(#grid)"/><path fill="none" stroke="#c084fc" stroke-width="3" filter="url(#glow)" d="M0 190 h0"/><path fill="none" stroke="#c084fc" stroke-dasharray="5 7" opacity=".42" d="M48 0V260M144 0V260M240 0V260M336 0V260M432 0V260M528 0V260M624 0V260M720 0V260M816 0V260M912 0V260"/></svg><output aria-live="polite"></output></section>
+<section class="console" id="instrument"><label for="time">Observation window<input id="time" type="range" min="4" max="48" value="16" step="1"></label><dl><div><dt>Pulse period</dt><dd>0.800 s</dd></div><div><dt>Expected pulses</dt><dd id="count"></dd></div><div><dt>Observation</dt><dd><span role="status"></span></dd></div></dl></section>
+<details><summary>What counts as one pulse?</summary><p>The simulation uses a fictional steady pulsar that emits every 0.8 seconds. Count the complete rotations in the selected window. There is no live telescope connection.</p></details></main>
+</body>
+</html>

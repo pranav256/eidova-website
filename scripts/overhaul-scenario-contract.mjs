@@ -27,7 +27,7 @@ export function assertCandidatePins(index, ids, pin) {
 }
 
 export function serviceWorkerPolicy(route) {
-  const path = new URL(route, 'https://eidova.invalid').pathname;
+  const path = new URL(route, 'https://artulo.invalid').pathname;
   return /^\/theme-assets\/[a-z0-9-]+\/[a-f\d]{64}\/source\/index\.html$/.test(path) ? 'allow' : 'block';
 }
 
@@ -37,8 +37,8 @@ export function validateScenarios(config) {
   for (const route of config.routes) assert.ok(typeof route === 'string' && route.startsWith('/') && !route.startsWith('//'), 'Routes must be same-origin paths.');
   for (const scenario of config.scenarios) {
     assert.ok(scenario.name && scenario.startPath?.startsWith('/') && !scenario.startPath.startsWith('//') && Array.isArray(scenario.steps) && scenario.steps.length);
-    const startUrl = new URL(scenario.startPath, 'https://eidova.invalid');
-    assert.equal(startUrl.origin, 'https://eidova.invalid', scenario.name + ': start path must stay same-origin.');
+    const startUrl = new URL(scenario.startPath, 'https://artulo.invalid');
+    assert.equal(startUrl.origin, 'https://artulo.invalid', scenario.name + ': start path must stay same-origin.');
     const captures = new Set();
     for (const step of scenario.steps) {
       assert.ok(step.name && actions.has(step.action), 'Every phase needs a name and supported action.');
@@ -115,7 +115,7 @@ export function candidateScenarios(index, ids, candidatePin) {
   const defaultLayoutCapture = 'native-default-header-layout';
   const afterLayoutCapture = 'native-dithered-header-layout';
   const candidateScenarios = [
-    { name: 'native-catalog-get-search-to-detail', startPath: '/themes?theme=eidova-default&mode=light', steps: [
+    { name: 'native-catalog-get-search-to-detail', startPath: '/themes?theme=artulo-default&mode=light', steps: [
       { name: 'verify-native-search-form-method', action: 'inspect', expect: { selector: 'form[role="search"]', attribute: 'method', value: 'get' } },
       { name: 'enter-search-query', action: 'fill', selector: '#theme-query', value: 'dithered', checks: [{ selector: '#theme-query', value: 'dithered' }] },
       { name: 'submit-native-get-search', action: 'press', selector: '#theme-query', value: 'Enter', checks: [
@@ -125,14 +125,14 @@ export function candidateScenarios(index, ids, candidatePin) {
       ] },
       { name: 'open-canonical-theme-detail', action: 'click', selector: 'section[aria-label="Theme catalog"] ul li h2 ' + nativeLinkSelector('/themes/dithered'), checks: [
         { path: '/themes/dithered' },
-        ...theme('eidova-default', '1'),
+        ...theme('artulo-default', '1'),
         { selector: '.site-theme-frame', attribute: 'data-appearance', value: 'light' },
         { selector: 'h1', text: 'Dithered' },
         { selector: '.site-theme-secondary', text: dithered.revision },
       ] },
     ] },
     { name: 'real-authored-dithered-preview', startPath: dithered.previewUrl + '?theme=dithered', steps: standalone },
-    { name: 'native-theme-apply-controls-docs-state', startPath: '/themes/dithered?theme=eidova-default&mode=light', steps: [
+    { name: 'native-theme-apply-controls-docs-state', startPath: '/themes/dithered?theme=artulo-default&mode=light', steps: [
       { name: 'capture-unmodified-detail-content-and-layout', action: 'inspect', checks: [
         { selector: 'section[aria-labelledby="theme-character-heading"]', capture: detailCopyCapture },
         { selector: '.site-theme-header > header', kind: 'layout', capture: defaultLayoutCapture },
@@ -162,24 +162,24 @@ export function candidateScenarios(index, ids, candidatePin) {
       { name: 'history-forward-to-themed-docs', action: 'forward', checks: [{ path: '/docs', selector: 'h1', text: 'The manual.' }, { selector: '.design-menu', open: false }, ...theme('dithered', ditheredRevision), { selector: '.site-theme-frame', attribute: 'data-theme-readiness', value: 'ready' }, { selector: '.site-theme-frame', attribute: 'data-appearance', value: 'dark' }] },
       { name: 'open-settings-on-docs', action: 'click', selector: '.design-menu summary', checks: [{ selector: '.site-theme-current', text: 'Dithered' }] },
       { name: 'reset-through-global-theme-controls', action: 'click', selector: 'button.site-theme-button:has-text("Reset website design")', checks: [
-        ...theme('eidova-default'),
+        ...theme('artulo-default'),
         { selector: '.site-theme-frame', attribute: 'data-theme-revision', value: '1' },
         { selector: '.site-theme-frame', attribute: 'data-theme-readiness', value: 'ready' },
         { selector: '.site-theme-frame', attribute: 'data-appearance', value: 'dark' },
         { selector: '#main-content', sameAs: 'native-docs-copy' },
       ] },
-      { name: 'reload-with-reset-selection', action: 'reload', checks: [{ selector: 'h1', text: 'The manual.' }, ...theme('eidova-default'), { selector: '.site-theme-frame', attribute: 'data-theme-revision', value: '1' }, { selector: '.site-theme-frame', attribute: 'data-theme-readiness', value: 'ready' }, { selector: '.site-theme-frame', attribute: 'data-appearance', value: 'dark' }] },
+      { name: 'reload-with-reset-selection', action: 'reload', checks: [{ selector: 'h1', text: 'The manual.' }, ...theme('artulo-default'), { selector: '.site-theme-frame', attribute: 'data-theme-revision', value: '1' }, { selector: '.site-theme-frame', attribute: 'data-theme-readiness', value: 'ready' }, { selector: '.site-theme-frame', attribute: 'data-appearance', value: 'dark' }] },
     ] },
   ];
-  const routeSelections = ['eidova-default', ...ids].flatMap(id => [
+  const routeSelections = ['artulo-default', ...ids].flatMap(id => [
     '/?theme=' + id + '&mode=light',
     '/themes?theme=' + id + '&mode=light',
     '/themes/dithered?theme=' + id + '&mode=light',
     '/docs?theme=' + id + '&mode=light',
   ]);
-  return { schemaVersion: 1, baselineInteractions: false, interception: false, defaultTheme: 'eidova-default', enforceSelectedAssets: true,
+  return { schemaVersion: 1, baselineInteractions: false, interception: false, defaultTheme: 'artulo-default', enforceSelectedAssets: true,
     expectedCandidateIdentity: { ...candidatePin, qualification: 'Expected caller-pinned local candidate; the main-owned browser runner must compare actual served build/index/source identity before executing. This contract is not a readiness probe.' },
-    routes: [...new Set([...routeSelections, '/themes?q=dithered&theme=eidova-default&mode=light', '/themes?q=dithered&theme=dithered&mode=light', dithered.previewUrl + '?theme=dithered'])],
+    routes: [...new Set([...routeSelections, '/themes?q=dithered&theme=artulo-default&mode=light', '/themes?q=dithered&theme=dithered&mode=light', dithered.previewUrl + '?theme=dithered'])],
     selectedSourceRevisions: ids.map(id => ({ id, revision: byId.get(id).revision, previewUrl: byId.get(id).previewUrl })),
     scenarios: candidateScenarios,
     baselineQualification: { source: 'scripts/overhaul-browser-lab.mjs::runBaselineInteractions', legacyStartPath: '/playground?page-theme=arc&mode=light', limitation: 'Legacy theme-picker actions and palette-only switch are development baseline diagnostics; that helper records structural whole-site switching as unmeasured.' },

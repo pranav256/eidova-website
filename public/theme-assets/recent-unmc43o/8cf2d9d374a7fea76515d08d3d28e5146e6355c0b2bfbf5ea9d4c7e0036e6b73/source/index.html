@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Rebound | Paper Loop School</title>
+  <link rel="stylesheet" href="study.css">
+</head>
+<body>
+  <header><strong>Paper Loop School</strong><span>Motion studies / 01</span><a href="#poses">Key poses ↓</a></header>
+  <main>
+    <h1>Rebound</h1>
+    <figure id="stage">
+      <svg viewBox="0 0 960 310" role="img" aria-labelledby="scene">
+        <title id="scene">A ball rolls off a ledge, touches the floor and springs up again.</title>
+        <defs><pattern id="screen" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2.8"/></pattern></defs>
+        <path fill="url(#screen)" d="M0 124H170V288H0Z"/>
+        <path fill="none" stroke="currentColor" stroke-width="3" d="M0 124H170V288M0 288H960"/>
+        <path fill="none" stroke="currentColor" stroke-dasharray="2 12" stroke-linecap="round" stroke-width="3" d="M85 78H168Q333 78 495 260Q685 13 875 190"/>
+        <ellipse id="shadow" cx="85" cy="285" rx="36" ry="5"/>
+        <g id="ball" transform="translate(85 78)">
+          <circle r="46" fill="#f7f7f5"/>
+          <path d="M-46 0A46 46 0 0 1 46 0Z"/>
+          <circle r="13" fill="#f21e17"/>
+        </g>
+      </svg>
+      <figcaption>
+        <output for="frame" aria-live="polite">Frame 01 / 12</output>
+        <div><button type="button" id="previous" disabled aria-label="Previous frame">←</button>
+          <label for="frame">Scrub</label><input id="frame" type="range" min="1" max="12" value="1">
+          <button type="button" id="next" aria-label="Next frame">→</button></div>
+      </figcaption>
+    </figure>
+    <section id="poses" aria-labelledby="key">
+      <h2 id="key">Key poses</h2>
+      <article><button data-frame="1">01 &nbsp; Release ↗</button><p>The ball moves sideways first. Compare the small drop in frame three with the larger drop in frame five.</p></article>
+      <article><button data-frame="7">07 &nbsp; Contact ↗</button><p>At impact the ball gets wider as it gets shorter. Its bottom stays on the floor. A rounder outline here would suggest harder rubber.</p></article>
+      <article><button data-frame="10">10 &nbsp; Return ↗</button><p>The rebound peaks below the starting ledge. Watch the stripe keep turning while the ball slows at the top.</p></article>
+    </section>
+  </main>
+  <footer><p>Try drawing frame six and frame eight on the same sheet. Where does the weight shift?</p><a href="#stage">Back to the study ↑</a></footer>
+  <script>
+    const frames = [
+      [85,78,46,46], [168,78,46,46], [233,85,46,46], [298,107,46,46],
+      [364,144,45,47], [430,194,40,53], [495,260,74,28], [571,178,40,53],
+      [647,130,45,47], [723,116,46,46], [799,136,46,46], [875,190,46,46]
+    ];
+    const slider = document.querySelector('#frame');
+    const previous = document.querySelector('#previous');
+    const next = document.querySelector('#next');
+    const ball = document.querySelector('#ball');
+    const shadow = document.querySelector('#shadow');
+    function show(number) {
+      slider.value = number;
+      const [x,y,w,h] = frames[number - 1];
+      ball.setAttribute('transform', `translate(${x} ${y}) scale(${w/46} ${h/46}) rotate(${(number-1)*39})`);
+      shadow.setAttribute('cx', x);
+      shadow.setAttribute('cy', number <= 2 ? 121 : 285);
+      shadow.setAttribute('rx', number <= 2 ? 28 : y/4);
+      previous.disabled = number === 1;
+      next.disabled = number === frames.length;
+      document.querySelector('output').textContent = `Frame ${String(number).padStart(2,'0')} / ${frames.length}`;
+    }
+    slider.addEventListener('input', () => show(slider.valueAsNumber));
+    previous.addEventListener('click', () => show(slider.valueAsNumber - 1));
+    next.addEventListener('click', () => show(slider.valueAsNumber + 1));
+    document.querySelectorAll('[data-frame]').forEach(button => button.addEventListener('click', () => {
+      show(Number(button.dataset.frame));
+      slider.focus({preventScroll:true});
+      document.querySelector('figure').scrollIntoView({block:'center'});
+    }));
+    show(slider.valueAsNumber);
+  </script>
+</body>
+</html>

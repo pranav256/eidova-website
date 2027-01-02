@@ -6,7 +6,7 @@ export async function resourcesPreflight(origin) {
   const identity = await requireNextProduction({ origin });
   const health = await fetch(new URL('/api/health', origin), { signal: AbortSignal.timeout(10000) });
   assert.equal(health.status, 200);
-  assert.deepEqual(await health.json(), { status: 'ok', application: 'eidova-website', framework: 'nextjs' });
+  assert.deepEqual(await health.json(), { status: 'ok', application: 'artulo-website', framework: 'nextjs' });
   const response = await fetch(new URL('/resources', origin), { signal: AbortSignal.timeout(10000) });
   assert.equal(response.status, 200);
   const html = await response.text();

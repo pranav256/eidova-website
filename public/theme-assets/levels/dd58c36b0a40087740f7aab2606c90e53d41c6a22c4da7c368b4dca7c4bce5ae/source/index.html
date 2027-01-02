@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sortwell | Bin practice</title>
+  <meta name="description" content="Practise a fictional town’s collection rules with six everyday objects. Get a reason for every choice and repeat the items you missed.">
+  <link rel="stylesheet" href="collection.css"><script defer src="sort.js"></script>
+</head>
+<body>
+  <header><a href="#lesson"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M3 7Q37 0 31 30Q3 38 3 7M12 15L36 36"/></svg>Sortwell</a><nav aria-label="Lesson"><a href="#rules">Town rules</a><button id="reset">Restart</button></nav></header>
+  <main>
+    <section id="lesson" aria-labelledby="question">
+      <div class="tray">
+        <svg viewBox="0 0 360 320" aria-hidden="true">
+          <circle cx="180" cy="160" r="147" fill="var(--surface-warm)"/>
+          <ellipse cx="179" cy="275" rx="96" ry="10" fill="var(--border)"/>
+          <g id="items" stroke="var(--fg)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+            <g transform="rotate(-13 180 160)">
+              <path fill="var(--ceramic)" d="M215 116C309 79 311 229 212 213V185C276 191 280 128 219 144Z"/>
+              <path fill="var(--lemon)" d="M94 91H232L222 225Q216 267 163 267Q107 267 104 225Z"/>
+              <path d="M96 115L102 206Q164 234 224 206L231 115Z" fill="var(--coral)"/>
+              <ellipse cx="163" cy="91" rx="69" ry="21" fill="var(--ceramic)"/><path d="M190 76L209 99L223 82" fill="var(--surface-warm)"/>
+              <path fill="var(--lemon)" d="M159 140Q109 105 126 165Q86 201 150 196Q180 239 185 186Q241 167 189 144Q178 98 159 140"/><circle cx="159" cy="166" r="13" fill="var(--ceramic)"/>
+            </g>
+            <g hidden><path fill="var(--coral)" d="M178 93C69 29 32 134 91 199Q118 290 177 256Q224 284 257 207C314 135 276 21 178 93Z"/><path d="M176 105Q173 59 207 41" fill="none"/><path d="M177 73Q125 85 119 36Q178 34 177 73" fill="var(--accent)"/><path d="M88 143Q75 175 132 179Q129 217 83 204M272 142Q238 142 228 173Q225 208 268 207" fill="var(--surface-warm)"/></g>
+            <g hidden><path d="M105 91L121 68H239L255 91V254L233 269H127L105 254Z" fill="var(--ceramic)"/><path d="M105 122Q180 154 255 122V227Q180 260 105 227Z" fill="var(--accent)"/><ellipse cx="180" cy="68" rx="59" ry="14" fill="var(--border)"/><ellipse cx="164" cy="68" rx="19" ry="6"/><path d="M176 151L145 197H174L166 228L215 180H181L194 151Z" fill="var(--lemon)"/></g>
+            <g hidden transform="rotate(12 180 160)"><path fill="var(--plum)" d="M92 63H268L251 89V229L268 255H92L109 229V89Z"/><path d="M99 77H262M99 242H262M108 152Q174 87 251 136L251 184Q190 248 108 198Z" fill="var(--ceramic)"/><ellipse cx="182" cy="165" rx="32" ry="39" fill="var(--lemon)"/></g>
+            <g hidden><path fill="var(--lemon)" d="M55 205Q144 82 165 81L178 42L205 48L198 86Q260 98 297 233L267 236Q240 165 201 161L226 260L185 270L167 149Q118 155 71 223Z"/><path d="M162 100Q175 129 193 103M193 161L209 239" fill="none"/></g>
+            <g hidden><path d="M56 116L179 58L304 117L182 174Z" fill="var(--wall)"/><path d="M56 116V210L182 270V174Z" fill="var(--lemon)"/><path d="M182 174V270L304 209V117Z" fill="var(--wall)"/><path d="M114 87L242 146V213L264 202V135L135 78Z" fill="var(--ceramic)"/></g>
+          </g>
+        </svg>
+        <h2 id="name">Chipped mug</h2>
+        <p id="material">Glazed ceramic with a broken rim</p>
+      </div>
+      <div class="practice">
+        <div class="pace"><span id="counter">Item 1 of 6</span><progress max="6" value="0" aria-label="Answered"></progress></div>
+        <h1 id="question">Which bin takes this?</h1>
+        <p class="intro">Use the rules of fictional Briar Town.</p>
+        <div id="bins"><button data-action>Recycling</button><button data-action>Compost</button><button data-action>Rubbish</button></div>
+        <div id="feedback" role="status"></div>
+        <button id="next" hidden>Next item</button>
+        <noscript>Enable JavaScript to sort the items. The town rules are below.</noscript>
+      </div>
+    </section>
+    <section id="rules"><h2>Town rules</h2>
+      <dl><div><dt>Recycling</dt><dd>Keep cardboard clean and dry. Empty metal drinks cans go in loose.</dd></div><div><dt>Compost</dt><dd>Fruit peel, cores and vegetable scraps can go straight into the caddy.</dd></div><div><dt>Rubbish</dt><dd>Ceramics and mixed foil wrappers go here. Wrap sharp pieces first.</dd></div></dl>
+    </section>
+    <section id="record"><h2>Round notes</h2><p id="empty">Your choices will appear here with the right bin for each item.</p><ol></ol></section>
+  </main>
+  <footer>Local collections vary. Check your own council’s guide before sorting at home.<a href="#lesson">Back to practice</a></footer>
+</body>
+</html>

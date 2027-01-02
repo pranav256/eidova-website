@@ -1,0 +1,92 @@
+/* Hallmark · theme: Starbucks (by request) · shape: app screen · nav: park directory · footer: field note · signature: illustrated tree map */
+/* Critique: pair numbered pins with a permanent text key so tree selection survives small screens. */
+:root {
+  --house:#1e3932; --green:#006241; --mint:#d4e9e2; --light:#fff; --focus:#814400;
+  --elevation:0 0 .04rem #0003,0 .1rem .2rem #0002; --serif:Georgia,serif;
+  color-scheme:light; accent-color:var(--accent);
+}
+@media (prefers-color-scheme:dark) {
+  :root { color-scheme:dark; --bg:oklch(.17 .007 88.64); --surface:oklch(.22 .007 88.64); --surface-warm:oklch(.28 .007 88.64); --fg:oklch(.96 .007 88.64); --fg-2:var(--mint); --green:var(--mint); --border:oklch(.43 .007 88.64); --focus:#ffca81 }
+}
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0; background:var(--bg); color:var(--fg); font:1rem/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif; letter-spacing:var(--tracking-display) }
+h1,h2,h3,figure,p { margin:0; overflow-wrap:break-word; min-width:0 }
+h1 { color:var(--green); font-size:clamp(2.4rem,4.7vw,4.35rem); line-height:1.04; font-weight:600; letter-spacing:-.04em; max-width:12ch; text-wrap:balance }
+h2 { color:var(--green); font:400 clamp(2rem,3.3vw,3.5rem)/1.14 var(--serif) }
+h3 { font-weight:600; color:var(--green); font-size:1.28rem; margin-bottom:.6rem }
+a { color:inherit; text-underline-offset:.22em }
+button,select,label,summary,input { cursor:pointer; font:inherit }
+:focus-visible { outline:.2rem solid var(--focus); outline-offset:.25rem }
+.skip { position:absolute; inset:1rem auto auto 1rem; background:var(--surface); padding:1rem; transform:translateY(-180%); z-index:2 }
+.skip:focus { transform:none }
+.wrap { width:min(84rem,92%); margin-inline:auto }
+header { background:var(--surface); box-shadow:var(--elevation) }
+header .wrap,footer .wrap,nav,.row,.start,.brand { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.75rem 1.5rem }
+header .wrap { padding-block:1.1rem }
+header a,.action,.outline { font-size:.94rem; font-weight:600; display:inline-flex; align-items:center; min-height:2.75rem; text-decoration:none }
+.brand { gap:.55rem; font-size:1.45rem; letter-spacing:-.045em; color:var(--green) }
+.brand svg { width:2.5rem; fill:none; stroke:currentColor; stroke-width:3.8; stroke-linecap:round }
+nav a:hover { text-decoration:underline }
+.action,.outline { padding:.68rem 1.35rem; border-radius:var(--radius-pill); justify-content:center; text-align:center }
+.action,.park button[aria-pressed=true] { background:var(--accent); color:var(--accent-on) }
+.action:hover { background:var(--accent-hover) }
+.action:active { background:var(--accent-active) }
+.outline { color:var(--green); border:.08rem solid currentColor }
+.outline:hover { background:var(--surface-warm) }
+[hidden] { display:none }
+#map { margin-block:clamp(1rem,3vw,3rem); display:grid; grid-template-columns:minmax(0,5fr) minmax(0,7fr); align-items:center; background:var(--surface); box-shadow:var(--elevation); border-radius:var(--radius-lg) }
+.intro { display:grid; gap:1.25rem; padding:clamp(1.4rem,3.4vw,3.7rem) }
+.intro>p { color:var(--fg-2); font-size:1.17rem; max-width:36ch }
+fieldset { border:0; padding:0; margin:0; display:flex; flex-wrap:wrap; gap:.6rem; min-width:0 }
+legend { font-weight:600; margin-bottom:.5rem }
+fieldset label { display:flex; gap:.4rem; align-items:center; background:var(--bg); border-radius:var(--radius-pill); border:.0625rem solid var(--border); padding:.45rem .75rem .45rem .45rem; font-size:.94rem; min-height:2.8rem }
+fieldset input { position:absolute; width:.0625rem; height:.0625rem; clip-path:inset(50%) }
+fieldset label:has(:checked) { background:var(--mint); color:var(--house); border-color:var(--house) }
+fieldset label:has(:focus-visible) { outline:.2rem solid var(--focus); outline-offset:.2rem }
+fieldset span { background:var(--house); color:var(--light); border-radius:50%; width:1.65rem; aspect-ratio:1; display:grid; place-items:center }
+.intro .location { font:italic 1.08rem/1.4 var(--serif) }
+.start { justify-content:start; gap:.7rem }
+.start label { font-size:.94rem; font-weight:600 }
+select { background:var(--surface); color:inherit; padding:.6rem; border:.0625rem solid var(--fg-2); border-radius:var(--radius-sm); min-height:2.85rem }
+figure { background:var(--house); border-radius:0 var(--radius-lg) var(--radius-lg) 0; align-self:stretch; display:grid; align-content:center }
+.park { position:relative }
+.park img { display:block; width:100%; height:auto; border-top-right-radius:var(--radius-lg) }
+.park button { position:absolute; translate:-50% -50%; border:.2rem solid var(--light); background:var(--house); color:var(--light); width:clamp(2.8rem,4vw,3.8rem); aspect-ratio:1; border-radius:50%; box-shadow:var(--elevation); font-size:1.4rem; font-weight:600 }
+.park button:first-of-type { left:20.5%; top:49% }
+.park button:nth-of-type(2) { left:56%; top:20% }
+.park button:last-child { left:71%; top:61% }
+.park button[aria-pressed=true] { box-shadow:0 0 0 .3rem var(--house) }
+.park button:focus-visible,.park button:hover { outline:.25rem solid var(--light); outline-offset:.38rem }
+figcaption { padding:1rem 1.4rem; display:flex; flex-wrap:wrap; gap:.3rem 1rem; align-items:center; justify-content:space-between; color:var(--light); font:1.35rem var(--serif) }
+figcaption span { font:.9rem var(--font-body); color:var(--mint) }
+#plan,#guide { padding-block:clamp(2rem,4vw,4rem); scroll-margin-top:1rem }
+#observations { margin-block:1rem 2rem; color:var(--fg-2) }
+#months { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.25rem; padding:0; list-style:none }
+#months li { padding:1.6rem; background:var(--surface); box-shadow:var(--elevation); border-radius:var(--radius-md) }
+#months label { display:flex; align-items:start; gap:.75rem; padding-block:.85rem; border-top:.0625rem solid var(--border) }
+#months input { flex:none; margin:.1em 0; width:1.25rem; height:1.25rem }
+#months label:has(:checked) { text-decoration:line-through; color:var(--fg-2) }
+.progress { margin-block:1.5rem .65rem; font-weight:600 }
+.small { font-size:.94rem; color:var(--fg-2) }
+#guide { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2fr); gap:1.5rem; border-top:.0625rem solid var(--border) }
+details { padding-bottom:1rem; border-bottom:.0625rem solid var(--border) }
+details p { max-width:65ch; color:var(--fg-2) }
+summary { padding-block:.9rem; font-weight:600; font-size:1.12rem }
+footer { background:var(--house); color:var(--light); padding-block:2.5rem; --focus:var(--mint) }
+@media (max-width:58rem) {
+  #map,#months,#guide { grid-template-columns:minmax(0,1fr) }
+  h1 { max-width:none }
+  figure { border-radius:0 0 var(--radius-lg) var(--radius-lg) }
+  .park img { border-radius:0 }
+  .intro { gap:1rem }
+  nav { gap:1rem }
+}
+@media (max-width:32rem) {
+  .brand { font-size:1.22rem }
+  header .wrap { gap:.5rem; padding-block:.75rem }
+  nav { width:100%; gap:.25rem .55rem }
+  nav .outline { padding:.4rem .8rem }
+  .intro { padding:1.15rem }
+  .start .action { flex:auto }
+}

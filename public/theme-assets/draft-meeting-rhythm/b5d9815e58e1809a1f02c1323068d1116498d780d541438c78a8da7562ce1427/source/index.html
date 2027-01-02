@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Wheelroom | Compare bicycle gears</title>
+  <meta name="description" content="Compare bicycle gear combinations by metres travelled per pedal revolution and pin a reference gear.">
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head>
+<body id="top">
+<header><b><svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="14" stroke="currentColor" fill="none" stroke-width="5" stroke-dasharray="9 2"/><path d="M8 26L28 10M3 26H12M24 10H33" stroke="currentColor" stroke-width="3"/></svg> Wheelroom</b><a href="#math">How it works ↓</a></header>
+ <main><section id="bench"><div class="controls"><h1>Compare bicycle gears</h1><p>See how far one full turn of the pedals takes you. Pin a gear to compare it with another.</p>
+ <div class="pair"><label for="front">Front ring<select id="front"><option>32</option><option selected>40</option><option>48</option></select></label><label for="rear">Rear cog<select id="rear"><option>12</option><option selected>20</option><option>28</option><option>32</option></select></label></div>
+ <button id="pin">Pin this gear</button></div>
+ <figure><svg viewBox="0 0 600 300" aria-hidden="true"><defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.4" fill="#aeb5cb"/></pattern></defs><rect width="600" height="300" fill="url(#grid)"/>
+ <path d="M0 242H600" stroke="#aeb5cb" stroke-dasharray="3 9"/>
+ <g stroke="#242c48" stroke-width="3" stroke-linejoin="round"><path id="ring" fill="#4758a8"/><path id="cog" fill="#d9f0e9"/>
+ <g fill="#dce9ff"><circle cx="163" cy="150" r="50"/><circle cx="464" cy="150" r="12"/></g>
+ <path id="chain" fill="none" stroke-width="8"/><use href="#chain" stroke="#fff" stroke-width="3" stroke-dasharray="1 9" stroke-linecap="round"/>
+ <path d="M150 158A15 15 0 1 1 175 141L228 226Q233 244 216 240Z" fill="#f7e4d4"/><circle cx="163" cy="150" r="6" fill="#fff"/><rect x="196" y="225" width="58" height="16" rx="6" fill="#fff"/></g></svg>
+ <figcaption><span id="teeth"></span><span>Wheel · 2.10 m</span></figcaption></figure></section>
+ <section id="compare" aria-label="Distance comparison"><div role="status"><h2>Distance per pedal turn</h2><strong id="distance"></strong><p id="delta"></p></div><div class="tape" aria-hidden="true"><div id="current"></div><div id="saved" hidden></div></div><button id="clear" hidden>Clear pin</button></section>
+ <details id="math"><summary>How it works</summary><p>Divide the number of teeth on the front ring by the number on the rear cog. That gives the wheel turns per pedal turn. Multiply by 2.10 metres, the distance this example wheel rolls in one revolution. A larger rear cog shortens each pedal turn’s travel.</p></details></main>
+<noscript>Enable JavaScript to use Wheelroom.</noscript>
+</body>
+</html>

@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-replicate",
+  "title": "Artulo Replicate",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Tilewright",
+    "audience": "Textile designers making a repeatable paper-tile pattern",
+    "purpose": "Test the symmetry and motif count of a tile before cutting fabric",
+    "primaryAction": "Change the tile and export a cut plan"
+  },
+  "design": {
+    "summary": "A paper tile-pattern workshop makes each motif visible as it repeats across a fabric sample.",
+    "composition": [
+      "One oversized tile previews its seams while a repeated sheet shows the finished repeat.",
+      "Symmetry and row count controls change the repeat map; the cut plan follows the swatches.",
+      "Artulo uses a broad pattern sample as its Home title, then arranges the catalog in a compact swatch index."
+    ],
+    "typography": {
+      "body": "Local Inter Latin for workshop instructions",
+      "display": "Bold geometric sans with cobalt measuring labels"
+    },
+    "palette": {
+      "White": "#ffffff",
+      "Ink": "#202020",
+      "Cobalt": "#243b9b",
+      "Orange": "#ea2804",
+      "Sample": "#f8f8f8"
+    },
+    "materials": [
+      "Paper swatches sit above a faint measurement grid.",
+      "Cobalt cut guides contrast with the orange motif."
+    ],
+    "useCases": [
+      "Textile studios",
+      "Print design",
+      "Craft classrooms"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Tilewright | Repeat workshop"
+    }
+  ],
+  "files": [
+    {
+      "path": "APACHE.txt",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "DESIGN.md",
+      "bytes": 933,
+      "sha256": "815e8d3b5bd5a8d095c3f7ea5a55ef692028ab83489820b41c997bebecb69087",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "FONT.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "REFERENCE.txt",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "SETUP.md",
+      "bytes": 479,
+      "sha256": "a0ae515b1c59184cf44ae437d688cc69c933e1377f248b90e6456cec51c43ce0",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 9254,
+      "sha256": "40aca220bccfa22cf1fc9e55dd9be015b4a3dad7626c13ffa6b3f5f16bb11ce8",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 7407,
+      "sha256": "c6f8dbd586f3204f11055eb5df3c8a51d13569ab1aeeb18d750c7d2572c7bbf1",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "inter-400.woff2",
+      "bytes": 23664,
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "inter-600.woff2",
+      "bytes": 24452,
+      "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3842,
+      "sha256": "c4b5217c9e04f574843da6cd420caee987dcc58c458749cdc0642c16ca4342e1",
+      "mimeType": "application/json",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": [
+      "inter-400.woff2",
+      "inter-600.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original artwork, site and adapter",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "artulo.css",
+      "SETUP.md",
+      "DESIGN.md",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Inter Latin",
+        "license": "OFL-1.1",
+        "files": [
+          "inter-400.woff2",
+          "inter-600.woff2"
+        ],
+        "notices": [
+          "FONT.txt"
+        ]
+      },
+      {
+        "source": "content/artulo/design-templates/draft-baseline-replicate/licenses/original/LICENSE",
+        "license": "Apache-2.0",
+        "files": [
+          "APACHE.txt"
+        ],
+        "notices": [
+          "APACHE.txt"
+        ]
+      },
+      {
+        "source": "content/artulo/design-templates/draft-baseline-replicate",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "REFERENCE.txt"
+        ],
+        "note": "Retained palette and type direction. Original composition, artwork, interactions and writing."
+      }
+    ],
+    "assets": [
+      {
+        "path": "inter-400.woff2",
+        "author": "Inter project authors",
+        "source": "draft-baseline-replicate/assets/inter-latin-400-normal.woff2",
+        "license": "OFL-1.1",
+        "notice": "FONT.txt"
+      },
+      {
+        "path": "inter-600.woff2",
+        "author": "Inter project authors",
+        "source": "draft-baseline-replicate/assets/inter-latin-600-normal.woff2",
+        "license": "OFL-1.1",
+        "notice": "FONT.txt"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "REFERENCE.txt",
+      "APACHE.txt",
+      "FONT.txt"
+    ],
+    "redistributionNotes": "Original work under MIT. Keep LICENSE.txt, REFERENCE.txt, APACHE.txt, FONT.txt with the package; retained material remains under its own terms."
+  },
+  "revision": "70573d8e6e5419a05690a09e98241e5503eb513a0a197ca8dcf116ecd15e0293",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 62401,
+    "sha256": "6ccb2296171e5bec3a775298077d3ab4bd58cbc3484378d55d3e8657198ef062",
+    "mimeType": "application/gzip"
+  }
+}

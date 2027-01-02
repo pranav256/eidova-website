@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Counterspace | Kerning studies</title>
+  <meta name="description" content="Adjust the space between three difficult pairs of letters. Compare a personal proof with a type designer’s suggested settings.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><strong>Counterspace</strong><a href="#proofs">My proofs</a><a href="#reading">Reading notes</a></header>
+  <main>
+    <section class="opening"><h1>How close is too close?</h1><p class="intro">Choose a pair and adjust the gap until the letters look evenly spaced. The A and V pair (AV) tests the space between two sloping strokes.</p></section>
+    <section id="bench">
+      <nav aria-label="Letter pairs"><button aria-pressed="true">AV</button><button>To</button><button>Wa</button></nav>
+      <figure><svg viewBox="0 0 500 280" role="img" aria-label="Letter pair AV"><path d="M12 56H488M12 223H488" stroke="var(--rule)" stroke-dasharray="5 5"/><g fill="currentColor" font-size="235"><text x="248" y="223" text-anchor="end">A</text><text id="right" x="248" y="223">V</text></g><path d="M248 17V41M248 239V263" stroke="var(--action)" stroke-width="2"/></svg></figure>
+      <div class="controls"><label for="gap">Added space</label><output for="gap"></output><input data-action="Change gap" id="gap" type="range" min="-120" max="90" step="5" value="0"><button class="primary" data-action id="compare">Compare spacing</button><button id="reset">Reset pair</button><p role="status"></p></div>
+    </section>
+    <section id="proofs"><h2>My proofs</h2><ol></ol></section>
+    <section id="reading"><h2>Reading notes</h2><div><p>When an A meets a V, their slopes leave a wedge of white. Moving the V left closes some of that space. A T has room under its crossbar for the curve of an o.</p><p>Values are thousandths of an em. A negative value brings the letters closer. The suggested settings are starting points for this serif, and can vary with your installed typeface.</p><a href="#bench">Try another pair</a></div></section>
+  </main>
+</body>
+</html>

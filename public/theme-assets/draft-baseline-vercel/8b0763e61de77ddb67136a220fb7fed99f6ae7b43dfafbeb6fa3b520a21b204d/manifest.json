@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-vercel",
+  "title": "Artulo Vercel",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Parcel Desk",
+    "audience": "Museum registrars planning specimen storage",
+    "purpose": "Estimate the number of standard storage trays for a batch of rectangular boxes.",
+    "primaryAction": "Enter outside measurements and compare uniform packing orientations."
+  },
+  "design": {
+    "summary": "A ruled packing diagram fills one side of a black and white work surface. Each rectangle represents one physical specimen box.",
+    "composition": [
+      "Enter the box dimensions on the left and compare the two rotations below the drawing.",
+      "Read capacity, tray count and last tray use in a single line beneath both panels.",
+      "The host pairs its preview with an inset action panel, uses squared controls and a tightly ruled catalog grid, and lays out related details as an inventory strip."
+    ],
+    "typography": {
+      "body": "Geist,system-ui,sans-serif",
+      "display": "Geist,system-ui,sans-serif"
+    },
+    "palette": {
+      "background": "#fafafa",
+      "ink": "#171717",
+      "surface": "#fff",
+      "muted": "#404040",
+      "rule": "#d5d5d5",
+      "action": "#171717",
+      "actionInk": "#fff"
+    },
+    "materials": [
+      "Fine ruled grid",
+      "Outlined cartons",
+      "Ink and white paper"
+    ],
+    "useCases": [
+      "Museum registries",
+      "Collection storage",
+      "Simple packing calculators"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Parcel Desk | Museum tray planner"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 637,
+      "sha256": "37a430d1b403bb6efb73dee6b03e43aca53cc786885c15bb4c146664f256484a",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1131,
+      "sha256": "a933d1b43dcf8231562e6053c3a662aad8bc476eb538cf2611b36f62719b56a9",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 514,
+      "sha256": "cd0f21a27c2b8412f1313cedb836abcaa2f89d17009cb2a622ae15299b3e9e88",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 849,
+      "sha256": "76b6c16521e7633e852448c24b4a1706d9ef8f29c91a6b8ec84f8c233ba5a6ff",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "appearance.js",
+      "bytes": 379,
+      "sha256": "f84e0858c80bf35775a6eb1296f0e8041bc2c2b8aa472658cf63b26302892352",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 4621,
+      "sha256": "ea798db1136d0291c294cc809e5ac9e07703a970d7465fc57ec3d588781406b1",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "assets/geist-latin-400-normal.woff2",
+      "bytes": 12956,
+      "sha256": "ead637fd0b6b887d829b3ce3f25fdc242b1de0cfb69c0d97987933675d1315ba",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/geist-latin-500-normal.woff2",
+      "bytes": 13296,
+      "sha256": "6145bf6706dbc1b6686f04f871489cf724951f00b752745896ccdcac07639a53",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/geist-latin-600-normal.woff2",
+      "bytes": 13372,
+      "sha256": "edde7cc4e2719898f981a6d970a756030fff75a8ed36dd6a457a60181b889ebf",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-400-normal.woff2",
+      "bytes": 23664,
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-500-normal.woff2",
+      "bytes": 24272,
+      "sha256": "f3779f1efccc4bdcdf9c0a02ab95bf6bd092ed09c48c08cedc725889edd1d19f",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-600-normal.woff2",
+      "bytes": 24452,
+      "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "fonts.css",
+      "bytes": 578,
+      "sha256": "2291d6113784959a00f858197dd0ee1b8de147e7396f8507f59385c746576a18",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 2434,
+      "sha256": "0b00f98347dcdf63ba87dda361aa242f5c4c528177340e57e95596644aed2f52",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/Inter-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/fontsource-geist-LICENSE.txt",
+      "bytes": 4486,
+      "sha256": "71609cbb5c78b5870d712eab73a31d76622635c6ed034ab5cee3b9ecbda8685f",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/lucide-react-LICENSE.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-dom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 6358,
+      "sha256": "2ee73db35a1f02e2832702724f988510e73e2ed8fc96bb2cc0cf576901e99b55",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 2071,
+      "sha256": "069e3efeb21d29183d3c2bfff043190688f65b1d015c45f158664e84aadfd4f9",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 2810,
+      "sha256": "3353cb27c722480326c8c31d9c2550e0c5075c2db5ecd3b60d92182f51feeac0",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "tokens.css",
+      "bytes": 1692,
+      "sha256": "762382516a11c3d222a76d5081fa07f24d50d50c805ae8b8d118e41ab926f3d5",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/geist-latin-400-normal.woff2",
+      "assets/geist-latin-500-normal.woff2",
+      "assets/geist-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original writing, diagrams and code",
+    "license": "MIT for authored work, OFL-1.1 for fonts",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "appearance.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/draft-baseline-vercel",
+        "license": "MIT for the draft with original terms retained in licenses/original",
+        "files": [
+          "fonts.css",
+          "tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/fontsource-geist-LICENSE.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/original/LICENSE",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt"
+        ],
+        "note": "Vercel draft modes extracted from src/catalog-themes.json. Retained Inter assets and notices accompany the loaded Geist faces."
+      },
+      {
+        "source": "@fontsource/geist 5.3.0",
+        "license": "OFL-1.1",
+        "files": [
+          "assets/geist-latin-400-normal.woff2",
+          "assets/geist-latin-500-normal.woff2",
+          "assets/geist-latin-600-normal.woff2"
+        ],
+        "notices": [
+          "licenses/fontsource-geist-LICENSE.txt"
+        ],
+        "note": "Latin weights from the matching local dependency."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/geist-latin-400-normal.woff2",
+        "author": "The Geist Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/fontsource-geist-LICENSE.txt",
+        "source": "@fontsource/geist/files/geist-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/geist-latin-500-normal.woff2",
+        "author": "The Geist Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/fontsource-geist-LICENSE.txt",
+        "source": "@fontsource/geist/files/geist-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/geist-latin-600-normal.woff2",
+        "author": "The Geist Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/fontsource-geist-LICENSE.txt",
+        "source": "@fontsource/geist/files/geist-latin-600-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-baseline-vercel/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-baseline-vercel/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-baseline-vercel/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/fontsource-geist-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt"
+    ],
+    "redistributionNotes": "Preserve the listed notices with Parcel Desk. The illustrations and interaction code are original to this edition."
+  },
+  "revision": "8b0763e61de77ddb67136a220fb7fed99f6ae7b43dfafbeb6fa3b520a21b204d",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 128292,
+    "sha256": "2d79349dae5260ff49ba7cb65563ff5be780ba3d5e4fd2e95b59a33f80da69ac",
+    "mimeType": "application/gzip"
+  }
+}

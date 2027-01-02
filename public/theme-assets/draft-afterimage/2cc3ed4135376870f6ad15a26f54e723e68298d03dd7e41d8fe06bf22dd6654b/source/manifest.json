@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-afterimage",
+  "title": "Artulo Pranav · Afterimage",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Proof Shift",
+    "audience": "Printmaking students and instructors learning edition quality control",
+    "purpose": "Distinguish scumming, hickeys, weak ink, slur and damaged stock from a clean impression.",
+    "primaryAction": "Classify six impressions and separate edition sheets from rejects"
+  },
+  "design": {
+    "summary": "A warm-metal inspection table holds six two-colour impressions. Identify five kinds of damage, keep the clean pull and check each decision against practical print-room notes.",
+    "composition": ["Oversized workshop question above a warm-metal batch tray", "Three-column proof inspection cards with ink studies, condition selectors and edition decisions", "Batch check and per-proof repair notes followed by a three-part defect guide", "Artulo studio layout with a horizontal instrument strip and a catalog led by one enlarged preview"],
+    "typography": { "body": "Inter 400 and 500", "display": "Inter 600", "mono": "System monospace for batch and proof labels" },
+    "palette": { "paper": "#e9e7e1", "surface": "#f5f3ed", "ink": "#25241f", "switch": "#b73d1d", "glass": "#151712", "readout": "#d8ef7a", "bluePlate": "#3934cf", "redPlate": "#bc3e28" },
+    "materials": ["Warm metal bevels", "Recessed glass", "Orange switches", "Two overlapping ink colours on cream paper"],
+    "useCases": ["Printmaking classes", "Edition quality-control lessons", "Interactive museum workshops"]
+  },
+  "entrypoint": "index.html",
+  "pages": [{ "path": "index.html", "title": "Proof Shift · Edition inspection workshop" }],
+  "files": ["index.html", "script.js", "styles.css", "artulo.css", "assets/mark.svg", "assets/inter-latin-400-normal.woff2", "assets/inter-latin-500-normal.woff2", "assets/inter-latin-600-normal.woff2", "SETUP.md", "DESIGN.md", "LICENSE.txt", "NOTICE.txt", "licenses/Afterimage-MIT.txt", "licenses/Catalog-Apache-2.0.txt", "licenses/Inter-LICENSE.txt"],
+  "siteTheme": { "layout": "studio", "css": "artulo.css", "fonts": ["assets/inter-latin-400-normal.woff2", "assets/inter-latin-500-normal.woff2", "assets/inter-latin-600-normal.woff2"] },
+  "documentation": { "setup": "SETUP.md", "design": "DESIGN.md" },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted original showcase)",
+    "license": "MIT",
+    "authored": ["index.html", "script.js", "styles.css", "artulo.css", "assets/mark.svg", "SETUP.md", "DESIGN.md", "LICENSE.txt", "NOTICE.txt"],
+    "upstream": [
+      { "source": "Pranav · Afterimage design guidance and materials", "url": "https://github.com/pranav256/artulo-mcp", "license": "MIT", "files": [], "notices": ["licenses/Afterimage-MIT.txt", "NOTICE.txt"], "note": "The original guide credits Prekesh Chavda Portfolio as a visual reference. The new inspection table, defect studies and classification behavior are original." },
+      { "source": "Open Design catalog colour and component lineage", "license": "Apache-2.0-labelled supplied terms with modified sections 6 and 9", "files": [], "notices": ["licenses/Catalog-Apache-2.0.txt", "NOTICE.txt"], "note": "Retained warm metal and dark glass palette. No upstream runtime or component library shipped." }
+    ],
+    "assets": [
+      { "path": "assets/mark.svg", "author": "Artulo contributors", "license": "MIT", "source": "Original overlapping ink mark", "notice": "LICENSE.txt" },
+      { "path": "assets/inter-latin-400-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "source": "https://github.com/rsms/inter", "notice": "licenses/Inter-LICENSE.txt" },
+      { "path": "assets/inter-latin-500-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "source": "https://github.com/rsms/inter", "notice": "licenses/Inter-LICENSE.txt" },
+      { "path": "assets/inter-latin-600-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "source": "https://github.com/rsms/inter", "notice": "licenses/Inter-LICENSE.txt" }
+    ],
+    "retainedNotices": ["NOTICE.txt", "licenses/Afterimage-MIT.txt", "licenses/Catalog-Apache-2.0.txt", "licenses/Inter-LICENSE.txt"],
+    "redistributionNotes": "Original workshop code, copy and print artwork use MIT. Keep the supplied design lineage notices and the SIL Open Font License with the unmodified Inter fonts. Reference media and trademarks are excluded."
+  }
+}

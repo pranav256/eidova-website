@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Paceglass | A stopwatch for practice</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="clock.css">
+  <script src="clock.js" defer></script>
+</head>
+<body>
+  <header><a class="brand" href="#timer">Paceglass</a><nav aria-label="Timer"><a href="#splits">Splits</a><a href="#guide">How to use</a></nav></header>
+  <main>
+    <section id="timer" aria-labelledby="headline">
+      <h1 id="headline">Time your practice.</h1>
+      <p>Record laps and save your times as a spreadsheet.</p>
+      <div class="watch">
+        <div class="track" aria-hidden="true"></div>
+        <div id="elapsed" role="timer" aria-label="Elapsed minutes, seconds and hundredths">00:00<span>.00</span></div>
+        <p id="status" role="status">Ready</p>
+      </div>
+      <div class="controls" hidden>
+        <button id="lap" disabled>Lap</button><button class="primary" id="start">Start timer</button><button id="reset" disabled>Reset</button>
+      </div>
+      <noscript>Turn on JavaScript to start the stopwatch. The practice guide is available below.</noscript>
+      <div id="confirm" hidden><p>Clear the timer and all saved splits?</p><button id="cancel">Keep times</button> <button id="clear">Clear times</button></div>
+    </section>
+    <section id="splits" aria-labelledby="history">
+      <div class="heading"><h2 id="history">Marked splits</h2><button id="export" disabled hidden>Export times</button></div>
+      <p id="summary">Press Lap at the end of each interval to see its time here.</p>
+      <table hidden><thead><tr><th scope="col">Lap</th><th scope="col">Split</th><th scope="col">Elapsed</th></tr></thead><tbody></tbody></table>
+      <p role="status" id="file"></p>
+      <a href="#timer">Back to timer</a>
+    </section>
+    <section id="guide" aria-labelledby="help">
+      <h2 id="help">Time a run from start to finish.</h2>
+      <details open><summary>When should I mark a lap?</summary><p>Start at the beginning of your first repeat. Press Lap each time you reach the same point. The split measures the interval since your last mark. The elapsed column adds them up.</p></details>
+      <details><summary>Does a pause count?</summary><p>Pause for a break, then resume when you’re ready. Paused time is excluded. Mark the last lap before pausing if you want it in the export.</p></details>
+      <details><summary>Where do my times go?</summary><p>The timer stays in this tab. Export the marked laps before you refresh or close it. The export uses comma-separated values (CSV). Open it in a spreadsheet to compare runs. Times are shown to hundredths of a second.</p></details>
+    </section>
+  </main>
+  <footer><span>Paceglass</span><a href="DESIGN.md">Design</a><a href="SETUP.md">Setup</a><a href="NOTICE.txt">Source notices</a></footer>
+</body>
+</html>

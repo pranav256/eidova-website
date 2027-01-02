@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "id": "beam-custom",
+  "title": "Beam Custom",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Night Shuttle",
+    "audience": "Handweavers and textile students exploring four-shaft patterns",
+    "purpose": "Compare the two faces of a woven repeat before setting up a loom.",
+    "primaryAction": "Edit the eight picks and download a loom card listing the shafts to raise."
+  },
+  "design": {
+    "summary": "A four-shaft weaving studio pairs 32 tactile keys with a live cloth sample. A spectrum rim frames the yarn crossings. The lift plan becomes a numbered card that weavers can take to the loom.",
+    "composition": [
+      "The lift plan arranges eight picks beneath four shaft headings, with raised keys marked by arrows.",
+      "A wider canvas repeats the draft across 48 warp ends and 32 picks. Yarn selectors sit directly below the cloth.",
+      "The printable card lists the shafts for each pick. Short field notes explain the draft and its reverse face.",
+      "Artulo centers its navigation above a control strip and an image band. The wide catalog separates filters from results and the Playground keeps the full width for the preview."
+    ],
+    "typography": {
+      "body": "System UI at 1rem with a 1.5 line height for instructions and labels",
+      "display": "Bold system UI at 2.25rem for the draft title and 1.25rem for panel headings",
+      "mono": "JetBrains Mono Variable with a local monospace fallback for shaft and pick numbers"
+    },
+    "palette": {
+      "ground": "oklch(0.12 0 0)",
+      "panel": "oklch(0.15 0 0)",
+      "text": "oklch(0.97 0.005 280)",
+      "raised key": "oklch(0.66 0.24 340)",
+      "rose": "rgb(240, 50, 180)",
+      "iris": "rgb(100, 70, 255)",
+      "lagoon": "rgb(30, 185, 170)",
+      "amber": "rgb(255, 120, 40)"
+    },
+    "materials": [
+      "Inset keys and rounded selectors use narrow highlights on neutral surfaces.",
+      "The cloth renderer draws strands and shaded crossings from the current draft.",
+      "A stationary spectrum edge keeps the fabric visible without continuous motion."
+    ],
+    "useCases": [
+      "Four-shaft weaving workshops",
+      "Interactive textile lessons",
+      "Craft editors that preview the result of each control change"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Night Shuttle | Four-shaft weaving studio"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 2556,
+      "sha256": "b13f7407b05f6e31ae18f0bfce16b1aac30d9509bedb11d46985b981147caf9c",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 709,
+      "sha256": "3da3e37738e257f81e39f6a37099ac8ee890665dfe5cf9bd9db8c59b87270928",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "REGISTRY-LICENSE",
+      "bytes": 1091,
+      "sha256": "2c7aeed5efcc1f37fc22c0f21d2c820669142ca743f52c68aec291fd32a84c81",
+      "mimeType": "application/octet-stream",
+      "binary": true
+    },
+    {
+      "path": "SETUP.md",
+      "bytes": 1608,
+      "sha256": "8146cacdd7afd57752c90231720e10ff602b2d6fe7e5cd850dffdefd72cf11e4",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 13200,
+      "sha256": "11319c87948609f191114865d9210dd0f2124a3423a97fc96102360a579760d7",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 4281,
+      "sha256": "cbcf7585ad15181a67d51f5fb059320f9f84c69b8c7971c852b7b3da1ec856a1",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "loom.js",
+      "bytes": 5491,
+      "sha256": "2feb31d8dc0f162169088f8653790924a2f9c28fe7cb007479243a51e6bc11b5",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 4173,
+      "sha256": "0e83e5ed0924e72dd1b80776f5e0c8325e810c788ed50e95f50f4dd3a965a295",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "studio.css",
+      "bytes": 6140,
+      "sha256": "07e80a834f47bd8c7789bb25d32c2cf3b0b0ed7ef0d6a77517e3987b893a95fa",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "loom.js",
+      "studio.css",
+      "artulo.css",
+      "DESIGN.md",
+      "SETUP.md",
+      "LICENSE",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Marvin Kaunda, better-design Beam Custom registry. Retained design reference at design://systems/beam-custom/design.md",
+        "url": "https://github.com/marvkr/better-design/tree/175e7ba49bcf83857abc32933686b5aa3abb197e",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "REGISTRY-LICENSE",
+          "NOTICE.txt"
+        ],
+        "note": "The palette, radius, depth cues and spectrum colors come from the retained registry. The original editor, drawing code and host layout use native browser controls. No third-party component source or fonts are bundled."
+      }
+    ],
+    "assets": [
+      {
+        "path": "index.html",
+        "author": "Artulo contributors",
+        "license": "MIT",
+        "source": "Original inline SVG of crossing threads for the Night Shuttle wordmark",
+        "notice": "LICENSE"
+      },
+      {
+        "path": "loom.js",
+        "author": "Artulo contributors",
+        "license": "MIT",
+        "source": "Original canvas drawing of the cloth, generated from the selected lift plan and yarn pair",
+        "notice": "LICENSE"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "REGISTRY-LICENSE",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Retain both MIT licenses and the attribution notice when sharing Night Shuttle. The inline mark and the cloth renderer ship in the source files. No separate image packs or font downloads are needed."
+  },
+  "revision": "b2aa6b06689caf0df5d464bcac171ac08cad31c86c17c35170f3857798036a4e",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 12732,
+    "sha256": "3c9119810aafbc9ce892e227516a6de27ec9f8e59004dc5aff700708550f7a19",
+    "mimeType": "application/gzip"
+  }
+}

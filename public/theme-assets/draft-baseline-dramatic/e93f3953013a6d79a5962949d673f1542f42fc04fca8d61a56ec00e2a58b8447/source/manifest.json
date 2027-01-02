@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-dramatic",
+  "title": "Artulo Dramatic",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Frostline",
+    "audience": "Ski jumping fans learning how judges calculate the style component",
+    "purpose": "Score fictional jumps and see how high and low marks are excluded.",
+    "primaryAction": "Choose a mark and reveal the judging panel."
+  },
+  "design": {
+    "summary": "A ski jumper cuts across a midnight sky above a two-part judging desk. Counted marks light up in ice blue.",
+    "composition": [
+      "A wide night illustration sits over the jump selector.",
+      "One side takes the fifth mark and the other explains the three that count.",
+      "Artulo gives the first edition an entire row and places the reading index beside the article."
+    ],
+    "typography": {
+      "body": "Local Inter 400",
+      "display": "Local Inter 500 and 600"
+    },
+    "palette": {
+      "night": "#090b12",
+      "surface": "#121722",
+      "ice": "#60a5fa"
+    },
+    "materials": [
+      "Rounded navy panels",
+      "Ice blue highlights",
+      "Layered mountain silhouettes"
+    ],
+    "useCases": [
+      "Sports scoring lessons",
+      "Judging simulations"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Frostline · The fifth judge"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "NOTICE.txt",
+    "SETUP.md",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "artulo.css",
+    "fonts.css",
+    "index.html",
+    "licenses/Catalog.txt",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/Template-MIT.txt",
+    "script.js",
+    "styles.css"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "LICENSE",
+      "NOTICE.txt",
+      "SETUP.md",
+      "artulo.css",
+      "fonts.css",
+      "index.html",
+      "script.js",
+      "styles.css"
+    ],
+    "upstream": [
+      {
+        "source": "Artulo Dramatic design guidance by Pranav",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "licenses/Template-MIT.txt",
+          "NOTICE.txt"
+        ],
+        "note": "Dramatic supplied the midnight palette, ice blue actions and rounded materials."
+      },
+      {
+        "source": "Open Design catalog lineage",
+        "license": "Apache-2.0 as supplied in licenses/Catalog.txt",
+        "files": [],
+        "notices": [
+          "licenses/Catalog.txt"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "NOTICE.txt",
+      "licenses/Catalog.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/Template-MIT.txt",
+      "LICENSE"
+    ],
+    "redistributionNotes": "Keep the MIT notices, catalog terms and Inter license with the source and fonts."
+  }
+}

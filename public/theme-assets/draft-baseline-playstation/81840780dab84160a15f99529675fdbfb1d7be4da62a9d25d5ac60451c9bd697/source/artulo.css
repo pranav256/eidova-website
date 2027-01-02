@@ -1,0 +1,64 @@
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] {
+  --site-background: #f7f7f7;
+  --site-ink: #1d1d1d;
+  --site-surface: #ffffff;
+  --site-muted: #555555;
+  --site-rule: #cccccc;
+  --site-action: #0070cc;
+  --site-action-ink: #ffffff;
+  --site-font: Arial, Helvetica, sans-serif;
+  --site-display: var(--site-font);
+  --site-section-gap: clamp(1.8rem,4vw,4rem);
+  --ps-hover: #1eaedb;
+  --ps-paper: #ffffff;
+  --ps-ink: #1d1d1d;
+}
+.site-theme-frame[data-site-theme='draft-baseline-playstation'][data-appearance=dark] { --site-background: #000000; --site-ink: #ffffff; --site-surface: #151515; --site-muted: #cccccc; }
+@media (prefers-color-scheme:dark) {
+  .site-theme-frame[data-site-theme='draft-baseline-playstation'][data-appearance=system] { --site-background: #000000; --site-ink: #ffffff; --site-surface: #151515; --site-muted: #cccccc; }
+}
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] .site-theme-header .header-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.1rem; padding-block: .8rem; }
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] .desktop-navigation a { padding: .6rem 1.2rem; border-radius: 99rem; }
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] .desktop-navigation a[aria-current=page] { background: var(--site-action); color: var(--site-action-ink); text-decoration: none; }
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] .desktop-navigation a:hover { box-shadow: 0 0 0 .14rem var(--ps-hover); }
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] .site-theme-main { max-width: 107rem; grid-template-columns: minmax(0,1fr); }
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] .site-theme-hero { padding-block: 1.4rem; align-self: center; }
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] h1 { font-weight: 300; font-size: clamp(2.7rem,6.4vw,7rem); line-height: 1; letter-spacing: -.06em; }
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] .site-theme-primary { grid-column: 1/-1; }
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] .site-theme-secondary { padding: clamp(1rem,2.8vw,3rem); border-radius: 1.5rem; background: var(--site-surface); border: .08rem solid var(--site-rule); }
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] :is(.site-theme-secondary,.header-actions)>button { border-radius: 99rem; padding: .65rem 1.25rem; min-height: 2.8rem; background: var(--site-action); color: var(--site-action-ink); border: 0; }
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] section[aria-label='Theme catalog'] { --site-background: var(--ps-paper); --site-surface: #f5f7fa; --site-ink: var(--ps-ink); --site-muted: #555555; color: var(--site-ink); background: var(--site-background); border-radius: 1.5rem; padding: clamp(1rem,3vw,3.4rem); }
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] section[aria-label='Theme catalog']>ul { padding: 0; display: grid; gap: 1.6rem; list-style: none; grid-template-columns: minmax(0,1fr); }
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] section[aria-label='Theme catalog']>ul>li { min-width: 0; padding: 1.3rem; background: var(--site-surface); border-radius: 1.25rem; }
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] .site-theme-footer { background: var(--site-action); color: var(--site-action-ink); border: 0; }
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] .footer-top { display: flex; flex-wrap: wrap; gap: 1.6rem; justify-content: space-between; align-items: center; padding-block: 1rem; }
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] .site-theme-footer :is(a,h2,h3) { color: inherit; }
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] .site-theme-footer :focus-visible { outline-color: currentColor; }
+@media (min-width: 65rem) {
+  .site-theme-frame[data-site-theme='draft-baseline-playstation'] .site-theme-main:has(.site-theme-hero):has(.site-theme-secondary) { grid-template-columns: minmax(0,1.55fr) minmax(18rem,1fr); align-items: start; }
+  .site-theme-frame[data-site-theme='draft-baseline-playstation'] .site-theme-main > .site-theme-hero { align-self: start; padding-block: 0; }
+  .site-theme-frame[data-site-theme='draft-baseline-playstation'] .home-hero { grid-template-columns: minmax(0,1fr); min-height: 0; padding: 0; }
+  .site-theme-frame[data-site-theme='draft-baseline-playstation'] .home-hero h1 { font-size: clamp(3rem,5.5vw,6rem); }
+  .site-theme-frame[data-site-theme='draft-baseline-playstation'] .site-theme-main:has(.site-theme-hero) .site-theme-secondary { grid-column: 2; grid-row: 1; }
+  .site-theme-frame[data-site-theme='draft-baseline-playstation'] section[aria-label='Theme catalog']>ul { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .site-theme-frame[data-site-theme='draft-baseline-playstation'] section[aria-label='Theme catalog']>ul>li:nth-child(5n+1) { grid-column: span 2; grid-row: span 2; align-content: center; font-size: 1.18rem; }
+}
+
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] .docs-layout {display:grid;grid-template-columns:minmax(0,1fr);gap:2rem}
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] .docs-layout > .docs-navigation {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));position:static;align-content:start;min-width:0;overflow-wrap:anywhere;grid-area:auto}
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] .docs-layout > .docs-content {min-width:0;grid-area:auto}
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] .migration-playground {display:grid;grid-template-columns:18rem minmax(0,1fr);gap:1.25rem;align-items:start}
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] .migration-playground > .migration-playground-chooser {grid-area:auto;grid-template-columns:minmax(0,1fr);overflow-wrap:anywhere}
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] .migration-playground > .migration-playground-detail {grid-area:auto;grid-template-columns:minmax(0,1fr)}
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] .migration-playground-list {display:grid;grid-template-columns:minmax(0,1fr);gap:.4rem}
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] .migration-playground-chooser :is(.migration-filters,label,input,button,li,a) {min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.site-theme-frame[data-site-theme='draft-baseline-playstation'] .migration-filters label {grid-template-columns:minmax(0,1fr)}
+@media (max-width:60rem) {
+  .site-theme-frame[data-site-theme='draft-baseline-playstation'] :is(.docs-layout,.migration-playground) {grid-template-columns:minmax(0,1fr)}
+  .site-theme-frame[data-site-theme='draft-baseline-playstation'] .docs-layout > :is(.docs-navigation,.docs-content),
+  .site-theme-frame[data-site-theme='draft-baseline-playstation'] .migration-playground > :is(.migration-playground-chooser,.migration-playground-detail) {grid-area:auto}
+}
+@media (max-width:32rem) {
+  .site-theme-frame[data-site-theme='draft-baseline-playstation'] .docs-layout > .docs-navigation,
+  .site-theme-frame[data-site-theme='draft-baseline-playstation'] .migration-playground-list {grid-template-columns:minmax(0,1fr)}
+}

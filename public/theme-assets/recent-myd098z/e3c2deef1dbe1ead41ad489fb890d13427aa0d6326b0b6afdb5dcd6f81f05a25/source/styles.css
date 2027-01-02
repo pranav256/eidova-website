@@ -1,0 +1,51 @@
+/* Hallmark · Artulo Decision Desk · Second Choice */
+/* The host knows where the prize is and always opens an unchosen empty door. */
+:root { --background:#f3f5f5; --surface:#ffffff; --ink:#0d0e0e; --muted:#47504e; --rule:#737a78; --action:#254b7b; --action-ink:#ffffff; --face:Arial,Helvetica,sans-serif; --night:#0d0e0e; --door:#2b3030; --silver:#a9b2b0; --lit:#a8c9ff; --star:#fff0ac; --white:#eeeeee; }
+@media(prefers-color-scheme:dark) { :root { --background:#0d0e0e; --surface:#1c1e1e; --ink:#eeeeee; --muted:#a9b2b0; --rule:#7f8987; --action:#a8c9ff; --action-ink:#0d0e0e; color-scheme:dark;  } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0; background:var(--background); color:var(--ink); font:1rem/1.5 var(--face) }
+h1,h2,p,figure { margin:0 }
+h1,h2 { line-height:1.06; overflow-wrap:break-word; min-width:0; text-wrap:balance; font-weight:600 }
+a { color:inherit; text-underline-offset:.24em; min-height:2.85rem; display:inline-flex; align-items:center }
+button,input,select,textarea { font:inherit; color:inherit; min-height:2.85rem }
+button,summary,select { cursor:pointer }
+button { background:var(--surface); border:.1rem solid var(--rule); padding:.5rem .9rem }
+button:disabled { cursor:default; color:var(--muted) }
+button:enabled:active { transform:translateY(.1rem) }
+button:enabled:hover,a:hover,summary:hover { text-decoration:underline; text-underline-offset:.18em }
+:focus-visible { outline:.2rem solid var(--action); outline-offset:.25rem }
+svg { display:block; max-width:100% }
+[hidden] { display:none }
+body { max-width:71rem; padding:0 5%; margin:auto; text-align:center }
+header,.score,aside { display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; align-items:center; padding:1rem 0; border-bottom:.08rem solid var(--rule); text-align:left }
+header b { font-size:1.25rem; letter-spacing:-.05em }
+h1 { margin:2rem 0 .6rem; font-size:clamp(2.6rem,6vw,5.3rem); font-weight:400; letter-spacing:-.055em }
+#intro { font-size:1.15rem }
+.stage { margin:1.5rem auto; background:var(--night); color:var(--white); padding:1.2rem 4% 1.6rem; border-radius:1rem }
+.library { position:absolute }
+#doors { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:4%; margin:auto; max-width:47rem }
+button { border-radius:.55rem; background:var(--lit); color:var(--night); border:0; min-width:6rem }
+.door { background:none; color:var(--white); padding:.25rem; min-width:0; font-weight:600 }
+.door:disabled { cursor:default; color:var(--silver) }
+.door:enabled:hover,.door.chosen { color:var(--lit) }
+button:focus-visible { outline-color:var(--lit); outline-offset:.1rem }
+.door svg { width:100%; fill:none; stroke:var(--silver); stroke-width:2 }
+.door text { text-anchor:middle; fill:currentColor; stroke:none; font-size:2.9rem }
+.panel path { fill:var(--door); fill-opacity:.6 }
+.panel circle { fill:var(--silver) }
+.door.chosen .panel path,.door:enabled:hover .panel path { stroke:var(--lit); stroke-width:4 }
+.star { display:none; fill:var(--star); stroke:none }
+.door.open .panel { display:none }
+.door.winner .star { display:block }
+#result { margin:1.2rem auto .4rem; max-width:45ch }
+#decide,#again { margin-top:1rem }
+#decide { display:flex; flex-wrap:wrap; gap:1rem; justify-content:center }
+#decide[hidden] { display:none }
+#stay { color:var(--white); background:var(--door); border:.08rem solid var(--silver) }
+h2 { font-weight:500; letter-spacing:-.04em; font-size:1.45rem }
+.score { border-block:.08rem solid var(--rule) }
+.score b { color:var(--action); margin-inline-start:.6rem; font-variant-numeric:tabular-nums }
+aside { margin-bottom:2.5rem; align-items:baseline }
+aside p { max-width:58ch }
+@media(max-width:35rem) { .stage { padding:.65rem 2% 1.25rem } #doors { gap:1% } .door { font-size:.94rem } .score h2 { width:100% } #result { padding:0 .6rem } }

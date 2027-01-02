@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chitin Lens | Why wings shimmer</title>
+  <link rel="stylesheet" href="lens.css">
+  <script defer src="pin.js"></script>
+</head>
+<body>
+  <header id="top"><strong>Chitin Lens</strong><span>Optics exhibit / 02</span><a href="#essay">How it works ↓</a></header>
+  <main>
+    <h1>Why wings shimmer</h1>
+    <p>Sweep the light over the beetle. Pin a color to compare reflections.</p>
+    <section class="tray" aria-label="Light experiment">
+      <figure>
+        <svg viewBox="0 0 600 460" role="img" aria-label="Metallic beetle with two ribbed wing covers, curved antennae and six jointed legs">
+          <defs>
+            <linearGradient id="sheen" x1="0" y1="0" x2="1" y2=".45">
+              <stop stop-color="#14282c"/><stop offset=".1" stop-color="#585786"/><stop offset=".23" stop-color="#ffb577"/>
+              <stop offset=".34" stop-color="#eae8d0"/><stop offset=".5" id="hue" stop-color="#47cbbb"/>
+              <stop offset=".78" stop-color="#275774"/><stop offset=".91" stop-color="#342758"/><stop offset="1" stop-color="#181725"/>
+            </linearGradient>
+            <radialGradient id="carapace" cx=".36" cy=".35" r=".7"><stop stop-color="#fff" stop-opacity=".56"/><stop offset=".37" stop-color="#fff" stop-opacity="0"/><stop offset=".86" stop-color="#11182a" stop-opacity=".16"/><stop offset="1" stop-color="#0c1425" stop-opacity=".88"/></radialGradient>
+            <pattern id="pits" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.6" fill="#121123" opacity=".36"/><circle cx="4" cy="5" r="1" fill="#fff" opacity=".7"/></pattern>
+            <path id="shell" d="M298 166Q237 135 200 190Q160 277 215 364Q258 416 292 400Q302 337 298 166Z"/>
+            <g id="half">
+              <path d="M282 89Q242 38 192 40m55 143-67-53-22-50-19-8m86 174-87-22-44 23-38-2m164 53-69 48-7 52-28 26" fill="none" stroke="#20252b" stroke-width="6" stroke-linecap="round"/>
+              <path fill="#20252b" d="M210 162l-34-28-17-54 11 18 7-3 5 29 47 28zm15 97-92-31-34 17 32-27 104 20zm14 32-80 60-17 42 4-52 82-65Z"/>
+              <path d="M235 48q-18-29-50-12 21 10 50 12M135 73l-25-12 26 5zm6 325-4 21-8-15zm-68-155-13-10 2 17Z" fill="#101a20"/>
+              <use href="#shell" fill="url(#sheen)" stroke="#17252b" stroke-width="3"/>
+              <use href="#shell" fill="url(#pits)"/>
+              <use href="#shell" fill="url(#carapace)"/>
+              <g stroke="#0e1933" fill="none" stroke-width="3" opacity=".4">
+                <path d="M207 199q-43 125 69 197M223 178q-59 133 59 220M242 171q-65 96 46 224M255 165q-49 108 33 224M272 164q-34 110 20 215M286 167q-25 60 5 196"/>
+              </g>
+              <path d="M204 221q-17 68 18 134" stroke="#ffdbbf" stroke-width="3" fill="none"/>
+            </g>
+          </defs>
+          <g fill="none" stroke="#d4dad6"><circle cx="300" cy="230" r="207" stroke-dasharray="2 8"/><path d="M300 0v28m0 404v28M48 230H0m552 0h48"/></g>
+          <use href="#half"/><use href="#half" transform="translate(600) scale(-1 1)"/>
+          <path fill="#17242a" d="M251 116Q235 61 279 64L300 79L321 64Q365 61 349 116Z"/>
+          <ellipse cx="300" cy="98" rx="34" ry="27" fill="url(#sheen)"/>
+          <path id="collar" d="M208 176Q227 96 269 100Q300 121 331 100Q373 96 392 176Q299 145 208 176Z" fill="url(#sheen)" stroke="#1b2630" stroke-width="4"/>
+          <use href="#collar" fill="url(#pits)" opacity=".45"/>
+          <path fill="#183136" d="m270 164 30 36 30-36Z"/>
+        </svg>
+        <figcaption>Illustrated wing case · <output id="color"></output></figcaption>
+      </figure>
+      <div class="rack">
+        <div class="scale"><label for="angle">Light angle</label><output id="degrees" for="angle"></output></div>
+        <input id="angle" type="range" min="0" max="90" step="15" value="45">
+        <div class="scale"><span>0°</span><span>90°</span></div>
+        <button type="button" id="pin">Pin color</button>
+        <h2>Sample strip</h2>
+        <ol aria-label="Pinned reflections"></ol>
+        <p role="status">Room for three angles.</p>
+        <button type="button" id="clear" disabled>Clear strip</button>
+      </div>
+    </section>
+    <article id="essay">
+      <h2>Color in the layers</h2>
+      <p>A beetle’s hardened forewings form a pair of covers called elytra. In some species, light reflects from several thin layers inside each cover. When those reflections line up, one band of color stands out.</p>
+      <p>Tilt the light and a different band can take its place. The strip records the center tint of this illustration at seven example angles. Real beetles vary in the thickness and spacing of their layers.</p>
+    </article>
+  </main>
+  <footer>Chitin Lens · Digital study <a href="#top">Back to specimen ↑</a></footer>
+</body>
+</html>

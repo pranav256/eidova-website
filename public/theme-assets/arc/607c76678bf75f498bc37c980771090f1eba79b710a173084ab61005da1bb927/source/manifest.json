@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "arc",
+  "title": "Arc Browser",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Lowline Radio",
+    "audience": "Curious evening readers who collect short stories about places, music and working lives",
+    "purpose": "Pair six fictional radio program notes with three quiet, locally synthesized listening environments",
+    "primaryAction": "Choose a room and start its locally generated tone"
+  },
+  "design": {
+    "summary": "A translucent station rail sits beside a sunset tuning dial. Large serif titles and a warm listening desk lead into an alternating shelf of sound essays and field diaries.",
+    "composition": ["Persistent station navigation beside a wide canvas", "Split invitation and horizon dial above the player", "Alternating broad and narrow program entries that expand for reading", "Artulo studio rail with an anchored appearance panel, full-width preview and paired catalog shelves"],
+    "typography": { "body": "Inter or system sans-serif", "display": "Argent CF, Source Serif Pro or Georgia" },
+    "palette": { "background": "#17131e", "surface": "#2a2331", "foreground": "#fff4ea", "secondaryText": "#d4c6d6", "accent": "#ffa18a", "accentText": "#17131e", "border": "#61546b", "coral": "#ff5f5f", "peach": "#fdf3ec" },
+    "materials": ["Smoked plum glass", "Coral light over a lined horizon", "Rounded tuning controls"],
+    "useCases": ["Community radio archives", "Oral history collections", "Sound art publications", "Editorial reading rooms"]
+  },
+  "entrypoint": "index.html",
+  "pages": [{ "path": "index.html", "title": "Lowline Radio | Independent radio after hours" }],
+  "files": ["index.html", "room.css", "room.js", "artulo.css", "arc-tokens.css", "DESIGN.md", "SETUP.md", "NOTICE.txt", "LICENSE.txt", "OpenDesign-LICENSE.txt"],
+  "siteTheme": { "layout": "studio", "css": "artulo.css", "fonts": [] },
+  "documentation": { "setup": "SETUP.md", "design": "DESIGN.md" },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted original showcase)",
+    "license": "MIT",
+    "authored": ["index.html", "room.css", "room.js", "artulo.css", "DESIGN.md", "SETUP.md", "NOTICE.txt", "LICENSE.txt"],
+    "upstream": [{ "source": "Curated OpenDesign/Artulo Arc Browser design-system fixture", "license": "Apache-2.0-labelled bundled terms with modified sections 6 and 9", "files": ["arc-tokens.css"], "notices": ["OpenDesign-LICENSE.txt", "NOTICE.txt"], "note": "Retained token file supplied by the bundled fixture. Lowline Radio uses original copy, CSS artwork, audio synthesis and controls." }],
+    "assets": [],
+    "retainedNotices": ["OpenDesign-LICENSE.txt", "NOTICE.txt", "LICENSE.txt"],
+    "redistributionNotes": "The original site and adapter are MIT licensed. Keep the supplied OpenDesign license and attribution with the retained token sheet. No font files, recordings or upstream logos are distributed."
+  }
+}

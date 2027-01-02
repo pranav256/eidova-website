@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Parallel Six | Sorting networks</title>
+  <meta name="description" content="Trace the path of six numbers through a sorting network and see which neighbours trade places.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+<header><strong><svg width="36" height="25" viewBox="0 0 36 25" aria-hidden="true"><path d="M1 3H11L24 22H35M1 22H11L24 3H35" stroke="currentColor" stroke-width="4" fill="none"/></svg>Parallel Six</strong><a href="#method">How it works</a></header>
+<main><div class="title"><h1>Follow the swaps.</h1><p>Edit six numbers and step through the sort.</p></div>
+<section class="board" aria-label="Sorting network"><label for="values">Starting numbers</label><input id="values" spellcheck="false" value="8 3 6 1 5 2" maxlength="40" aria-describedby="format"><p id="format">Enter six whole numbers from 0 to 99, separated by spaces.</p><svg id="network" viewBox="0 0 600 420" role="img" aria-label="Routes taken by the six values"></svg></section>
+<section class="desk"><p id="round">Round 0 of 6</p><h2 id="order" role="status"></h2><div class="buttons"><button id="back">Back</button><button id="next">Next round</button><button id="reset">Reset</button></div><h3>Comparisons</h3><ul></ul></section>
+<section id="method"><h2>How it works</h2><p>Compare positions 1 and 2, 3 and 4, then 5 and 6. When the left number is larger, the pair swaps places. The next round starts at position 2 and leaves both ends alone. Alternate these rounds three times. The row ends up in ascending order.</p></section></main>
+<noscript>Enable JavaScript to use the interactive controls.</noscript>
+</body>
+</html>

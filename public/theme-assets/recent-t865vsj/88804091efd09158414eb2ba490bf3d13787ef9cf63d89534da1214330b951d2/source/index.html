@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Write short captions, preview their timing and build a WebVTT subtitle track.">
+  <title>Cueberry | Make a subtitle track</title>
+  <link rel="stylesheet" href="studio.css">
+  <script defer src="cues.js"></script>
+</head>
+<body>
+  <header id="top">
+    <strong><svg aria-hidden="true" viewBox="0 0 32 32"><rect width="32" height="32" rx="10" fill="#514cbc"/><path d="M7 11h18M7 17h11m3 0h4M10 23h12" stroke="white" stroke-width="3"/></svg>Cueberry</strong>
+    <span>Subtitle workshop</span>
+    <a href="#guide">File guide ↓</a>
+  </header>
+  <main>
+    <section aria-labelledby="title" class="script">
+      <h1 id="title">Time your captions</h1>
+      <p>Write one caption per line. Set how long each stays on screen.</p>
+      <form>
+        <label for="words">Caption text</label>
+        <textarea id="words" rows="6" required aria-describedby="hint error">The last train rounds the hill.
+A window catches the sun.
+We are almost home.</textarea>
+        <p id="hint">Up to 12 lines of 64 characters each. Blank lines are skipped.</p>
+        <p id="error" role="alert"></p>
+        <label for="duration">Time per caption</label>
+        <select id="duration"><option value="2">2 seconds</option><option value="3" selected>3 seconds</option><option value="4">4 seconds</option><option value="5">5 seconds</option></select>
+        <button type="submit">Build track</button>
+      </form>
+    </section>
+    <section class="preview" aria-labelledby="screen">
+      <h2 id="screen">Preview</h2>
+      <figure><img class="art" width="800" height="475" src="valley.svg" alt="A red evening train crosses a viaduct above a purple valley."><figcaption></figcaption></figure>
+      <div class="controls"><button id="previous">Previous caption</button><output></output><button id="next">Next caption</button></div>
+      <div class="export" hidden>
+        <label for="track">WebVTT track</label>
+        <textarea id="track" rows="7" readonly></textarea>
+        <button id="select">Select track text</button>
+      </div>
+      <p id="state" role="status"></p>
+    </section>
+    <aside id="guide" aria-labelledby="guide-title">
+      <h2 id="guide-title">File guide</h2>
+      <p>Step through the preview to check where each caption starts and ends. All lines use the same duration.</p>
+      <p>Build the track, select its text and copy it into a plain text file. Save the file as <code>captions.vtt</code>. Unicode Transformation Format (UTF) is a way to store text. Choose its 8-bit version, “UTF-8”, in your editor.</p>
+      <p>Open the file with your video player. These cues start at zero. Adjust the timing in your editor if the speech starts later.</p>
+    </aside>
+  </main>
+  <footer>Drafts stay in this tab <a href="#top">Back to editor ↑</a></footer>
+</body>
+</html>

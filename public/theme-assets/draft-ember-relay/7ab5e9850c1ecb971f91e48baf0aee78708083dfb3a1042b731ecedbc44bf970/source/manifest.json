@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-ember-relay",
+  "title": "Artulo Ember Relay",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Fold & Fork",
+    "audience": "Home cooks choosing a pasta shape",
+    "purpose": "Match pasta to a sauce by looking at its ridges, cups or folds.",
+    "primaryAction": "Choose a shape and read a sauce suggestion and a short cooking method."
+  },
+  "design": {
+    "summary": "Three etched pieces of pasta sit on a warm earthenware plate. A row of shape names runs along its top edge.",
+    "composition": [
+      "A large recipe heading sits under the masthead. Shape controls lead to a plate and an open recipe with a short method and serving notes.",
+      "Artulo has a double-ruled masthead and a narrow preview beside a wide introduction. Alternating large and small prints form a three-track catalog. A row of links follows the page. Setup opens beside its index, and the guide has a wide reading margin."
+    ],
+    "typography": {
+      "body": "Inter labels the shape index and ingredient notes.",
+      "display": "Bold recipe names and tight leading give the page the scale of a kitchen wall chart."
+    },
+    "palette": {
+      "background": "#edece5",
+      "surface": "#f8f7f0",
+      "ink": "#242a31",
+      "muted": "#515a5d",
+      "rule": "#737873",
+      "action": "#784121",
+      "action-ink": "#fff8ed"
+    },
+    "materials": [
+      "Oat paper",
+      "Umber ink",
+      "Golden dough"
+    ],
+    "useCases": [
+      "Cookery guides",
+      "Food history",
+      "Recipe cards"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Fold & Fork | Pasta guide"
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original Fold & Fork graphics, interaction, writing and website adapter",
+    "license": "MIT for the new work. Bundled fonts use OFL-1.1.",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "app.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/draft-ember-relay",
+        "license": "MIT adaptation with retained Apache-2.0 catalog notice.",
+        "files": [
+          "original/tokens.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "licenses/original/LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Reference declarations from theme-lab/kit/ember-relay.css preserved separately. The active sheet names accessible companion colours."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-ember-relay/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-ember-relay/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-ember-relay/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep all licenses, font notices and attribution. The original drawings are embedded locally."
+  },
+  "files": [
+    "original/tokens.css",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "LICENSE",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-dom-LICENSE.txt",
+    "licenses/react-LICENSE.txt",
+    "THIRD_PARTY_NOTICES.txt",
+    "fonts.css",
+    "index.html",
+    "styles.css",
+    "app.js",
+    "artulo.css",
+    "README.md",
+    "DESIGN.md"
+  ]
+}

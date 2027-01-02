@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="open-assembly" data-mode="light">
+<head>
+  <title>Carry Works | Place value bench</title>
+  <meta name="description" content="Build three-digit numbers on a steel counting frame. Add and subtract by place and watch beads regroup across the rods.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><strong>Carry Works</strong><a href="#lesson">Regrouping</a><button id="mode" aria-pressed="false">Dark steel</button></header>
+  <main>
+    <section id="bench"><div class="task"><h1>Build the number</h1><p class="intro">Add or remove beads to reach the target.</p><label>Target <select><option>100</option><option>235</option><option>407</option></select></label><p id="answer" role="status"></p><button id="start" data-action>Restart challenge</button></div>
+      <div class="machine"><output aria-label="Current value"></output>
+        <svg viewBox="0 0 420 305" role="img" aria-labelledby="description"><title id="description">Counting frame</title>
+          <defs><linearGradient id="steel" x2="0" y2="1"><stop stop-color="var(--oa-metal-top)"/><stop offset="1" stop-color="var(--oa-metal-bottom)"/></linearGradient>
+          <g id="bead"><rect x="-48" width="96" height="24" rx="12" fill="url(#steel)" stroke="var(--oa-edge-dark)"/><path d="M-35 6H35" stroke="var(--oa-edge-light)" stroke-width="3"/></g></defs>
+          <path d="M70 14V291M210 14V291M350 14V291" stroke="var(--oa-edge-dark)" stroke-width="10"/><path d="M67 14V291M207 14V291M347 14V291" stroke="var(--oa-metal-top)" stroke-width="3"/>
+          <path d="M10 14H410M10 291H410" stroke="currentColor" stroke-width="12"/><g id="beads"></g>
+        </svg>
+        <div id="keys"></div>
+      </div>
+    </section>
+    <section id="lesson"><h2>When a rod fills</h2><p>Each rod holds nine beads. Add one more and ten beads become one bead on the next rod to the left. Try adding one to 99, then take it away. The frame can hold numbers from 0 to 999.</p><a href="#bench">Return to the frame</a></section>
+  </main>
+</body>
+</html>

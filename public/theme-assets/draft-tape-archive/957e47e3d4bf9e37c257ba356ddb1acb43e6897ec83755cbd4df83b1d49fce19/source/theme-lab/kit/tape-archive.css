@@ -1,0 +1,25 @@
+.theme-kit[data-design="tape-archive"]{--ta-bg:#e8e7e0;--ta-panel:#f5f3e9;--ta-ink:#242723;--ta-muted:#565c53;--ta-line:#9a9f92;--ta-machine:#292c28;--ta-machine-ink:#f2f1e7;--ta-signal:#d9f27c;--ta-shadow:#20251d25;--background:var(--ta-bg);--foreground:var(--ta-ink);--card:var(--ta-panel);--card-foreground:var(--ta-ink);--primary:#303c17;--primary-foreground:#f2f8df;--secondary:#d9dcd0;--secondary-foreground:var(--ta-ink);--muted:#dfe1d6;--muted-foreground:var(--ta-muted);--accent:#d2d7c5;--accent-foreground:var(--ta-ink);--border:var(--ta-line);--input:#faf9f2;--ring:#456416;--destructive:#a62d27;--radius:0.1875rem;background:var(--background);color:var(--foreground);font-family:var(--font-sans,Inter,ui-sans-serif,system-ui,sans-serif);font-size:0.875rem;line-height:1.55;color-scheme:light}
+.theme-kit[data-design="tape-archive"][data-mode="dark"]{--ta-bg:#171a17;--ta-panel:#232722;--ta-ink:#eeeee5;--ta-muted:#b7bdb1;--ta-line:#687060;--ta-machine:#101310;--ta-machine-ink:#eeeee5;--ta-shadow:#0007;--background:var(--ta-bg);--foreground:var(--ta-ink);--card:var(--ta-panel);--card-foreground:var(--ta-ink);--primary:#d9f27c;--primary-foreground:#263010;--secondary:#343c2c;--secondary-foreground:var(--ta-ink);--muted:#2d3329;--muted-foreground:var(--ta-muted);--accent:#3c4930;--accent-foreground:#f2f7e6;--border:var(--ta-line);--input:#1b201a;--ring:#d9f27c;--destructive:#ffaaa0;color-scheme:dark}
+.theme-kit[data-design="tape-archive"] *,.theme-kit[data-design="tape-archive"] *::before,.theme-kit[data-design="tape-archive"] *::after{box-sizing:border-box}
+.theme-kit[data-design="tape-archive"] :where(h1,h2,h3,p){margin:0}
+.theme-kit[data-design="tape-archive"] :where(button,input,select,textarea){font:inherit}
+.theme-kit[data-design="tape-archive"] :where(button,a,input,select,textarea,[tabindex]):focus-visible{outline:0.1875rem solid var(--ring);outline-offset:0.25rem}
+.theme-kit[data-design="tape-archive"] button{cursor:pointer}
+.theme-kit[data-design="tape-archive"] button:disabled{cursor:not-allowed}
+.theme-kit[data-design="tape-archive"] a{color:inherit}
+.theme-kit[data-design="tape-archive"] .tk-button{min-height:2.75rem;border-radius:0.1875rem;box-shadow:0 0.125rem 0 var(--ta-shadow);letter-spacing:.01em}
+.theme-kit[data-design="tape-archive"] .tk-button[data-variant="quiet"]{border:0.0625rem solid var(--border);box-shadow:none}
+.theme-kit[data-design="tape-archive"] .tk-button:hover:not(:disabled){filter:none;border-color:var(--foreground);box-shadow:0 0.1875rem 0 var(--ta-shadow)}
+.theme-kit[data-design="tape-archive"] .tk-button[data-variant="quiet"]:hover:not(:disabled){background:var(--accent);color:var(--accent-foreground)}
+.theme-kit[data-design="tape-archive"] .tk-card{border-radius:0.25rem;box-shadow:0 0.25rem 0 var(--ta-shadow),inset 0 0.0625rem 0 #ffffff15;border-top:0.3125rem solid var(--ta-line)}
+.theme-kit[data-design="tape-archive"] .tk-card[data-tone]{background:var(--card);color:var(--card-foreground)}
+.theme-kit[data-design="tape-archive"] .tk-badge{border-radius:0.125rem}
+.theme-kit[data-design="tape-archive"] .tk-input,.theme-kit[data-design="tape-archive"] .tk-select,.theme-kit[data-design="tape-archive"] .tk-textarea{border-radius:0.125rem;box-shadow:inset 0 0.125rem 0.125rem var(--ta-shadow)}
+.theme-kit[data-design="tape-archive"] .tk-tabs>[role="tab"]{border:0.0625rem solid var(--border);border-radius:0.125rem;min-height:2.75rem}
+.theme-kit[data-design="tape-archive"] .tk-sidebar nav button{border-radius:0.125rem;min-height:2.75rem}
+.theme-kit[data-design="tape-archive"] .tk-alert,.theme-kit[data-design="tape-archive"] .tk-dialog{border-radius:0.1875rem}
+.theme-kit[data-design="tape-archive"] .tk-table th{color:var(--muted-foreground);background:var(--muted)}
+.theme-kit[data-design="tape-archive"] .sp-mark,.theme-kit[data-design="tape-archive"] .sp-workspace-icon{border-radius:0.125rem}
+.theme-kit[data-design="tape-archive"] .sp-details summary{min-height:2.75rem;align-items:center}
+@media(max-width:48rem){.theme-kit[data-design="tape-archive"] .tk-sidebar nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.theme-kit[data-design="tape-archive"] .tk-sidebar nav button{min-width:0;white-space:normal}}
+@media(prefers-reduced-motion:reduce){.theme-kit[data-design="tape-archive"] *,.theme-kit[data-design="tape-archive"] *::before,.theme-kit[data-design="tape-archive"] *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

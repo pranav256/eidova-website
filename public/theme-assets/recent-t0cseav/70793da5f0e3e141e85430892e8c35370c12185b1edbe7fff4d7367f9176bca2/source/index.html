@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Foldroom | Archive tray calculator</title>
+  <meta name="description" content="Size a five-piece open storage tray for an album or a stack of prints. Choose padding and board thickness, then take a cut list to the bench.">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="tray.css">
+  <script defer src="tray.js"></script>
+</head>
+<body id="top">
+  <header><a class="brand" href="#top"><svg aria-hidden="true" viewBox="0 0 46 42"><path d="m3 12 20-9 20 9-20 9Zm0 9 20 9 20-9M3 30l20 9 20-9"/></svg>Foldroom</a><nav aria-label="Workbench"><a href="#size">Measure</a><a href="#list">Cut list</a><a href="#join">Assembly</a></nav></header>
+  <main>
+    <section id="size" aria-labelledby="title">
+      <h1 id="title">Size an archive tray</h1>
+      <p>Enter the measurements of an album or a stack of prints.</p>
+      <div class="drawing">
+        <figure>
+          <svg id="model" viewBox="0 0 720 476" role="img" aria-labelledby="diagram">
+            <title id="diagram">An exploded drawing of a base, two pairs of sidewalls and an album</title>
+            <defs>
+              <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1.6" fill="#4e6ef2" opacity=".45"/></pattern>
+              <pattern id="paper" width="10" height="5" patternUnits="userSpaceOnUse"><path d="M0 0h10" stroke="#6779b6" stroke-width="1"/></pattern>
+              <radialGradient id="shadow"><stop stop-color="#687fcc" stop-opacity=".42"/><stop offset="1" stop-color="#687fcc" stop-opacity="0"/></radialGradient>
+            </defs>
+            <circle cx="360" cy="234" r="223" fill="url(#dots)"/>
+            <ellipse cx="363" cy="362" rx="328" ry="104" fill="url(#shadow)"/>
+            <g id="parts" stroke="#1a317a" stroke-width="1.7" stroke-linejoin="round">
+              <path d="M66 314 350 200l302 114-284 121Z" fill="#4e6ef2"/>
+              <path d="m66 314 302 121v9L66 322Z" fill="#1f368d"/><path d="M368 435 652 314v9L368 444Z" fill="#2c4acc"/>
+              <g id="walls">
+                <path d="M66 256 350 142v-67L66 187Z" fill="#d8e2ff"/><path d="m350 142 302 114v-69L350 75Z" fill="#becffd"/>
+                <path d="M66 187 350 75l302 112-8 4-294-107L75 191Z" fill="#fff"/>
+                <g id="album">
+                  <path d="m136 190 217-83 220 82-214 88Z" fill="#273b84"/>
+                  <path d="m136 163 217-82 220 80-214 90Z" fill="#fffdf3"/>
+                  <path d="m136 163 223 88 214-90v24l-214 89-223-87Z" fill="#f8edda"/>
+                  <path d="m136 163 223 88 214-90v24l-214 89-223-87Z" fill="url(#paper)"/>
+                  <path d="m136 157 217-83 220 81-214 89Z" fill="#3859d6"/>
+                  <path d="m136 157 217-83 29 11-217 84v25l-29-9Z" fill="#183683"/>
+                  <path d="m286 148 83-32 76 28-82 33Z" fill="#f3f1dd"/>
+                  <path d="m320 145 50-19m-35 26 49-19m-34 25 26-10" stroke="#4e6ef2" stroke-width="3"/>
+                </g>
+                <path d="m66 187 302 118v72L66 256Z" fill="#abc1ff"/><path d="m368 305 284-118v69L368 377Z" fill="#7296fe"/>
+                <path d="m66 187 9-4 293 114 275-114 9 4-284 118Z" fill="#f4f7ff"/>
+                <path d="m179 267 78 31v28l-78-31Z" fill="#f8f9ff"/><path d="m189 281 53 21"/>
+              </g>
+            </g>
+            <g id="guides" stroke="#4e6ef2" fill="none" stroke-dasharray="5 5" stroke-width="2"><path d="M66 259v51m302 68v54m284-174v54"/></g>
+          </svg>
+          <figcaption><span>Schematic</span><span id="outer">Outside dimensions</span><button id="stack" aria-pressed="false">Assemble tray</button></figcaption>
+        </figure>
+        <form id="measure">
+          <fieldset><legend>Object size in millimeters</legend>
+            <label>Length<input name="lengthMm" type="number" value="240" min="10" max="1500" required></label>
+            <label>Width<input name="widthMm" type="number" value="180" min="10" max="1500" required></label>
+            <label>Depth<input name="depthMm" type="number" value="32" min="1" max="300" required></label>
+          </fieldset>
+          <label>Board thickness<select name="board"><option value="1">1 mm</option><option value="2" selected>2 mm</option><option value="3">3 mm</option></select></label>
+          <label>Padding on each side<select name="pad"><option value="0">None</option><option value="3" selected>3 mm</option><option value="6">6 mm</option><option value="10">10 mm</option></select></label>
+          <p id="hint" role="status">Whole millimeters only. Allow the same padding under the object.</p>
+          <button class="action">View cut list</button>
+          <button type="reset">Reset sizes</button>
+        </form>
+      </div>
+    </section>
+    <section id="list" tabindex="-1" aria-labelledby="cuts">
+      <div class="row"><h2 id="cuts">Board cut list</h2><a id="save" hidden download="foldroom.txt">Download measurements</a></div>
+      <p id="summary">Enter your sizes above to calculate five pieces.</p>
+      <noscript>The dimension calculator needs JavaScript. The assembly instructions below explain the sizing rule.</noscript>
+      <ol id="pieces">
+        <li><span>Cut one</span><h3>Base</h3><output></output></li>
+        <li><span>Cut two</span><h3>Length walls</h3><output></output></li>
+        <li><span>Cut two</span><h3>End walls</h3><output></output></li>
+      </ol>
+    </section>
+    <section id="join" aria-labelledby="heading"><h2 id="heading">At the bench</h2>
+      <div><details open><summary>How do the walls fit?</summary><p>The length walls sit on top of the base and span its full length. Fit the shorter end pieces between them. The wall height includes the bottom padding. This tray has an open top.</p></details>
+      <details><summary>How much clearance is included?</summary><p>The inner length and width each include two layers of the selected padding. The base extends one board thickness beyond each inside edge. Add any extra handling space to the object measurements before calculating.</p></details>
+      <details><summary>How do I check the fit?</summary><p>Lay the pieces out dry and try a paper dummy of the object. Check its corners, cover overhang and finger space before fixing the walls in place.</p></details></div>
+    </section>
+  </main>
+  <footer><span>Foldroom paper workshop</span><a href="#top">Back to measurements</a></footer>
+</body>
+</html>

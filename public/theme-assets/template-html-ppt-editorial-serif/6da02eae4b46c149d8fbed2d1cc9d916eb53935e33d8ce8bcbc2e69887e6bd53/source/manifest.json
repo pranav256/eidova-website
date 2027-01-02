@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "template-html-ppt-editorial-serif",
+  "title": "Editorial Serif",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Common Measure",
+    "audience": "Readers who enjoy short, considered writing about ordinary designed objects and places",
+    "purpose": "Present a complete fictional independent press through an opening extract, six original publications and a local reading desk",
+    "primaryAction": "Read an extract and add a publication to a local reading desk"
+  },
+  "design": {
+    "summary": "An intimate small-press website that treats its opening as a typeset spread, keeps original Playfair Display normal and italic faces, and uses the Editorial Serif paper, ink and oxblood palette. Its Artulo adapter becomes a masthead, reading column and practical reference rail while retaining real product content.",
+    "composition": [
+      "A concise press masthead and ordinary navigation introduce a full opening extract beside a red title page and a compact publication note.",
+      "Six publications pair individually authored geometric typographic covers with descriptions and full native extract disclosures; the catalogue changes density at tablet and phone widths.",
+      "A long reading-room passage, persistent local reading desk and candid colophon complete the experience without a checkout or fake submission.",
+      "The Artulo composition centres its masthead, places navigation below it, moves the genuine product index and setup into a reading rail, and turns featured designs into ruled publication rows."
+    ],
+    "typography": {"body": "Playfair Display", "display": "Playfair Display italic"},
+    "palette": {"paper": "#faf7f2", "ink": "#1b1410", "secondaryInk": "#5c4a3e", "oxblood": "#8a2a1c", "sheet": "#f7f2e8", "darkPaper": "#201b17", "darkInk": "#f5eadb"},
+    "materials": ["Paper and printed rules", "Typeset reading spreads", "Original geometric cover compositions", "Unmodified local Playfair variable fonts"],
+    "useCases": ["Independent publishers and short-form journals", "Cultural reading rooms", "Architecture and object-design writing", "Documentation with a strong editorial masthead"]
+  },
+  "entrypoint": "index.html",
+  "pages": [{"path": "index.html", "title": "Common Measure: A small press for a closer look"}],
+  "files": ["index.html", "styles.css", "script.js", "site-theme.css", "source-palette.css", "assets/threshold-plan.svg", "assets/playfair-display-wght-normal.ttf", "assets/playfair-display-wght-italic.ttf", "assets/playfair-display-OFL.txt", "README.md", "DESIGN.md", "PRODUCT.md", "PROVENANCE.md", "LICENSE", "SOURCE-LICENSE.txt"],
+  "siteTheme": {"layout": "editorial", "css": "site-theme.css", "fonts": ["assets/playfair-display-wght-normal.ttf", "assets/playfair-display-wght-italic.ttf"]},
+  "documentation": {"setup": "README.md", "design": "DESIGN.md"},
+  "provenance": {
+    "author": "Artulo contributors",
+    "license": "MIT",
+    "authored": ["index.html", "styles.css", "script.js", "site-theme.css", "assets/threshold-plan.svg", "README.md", "DESIGN.md", "PRODUCT.md", "PROVENANCE.md", "LICENSE"],
+    "upstream": [{"source": "Editorial Serif theme palette in html-ppt", "url": "https://github.com/nexu-io/open-design", "license": "MIT", "files": ["source-palette.css"], "notices": ["SOURCE-LICENSE.txt"], "note": "The reference stylesheet, with radius and shadow dimensions converted from px to rem, is distinct from the newly authored website, writing, cover compositions and Artulo adapter. No upstream showcase composition or marketing content is reused."}],
+    "assets": [
+      {"path": "assets/threshold-plan.svg", "author": "Artulo contributors", "license": "MIT", "source": "Original geometric plan authored for Common Measure"},
+      {"path": "assets/playfair-display-wght-normal.ttf", "author": "The Playfair Display Project Authors", "license": "OFL-1.1", "source": "https://github.com/clauseggers/Playfair-Display", "notice": "assets/playfair-display-OFL.txt"},
+      {"path": "assets/playfair-display-wght-italic.ttf", "author": "The Playfair Display Project Authors", "license": "OFL-1.1", "source": "https://github.com/clauseggers/Playfair-Display", "notice": "assets/playfair-display-OFL.txt"}
+    ],
+    "retainedNotices": ["SOURCE-LICENSE.txt", "assets/playfair-display-OFL.txt", "LICENSE"],
+    "redistributionNotes": "Authored website code, writing and geometry are MIT. The retained palette keeps its separate source license. Font software remains under OFL-1.1 with the complete unmodified notice and font bytes; the site MIT license does not replace font rights. Fictional publications and authors are demonstration content. When sharing the book designs, include the Playfair Display license with any font files you distribute."
+  }
+}

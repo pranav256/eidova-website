@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cold Glass | A condensation experiment</title>
+  <meta name="description" content="A clear tumbler sits under an arched window of coloured glass. A dial below the window compares the surface temperature with the dew point and the droplets respond to the difference.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+<header><strong>Cold Glass</strong><a href="#explain">Why drops form</a></header>
+<main><h1>Will the glass mist up?</h1><p>Cool the glass or change the air around it.</p>
+<section id="experiment" aria-label="Condensation experiment"><figure>
+<svg viewBox="0 0 480 410" role="img" aria-labelledby="glassTitle"><title id="glassTitle">Droplets on a glass</title>
+<defs><linearGradient id="window" x2="1" y2=".6"><stop stop-color="#89bab5"/><stop offset=".4" stop-color="#a8a3c9"/><stop offset=".74" stop-color="#ddb6ae"/><stop offset="1" stop-color="#8aadb9"/></linearGradient>
+<linearGradient id="rim"><stop stop-color="white" stop-opacity=".9"/><stop offset=".21" stop-color="#c9ecf7" stop-opacity=".54"/><stop offset=".55" stop-color="white" stop-opacity=".3"/><stop offset=".85" stop-color="#477d98" stop-opacity=".45"/><stop offset="1" stop-color="white"/></linearGradient>
+<radialGradient id="bead" cx=".3" cy=".26" r=".79"><stop stop-color="white"/><stop offset=".26" stop-color="#eaf5fc"/><stop offset=".8" stop-color="#739eaf"/><stop offset="1" stop-color="white"/></radialGradient></defs>
+<path d="M34 342V214A206 206 0 0 1 446 214V342Z" fill="url(#window)"/>
+<path d="M240 9V342M41 160H439" stroke="var(--panel)" stroke-width="8"/>
+<ellipse cx="240" cy="351" rx="174" ry="29" fill="var(--shade)"/>
+<path d="M112 112Q240 170 368 112L341 333C331 380 149 380 139 333Z" fill="url(#rim)" stroke="var(--glass-ink)" stroke-width="2"/>
+<path d="M128 194L146 324Q240 377 334 324L352 194Z" fill="#91c1d5" opacity=".8"/>
+<ellipse cx="240" cy="194" rx="112" ry="23" fill="#d0ecf4" opacity=".9"/>
+<path d="M132 132L153 307M346 135L335 240" stroke="white" opacity=".8" stroke-width="7" stroke-linecap="round"/>
+<ellipse cx="240" cy="112" rx="128" ry="29" fill="url(#rim)" stroke="var(--glass-ink)" stroke-width="2"/>
+<ellipse cx="240" cy="110" rx="121" ry="23" fill="none" stroke="white" stroke-width="4"/>
+<g id="drops" fill="url(#bead)" stroke="#618497" stroke-width=".7"></g></svg>
+<figcaption role="status"><strong id="state"></strong><span id="reading"></span></figcaption></figure>
+<div class="settings"><h2>Room settings</h2>
+<label>Air temperature <output id="airValue" for="air"></output><input type="range" min="10" max="35" id="air" value="22"></label>
+<label>Relative humidity <output id="humidityValue" for="humidity"></output><input type="range" min="20" max="100" id="humidity" value="60"></label>
+<label>Glass temperature <output id="glassValue" for="glass"></output><input type="range" min="1" max="35" id="glass" value="6"></label>
+<div class="dial" aria-hidden="true"><span id="point"></span><span id="surface"></span></div>
+<div id="presets"><button>Cold drink</button><button>Dry room</button><button>Steamy room</button></div></div></section>
+<article id="explain"><h2>Why drops form</h2><p>The air holds water vapour. A cold glass cools the air next to it. At the dew point that air becomes saturated. Below it, some vapour turns into drops.</p><details><summary>Read the scale</summary><p>The upper marker is the estimated dew point. The lower marker is the glass. Move it to the left of the upper one to see drops. Ticks mark five degrees from minus 15 to 35 degrees Celsius.</p><p>The estimate uses the Magnus formula. Numbers are rounded for display. The droplets illustrate the effect.</p></details></article></main>
+<footer><a href="#top">Return to the glass</a></footer>
+</body>
+</html>

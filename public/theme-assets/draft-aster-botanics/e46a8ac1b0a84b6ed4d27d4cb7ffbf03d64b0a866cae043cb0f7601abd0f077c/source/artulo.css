@@ -1,0 +1,144 @@
+@font-face { font-family: AsterInter; src: url('assets/inter-latin-400-normal.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: AsterInter; src: url('assets/inter-latin-500-normal.woff2') format('woff2'); font-weight: 500; font-display: swap; }
+@font-face { font-family: AsterInter; src: url('assets/inter-latin-600-normal.woff2') format('woff2'); font-weight: 600; font-display: swap; }
+.site-theme-frame[data-site-theme='draft-aster-botanics'] {
+  --site-background: #f5f3ec;
+  --site-surface: #fdfbf4;
+  --site-ink: #1e2a20;
+  --site-muted: #596257;
+  --site-rule: #727c6d;
+  --site-action: #93442f;
+  --site-action-ink: #fff8ed;
+  --site-accent: #dde2d3;
+  --site-gutter: clamp(1rem, 4.5vw, 4.5rem);
+  --site-section-gap: clamp(2.75rem, 6vw, 6rem);
+  --site-font: AsterInter, Inter, ui-sans-serif, system-ui, sans-serif;
+  --site-display: var(--site-font);
+  --background: var(--site-background);
+  --foreground: var(--site-ink);
+  --card: var(--site-surface);
+  --card-foreground: var(--site-ink);
+  --popover: var(--site-surface);
+  --popover-foreground: var(--site-ink);
+  --accent: var(--site-accent);
+  --accent-foreground: var(--site-ink);
+  --field: var(--site-surface);
+  --control-border: var(--site-rule);
+  --line-strong: var(--site-rule);
+  --primary-hover: color-mix(in srgb, var(--site-action) 85%, var(--site-ink));
+  --muted: #ecebe2;
+  --muted-foreground: var(--site-muted);
+  --secondary: #e9e7dc;
+  --secondary-foreground: var(--site-ink);
+  --input: var(--site-surface);
+  --border: var(--site-rule);
+  --primary: var(--site-action);
+  --primary-foreground: var(--site-action-ink);
+  --action: var(--site-action);
+  --action-foreground: var(--site-action-ink);
+  --ring: #9c4d35;
+  --font-sans: var(--site-font);
+  --font-display: var(--site-display);
+  --font-mono: ui-monospace, Consolas, monospace;
+  --radius: .125rem;
+  background: var(--site-background);
+  color: var(--site-ink);
+  font-family: var(--site-font);
+  color-scheme: light;
+}
+.site-theme-frame[data-site-theme='draft-aster-botanics'][data-appearance='dark'] {
+  --site-background: #151a15;
+  --site-surface: #1b221b;
+  --site-ink: #f4f0e6;
+  --site-muted: #b9c1b1;
+  --site-rule: #64715e;
+  --site-action: #d77758;
+  --site-action-ink: #1e1813;
+  --site-accent: #394337;
+  --muted: #202720;
+  --secondary: #262e25;
+  --secondary-foreground: #eeeadf;
+  --input: var(--site-surface);
+  --border: var(--site-rule);
+  --primary: var(--site-action);
+  --primary-foreground: var(--site-action-ink);
+  --action: var(--site-action);
+  --action-foreground: var(--site-action-ink);
+  --ring: #e4a684;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  .site-theme-frame[data-site-theme='draft-aster-botanics'][data-appearance='system'] {
+    --site-background: #151a15;
+    --site-surface: #1b221b;
+    --site-ink: #f4f0e6;
+    --site-muted: #b9c1b1;
+    --site-rule: #64715e;
+    --site-action: #d77758;
+    --site-action-ink: #1e1813;
+    --site-accent: #394337;
+    --muted: #202720;
+    --secondary: #262e25;
+    --secondary-foreground: #eeeadf;
+    --input: var(--site-surface);
+    --border: var(--site-rule);
+    --primary: var(--site-action);
+    --primary-foreground: var(--site-action-ink);
+    --action: var(--site-action);
+    --action-foreground: var(--site-action-ink);
+    --ring: #e4a684;
+    color-scheme: dark;
+  }
+}
+.site-theme-frame[data-site-theme='draft-aster-botanics'] .site-theme-header { border-bottom: .0625rem solid var(--site-rule); }
+.site-theme-frame[data-site-theme='draft-aster-botanics'] .site-theme-header > header { display: block; padding-block: 1rem .75rem; }
+.site-theme-frame[data-site-theme='draft-aster-botanics'] .site-theme-header .header-inner { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; min-height: 3.75rem; gap: 1rem; }
+.site-theme-frame[data-site-theme='draft-aster-botanics'] .site-theme-header .desktop-navigation { grid-column: 1 / -1; grid-row: 2; justify-content: flex-start; border-top: .0625rem solid var(--site-rule); padding-top: .75rem; margin-top: .25rem; }
+.site-theme-frame[data-site-theme='draft-aster-botanics'] .site-theme-header .wordmark { letter-spacing: -.03em; }
+.site-theme-frame[data-site-theme='draft-aster-botanics'] .site-theme-header .connect-link { display: inline-flex; border-radius: var(--radius); background: var(--site-action); color: var(--site-action-ink); }
+.site-theme-frame[data-site-theme='draft-aster-botanics'] .site-theme-header .connect-link:hover { background: var(--primary-hover); }
+.site-theme-frame[data-site-theme='draft-aster-botanics'] .site-theme-header .mobile-menu nav { background: var(--site-surface); color: var(--site-ink); border-radius: var(--radius); }
+.site-theme-frame[data-site-theme='draft-aster-botanics'] .theme-wall { margin-inline: 0; border: .0625rem solid var(--site-rule); background: var(--secondary); }
+.site-theme-frame[data-site-theme='draft-aster-botanics'] .theme-wall-track img { border-radius: var(--radius); box-shadow: none; }
+.site-theme-frame[data-site-theme='draft-aster-botanics'] .home-hero h1 { font-weight: 500; font-size: clamp(2.6rem, 5vw, 5.5rem); line-height: 1.04; }
+.site-theme-frame[data-site-theme='draft-aster-botanics'] .site-theme-main { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(19rem, 1fr); gap: var(--site-section-gap) 3rem; }
+.site-theme-frame[data-site-theme='draft-aster-botanics'] .site-theme-hero { grid-column: 1 / -1; padding-bottom: 2.25rem; border-bottom: .0625rem solid var(--site-rule); }
+.site-theme-frame[data-site-theme='draft-aster-botanics'] .site-theme-primary { grid-column: 1; min-width: 0; }
+.site-theme-frame[data-site-theme='draft-aster-botanics'] .site-theme-secondary { grid-column: 2; min-width: 0; padding: 1rem 0 0; border-top: .25rem solid var(--site-ink); }
+.site-theme-frame[data-site-theme='draft-aster-botanics'] :where(h1, h2, h3) { font-weight: 500; letter-spacing: -.045em; }
+.site-theme-frame[data-site-theme='draft-aster-botanics'] :where(h1) { max-width: 15ch; font-size: clamp(2.8rem, 6vw, 6rem); line-height: 1.04; }
+.site-theme-frame[data-site-theme='draft-aster-botanics'] :where(h2) { font-size: clamp(1.45rem, 2.4vw, 2.1rem); }
+.site-theme-frame[data-site-theme='draft-aster-botanics'] :where(.migration-section, .docs-section, .resource-library) { border-top: .0625rem solid var(--site-rule); padding-top: 1rem; }
+.site-theme-frame[data-site-theme='draft-aster-botanics'] :where(.migration-heading, .docs-heading) { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(13rem, 1fr); align-items: end; gap: 2rem; }
+.site-theme-frame[data-site-theme='draft-aster-botanics'] :where(.migration-heading, .docs-heading) > :last-child { background: var(--site-surface); padding: 1rem; }
+.site-theme-frame[data-site-theme='draft-aster-botanics'] .site-theme-primary:last-child { grid-column: 1 / -1; }
+.site-theme-frame[data-site-theme='draft-aster-botanics'] :is([aria-label='Theme catalog'] > ul, .resource-list) { border-top: .0625rem solid var(--site-rule); }
+.site-theme-frame[data-site-theme='draft-aster-botanics'] :is([aria-label='Theme catalog'] > ul, .resource-list) > li { border-bottom: .0625rem solid var(--site-rule); border-radius: 0; box-shadow: none; }
+@media (min-width: 68rem) {
+  .site-theme-frame[data-site-theme='draft-aster-botanics'] :is([aria-label='Theme catalog'], .resource-library) { display: grid; grid-template-columns: minmax(13rem, 1fr) minmax(0, 3fr); column-gap: 2rem; align-items: start; }
+  .site-theme-frame[data-site-theme='draft-aster-botanics'] :is([aria-label='Theme catalog'], .resource-library) > * { grid-column: 2; min-width: 0; }
+  .site-theme-frame[data-site-theme='draft-aster-botanics'] :is([aria-label='Theme catalog'], .resource-library) > form { grid-column: 1; grid-row: 1 / span 5; display: grid; grid-template-columns: 1fr; padding: 1rem; background: var(--site-surface); border-top: .25rem solid var(--site-action); }
+  .site-theme-frame[data-site-theme='draft-aster-botanics'] :is([aria-label='Theme catalog'], .resource-library) > form > * { grid-column: 1; min-width: 0; }
+  .site-theme-frame[data-site-theme='draft-aster-botanics'] [aria-label='Theme catalog'] > ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1rem; }
+  .site-theme-frame[data-site-theme='draft-aster-botanics'] .docs-layout { display: grid; grid-template-columns: minmax(14rem, 1fr) minmax(0, 3fr); gap: 3rem; }
+  .site-theme-frame[data-site-theme='draft-aster-botanics'] .docs-navigation { border-inline-end: .0625rem dashed var(--site-rule); padding-right: 1rem; }
+  .site-theme-frame[data-site-theme='draft-aster-botanics'] .migration-playground { display: grid; grid-template-columns: minmax(18rem, 2fr) minmax(0, 3fr); gap: 2rem; align-items: start; }
+  .site-theme-frame[data-site-theme='draft-aster-botanics'][data-page='home'] .site-theme-main { grid-template-columns: minmax(0, 1fr); }
+  .site-theme-frame[data-site-theme='draft-aster-botanics'][data-page='home'] .site-theme-secondary { grid-column: 1; }
+  .site-theme-frame[data-site-theme='draft-aster-botanics'] .home-hero { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 2rem; min-height: 0; padding-block: 0; align-items: start; }
+  .site-theme-frame[data-site-theme='draft-aster-botanics'] .home-stats { grid-column: 1 / -1; }
+  .site-theme-frame[data-site-theme='draft-aster-botanics'] .footer-top { display: grid; grid-template-columns: 2fr repeat(3, minmax(0, 1fr)); gap: 2rem; }
+}
+.site-theme-frame[data-site-theme='draft-aster-botanics'] .site-theme-footer { border-top: .25rem solid var(--site-ink); }
+.site-theme-frame[data-site-theme='draft-aster-botanics'] :where(a, button, input, select, textarea, summary):focus-visible { outline-color: var(--ring); }
+@media (max-width: 67.999rem) {
+  .site-theme-frame[data-site-theme='draft-aster-botanics'] .site-theme-main { grid-template-columns: minmax(0, 1fr); }
+  .site-theme-frame[data-site-theme='draft-aster-botanics'] .site-theme-primary,
+  .site-theme-frame[data-site-theme='draft-aster-botanics'] .site-theme-secondary { grid-column: 1; }
+  .site-theme-frame[data-site-theme='draft-aster-botanics'] :where(.migration-heading, .docs-heading) { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 42.5rem) {
+  .site-theme-frame[data-site-theme='draft-aster-botanics'] .header-inner .header-actions { display: none; }
+  .site-theme-frame[data-site-theme='draft-aster-botanics'] .header-inner .desktop-navigation { display: none; }
+  .site-theme-frame[data-site-theme='draft-aster-botanics'] .header-inner .mobile-menu { display: block; grid-column: 2; grid-row: 1; }
+}

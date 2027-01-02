@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-ebs7osa",
+  "title": "Artulo Outline Studio",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Arch Cabinet",
+    "audience": "Architecture students and people sketching buildings",
+    "purpose": "Compare the curves of six arches drawn at the same span.",
+    "primaryAction": "Pin the outline of one arch and select another to see where their crowns meet."
+  },
+  "design": {
+    "summary": "A measured elevation and six coloured silhouette studies sit on a white drafting grid. Pin one arch and overlay another to compare their crowns.",
+    "composition": [
+      "A slim left rail leads to the field drawing and staggered index. Hatching describes the opening. The dashed comparison stays at the same span when the visitor chooses another profile.",
+      "Artulo keeps a left navigation rail, splits the opening into a title and a large preview, then arranges the catalog in three offset columns. The guide index sits at the left and setup controls sit on the right. The footer has a wide first column."
+    ],
+    "typography": {
+      "body": "Arial for the field notes and Courier New for specimen numbers.",
+      "display": "Tightly spaced Arial follows the broad proportions of the reference title."
+    },
+    "palette": {
+      "background": "#fafaf8",
+      "surface": "#f1f0ea",
+      "ink": "#171817",
+      "muted": "#555c59",
+      "rule": "#7a827e",
+      "action": "#00695d",
+      "action-ink": "#ffffff"
+    },
+    "materials": [
+      "Ivory drafting paper",
+      "Teal registration dots",
+      "Hatched masonry"
+    ],
+    "useCases": [
+      "Architectural field guides",
+      "Drawing lessons",
+      "Museum study collections"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Arch Cabinet | Six openings"
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css"
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original Arch Cabinet drawings, copy, interactions and host composition",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "app.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/recent-ebs7osa",
+        "license": "MIT",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Original light and dark declaration blocks from styles.css. Reference credits remain in the notice."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Retain the MIT license and notice. The drawings are local SVG and the typography uses system fonts."
+  },
+  "files": [
+    "original/tokens.css",
+    "LICENSE",
+    "index.html",
+    "styles.css",
+    "app.js",
+    "artulo.css",
+    "README.md",
+    "DESIGN.md",
+    "THIRD_PARTY_NOTICES.txt"
+  ]
+}

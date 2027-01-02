@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tessera Care | The swallow floor</title>
+  <meta name="description" content="Reassemble three rotated floor tiles by matching their lines in a fictional conservation survey.">
+  <link rel="stylesheet" href="survey.css">
+  <script defer src="survey.js"></script>
+</head>
+<body>
+  <header id="top"><strong>Tessera Care</strong><span>Conservation studies / 07</span><a href="#record">Site record ↓</a></header>
+  <main>
+    <h1>The swallow floor</h1>
+    <section aria-label="Floor reconstruction">
+      <div class="mosaic" role="group" aria-label="Swallow mosaic with three movable tiles">
+        <button type="button" data-start="3" aria-label="1. Turn wing tile"><span>1</span></button>
+        <button type="button" data-start="1" aria-label="2. Turn tail tile"><span>2</span></button>
+        <button type="button" data-start="2" aria-label="3. Turn reed tile"><span>3</span></button>
+      </div>
+      <div class="instructions">
+        <h2>Reassemble the floor</h2>
+        <p>Turn the three loose tiles until the lines meet.</p>
+        <ol>
+          <li>Wing <span></span></li>
+          <li>Tail <span></span></li>
+          <li>Reed <span></span></li>
+        </ol>
+        <output aria-live="polite" aria-atomic="true"></output>
+        <button type="button" id="reset">Restore survey</button>
+      </div>
+    </section>
+    <article id="record">
+      <h2>Site record</h2>
+      <p><b>East bath, changing room</b>Our fictional excavation places this floor just inside a doorway. A swallow flies above reeds in the direction of the courtyard.</p>
+      <p><b>Evidence in the joints</b>The outer frame survived in order. Three loose squares came back from storage with no orientation marks. The curved outline of the bird and the stems give each one a single fit.</p>
+      <p><b>Reading the drawing</b>Green denotes stone, ochre denotes fired clay. The muted blue field represents glass. The colors in this drawing distinguish materials in the reconstruction.</p>
+    </article>
+  </main>
+  <footer>Digital study, scale unknown <a href="#top">Return to floor ↑</a></footer>
+</body>
+</html>

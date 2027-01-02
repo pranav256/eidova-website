@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "lumen-dark",
+  "title": "Lumen Dark",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Bellmetal",
+    "audience": "Music students comparing the notes in a single bell strike",
+    "purpose": "Explore how five decaying tones combine into a bell sound.",
+    "primaryAction": "Strike a model bell, isolate a partial and compare the waveforms."
+  },
+  "design": {
+    "summary": "A suspended brass bell glows against a dark stage. Five partials fan out from it and can be heard together or one at a time.",
+    "composition": [
+      "Pair the bell with the listening controls and put six tone choices beneath the drawing.",
+      "Show a graph of the first 30 milliseconds with the explanation for the chosen tone. Finish with a short listening exercise.",
+      "Artulo opens with a centred charcoal stage, a wide preview and a bank of actions. The catalog alternates broad featured records with pairs of smaller ones. Setup notes and links sit in a raised footer."
+    ],
+    "typography": {
+      "body": "system-ui,sans-serif",
+      "display": "system-ui,sans-serif"
+    },
+    "palette": {
+      "background": "#fafafa",
+      "ink": "#1c1a13",
+      "surface": "#eee",
+      "muted": "#444",
+      "rule": "#aaa",
+      "action": "#e9b340",
+      "actionInk": "#211b10"
+    },
+    "materials": [
+      "Burnished brass",
+      "Dark listening room",
+      "Wave trace"
+    ],
+    "useCases": [
+      "Music classes",
+      "Acoustics exhibits",
+      "Interactive listening guides"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Bellmetal | Five notes in a single strike"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 837,
+      "sha256": "ed580de07ae482c2610e869e37557b0156a006e1044c637c693e26e88e44849e",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1131,
+      "sha256": "a933d1b43dcf8231562e6053c3a662aad8bc476eb538cf2611b36f62719b56a9",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 521,
+      "sha256": "2db0f33f8b4793bee4f6f51accda3c2aa500516f1174f611599ce4f4a7e6b200",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 4599,
+      "sha256": "7c259f32d4a6e382fc25be6dc9d8674ff796287dd52b2d9b39ef7bae6d6d9c04",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 4300,
+      "sha256": "ec27e04fdf5c3acb4f8fc2d79d6f57b31a10dabf0b186471d673475c031c6c12",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3166,
+      "sha256": "57fe64daf59287220b97d7b6c7ed7ef73069b986bef56f735649e7b5775efdfc",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/LICENSE",
+      "bytes": 1070,
+      "sha256": "5546dea80062ab23224f8f2dcc84792f9a584998763b66f487cf3904ee249777",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 6048,
+      "sha256": "45c5761480a460348390ab7722c75ae4c8ade51733c2d3913e6c5ccfbb40465d",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 4055,
+      "sha256": "59a4eac92eab39b7149962ab375a531a773eebdc243628130daa77a876bf060f",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 2876,
+      "sha256": "31667b59848189bcf40d9a9ce60cb86912e0443a8f1602b68861d2eae0391b4c",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "tokens.css",
+      "bytes": 1294,
+      "sha256": "9e0768a3a78f8eb6fad60cae7367ba496a298fa31021c569922b75d9635db1a9",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original writing, diagrams and code",
+    "license": "MIT for authored work",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "Artulo registry Lumen Dark kit and the matching catalog mode definitions",
+        "license": "MIT",
+        "files": [
+          "original/tokens.css",
+          "tokens.css"
+        ],
+        "notices": [
+          "original/LICENSE"
+        ],
+        "note": "The Lumen Dark HTML kit tokens are retained verbatim in original/tokens.css with the registry MIT terms. Active tokens.css uses the supplied catalog appearances. The instrument, wave plot and local synthesis are original."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "original/LICENSE"
+    ],
+    "redistributionNotes": "Preserve the listed notices with Bellmetal. The illustrations and interaction code are original to this edition."
+  },
+  "revision": "1f939f2ba8052a649b797002819653e48a17cba735cc04c10f2480ab5ac704b4",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 9090,
+    "sha256": "b65b61bb92ab15d26d9a5e2c1f171e5cc0897cda8d716e747b86628087d5ee07",
+    "mimeType": "application/gzip"
+  }
+}

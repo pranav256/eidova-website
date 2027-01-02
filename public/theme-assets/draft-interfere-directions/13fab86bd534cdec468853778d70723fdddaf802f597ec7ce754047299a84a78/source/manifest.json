@@ -1,0 +1,21 @@
+{
+  "schemaVersion":1,"id":"draft-interfere-directions","title":"Relay Direction Study","classification":"website","status":"implemented",
+  "concept":{"name":"Spoke","audience":"Urban cyclists choosing a ride between two transit stops","purpose":"Compare the surfaces, turns and travel times of two fictional rides to the ferry.","primaryAction":"Choose the park path or city streets to redraw the route and read its turns."},
+  "design":{
+    "summary":"A tilted street map pairs a rust route with a compact timetable. A dark strip below the drawing carries the three turns in lime and cream.",
+    "composition":["The station and ferry stay fixed as the route changes.","A single column places both time estimates above the park on phones.","Artulo gives the theme wall a paper border and puts the documentation index beside its reading column."],
+    "typography":{"body":"Inter 400 with a 1.55 line height","display":"Inter 600 at a tight measure","mono":"Tabular Inter numerals for each ride time"},
+    "palette":{"paper":"#f6f4ed","ink":"#242822","route":"#b44128","console":"#222826","lime":"#d6ed84"},
+    "materials":["A pale printed sheet casts a soft shadow across the paper.","Block outlines, tree crowns and river bends give each turn a landmark."],
+    "useCases":["Campus cycling guides","Illustrated neighborhood maps","Walking route comparisons"]
+  },
+  "entrypoint":"index.html","pages":[{"path":"index.html","title":"Two ways to the ferry | Spoke"}],
+  "files":["index.html","route.css","artulo.css","DESIGN.md","SETUP.md","NOTICE.txt","LICENSE","THIRD_PARTY_NOTICES.txt","fonts.css","assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2","licenses/original/LICENSE","licenses/Inter-LICENSE.txt","licenses/lucide-react-LICENSE.txt","licenses/react-LICENSE.txt","licenses/react-dom-LICENSE.txt"],
+  "siteTheme":{"layout":"atlas","css":"artulo.css","fonts":["assets/inter-latin-400-normal.woff2","assets/inter-latin-500-normal.woff2","assets/inter-latin-600-normal.woff2"]},"documentation":{"setup":"SETUP.md","design":"DESIGN.md"},
+  "provenance":{
+    "author":"Artulo contributors, AI-assisted original route guide, map and adapter","license":"MIT","authored":["index.html","route.css","artulo.css","DESIGN.md","SETUP.md","NOTICE.txt"],
+    "upstream":[{"source":"content/artulo/design-templates/draft-interfere-directions","license":"MIT for the kit, Apache-2.0 for the original catalog source","files":["fonts.css"],"notices":["LICENSE","THIRD_PARTY_NOTICES.txt","licenses/original/LICENSE"],"note":"Relay Direction Study supplies paper and console tokens and local Inter. Spoke supplies the original illustration and controls."}],
+    "assets":[{"path":"assets/inter-latin-400-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt", "source": "draft-interfere-directions/assets/inter-latin-400-normal.woff2"},{"path":"assets/inter-latin-500-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt", "source": "draft-interfere-directions/assets/inter-latin-500-normal.woff2"},{"path":"assets/inter-latin-600-normal.woff2","author":"The Inter Project Authors","license":"OFL-1.1","notice":"licenses/Inter-LICENSE.txt", "source": "draft-interfere-directions/assets/inter-latin-600-normal.woff2"}],
+    "retainedNotices":["NOTICE.txt","LICENSE","THIRD_PARTY_NOTICES.txt","licenses/original/LICENSE","licenses/Inter-LICENSE.txt","licenses/lucide-react-LICENSE.txt","licenses/react-LICENSE.txt","licenses/react-dom-LICENSE.txt"],"redistributionNotes":"Retain all notices with the route guide, including the font license and upstream dependency records."
+  }
+}

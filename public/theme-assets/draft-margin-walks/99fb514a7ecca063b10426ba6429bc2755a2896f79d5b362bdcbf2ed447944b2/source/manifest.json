@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-margin-walks",
+  "title": "Artulo Margin Walks",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Footfall Fieldbook",
+    "audience": "Walkers estimating the length of a path without a GPS receiver",
+    "purpose": "Calibrate step length on a measured course, then estimate the distance of a longer walk.",
+    "primaryAction": "Log repeated 20 metre walks and apply the combined step length to a new count."
+  },
+  "design": {
+    "summary": "A printed trail winds through a green margin beside two numbered field exercises. Each logged crossing adds a row to the fieldbook.",
+    "composition": [
+      "An illustrated trail runs through a green margin beside two numbered exercises; logged crossings form a fieldbook beneath the step-count entry.",
+      "Artulo keeps a narrow contents area in a wide margin and alternates catalog images and text across unequal columns, with a notebook rule beneath each entry."
+    ],
+    "typography": {
+      "display": "Inter semibold",
+      "body": "Inter regular",
+      "mono": "Tabular Inter for distances"
+    },
+    "palette": {
+      "background": "#e9e8e1",
+      "surface": "#faf7ed",
+      "foreground": "#25362f",
+      "secondaryText": "#59665b",
+      "accent": "#375b4b",
+      "accentText": "#ffffff",
+      "border": "#88978a",
+      "focus": "#25362f"
+    },
+    "materials": [
+      "Cream notebook stock",
+      "Green contour lines",
+      "Ruled entries"
+    ],
+    "useCases": [
+      "Field work",
+      "Outdoor maths",
+      "Walking instruction"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Footfall Fieldbook · Measure your step"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "NOTICE.txt",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "catalog-themes.json",
+    "artulo.css",
+    "index.html",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/Template-MIT.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "original/tokens.css",
+    "pace.css",
+    "pace.js"
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "NOTICE.txt",
+      "README.md",
+      "artulo.css",
+      "index.html",
+      "pace.css",
+      "pace.js"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/draft-margin-walks",
+        "license": "MIT for the supplied adaptation",
+        "files": [
+          "catalog-themes.json",
+          "original/tokens.css"
+        ],
+        "notices": [
+          "licenses/Template-MIT.txt",
+          "THIRD_PARTY_NOTICES.txt"
+        ]
+      },
+      {
+        "source": "Open Design catalog",
+        "license": "Supplied Open Design terms including modified Apache-2.0 sections 6 and 9",
+        "files": [],
+        "notices": [
+          "licenses/original/LICENSE"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "NOTICE.txt",
+      "licenses/Template-MIT.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Original path, contours and field exercises use the Margin Walks palette and local Inter family. Retain the original notices with the website."
+  }
+}

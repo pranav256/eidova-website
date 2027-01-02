@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Small Motions | Mechanical theatre</title>
+  <meta name="description" content="Turn the cam inside an illustrated wooden theatre and see how an offset axle lifts a miniature balloon.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+<a class="skip" href="#mechanism">Skip to how it works</a><header><a class="brand" href="#top">Small Motions <span>Mechanical toy observatory</span></a><nav aria-label="Exhibit navigation"><a href="#mechanism">Inside the toy</a><a href="#controls">Operate the model</a></nav></header>
+<main id="top"><section class="label"><p class="eyebrow">Mechanical theatre · Exhibit 01</p><h1>Balloon ride</h1><p>Turn the crank to raise the balloon. Change the axle position to see how far the follower travels. This cutaway model shows one moving part at a time.</p><p class="object-note"><b>Object note</b><br>Cam-driven lift · hand-cranked · section view</p></section>
+<figure><svg viewBox="0 0 520 590" role="img" aria-label="A striped balloon rests on a sliding rod which touches a round copper cam"><rect width="520" height="590" fill="#d5ded1"/><circle cx="108" cy="84" r="47" fill="#f6f3e9"/><path d="M0 277L101 162L216 290L402 93L520 235V360H0Z" fill="#81917c"/><path d="M0 222L154 321L340 204L520 278V353H0Z" fill="#385344"/><path d="M0 283Q127 244 241 319Q352 267 520 271V379H0Z" fill="#b4bb94"/>
+<rect y="337" width="520" height="253" fill="#22302e"/><path d="M0 341H520M0 575H520" stroke="#974527" stroke-width="13"/><path d="M0 358H520M0 561H520" stroke="#b4bb94" stroke-width="2"/>
+<g id="follower"><path d="M260 211V385" stroke="#22302e" stroke-width="19"/><path d="M260 211V385" stroke="#f3efdf" stroke-width="12"/><path d="M192 385H328" stroke="#f3efdf" stroke-width="12"/><path d="M226 152L238 208H282L294 152" stroke="#22302e" stroke-width="4" fill="none"/><path d="M177 90C177 -10 343 -10 343 90Q343 137 288 174H232Q177 137 177 90" fill="#f6f3e9" stroke="#22302e" stroke-width="4"/><path d="M260 15Q173 71 238 173H250Q213 70 260 15Q307 70 270 173H282Q347 71 260 15" fill="#974527"/><path d="M231 203H289L281 238H239Z" fill="#974527" stroke="#22302e" stroke-width="4"/></g>
+<g id="cam"><circle id="disc" r="68" fill="#c4784e" stroke="#f3efdf" stroke-width="4"/><path id="spoke" stroke="#22302e" stroke-width="6"/><circle cx="260" cy="475" r="11" fill="#f3efdf" stroke="#22302e" stroke-width="5"/></g><path d="M97 365V423M88 365H106M88 394H106M88 423H106" stroke="#f3efdf" stroke-width="3"/><path id="pointer" d="M115 391L133 383V399Z" fill="#e8ac7c"/></svg><figcaption>Side view · Model shown in section</figcaption></figure>
+ <section class="controls" id="controls" aria-label="Toy controls"><label for="offset">Axle position</label><select id="offset"><option value="0">Centred</option><option value="12">Slight offset</option><option value="24" selected>Full offset</option></select>
+<label for="angle">Crank angle <output></output></label><input type="range" id="angle" min="0" max="359" value="0"><div class="keys"><button id="run">Run</button><button id="turn">Quarter turn</button><button id="reset">Reset</button></div><p id="travel"></p></section>
+ <section id="mechanism"><div><h2>Inside the toy</h2><p>The copper wheel is a cam. Its off-centre axle changes the height of the wheel’s upper edge; a follower bar rests against that edge and carries the balloon upward.</p></div><div><h2>What to compare</h2><p>At the centred setting the wheel rotates without lifting the follower. Move the axle outward and the same turn produces a larger rise. The scale and readout update with the model.</p></div></section></main>
+<noscript>Enable JavaScript to use the interactive controls.</noscript>
+</body>
+</html>

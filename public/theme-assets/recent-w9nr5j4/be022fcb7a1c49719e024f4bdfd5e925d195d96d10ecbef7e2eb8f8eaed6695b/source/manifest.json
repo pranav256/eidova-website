@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-w9nr5j4",
+  "title": "Artulo Binary Practice",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Far Lantern Fieldbook",
+    "audience": "Families making a first evening sky observation",
+    "purpose": "Learn three constellation shapes and keep a nightly observation note.",
+    "primaryAction": "Select a constellation and find its star map"
+  },
+  "design": {
+    "summary": "Three isolated practice charts introduce constellation shapes beside a local observation log. Visibility depends on season and location; the charts do not calculate what is currently visible.",
+    "composition": [
+      "A large practice chart sits beside a numbered list of three constellation patterns.",
+      "A selected target draws its constellation over the chart. Night notes collect below with a weather and time stamp.",
+      "Artulo becomes an observing log with deep-blue bands, a broad night chart and offset mission entries."
+    ],
+    "typography": {
+      "body": "Arial for star names and field notes",
+      "display": "Georgia night-sky heading with pale blue chart labels"
+    },
+    "palette": {
+      "Navy": "#070d1d",
+      "White": "#f5f5f3",
+      "Slate": "#9da3b3",
+      "Line": "#30394e",
+      "Blue": "#8aa8ff"
+    },
+    "materials": [
+      "A plotted star field glows over deep navy.",
+      "Muted metadata preserves dark adaptation while the constellation path remains bright."
+    ],
+    "useCases": [
+      "Astronomy clubs",
+      "Night observation",
+      "Science journals"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Far Lantern Fieldbook | First stars"
+    }
+  ],
+  "files": [
+    "index.html",
+    "artulo.css",
+    "SETUP.md",
+    "DESIGN.md",
+    "LICENSE.txt"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original artwork, site and adapter",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "artulo.css",
+      "SETUP.md",
+      "DESIGN.md",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/recent-w9nr5j4",
+        "license": "MIT",
+        "files": [],
+        "notices": [],
+        "note": "Retained palette and type direction. Original composition, artwork, interactions and writing."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE.txt"
+    ],
+    "redistributionNotes": "Original work under MIT. Keep LICENSE.txt with the package; retained material remains under its own terms."
+  }
+}

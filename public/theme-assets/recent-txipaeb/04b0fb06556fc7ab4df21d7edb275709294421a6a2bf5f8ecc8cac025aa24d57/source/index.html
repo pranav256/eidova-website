@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Whitecap Register | A whale watching field exercise</title>
+  <meta name="description" content="Four sightings at a fictional headland form a short whale survey. A sea view and three identification drawings lead to a register that counts each return.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+<header><strong>Whitecap Register</strong><a href="#log">Visit log</a></header>
+<main><h1>The returning whales</h1><p>Match each tail to a whale in the register.</p>
+<section id="survey" aria-label="Coastal survey"><figure>
+<svg viewBox="0 0 960 330" role="img" aria-labelledby="description"><title id="description">A whale dives off the headland</title>
+<path fill="var(--haze)" d="M0 0H960V330H0Z"/><circle cx="764" cy="83" r="49" fill="var(--salt)"/>
+<path fill="var(--distant)" d="M0 109Q54 103 106 147T221 181L300 201H619L744 159L773 164L862 135L912 149L960 122V237H0Z"/>
+<path fill="var(--cliff)" d="M0 170L78 142L92 157L189 188L215 215H693L843 166L960 155V250H0Z"/>
+<path d="M86 146L90 99H102L109 161L94 157Z" fill="var(--salt)"/><path d="M85 101L96 89L107 101ZM90 106H103V115H90Z" fill="var(--hide)"/>
+<path d="M174 66q12 -6 22 4q10 -11 22 -7M215 45q7 -3 12 3q7 -7 14 -4M838 72q10 -3 16 3q9 -7 15 -4" fill="none" stroke="var(--vein)" stroke-width="2"/>
+<path d="M0 208H960V330H0Z" fill="var(--water)"/>
+<g transform="translate(200 44)"><path d="M252 218C256 171 233 150 178 135Q101 119 62 77L24 31Q89 19 158 35Q240 46 280 98Q312 52 393 34Q456 17 536 28L490 83Q448 127 374 136C330 148 305 172 310 218Z" fill="var(--hide)"/>
+<path d="M45 42Q97 51 143 63T237 116M516 40Q371 62 324 114M271 190L280 115L291 190" stroke="var(--vein)" stroke-width="2.5" fill="none"/><g fill="var(--salt)" class="pattern" hidden><path d="M69 45Q152 40 219 99Q124 110 69 45Z"/><circle cx="149" cy="77" r="13" fill="var(--hide)"/></g><g fill="var(--salt)" class="pattern" hidden><path d="M369 65L396 53L423 104L398 115ZM419 49L446 43L461 82L441 94Z"/></g><g fill="var(--salt)" class="pattern" hidden><path d="M43 38Q107 28 139 48L90 86ZM521 36Q481 30 427 44L471 87Z"/></g></g>
+<path d="M300 261Q354 244 447 253T575 251Q614 250 659 264Q463 254 300 261Z" fill="var(--salt)"/>
+<g fill="none" stroke-width="2" stroke="var(--salt)"><path d="M0 245q15 -4 22 0"/><path d="M143 276q15 -4 37 0"/><path d="M286 307q15 -4 52 0"/><path d="M429 258q15 -4 67 0"/><path d="M572 289q15 -4 22 0"/><path d="M715 320q15 -4 37 0"/><path d="M858 271q15 -4 52 0"/><path d="M80 302q15 -4 67 0"/><path d="M223 253q15 -4 22 0"/><path d="M366 284q15 -4 37 0"/><path d="M509 315q15 -4 52 0"/><path d="M652 266q15 -4 67 0"/><path d="M795 297q15 -4 22 0"/><path d="M17 248q15 -4 37 0"/><path d="M160 279q15 -4 52 0"/><path d="M303 310q15 -4 67 0"/><path d="M446 261q15 -4 22 0"/><path d="M589 292q15 -4 37 0"/><path d="M732 323q15 -4 52 0"/><path d="M875 274q15 -4 67 0"/><path d="M97 305q15 -4 22 0"/><path d="M240 256q15 -4 37 0"/><path d="M383 287q15 -4 52 0"/><path d="M526 318q15 -4 67 0"/><path d="M669 269q15 -4 22 0"/><path d="M812 300q15 -4 37 0"/><path d="M34 251q15 -4 52 0"/><path d="M177 282q15 -4 67 0"/><path d="M320 313q15 -4 22 0"/><path d="M463 264q15 -4 37 0"/></g>
+<path d="M316 275Q358 263 440 278T607 272M399 293H514M551 283H641M254 266H361" fill="none" stroke-width="2" stroke="var(--vein)"/></svg>
+<figcaption><span id="number">Sighting 1 of 4</span><span id="location">North Point</span></figcaption></figure>
+<div class="compare"><div><h2>Who surfaced?</h2><p id="clue"></p></div><div class="cards" role="group" aria-label="Choose a whale"><button><svg aria-hidden="true" viewBox="0 0 560 230"><path d="M252 218C256 171 233 150 178 135Q101 119 62 77L24 31Q89 19 158 35Q240 46 280 98Q312 52 393 34Q456 17 536 28L490 83Q448 127 374 136C330 148 305 172 310 218Z" fill="var(--hide)"/>
+<path d="M45 42Q97 51 143 63T237 116M516 40Q371 62 324 114M271 190L280 115L291 190" stroke="var(--vein)" stroke-width="2.5" fill="none"/><g fill="var(--salt)"><path d="M69 45Q152 40 219 99Q124 110 69 45Z"/><circle cx="149" cy="77" r="13" fill="var(--hide)"/></g></svg><b>Cove</b><span>Left oval</span></button>
+<button><svg aria-hidden="true" viewBox="0 0 560 230"><path d="M252 218C256 171 233 150 178 135Q101 119 62 77L24 31Q89 19 158 35Q240 46 280 98Q312 52 393 34Q456 17 536 28L490 83Q448 127 374 136C330 148 305 172 310 218Z" fill="var(--hide)"/>
+<path d="M45 42Q97 51 143 63T237 116M516 40Q371 62 324 114M271 190L280 115L291 190" stroke="var(--vein)" stroke-width="2.5" fill="none"/><g fill="var(--salt)"><path d="M369 65L396 53L423 104L398 115ZM419 49L446 43L461 82L441 94Z"/></g></svg><b>Reed</b><span>Right bars</span></button>
+<button><svg aria-hidden="true" viewBox="0 0 560 230"><path d="M252 218C256 171 233 150 178 135Q101 119 62 77L24 31Q89 19 158 35Q240 46 280 98Q312 52 393 34Q456 17 536 28L490 83Q448 127 374 136C330 148 305 172 310 218Z" fill="var(--hide)"/>
+<path d="M45 42Q97 51 143 63T237 116M516 40Q371 62 324 114M271 190L280 115L291 190" stroke="var(--vein)" stroke-width="2.5" fill="none"/><g fill="var(--salt)"><path d="M43 38Q107 28 139 48L90 86ZM521 36Q481 30 427 44L471 87Z"/></g></svg><b>Snowcap</b><span>White tips</span></button></div></div>
+<div class="decision"><p role="status" id="feedback">Choose a whale to compare.</p><button id="record" disabled>Check match</button></div></section>
+<section id="log"><div><h2>Visit log</h2><p id="summary">No sightings recorded yet.</p><button id="again" hidden>New survey</button></div><ol><li>Cove <b>0</b></li><li>Reed <b>0</b></li><li>Snowcap <b>0</b></li></ol></section>
+<article><h2>Reading a fluke</h2><div><p>The two lobes of a whale’s tail are called flukes. The pale patches underneath can help observers recognise a returning humpback.</p><p>This practice survey uses three invented whales. Watch for a second visit by one of them.</p></div></article></main><footer><a href="#top">Back to the headland</a></footer>
+</body>
+</html>

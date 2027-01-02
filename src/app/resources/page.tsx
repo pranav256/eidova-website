@@ -74,7 +74,7 @@ export default async function ResourcesPage({ searchParams }: { searchParams: Pr
               <summary>Details</summary>
               <p className="resource-original-description">{entry.description}</p>
               <p>Start with <code>{entry.entrypoint}</code></p>
-              <p className="resource-uri">MCP resource: <code>design://eidova/{entry.kind}/{entry.id}</code></p>
+              <p className="resource-uri">MCP resource: <code>design://artulo/{entry.kind}/{entry.id}</code></p>
               <EntryDownload entry={entry} />
               {alternates.length > 0 && <div className="resource-source-options">
                 <p>This preview is shared by {alternates.length + 1} source packages. Each keeps its original instructions and license.</p>

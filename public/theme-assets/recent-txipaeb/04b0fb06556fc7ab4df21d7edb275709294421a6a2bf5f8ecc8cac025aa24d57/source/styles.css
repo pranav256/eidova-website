@@ -1,0 +1,30 @@
+/* Hallmark | Whitecap Register | A whale watching field exercise */
+/* A centred serif title introduces a wide illustrated sea view. */
+:root {
+  color-scheme:light; --paper:#fbfbfa; --ink:#111211; --panel:#ffffff; --sub:#4d5954; --rule:#a6b1aa; --action:#153d34; --on:#fbfbfa;
+  --type:Arial,Helvetica,sans-serif; --display:Georgia,serif; --mono:"Courier New",monospace;
+  --water:#c5d9d3;--haze:#eff2ec;--hide:#182f30;--vein:#456367;--salt:#fbfbfa;--cliff:#93aea7;--distant:#b3c9c1;--muted:#777b77;--line:#dedfdb;
+}
+@media(prefers-color-scheme:dark) { :root { color-scheme:dark; --paper:#142321; --ink:#fbfbfa; --panel:#1a2f2b; --sub:#bbcfc9; --rule:#809891; --action:#c5d9d3; --on:#111211; } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0 auto; background:var(--paper); color:var(--ink); font:1rem/1.55 var(--type); overflow-wrap:anywhere }
+[hidden] { display:none !important }
+svg { display:block; max-width:100% }
+h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset { margin:0 }
+h1,h2,h3 { font-family:var(--display); font-weight:500; line-height:1.09; text-wrap:balance; min-width:0; overflow-wrap:break-word }
+fieldset { padding:0; border:0; min-width:0 }
+legend { padding:0 }
+button,input,select,textarea { color:inherit; font:inherit; max-width:100%; min-width:0; accent-color:var(--action) }
+a,button,input,select,summary { min-height:2.8rem; cursor:pointer }
+a { display:inline-flex; align-items:center; color:inherit; text-underline-offset:.24em }
+button,select { background:var(--panel); border:.075rem solid var(--sub); padding:.55rem .95rem }
+button:enabled:hover,select:hover { outline:.08rem solid var(--ink); outline-offset:.1rem }
+button:enabled:active { transform:translateY(.06rem) }
+button:disabled { cursor:default; color:var(--sub); background:var(--paper); border-style:dashed }
+:focus-visible { outline:.18rem solid var(--ink); outline-offset:.23rem }
+body {max-width:96rem;padding:0 6%}header,footer,figcaption,.decision,li {display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}header {padding:1rem 0;border-bottom:.07rem solid var(--rule)}header strong {letter-spacing:-.035em;font-size:1.1rem}h1 {margin:2.5rem auto .75rem;text-align:center;font-size:clamp(3rem,7vw,5.5rem);letter-spacing:-.055em}main>p {text-align:center;margin-bottom:2rem;color:var(--sub);font-size:1.12rem}
+figure {background:var(--water);color:var(--hide);overflow:hidden}figure svg {width:100%}figcaption {padding:.85rem 1.5rem;font:1rem var(--mono);gap:.5rem}h2 {font-size:clamp(2rem,3.6vw,3.5rem);letter-spacing:-.045em}.compare,#log,article {display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);gap:3rem;padding:2.25rem 0;align-items:start}.compare {align-items:center}.compare p,#log p,article p+p {margin-top:.85rem}.cards {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}
+.cards button {padding:.75rem .5rem;display:grid;justify-items:center;background:var(--panel);color:var(--ink);border:.07rem solid var(--rule)}
+.cards svg {background:var(--water);max-width:11rem;padding:.4rem;width:100%}.cards b {font:1.4rem Georgia,serif;margin:.5rem 0 .2rem}.cards span {font-size:.95rem;color:var(--sub)}.cards [aria-pressed=true] {box-shadow:inset 0 0 0 .18rem var(--action)}.cards [aria-pressed=true] b {text-decoration:underline;text-underline-offset:.2em}.decision,#log,article,footer {border-top:.07rem solid var(--rule)}.decision {padding:1.1rem 0;min-height:5.15rem}.decision p {flex:1}#record:enabled,#again {color:var(--on);background:var(--action);padding:.65rem 1.4rem}#again {margin-top:1rem}ol {padding:0;list-style:none}li {font-size:1.25rem;padding:.55rem 0;border-bottom:.07rem solid var(--rule)}li b {font:1.25rem var(--mono)}article p {max-width:62ch}footer {padding:1rem 0}
+@media(max-width:50rem){body {padding:0 4%}header {padding:.6rem 0}.compare,#log,article {grid-template-columns:minmax(0,1fr);gap:1.2rem;padding:1.5rem 0}h1 {margin:1.5rem 0 .6rem;font-size:clamp(2.4rem,9vw,3.75rem)}main>p {margin-bottom:1.25rem;font-size:1rem}figure svg {width:138%;max-width:none;margin:0 -19%}figcaption {font-size:.85rem;padding:.75rem .65rem}.cards {gap:.4rem}.cards button {padding:.5rem .15rem}.cards b {font-size:1.05rem}.cards span {font-size:.85rem}.cards svg {padding:.2rem}.decision {display:grid;grid-template-columns:minmax(0,1fr);gap:.75rem}.decision p {min-height:3rem}}

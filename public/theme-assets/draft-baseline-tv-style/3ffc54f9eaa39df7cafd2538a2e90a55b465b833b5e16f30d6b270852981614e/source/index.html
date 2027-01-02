@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="baseline-tv-style" data-mode="dark">
+<head>
+  <title>Slow Motion Cup | Finish camera</title>
+  <meta name="description" content="Step through the final seconds of two illustrated snail races. Check the first crossing and calculate the winning margin in frames.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><strong>Slow Motion Cup</strong><a href="#camera">Finish camera</a><a href="#guide">Race rules</a><button id="light" aria-pressed="false">Day screen</button></header>
+  <main>
+    <section id="camera">
+      <div class="bar"><h1>Who crossed first?</h1><label>Heat <select><option>Orchard sprint</option><option>Garden final</option></select></label></div>
+      <p class="intro">Step through the film and pick the winning snail.</p>
+      <figure>
+        <svg viewBox="0 0 960 305" role="img" aria-labelledby="track-title">
+          <title id="track-title">Two snails approach the finish</title>
+          <defs>
+            <pattern id="ticks" width="40" height="145" patternUnits="userSpaceOnUse"><path d="M2 0V12" stroke="var(--line)" stroke-width="3"/></pattern>
+            <g id="runner" stroke="var(--bg)" stroke-width="3">
+              <path d="M-187 0Q-168-12-125-16L-53-19L-47-54Q-21-88-1-53Q3-38-14-32L-9-8Q-23 8-187 0" fill="var(--snail)"/>
+              <path d="M-39-60L-47-82M-21-62L-16-86" stroke="var(--snail)" stroke-width="5"/><circle cx="-47" cy="-82" r="6" fill="var(--snail)"/><circle cx="-16" cy="-86" r="6" fill="var(--snail)"/>
+              <path d="M-153-14C-193-96-75-132-55-43L-57-14Z" fill="currentColor"/>
+              <path d="M-75-17C-35-70-123-121-144-55C-155-6-71-4-92-58C-106-83-136-56-117-42" stroke-width="6" fill="none"/>
+            </g>
+          </defs>
+          <path fill="url(#ticks)" d="M0 0H960V305H0Z"/><path d="M0 145H960M0 290H960" stroke="var(--line)" stroke-width="2"/>
+          <path d="M650 0V305" stroke="var(--finish)" stroke-width="5"/>
+          <g font-size="32" fill="currentColor"><text x="26" y="82">Moss</text><text x="26" y="229">Fig</text></g>
+          <use id="moss" href="#runner" y="123"/><use id="fig" href="#runner" y="268"/>
+        </svg>
+        <figcaption><button id="prev">Back</button><label>Frame <output id="frame" for="scrub"></output></label><input id="scrub" type="range" min="0" max="20" value="9" aria-label="Film frame" data-action="Choose frame"><button id="next">Forward</button></figcaption>
+      </figure>
+      <div id="judge"><h2>Your call</h2><button data-action>Moss</button><button data-action>Fig</button><p role="status"></p></div>
+    </section>
+    <section id="guide"><h2>Race rules</h2><p>The camera takes ten frames each second. Watch the front of each snail’s head. The first to touch the yellow line wins.</p><a href="#camera">Review the film</a></section>
+  </main>
+</body>
+</html>

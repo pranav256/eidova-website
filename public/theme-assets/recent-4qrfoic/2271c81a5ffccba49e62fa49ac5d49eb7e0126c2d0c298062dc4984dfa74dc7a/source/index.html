@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cloud Atlas · Window collection</title>
+  <meta name="description" content="Explore three illustrated flights, set the light in the cabin window and download a picture for your travel journal.">
+  <link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header><strong>Cloud Atlas</strong><a href="#notes">Flight notes</a></header>
+  <main>
+    <section class="cabin" aria-labelledby="title">
+      <div class="intro"><p>Window collection / 01–03</p><h1 id="title">Choose a window view</h1><p>Explore three flights.</p></div>
+      <figure>
+        <div class="frame">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 510" role="img" aria-labelledby="scene-name">
+            <title id="scene-name">The chalk islands at noon</title>
+            <defs>
+              <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#598bc5"/><stop offset=".6" stop-color="#ecdeca"/><stop offset="1" stop-color="#f7b790"/></linearGradient>
+              <linearGradient id="sea" x2=".5" y2="1"><stop stop-color="#89c6c5"/><stop offset="1" stop-color="#336890"/></linearGradient>
+              <linearGradient id="wing" x2="0" y2="1"><stop stop-color="#faf2f1"/><stop offset="1" stop-color="#9696af"/></linearGradient>
+              <g id="cloud" fill="#fffaf4"><path d="M0 20Q19-2 52 8Q68-30 120 2Q164-8 189 21Z"/><path d="M25 30H158L90 35Z"/></g>
+            </defs>
+            <rect width="360" height="510" fill="url(#sky)"/>
+            <g id="stars" fill="#fff8ea" opacity="0"><circle cx="77" cy="95" r="2"/><circle cx="113" cy="57" r="1.5"/><circle cx="301" cy="154" r="2"/><circle cx="176" cy="126" r="1.8"/><circle cx="231" cy="32" r="2"/><circle cx="99" cy="158" r="1.7"/></g>
+            <circle id="sun" cx="233" cy="119" r="43" fill="#fff7d1"/>
+            <g id="land">
+              <g>
+                <path fill="url(#sea)" d="M0 219H360V510H0Z"/>
+                <g fill="#bce6d7"><path d="M0 261Q137 213 194 271T0 309ZM246 351Q301 337 360 278V386Q222 409 246 351ZM0 450Q43 473 122 414T243 431Q248 470 94 496H0Z"/></g>
+                <path fill="#e6d7b4" d="M0 270Q127 224 167 269T0 299ZM270 352Q346 328 360 306V369Q244 400 270 352ZM46 464Q170 375 217 430T46 464Z"/>
+                <path fill="#628265" d="M0 277Q114 243 148 270T0 294ZM289 356 360 325V359L306 372ZM78 459Q168 401 203 429T78 459Z"/>
+                <path d="M206 302 300 245M24 350 109 328M234 477 331 424" stroke="#ffffec" stroke-width="2" opacity=".8"/>
+              </g>
+              <g display="none">
+                <path d="M0 282 58 200 125 262 186 147 302 273 360 196V510H0Z" fill="#8491b7"/>
+                <path d="M125 262 186 147 228 192 204 189 188 214 172 192ZM0 275 58 200 91 231 55 222 54 246Z" fill="#fff9ec"/>
+                <path d="M0 330 108 262 187 350 280 218 360 283V510H0Z" fill="#59567e"/>
+                <path d="M0 420 68 328 231 418 314 314 360 358V510H0Z" fill="#343d61"/>
+                <path d="M59 511 189 390 173 452 338 366 247 510Z" fill="#e3e3ef"/>
+              </g>
+              <g display="none">
+                <rect y="231" width="360" height="279" fill="#d18b6c"/>
+                <path d="M0 310Q98 207 225 280L127 312Q228 292 360 250V510H0Z" fill="#f1c68d"/>
+                <path d="M0 321Q87 261 203 276Q96 310 81 367Q193 272 360 302V510H0Z" fill="#bc654d"/>
+                <path d="M-15 487Q111 341 311 366Q235 396 220 510H0ZM218 510Q238 401 365 375V510Z" fill="#efad73"/>
+                <path d="M53 491Q120 401 286 373M224 490Q261 437 363 398" fill="none" stroke="#95473d" stroke-width="4"/>
+              </g>
+            </g>
+            <g id="mist" opacity=".76"><use href="#cloud" x="-65" y="171"/><use href="#cloud" transform="translate(193 211) scale(.61)"/><use href="#cloud" transform="translate(310 140) scale(.8)"/></g>
+            <path d="M360 328 89 290 46 232 59 288 63 310 360 426Z" fill="url(#wing)"/>
+            <path d="M46 232 59 288 63 310 85 298 62 237Z" fill="#5553b5"/>
+            <path d="M91 301 360 380M311 352 289 398M247 335 228 374M198 327 176 353" fill="none" stroke="#6e718d"/>
+            <path d="M101 295 360 336" stroke="#fff" stroke-width="4"/>
+          </svg>
+        </div>
+        <figcaption role="status">01 / The chalk islands · Noon</figcaption>
+      </figure>
+      <div class="panel" hidden>
+        <label for="flight">Flight</label>
+        <select id="flight"><option>The chalk islands</option><option>The high pass</option><option>The copper dunes</option></select>
+        <label for="time">Time of day <output for="time">Noon</output></label>
+        <input type="range" min="0" max="2" value="0" id="time">
+        <a id="download" download="window.svg">Download view <span aria-hidden="true">↓</span></a>
+        <small>Save the illustration without the window frame.</small>
+      </div>
+      <noscript>Enable JavaScript to change flights or save your picture.</noscript>
+    </section>
+    <section id="notes"><h2>Flight notes</h2><ol>
+      <li><h3>The chalk islands</h3><p>The pale rings are shoals. Look for a white wake crossing the deeper channel between the islands.</p></li>
+      <li><h3>The high pass</h3><p>Follow the snow line from the peaks down to the fork of the glacier below the wing.</p></li>
+      <li><h3>The copper dunes</h3><p>At sunset each ridge casts a long shadow. The nearest two almost meet beneath the wing tip.</p></li>
+    </ol></section>
+  </main>
+  <footer>Three imaginary flights <a href="#top">Back to the window</a></footer>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>One Cushion | Billiards geometry</title>
+  <meta name="description" content="Practise reading a billiards rebound on three tables. Set a contact point and reveal the reflected path.">
+  <link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="club.css"><script defer src="practice.js"></script>
+</head>
+<body>
+  <header><a href="#table" class="logo"><span aria-hidden="true">1</span>One Cushion</a>
+    <nav aria-label="Club"><a href="#tables">Table index</a><a href="#method">How it works</a></nav>
+    <output id="record">0 of 3 solved</output>
+  </header>
+  <main>
+    <section id="table" aria-labelledby="title">
+      <div class="caption"><h1 id="title">Bank practice</h1><p class="intro">Aim at the top cushion to reach the striped ring.</p></div>
+      <figure>
+        <svg viewBox="0 0 960 342" role="img" aria-labelledby="route">
+          <title id="route">A billiards table with a ball, a cushion mark and a target</title>
+          <defs>
+            <linearGradient id="cloth" x2="0" y2="1"><stop stop-color="var(--edge)"/><stop offset=".6" stop-color="var(--felt)"/><stop offset="1" stop-color="var(--edge)"/></linearGradient>
+            <radialGradient id="ivory" cx=".35" cy=".25" r=".8"><stop stop-color="var(--white)"/><stop offset=".6" stop-color="var(--white)"/><stop offset="1" stop-color="var(--muted)"/></radialGradient>
+            <pattern id="diamonds" width="88" height="18" patternUnits="userSpaceOnUse" x="40"><path d="M38 9L44 3L50 9L44 15Z" fill="var(--white)"/></pattern>
+            <pattern id="stripe" width="8" height="8" patternTransform="rotate(45)" patternUnits="userSpaceOnUse"><path d="M2 0V8" stroke="var(--gold)" stroke-width="4"/></pattern>
+          </defs>
+          <rect x="4" y="4" width="952" height="334" rx="42" fill="var(--rail)" stroke="var(--muted)" stroke-width="2"/>
+          <rect x="24" y="28" width="912" height="283" rx="24" fill="url(#cloth)" stroke="var(--rim)" stroke-width="10"/>
+          <path d="M40 50H920M40 270H920" class="guide"/>
+          <path fill="url(#diamonds)" d="M40 2H920V18H40ZM40 324H920V342H40Z"/>
+          <circle cx="480" cy="161" r="77" class="guide"/><path d="M480 52V291" class="guide"/>
+          <path d="M40 160H920" stroke="var(--line)" stroke-width="2" stroke-dasharray="2 14"/>
+          <g id="target"><circle r="27" fill="url(#stripe)" stroke="var(--gold)" stroke-width="4"/><circle r="15" fill="var(--edge)" stroke="var(--gold)" stroke-width="3"/></g>
+          <path id="incoming"/><path id="return"/>
+          <g id="contact"><path d="M-15 34L0 52L15 34Z" fill="var(--gold)"/><circle cy="50" r="5" fill="var(--white)"/></g>
+          <g id="ball"><ellipse rx="19" ry="14" cx="5" cy="9" opacity=".45"/><circle r="17" fill="url(#ivory)"/></g>
+        </svg>
+        <figcaption><span id="position"></span><span id="destination"></span></figcaption>
+      </figure>
+      <div class="play">
+        <div class="slider"><label for="aim">Top cushion</label><output id="mark" for="aim">35</output><input data-action="Set cushion mark" id="aim" type="range" min="20" max="55" value="35"></div>
+        <button data-action id="check">Check my aim</button><button data-action id="next">Next table</button>
+      </div>
+      <p id="result" role="status"></p>
+      <noscript>Enable JavaScript to check a rebound. The geometry is explained below.</noscript>
+    </section>
+    <section id="tables"><h2>Table index</h2>
+      <div class="list" role="group" aria-label="Select a table">
+        <button aria-pressed="true">01. Across the felt<span>Open</span></button>
+        <button aria-pressed="false">02. Back to the left<span>Open</span></button>
+        <button aria-pressed="false">03. Long return<span>Open</span></button>
+      </div>
+    </section>
+    <section id="method"><h2>Read the return</h2><div><p>Both marks are on the same line. Imagine a mirror along the far cushion. A straight line to the reflected ring crosses the cushion halfway between the ball and the ring.</p><p>The rail runs from 0 on the left to 100 on the right. A return within two marks of the centre counts. This ideal table ignores spin, friction and cushion compression.</p><a href="#table">Try the midpoint</a></div></section>
+  </main>
+  <footer><button id="reset">Clear solved tables</button><a href="#table">Return to practice</a></footer>
+</body>
+</html>

@@ -1,0 +1,28 @@
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+body { margin:0; overflow-wrap:anywhere }
+h1,h2,h3,p,figure,dl,dd { margin:0 }
+a,button,select,input,summary { min-height:2.75rem; color:inherit; font:inherit; cursor:pointer; text-underline-offset:.24em }
+a { display:inline-flex; align-items:center }
+button:disabled { cursor:default }
+:focus-visible { outline:.1875rem solid currentColor; outline-offset:.24rem }
+svg { display:block; max-width:100% }
+body { background:var(--rsn-bg); color:var(--rsn-ink); font:1rem/1.5 Inter,ui-sans-serif,sans-serif }
+header,main { margin:auto; width:min(90%,76rem) }
+header,.step { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:.6rem }
+header { padding:1rem 0; border-bottom:0.0625rem solid var(--rsn-edge) }
+strong { font-size:1.55rem; letter-spacing:-.065em }
+h1 { font-size:clamp(3rem,10vw,10rem); letter-spacing:-.08em; line-height:1; font-weight:500; margin:.3em 0 }
+section { display:grid; grid-template-columns:5fr 6fr; align-items:center; gap:8%; padding:2rem 6%; background:var(--rsn-panel); border-radius:2rem }
+svg { width:100%; border-radius:50%; background:var(--rsn-recess); box-shadow:0 .4rem 1rem var(--rsn-shadow) }
+text { fill:currentColor; text-anchor:middle; dominant-baseline:central; font-size:.85rem; font-weight:500 }
+label { display:grid; grid-template-columns:max-content minmax(0,1fr); gap:1rem; align-items:center; font-size:.95rem }
+input { width:100%; accent-color:var(--rsn-accent) }
+h2 { font-weight:500; font-size:clamp(2rem,4.8vw,4rem); letter-spacing:-.06em }
+#crop { color:var(--rsn-accent); font-size:1.4rem; margin-bottom:.6rem }
+.step { justify-content:start; margin-top:1.4rem }
+button { background:var(--rsn-selected); border:0.0625rem solid var(--rsn-edge); border-radius:2rem; padding:.75rem 1.1rem }
+button:last-child { background:var(--rsn-accent); color:var(--rsn-on) }
+article { padding:4rem 0; max-width:52ch }
+article a { margin-top:1rem }
+@media(max-width:46rem){ section { grid-template-columns:minmax(0,1fr); gap:1rem; padding:1.2rem } .dial { width:min(100%,19rem); margin:auto } button { flex:1; padding:.5rem; font-size:.93rem } }

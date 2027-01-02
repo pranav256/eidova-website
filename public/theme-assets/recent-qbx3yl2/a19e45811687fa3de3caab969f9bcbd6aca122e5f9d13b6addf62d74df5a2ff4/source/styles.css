@@ -1,0 +1,46 @@
+/* Hallmark · Open Sketch · maths workbench · one bright string explains the figure. */
+/* The worked example sits close to the sliders at both sizes. */
+:root { --serif:Georgia,serif; --mono:'Courier New',monospace; --sun:#fff4b3; --night:#102c96; --board:#194ddd; --ghost:#ffffff54; --empty:transparent }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:auto; max-width:90rem; padding:0 5%; background:var(--bg); color:var(--fg); font-size:1.1rem; line-height:1.5 }
+header,footer { display:flex; align-items:center; justify-content:space-between; padding-block:1rem; border-bottom:.08rem solid var(--ghost); gap:1rem }
+a,summary,button { display:inline-flex; align-items:center; min-height:3rem; color:inherit; cursor:pointer; text-underline-offset:.3rem }
+a:hover,summary:hover,button:hover { text-decoration:underline; text-decoration-thickness:.12em }
+:focus-visible { outline:.18rem solid var(--sun); outline-offset:.24rem }
+main { display:grid; grid-template-columns:minmax(0,4fr) minmax(0,6fr); gap:2rem 5%; align-items:center; padding-block:clamp(1.5rem,4vw,3.5rem) }
+h1,h2,p,figure { margin:0 }
+h1,h2,#equation { font:400 clamp(3rem,6.6vw,6rem)/.99 var(--serif); letter-spacing:-.06em; text-wrap:balance; overflow-wrap:break-word; min-width:0 }
+.intro { align-self:end }
+#intro { margin-top:1rem; max-width:24rem }
+figure { grid-area:1/2/3/3; text-align:center }
+svg { width:100%; max-width:42rem; display:block; margin:auto; stroke:var(--accent); fill:none }
+.rim { fill:var(--board); stroke:var(--ghost) }
+#strings { stroke-width:1.3; opacity:.76 }
+#ticks { stroke-width:2 }
+#numbers { fill:var(--fg); stroke:none; font:1.15rem var(--mono); text-anchor:middle; dominant-baseline:central }
+#string,#end { stroke:var(--sun); stroke-width:4 }
+#begin { fill:var(--sun); stroke:none }
+figcaption { font-size:1rem; text-wrap:balance }
+figcaption span { color:var(--sun) }
+form { display:grid; align-self:start; gap:.4rem }
+label { display:flex; align-items:center; justify-content:space-between; gap:1rem }
+output { font:600 1.35rem var(--mono); color:var(--sun) }
+input,select,button { font:inherit; width:100%; margin:0 0 .4rem; min-height:2.85rem; accent-color:var(--sun); cursor:pointer }
+select { background:var(--board); padding:.4rem .75rem; border:.08rem solid var(--accent); color:inherit; border-radius:.25rem }
+.answer { border-top:.08rem solid var(--ghost); margin-block:.15rem .8rem; padding-top:1rem }
+#equation { font-size:clamp(2rem,4vw,3.5rem); margin-bottom:.45rem; color:var(--sun) }
+button { justify-content:center; color:var(--night); background:var(--fg); border:0; border-radius:.25rem }
+button:active { transform:translateY(.1rem) }
+section { display:grid; grid-template-columns:minmax(0,4fr) minmax(0,6fr); gap:1.5rem 5%; grid-column:1/-1; margin-top:2rem; padding-top:2rem; border-top:.08rem solid var(--ghost) }
+h2 { font-size:clamp(2.3rem,4vw,4rem) }
+section p { max-width:52ch; margin-bottom:.8rem }
+summary { display:list-item; padding:.6rem 0; color:var(--sun) }
+footer { border-bottom:none; border-top:.08rem solid var(--line) }
+@media(prefers-color-scheme:dark) { :root { --bg:#0d2271; --board:#112d90 } }
+@media(max-width:48rem) {
+  header { font-size:.96rem }
+  main,section { grid-template-columns:minmax(0,1fr); gap:1.35rem }
+  figure { grid-area:auto; max-width:30rem; justify-self:center; width:100% }
+  h1 { font-size:clamp(2.75rem,11vw,4rem) }
+}

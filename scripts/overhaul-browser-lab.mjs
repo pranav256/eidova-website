@@ -242,7 +242,7 @@ if (config.expectedCandidateIdentity) {
   servedIdentity = { ...buildCurrency, indexRevision: index.revision, qualification: expected.qualification };
 }
 else servedIdentity = buildCurrency;
-const receipt = { schemaVersion: 1, label, origin, marker: 'eidova-agent-6-' + Date.now(), startedAt: new Date().toISOString(),
+const receipt = { schemaVersion: 1, label, origin, marker: 'artulo-agent-6-' + Date.now(), startedAt: new Date().toISOString(),
   source: { head: git('rev-parse', 'HEAD'), workingStatus: git('status', '--short'), buildKind: process.env.OVERHAUL_BUILD_KIND || 'development',
     buildQualification: process.env.OVERHAUL_BUILD_QUALIFICATION || 'Development server; no production build or frozen-source identity established.' },
   runtime: { node: process.version, browserExecutable: browserLaunchOptions().executablePath || browserLaunchOptions().channel },
@@ -253,7 +253,7 @@ const receipt = { schemaVersion: 1, label, origin, marker: 'eidova-agent-6-' + D
   hostBefore: host(), loads: [], interactions: [], failures: [] };
 await writeFile(resolve(output, 'started.json'), JSON.stringify(receipt, null, 2) + '\n', 'utf8');
 const launchOptions = browserLaunchOptions();
-const browser = await chromium.launch({ ...launchOptions, args: [...(launchOptions.args ?? []), '--eidova-lab-marker=' + receipt.marker] });
+const browser = await chromium.launch({ ...launchOptions, args: [...(launchOptions.args ?? []), '--artulo-lab-marker=' + receipt.marker] });
 receipt.runtime.browserVersion = browser.version();
 try {
   for (const profile of profiles) for (let repetition = 1; repetition <= repetitions; repetition++) {

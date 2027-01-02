@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "linear-quality",
+  "title": "Linear Quality",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Parallel Six",
+    "audience": "Programming students seeing parallel comparisons for the first time",
+    "purpose": "Trace the path of six numbers through a sorting network and see which neighbours trade places.",
+    "primaryAction": "Step through the six comparison rounds"
+  },
+  "design": {
+    "summary": "Six vertical lanes plot a stable sorting network. Violet crossings record swaps and a highlighted row shows the current order at a glance.",
+    "composition": [
+      "Number editor",
+      "Trace of simultaneous swaps",
+      "Round controls",
+      "Comparison log"
+    ],
+    "typography": {
+      "body": "Inter,Geist,system-ui,sans-serif",
+      "display": "Inter,Geist,system-ui,sans-serif"
+    },
+    "palette": {
+      "paper": "oklch(0.975 0.0024 286.07)",
+      "ink": "oklch(0.23 0.0024 286.07)",
+      "surface": "oklch(1 0.0024 286.07)",
+      "rule": "oklch(0.8 0.0024 286.07)",
+      "muted": "oklch(0.5 0.0024 286.07)",
+      "action": "oklch(0.5966 0.167 278.56)",
+      "on": "oklch(1 0 0)"
+    },
+    "materials": [
+      "Graphite panel",
+      "Violet crossings",
+      "Thin connector lines"
+    ],
+    "useCases": [
+      "Sorting networks",
+      "Algorithm lessons",
+      "Parallel comparisons"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Parallel Six | Sorting networks"
+    }
+  ],
+  "files": [
+    "index.html",
+    "styles.css",
+    "script.js",
+    "artulo.css",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE.txt",
+    "NOTICE.txt",
+    "REGISTRY.txt"
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "LICENSE.txt",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Marvin Kaunda, Linear Quality component registry. Adapted the palette, type stacks and corner radii.",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "REGISTRY.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "REGISTRY.txt",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Retain LICENSE.txt, REGISTRY.txt, NOTICE.txt with the source and its assets."
+  }
+}

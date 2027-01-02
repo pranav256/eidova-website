@@ -1,0 +1,59 @@
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] { --site-background:#fffaeb;--site-ink:#1f1f1f;--site-surface:#fff0c2;--site-muted:#3d3d3d;--site-action:#fa520f;--site-action-ink:#1f1f1f;--site-rule:#806727;
+  --site-font:Arial,sans-serif;--site-display:var(--site-font);--site-gutter:clamp(1rem,4vw,4rem);--site-section-gap:2.5rem;
+  --background:var(--site-background);--foreground:var(--site-ink);--card:var(--site-surface);--card-foreground:var(--site-ink);
+  --primary:var(--site-action);--primary-foreground:var(--site-action-ink);--action:var(--primary);--action-foreground:var(--primary-foreground);
+  --secondary:var(--card);--secondary-foreground:var(--foreground);--muted:var(--card);--muted-foreground:var(--site-muted);
+  --accent:var(--card);--accent-foreground:var(--foreground);--border:var(--site-rule);--input:var(--card);--ring:var(--foreground);
+  --popover:var(--card);--popover-foreground:var(--foreground);--font-sans:var(--site-font);--font-display:var(--site-display);
+}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'][data-appearance='dark'] { --site-background:#20190e;--site-ink:#fffaeb;--site-surface:#3a2e19;--site-muted:#e8cc90;--site-action:#fa520f;--site-action-ink:#141008;--site-rule:#a17e46; }
+@media(prefers-color-scheme:dark){.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'][data-appearance='system'] { --site-background:#20190e;--site-ink:#fffaeb;--site-surface:#3a2e19;--site-muted:#e8cc90;--site-action:#fa520f;--site-action-ink:#141008;--site-rule:#a17e46; }}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] .site-theme-main {width:100%;min-width:0;grid-template-columns:minmax(0,1fr)}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] :is(.site-theme-button,.od-button,.migration-link) {white-space:normal;min-height:2.75rem;height:auto}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] :is(.site-theme-footer a,.site-theme-catalog-link,.migration-reading a){display:inline-flex;align-items:center;min-height:2.75rem}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] .site-theme-button:not([aria-pressed=true]):hover{color:var(--foreground);background:var(--accent)}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] .site-theme-control-actions{flex-wrap:wrap;gap:.75rem}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] .site-theme-controls :is(input,select){min-width:0;max-width:100%}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] :focus-visible{outline:.1875rem solid var(--site-ink);outline-offset:.125rem}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] {--radius:0rem;--lsp-gutter:0rem}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] .site-theme-header{border-bottom:.5rem solid var(--primary)}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] .site-theme-controls{display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;padding-block:1rem}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] :is(.site-theme-button,.od-button,.migration-link,.connect-link){border-radius:0}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] .site-theme-hero h1{font:400 clamp(2.7rem,6vw,6.25rem)/1 var(--site-font);letter-spacing:-.055em}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] .home-hero{grid-template-columns:minmax(0,3fr) minmax(0,2fr);min-height:0;padding-block:1rem}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] .home-hero .theme-wall{margin:0;min-height:0;height:22rem;overflow:clip;background:var(--secondary)}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] .home-stats{background:var(--primary);color:var(--primary-foreground);padding:1rem}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] .home-stats dt{color:inherit}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] .site-theme-footer{background:var(--secondary);border-top:.75rem solid var(--primary)}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] .footer-top{grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] .footer-statement{grid-column:1/-1;font-size:2rem;max-width:none}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] .docs-navigation{position:static;align-self:start;border:.0625rem solid var(--border);padding:1rem}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] .migration-playground{grid-template-columns:repeat(auto-fit,minmax(min(100%,28rem),1fr))}
+@media(min-width:65rem){
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai']:is([data-page='resources'],[data-page='catalog'],[data-page='themes'],[data-page='setup']) .site-theme-main:has(>.site-theme-hero){grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);align-items:start}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] .docs-layout{grid-template-columns:minmax(13rem,1fr) minmax(0,3fr);gap:3rem}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] .site-theme-secondary{grid-column:1/-1}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] [aria-label='Theme catalog']>ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'][data-page='catalog'] .site-theme-hero h1{font-size:3rem}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] .resource-list>li{display:grid;grid-template-columns:minmax(0,1fr) 10rem}
+}
+@media(max-width:48rem){
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] .site-theme-header .header-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem;padding-block:.75rem;min-height:0}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] .header-inner :is(.desktop-navigation,.header-actions){display:none}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] .header-inner .mobile-menu{display:block;margin-left:auto}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] .mobile-menu summary{display:flex;align-items:center;justify-content:center;min-height:2.75rem;padding-inline:1rem;width:fit-content;margin-left:auto;background:var(--site-surface);border:.0625rem solid var(--site-rule);cursor:pointer}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] .mobile-menu[open]{flex-basis:100%}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] .mobile-menu[open] nav{position:static;display:grid;gap:.25rem;margin:.5rem 0 0;width:100%;padding:.5rem}
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'] :is(.site-theme-footer .footer-top,.site-theme-main .home-hero){grid-template-columns:minmax(0,1fr)}
+}
+
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'][data-page='detail'] > .site-theme-main { grid-template-columns:minmax(0,1fr); align-items:start; row-gap:clamp(1.25rem,2.5vw,2.5rem) }
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'][data-page='detail'] > .site-theme-main:has(> .site-theme-secondary) > .site-theme-hero { padding:1rem 0 1.25rem; background:transparent; color:var(--site-ink); border-bottom:.125rem solid var(--site-action) }
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'][data-page='detail'] > .site-theme-main:has(> .site-theme-secondary) > .site-theme-hero p { color:var(--site-ink) }
+.site-theme-frame[data-site-theme='draft-baseline-mistral-ai'][data-page='detail'] > .site-theme-main:has(> .site-theme-secondary) > .site-theme-secondary { padding:1rem; background:var(--site-surface); border-top:.125rem solid var(--site-action) }
+@media (min-width:52rem) {
+  .site-theme-frame[data-site-theme='draft-baseline-mistral-ai'][data-page='detail'] > .site-theme-main:has(> .site-theme-secondary) { grid-template-columns:minmax(0,1.55fr) minmax(18rem,.8fr); column-gap:clamp(1.5rem,3vw,3rem) }
+  .site-theme-frame[data-site-theme='draft-baseline-mistral-ai'][data-page='detail'] > .site-theme-main:has(> .site-theme-secondary) > .site-theme-hero { grid-column:1 / -1; grid-row:1 }
+  .site-theme-frame[data-site-theme='draft-baseline-mistral-ai'][data-page='detail'] > .site-theme-main:has(> .site-theme-secondary) > .site-theme-primary { grid-column:1; grid-row:2; min-width:0 }
+  .site-theme-frame[data-site-theme='draft-baseline-mistral-ai'][data-page='detail'] > .site-theme-main:has(> .site-theme-secondary) > .site-theme-secondary { grid-column:2; grid-row:2; min-width:0; align-self:start }
+}

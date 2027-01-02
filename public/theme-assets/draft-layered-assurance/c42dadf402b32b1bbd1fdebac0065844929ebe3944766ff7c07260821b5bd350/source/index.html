@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seven Plies | Skateboard workshop</title>
+  <meta name="description" content="Fit seven maple veneers to a skateboard grain map and preview the pressed deck.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header><strong><i aria-hidden="true"></i>Seven Plies</strong><a href="#grain">About the grain</a></header>
+  <main>
+    <section class="workshop">
+      <div class="intro"><h1>Build a skate deck</h1><p>Turn each layer to match the grain map. Then press the deck.</p></div>
+      <figure>
+        <svg viewBox="0 0 540 528" role="img" aria-label="Seven separated skateboard veneers">
+          <defs>
+            <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="skewX(-32) scale(1 .65)"><path d="M0 28V0H28" fill="none" stroke="var(--edge)"/></pattern>
+            <pattern id="long" width="98" height="22" patternUnits="userSpaceOnUse"><path d="M0 7Q20 0 49 7T98 7M0 14Q28 9 49 14T98 14" stroke="var(--wood)" opacity=".44" fill="none"/></pattern>
+            <pattern id="cross" href="#long" patternTransform="rotate(90)"/>
+            <rect id="shape" x="-213" y="-45" width="426" height="90" rx="45"/>
+            <g id="mount"><circle cx="-13" cy="-15" r="3"/><circle cx="13" cy="-15" r="3"/><circle cx="-13" cy="15" r="3"/><circle cx="13" cy="15" r="3"/></g>
+          </defs>
+          <path d="M0 355L375 212L540 309V395L166 521L0 454Z" fill="url(#grid)"/>
+          <g id="layers"></g>
+        </svg>
+        <figcaption><span>Maple / seven layers</span><span id="view">Separated</span></figcaption>
+      </figure>
+      <div class="editor">
+        <div class="heading"><h2>Grain map</h2><output></output></div>
+        <div class="labels"><span>Layer</span><span>Turn grain</span><span>Target</span></div>
+        <ol></ol>
+        <div class="actions"><button id="press">Press deck</button><button id="reset">Start over</button></div>
+        <p role="status"></p>
+      </div>
+    </section>
+    <section id="grain"><h2>Why alternate?</h2><p>A ply is a thin sheet of wood. Long grain runs from nose to tail. Cross grain runs from one edge to the other. This sample uses two cross plies to help the deck resist splitting along its length.</p><p>The dots mark the mounting holes for the wheel assemblies. The colours help you follow each sheet as the press closes.</p></section>
+  </main>
+</body>
+</html>

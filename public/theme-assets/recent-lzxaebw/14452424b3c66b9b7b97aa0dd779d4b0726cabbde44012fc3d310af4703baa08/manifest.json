@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-lzxaebw",
+  "title": "Artulo Meterbook",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Sand Logic",
+    "audience": "Puzzle solvers and maths clubs",
+    "purpose": "Measure exactly nine minutes using four-minute and seven-minute sandglasses.",
+    "primaryAction": "Turn the glasses and advance to the next empty glass."
+  },
+  "design": {
+    "summary": "Two cut-glass silhouettes hold amber sand beside a large elapsed time. Turn the hourglasses and advance to the next empty glass.",
+    "composition": [
+      "The timer occupies the left column. A ruled history beneath the glasses records every turn and jump, including unsuccessful attempts.",
+      "The host has a narrow navigation rail on the right and a bold timer-like heading. Two compact toolbar rows precede a ledger with full-width rules. Docs and setup pair a broad reading pane with a right-hand index."
+    ],
+    "typography": {
+      "body": "Arial carries the instructions. Courier New prints each recorded move.",
+      "display": "Large monospaced minutes keep the clock steady."
+    },
+    "palette": {
+      "background": "#ffffff",
+      "surface": "#f5f5f5",
+      "ink": "#141414",
+      "muted": "#515151",
+      "rule": "#757575",
+      "action": "#2a2a2a",
+      "action-ink": "#ffffff"
+    },
+    "materials": [
+      "Charcoal slate",
+      "Amber sand",
+      "Monospaced log"
+    ],
+    "useCases": [
+      "Maths clubs",
+      "Logic exercises",
+      "Science centres"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Sand Logic | Nine minutes"
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css"
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original Sand Logic graphics, interaction, writing and website adapter",
+    "license": "Apache-2.0",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "app.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/recent-lzxaebw",
+        "license": "Apache-2.0",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Reference declarations from styles.css preserved separately. The active sheet names accessible companion colours."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep all licenses, font notices and attribution. The original drawings are embedded locally."
+  },
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 777,
+      "sha256": "0718166db9be86a94db6eff211733bec379724b1f455014812d1203000791dcc",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 10764,
+      "sha256": "b7520dbb665dc98d8da3f9fc7557a119cdc170fbab2f60c45a11bd96df99c6a9",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 543,
+      "sha256": "8430244df7231d4a4db875c039860d3191488716d59ac7d2e766ae499ea033d2",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 620,
+      "sha256": "b08674bafd92f5cfe33c4391188cf335775f77bda7f9a635b05e00e9c7120375",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "app.js",
+      "bytes": 2047,
+      "sha256": "90370df27f0d900fcfc36decc69e295d338f4a1b6ff0b7b48c130d604b15b66e",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 3121,
+      "sha256": "81c6beafd188be77918228e49448462091f5203d92508e7afe48dd7f861a40a3",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 1936,
+      "sha256": "d4a428bf7491138a05ca8f5d2d83b837f2c74da1608be79c94ac50be84114faf",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3011,
+      "sha256": "3ee97c9373c130ae286ea032265c75903f545586839f4ad85950a3e4e9a863b5",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 675,
+      "sha256": "10fd1e8cb8d3daf9ae1116d629c1cce07914699dcc8d2c0fa43933d26b8617c3",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 3303,
+      "sha256": "b9e52cd8c7c90f0fa4282e53ecd5369057f251aa96595731e71d220747611fd8",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "revision": "14452424b3c66b9b7b97aa0dd779d4b0726cabbde44012fc3d310af4703baa08",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 9420,
+    "sha256": "c4c5d527975e9a0e4c9348bf1e1921dbb45431e60164d5fe4e22908332f26cae",
+    "mimeType": "application/gzip"
+  }
+}

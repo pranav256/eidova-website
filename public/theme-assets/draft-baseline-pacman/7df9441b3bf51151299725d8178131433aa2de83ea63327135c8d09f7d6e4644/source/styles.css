@@ -1,0 +1,62 @@
+/* Blackout Nine | Circuit notebook */
+:root {
+  color-scheme:light; --paper:#fff7d6; --ink:#050505; --panel:#ffffff; --sub:#50482d; --rule:#968543; --action:#17218a; --on:#ffffff;
+  --type:Inter,Arial,sans-serif; --display:"Arial Black",system-ui,sans-serif; --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+  --board:#050505;--track:#2338ff;--lamp:#ffcc00;--ring:#fff7d6;--pad:#101014;
+}
+@media(prefers-color-scheme:dark) { :root { color-scheme:dark; --paper:#050505; --ink:#fff7d6; --panel:#101014; --sub:#f6e79c; --rule:#756c49; --action:#ffcc00; --on:#050505; } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0 auto; background:var(--paper); color:var(--ink); font:1rem/1.55 var(--type); overflow-wrap:anywhere }
+[hidden] { display:none !important }
+svg { display:block; max-width:100% }
+h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset { margin:0 }
+h1,h2,h3 { font-family:var(--display); font-weight:500; line-height:1.09; text-wrap:balance; min-width:0; overflow-wrap:break-word }
+fieldset { padding:0; border:0; min-width:0 }
+legend { padding:0 }
+button,input,select,textarea { color:inherit; font:inherit; max-width:100%; min-width:0; accent-color:var(--action) }
+a,button,input,select,summary { min-height:2.8rem; cursor:pointer }
+a { display:inline-flex; align-items:center; color:inherit; text-underline-offset:.24em }
+button,select { background:var(--panel); border:.075rem solid var(--sub); padding:.55rem .95rem }
+button:enabled:hover,select:hover { outline:.08rem solid var(--ink); outline-offset:.1rem }
+button:enabled:active { transform:translateY(.06rem) }
+button:disabled { cursor:default; color:var(--sub); background:var(--paper); border-style:dashed }
+:focus-visible { outline:.18rem solid var(--ink); outline-offset:.23rem }
+body {max-width:96rem;padding:0 4%}
+header,footer {display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1.25rem 0}
+header b {font-family:var(--display);font-weight:900}
+.skip {position:absolute;left:1rem;top:-10rem;background:var(--paper);padding:.5rem;z-index:2}
+.skip:focus {top:1rem}
+#cabinet {background:var(--board);color:var(--ring);border-radius:2rem;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) minmax(0,1fr);align-items:start;gap:2rem;padding:clamp(1.25rem,3vw,3rem)}
+#cabinet>* {min-width:0}
+h1 {color:var(--lamp);font-weight:900;font-size:clamp(2.5rem,4.5vw,5rem);letter-spacing:-.055em;line-height:1.03}
+.eyebrow {font-size:.8rem;letter-spacing:.08em;font-weight:600}
+.intro p {margin:1.2rem 0}
+.intro label {display:block;margin-bottom:.5rem;font-weight:600}
+#case {width:100%;background:var(--pad);color:var(--ring);border-color:var(--ring)}
+.instrument {border:.4rem double var(--track);border-radius:1.4rem;padding:1rem}
+.wiring {display:grid;grid-template-columns:1fr .7fr 1fr .7fr 1fr;align-items:center;text-align:center;font:1rem var(--mono);color:var(--lamp);padding:1rem 0 2rem;gap:.25rem}
+.wiring strong {grid-column:3;grid-row:1 / 3;border:.15rem solid var(--lamp);padding:1rem .3rem;font-size:2rem}
+.wiring span:last-child {grid-row:2;grid-column:1}
+.wire {color:var(--ring)}
+table {width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;table-layout:fixed}
+caption {text-align:left;font-size:.85rem;margin-bottom:.8rem}
+th,td {text-align:center;padding:.65rem .15rem;border-bottom:.075rem solid var(--ring)}
+thead th {font-size:.8rem;font-weight:500}
+tbody td {font:1.2rem var(--mono);color:var(--lamp)}
+.probe {padding-top:1.2rem;font-weight:600}
+form,fieldset {display:grid;gap:.65rem}
+fieldset {margin-bottom:1rem}
+legend {font-weight:600;margin-bottom:.65rem}
+fieldset label {display:flex;align-items:center;gap:.65rem;min-height:2.8rem;cursor:pointer}
+input[type=radio] {width:1.2rem;height:1.2rem;min-height:0;flex-shrink:0;accent-color:var(--lamp)}
+button {background:var(--pad);color:var(--ring);border:.1rem solid var(--ring);border-radius:2rem;font-weight:600}
+button[type=submit] {background:var(--lamp);color:var(--board);border-color:var(--lamp)}
+#cabinet :focus-visible,#cabinet button:enabled:hover {outline-color:var(--ring)}
+#feedback {color:var(--ink);padding:1rem;border:.0625rem solid var(--lamp);background:var(--paper);margin-top:.5rem;min-height:7rem}
+#guide {display:grid;grid-template-columns:1fr 1fr 1fr;gap:2rem;padding-block:3rem;border-bottom:.08rem solid var(--rule)}
+h2 {font-size:1.6rem;font-weight:700;margin-top:.75rem}
+h3 {font:600 1.1rem var(--type);margin-bottom:.6rem}
+footer {font-size:.85rem}
+@media(max-width:68rem){#cabinet {grid-template-columns:1fr 1fr}.intro {grid-column:1 / -1}.intro h1 {font-size:3.5rem}.intro p {max-width:45rem}}
+@media(max-width:42rem){#cabinet,#guide {grid-template-columns:minmax(0,1fr);gap:1.5rem}#cabinet {padding:1rem;border-radius:1rem}.intro h1 {font-size:clamp(2.4rem,10vw,3.5rem)}.instrument {padding:.75rem}#guide {padding-block:2rem}#feedback {min-height:0}}

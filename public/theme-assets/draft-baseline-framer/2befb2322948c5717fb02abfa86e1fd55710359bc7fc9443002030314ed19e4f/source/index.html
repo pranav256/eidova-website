@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Screen Pair | Moiré studies</title>
+  <meta name="description" content="A black optical bench holds two superimposed line screens. Turning the upper layer brings out broad bands of light and dark, with a scale reading in drawing units.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+<header><strong>Screen Pair</strong><a href="#method">Optics notes</a></header><main>
+<section id="bench"><div class="lead"><h1>Turn a screen</h1><p>Change the angle to spread the bands apart.</p><div role="status"><span>Band spacing</span><strong id="distance"></strong></div></div>
+<figure><svg viewBox="0 0 720 440" aria-labelledby="label" role="img"><title id="label">Overlapping line screens</title>
+<defs><pattern id="lower" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="6" height="12" fill="var(--line)"/></pattern><pattern id="upper" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="6" height="12" fill="var(--line)"/></pattern></defs>
+<rect width="720" height="440" fill="url(#lower)"/><rect id="layer" width="720" height="440" fill="url(#upper)"/></svg>
+<figcaption>Screen width 720 units</figcaption></figure>
+<div id="controls">
+  <div class="range"><label for="angle">Angle</label><output id="degrees" for="angle"></output><input id="angle" type="range" value="8" min="0" max="60"></div>
+  <div class="range"><label for="space">Line spacing</label><output id="pitch" for="space"></output><input id="space" type="range" value="12" min="8" max="30"></div>
+  <button id="lift">Lift screen</button><button id="reset">Reset</button>
+</div></section>
+<article id="method"><h2>Why bands appear</h2><p>Where the white lines overlap, more black shows through. Where the lines fill the gaps in the other screen, the field looks brighter.</p><p>These broad bands are called moiré. The reading gives the distance between bands for two screens with equal spacing. At zero degrees the lines coincide.</p></article></main><footer><a href="#top">Screen controls</a></footer>
+</body>
+</html>

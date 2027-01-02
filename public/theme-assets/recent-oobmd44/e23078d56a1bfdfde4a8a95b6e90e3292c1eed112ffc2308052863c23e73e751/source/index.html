@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Repeat Unit · Stripe reference</title>
+  <meta name="description" content="Make a repeating stripe pattern, preview it at different angles and save a stylesheet for your website.">
+  <link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header><a href="#top" class="mark"><svg width="33" height="32" viewBox="0 0 33 32" aria-hidden="true"><path fill="currentColor" d="M9 0H15L6 32H0ZM18 0H24L15 32H9ZM27 0H33L24 32H18Z"/></svg>Repeat Unit</a><nav aria-label="Reference"><a href="#pattern">Editor</a><a href="#apply">How to use</a></nav></header>
+  <main>
+    <section id="pattern">
+      <div class="title"><p>Pattern reference / 01</p><h1>Make a stripe pattern</h1></div>
+      <figure><div class="print" role="img" aria-label="Green and black diagonal lines"><div class="disc"></div></div><figcaption>Flat repeat <span>Round inset shows the reverse angle</span></figcaption></figure>
+      <div class="editor">
+        <form hidden>
+          <p>Adjust the preview.</p>
+          <label for="angle">Angle <output for="angle">45°</output></label><input id="angle" type="range" min="0" max="180" step="5" value="45">
+          <label for="width">Width <output for="width">16 px</output></label><input id="width" type="range" min="4" max="48" value="16">
+          <label for="ink">Colour</label><select id="ink"><option value="#63ff77">Lime</option><option value="#80d5ff">Pool blue</option><option value="#ff9575">Coral</option></select>
+          <div class="actions"><a id="save" download="stripes.css">Download stylesheet</a><button type="reset">Reset pattern</button></div>
+        </form>
+        <noscript>The starting pattern and its source are below. Enable JavaScript to edit it.</noscript>
+      </div>
+    </section>
+    <section class="source"><h2>Live rule</h2><pre><code>.stripes {
+  background-image: repeating-linear-gradient(45deg, #63ff77 0 16px, #151719 16px 32px);
+}</code></pre></section>
+    <section id="apply"><h2>How to use it</h2><div>
+      <details open><summary>Apply the pattern</summary><p>Save the stylesheet beside your page. Add this line inside the document head, then give the element you want to decorate the class <code>stripes</code>.</p><pre><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;stripes.css&quot;&gt;</code></pre></details>
+      <details><summary>Change the repeat</summary><p>The width is one band. A green band and a dark band each use that width, so setting 12 pixels gives a 24 pixel repeat. The angle turns the whole pattern.</p></details>
+      <details><summary>Keep text readable</summary><p>Use a solid background beneath words and controls. The round inset is a comparison on this page. Your file contains the flat repeat that surrounds it.</p></details>
+    </div></section>
+  </main>
+  <footer>Repeat Unit / Browser patterns <a href="#top">Return to editor</a></footer>
+</body>
+</html>

@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-after-hours-pass",
+  "title": "Artulo After Hours Pass",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Night Circuit",
+    "audience": "Visitors planning an open evening at Fellbank Observatory",
+    "purpose": "Compare six activities across three hours and take a personal itinerary to the observatory.",
+    "primaryAction": "Pick a stop for each hour and save a pass with times and meeting points."
+  },
+  "design": {
+    "summary": "A rotating star dial and a bank of hourly choices sit inside a sage ticket machine. A paper slip turns the selections into a take-away route.",
+    "composition": [
+      "The illustrated dial responds to the hour being edited beside it.",
+      "A perforated itinerary follows the programme, with the meeting place alongside each activity.",
+      "Artulo pairs its introduction with a paper panel above a wide catalog and places supporting details beside longer reading."
+    ],
+    "typography": {
+      "body": "Local Inter regular and medium for times and labels",
+      "display": "Inter semibold with close spacing"
+    },
+    "palette": {
+      "sage": "#daddd3",
+      "ink": "#242b25",
+      "controls": "#323d2b",
+      "paper": "#f0eedc",
+      "sky": "#15211c"
+    },
+    "materials": [
+      "Moulded sage casing",
+      "Perforated paper",
+      "Illustrated rotating sky disc"
+    ],
+    "useCases": [
+      "Museum late openings",
+      "Observatory open evenings",
+      "Festival schedule planners"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Night Circuit | Fellbank Observatory"
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original event programme, illustration and adapter",
+    "license": "MIT for authored work. Inter is distributed under OFL-1.1. Retained sources keep their original terms.",
+    "authored": [
+      "index.html",
+      "script.js",
+      "styles.css",
+      "artulo.css",
+      "SETUP.md",
+      "DESIGN.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/draft-after-hours-pass",
+        "license": "MIT for the After Hours Pass kit. Original catalog license retained.",
+        "files": [
+          "tokens.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "licenses/After-Hours-MIT.txt",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/original/LICENSE"
+        ],
+        "note": "The token sheet extracts the light and dark declarations from theme-lab/kit/after-hours-pass.css."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-after-hours-pass/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-after-hours-pass/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-after-hours-pass/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/After-Hours-MIT.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Keep the font license and all retained template notices with this package. React and Lucide notices cover the upstream preview dependencies."
+  },
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 1190,
+      "sha256": "77c9898c5de8baa6406154309a4401610b6a0d17f7a891c04a1eb73a3340104f",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1218,
+      "sha256": "e7134900a1d162c2f01f8006d5a2b2bd8ec7ccde4feb86f6d2a00535b07a56d2",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 589,
+      "sha256": "b1d1f8f34615a8cf257c56bf52ee87b86f671ab3e866880ab5c9f6089c044bcc",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "SETUP.md",
+      "bytes": 1156,
+      "sha256": "0711dadcdd0434b560cb4e15615c5fd0a037e1ee923595f12a08fdc4104ff117",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 568,
+      "sha256": "5eb205d7fca0488e31dd0707f4f8d7425057fb90d4bada6c4dc4a44d07a5b0d5",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 5886,
+      "sha256": "7e79d8960fd3b07cf4140ba0f3b187b91bc1e7cbfc046a168c35e5b1726773a3",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "assets/inter-latin-400-normal.woff2",
+      "bytes": 23664,
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-500-normal.woff2",
+      "bytes": 24272,
+      "sha256": "f3779f1efccc4bdcdf9c0a02ab95bf6bd092ed09c48c08cedc725889edd1d19f",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-600-normal.woff2",
+      "bytes": 24452,
+      "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "fonts.css",
+      "bytes": 578,
+      "sha256": "2291d6113784959a00f858197dd0ee1b8de147e7396f8507f59385c746576a18",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 5858,
+      "sha256": "1de3b58dd04914bf5e8138d4e7b5fe886a13a8740f07ea2ae1843bc2ecff4151",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/After-Hours-MIT.txt",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/Inter-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/lucide-react-LICENSE.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-dom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 4289,
+      "sha256": "a04043b17947e4e07a636f244b091752b43ec42a70c04d3bafe9e78e74933291",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 1544,
+      "sha256": "40a9d2f9c47c954c1c1dc63c9b6efe066624309f07dcbe666274ea6aa8cf3a6a",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 4844,
+      "sha256": "943ca852a87160b82bc35ec4867febc6dd3ace6d603da59852b7d8f07745ffbd",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "tokens.css",
+      "bytes": 1418,
+      "sha256": "68de60b63d2adc85323a5d9706567c1e621b6e2ff8e1efcc223622c4894362fe",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "revision": "94dd2da24029ffe77587d5a54643e164ee3b4cab746c0159c41f1da4919d84a9",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 91876,
+    "sha256": "df63dc72940cb65b9c60da15ceda4113628065ef8b39cb4d0f47e94ca5851ad7",
+    "mimeType": "application/gzip"
+  }
+}

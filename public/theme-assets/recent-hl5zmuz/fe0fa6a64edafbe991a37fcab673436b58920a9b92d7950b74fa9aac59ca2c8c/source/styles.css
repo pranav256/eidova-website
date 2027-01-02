@@ -1,0 +1,17 @@
+:root{--paper:#f0ede5;--ink:#17191b;--blue:#4e7bff;--pen:#254fb9;--mono:'Courier New',monospace}
+*{box-sizing:border-box}body{margin:auto;padding:0 clamp(1rem,5.5vw,6rem);max-width:97rem;color:var(--ink);background:var(--paper);font:1.1rem/1.6 Arial,sans-serif;overflow-wrap:anywhere}
+header,footer,nav,figcaption,.actions{display:flex;align-items:center;justify-content:space-between;gap:1rem 2rem;flex-wrap:wrap}
+header,footer{padding:1.5rem 0}header span{font:italic 1.8rem Georgia,serif}a{color:inherit;text-underline-offset:.28rem}
+h1,h2,h3,figure,p,fieldset{margin:0}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:.98;letter-spacing:-.065em}h1{font-size:clamp(3.5rem,7.5vw,7rem);max-width:8ch}h2{font-size:clamp(2.25rem,4.5vw,5rem)}h3{font-size:1.15rem}p{max-width:38ch;margin-top:1rem}
+.sheet{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:center;gap:1rem;padding:2rem 0 3rem;border-top:.08rem solid}
+svg{display:block;width:100%;height:auto}figcaption,legend,footer{font:1rem/1.4 var(--mono)}figcaption{gap:.5rem 1rem;padding-top:.5rem}
+form,#notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.5rem;border-block:.0625rem solid;padding:2rem 0}
+fieldset{min-width:0;display:flex;flex-wrap:wrap;gap:.6rem;border:0;padding:0}legend{display:block;margin-bottom:1.25rem;padding:0;color:var(--pen)}
+label{display:flex;align-items:center;gap:.45rem;min-height:2.75rem;cursor:pointer;padding:.45rem .65rem;border:.0625rem solid;border-radius:50% 47% 54% 45% / 52% 61% 42% 55%}
+input{margin:0;accent-color:var(--pen);width:1rem;height:1rem}label:has(:checked){box-shadow:0 0 0 .125rem var(--blue);background:var(--ink);color:var(--paper)}
+.actions{grid-column:1/-1;justify-content:end}button,#save{font:inherit;cursor:pointer;padding:.75rem 1.25rem;border:0;color:inherit;background:none;text-decoration:underline;text-underline-offset:.25em}#save{color:var(--paper);background:var(--pen);border-radius:.15rem}
+#notes{padding-block:4rem;border-top:0}:focus-visible,label:has(:focus-visible){outline:.2rem solid var(--pen);outline-offset:.25rem}button:hover,#save:hover,label:hover{text-decoration-thickness:.14em}
+@media(max-width:65rem){form{gap:1.5rem}fieldset{align-content:start}}
+@media(max-width:47rem){.sheet,form,#notes{grid-template-columns:minmax(0,1fr)}h1{max-width:none;font-size:clamp(2.7rem,10vw,4.75rem)}.sheet{padding:1.5rem 0}#notes{gap:1.5rem;padding-block:2.5rem}.actions,nav{gap:1rem}.actions{justify-content:start}legend{margin-bottom:.7rem}}
+nav a,footer a{display:inline-flex;align-items:center;min-height:44px}
+nav a,footer a{display:inline-flex;align-items:center;min-height:44px}

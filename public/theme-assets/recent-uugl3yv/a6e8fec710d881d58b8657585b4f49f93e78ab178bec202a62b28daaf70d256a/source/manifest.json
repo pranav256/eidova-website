@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-uugl3yv",
+  "title": "Artulo Everyday Folio",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Interval",
+    "audience": "Puzzle readers and theatre clubs",
+    "purpose": "Match three umbrellas to their owners using notes left at a theatre cloakroom.",
+    "primaryAction": "Read the note and select a numbered umbrella."
+  },
+  "design": {
+    "summary": "A playbill headline and handwritten-style quoted clue face three cobalt and black umbrellas. The returns book records each successful match.",
+    "composition": [
+      "A theatre masthead opens above the current claim.",
+      "Illustrated tickets stand in one row above the returns book.",
+      "Artulo centres the opening copy over a short gallery and staggers the middle entry in each row of three."
+    ],
+    "typography": {
+      "body": "Arial and Helvetica",
+      "display": "Georgia with Times New Roman fallback"
+    },
+    "palette": {
+      "ground": "#fcfcfb",
+      "surface": "#f1f1ef",
+      "ink": "#111111",
+      "muted": "#555553",
+      "rule": "#a2a3a2",
+      "action": "#1547e5",
+      "actionInk": "#ffffff"
+    },
+    "materials": [
+      "White paper",
+      "Cobalt ink",
+      "Dotted canopies"
+    ],
+    "useCases": [
+      "Deduction puzzles",
+      "Theatre games",
+      "Reading practice"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Interval | The theatre cloakroom"
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "app.js",
+    "artulo.css",
+    "index.html",
+    "style.css",
+    "tokens.css"
+  ],
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted original site, artwork and structural adapter)",
+    "license": "MIT for original work. Retained files use MIT.",
+    "authored": [
+      "DESIGN.md",
+      "README.md",
+      "app.js",
+      "artulo.css",
+      "index.html",
+      "style.css"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/recent-uugl3yv",
+        "license": "MIT",
+        "files": [
+          "tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "The original palette and type declarations from styles.css are retained as a reference in tokens.css. The active design uses relative lengths."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep all supplied license files and notices. Artwork is original. The original palette and type declarations from styles.css are retained as a reference in tokens.css. The active design uses relative lengths."
+  }
+}

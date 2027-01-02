@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Porchlight | A field guide to moths</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header><strong>Porchlight</strong><a href="#key">Wing markings</a><button id="practice" type="button">Test yourself</button></header>
+  <main>
+    <section id="plate" aria-label="Illustrated field guide">
+      <h1>Three moths of eastern North America</h1>
+      <figure data-species="io">
+        <svg viewBox="0 0 800 405" role="img" aria-labelledby="drawing">
+          <title id="drawing">Yellow wings with dark blue eyespots on each hindwing.</title>
+          <defs>
+            <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#ffdf82"/><stop offset="1" stop-color="#e69438"/></linearGradient>
+            <linearGradient id="green" x2=".4" y2="1"><stop stop-color="#cce59a"/><stop offset="1" stop-color="#72b784"/></linearGradient>
+            <pattern id="scales" width="7" height="6" patternUnits="userSpaceOnUse"><path d="M0 5 3 2l3 3" stroke="#602f23" stroke-width="1" opacity=".25" fill="none"/></pattern>
+            <g id="io-wing">
+              <path fill="#cc6440" d="M-6 205C60 135 204 168 246 259 204 373 65 392 10 298Z"/>
+              <path fill="url(#gold)" d="M0 215Q103 118 241 240C196 356 64 374 8 276Z"/>
+              <circle cx="127" cy="258" r="58" fill="#ffc367"/><circle cx="127" cy="258" r="46" fill="#242638"/><circle cx="127" cy="258" r="30" fill="#50678d"/><circle cx="127" cy="257" r="17" fill="#162035"/><path d="M106 261q11-17 39-13l-15 7 4 7-10-6Z" fill="#fff"/>
+              <path fill="url(#gold)" d="M4 149Q126 32 315 44C357 100 305 235 239 251Q131 164 0 218Z"/>
+              <path fill="#b85338" d="M84 96Q111 145 126 202L95 143 70 105Zm73-27 53 64 77 58 4-14-64-51-47-65Z"/>
+              <path d="M8 160Q129 26 312 46 379 153 238 249 121 171 8 221Z" fill="url(#scales)"/>
+              <path d="M22 162Q132 75 311 56M179 135q49 87 66 101M215 157l68 57" fill="none" stroke="#914522" stroke-width="3" opacity=".55"/>
+              <path fill="#7b422b" d="M113 116q38-26 41 7t-41-7Z"/><ellipse cx="135" cy="121" rx="9" ry="5" fill="#fcf0bf"/>
+            </g>
+            <g id="luna-wing">
+              <path fill="url(#green)" d="M0 174Q115 136 225 210C178 299 125 283 134 329Q137 359 100 400 122 352 88 302 15 300 0 248Z"/>
+              <path fill="url(#green)" d="M0 147C124 48 300 21 348 59Q316 72 287 140L240 222Q137 196 5 224Z"/>
+              <path fill="#9c4b65" d="M0 142C154 20 334 27 348 59 288 50 126 71 0 162Z"/>
+              <path fill="none" stroke="#447963" stroke-width="3" d="m6 159 222-57 69 10M42 154l176 59M227 103l31 83M15 215l110 34-14 44"/>
+              <g fill="#f2c66c" stroke="#643b53" stroke-width="6"><ellipse cx="169" cy="128" rx="23" ry="16"/><ellipse cx="106" cy="242" rx="26" ry="18"/></g>
+              <path d="M154 125q22-15 29 3l-17 7Zm-64 116q21-13 32-2l-18 11Z" fill="#f8f5df"/>
+            </g>
+            <g id="maple-wing">
+              <path fill="#e47391" d="M5 163Q255 83 215 269 123 344 13 268Z"/>
+              <path fill="#ffe98b" d="M0 161Q110 52 248 65C306 147 248 247 214 266Q135 214 12 245Z"/>
+              <path fill="#f490a4" d="M0 161Q71 89 140 85L76 228 0 245ZM182 71Q242 57 248 65C306 147 248 247 214 266L155 244Q215 144 182 71Z"/>
+              <path fill="url(#scales)" d="M0 161Q110 52 248 65C306 147 248 247 214 266Q135 214 12 245Z"/>
+              <path d="M0 160Q154 56 248 65" stroke="#fff3b4" stroke-width="6" fill="none"/>
+            </g>
+          </defs>
+          <g transform="translate(400)">
+            <g class="io"><use href="#io-wing"/><use href="#io-wing" transform="scale(-1 1)"/></g>
+            <g class="luna"><use href="#luna-wing"/><use href="#luna-wing" transform="scale(-1 1)"/></g>
+            <g class="maple"><use href="#maple-wing"/><use href="#maple-wing" transform="scale(-1 1)"/></g>
+            <path fill="none" stroke="#e8c994" stroke-width="5" d="M-8 138Q-49 70-92 64M8 138Q49 70 92 64"/>
+            <path fill="var(--body)" d="M0 313C-29 288-27 183-21 141Q0 111 21 141C27 183 29 288 0 313Z"/>
+            <path d="M-20 227q20 14 40 0m-39 21q19 14 38 0m-32 23q13 9 26 0" stroke="#754c4b" opacity=".4" stroke-width="5" fill="none"/>
+            <ellipse cy="164" rx="28" ry="46" fill="var(--body)"/><circle cx="-16" cy="129" r="6" fill="#201925"/><circle cx="16" cy="129" r="6" fill="#201925"/>
+          </g>
+        </svg>
+        <figcaption aria-live="polite"><span id="count"></span><h2 id="name"></h2><p id="clue"></p></figcaption>
+      </figure>
+      <div id="browse"><button type="button" id="prev">Previous moth</button><button type="button" id="next">Next moth</button></div>
+      <div id="answers" hidden><button type="button">Io moth</button><button type="button">Luna moth</button><button type="button">Rosy maple moth</button></div>
+      <p id="feedback" role="status"></p>
+      <button type="button" id="advance" hidden>Next question</button>
+    </section>
+    <section id="key"><h2>Wing markings</h2><dl>
+      <div><dt>Io moth</dt><dd>Two dark eyespots appear when the forewings open. The male shown here has yellow forewings.</dd></div>
+      <div><dt>Luna moth</dt><dd>Look beyond the pale green wings. Each hindwing tapers into a long, twisting tail.</dd></div>
+      <div><dt>Rosy maple moth</dt><dd>Look for a broad yellow band between two pink areas. The amount of pink varies between individuals.</dd></div>
+    </dl><a href="#top">Return to the plates</a></section>
+  </main>
+</body>
+</html>

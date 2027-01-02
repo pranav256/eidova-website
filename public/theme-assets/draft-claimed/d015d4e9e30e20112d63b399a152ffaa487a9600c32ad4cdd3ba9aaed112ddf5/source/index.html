@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="claimed">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crate Commons | Market crate pool</title>
+  <meta name="description" content="Track a community crate pool as neighbours borrow and return reusable market crates, with deposits and a reversible loan log.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+<header><strong>Crate Commons</strong><span>Stall 12</span></header>
+<main><div class="board"><section class="yard"><h1>Market crate pool</h1><p>Practice stall · £3 deposit per crate</p>
+<svg viewBox="0 0 440 240" role="img" aria-labelledby="yardTitle"><title id="yardTitle">Twelve crates at the market</title>
+<defs><g id="box" stroke="var(--cl-panel)" stroke-width="2" stroke-linejoin="round"><path fill="#e5c092" d="M0 12 25 1H94L72 12V65H0Z"/><path fill="#977345" d="M72 12 94 1V54L72 65Z"/><path fill="#c4a075" d="M0 12 25 1H94L72 12Z"/><path d="M0 30H72L94 19M0 48H72L94 37M8 12V65M64 12V65" fill="none"/><rect x="22" y="18" rx="3" width="28" height="6" fill="var(--cl-panel)"/><path d="M22 43 51 34" stroke="#ffffda" stroke-width="5"/></g></defs><g id="stock"></g></svg>
+<div class="totals"><span><b id="left">12</b>At the stall</span><span><b id="away">0</b>On loan</span></div></section>
+<section class="register"><h2>Deposit held</h2><output id="balance">£0</output><label for="quantity">Number of crates</label><select id="quantity"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select><div class="actions"><button id="lend">Lend</button><button id="back">Return</button></div><p role="status" id="feedback">Lend a crate to begin. No money changes hands.</p></section></div>
+<section id="history"><div><h2>Stall log</h2><button id="undo" disabled>Undo last entry</button></div><p id="empty">No entries yet. This practice log clears on reload.</p><ol id="log" reversed></ol></section></main>
+</body>
+</html>

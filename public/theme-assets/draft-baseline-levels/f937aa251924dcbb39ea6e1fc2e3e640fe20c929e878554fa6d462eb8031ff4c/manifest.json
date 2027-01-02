@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-levels",
+  "title": "Levels · Chill Ledger",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Chill Ledger",
+    "audience": "Orchard students reviewing winter weather",
+    "purpose": "Count the hours in a winter day that meet a simple orchard chilling rule.",
+    "primaryAction": "Inspect an hourly reading, correct the temperature and see the day’s chill total change."
+  },
+  "design": {
+    "summary": "A green trace crosses a shaded temperature band on a cream sheet. A narrow editor shares the selected hour with the graph and an expandable readings table.",
+    "composition": [
+      "One-day summary",
+      "Temperature trace",
+      "Editable hourly reading",
+      "Wide leading catalog entry"
+    ],
+    "typography": {
+      "body": "Inter,Arial,sans-serif",
+      "display": "Inter,Arial,sans-serif",
+      "mono": "Consolas, Courier New and monospace"
+    },
+    "palette": {
+      "background": "#fbf7ef",
+      "foreground": "#1f2a24",
+      "card": "#ffffff",
+      "primary": "#246b38",
+      "primary-foreground": "#ffffff",
+      "muted-foreground": "#435147",
+      "border": "#dbe3d7"
+    },
+    "materials": [
+      "Cream ground",
+      "Green signal",
+      "Raised paper"
+    ],
+    "useCases": [
+      "Orchard classes",
+      "Temperature logs",
+      "Threshold exercises"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Chill Ledger | Orchard temperature log"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 700,
+      "sha256": "5b61ab5582a14d1d878ac23b717817c3cfbb16b445e9c02e81cdb8c0e681a984",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 567,
+      "sha256": "f5d7632e669e32e93f81facf75abbc8e6910eca2639116e2abfea869fe16644b",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 479,
+      "sha256": "89d7a0473ddef4de00da3cba11bad85688dcc4bd80bb22795d3d00a172edf852",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 786,
+      "sha256": "8aa2535b39bc588f2f68f67ddfa8cc14c2611d880eef3b474dae08dc546160cd",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "app.js",
+      "bytes": 2246,
+      "sha256": "6bad38ec93db03a0061fb9d09cd6536575a781bc8a0bc2c64e6989d9b7e6f019",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 6071,
+      "sha256": "cdc6291d9b1797d613c92a6f339faf6f54f8c0af7b86933059c43cf984473c1b",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "assets/inter-latin-400-normal.woff2",
+      "bytes": 23664,
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-600-normal.woff2",
+      "bytes": 24452,
+      "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "component-sources.json",
+      "bytes": 7517,
+      "sha256": "f7349a75525bcc77490792d43366d811d71f8603319f56b4fad16e0c004bca98",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 3106,
+      "sha256": "d8c808b9b3611e5acac62e85b00c342f2d185a45f6ab15fed0b59d8e780e2d6f",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/Inter-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/lucide-react-LICENSE.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-dom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/retained-MIT.txt",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 4792,
+      "sha256": "7510395991b5f3588c1376d2ed2fa8221b08e047412e6edae3b40bb7b8fc040e",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "style.css",
+      "bytes": 3681,
+      "sha256": "7bb0a0d4f462394e631b6d34fa943bcf1fcd124c05ed3f3ac22e61f0105dd587",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "tokens.css",
+      "bytes": 1793,
+      "sha256": "5f9a9069f68d3749560abc455cfd167bbb399984192732413adb77fa9dcc1848",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "README.md",
+      "app.js",
+      "artulo.css",
+      "index.html",
+      "style.css"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/draft-baseline-levels",
+        "license": "MIT",
+        "files": [
+          "component-sources.json"
+        ],
+        "notices": [
+          "licenses/retained-MIT.txt",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt",
+          "licenses/lucide-react-LICENSE.txt"
+        ]
+      },
+      {
+        "source": "design://artulo/design-systems/levels/files/tokens.css",
+        "license": "Apache-2.0-labelled supplied terms with modified sections 6 and 9",
+        "files": [
+          "tokens.css"
+        ],
+        "notices": [
+          "licenses/original/LICENSE"
+        ]
+      },
+      {
+        "source": "Inter Latin from @fontsource/inter 5.3.0",
+        "license": "OFL-1.1",
+        "files": [
+          "assets/inter-latin-400-normal.woff2",
+          "assets/inter-latin-600-normal.woff2"
+        ],
+        "notices": [
+          "licenses/Inter-LICENSE.txt"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-baseline-levels/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-baseline-levels/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/retained-MIT.txt"
+    ],
+    "redistributionNotes": "Keep the supplied MIT and third-party notices together with the Inter OFL and original license. The supplied token source retains the Apache-2.0-labelled Open Design terms with modified sections 6 and 9."
+  },
+  "revision": "f937aa251924dcbb39ea6e1fc2e3e640fe20c929e878554fa6d462eb8031ff4c",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 68106,
+    "sha256": "e7863007fb162b2f3d54c68b80da3f6b240f90888dc0604686c68a61b82fbe27",
+    "mimeType": "application/gzip"
+  }
+}

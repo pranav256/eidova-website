@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "id": "discord",
+  "title": "Discord",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Second Count Club",
+    "audience": "Volunteer musicians balancing rehearsal times and essential instruments",
+    "purpose": "Compare five sample replies with the trombonist’s availability and plan a playable rehearsal.",
+    "primaryAction": "Choose a rehearsal and download a local practice plan as text"
+  },
+  "design": {
+    "summary": "A brass club’s rehearsal poll puts six musicians on a charcoal timetable. Check the lineup, choose a time and take home a practice plan.",
+    "composition": [
+      "Trumpet illustration beside the weekly poll question",
+      "Aligned player replies with a separate plan and download area",
+      "Timed rehearsal notes and room directions",
+      "Artulo navigation rail with horizontal previews, catalog rows and a compact reading index"
+    ],
+    "typography": {
+      "body": "Helvetica Neue, Helvetica, Arial, sans-serif",
+      "display": "Bold system sans with tight tracking",
+      "mono": "Consolas, Courier New, monospace"
+    },
+    "palette": {
+      "background": "#313338",
+      "surface": "#2b2d31",
+      "rail": "#1e1f22",
+      "foreground": "#dbdee1",
+      "accent": "#5865f2",
+      "accentText": "#ffffff",
+      "beat": "#f0b232"
+    },
+    "materials": [
+      "Three charcoal depths",
+      "Small rounded controls",
+      "Amber instrument artwork",
+      "Blue selected rows with white labels"
+    ],
+    "useCases": [
+      "Ensemble rehearsals",
+      "Theatre crew rotas",
+      "Shared workshop schedules"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Rehearsal poll · Second Count Club"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 2304,
+      "sha256": "6f6a1c5e9b93701176e4d68cc2648bb498a2da48e6394115a6d7e6fd9c8a0117",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 911,
+      "sha256": "d4aed22741c49b0afb5a8b3963b06dfd0a5e7bd2fdb28e08d014b43d272fe0f2",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "SETUP.md",
+      "bytes": 1498,
+      "sha256": "204a6dd54a6088ac9019fb9560efc146b89e2bdb3fdb3a04f51c51dd904d5778",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 10679,
+      "sha256": "0c6ff195897c356590ea4585021e7399dbebe7e783e984d4d7542f5348dd230e",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "assets/count-in.svg",
+      "bytes": 2106,
+      "sha256": "6ec1348e9c75cb74610dceeef008f60fcb00f3749602c7ff020f95f1e7654aea",
+      "mimeType": "image/svg+xml",
+      "binary": false
+    },
+    {
+      "path": "discord-tokens.css",
+      "bytes": 7606,
+      "sha256": "d3519fedf89a9eb08430d93ea6fd36aa712a673c4fb1140881cd4e12251cb9df",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 6424,
+      "sha256": "55e526b4577efc7d7deb17999dececec23bd4ef299aac0697be1d698dcc3b153",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/Discord-Apache-2.0.txt",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3168,
+      "sha256": "a4eaf42f9f2ac3af4866362d29a202ff2d97459c2a272bb34852e114910668fa",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 4369,
+      "sha256": "5fc2940fc93fad7c5e6393a30fe14e0bd16c26a42de0c39bd907f3a7d8c55720",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 6076,
+      "sha256": "dff19771fbca6e49dad6f7f3dddd5eff9b33ae90b4e21e0827713b979a58e71d",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted original showcase)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "assets/count-in.svg",
+      "SETUP.md",
+      "DESIGN.md",
+      "LICENSE.txt",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "OpenDesign curated Discord design-system tokens",
+        "license": "Apache-2.0-labelled upstream terms with modified sections 6 and 9",
+        "files": [
+          "discord-tokens.css"
+        ],
+        "notices": [
+          "licenses/Discord-Apache-2.0.txt",
+          "NOTICE.txt"
+        ],
+        "note": "Retained token and supplied license bytes match the local OpenDesign fixture. Original club and layout. No upstream demo assets or font binaries are bundled."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/count-in.svg",
+        "author": "Artulo contributors",
+        "license": "MIT",
+        "source": "Original AI-assisted vector illustration for Second Count Club",
+        "notice": "LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "licenses/Discord-Apache-2.0.txt",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Keep the supplied modified Apache terms and notices with the unaltered token file. Original club content, illustration and adapter use the MIT license. System font fallbacks require no redistributed font binaries."
+  },
+  "revision": "0cd1c0770af06d9e8faca3b05713c6789d74ee64bdae52882b989276378fb0c5",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 18721,
+    "sha256": "e9219d25156b1e98d248a9785ac5f12beed3641558837e8fc11f41eab7c2f8cc",
+    "mimeType": "application/gzip"
+  }
+}

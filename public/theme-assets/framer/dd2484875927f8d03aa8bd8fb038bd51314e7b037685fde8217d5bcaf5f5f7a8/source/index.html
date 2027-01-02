@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ratio Trace | Draw a Lissajous curve</title>
+  <link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+  <meta name="description" content="Draw closed Lissajous figures from two whole frequencies and a phase difference. Change the cycles and phase of two oscillations to turn a loop into a woven figure.">
+</head>
+<body id="top">
+<header><b>Ratio Trace</b><a href="#equation">Read the equation ↓</a></header><main><figure><svg viewBox="0 0 480 480" role="img" aria-labelledby="ratio"><defs><pattern id="mesh" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0H24" stroke="#242424" fill="none"/></pattern></defs><rect width="480" height="480" fill="url(#mesh)"/><path d="M240 0V480M0 240H480" stroke="#545454"/><path id="trace" stroke="currentColor" fill="none" stroke-width="2.6" stroke-linejoin="round"/></svg><figcaption id="ratio" role="status"></figcaption></figure>
+ <section id="settings"><h1>Draw a Lissajous curve</h1><p>Change the number of horizontal and vertical cycles to draw a new path.</p><label>Horizontal cycles <b></b><input type="range" min="1" max="9" value="3" id="x"></label><label>Vertical cycles <b></b><input type="range" min="1" max="9" value="4" id="y"></label><label>Phase <b></b><input type="range" min="0" max="180" step="5" value="35" id="phase"></label><button id="circle">Draw a circle</button><button id="restore">Restore weave</button></section></main>
+ <details id="equation"><summary>How the equation works</summary><p>For one turn of t, the point follows x = sin(a × t + phase) and y = sin(b × t). The cycle counts are a and b. With one cycle each, a 90° lead makes a circle. Set the phase to zero to see a straight line.</p></details>
+<noscript>Enable JavaScript to use Ratio Trace.</noscript>
+</body>
+</html>

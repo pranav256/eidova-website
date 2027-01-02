@@ -1,0 +1,38 @@
+/* Hallmark · Artulo Letterplay · All Twenty-Six */
+/* Underline missing letters and print them again in the tally so colour is optional. */
+:root { --background:#fbfaf5; --surface:#ffffff; --ink:#20241f; --muted:#51574e; --rule:#787b72; --action:#3158d7; --action-ink:#ffffff; --face:Allo,sans-serif; --mark:#cf411c; --round:"ROND" 45; }
+@media(prefers-color-scheme:dark) { :root { --background:#181b18; --surface:#20241f; --ink:#fbfaf5; --muted:#c8cbbc; --rule:#94998e; --action:#a7c3ff; --action-ink:#17203e; color-scheme:dark; --mark:#ff996f; } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0; background:var(--background); color:var(--ink); font:1rem/1.5 var(--face) }
+h1,h2,p,figure { margin:0 }
+h1,h2 { line-height:1.06; overflow-wrap:break-word; min-width:0; text-wrap:balance; font-weight:600 }
+a { color:inherit; text-underline-offset:.24em; min-height:2.85rem; display:inline-flex; align-items:center }
+button,input,select,textarea { font:inherit; color:inherit; min-height:2.85rem }
+button,summary,select { cursor:pointer }
+button { background:var(--surface); border:.1rem solid var(--rule); padding:.5rem .9rem }
+button:disabled { cursor:default; color:var(--muted) }
+button:enabled:active { transform:translateY(.1rem) }
+button:enabled:hover,a:hover,summary:hover { text-decoration:underline; text-underline-offset:.18em }
+:focus-visible { outline:.2rem solid var(--action); outline-offset:.25rem }
+svg { display:block; max-width:100% }
+[hidden] { display:none }
+body { font-variation-settings:var(--round); max-width:88rem; padding:0 5%; margin:auto }
+header,aside { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:1rem; border-bottom:.12rem solid var(--ink); padding:1rem 0 }
+header b { font-size:1.55rem; letter-spacing:-.05em }
+h1 { margin:1.75rem 0 .4rem; font-size:clamp(2.65rem,5.4vw,4.9rem); letter-spacing:-.057em; font-weight:740 }
+#intro { font-size:1.2rem }
+#alphabet { display:grid; grid-template-columns:repeat(13,minmax(0,1fr)); text-align:center; margin:1.8rem 0 2.2rem; gap:.45rem 0; font-size:clamp(1.75rem,6.2vw,5.8rem); line-height:1.05; font-weight:790; color:var(--action) }
+#alphabet .missing { color:var(--background); -webkit-text-stroke:.08rem var(--ink); text-decoration:underline var(--mark) .06em; text-underline-offset:.06em }
+.work { display:grid; grid-template-columns:minmax(0,2.6fr) minmax(14rem,1fr); gap:5%; border-top:.12rem solid var(--ink); padding:1.35rem 0 }
+label,h2 { display:block; font-weight:650; font-size:1.3rem }
+textarea { width:100%; display:block; resize:vertical; margin:.7rem 0 1rem; padding:1rem; font-size:clamp(1.3rem,2.15vw,2rem); line-height:1.24; color:var(--ink); background:var(--surface); border:.1rem solid var(--rule); border-radius:.45rem; caret-color:var(--mark) }
+.tools { display:flex; gap:.75rem; flex-wrap:wrap }
+button { border-radius:.5rem; font-weight:550 }
+button:disabled { background:var(--background); color:var(--muted); border-style:dashed; cursor:default }
+#example { background:var(--action); color:var(--action-ink); border-color:var(--action) }
+#count { font-size:clamp(1.65rem,3vw,3rem); letter-spacing:-.035em; font-variant-numeric:tabular-nums }
+#missing { font-size:1.22rem; margin-top:1rem; overflow-wrap:anywhere }
+aside { margin:1rem 0 3rem; padding:1.5rem 0; border-block:.09rem solid var(--rule) }
+aside p { max-width:60ch }
+@media(max-width:45rem) { header { padding:.55rem 0 } h1 { margin-top:1.25rem } #alphabet { grid-template-columns:repeat(9,1fr); font-size:9vw; margin:1.3rem 0 } .work { grid-template-columns:minmax(0,1fr); gap:1.25rem } #missing { margin-top:.4rem } button { padding-inline:.75rem } .tools { gap:.55rem } }

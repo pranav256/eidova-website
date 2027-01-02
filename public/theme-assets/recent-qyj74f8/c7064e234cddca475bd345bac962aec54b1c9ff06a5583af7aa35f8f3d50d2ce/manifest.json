@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-qyj74f8",
+  "title": "Artulo Hidden Room",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Quiet Type",
+    "audience": "Copy editors comparing visually similar text",
+    "purpose": "Locate invisible spaces and separate combining marks in short strings.",
+    "primaryAction": "Enter text and step through its Unicode code points."
+  },
+  "design": {
+    "summary": "A single glyph and its Courier code sit between two arrows. A strip of selectable characters exposes hidden spaces.",
+    "composition": [
+      "The centred viewer shows one code point at a time.",
+      "Examples reveal two forms of an accent and three kinds of spaces.",
+      "Artulo keeps the main action above a monochrome strip and uses compact catalog rows."
+    ],
+    "typography": {
+      "body": "Arial, sans-serif",
+      "display": "Arial, sans-serif",
+      "mono": "Courier New, monospace"
+    },
+    "palette": {
+      "paper": "#ffffff",
+      "ink": "#36363d",
+      "grey": "#8c8b94",
+      "rule": "#cccccc"
+    },
+    "materials": [
+      "Unboxed type",
+      "Hairline dividers",
+      "Monospaced readout"
+    ],
+    "useCases": [
+      "Proofreading",
+      "Unicode lessons"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Quiet Type · Unicode inspector"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 594,
+      "sha256": "a868b3bf96194efb86a61982223f2f9dc99aaa7f478399b4ff91de06be1783a6",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 430,
+      "sha256": "259a03e705bf1aceba89dba3b976c520a8cc4899cb824720aefeac4de99e2d39",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "SETUP.md",
+      "bytes": 932,
+      "sha256": "607516d69c5e93968bb9ea1b0aa1ff173264eeb2fb59509fbafa455dfbf09891",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 4129,
+      "sha256": "e5fa63ab50120b47138552253e18f24a1674d406fd45762316e9890f4c5c2736",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 1685,
+      "sha256": "9efe56c3610a808a28ff70ea3abad42a7187b3fce4fbab10a8a7a36e7f20ba88",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2465,
+      "sha256": "44ecb1b27c87b33fabb77b9c4eeae9e2d83d0ea62037205d6739162c9549b95c",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 1549,
+      "sha256": "0218e6087b14bd1f599ad935559e04b7f21d8f28e11d8679b5650c79ec2cd9c5",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 1722,
+      "sha256": "74e5e24a8425e146bbdb8605d34a81ec851720f7f23e7db4a055cdac704aa7b5",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "LICENSE",
+      "NOTICE.txt",
+      "SETUP.md",
+      "artulo.css",
+      "index.html",
+      "script.js",
+      "styles.css"
+    ],
+    "upstream": [
+      {
+        "source": "Artulo Hidden Room design guidance",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "LICENSE",
+          "NOTICE.txt"
+        ],
+        "note": "Personal Site Easter Egg informed the small centered readout and monochrome type."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Keep the MIT license and reference notice with the website."
+  },
+  "revision": "c7064e234cddca475bd345bac962aec54b1c9ff06a5583af7aa35f8f3d50d2ce",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 5917,
+    "sha256": "1d8bed0760c6cbe8aa8a30b04e6943cfec5ffc05800543146a4b293c98dc82bd",
+    "mimeType": "application/gzip"
+  }
+}

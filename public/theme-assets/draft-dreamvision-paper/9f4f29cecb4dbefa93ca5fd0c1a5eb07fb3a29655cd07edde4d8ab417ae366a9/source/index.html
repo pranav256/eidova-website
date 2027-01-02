@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Learn three signs used to write numbers in ancient Egypt by adding strokes, heel bones and rope coils.">
+  <title>Reed &amp; Coil | Egyptian numbers</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header><b>Reed &amp; Coil</b><a href="#notes">Reading notes</a></header>
+<main>
+  <h1>Egyptian numbers</h1>
+  <p id="intro">Add signs to match the number in each study.</p>
+  <div class="desk">
+    <div class="task"><span id="step"></span><h2>Write <span id="target"></span></h2></div>
+    <section aria-label="Your inscription">
+      <div id="writing" aria-hidden="true"></div>
+      <p role="status"></p>
+      <div class="actions"><button id="undo" disabled>Undo</button><button id="clear" disabled>Clear</button><button id="next" disabled>Next number</button></div>
+    </section>
+  </div>
+  <div id="key" role="group" aria-label="Signs">
+    <button data-value="100" data-primary><svg viewBox="0 0 52 68" aria-hidden="true"><path d="M40 63C-7 50 2 5 27 5C53 5 52 47 29 47C10 47 9 18 26 18C39 18 39 35 29 35Q24 35 24 29"/></svg>Rope coil <b>100</b></button>
+    <button data-value="10"><svg viewBox="0 0 52 68" aria-hidden="true"><path d="M8 61V28C8 -2 44 -2 44 28V61"/></svg>Heel bone <b>10</b></button>
+    <button data-value="1"><svg viewBox="0 0 52 68" aria-hidden="true"><path d="M26 6V62"/></svg>Stroke <b>1</b></button>
+  </div>
+  <aside id="notes"><h2>Reading notes</h2><p>Ancient Egyptian scribes repeated signs to add their values. A coil, a heel bone and two strokes make 112. This exercise uses simplified drawings and groups matching signs together.</p></aside>
+</main>
+</body>
+</html>

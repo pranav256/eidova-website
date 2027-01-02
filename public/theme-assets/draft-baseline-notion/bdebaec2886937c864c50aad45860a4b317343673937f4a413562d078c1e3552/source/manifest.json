@@ -1,0 +1,21 @@
+{
+  "schemaVersion":1,"id":"draft-baseline-notion","title":"Artulo Notion","classification":"website","status":"implemented",
+  "concept":{"name":"Civic Pencil","audience":"Public information officers practicing plain English","purpose":"Teach concise writing by revising an announcement for a neighborhood pool.","primaryAction":"Shorten four phrases, undo individual changes and compare both drafts."},
+  "design":{
+    "summary":"A tiled swimming scene introduces a working document. Editable phrases sit in the sentence, with a live word count and a numbered guide in the margin.",
+    "composition":["Shallow illustrated cover","Inline edits alongside a reference column","Expandable original and revised texts","Lined catalog records and a shaded settings margin on Artulo"],
+    "typography":{"display":"Bold system sans","body":"System UI with Segoe UI fallback","mono":"System numerals"},
+    "palette":{"background":"#ffffff","surface":"#f6f5f4","foreground":"#31302e","secondaryText":"#615d59","accent":"#005bab","accentText":"#ffffff","border":"#dadad5","focus":"#0075de"},
+    "materials":["White document paper","Warm gray notes","Blue proof marks"],"useCases":["Writing workshops","Public service guides","Copy editing labs"]
+  },
+  "entrypoint":"index.html","pages":[{"path":"index.html","title":"Civic Pencil | Edit a pool notice"}],
+  "files":["index.html","desk.css","edit.js","pool.svg","artulo.css","README.md","DESIGN.md","NOTICE.txt","LICENSE","original/tokens.css","component-sources.json","catalog-themes.json","THIRD_PARTY_NOTICES.txt","licenses/Template-MIT.txt","licenses/original/LICENSE","licenses/Inter-LICENSE.txt","licenses/lucide-react-LICENSE.txt","licenses/react-LICENSE.txt","licenses/react-dom-LICENSE.txt"],
+  "siteTheme":{"layout":"atlas","css":"artulo.css","fonts":[]},"documentation":{"setup":"README.md","design":"DESIGN.md"},
+  "provenance":{
+    "author":"Artulo contributors (AI-assisted)","license":"MIT","authored":["index.html","desk.css","edit.js","pool.svg","artulo.css","README.md","DESIGN.md","NOTICE.txt"],
+    "upstream":[{"source":"design://artulo/design-systems/notion","license":"Supplied Open Design Apache-2.0 terms with modified sections 6 and 9","files":["original/tokens.css"],"notices":["licenses/original/LICENSE"]},{"source":"design://artulo/design-templates/draft-baseline-notion","license":"MIT","files":["catalog-themes.json","component-sources.json"],"notices":["licenses/Template-MIT.txt","THIRD_PARTY_NOTICES.txt"]}],
+    "assets":[{"path":"pool.svg","author":"Artulo contributors (AI-assisted)","license":"MIT","notice":"LICENSE"}],
+    "retainedNotices":["LICENSE","NOTICE.txt","THIRD_PARTY_NOTICES.txt","licenses/Template-MIT.txt","licenses/original/LICENSE","licenses/Inter-LICENSE.txt","licenses/lucide-react-LICENSE.txt","licenses/react-LICENSE.txt","licenses/react-dom-LICENSE.txt"],
+    "redistributionNotes":"Preserve the supplied Open Design token and template notices alongside the new MIT exercise. The page uses local system typography."
+  }
+}

@@ -1,0 +1,30 @@
+:root{--bg:#fff;--ink:#0d0d0d;--muted:#656565;--pearl:#f5f5f5;--rule:#e5e5e5;--teal:#10a37f;--deep:#08654f;--display:'Signifier','Source Serif Pro',Georgia,serif;--text:'Söhne',Inter,system-ui,sans-serif}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:1rem/1.55 var(--text);margin:0}
+header,footer,.brand,[role=group]{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;justify-content:space-between}
+header,footer{margin:0 4vw;padding-block:1rem;font-size:.92rem}
+header{border-bottom:.0625rem solid var(--rule)}footer{border-top:.0625rem solid var(--rule)}
+a{display:inline-flex;align-items:center;min-height:2.75rem;color:inherit;text-underline-offset:.25em}
+.brand{text-decoration:none;font-size:1.15rem;font-weight:600;letter-spacing:-.05em}
+article{text-align:center;padding:clamp(2rem,4.4vw,4.5rem) 5vw 3rem}
+h1,h2,p,dl,dd{margin:0}
+h1,h2,dt{font:400 clamp(2.65rem,6vw,6.75rem)/1.07 var(--display);letter-spacing:-.055em;text-wrap:balance}
+article>p{font-size:clamp(1rem,1.5vw,1.25rem);margin-top:1rem}
+.ribbon{display:block;width:min(100%,48rem);margin:2rem auto;color:var(--teal)}
+.page{width:min(100%,40rem);margin:auto}
+#word{font-size:clamp(2.4rem,8vw,5rem);font-style:italic;margin:.5rem 0 .9rem}
+#position,#progress{color:var(--muted);font-size:.92rem}
+#sentence{font-size:1.125rem;text-wrap:balance}
+[role=group]{justify-content:center;margin:1.8rem auto 1.2rem;gap:.55rem}
+button{min-height:2.875rem;border:0;padding:.7rem clamp(.7rem,2vw,1.7rem);border-radius:100vw;background:var(--pearl);color:var(--ink);font:500 1rem var(--text);cursor:pointer}
+button:disabled{color:var(--muted);cursor:default}
+button.answer{background:var(--deep);color:var(--bg)}
+#response{color:var(--deep);max-width:55ch;margin:auto}
+#next{margin-top:1rem;color:var(--bg);background:var(--ink)}
+#again{margin-top:1.5rem}
+:focus-visible{outline:.16rem solid var(--deep);outline-offset:.25rem}
+@media(hover:hover) and (pointer:fine){button:enabled:hover,#next:hover{background:var(--deep);color:var(--bg)}a:hover{color:var(--deep)}}
+section,aside{margin:auto;width:min(90%,43rem);padding:2.5rem 0;border-top:.0625rem solid var(--rule)}
+section h2,aside h2{font-size:2.15rem;margin-bottom:.8rem}
+dt{font-size:1.55rem;margin:1.8rem 0 .5rem;color:var(--deep);letter-spacing:-.02em}
+@media(max-width:30rem){.brand{font-size:1rem;gap:.4rem}.brand svg{width:1.35rem}header{font-size:.85rem}button{font-size:.875rem}.ribbon{margin:1.5rem auto}article{padding-bottom:2rem}}

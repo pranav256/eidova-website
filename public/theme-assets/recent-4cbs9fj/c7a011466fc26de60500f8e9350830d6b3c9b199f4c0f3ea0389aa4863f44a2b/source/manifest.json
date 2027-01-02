@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1, "id": "recent-4cbs9fj", "title": "Artulo Learnframe", "classification": "website", "status": "implemented",
+  "concept": {"name": "Night Class", "audience": "First-time skywatchers and science classes", "purpose": "Recognize eight lunar phases from the shape of the sunlit disk.", "primaryAction": "Move through a lunar month and answer the phase question."},
+  "design": {
+    "summary": "A violet disk against a near-black sky shows which part of the Moon is lit. A slider controls the diagram while a short question below checks the sequence.",
+    "composition": ["Large lesson title and phase control facing a circular diagram", "A fixed caption space under the Moon", "A quiz divided by a fine horizon rule", "Artulo pairs a circular preview with the introduction and places catalog navigation beside the grid"],
+    "typography": {"display": "Bold Arial with tight spacing", "body": "Arial, Helvetica, sans-serif"},
+    "palette": {"sky": "#07070a", "panel": "#111116", "violet": "#a777ff", "light": "#f3f1f6"},
+    "materials": ["Violet radial light", "Circular tick marks", "Fine horizon rules"],
+    "useCases": ["Science lessons", "Planetarium exhibits", "Interactive field guides"]
+  },
+  "entrypoint": "index.html", "pages": [{"path": "index.html", "title": "Night Class | Moon phases"}],
+  "files": ["index.html", "style.css", "main.js", "artulo.css", "DESIGN.md", "SETUP.md", "LICENSE.txt", "NOTICE.txt"],
+  "siteTheme": {"layout": "atlas", "css": "artulo.css", "fonts": []},
+  "documentation": {"setup": "SETUP.md", "design": "DESIGN.md"},
+  "provenance": {
+    "author": "Artulo contributors", "license": "MIT",
+    "authored": ["index.html", "style.css", "main.js", "artulo.css", "DESIGN.md", "SETUP.md", "LICENSE.txt", "NOTICE.txt"],
+    "upstream": [{"source": "design://artulo/design-templates/recent-4cbs9fj", "license": "MIT", "files": [], "notices": ["NOTICE.txt"], "note": "Learnframe palette and system type reference only. The Moon lesson and diagram are original."}],
+    "assets": [{"path": "index.html", "source": "Original inline lunar phase illustration", "author": "Artulo contributors", "license": "MIT", "notice": "LICENSE.txt"}],
+    "retainedNotices": ["LICENSE.txt", "NOTICE.txt"], "redistributionNotes": "Keep the contributors’ license and reference credits with the lesson. No third-party imagery is bundled."
+  }
+}

@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Once Across | One-stroke paths</title>
+  <link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head><body id="top">
+<header><strong>Once Across</strong><a href="#guide">Pencil rule</a></header><main><h1>One unbroken line</h1><p>Pick a letter, then draw. Follow every edge once.</p><label for="drawing">Drawing <select id="drawing"><option>Gable</option><option>Bow tie</option><option>Envelope</option></select></label><div id="board"><svg viewBox="0 0 100 100" aria-hidden="true"></svg><div role="radiogroup" aria-label="Next point" id="points"><label><input type="radio" name="point" value="A"><span>A</span></label><label><input type="radio" name="point" value="B"><span>B</span></label><label><input type="radio" name="point" value="C"><span>C</span></label><label><input type="radio" name="point" value="D"><span>D</span></label><label><input type="radio" name="point" value="E"><span>E</span></label></div></div><output id="path"></output><p role="status" id="state"></p><div class="tools"><button id="draw">Draw</button><button id="undo">Undo</button><button id="reset">Start over</button></div>
+<details id="guide"><summary>Pencil rule</summary><p>Draw each edge once. You may return to a point along an unused edge. At a crossing, keep going unless there is a labelled point.</p><p>If two points have an odd number of edges, start at one and finish at the other. If every point has an even number, you can finish where you started.</p></details></main>
+<noscript>Enable JavaScript to use Once Across.</noscript>
+<footer><a href="#top">Back to top</a><a href="NOTICE.txt">Credits</a></footer>
+</body></html>

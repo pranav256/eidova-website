@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-hkdxzbf",
+  "title": "Artulo Moving Index",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Missing Cases",
+    "audience": "Travellers practising a lost property search at a fictional airport",
+    "purpose": "Match an item in an arrivals register using luggage shape, colour and a distinguishing feature.",
+    "primaryAction": "Filter the register, inspect a bag and keep its reference for the desk."
+  },
+  "design": {
+    "summary": "A cobalt airport register pairs a large, ribbed suitcase on a conveyor with a short search form. The selected item changes the illustration and inspection ticket.",
+    "composition": [
+      "A search counter and a slatted conveyor share the top of the page.",
+      "Full-width reference rows precede an inspection ticket and desk instructions.",
+      "Artulo uses a cobalt control rail, horizontal preview strip and indexed rows."
+    ],
+    "typography": {
+      "body": "Inter or Arial with tabular counts",
+      "display": "Large medium-weight titles with tight spacing"
+    },
+    "palette": {
+      "shell": "#244dff",
+      "paper": "#f0f0ee",
+      "ink": "#101418",
+      "steel": "#b8c6cc"
+    },
+    "materials": [
+      "Moulded shell ridges",
+      "Diagonal rubber belt slats",
+      "Pale paper baggage tag"
+    ],
+    "useCases": [
+      "Lost property registers",
+      "Airport training",
+      "Equipment recovery desks"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Missing Cases | Arrivals desk"
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 975,
+      "sha256": "d17389caf0adb60db4cf84edb298a1d567bee61b09c770e5f7833f3aca0d21b5",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 563,
+      "sha256": "789d3178d957605401eaeb6ccff50e1db3bc77a5fd4e6ddd41c1e4775877cb96",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 467,
+      "sha256": "336eb287caff2756161324844593ebf404cf420b77dcaca663f9513d5bc1c152",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "arrivals.js",
+      "bytes": 3165,
+      "sha256": "b7b0216f3d4c69d1d69626aa232a4612f229ba1a132e61d7e90f22cebfc32a5f",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 4865,
+      "sha256": "ed407d7aa2722343a8906bfa2e23f9810a4cf58acde5f95bfe3cccee6b4f96c1",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "belt.css",
+      "bytes": 4461,
+      "sha256": "f687bb81054dc2874dc556249f608eb791aff3601fb7632ab371f45080ba6678",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 5814,
+      "sha256": "8efe1570d4d370c18a6f0169d9a194ac52bcbe5d6eff5fd1656b10aaaf364063",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3190,
+      "sha256": "096d66db4585cbdb26ac80c02e8b421ffbf214953f8f20631f1cccca99d7e6fe",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "tokens.css",
+      "bytes": 151,
+      "sha256": "818cc92cc598ecbe6b78f606193e3fd192a1a0a743d4333b0a98278f5c7c9664",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted original site, vector illustrations and structural composition)",
+    "license": "MIT for original work. Retained sources use MIT.",
+    "authored": [
+      "DESIGN.md",
+      "README.md",
+      "THIRD_PARTY_NOTICES.txt",
+      "arrivals.js",
+      "belt.css",
+      "artulo.css",
+      "index.html"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/recent-hkdxzbf",
+        "license": "MIT",
+        "files": [
+          "tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "The opening rule of style.css retains the original material tokens. Historical visual reference: Guillaume Portfolio. No reference artwork or portfolio content is included."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Distribute all notices with the source. All illustrations are original inline SVG. The opening rule of style.css retains the original material tokens. Historical visual reference: Guillaume Portfolio. No reference artwork or portfolio content is included."
+  },
+  "revision": "22d1bc86c08666ca78583b27e9e8fee5f7cfb8df3b121ae23b9f7973631c4002",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 9208,
+    "sha256": "3c2515e9c70932956b1e3d455bee5776ae21d597c99ae48da903e1a80c9b07e8",
+    "mimeType": "application/gzip"
+  }
+}

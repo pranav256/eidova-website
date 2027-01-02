@@ -1,0 +1,13 @@
+:root{--bg:#faf9ef;--surface:#f1f0e5;--ink:#090909;--muted:#51534c;--accent:#c4ff16;--on:#090909;--line:#86887e;--text:Arial,sans-serif;--heading:Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 var(--text)}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+button,select,input{font:inherit;min-height:2.75rem;max-width:100%;accent-color:var(--accent)}
+button,select{background:var(--surface);color:var(--ink);border:.08rem solid var(--line);padding:.6rem 1rem;cursor:pointer}
+button:disabled{cursor:default}
+a{display:inline-flex;align-items:center;min-height:2.75rem;color:inherit;text-underline-offset:.25em}
+:focus-visible{outline:.19rem solid var(--ink);outline-offset:.21rem}
+svg{display:block;max-width:100%}
+[hidden]{display:none!important}
+@media(hover:hover) and (pointer:fine){button:enabled:hover,a:hover{text-decoration:underline;text-underline-offset:.25em}}
+body{width:min(92%,84rem);margin:auto}header,footer,.entry{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:1rem 0;flex-wrap:wrap;border-bottom:.12rem solid var(--ink)}header b{font-size:1.35rem;letter-spacing:-.06em}h1{font-size:clamp(3.2rem,11.6vw,11rem);line-height:.97;letter-spacing:-.09em;margin:2rem 0 1rem}h2{font-size:2rem;letter-spacing:-.055em}.entry{margin:2rem 0 0;padding:1rem 2vw;background:var(--accent)}.entry input{width:4rem;flex:1;min-width:0;background:transparent;border:none;font-size:clamp(1.2rem,3vw,2.4rem);letter-spacing:.06em}.entry button{background:var(--ink);color:var(--bg)}#line,#keys{display:flex;justify-content:center;flex-wrap:wrap;gap:1rem}#line{min-height:11rem;margin:0 0 1rem}#line div{padding-top:1rem;font-weight:bold;text-align:center}i{display:block;aspect-ratio:1;width:clamp(4rem,9vw,9rem);box-shadow:.18rem .22rem var(--ink);border:.09rem solid var(--ink);margin-bottom:.8rem}#status{color:var(--muted)}section{border-top:.12rem solid var(--ink);padding:2rem 0;margin-top:1.5rem}#keys{display:grid;grid-template-columns:repeat(auto-fit,minmax(4.6rem,1fr));gap:.5rem;margin-top:1.3rem}#keys button{padding:.8rem .2rem}#keys i{width:2.6rem;margin:0 auto .7rem;box-shadow:none}footer{border-top:.13rem solid var(--ink)}@media(max-width:40rem){.entry{gap:.5rem}#line{gap:.4rem;min-height:7rem}i{width:3.8rem}#keys{grid-template-columns:repeat(5,1fr)}header b{font-size:1.1rem}}

@@ -1,0 +1,35 @@
+.site-theme-frame[data-site-theme='recent-sibo8nl'] {
+  --site-background:#e9e8df; --site-surface:#f7f6ed; --site-ink:#181916; --site-muted:#4a4b45; --site-action:#67451d; --site-action-ink:#ffffff; --site-rule:#797a71; color-scheme:light;
+  --site-font:system-ui,sans-serif; --site-display:var(--site-font); --site-gutter:clamp(1rem,5vw,6rem); --site-section-gap:clamp(2.5rem,4vw,5rem);
+}
+.site-theme-frame[data-site-theme='recent-sibo8nl'][data-appearance=dark] { --site-background:#181916; --site-surface:#262723; --site-ink:#e9e8df; --site-muted:#c4c5bb; --site-action:#d7ac70; --site-action-ink:#181916; --site-rule:#71726c; color-scheme:dark }
+@media(prefers-color-scheme:dark) {
+  .site-theme-frame[data-site-theme='recent-sibo8nl'][data-appearance=system] { --site-background:#181916; --site-surface:#262723; --site-ink:#e9e8df; --site-muted:#c4c5bb; --site-action:#d7ac70; --site-action-ink:#181916; --site-rule:#71726c; color-scheme:dark }
+}
+.site-theme-frame[data-site-theme='recent-sibo8nl'] .site-theme-header { display:block; border-block-end:.0625rem solid var(--site-rule) }
+.site-theme-frame[data-site-theme='recent-sibo8nl'] .header-inner { display:flex; flex-wrap:wrap; gap:1.5rem; min-height:3rem }
+.site-theme-frame[data-site-theme='recent-sibo8nl'] .home-hero { display:grid; gap:1.5rem; align-items:end }
+.site-theme-frame[data-site-theme='recent-sibo8nl'] .theme-wall { padding:.75rem; border-block:.16rem solid var(--site-action); background:var(--site-surface) }
+.site-theme-frame[data-site-theme='recent-sibo8nl'] [aria-label='Theme catalog'] > ul { display:grid; grid-template-columns:minmax(0,1fr); gap:.65rem }
+.site-theme-frame[data-site-theme='recent-sibo8nl'] [aria-label='Theme catalog'] > ul > li { padding:1rem; background:var(--site-surface); border-bottom:.3rem solid var(--site-action) }
+.site-theme-frame[data-site-theme='recent-sibo8nl'] :is(.footer-top,.docs-navigation) { border-top:.1rem solid var(--site-rule); padding-top:1rem }
+.site-theme-frame[data-site-theme='recent-sibo8nl'] .home-hero h1 { font-family:var(--site-display); font-size:clamp(2.2rem,4vw,4rem); overflow-wrap:normal; word-break:normal }
+@media(min-width:68rem){
+  .site-theme-frame[data-site-theme='recent-sibo8nl'][data-layout=studio] { display:block }
+  .site-theme-frame[data-site-theme='recent-sibo8nl'] .site-theme-header { padding:1rem var(--site-gutter) }
+  .site-theme-frame[data-site-theme='recent-sibo8nl'] .site-theme-header > header { position:static; display:block; max-width:none; margin:0; width:100% }
+  .site-theme-frame[data-site-theme='recent-sibo8nl'] .header-inner { flex-direction:row; align-items:center; justify-content:space-between; gap:1.5rem }
+  .site-theme-frame[data-site-theme='recent-sibo8nl'] .site-theme-header .desktop-navigation { flex-direction:row; width:auto; gap:.25rem }
+  .site-theme-frame[data-site-theme='recent-sibo8nl'] .site-theme-controls { border-top:0.0625rem solid var(--site-rule); padding-block:1rem 0 }
+  .site-theme-frame[data-site-theme='recent-sibo8nl'] .site-theme-hero { max-width:none }
+  .site-theme-frame[data-site-theme='recent-sibo8nl'] .docs-layout { grid-template-columns:minmax(0,1fr) }
+  .site-theme-frame[data-site-theme='recent-sibo8nl'] .docs-navigation { position:static; display:flex; flex-wrap:wrap; gap:.5rem 1.5rem; padding:1rem 0; border-bottom:0.0625rem solid var(--site-rule) }
+  .site-theme-frame[data-site-theme='recent-sibo8nl'] .docs-navigation > p { width:100% }
+  .site-theme-frame[data-site-theme='recent-sibo8nl'] .docs-content { max-width:76rem }
+}
+@media(min-width:76rem){
+  .site-theme-frame[data-site-theme='recent-sibo8nl'] .home-hero { grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) }
+  .site-theme-frame[data-site-theme='recent-sibo8nl'] [aria-label='Theme catalog'] > ul { grid-template-columns:repeat(4,minmax(0,1fr)) }
+  .site-theme-frame[data-site-theme='recent-sibo8nl'] .footer-top { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1rem }
+  .site-theme-frame[data-site-theme='recent-sibo8nl'] .migration-playground { display:grid; grid-template-columns:minmax(15rem,1fr) minmax(0,3fr); gap:1.25rem }
+}

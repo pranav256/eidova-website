@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Keep score for two players on a single screen. Pick a winning score and tap the hare or heron to award a point.">
+  <title>Rallymint | Two-player scorekeeper</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#board">Skip to scoring</a>
+  <header>
+    <a href="#top" class="mark"><svg viewBox="0 0 56 36" aria-hidden="true"><circle cx="18" cy="18" r="17"/><circle cx="37" cy="18" r="17"/><path d="M27.5 4A17 17 0 0 0 27.5 32A17 17 0 0 0 27.5 4"/></svg>Rallymint</a>
+    <nav aria-label="Game"><a href="#scorebook">Scorebook</a><a href="#rules">How to play</a></nav>
+  </header>
+  <main id="board">
+    <div class="intro">
+      <div>
+        <h1>First to <span id="goal">11</span></h1>
+        <p>Tap your animal to score a point.</p>
+      </div>
+      <label>Winning score
+        <select id="limit"><option>5</option><option selected>11</option><option>21</option></select>
+      </label>
+    </div>
+    <section aria-label="Scoring board" class="arena">
+      <button type="button" class="token hare" aria-label="Hare +1, add one point">
+        <span class="disc">
+          <svg viewBox="0 0 300 300" aria-hidden="true">
+            <circle cx="150" cy="150" r="137"/><circle cx="150" cy="150" r="127" stroke-dasharray="1 6.39" stroke-width="5"/>
+            <path d="M61 206 Q84 214 119 210 M170 219 Q196 220 219 205 M70 222 L107 222 M90 234 H154"/>
+            <path class="silhouette" d="M72 183 Q47 185 52 165 Q56 152 74 162 C85 125 122 109 159 125 L176 111 Q142 100 119 65 Q117 58 124 59 Q161 65 184 94 Q170 65 168 46 Q170 38 176 45 Q202 67 207 100 Q228 99 244 121 Q252 131 238 137 L215 141 Q211 158 193 169 L226 182 Q239 195 224 197 L171 177 L143 183 Q158 199 145 205 L89 198 L60 202 Q45 200 58 191Z"/>
+            <path class="cut" d="M85 171 C85 142 119 131 135 153 Q146 170 111 182 L141 196 M199 110 Q186 120 187 141 Q187 154 172 160 M127 68 L176 102 M176 52 L198 97 M205 124 Q209 118 215 121"/>
+            <path d="M74 90 V114 M62 102 H86 M98 80 V92 M92 86 H104 M230 155 V169 M223 162 H237"/>
+          </svg>
+        </span>
+        <span class="name">Hare <span>+1</span></span>
+      </button>
+      <div class="score" aria-label="Score">
+        <p id="game">Game 1</p>
+        <div class="tally"><span id="hare">0</span><span class="dash">–</span><span id="heron">0</span></div>
+        <p id="result" role="status">All square</p>
+      </div>
+      <button type="button" class="token heron" aria-label="Heron +1, add one point">
+        <span class="disc">
+          <svg viewBox="0 0 300 300" aria-hidden="true">
+            <circle cx="150" cy="150" r="137"/><circle cx="150" cy="150" r="127" stroke-dasharray="1 6.39" stroke-width="5"/>
+            <path d="M50 213 Q70 206 96 212 T162 212 T233 209 M84 225 H143 M170 227 H207 M115 239 H161"/>
+            <path class="silhouette" d="M48 109 L102 92 Q119 73 141 85 Q177 100 141 133 Q126 149 158 145 C191 124 214 96 231 63 Q240 107 212 140 L246 121 Q236 155 196 174 L221 188 L171 181 Q131 202 108 173 Q87 150 123 122 Q146 102 123 102Z"/>
+            <path class="cut" d="M117 94 L122 93 M128 169 Q185 181 224 97 M166 166 Q203 160 220 138 M116 160 Q104 146 136 123"/>
+            <path stroke-width="5" d="M145 184 L137 211 L124 213 M167 182 L175 197 L159 214 L151 215"/>
+            <path d="M69 160 V191 M53 170 Q69 173 69 184 M83 151 Q70 158 69 170 M193 61 V85 M181 73 H205 M170 74 V86 M164 80 H176"/>
+          </svg>
+        </span>
+        <span class="name">Heron <span>+1</span></span>
+      </button>
+    </section>
+    <div class="actions">
+      <button id="undo" type="button" disabled>Undo point</button>
+      <button id="next" type="button" hidden>Save game and play again</button>
+    </div>
+    <noscript>Turn on JavaScript to record points on this device.</noscript>
+    <div class="notes">
+      <section id="scorebook">
+        <h2>Scorebook</h2>
+        <p>Finished games stay here until you reload or close this page.</p>
+        <ol id="history"></ol>
+      </section>
+      <section id="rules">
+        <h2>How to play</h2>
+        <p>Pick a target and an animal each. First to the target wins.</p>
+        <p>Undo works until you save the game.</p>
+      </section>
+    </div>
+  </main>
+  <footer>Rallymint <a href="#top">Back to the board</a></footer>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Foldline | Paper flight club</title>
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body class="theme-kit" data-design="open-drawing" id="top">
+  <header><a class="club" href="#top">Foldline</a><nav aria-label="Workshop"><a href="#steps">Folding guide</a><a href="#book">Flight log</a></nav></header>
+  <main>
+    <section class="sky">
+      <div><p>Paper flight club &nbsp; / &nbsp; Model 01</p><h1>The swift</h1><p>A long nose and two narrow wings. You’ll need one rectangular sheet and a little room to fly.</p></div>
+      <svg viewBox="0 0 650 360" role="img" aria-label="A folded paper plane climbs away from a looping dotted flight path">
+        <path d="M8 288Q327 410 220 242C150 147 8 339 281 264L404 208" stroke="currentColor" stroke-width="3" stroke-dasharray="7 7" fill="none"/>
+        <g stroke="var(--od-paper-ink)" stroke-width="2" stroke-linejoin="round">
+          <path d="M171 132L620 33 321 203Z" fill="var(--od-ink)"/>
+          <path d="M321 203L620 33 329 307Z" fill="var(--od-edge)"/>
+          <path d="M329 307L389 219 620 33Z" fill="var(--od-top)"/>
+          <path d="M349 194L620 33 454 303Z" fill="var(--od-paper)"/>
+        </g>
+        <path d="M268 39h30m-15 -15v30M542 265h38m-19 -19v38M62 173h24m-12 -12v24" stroke="currentColor" stroke-width="3"/>
+      </svg>
+    </section>
+    <section id="steps">
+      <div class="line"><h2>From sheet to swift</h2><output id="progress">0 of 4 folds complete</output></div>
+      <div class="folds">
+        <label><svg viewBox="0 0 180 144" aria-hidden="true"><path d="M44 9H136V135H44Z"/><path class="crease" d="M90 9V135"/><path class="arrow" d="M132 81Q91 19 50 81M50 57V81H73"/></svg><span><input type="checkbox"> 1. Find the spine</span>Fold the sheet in half lengthwise, then open it out.</label>
+        <label><svg viewBox="0 0 180 144" aria-hidden="true"><path d="M44 55L90 9 136 55V135H44Z"/><path d="M44 55H136L90 9Z"/><path class="crease" d="M90 9V135"/><path class="arrow" d="M32 16Q24 65 67 65M54 55L67 65 54 75M148 16Q156 65 113 65M126 55L113 65 126 75"/></svg><span><input type="checkbox"> 2. Bring in the tips</span>Turn both top corners in until they touch the centre line.</label>
+        <label><svg viewBox="0 0 180 144" aria-hidden="true"><path d="M44 112L90 9 136 112V135H44Z"/><path d="M44 112L90 9 136 112 90 90Z"/><path class="crease" d="M90 9V135"/><path class="arrow" d="M44 55L73 86M56 85L73 86 71 69M136 55L107 86M124 85L107 86 109 69"/></svg><span><input type="checkbox"> 3. Narrow the nose</span>Fold each sloping edge to the centre. Close the spine with the folds outside.</label>
+        <label><svg viewBox="0 0 180 144" aria-hidden="true"><path d="M12 108L158 17 101 123 75 91 51 115 47 78Z"/><path d="M47 78L158 17 75 91 51 115Z"/><path class="crease" d="M51 115L158 17"/><path class="arrow" d="M102 37Q44 23 34 66M25 52L34 66 48 56"/></svg><span><input type="checkbox"> 4. Open the wings</span>Fold each side down along the body, leaving a finger’s width to grip. Level the wings.</label>
+      </div>
+    </section>
+    <section id="book">
+      <div><h2>Flight log</h2><p>Measure from your starting line to the spot where the nose landed. Try the same throw with one small change to the wings.</p>
+        <form><label for="distance">Distance in metres</label><div class="entry"><input type="number" id="distance" min="0.1" max="100" step="0.1" required aria-describedby="hint"><button>Log flight</button></div><small id="hint">Use 0.1 to 100 metres, to one decimal place.</small></form>
+      </div>
+      <div><h3 id="best">No flights yet</h3><ol id="flights" aria-label="Flight distances"></ol><p id="notice" role="status"></p><p id="storage">Your fold checklist and flights are saved in this browser.</p></div>
+    </section>
+  </main>
+  <footer>Foldline workshop &nbsp; / &nbsp; One sheet series <a href="#top">Back to the model</a></footer>
+</body>
+</html>

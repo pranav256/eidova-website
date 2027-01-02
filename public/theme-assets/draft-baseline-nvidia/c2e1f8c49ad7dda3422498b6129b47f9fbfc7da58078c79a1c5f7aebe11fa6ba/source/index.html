@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pierwise | Balance the span</title>
+  <meta name="description" content="Move crates across five bridge bays and learn how their positions change support forces.">
+  <link rel="stylesheet" href="span.css">
+  <script src="balance.js" defer></script>
+</head>
+<body>
+  <header id="top"><strong><svg viewBox="0 0 40 32" aria-hidden="true"><path d="M1 28 11 5l9 23L30 5l9 23M1 28h38M11 5h19" fill="none" stroke="currentColor" stroke-width="3"/></svg>Pierwise</strong><span>Mechanics lab / 01</span><a href="#method">The calculation ↓</a></header>
+  <main>
+    <div class="lead">
+      <h1>Balance the span</h1>
+      <p>Move the six crates until both supports carry the same load.</p>
+    </div>
+    <section aria-label="Bridge model" class="bench">
+      <div class="readings">
+        <div>Left support <strong id="left"></strong></div>
+        <span>6 m deck · 36 N total</span>
+        <div>Right support <strong id="right"></strong></div>
+      </div>
+      <svg class="drawing" viewBox="0 0 1200 362" role="img" aria-label="Side view of a truss bridge with five loading bays between two piers">
+        <defs>
+          <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0v28" fill="none" stroke="#272727"/></pattern>
+          <pattern id="truss" width="168" height="90" patternUnits="userSpaceOnUse" x="96" y="194"><path d="M0 0l84 90 84-90M84 0v90" fill="none" stroke="#b1b5ac" stroke-width="5"/><path d="M0 0l84 90 84-90" fill="none" stroke="#525c48" stroke-width="2"/></pattern>
+          <pattern id="steel" width="27" height="12" patternUnits="userSpaceOnUse"><path d="M0 6h12" stroke="#d7e3c6" stroke-width="3"/></pattern>
+          <pattern id="contour" width="1200" height="108" patternUnits="userSpaceOnUse"><path d="M0 23q83-31 159-12T316 61q150 80 323-7t311-10 250-30M0 41q83-31 159-12t157 50q150 80 323-7t311-10 250-30M0 59q83-31 159-12t157 50q150 80 323-7t311-10 250-30" fill="none" stroke="#425134" stroke-width="2"/></pattern>
+          <g id="box"><path fill="#455431" stroke="#94cc3e" stroke-width="3" d="M-57 0v-48H57V0Z"/><path fill="#293d1f" d="M-55-45 52-2H-55Z"/><path stroke="#a4d75b" stroke-width="2" d="M-54-45 54-3M54-45-54-3m7-1v-40M47-4v-40"/></g>
+          <g id="pier"><path fill="#40423f" stroke="#999e96" stroke-width="3" d="M-46 345h92l-18-49h-56Z"/><path fill="#262825" stroke="#dce5d7" stroke-width="3" d="M-36 296h72v-12h-72Z"/><path fill="#76b900" d="M-60 345H60v5H-60Z"/></g>
+        </defs>
+        <path fill="url(#grid)" d="M0 0h1200v362H0Z"/>
+        <path fill="url(#contour)" opacity=".7" d="M0 0h1200v362H0Z"/>
+        <path stroke="#626760" stroke-dasharray="7 9" fill="none" d="M264 4v168M432 4v168M600 4v168M768 4v168M936 4v168"/>
+        <path fill="#161817" d="M96 194h1008v90H96Z"/><path fill="url(#truss)" d="M96 194h1008v90H96Z"/>
+        <path fill="#727770" d="M79 174h1042v20H79zm8 102h1026v10H87Z"/><path fill="url(#steel)" d="M79 176h1042v14H79Z"/>
+        <use href="#pier" transform="translate(96)"/><use href="#pier" transform="translate(1104)"/>
+        <g id="cargo"></g>
+      </svg>
+      <div class="bays" role="group" aria-label="Pick a source bay, then a destination">
+        <button>Bay 1<span></span></button><button>Bay 2<span></span></button><button>Bay 3<span></span></button><button>Bay 4<span></span></button><button>Bay 5<span></span></button>
+      </div>
+      <div class="result"><output></output><button id="reset">Reset load</button></div>
+    </section>
+    <section id="method" aria-labelledby="calc">
+      <h2 id="calc">The calculation</h2>
+      <p>Each crate weighs 6 newtons. The bay number is its distance in meters from the left support. Choose a stack, then a second bay to move one crate. Each bay fits three.</p>
+      <p>Multiply each crate’s weight by its distance from the left support. Add the results and divide by the six-meter span to get the force at the right support.</p>
+      <p>The left support carries the rest. Both forces add to 36 newtons. This classroom model ignores the weight of the deck and any movement of the cargo.</p>
+    </section>
+  </main>
+  <footer>Static equilibrium · Five loading bays <a href="#top">Back to model ↑</a></footer>
+</body>
+</html>

@@ -1,0 +1,31 @@
+/* Hallmark | Rule Garden | Cellular patterns */
+/* The seed strip sits across from a compact title above a wide pixel field. */
+:root {
+  color-scheme:light; --paper:#ffffff; --ink:#171719; --panel:#f1f1f1; --sub:#505057; --rule:#a6a6ad; --action:#403457; --on:#ffffff;
+  --type:Arial,sans-serif; --display:var(--type); --mono:"Courier New",monospace;
+  --lilac:#beb1ea;--charcoal:#171719;--white:#fff;
+}
+@media(prefers-color-scheme:dark) { :root { color-scheme:dark; --paper:#171719; --ink:#f1f1f1; --panel:#27272a; --sub:#d2cde4; --rule:#74717f; --action:#beb1ea; --on:#171719; } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0 auto; background:var(--paper); color:var(--ink); font:1rem/1.55 var(--type); overflow-wrap:anywhere }
+[hidden] { display:none !important }
+svg { display:block; max-width:100% }
+h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset { margin:0 }
+h1,h2,h3 { font-family:var(--display); font-weight:500; line-height:1.09; text-wrap:balance; min-width:0; overflow-wrap:break-word }
+fieldset { padding:0; border:0; min-width:0 }
+legend { padding:0 }
+button,input,select,textarea { color:inherit; font:inherit; max-width:100%; min-width:0; accent-color:var(--action) }
+a,button,input,select,summary { min-height:2.8rem; cursor:pointer }
+a { display:inline-flex; align-items:center; color:inherit; text-underline-offset:.24em }
+button,select { background:var(--panel); border:.075rem solid var(--sub); padding:.55rem .95rem }
+button:enabled:hover,select:hover { outline:.08rem solid var(--ink); outline-offset:.1rem }
+button:enabled:active { transform:translateY(.06rem) }
+button:disabled { cursor:default; color:var(--sub); background:var(--paper); border-style:dashed }
+:focus-visible { outline:.18rem solid var(--ink); outline-offset:.23rem }
+body {max-width:84rem;padding:0 6%}header,footer,.top,#seed,.tools,label {display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}header,footer {padding:1.4rem 0}header b {font:1rem var(--mono)}header a,footer a {font:.94rem var(--mono);color:var(--sub)}
+.top {margin:1rem 0 1.5rem}h1 {font-size:clamp(2.1rem,3.7vw,3.8rem);letter-spacing:-.055em;font-weight:400}p {color:var(--sub);margin-top:.65rem}#seed {gap:.42rem}#seed button {padding:0;background:var(--paper);width:2.85rem;display:grid;place-items:center;border-color:var(--rule)}#seed button::after {content:'';width:1.25rem;height:1.25rem;border:.08rem solid var(--ink)}#seed button[aria-pressed=true]::after {background:var(--ink);box-shadow:.22rem .22rem var(--lilac)}
+figure {border-block:.07rem solid var(--rule);padding:.8rem 0}svg {width:100%;max-height:36rem;background:var(--white)}figcaption {text-align:center;font:.95rem/1.5 var(--mono);color:var(--sub);margin-top:.8rem}label {flex:1;gap:.7rem;flex-wrap:nowrap}input {flex:1;margin:0;width:100%}output {width:3ch;font-family:var(--mono);font-variant-numeric:tabular-nums}.tools {gap:2rem;padding:1.4rem 0}#reset {background:var(--paper);border-radius:.25rem}
+#examples {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.5rem;margin:1rem 0 3rem}#examples button {display:block;width:100%;text-align:left;background:transparent;border:0;border-top:.23rem solid var(--rule);padding:.8rem .1rem;font:bold .95rem var(--mono)}#examples span {font-size:.95rem;color:var(--sub)}#examples button[aria-pressed=true] {border-color:var(--lilac);text-decoration:underline;text-underline-offset:.22rem}
+article {display:grid;grid-template-columns:.9fr 1fr 1fr;gap:2rem;padding:2rem 0;border-top:.08rem solid var(--rule)}article p {margin:0}details p {max-width:56ch}footer {border-top:.08rem solid var(--rule);margin-top:1.5rem}
+@media(max-width:49rem){body {padding:0 4%}.tools {display:grid;grid-template-columns:minmax(0,1fr);gap:.5rem}.tools label {display:grid;grid-template-columns:3rem 3ch minmax(0,1fr)}#examples {grid-template-columns:1fr 1fr;gap:.8rem}article {grid-template-columns:1fr;gap:1rem}header {padding:.8rem 0}#seed {width:100%;max-width:20rem;gap:.3rem}figure {padding:.6rem 0}figcaption {font-size:.87rem}}

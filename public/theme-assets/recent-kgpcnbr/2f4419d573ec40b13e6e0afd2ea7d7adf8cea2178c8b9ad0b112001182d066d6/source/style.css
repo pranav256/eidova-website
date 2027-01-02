@@ -1,0 +1,28 @@
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+body { margin:0; overflow-wrap:anywhere }
+h1,h2,h3,p,figure,dl,dd { margin:0 }
+button,a,input,select,summary { font:inherit; color:inherit; min-height:2.75rem; cursor:pointer; text-underline-offset:.24em }
+a { display:inline-flex; align-items:center }
+button:disabled { cursor:default }
+input,select { min-width:0; max-width:100% }
+:focus-visible { outline:.18rem solid currentColor; outline-offset:.18rem }
+svg { display:block; max-width:100% }
+body { --bg:#ededeb; --panel:#fff; --text:#f2f3f4; --muted:#969da1; --line:#ffffff24; --tint:#111111; background:var(--bg); color:var(--tint); font:1rem/1.5 system-ui,Arial,sans-serif }
+header,main { width:min(93%,78rem); margin:auto }
+header { display:flex; gap:1rem; justify-content:space-between; align-items:center; padding:.6rem 1.5rem; margin:1rem auto; background:#111316ed; color:var(--text); border-radius:1.125rem }
+b { letter-spacing:-.035em }
+section { border-radius:1.5rem; background:#15151b; color:var(--text); text-align:center; overflow:hidden }
+h1 { font-size:clamp(2.15rem,5.4vw,5rem); font-weight:500; letter-spacing:-.065em; line-height:1; padding:2rem 1rem .7rem }
+section p { color:#c6c3ff; padding:0 1rem 2rem }
+figure { position:relative; padding-bottom:5rem; background:#15151b }
+figure svg { width:100%; max-height:24rem; background:#0c0d11 }
+figcaption { display:flex; justify-content:space-around; padding-top:.5rem; font-weight:500 }
+aside { display:flex; align-items:center; justify-content:center; gap:4rem; padding:1rem 2rem; position:relative; width:min(90%,55rem); margin:-4rem auto 0; background:#1d1f24ed; color:var(--text); border-radius:1.2rem; border:0.0625rem solid var(--line); box-shadow:0 .8rem 2rem #1112; backdrop-filter:blur(1rem) }
+aside svg { width:16rem }
+aside p { margin-bottom:1rem }
+button { padding:.7rem 1.2rem; background:#c6c3ff; border:0; color:var(--tint); border-radius:2rem }
+button+button { background:var(--panel); margin-left:.5rem }
+button:focus-visible { outline-color:#fff }
+article { max-width:56ch; margin:4rem auto; padding:0 .5rem } h2 { letter-spacing:-.04em } article p { margin:1rem 0 }
+@media(max-width:47rem){ aside { flex-direction:column; width:96%; padding:1rem; gap:.4rem; text-align:center } aside svg { width:12rem } aside div div { display:flex; gap:.5rem; justify-content:center; flex-wrap:wrap } button { padding:.7rem .85rem } button+button { margin:0 } header { padding:.4rem 1rem } article { margin:2rem auto } }

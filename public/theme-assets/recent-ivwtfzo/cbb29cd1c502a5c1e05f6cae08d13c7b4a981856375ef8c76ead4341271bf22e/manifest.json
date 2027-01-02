@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-ivwtfzo",
+  "title": "Artulo Tiny Desk",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Rung",
+    "audience": "Readers looking for a short language puzzle",
+    "purpose": "Solve three illustrated word ladders using clues and one-letter changes.",
+    "primaryAction": "Pick the word that fits the clue and move up the ladder."
+  },
+  "design": {
+    "summary": "A slim column of clues sits beside a ladder drawn in ink. A green square identifies the letter changed in each answer.",
+    "composition": [
+      "Start with the three routes beside the current puzzle.",
+      "Show the growing word column above the next clue and give the rules a separate reading area.",
+      "The host is a small publication with a tall serif title, a compact monospaced directory in the margin and single-column feature stories. The footer reads like a colophon."
+    ],
+    "typography": {
+      "body": "PaperMono,monospace",
+      "display": "Newsreader,Georgia,serif"
+    },
+    "palette": {
+      "background": "#f6f5f1",
+      "ink": "#262722",
+      "surface": "#fffefa",
+      "muted": "#515449",
+      "rule": "#b0b3a9",
+      "action": "#506347",
+      "actionInk": "#fffefa"
+    },
+    "materials": [
+      "Book paper",
+      "Green ink",
+      "Ruled letter tiles"
+    ],
+    "useCases": [
+      "Word games",
+      "Language lessons",
+      "Newspaper puzzles"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Rung | The four-letter column"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 608,
+      "sha256": "14d0cdb6a2494159d1018b91decae50486e8683a5818a10a625bb20d6f5e1db0",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1131,
+      "sha256": "a933d1b43dcf8231562e6053c3a662aad8bc476eb538cf2611b36f62719b56a9",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 519,
+      "sha256": "ab5f160f365f8d0fe1092dcb9b843cbef1ce3f5caf53f7f72465d455cfe6c797",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 5666,
+      "sha256": "3fea1ecd746c5d790af4756b5a627dd8390ca20cf0cc006db788de76dc6c16dd",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "assets/LICENSE.Newsreader.txt",
+      "bytes": 4520,
+      "sha256": "26028ec4e13b650065fa525a09532176f8a668b76ff849ea01c564a7480f91e7",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "assets/LICENSE.PaperMono.txt",
+      "bytes": 4401,
+      "sha256": "205c22ce5128f844498c0992f67fefd1d76869d694bf18f0601f55cd69042b60",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "assets/Newsreader.woff2",
+      "bytes": 58084,
+      "sha256": "62981321d9a3cc7a61a73792729043703fd6112da86e8ec848bb57f088578757",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/PaperMono.woff2",
+      "bytes": 53344,
+      "sha256": "34bf2cb064a77b2b966063b17887e50d71f9fb61481af67444eaf91561cf6327",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "index.html",
+      "bytes": 1522,
+      "sha256": "60c67d6037c1dae3f4405f7566df263ce883dcbacb01a6a2d1db550006de0dbe",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3708,
+      "sha256": "24bf1deb6e56ce654fe86617e83b44dfa1dcc66449f9c77fb21ce800b752cc64",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 2726,
+      "sha256": "614b997519244d34129a9008f4b6223fcfd40723d37158dfb66722409ec0db5d",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 2514,
+      "sha256": "8361fb11a536b17e82ea1ff7c6854989820549ab6b70ce932fb2d304d30ec116",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/Newsreader.woff2",
+      "assets/PaperMono.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original writing, diagrams and code",
+    "license": "MIT for authored work, OFL-1.1 for fonts",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/recent-ivwtfzo",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "LICENSE",
+          "assets/LICENSE.Newsreader.txt",
+          "assets/LICENSE.PaperMono.txt"
+        ],
+        "note": "Tiny Desk provides the font pairing and appearance modes. The Newsreader file and notice are exact resource matches supplied by recent-i50sj5g."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/Newsreader.woff2",
+        "author": "The Newsreader Project Authors",
+        "license": "OFL-1.1",
+        "notice": "assets/LICENSE.Newsreader.txt",
+        "source": "@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2"
+      },
+      {
+        "path": "assets/PaperMono.woff2",
+        "author": "The Paper-Mono.Git Project Authors",
+        "license": "OFL-1.1",
+        "notice": "assets/LICENSE.PaperMono.txt",
+        "source": "recent-ivwtfzo/assets/PaperMono.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "LICENSE.txt",
+      "assets/LICENSE.Newsreader.txt",
+      "assets/LICENSE.PaperMono.txt"
+    ],
+    "redistributionNotes": "Preserve the listed notices with Rung. The illustrations and interaction code are original to this edition."
+  },
+  "revision": "cbb29cd1c502a5c1e05f6cae08d13c7b4a981856375ef8c76ead4341271bf22e",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 121652,
+    "sha256": "a851d473844cc44d49b903e46aa8e0c249a29efc3e8a875b299e71530aa0f609",
+    "mimeType": "application/gzip"
+  }
+}

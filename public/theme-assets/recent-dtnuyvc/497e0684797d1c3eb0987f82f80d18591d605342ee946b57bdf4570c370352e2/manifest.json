@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-dtnuyvc",
+  "title": "Artulo Midnight Club",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Lane Nine",
+    "audience": "Casual bowlers scoring a ten-pin game by hand",
+    "purpose": "Track a single game including bonus rolls and the tenth frame.",
+    "primaryAction": "Enter the number of pins knocked down after every roll."
+  },
+  "design": {
+    "summary": "A coral and violet bowling lane holds a ten-pin rack between the active frame and the confirmed score. The pin pad and number keys feed a running scorecard.",
+    "composition": [
+      "A centred theatre holds the pins, frame and running score.",
+      "The pin pad sits directly above a ten-cell scorecard.",
+      "Artulo centres the heading and action row over a cropped stage, then breaks the four-column catalog with a double-width feature."
+    ],
+    "typography": {
+      "body": "Arial and Helvetica",
+      "display": "Bold italic Arial with fixed-width score figures"
+    },
+    "palette": {
+      "ground": "#09090b",
+      "surface": "#121216",
+      "ink": "#f0eceb",
+      "muted": "#c3babb",
+      "rule": "#615259",
+      "action": "#ff725f",
+      "actionInk": "#09090b"
+    },
+    "materials": [
+      "Coral lane lights",
+      "Violet floorboards",
+      "Dark score cells"
+    ],
+    "useCases": [
+      "Bowling nights",
+      "Scoring lessons",
+      "Casual leagues"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Lane Nine | Ten-pin scorekeeper"
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 889,
+      "sha256": "5e056feed3b06c57f66b0b5addc4f3f03b0dd6965efe9f96fc7cd821ffd4d55a",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 509,
+      "sha256": "aaaf29c3d97af45f23d9e653904f51de2e20134882a1b3bd6adcbcd37f36a58f",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 510,
+      "sha256": "9a8f82f586e6bc1981b16ac62e22983bc82e8e7db84e6060804f786882992313",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "app.js",
+      "bytes": 3728,
+      "sha256": "a51a2d3081d18aba7c499ec498f7ee72c8d86fec2630b0a64600e1b9a8c002a1",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 3718,
+      "sha256": "f601db3c03d6d5ea3a16c32fc8675c54174bd175ce5395168e08b90f54a91852",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 2723,
+      "sha256": "d9a23d8006003e3f9791ce3b649601145ed16db9ab0b866d8bfce698f4805306",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3041,
+      "sha256": "9b0108a251ba4026e66c102dcba323e741c44bcedc6b9a1d6fc378b9fdd757f4",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "style.css",
+      "bytes": 3748,
+      "sha256": "69a79aa24b196638d5562dd9d0a339fe6db05020769f8876eeddfee0f2959ae4",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "tokens.css",
+      "bytes": 138,
+      "sha256": "3ee0d0e859b33ff7c4159afbc57f3c5629b68e48f20a5298deee3f8f4c8d6429",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted original site, artwork and structural adapter)",
+    "license": "MIT for original work. Retained files use MIT.",
+    "authored": [
+      "DESIGN.md",
+      "README.md",
+      "app.js",
+      "artulo.css",
+      "index.html",
+      "style.css"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/recent-dtnuyvc",
+        "license": "MIT",
+        "files": [
+          "tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "The original root rule of style.css is preserved as a reference in tokens.css. The design retains the recorded colors and uses relative type sizes."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep all supplied license files and notices. Artwork is original. The original root rule of style.css is preserved as a reference in tokens.css. The design retains the recorded colors and uses relative type sizes."
+  },
+  "revision": "497e0684797d1c3eb0987f82f80d18591d605342ee946b57bdf4570c370352e2",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 7590,
+    "sha256": "c9995b3ae58f53724e1d0e812faa031fb09ae8008e19e43a318d26d4108fe2e1",
+    "mimeType": "application/gzip"
+  }
+}

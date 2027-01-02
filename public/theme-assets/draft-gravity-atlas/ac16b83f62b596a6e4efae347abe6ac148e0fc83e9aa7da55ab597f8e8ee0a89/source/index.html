@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Drop Gallery | Three worlds, one fall</title>
+  <meta name="description" content="Three parallel shafts hold identical blue balls above illustrated ground profiles. A shared clock makes their positions and landing times directly comparable.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+<header><strong>Drop Gallery</strong><a href="#guide">Lab notes</a></header><main>
+<div class="heading"><div><h1>One fall, three worlds</h1><p>Move the clock to compare the same drop.</p></div><label>Drop height <output for="height" id="metres"></output><input id="height" type="range" min="1" max="40" value="10"></label></div>
+<section id="lab" aria-label="Drop comparison"><div id="worlds"></div>
+<div class="clock"><label>Time <output id="seconds" for="time"></output><input type="range" id="time" min="0" value="100"></label><button id="zero">Rewind</button></div>
+<div id="landings" role="group" aria-label="Jump to landing"></div></section>
+<article id="guide"><h2>Reading the experiment</h2><p>All three balls start at rest. Each blue ball sits at the height shown under its shaft. Choose a landing to see where the other two are at that instant.</p><details><summary>About gravity</summary><p>Multiply half the local acceleration by the square of the time to find the distance fallen. This model ignores air resistance. The accelerations in metres per second squared are 9.81 on Earth, 3.71 on Mars and 1.62 on the Moon.</p></details></article></main><footer><a href="#top">Experiment</a></footer>
+</body>
+</html>

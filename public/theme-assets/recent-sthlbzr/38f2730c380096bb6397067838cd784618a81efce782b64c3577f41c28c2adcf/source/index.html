@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Turn stained-glass bands to connect a continuous path from the centre to twelve.">
+  <title>Rose Turn | A stained glass puzzle</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <span>Rose Turn</span>
+    <button id="light">Use amber glass</button>
+  </header>
+  <main>
+    <section class="intro">
+      <p>Stained glass workshop</p>
+      <h1>Join the golden path</h1>
+      <p>Turn the three bands until a single line runs from the centre of the window to 12 o’clock.</p>
+    </section>
+    <section class="stage" aria-label="Stained glass puzzle">
+      <div class="choose">
+        <label for="window">Window</label>
+        <select id="window"><option>Daybreak</option><option>High noon</option><option>Nightfall</option></select>
+      </div>
+      <svg viewBox="-246 -246 492 492" role="img" aria-label="Round window with three sections of a golden path. Clock positions for each section are listed below.">
+        <defs>
+          <linearGradient id="pane" x1="0" y1="0" x2=".9" y2=".9">
+            <stop stop-color="var(--glint)"/>
+            <stop offset=".4" stop-color="var(--violet)"/>
+            <stop offset="1" stop-color="var(--shade)"/>
+          </linearGradient>
+          <linearGradient id="petal" x1="0" y1="0" x2=".25" y2="1">
+            <stop stop-color="var(--frost)"/><stop offset=".33" stop-color="var(--glint)"/><stop offset="1" stop-color="var(--shade)"/>
+          </linearGradient>
+          <radialGradient id="heart"><stop stop-color="#fffce5"/><stop offset=".6" stop-color="#ffdc87"/><stop offset="1" stop-color="#f09a39"/></radialGradient>
+          <g id="petals" stroke="var(--lead)" stroke-width="2.5">
+            <path d="M-52 -195Q-5 -190 0 -142Q5 -190 52 -195A202 202 0 0 0 -52 -195Z" fill="url(#pane)"/>
+            <path d="M0 -200Q46 -170 0 -141Q-46 -170 0 -200Z" fill="url(#petal)"/>
+            <path d="M0 -192 10 -172 0 -150 -10 -172Z" fill="var(--shade)"/>
+            <path d="M-36 -134 0 -86 36 -134Q0 -147 -36 -134Z" fill="url(#pane)"/>
+            <path d="M0 -138Q38 -112 0 -85Q-38 -112 0 -138Z" fill="url(#petal)"/>
+            <circle cy="-114" r="7" fill="var(--frost)"/>
+            <path d="M0 -81Q-28 -61 0 -27Q28 -61 0 -81Z" fill="url(#pane)"/>
+            <path d="M0 -70V-43" stroke="var(--frost)"/>
+          </g>
+        </defs>
+        <circle r="207" class="frame"/>
+        <circle r="203" fill="var(--shade)"/>
+        <g id="glass"></g>
+        <g class="rails"><circle r="202"/><circle r="139"/><circle r="82"/></g>
+        <g id="marks"></g>
+        <g id="paths"></g>
+        <circle r="29" fill="url(#heart)" stroke="var(--gold)" stroke-width="3"/>
+        <path d="M0 -19 5 -5 19 0 5 5 0 19 -5 5 -19 0 -5 -5Z" fill="var(--lead)"/>
+      </svg>
+      <div class="band" role="group" aria-label="Inner band">
+        <button aria-label="Inner band back one hour">−</button><div>Inner <span></span></div><button aria-label="Inner band forward one hour">+</button>
+      </div>
+      <div class="band" role="group" aria-label="Middle band">
+        <button aria-label="Middle band back one hour">−</button><div>Middle <span></span></div><button aria-label="Middle band forward one hour">+</button>
+      </div>
+      <div class="band" role="group" aria-label="Outer band">
+        <button aria-label="Outer band back one hour">−</button><div>Outer <span></span></div><button aria-label="Outer band forward one hour">+</button>
+      </div>
+      <p id="result" role="status"></p>
+      <button id="reset">Reset window</button>
+    </section>
+    <details>
+      <summary>How to read the bands</summary>
+      <p>Each pair of numbers gives the start and end of a gold segment, reading outwards. Match the end of each band to the start of the next. The outer band must end at 12.</p>
+      <p>Plus moves a band one hour clockwise. Minus moves it back. Try setting the outer band first and working towards the centre.</p>
+    </details>
+  </main>
+  <footer><span>Rose Turn / Glass puzzles</span><span id="count">0 of 3 joined</span></footer>
+</body>
+</html>

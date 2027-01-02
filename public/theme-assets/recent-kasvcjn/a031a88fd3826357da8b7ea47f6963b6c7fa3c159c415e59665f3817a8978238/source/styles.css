@@ -1,0 +1,29 @@
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+body { margin:0; overflow-wrap:anywhere }
+h1,h2,h3,p,figure,dl,dd { margin:0 }
+a,button,select,input,summary { min-height:2.75rem; color:inherit; font:inherit; cursor:pointer; text-underline-offset:.24em }
+a { display:inline-flex; align-items:center }
+button:disabled { cursor:default }
+:focus-visible { outline:.1875rem solid currentColor; outline-offset:.24rem }
+svg { display:block; max-width:100% }
+:root { --ink-0:#b43ff0; --ink-1:#16d49e; --ink-2:#177de7; --ink-3:#ed478e; --paper:#f7f6f3; --type:#191919; --rule:#d0ceca }
+body { width:min(91%,78rem); margin:auto; font:1.1rem/1.5 system-ui,sans-serif; background:var(--paper); color:var(--type) }
+header { display:flex; justify-content:space-between; align-items:center; gap:.6rem; padding:1rem 0; border-bottom:0.0625rem solid var(--rule); font-size:1rem }
+b { font-size:1.45rem; letter-spacing:-.065em }
+section { display:grid; grid-template-columns:7fr 5fr; align-items:center; gap:6%; padding:clamp(2rem,4vw,4rem) 0 }
+svg { width:100% }
+.missing { fill:var(--paper); stroke:var(--type); stroke-width:4; stroke-dasharray:10 7 }
+figcaption,#score { font:1rem/1.5 monospace }
+figcaption { margin-top:.6rem }
+h1 { font-size:clamp(2.7rem,5.7vw,5.6rem); letter-spacing:-.077em; font-weight:500; line-height:1; margin:.35em 0 }
+[role=status] { max-width:32ch; margin-bottom:1.4rem }
+button { border:0.0625rem solid var(--type); background:var(--type); color:var(--paper); padding:.85rem 1.35rem; border-radius:3rem; font-size:1rem }
+button:focus-visible { outline-color:var(--type) }
+#reset { background:none; color:var(--type); border:0; text-decoration:underline }
+.options { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.6rem; margin-bottom:.5rem }
+.options button { background:none; color:var(--type); display:flex; align-items:center; gap:.6rem; padding:.6rem }
+.options button:before { content:''; background:var(--ink); width:1.8rem; height:1.8rem; border-radius:50% }
+article { border-top:0.0625rem solid var(--rule); padding:3rem 0 }
+article p { max-width:48ch; margin:1rem 0 }
+@media(max-width:51rem){ section { grid-template-columns:minmax(0,1fr); gap:1.3rem; padding-block:1.25rem } figure { width:min(100%,28rem); margin:auto } header { font-size:.9rem } h1 { font-size:clamp(2.25rem,9vw,3.8rem) } button { padding:.75rem 1rem } }

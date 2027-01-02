@@ -1,0 +1,38 @@
+/* Hallmark · theme: Artulo Open Biography · signature: volume */
+/* Critique: let the product routes share one type scale and reflow each section within its own measure. */
+@font-face{font-family:Local7Inter;src:url('assets/inter-latin-400-normal.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Local7Inter;src:url('assets/inter-latin-500-normal.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:Local7Inter;src:url('assets/inter-latin-600-normal.woff2') format('woff2');font-weight:600;font-display:swap}
+.site-theme-frame[data-site-theme='draft-open-biography']{
+  --site-background:#fafaf8;--site-surface:#ffffff;--site-ink:#292e2a;--site-muted:#575f55;--site-rule:#c4cfbf;--site-action:#475d43;--site-action-ink:#ffffff;color-scheme:light;
+  --site-font:Local7Inter,Arial,sans-serif;--site-display:var(--site-font);
+  --background:var(--site-background);--foreground:var(--site-ink);--card:var(--site-surface);--card-foreground:var(--site-ink);--muted:var(--site-background);--muted-foreground:var(--site-muted);--primary:var(--site-action);--primary-foreground:var(--site-action-ink);--ring:var(--site-action);--border:var(--site-rule);--input:var(--site-surface);--font-sans:var(--site-font);--font-display:var(--site-display);
+  color:var(--site-ink);background:var(--site-background);font:1rem/1.55 var(--site-font);overflow-wrap:anywhere
+}
+.site-theme-frame[data-site-theme='draft-open-biography'][data-appearance='dark']{--site-background:#1c201d;--site-surface:#242925;--site-ink:#e4e8e0;--site-muted:#bbc5b8;--site-rule:#4b574b;--site-action:#c2d3ba;--site-action-ink:#1c201d;color-scheme:dark}
+@media(prefers-color-scheme:dark){.site-theme-frame[data-site-theme='draft-open-biography'][data-appearance='system']{--site-background:#1c201d;--site-surface:#242925;--site-ink:#e4e8e0;--site-muted:#bbc5b8;--site-rule:#4b574b;--site-action:#c2d3ba;--site-action-ink:#1c201d;color-scheme:dark}}
+.site-theme-frame[data-site-theme='draft-open-biography']{
+  & :focus-visible{outline:.19rem solid var(--site-action);outline-offset:.22rem}
+  & :where(h1,h2,h3){min-width:0;overflow-wrap:break-word}
+  @media(prefers-reduced-motion:reduce){& .theme-wall-track{animation:none}}
+  --site-section-gap:clamp(2rem,5vw,4.6rem);--site-gutter:clamp(1rem,4vw,3.5rem);
+  background:linear-gradient(107deg,var(--site-rule),var(--site-background) 42%,var(--site-rule));
+  & :is(.site-theme-header,.site-theme-main,.site-theme-footer){width:min(100%,63rem);margin-inline:auto;background:var(--site-surface);padding-inline:var(--site-gutter)}
+  & .site-theme-header .header-inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+  & .site-theme-main{display:flex;flex-direction:column;align-items:center}
+  & .site-theme-main>*{width:min(100%,43rem)}
+  & .site-theme-main .site-theme-hero{width:100%;padding-bottom:1rem;border:0}
+  & .home-hero{display:flex;flex-direction:column;align-items:center;gap:2rem;min-height:0;padding:0}
+  & .home-hero-copy{width:min(100%,43rem)}
+  & .site-theme-main h1{font:500 clamp(2.4rem,5vw,4.45rem)/1.08 var(--site-display);letter-spacing:-.055em;max-width:19ch}
+  & .site-theme-main h2{font-weight:500;letter-spacing:-.04em}
+  & .theme-wall{position:relative;inset:auto;width:100%;height:clamp(12rem,26vw,20rem);margin:0;border-radius:.5rem}
+  & .site-theme-secondary{border-top:.0625rem solid var(--site-rule);padding-top:2rem}
+  & [aria-label='Theme catalog']>ul{display:flex;flex-direction:column;gap:0}
+  & [aria-label='Theme catalog']>ul>li{border-top:.0625rem solid var(--site-rule);padding:1.6rem 0}
+  & .docs-layout{display:flex;flex-direction:column;gap:2rem}
+  & .docs-navigation{display:flex;flex-wrap:wrap;position:static;max-height:none;gap:.7rem 1.3rem}
+  & .footer-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1.5rem}
+  & .footer-statement{flex:1 1 100%;font-size:1.5rem;max-width:none}
+  @media(min-width:48rem){& [aria-label='Theme catalog']>ul>li{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center;gap:1.4rem}}
+}

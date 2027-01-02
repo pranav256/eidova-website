@@ -45,7 +45,7 @@ function mount() {
     get isConnected() { return true; }
     getClientRects() { return [{}]; }
     focus() { document.activeElement = this; const event = new Event('focusin'); Object.defineProperty(event, 'target', { value: this }); document.dispatchEvent(event); }
-    get href() { return new URL(this.original, 'https://eidova.test/').href; }
+    get href() { return new URL(this.original, 'https://artulo.test/').href; }
     set href(value) { this.original = value; }
     getAttribute(name) { return name === 'href' ? this.original : null; }
     hasAttribute(name) { return name === 'download' && this.download; }
@@ -53,7 +53,7 @@ function mount() {
   }
   document.body = new Element(); document.activeElement = document.body;
   class HTMLFormElement {
-    constructor(action, inputs = []) { this.action = new URL(action, 'https://eidova.test/').href; this.method = 'get'; this.inputs = inputs; }
+    constructor(action, inputs = []) { this.action = new URL(action, 'https://artulo.test/').href; this.method = 'get'; this.inputs = inputs; }
     querySelector(selector) {
       const name = selector.match(/\[name="([^"]+)"\]/)?.[1];
       return this.inputs.find(input => input.type === 'hidden' && input.name === name) ?? null;
@@ -65,7 +65,7 @@ function mount() {
     removeEventListener: windowEvents.removeEventListener,
     dispatchEvent: windowEvents.dispatchEvent,
     matchMedia(query) { assert.equal(query, media.media); return media; },
-    location: new URL('https://eidova.test/?theme=artistic&mode=dark'),
+    location: new URL('https://artulo.test/?theme=artistic&mode=dark'),
     setTimeout(callback) { timers.push(callback); },
     get localStorage() { throw new Error('Storage is blocked.'); },
     get sessionStorage() { throw new Error('Storage is blocked.'); },
@@ -76,7 +76,7 @@ function mount() {
     exports, document, window, URL, Element, HTMLFormElement,
     require(name) {
       if (name === 'react') return { useEffect(effect) { cleanup = effect(); } };
-      if (name === '../lib/theme-selection') return { defaultThemeId: 'eidova-default' };
+      if (name === '../lib/theme-selection') return { defaultThemeId: 'artulo-default' };
       if (name === '../site-theme') return { useSiteTheme: () => ({ theme: { id: 'artistic' }, appearance: 'dark' }) };
       throw new Error('Unexpected navigation dependency: ' + name);
     },

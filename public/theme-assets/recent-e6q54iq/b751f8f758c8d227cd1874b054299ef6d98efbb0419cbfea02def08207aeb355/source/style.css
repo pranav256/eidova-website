@@ -1,0 +1,13 @@
+:root{--bg:#121212;--surface:#1c1c1c;--ink:#fefefe;--muted:#b5b5b5;--accent:#55cfff;--on:#101010;--line:#606060;--text:Arial,Helvetica,sans-serif;--heading:Arial,Helvetica,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 var(--text)}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+button,select,input{font:inherit;min-height:2.75rem;max-width:100%;accent-color:var(--accent)}
+button,select{background:var(--surface);color:var(--ink);border:.08rem solid var(--line);padding:.6rem 1rem;cursor:pointer}
+button:disabled{cursor:default}
+a{display:inline-flex;align-items:center;min-height:2.75rem;color:inherit;text-underline-offset:.25em}
+:focus-visible{outline:.19rem solid var(--ink);outline-offset:.21rem}
+svg{display:block;max-width:100%}
+[hidden]{display:none!important}
+@media(hover:hover) and (pointer:fine){button:enabled:hover,a:hover{text-decoration:underline;text-underline-offset:.25em}}
+body{width:min(92%,76rem);margin:auto;--grid:#333}header,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1.4rem 0}header{border-bottom:.08rem solid var(--grid)}header b{font-size:1.35rem;letter-spacing:-.05em}h1{font-weight:500;font-size:clamp(2.65rem,5.6vw,5.3rem);letter-spacing:-.07em;line-height:1.1;margin:2.6rem 0 1rem}main>p,footer p{color:var(--muted);max-width:56ch}section{display:grid;grid-template-columns:1fr 2fr 1.25fr;border:.08rem solid var(--grid);margin:2.2rem 0}figure{text-align:center;background:var(--surface);padding:1rem}figure svg{width:100%}.plants,.settings{padding:1.5rem;align-self:center}h2,figcaption{font:500 1rem 'Courier New',monospace;color:var(--accent)}h2{margin-bottom:1rem}button,select{width:100%;margin:.5rem 0 1rem;border-radius:.35rem}button[aria-pressed=true],#check{background:var(--accent);color:var(--on)}@media(max-width:55rem){section{grid-template-columns:1fr 1fr}.plants{grid-column:1/-1;display:flex;gap:.5rem;flex-wrap:wrap;padding:1rem}.plants h2{width:100%;margin:0}.plants button{width:auto;flex:1;margin:0;padding:.55rem}figure{align-self:center}}@media(max-width:37rem){section{grid-template-columns:1fr}figure svg{max-height:17rem}}

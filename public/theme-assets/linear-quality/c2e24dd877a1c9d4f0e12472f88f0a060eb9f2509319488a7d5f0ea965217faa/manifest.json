@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "id": "linear-quality",
+  "title": "Linear Quality",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Parallel Six",
+    "audience": "Programming students seeing parallel comparisons for the first time",
+    "purpose": "Trace the path of six numbers through a sorting network and see which neighbours trade places.",
+    "primaryAction": "Step through the six comparison rounds"
+  },
+  "design": {
+    "summary": "Six vertical lanes plot a stable sorting network. Violet crossings record swaps and a highlighted row shows the current order at a glance.",
+    "composition": [
+      "Number editor",
+      "Trace of simultaneous swaps",
+      "Round controls",
+      "Comparison log"
+    ],
+    "typography": {
+      "body": "Inter,Geist,system-ui,sans-serif",
+      "display": "Inter,Geist,system-ui,sans-serif"
+    },
+    "palette": {
+      "paper": "oklch(0.975 0.0024 286.07)",
+      "ink": "oklch(0.23 0.0024 286.07)",
+      "surface": "oklch(1 0.0024 286.07)",
+      "rule": "oklch(0.8 0.0024 286.07)",
+      "muted": "oklch(0.5 0.0024 286.07)",
+      "action": "oklch(0.5966 0.167 278.56)",
+      "on": "oklch(1 0 0)"
+    },
+    "materials": [
+      "Graphite panel",
+      "Violet crossings",
+      "Thin connector lines"
+    ],
+    "useCases": [
+      "Sorting networks",
+      "Algorithm lessons",
+      "Parallel comparisons"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Parallel Six | Sorting networks"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 635,
+      "sha256": "8932ba5ff4ad7972e1c72d7d4621558fd909d4e45883f1cc9750dbab592fb337",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 266,
+      "sha256": "d25ecdcd4533a79f1bba822af2a415c4b057bbe148e42c05e7da002187ab633d",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 536,
+      "sha256": "5bd9d3117bc1dec81805073f5a538f4b549083a46eabf157b700e611bd0ecaf3",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "REGISTRY.txt",
+      "bytes": 1091,
+      "sha256": "2c7aeed5efcc1f37fc22c0f21d2c820669142ca743f52c68aec291fd32a84c81",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 2813,
+      "sha256": "be826201bf0cf1a5d6f795c46b4377103b9085fc090ee2896ab0250fd4b2839d",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 1808,
+      "sha256": "cf49fb43f9338cfbc52ca2b0f41207e7d3f3239bb4ab80d35114a0dff3f8782e",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2653,
+      "sha256": "610ab59af7a9cf604a481802bdaf6bd245a7012adbe5bb1096779ce62a7cf5d8",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 2713,
+      "sha256": "5195688c80a9d13ebe8e49bc5e9006f6eac59a6500ee38f6bb02e05f40f0994e",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 3232,
+      "sha256": "2c3c4a7a85acfe339a75d5232797dc2541fa74f290f80418da9e46409e6f7394",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "LICENSE.txt",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Marvin Kaunda, Linear Quality component registry. Adapted the palette, type stacks and corner radii.",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "REGISTRY.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "REGISTRY.txt",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Retain LICENSE.txt, REGISTRY.txt, NOTICE.txt with the source and its assets."
+  },
+  "revision": "c2e24dd877a1c9d4f0e12472f88f0a060eb9f2509319488a7d5f0ea965217faa",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 6368,
+    "sha256": "103a90eb62eacc7f4a2f373e1fc8d1821f23612e1a53148524f0f146209261bc",
+    "mimeType": "application/gzip"
+  }
+}

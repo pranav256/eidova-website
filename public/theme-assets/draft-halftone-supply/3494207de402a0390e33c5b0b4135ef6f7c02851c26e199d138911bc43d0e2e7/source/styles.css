@@ -1,0 +1,38 @@
+:root{--paper:#eeede7;--ink:#191919;--surface:#faf9f4;--rule:#8c8c81;--muted:#5e5e54;--action:#181818;--on:#fffef7;--display:Inter,Arial,sans-serif}
+:root[data-mode=dark]{color-scheme:dark;--paper:#111110;--ink:#f1f0e8;--surface:#1a1a18;--rule:#858578;--muted:#c3c3b5;--action:#f0efe7;--on:#181817}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.5 Inter,Arial,sans-serif}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{font-family:var(--display);line-height:1.05}
+a{color:inherit;text-underline-offset:.22em}
+button,input,select,textarea{font:inherit;max-width:100%;min-height:2.8rem;color:inherit;accent-color:var(--action)}
+button,select,summary{cursor:pointer}
+button:disabled{cursor:default;opacity:.55}
+:focus-visible{outline:.2rem solid var(--ink);outline-offset:.2rem}
+[hidden]{display:none!important}
+body{width:min(92%,82rem);margin:auto}
+header,figcaption,.tools,.title,#notes{display:flex;align-items:center;flex-wrap:wrap;gap:1rem;justify-content:space-between}
+header{border-block:.15rem solid var(--ink);margin-top:1rem;padding:.6rem 0}
+header strong{font-size:1.6rem;letter-spacing:-.06em}
+a{display:flex;align-items:center;min-height:2.8rem}
+header span,figcaption{font:1rem monospace}
+.title{align-items:end;padding:2.5rem 0}
+h1{font-size:clamp(3.2rem,8vw,7.6rem);letter-spacing:-.08em;font-weight:600;line-height:.92}
+p{max-width:34ch}
+figure{background:var(--surface);border:.13rem solid var(--ink);padding:clamp(.7rem,2vw,1.7rem)}
+svg{width:100%;max-height:25rem;display:block;background:var(--surface);color:var(--ink)}
+figcaption{gap:.5rem;padding-top:1rem}
+figcaption::before,figcaption::after{content:'+';font-size:1.35rem}
+.tools{padding:1.25rem 0;border-bottom:.14rem solid var(--ink)}
+input{flex:1;min-width:8rem}
+button{border:.12rem solid var(--ink);background:var(--paper);padding:.65rem 1.2rem;font-weight:500}
+#lift,button:hover{color:var(--on);background:var(--action)}
+#notes{padding:2rem 0;align-items:start}
+#notes p{max-width:56ch}
+h2{font-size:clamp(1.6rem,3vw,2.75rem);letter-spacing:-.06em}
+@media(max-width:42rem){header span,figcaption::before,figcaption::after{display:none}
+.title{padding:1.5rem 0}
+figcaption{font-size:.9rem}
+.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+button{padding:.6rem .35rem}
+input{min-width:0;width:100%}}

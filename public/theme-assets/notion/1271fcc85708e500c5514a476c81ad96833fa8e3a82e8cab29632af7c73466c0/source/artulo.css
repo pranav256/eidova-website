@@ -1,0 +1,21 @@
+.site-theme-frame[data-site-theme='notion']{--site-background:#ffffff;--site-ink:#171614;--site-surface:#f6f5f4;--site-rule:#d8d5d2;--site-muted:#615d59;--site-action:#005bab;--site-action-ink:#ffffff;--site-font:"NotionInter",Inter,system-ui,sans-serif;--site-display:"NotionInter",Inter,system-ui,sans-serif;overflow-wrap:anywhere}
+.site-theme-frame[data-site-theme='notion'][data-appearance=dark]{--site-background:#191918;--site-ink:#f6f5f4;--site-surface:#262523;--site-rule:#474542;--site-muted:#c4beb7;--site-action:#90c7ff;--site-action-ink:#171614}
+.site-theme-frame[data-site-theme='notion'][data-appearance=light]{--site-background:#ffffff;--site-ink:#171614;--site-surface:#f6f5f4;--site-rule:#d8d5d2;--site-muted:#615d59;--site-action:#005bab;--site-action-ink:#ffffff}
+@media(prefers-color-scheme:dark){.site-theme-frame[data-site-theme='notion'][data-appearance=system]{--site-background:#191918;--site-ink:#f6f5f4;--site-surface:#262523;--site-rule:#474542;--site-muted:#c4beb7;--site-action:#90c7ff;--site-action-ink:#171614}}
+.site-theme-frame[data-site-theme='notion'] .site-theme-main{grid-template-columns:minmax(0,1fr);max-width:78rem;gap:2.2rem}
+.site-theme-frame[data-site-theme='notion'] h1{font-size:clamp(2.7rem,4vw,4.8rem);letter-spacing:-.06em}
+.site-theme-frame[data-site-theme='notion'] .site-theme-primary{grid-column:1/-1;padding-top:2.25rem;border-top:.08rem solid var(--site-rule)}
+.site-theme-frame[data-site-theme='notion'] .site-theme-secondary{background:var(--site-surface);border-radius:.55rem;padding:1.25rem}
+.site-theme-frame[data-site-theme='notion'] :is(.lustre-index,.lustre-connect){grid-template-columns:minmax(0,1fr);gap:1rem;padding:1.25rem 0}
+.site-theme-frame[data-site-theme='notion'] :is(.lustre-index,.lustre-connect) h2{font-size:1.75rem;font-weight:600;letter-spacing:-.04em;margin-block:0 .75rem}
+.site-theme-frame[data-site-theme='notion'] .lustre-index-links>a>span:last-child{white-space:nowrap}
+.site-theme-frame[data-site-theme='notion'] .lustre-connect .quick-start{padding:1rem}
+.site-theme-frame[data-site-theme='notion'] .footer-top{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:1.25rem;padding:1rem}
+@media(min-width:68rem){
+ .site-theme-frame[data-site-theme='notion'][data-layout=studio]{grid-template-columns:15.5rem minmax(0,1fr)}
+ .site-theme-frame[data-site-theme='notion'] .header-inner .desktop-navigation{gap:.7rem}
+ .site-theme-frame[data-site-theme='notion'] .site-theme-main:has(.site-theme-hero):has(.site-theme-secondary){grid-template-columns:minmax(0,2fr) minmax(15rem,1fr);align-items:start}
+ .site-theme-frame[data-site-theme='notion'] .site-theme-main:has(.site-theme-hero) .site-theme-secondary{grid-column:2;grid-row:1}
+ .site-theme-frame[data-site-theme='notion'] section[aria-label='Theme catalog']>ul{display:flex;flex-direction:column;gap:1rem}
+ .site-theme-frame[data-site-theme='notion'] section[aria-label='Theme catalog']>ul>li{display:grid;grid-template-columns:minmax(10rem,1fr) minmax(0,2fr);align-items:center;gap:1.5rem;padding-block:1rem;border-bottom:.08rem solid var(--site-rule)}
+}

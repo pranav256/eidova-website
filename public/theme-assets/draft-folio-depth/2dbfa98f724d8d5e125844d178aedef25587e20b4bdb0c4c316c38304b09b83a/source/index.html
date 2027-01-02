@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="folio-depth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fold Index | Paper architecture</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+  <header>
+    <a class="brand" href="#top"><svg viewBox="0 0 46 36" width="46" height="36" aria-hidden="true" fill="currentColor"><path d="M1 10 21 1v24L1 34Zm23-9 20 9v24l-20-9Z"/><path fill="var(--fd-card)" d="m7 15 9-4v4l-9 4zm22-4 10 4v4l-10-4z"/></svg>Fold Index</a>
+    <nav aria-label="Studio"><a href="#collection">Models</a><a href="#brief">Project brief</a></nav>
+  </header>
+  <main>
+    <section id="collection" aria-labelledby="title">
+      <div class="intro"><h1 id="title">Paper architecture</h1><p>Explore three models for exhibitions and unfold their construction.</p></div>
+      <div class="table">
+        <figure data-model="court">
+          <svg viewBox="0 0 800 525" role="img" aria-labelledby="drawing-title">
+            <title id="drawing-title">Reading court. Blue canopy over two arched paper walls.</title>
+            <defs>
+              <pattern id="grid" width="50" height="25" patternUnits="userSpaceOnUse"><path d="M0 0 50 25M50 0 0 25" stroke="var(--fd-line)" stroke-width=".75"/></pattern>
+              <pattern id="flutes" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M1 0v6" stroke="#737e9a" stroke-width="1"/></pattern>
+              <linearGradient id="roof"><stop stop-color="#384fc8"/><stop offset="1" stop-color="#6385fd"/></linearGradient>
+              <g id="person"><circle cy="-30" r="4"/><path d="M-5-24h10L3 0H0l-1-13L-3 0h-2Z"/></g>
+              <g id="tree"><path d="M-2 0v-49h4V0Z"/><path d="M0-16q-32-2 0-56 32 54 0 56Z"/></g>
+            </defs>
+            <path fill="url(#grid)" d="M0 0h800v525H0z"/>
+            <path fill="#14274b" opacity=".18" d="M69 327 421 158 767 334 413 508Z"/>
+            <path fill="#aeb4c1" d="m64 306 336 168 336-168v13L400 487 64 319Z"/>
+            <path fill="#f9f8ef" d="M64 306 400 138 736 306 400 474Z"/>
+            <g id="court">
+              <path fill="#c1cae9" d="m187 280 220-110 208 104-220 110Z"/>
+              <path fill="#e0e4e9" d="m223 284 177-88 180 90-177 88Z"/>
+              <path fill="#bbc3d3" d="M223 284V170l180 90v114l-25-12v-45a32 39 0 0 0-64-32v45l-23-12v-44a24 29 0 0 0-48-24v44Z"/>
+              <path fill="#fefdf6" d="M403 374V260l177-89v115l-24 12v-43a27 27 0 0 0-54 27v43l-22 11v-45a27 27 0 0 0-54 27v44Z"/>
+              <path fill="#9baac3" d="M403 260 223 170l176-89 181 90Z"/>
+              <g class="joins"><path d="M193 156V62m207 198v-96m206-8V62"/></g>
+              <g class="lift"><path fill="#1c369c" d="m193 162 207 104 206-104v16L400 282 193 178Z"/><path fill="url(#roof)" fill-rule="evenodd" d="M193 162 400 59 606 162 400 266ZM310 162l90-45 90 45-90 45Z"/><path fill="#3148a2" d="m310 162 90-45 90 45-17 8-73-36-73 36Z"/></g>
+              <g fill="#243a87"><use href="#tree" x="174" y="310"/><use href="#tree" x="209" y="329"/><use href="#person" x="447" y="383"/><use href="#person" x="465" y="389"/></g>
+            </g>
+            <g id="forum">
+              <path fill="#7386dc" d="m185 289 193-97 234 117-194 97Z"/>
+              <path fill="#dee4f5" d="m181 256 204-102v64l157 79v26l-178 89-183-91Z"/>
+              <path fill="#b7bfd1" d="m181 256 183 91v65l-183-91Z"/>
+              <path fill="#faf9f4" d="m364 347 178-89v65l-178 89Z"/>
+              <g class="joins"><path d="M182 256V130m182 217V219m178 39V130"/></g>
+              <g class="lift">
+                <path fill="#2745b6" d="m181 255 183 92 178-89v-23l-53 26v-23l-49 24v-22l-76 38L181 186Z"/>
+                <path fill="#506be1" d="m181 186 178-89 183 92-178 89Z"/>
+                <path fill="#cad6ff" d="m181 209 183 92 178-89v-23l-178 89-183-92Zm0 46 183 92 178-89v-23l-178 89-183-92Z"/>
+                <path fill="#354fc8" d="m181 232 183 92 178-89v-23l-178 89-183-92Z"/>
+                <path d="m219 188 141-71 145 73-141 71Z" fill="none" stroke="#c1d1fe" stroke-width="2"/>
+              </g>
+              <use href="#person" x="579" y="331" fill="#253b81"/><use href="#tree" x="631" y="315" fill="#253b81"/>
+            </g>
+            <g id="market">
+              <path fill="#ced7f6" d="M142 304 341 204 632 349 433 449Z"/>
+              <path fill="#818da5" d="M185 304V179l241 120v124Z"/>
+              <path fill="url(#flutes)" d="M185 304V179l241 120v124Z"/>
+              <path fill="#f7f7ee" d="M426 423V299l184-93v125l-23 12v-98l-65 32v99l-21 10v-98l-54 27v98Z"/>
+              <g class="joins"><path d="M183 181V86m241 214V184m186 24V90"/></g>
+              <g class="lift">
+                <path fill="#2443ac" d="M161 178 217 131 281 195 337 191 401 255 457 251 442 319Z"/>
+                <path fill="#6582f0" d="M161 178 369 74l58 16-210 105Zm120 60 208-104 58 16-210 105Zm120 60 208-104 58 16-210 105Z"/>
+                <path fill="#2e49bd" d="M217 195 427 90l62 44-208 104Zm120 60 210-105 62 44-208 104Z"/>
+              </g>
+              <use href="#person" x="535" y="385" fill="#243a87"/><use href="#person" x="558" y="384" fill="#243a87"/>
+            </g>
+          </svg>
+          <figcaption><span id="number">Model 01 / 03</span><button id="layers" type="button" aria-pressed="false">Lift the roof</button></figcaption>
+        </figure>
+        <div class="record">
+          <div aria-live="polite" aria-atomic="true"><h2 id="name">Reading court</h2><p id="description">A square opening brings daylight into a quiet room. Two rows of arches frame the reading tables.</p>
+            <dl><div><dt>Footprint</dt><dd id="size">32 × 32 cm</dd></div><div><dt>Paper</dt><dd id="stock">Ivory board</dd></div></dl>
+            <p id="method">Four mitred folds meet around the skylight.</p>
+          </div>
+          <div class="pager"><button type="button" id="previous">Previous</button><button type="button" id="next">Next model</button></div>
+          <a href="#brief">Plan a commission</a>
+        </div>
+      </div>
+    </section>
+    <section id="brief" aria-labelledby="brief-title">
+      <div><h2 id="brief-title">Project brief</h2><p>Prepare a note for a fabricator using the model above.</p></div>
+      <form>
+        <label for="setting">Exhibition setting</label>
+        <select id="setting"><option>Gallery plinth</option><option>Shop window</option><option>Workshop table</option></select>
+        <label for="note">Your note</label>
+        <textarea id="note" rows="5" readonly></textarea>
+        <div class="actions"><button type="button" id="select-note">Select note</button><a href="#collection">Change model</a></div>
+        <p id="status" role="status">The note stays here. Nothing is sent.</p>
+      </form>
+    </section>
+  </main>
+  <footer><span>Fold Index model workshop</span><a href="#top">Back to top</a></footer>
+</body>
+</html>

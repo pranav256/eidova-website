@@ -1,0 +1,90 @@
+/* Ink Ferry · Daypass · a departure board paired with a letterpress ticket */
+:root {
+  --gutter: clamp(1.125rem, 5vw, 4rem);
+  --gap: clamp(1.75rem, 6vw, 6rem);
+  --stock: #fff9ed;
+  --seal: #ed6145;
+  --shadow: #1e385620;
+  --clear: transparent;
+}
+* { box-sizing: border-box }
+html, body { overflow-x: clip }
+body { max-width: 85rem; margin-inline: auto; padding-inline: var(--gutter); font-variant-numeric: tabular-nums }
+h1, h2, p, dl, dd, ul { margin: 0 }
+h1, h2 { font-weight: 600; min-width: 0; overflow-wrap: break-word; line-height: 1.06; letter-spacing: -.05em }
+h1 { font-size: clamp(3.6rem, 7.5vw, 6.7rem); line-height: .97; letter-spacing: -.055em }
+h2 { font-size: clamp(1.9rem, 3.2vw, 3rem) }
+a, button, summary { color: inherit; font: inherit; font-weight: 500; cursor: pointer; min-height: 2.75rem }
+a { display: inline-flex; gap: .6rem; align-items: center; text-decoration: none }
+a:hover, summary:hover, li button:hover { text-decoration: underline; text-underline-offset: .25em }
+:focus-visible { outline: .1875rem solid var(--ring); outline-offset: .25rem }
+.skip { position: absolute; inset-block-start: -8rem; padding: .75rem; background: var(--card); z-index: 1 }
+.skip:focus { top: 1rem }
+header, nav, footer, .destination { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .75rem 1.5rem }
+header { padding-block: 1.2rem; border-bottom: .0625rem solid var(--dp-line) }
+.brand { font-weight: 600; font-size: 1.55rem; letter-spacing: -.06em }
+.brand svg { color: var(--dp-accent) }
+#count { min-width: 1.65rem; text-align: center; border-radius: 2rem; background: var(--dp-panel) }
+#sailings, .strip { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); gap: var(--gap); padding-block: clamp(2rem, 5vw, 5rem) }
+#sailings { align-items: center }
+.board p { font-size: 1.125rem; max-width: 35ch; margin: 1.2rem 0 2rem; color: var(--dp-muted) }
+fieldset { min-width: 0; padding: 0; margin: 0; border: 0 }
+legend { font-weight: 600; padding: 0 0 .625rem }
+[data-tone="sky"] { --tint: var(--dp-sky); --ink: var(--dp-sky-ink); --sun: var(--dp-apricot) }
+[data-tone="apricot"] { --tint: var(--dp-apricot); --ink: var(--dp-apricot-ink); --sun: var(--stock) }
+[data-tone="lilac"] { --tint: var(--dp-lilac); --ink: var(--dp-lilac-ink); --sun: var(--dp-sky) }
+label { display: grid; grid-template-columns: auto auto 1fr auto; align-items: center; gap: .375rem .875rem; min-height: 3.625rem; padding: .75rem; border-top: .0625rem solid var(--dp-line); cursor: pointer; font-weight: 500 }
+label:hover { background: var(--dp-panel) }
+label:has(:checked) { border-radius: var(--radius); background: var(--tint); color: var(--ink); border-color: var(--clear) }
+label:has(:checked) + label { border-color: var(--clear) }
+input { width: 1.1rem; height: 1.1rem; margin: 0; accent-color: var(--ink) }
+label:has(:focus-visible) { outline: .1875rem solid var(--ring); outline-offset: .125rem }
+small { font-size: .875rem; font-weight: 400 }
+.pass { background: var(--card); border-radius: 1.5rem; box-shadow: 0 1rem 2.5rem var(--shadow), 0 0 0 .0625rem var(--dp-line) }
+.scene { background: var(--tint); color: var(--ink); border-radius: 1.5rem 1.5rem 0 0; overflow: clip }
+.scene svg { width: 100%; display: block }
+.paper { fill: var(--stock) }
+.signal { fill: var(--seal) }
+.buoys { stroke: var(--stock) }
+.sun { fill: var(--sun) }
+.sea { opacity: .45 }
+.stub { padding: clamp(1.25rem, 2.4vw, 2rem) }
+#berth { background: var(--tint); color: var(--ink); padding: .375rem .75rem; border-radius: var(--radius); font-weight: 600 }
+#activity { color: var(--dp-muted); margin-block: .75rem 1.25rem; max-width: 48ch }
+dl { display: flex; flex-wrap: wrap; justify-content: space-between; border-top: .125rem dashed var(--dp-line); padding-top: 1.1rem; gap: .5rem 1rem }
+dt, .note { color: var(--dp-muted); font-size: .875rem }
+dd { font-size: clamp(1.35rem, 2vw, 1.8rem); font-weight: 600; letter-spacing: -.03em }
+button { padding: .75rem; border: 0; background: var(--clear); border-radius: var(--radius) }
+#save { width: 100%; margin-top: 1.25rem; background: var(--dp-accent); color: var(--dp-accent-ink); padding: .9rem }
+#save:hover { box-shadow: 0 .25rem 0 var(--dp-line) }
+#save:active { box-shadow: none }
+.strip, footer { border-top: .0625rem solid var(--dp-line) }
+.strip { padding-block: clamp(2rem, 4vw, 4rem) }
+ul { list-style: none; padding: 0 }
+li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; padding: .875rem; margin-block: .75rem; background: var(--tint); color: var(--ink); border-radius: var(--radius) }
+li button { grid-column: 2; grid-row: 1 / 3; outline-color: var(--ink) }
+.note { margin-top: .6rem }
+summary { padding-block: .75rem }
+details + details { border-top: .0625rem solid var(--dp-line) }
+details p { color: var(--dp-muted); padding-bottom: 1.25rem; max-width: 54ch }
+footer { padding-block: 1.5rem; color: var(--dp-muted) }
+@media (max-width: 58rem) {
+  body { max-width: 45rem }
+  #sailings, .strip { grid-template-columns: minmax(0, 1fr); gap: 1.625rem }
+  .board p { max-width: 43ch; margin-block: 1rem 1.5rem }
+  h1 br { display: none }
+  h1 { font-size: clamp(2.8rem, 9.8vw, 4.25rem) }
+}
+@media (max-width: 29rem) {
+  .brand { font-size: 1.25rem; gap: .25rem }
+  .brand svg { width: 1.8rem }
+  header, nav { gap: .5rem .875rem }
+  nav { font-size: .9rem }
+  label { gap: .25rem .5rem; padding-inline: .5rem }
+  li { grid-template-columns: minmax(0, 1fr) }
+  li button { grid-column: auto; grid-row: auto; justify-self: start; padding-inline: 0 }
+}
+@media (max-width: 22rem) {
+  label { grid-template-columns: auto auto 1fr }
+  label small { grid-column: 3 }
+}

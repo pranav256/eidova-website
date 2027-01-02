@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Peg Drop | Probability playground</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+<header><h1>Peg Drop</h1><output id="score">0 of 64 paths</output></header>
+<main><p>Turn left or right at six pegs. Find a different path each time.</p>
+<div class="game"><figure><svg viewBox="0 0 400 358" role="img" aria-labelledby="description"><title id="description">A marble above six rows of pegs</title><defs><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="2" height="2" fill="var(--line)"/></pattern></defs><path d="M0 0H400V358H0Z" fill="url(#dots)"/><g id="board"></g><path id="route" fill="none" stroke="var(--key)" stroke-width="5" stroke-linejoin="round"/><g id="ball"><circle r="11" fill="var(--lemon)" stroke="var(--paper)" stroke-width="2"/><rect x="-5" y="-6" width="5" height="4" fill="white"/></g></svg>
+<figcaption><div class="pad"><button id="left">← Left</button><button id="right">Right →</button></div><output id="message"></output></figcaption></figure>
+<section><h2>Paths per bin</h2><p>Violet shows every possible path. Cyan shows the ones you found.</p><ol id="chart" start="0"></ol><button id="clear">Clear board</button></section></div>
+<article><h2>Why the middle fills up</h2><p>Six left turns give the only path to bin zero. Three left turns and three right turns reach bin three in twenty different orders. If each turn is equally likely and independent, that middle bin catches 20 out of 64 paths.</p></article></main>
+</body>
+</html>

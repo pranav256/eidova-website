@@ -1,0 +1,57 @@
+@font-face { font-family: FerryInter; font-style: normal; font-weight: 400; font-display: swap; src: url('assets/inter-latin-400-normal.woff2') format('woff2') }
+@font-face { font-family: FerryInter; font-style: normal; font-weight: 500; font-display: swap; src: url('assets/inter-latin-500-normal.woff2') format('woff2') }
+@font-face { font-family: FerryInter; font-style: normal; font-weight: 600; font-display: swap; src: url('assets/inter-latin-600-normal.woff2') format('woff2') }
+.site-theme-frame[data-site-theme='draft-daypass'] {
+  --site-background: #f4f6f9; --site-surface: #fff; --site-ink: #1a283b; --site-muted: #546478; --site-rule: #bcc8d6;
+  --site-action: #2859c1; --site-action-ink: #fff; --dock: #e4edf7; --route: #c8def8; --gate: #f3d2b7; --return: #d9d2f1;
+  --site-font: FerryInter, system-ui, sans-serif; --site-display: var(--site-font);
+  --site-section-gap: clamp(1.5rem, 3.5vw, 3.5rem); --stub: clamp(1.125rem, 2.75vw, 3rem);
+  --font-sans: var(--site-font); --font-display: var(--site-font); --background: var(--site-background);
+  --foreground: var(--site-ink); --muted-foreground: var(--site-muted); --card: var(--site-surface); --border: var(--site-rule);
+  --primary: var(--site-action); --primary-foreground: var(--site-action-ink); --ring: var(--site-action);
+  font-variant-numeric: tabular-nums;
+}
+.site-theme-frame[data-site-theme='draft-daypass'][data-appearance='dark'] {
+  --site-background: #131d2c; --site-surface: #1b2b41; --site-ink: #e6eef8; --site-muted: #a7b9d0; --site-rule: #475a73;
+  --site-action: #a8cbff; --site-action-ink: #152b4e; --dock: #1e3048; --route: #a8c7ec; --gate: #d3b395; --return: #beb2df;
+}
+@media (prefers-color-scheme: dark) {
+  .site-theme-frame[data-site-theme='draft-daypass'][data-appearance='system'] {
+    --site-background: #131d2c; --site-surface: #1b2b41; --site-ink: #e6eef8; --site-muted: #a7b9d0; --site-rule: #475a73;
+    --site-action: #a8cbff; --site-action-ink: #152b4e; --dock: #1e3048; --route: #a8c7ec; --gate: #d3b395; --return: #beb2df;
+  }
+}
+.site-theme-frame[data-site-theme='draft-daypass'] .site-theme-header { background: var(--site-surface); border-block: .38rem solid var(--route)  }
+.site-theme-frame[data-site-theme='draft-daypass'] .site-theme-header > * { max-width: 85rem; margin-inline: auto }
+.site-theme-frame[data-site-theme='draft-daypass'] .header-inner { flex-wrap: wrap; gap: .5rem 1.5rem; padding-block: .625rem }
+.site-theme-frame[data-site-theme='draft-daypass'] .desktop-navigation a[aria-current='page'] { box-shadow: inset 0 -.25rem var(--site-action); text-decoration: none }
+.site-theme-frame[data-site-theme='draft-daypass'] .site-theme-controls { border-top: .125rem dashed var(--site-rule); padding-block: 1rem }
+.site-theme-frame[data-site-theme='draft-daypass'] .site-theme-main { max-width: 94rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--site-section-gap); padding: var(--site-section-gap) var(--site-gutter); align-items: start }
+.site-theme-frame[data-site-theme='draft-daypass'] .site-theme-hero { background: var(--dock); border-radius: 1.25rem; padding: var(--stub) }
+.site-theme-frame[data-site-theme='draft-daypass'] h1 { font: 600 clamp(2.5rem, 4.75vw, 5.125rem)/1.02 var(--site-display); letter-spacing: -.05em }
+.site-theme-frame[data-site-theme='draft-daypass'] .home-hero { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem; padding: 0; min-height: 0 }
+.site-theme-frame[data-site-theme='draft-daypass'] .theme-wall { height: clamp(16rem, 36vw, 29rem); min-height: 0; margin: 0; border-radius: 1rem; overflow: clip }
+.site-theme-frame[data-site-theme='draft-daypass'] .site-theme-secondary { border-top: .125rem dashed var(--site-rule); padding: var(--stub); background: var(--site-surface); border-radius: 1.25rem }
+.site-theme-frame[data-site-theme='draft-daypass'] .home-stats { gap: .625rem; border: 0; padding: 0; grid-template-columns: repeat(auto-fit, minmax(min(12rem, 100%), 1fr)) }
+.site-theme-frame[data-site-theme='draft-daypass'] .home-stats > div { padding: 1.25rem; border: 0; border-radius: .875rem; background: var(--site-surface); border-top: .375rem solid var(--route) }
+.site-theme-frame[data-site-theme='draft-daypass'] .home-stats > div:nth-child(2) { border-color: var(--gate) }
+.site-theme-frame[data-site-theme='draft-daypass'] .home-stats > div:nth-child(3) { border-color: var(--return) }
+.site-theme-frame[data-site-theme='draft-daypass'] .docs-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem }
+.site-theme-frame[data-site-theme='draft-daypass'] .docs-navigation { position: static; display: flex; flex-wrap: wrap; gap: .5rem 1rem; border: 0; border-bottom: .125rem dashed var(--site-rule); padding: 0 0 1.25rem }
+.site-theme-frame[data-site-theme='draft-daypass'] .docs-section { max-width: 75ch; margin-inline: auto }
+.site-theme-frame[data-site-theme='draft-daypass'] [aria-label='Theme catalog'] > ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr)); gap: 1.25rem }
+.site-theme-frame[data-site-theme='draft-daypass'] [aria-label='Theme catalog'] > ul > li { border-top: .5rem solid var(--route); border-radius: 1rem; background: var(--site-surface) }
+.site-theme-frame[data-site-theme='draft-daypass'] [aria-label='Theme catalog'] > ul > li:nth-child(3n+2) { border-top-color: var(--gate) }
+.site-theme-frame[data-site-theme='draft-daypass'] [aria-label='Theme catalog'] > ul > li:nth-child(3n) { border-top-color: var(--return) }
+.site-theme-frame[data-site-theme='draft-daypass'] .site-theme-footer { background: var(--dock); border-top: .125rem dashed var(--site-rule) }
+.site-theme-frame[data-site-theme='draft-daypass'] .footer-top { display: grid; max-width: 85rem; margin-inline: auto; grid-template-columns: repeat(auto-fit, minmax(min(14rem, 100%), 1fr)); gap: 1.375rem }
+.site-theme-frame[data-site-theme='draft-daypass'] .footer-statement { grid-column: 1 / -1; max-width: 32ch }
+@media (min-width: 65rem) {
+  .site-theme-frame[data-site-theme='draft-daypass'] .home-hero { grid-template-columns: minmax(0, .95fr) minmax(0, 1fr); align-items: center }
+  .site-theme-frame[data-site-theme='draft-daypass']:is([data-page='detail'], [data-page='setup']) .site-theme-main:has(.site-theme-secondary) { grid-template-columns: minmax(0, 1fr) minmax(18rem, 32%); column-gap: 0 }
+  .site-theme-frame[data-site-theme='draft-daypass']:is([data-page='detail'], [data-page='setup']) .site-theme-hero { grid-column: 1 / -1 }
+  .site-theme-frame[data-site-theme='draft-daypass']:is([data-page='detail'], [data-page='setup']) .site-theme-primary { padding-inline-end: var(--stub) }
+  .site-theme-frame[data-site-theme='draft-daypass']:is([data-page='detail'], [data-page='setup']) .site-theme-secondary { border: 0; border-left: .125rem dashed var(--site-rule); box-shadow: inset 0 .5rem var(--gate) }
+  .site-theme-frame[data-site-theme='draft-daypass']:is([data-page='docs'], [data-page='resources']) .site-theme-main { grid-template-columns: minmax(16rem, 30%) minmax(0, 1fr) }
+  .site-theme-frame[data-site-theme='draft-daypass']:is([data-page='docs'], [data-page='resources']) h1 { font-size: clamp(2rem, 3.75vw, 3.75rem) }
+}

@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-arc-cabinet",
+  "title": "Artulo Arc Cabinet",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Paper Current",
+    "audience": "Print collectors, art teachers and paper artists",
+    "purpose": "Explore the geometry of a river in five original prints and try the paper exercises at home.",
+    "primaryAction": "Choose a mounted print and download its vector edition."
+  },
+  "design": {
+    "summary": "An exhibition on a deep green field. Five ivory mounts follow a shallow arc from a mill wheel to a river mouth. Each print opens onto a full-size plate and a cutting exercise.",
+    "composition": [
+      "A quiet masthead leaves room for the large exhibition title.",
+      "A curved hanging line folds into a compact index on smaller screens.",
+      "Paired plates and workshop notes lead into printing instructions.",
+      "Artulo uses a mounted catalog, a cross-page Docs index and side notes for Setup and detail pages."
+    ],
+    "typography": {
+      "body": "Inter regular with local Latin faces and a system fallback",
+      "display": "Inter medium with close spacing and a compact line height"
+    },
+    "palette": {
+      "field": "#111312",
+      "ink": "#f2f1e9",
+      "surface": "#202320",
+      "mount": "#e8e7dc",
+      "ring": "#e0c57c",
+      "rule": "#73816e"
+    },
+    "materials": [
+      "Square ivory mounts with extended caption margins",
+      "Muted sage typography and thin brass focus marks",
+      "Five flat vector prints in three by four portrait format"
+    ],
+    "useCases": [
+      "Small edition print shops",
+      "Museum study collections",
+      "Visual workshops for paper artists"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Paper Current | Five prints from the river"
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "SETUP.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/bend.svg",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "assets/lock.svg",
+    "assets/mill.svg",
+    "assets/mouth.svg",
+    "assets/weir.svg",
+    "downloads.js",
+    "artulo.css",
+    "fonts.css",
+    "index.html",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "styles.css"
+  ],
+  "provenance": {
+    "author": "Artulo contributors, original AI-assisted website and structural adapter",
+    "license": "MIT for the original site and prints, OFL-1.1 for Inter. Historical Apache and MIT notices retained.",
+    "authored": [
+      "DESIGN.md",
+      "SETUP.md",
+      "assets/bend.svg",
+      "assets/lock.svg",
+      "assets/mill.svg",
+      "assets/mouth.svg",
+      "assets/weir.svg",
+      "artulo.css",
+      "index.html",
+      "styles.css"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/draft-arc-cabinet",
+        "license": "MIT and SIL OFL 1.1",
+        "files": [
+          "fonts.css",
+          "assets/inter-latin-400-normal.woff2",
+          "assets/inter-latin-500-normal.woff2",
+          "assets/inter-latin-600-normal.woff2"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/original/LICENSE",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt"
+        ],
+        "note": "The palette and curved hang follow the bundled Arc Cabinet design handoff. Original component notices are preserved for context."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "@fontsource/inter 5.3.0",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "@fontsource/inter 5.3.0",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "@fontsource/inter 5.3.0",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/bend.svg",
+        "author": "Artulo contributors",
+        "license": "MIT",
+        "notice": "LICENSE"
+      },
+      {
+        "path": "assets/lock.svg",
+        "author": "Artulo contributors",
+        "license": "MIT",
+        "notice": "LICENSE"
+      },
+      {
+        "path": "assets/mill.svg",
+        "author": "Artulo contributors",
+        "license": "MIT",
+        "notice": "LICENSE"
+      },
+      {
+        "path": "assets/mouth.svg",
+        "author": "Artulo contributors",
+        "license": "MIT",
+        "notice": "LICENSE"
+      },
+      {
+        "path": "assets/weir.svg",
+        "author": "Artulo contributors",
+        "license": "MIT",
+        "notice": "LICENSE"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt"
+    ],
+    "redistributionNotes": "Retain the exact MIT, Inter and historical dependency notices. Original SVG artwork replaces external reference media. No inherited component runtime is shipped."
+  }
+}

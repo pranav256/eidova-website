@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Soft Room | A listening room study</title>
+  <meta name="description" content="A cutaway rehearsal room shows each finish in place. The estimated time for a sound to fade appears beside a baseline reading for the bare room.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+<header><strong>Soft Room</strong><a href="#method">About the estimate</a></header>
+<main><h1>How long does a note linger?</h1><p>Change the finishes in a rehearsal room.</p>
+<section id="room" aria-label="Rehearsal room"><figure><svg viewBox="0 0 640 510" role="img" aria-labelledby="drawing"><title id="drawing">Bare rehearsal room</title>
+<defs><pattern id="boards" width="42" height="20" patternUnits="userSpaceOnUse" patternTransform="rotate(25)"><rect width="42" height="20" fill="var(--wood)"/><path d="M0 0H42" stroke="#925f3b" stroke-width="2"/></pattern></defs>
+<g stroke="var(--frame)" stroke-width="3" stroke-linejoin="round"><path d="M30 155L323 19L609 152V345L320 488L30 346Z" fill="#e6dfca"/><path d="M323 19L609 152V345L323 210Z" fill="#bbbfae"/><path d="M30 346L323 210L609 345L320 488Z" fill="url(#boards)"/>
+<g transform="matrix(1 -.465 0 1 30 155)"><rect x="44" y="28" width="192" height="122" fill="#bfdae3"/><path d="M140 28V150M44 89H236"/><g id="curtain" fill="#b36846"><path d="M24 18H253L265 181H14Z"/><path d="M58 21L50 179M98 21L93 179M140 21V179M181 21L185 179M221 21L229 179"/></g></g>
+<g id="panels" transform="matrix(1 .465 0 1 323 19)" fill="var(--pad)"><rect x="29" y="29" width="61" height="133"/><rect x="111" y="29" width="61" height="133"/><rect x="193" y="29" width="61" height="133"/></g>
+<g id="rug"><path d="M114 346L323 250L526 345L320 445Z" fill="var(--linen)"/><path d="M149 346L323 266L490 345L320 428Z" fill="var(--pad)"/></g>
+<path d="M241 312V360M199 315V350M221 320V376" stroke-width="8"/><ellipse cx="220" cy="312" rx="36" ry="18" fill="var(--wood)"/>
+<path d="M372 229V359M336 374L372 349L408 374M372 349V387" stroke-width="6" fill="none"/><path d="M323 188L419 231L411 292L315 248Z" fill="var(--frame)"/><path d="M337 205L407 236L401 274L331 242Z" fill="var(--linen)"/></g></svg><figcaption>8 × 6 metres, 3 metres high</figcaption></figure>
+<div class="desk"><h2>Decay time</h2><div role="status"><strong id="time"></strong><p id="difference"></p></div><div class="keys"><button aria-pressed="false">Rug</button><button aria-pressed="false">Curtains</button><button aria-pressed="false">Panels</button></div><button id="clear">Bare room</button></div></section>
+<article id="method"><h2>What the time means</h2><p>The reading estimates how long a sound takes to fall by 60 decibels after the player stops. Soft surfaces absorb some of the energy that would otherwise bounce back.</p><details><summary>Model assumptions</summary><p>The rug covers 24 square metres, the curtains cover 12 and the wall panels cover 15. This Sabine estimate uses sample absorption values at a middle frequency. An actual room varies with pitch, furniture and people.</p></details></article></main><footer><a href="#top">Room controls</a></footer>
+</body>
+</html>

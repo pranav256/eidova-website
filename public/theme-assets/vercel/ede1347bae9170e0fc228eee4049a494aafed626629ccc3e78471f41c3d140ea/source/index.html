@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Slice Order · Share a processor</title>
+  <meta name="description" content="Compare when three jobs finish on a single processor under two scheduling policies.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="original/tokens.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+<header><b>Slice Order</b><a href="#method">How scheduling works ↓</a></header>
+<main><h1>Share a processor</h1><p>Run the same three jobs in arrival order and in short turns. See which job finishes first.</p>
+<section aria-label="Schedule settings"><label>Job A <output></output><input type="range" min="1" max="8" value="6"></label><label>Job B <output></output><input type="range" min="1" max="8" value="2"></label><label>Job C <output></output><input type="range" min="1" max="8" value="3"></label><label>Time slice <output></output><input type="range" min="1" max="8" value="2"></label><button>Run schedule</button></section>
+<figure><figcaption>Processor time</figcaption><p role="status"></p><div class="plot"><h2>First come, first served</h2><div class="trace"></div><h2>Round robin</h2><div class="trace"></div></div><div class="scale"><span>0</span><span id="duration"></span></div></figure>
+<table><caption>When each job finishes</caption><thead><tr><th scope="col">Job</th><th scope="col">Arrival order</th><th scope="col">Round robin</th></tr></thead><tbody></tbody></table>
+<article id="method"><h2>What counts as a turn?</h2><p>Each square is one tick of processor time. All jobs are ready when the clock starts, in the order A, B, C. The first schedule finishes each job before starting another.</p><p>Round robin gives each job at most one time slice per turn. A job that still needs time joins the back of the queue. The next job starts immediately. This model gives switching between jobs a cost of zero ticks.</p><a href="#top">Back to the schedules ↑</a></article></main>
+</body>
+</html>

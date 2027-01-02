@@ -4,6 +4,9 @@ import { readFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import brand from './brand.json';
 import { contentMetadata, mcpEndpoint, siteOrigin } from './migration/metadata';
+import { resourceEntries } from './migration/resource-data';
+import { GET as health } from './app/api/health/route';
+import { defaultThemeId, themeSelectionKey } from './lib/theme-selection';
 
 test('Artulo identity uses the approved unchanged artwork and shared metadata', async () => {
   assert.equal(brand.name, 'Artulo');
@@ -21,5 +24,18 @@ test('Artulo identity uses the approved unchanged artwork and shared metadata', 
     const png = await readFile(new URL('../public/brand/artulo-icon-' + size + '.png', import.meta.url));
     assert.equal(png.readUInt32BE(16), size);
     assert.equal(png.readUInt32BE(20), size);
+  }
+});
+
+test('catalog names, local setup and website state use the Artulo identity', async () => {
+  const websiteThemes = resourceEntries.filter(entry => entry.category === 'Website themes');
+  assert.ok(websiteThemes.length > 0);
+  for (const entry of websiteThemes) assert.ok(entry.name.startsWith(`${brand.name} `), entry.id);
+  assert.equal((await health().json()).application, `${brand.slug}-website`);
+  assert.equal(defaultThemeId, `${brand.slug}-default`);
+  assert.equal(themeSelectionKey, `${brand.slug}-site-appearance-v1`);
+  for (const client of ['claude-code-stdio.json', 'codex-stdio.toml', 'opencode-stdio.json']) {
+    const configuration = await readFile(new URL('../public/mcp-config/' + client, import.meta.url), 'utf8');
+    assert.ok(configuration.includes(`/node_modules/${brand.slug}-mcp/dist/stdio.js`), client);
   }
 });

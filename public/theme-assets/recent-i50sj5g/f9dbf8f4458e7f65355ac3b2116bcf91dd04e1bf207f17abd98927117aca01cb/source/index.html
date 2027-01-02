@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Under Canvas | Circus poster archive</title>
+  <meta name="description" content="Browse four fictional touring circus posters and choose three acts for a personal playbill.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+<header><strong>Under Canvas</strong><span>A fictional circus archive</span><a href="#bill">My playbill <span id="total">0 / 3</span></a></header>
+<main><div class="heading"><h1>The travelling ring</h1><p>Pick a year. Choose three acts for your own show.</p></div>
+<div class="exhibit"><nav aria-label="Poster year"><button>1908</button><button>1923</button><button>1936</button><button>1954</button></nav>
+<figure><svg viewBox="0 0 440 510" role="img" aria-label="Illustrated circus poster"><rect id="paper" width="440" height="510"/><rect x="16" y="16" width="408" height="478" fill="none" stroke="#101010" stroke-width="3"/><circle cx="220" cy="240" r="153" fill="#fff3cc"/><path d="M32 52H408M32 450H408" stroke="#101010" stroke-width="2"/><g id="picture"></g><text x="220" y="43" font-family="Geist,Arial,sans-serif" font-size="19" text-anchor="middle">The travelling ring</text><text id="title" x="220" y="482" text-anchor="middle" font-size="32" font-family="Newsreader,Georgia,serif"></text></svg><figcaption></figcaption></figure>
+<article aria-live="polite"><p id="kind"></p><h2 id="act"></h2><p id="story"></p><button id="add">Add to playbill</button><p id="note" role="status"></p></article></div>
+<section id="bill"><h2>My playbill</h2><div><ol></ol><p id="prompt">Choose your opening act.</p><a id="save" download="under-canvas.txt" hidden>Save playbill</a></div><a href="#act">Return to act</a></section></main>
+<noscript>Enable JavaScript to use the interactive controls.</noscript>
+</body>
+</html>

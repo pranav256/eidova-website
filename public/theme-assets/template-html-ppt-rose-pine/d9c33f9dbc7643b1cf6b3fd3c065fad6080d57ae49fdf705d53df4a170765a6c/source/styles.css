@@ -1,0 +1,33 @@
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+body { margin:0; overflow-wrap:anywhere }
+h1,h2,h3,p,figure,dl,dd { margin:0 }
+a,button,select,input,summary { min-height:2.75rem; color:inherit; font:inherit; cursor:pointer; text-underline-offset:.24em }
+a { display:inline-flex; align-items:center }
+button:disabled { cursor:default }
+:focus-visible { outline:.1875rem solid currentColor; outline-offset:.24rem }
+svg { display:block; max-width:100% }
+body { color-scheme:dark; background:var(--bg); color:var(--text-1); font:1.06rem/1.55 var(--font-sans); width:min(89%,68rem); margin:auto }
+header,section,.controls { display:flex; align-items:center; justify-content:space-between; gap:1rem }
+header { padding:1rem 0; border-bottom:0.0625rem solid var(--border-strong) }
+b { font-size:1.35rem; letter-spacing:-.055em }
+section { padding-block:clamp(2rem,6vw,6rem); gap:5% }
+#board { display:grid; grid-template-columns:repeat(5,1fr); width:49%; background:var(--surface); gap:.25rem; padding:.5rem; border-radius:var(--radius-lg); box-shadow:var(--shadow-lg) }
+button { border:none; border-radius:var(--radius-sm); background:var(--surface); padding:.8rem; font-size:1rem }
+#board button { aspect-ratio:1; display:grid; place-items:center; background:var(--surface-2); position:relative; padding:0; color:var(--accent); font-size:1.55rem }
+#board button:nth-child(even) { background:var(--bg) }
+#board button[aria-pressed=true] { color:var(--bg); background:var(--accent-3) }
+button:hover:not(:focus-visible) { outline:0.125rem solid var(--accent); outline-offset:-0.125rem }
+button:focus-visible { outline-color:var(--text-1) }
+#board button:disabled { background:var(--accent); color:var(--bg) }
+#board svg { width:82% }
+small { position:absolute; top:.1rem; left:.3rem; font-size:.68rem }
+.lesson { width:42% }
+h1 { font-size:clamp(2.4rem,5.6vw,5rem); font-weight:500; line-height:1; letter-spacing:-.06em; margin:.35em 0 }
+#number,a { color:var(--accent) }
+[role=status] { margin-block:1.5rem; color:var(--accent-3) }
+.controls { justify-content:start; flex-wrap:wrap; gap:.5rem }
+#check { background:var(--accent); color:var(--bg) }
+article { padding:2rem 0 5rem; border-top:0.0625rem solid var(--border-strong) }
+article p { max-width:52ch; margin:1rem 0 }
+@media(max-width:49rem){ section { flex-direction:column; gap:2rem } #board,.lesson { width:100%; max-width:30rem } #board { gap:.13rem; padding:.25rem } #board button { border-radius:.38rem } small { font-size:.6rem } }

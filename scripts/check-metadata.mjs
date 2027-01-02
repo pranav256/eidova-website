@@ -73,7 +73,7 @@ export function nextBuildId(html, headers) {
 export async function requireNextProduction() {
   const health = await requestWebsite('/api/health', { accept: 'application/json' });
   assert.match(health.response.headers.get('content-type') || '', /application\/json/i);
-  assert.deepEqual(JSON.parse(health.text), { status: 'ok', application: 'eidova-website', framework: 'nextjs' }, 'The target must be the native Artulo website, not a Vite or MCP server.');
+  assert.deepEqual(JSON.parse(health.text), { status: 'ok', application: 'artulo-website', framework: 'nextjs' }, 'The target must be the native Artulo website, not a Vite or MCP server.');
   const home = await requestWebsite('/');
   assert.match(home.response.headers.get('content-type') || '', /text\/html/i);
   const buildId = nextBuildId(home.text, home.response.headers);
@@ -356,8 +356,8 @@ export function buildMetadataPlan(catalog) {
     { kind: 'appearance', path: `/?theme=${sample.id}&mode=dark`, canonical: '/', expectedTitle: 'Artulo · Build websites worth looking at', expectedText: /Build websites worth looking at\./ },
     { kind: 'appearance', path: `/docs?theme=${sample.id}&mode=light`, canonical: '/docs', expectedTitle: 'The manual', expectedText: /The manual\./ },
     { kind: 'appearance', path: `/themes?page=2&theme=${sample.id}&mode=dark`, canonical: '/themes?page=2', expectedTitle: 'Website themes — page 2', description: listingDescription, expectedText: new RegExp(`${THEME_PAGE_SIZE + 1}–${Math.min(catalog.total, THEME_PAGE_SIZE * 2)} of ${catalog.total} themes`) },
-    { kind: 'appearance', path: `${sampleDetail}?theme=eidova-default&mode=system`, canonical: sampleDetail, expectedTitle: sample.detailTitle, description: sample.description, expectedText: samplePattern },
-    { kind: 'appearance', path: `${sampleDetail}/source?theme=eidova-default&mode=system`, canonical: `${sampleDetail}/source`, expectedTitle: `${sample.title} source`, noindex: true, expectedText: new RegExp(`${escapeRegExp(sample.title)} source files`) },
+    { kind: 'appearance', path: `${sampleDetail}?theme=artulo-default&mode=system`, canonical: sampleDetail, expectedTitle: sample.detailTitle, description: sample.description, expectedText: samplePattern },
+    { kind: 'appearance', path: `${sampleDetail}/source?theme=artulo-default&mode=system`, canonical: `${sampleDetail}/source`, expectedTitle: `${sample.title} source`, noindex: true, expectedText: new RegExp(`${escapeRegExp(sample.title)} source files`) },
   );
 
   return checks;

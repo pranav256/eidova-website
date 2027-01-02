@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-raster-reason",
+  "title": "Artulo Raster & Reason",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Ward Ink",
+    "audience": "Puzzle readers exploring the four-colour theorem",
+    "purpose": "Colour six wards so that neighbours across every border use different inks.",
+    "primaryAction": "Choose an ink and paint a ward. Use the border hints to correct any clashes."
+  },
+  "design": {
+    "summary": "A street plan divides a rectangle into five outer wards around a central market hall. Paint the wards and follow border hints to resolve matching colours on adjacent streets.",
+    "composition": [
+      "The map occupies a broad worktable. Four numbered inks sit beside it with the count of filled wards, the first matching border and controls for undoing or clearing a move.",
+      "On wide screens, Artulo places navigation and theme controls in a compact rail to the left of the opening poster. The catalog sets a pair of narrow items beside one large print, then reverses the pattern. Guide and setup pages use a horizontal index above the text."
+    ],
+    "typography": {
+      "body": "Inter gives each small ward a legible name.",
+      "display": "Large Inter text sits above the map like a poster title."
+    },
+    "palette": {
+      "background": "#fafaf7",
+      "surface": "#ffffff",
+      "ink": "#1b1d22",
+      "muted": "#575961",
+      "rule": "#71737b",
+      "action": "#2543ad",
+      "action-ink": "#ffffff"
+    },
+    "materials": [
+      "Cobalt ink",
+      "Lemon yellow",
+      "Black cartographic lines"
+    ],
+    "useCases": [
+      "Cartography lessons",
+      "Logic puzzles",
+      "Maths clubs"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Ward Ink | Map puzzle"
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original Ward Ink graphics, interaction, writing and website adapter",
+    "license": "MIT for the new work. Bundled fonts use OFL-1.1.",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "app.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/draft-raster-reason",
+        "license": "MIT adaptation with retained Apache-2.0 catalog notice.",
+        "files": [
+          "original/tokens.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "licenses/original/LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Reference declarations from theme-lab/kit/raster-reason.css preserved separately. The active sheet names accessible companion colours."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-raster-reason/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-raster-reason/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-raster-reason/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep all licenses, font notices and attribution. The original drawings are embedded locally."
+  },
+  "files": [
+    "original/tokens.css",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "LICENSE",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-dom-LICENSE.txt",
+    "licenses/react-LICENSE.txt",
+    "THIRD_PARTY_NOTICES.txt",
+    "fonts.css",
+    "index.html",
+    "styles.css",
+    "app.js",
+    "artulo.css",
+    "README.md",
+    "DESIGN.md"
+  ]
+}

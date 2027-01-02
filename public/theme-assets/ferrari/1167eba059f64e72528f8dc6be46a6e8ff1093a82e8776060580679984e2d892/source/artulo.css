@@ -1,0 +1,31 @@
+
+.site-theme-frame[data-site-theme='ferrari']{--site-background:#fffaf0;--site-ink:#0b0b0b;--site-surface:#ffffff;--site-action:#b80000;--site-action-ink:#ffffff;--site-muted:#63463a;--site-rule:#948375;  --background:var(--site-background);--foreground:var(--site-ink);--card:var(--site-surface);--card-foreground:var(--site-ink);--border:var(--site-rule);--input:var(--site-surface);--muted:var(--site-surface);--muted-foreground:var(--site-muted);--primary:var(--site-action);--primary-foreground:var(--site-action-ink);--secondary:var(--site-surface);--secondary-foreground:var(--site-ink);--action:var(--site-action);--action-foreground:var(--site-action-ink);--ring:var(--site-action);--site-font:"Helvetica Neue",Arial,sans-serif;--site-display:"Helvetica Neue",Arial,sans-serif;--font-sans:var(--site-font);--font-display:var(--site-display);font-family:var(--site-font);background:var(--site-background);color:var(--site-ink);color-scheme:light}
+.site-theme-frame[data-site-theme='ferrari'][data-appearance='dark']{--site-background:#0b0b0b;--site-ink:#fffaf0;--site-surface:#171717;--site-action:#dc0000;--site-action-ink:#ffffff;--site-muted:#e8dcc8;--site-rule:#8c7867;color-scheme:dark}
+@media(prefers-color-scheme:dark){.site-theme-frame[data-site-theme='ferrari'][data-appearance='system']{--site-background:#0b0b0b;--site-ink:#fffaf0;--site-surface:#171717;--site-action:#dc0000;--site-action-ink:#ffffff;--site-muted:#e8dcc8;--site-rule:#8c7867;color-scheme:dark}}
+.site-theme-frame[data-site-theme='ferrari'] .site-header {position:relative;background:var(--site-background);backdrop-filter:none}
+.site-theme-frame[data-site-theme='ferrari'] .header-inner {display:flex;flex-wrap:wrap;justify-content:space-between}
+.site-theme-frame[data-site-theme='ferrari'] .home-title-mark {background:none}
+.site-theme-frame[data-site-theme='ferrari'] .home-actions .migration-link-primary {background:var(--site-action);color:var(--site-action-ink)}
+.site-theme-frame[data-site-theme='ferrari'] .site-theme-appearance {display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.site-theme-frame[data-site-theme='ferrari'] :is(.site-theme-main,.docs-content,.docs-section-heading>div,.lustre-connect>*,.lustre-index>*) {min-width:0}
+.site-theme-frame[data-site-theme='ferrari'] .home-hero{display:block;min-height:0;padding:0}
+.site-theme-frame[data-site-theme='ferrari'] .theme-wall{display:none}
+.site-theme-frame[data-site-theme='ferrari']{--site-section-gap:clamp(1.5rem,4vw,3rem)}
+.site-theme-frame[data-site-theme='ferrari'] .site-theme-header{background:var(--site-surface);border-bottom:.18rem solid var(--site-action)}
+.site-theme-frame[data-site-theme='ferrari'] .site-theme-main{grid-template-columns:minmax(0,1fr)}
+.site-theme-frame[data-site-theme='ferrari'] .site-theme-hero{max-width:none;background:var(--site-surface);border-bottom:.5rem solid var(--site-action);padding:clamp(1rem,4vw,4rem)}
+.site-theme-frame[data-site-theme='ferrari'] .site-theme-hero h1{font-size:clamp(2.4rem,7vw,8rem);letter-spacing:-.065em;line-height:.95}
+.site-theme-frame[data-site-theme='ferrari'] .site-theme-controls{display:flex;flex-wrap:wrap;gap:1rem;justify-content:end;padding-block:1rem}
+.site-theme-frame[data-site-theme='ferrari'] .site-theme-hero .home-hero{display:flex;flex-wrap:wrap;align-items:end;gap:1rem}
+.site-theme-frame[data-site-theme='ferrari'] .footer-top{display:flex;flex-wrap:wrap;gap:2rem}
+.site-theme-frame[data-site-theme='ferrari'] .footer-statement{flex-basis:100%;font-size:clamp(2rem,5vw,4.5rem)}
+.site-theme-frame[data-site-theme='ferrari'] .docs-navigation{position:static;border-block:.15rem solid var(--site-action);padding:1rem}
+@media(min-width:68rem){.site-theme-frame[data-site-theme='ferrari'][data-page='home'] .site-theme-main{grid-template-columns:minmax(0,3fr) minmax(16rem,1fr)}.site-theme-frame[data-site-theme='ferrari'] .site-theme-hero{grid-column:1/-1}.site-theme-frame[data-site-theme='ferrari'] .site-theme-secondary{align-content:start}.site-theme-frame[data-site-theme='ferrari'] .lustre-editions{grid-template-columns:minmax(0,1fr)}.site-theme-frame[data-site-theme='ferrari'] .docs-layout{grid-template-columns:15rem minmax(0,1fr)}}
+.site-theme-frame[data-site-theme='ferrari'] .site-theme-primary{background:var(--site-surface);padding:1.5rem}
+.site-theme-frame[data-site-theme='ferrari'] .site-theme-secondary{display:flex;flex-wrap:wrap;gap:1rem}
+.site-theme-frame[data-site-theme='ferrari'] .site-theme-secondary>*{flex:1 1 18rem;padding:1rem;border:0.0625rem solid var(--site-rule)}
+.site-theme-frame[data-site-theme='ferrari'] section[aria-label='Theme catalog']>ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr))}
+.site-theme-frame[data-site-theme='ferrari'] .site-theme-footer{border-top:.4rem solid var(--site-action)}
+
+@media(max-width:42.5rem){.site-theme-frame[data-site-theme='ferrari'] :is(.desktop-navigation,.header-actions){display:none}.site-theme-frame[data-site-theme='ferrari'] .mobile-menu nav{background:var(--site-surface);color:var(--site-ink);z-index:10}.site-theme-frame[data-site-theme='ferrari'] .footer-top{display:grid;grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.site-theme-frame[data-site-theme='ferrari'] *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

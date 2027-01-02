@@ -1,0 +1,80 @@
+/* Hallmark · Clay · bracelet workbench · twelve ceramic controls */
+/* The ring is the editor. The numbered list below repeats the full order in words. */
+:root {
+  --brick: #a3442f; --milk: #fff7df; --pine: #23544b; --honey: #edb45c; --plum: #663954;
+  --glint: rgb(255 255 255 / .55); --shade: rgb(57 24 11 / .24); --clear: transparent;
+  --well: inset .35rem .45rem 1.1rem var(--shade), inset -.45rem -.45rem .9rem var(--glint);
+  --glaze: radial-gradient(ellipse at 33% 18%,var(--glint),var(--clear) 25%);
+}
+* { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+body { margin: auto; padding: 0 clamp(1rem,4vw,3rem); max-width: 78rem; color: var(--fg); background: var(--bg); font: 1rem/var(--leading-body) var(--font-body); }
+header, nav, footer, .brand { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .8rem 1.5rem; }
+header, footer { padding-block: 1.65rem; }
+nav a, footer a, .brand { display: inline-flex; align-items: center; min-height: 2.75rem; }
+a { color: inherit; text-underline-offset: .28em; }
+.brand { gap: .65rem; font-size: 1.35rem; font-weight: 800; letter-spacing: -.045em; text-decoration: none; }
+.brand span { width: 1.65rem; height: 1.65rem; border-radius: 50%; border: .5rem solid var(--accent); box-shadow: .35rem .2rem 0 var(--pine); }
+.skip { position: absolute; top: -8rem; background: var(--surface); }
+.skip:focus { top: .4rem; }
+:focus-visible { outline: .2rem solid var(--fg); outline-offset: .2rem; }
+h1, h2, legend { font-family: var(--font-display); letter-spacing: var(--tracking-display); line-height: var(--leading-tight); overflow-wrap: break-word; min-width: 0; margin: 0; }
+h1 { font-size: clamp(2.25rem,5vw,4rem); text-align: center; margin-top: 1rem; }
+.intro { text-align: center; color: var(--fg-2); margin: 1rem 0 2rem; }
+#studio:not([hidden]) { display: grid; grid-template-columns: minmax(10rem,1fr) minmax(0,2.6fr) minmax(12rem,1.2fr); align-items: center; gap: clamp(1rem,3vw,3rem); scroll-margin-block: 1rem; }
+fieldset { padding: 0; margin: 0; min-width: 0; border: 0; display: grid; gap: .8rem; }
+legend, .tools h2 { padding: 0; font-size: 1.2rem; font-weight: 700; }
+legend { margin-bottom: 1rem; }
+label, button { color: var(--fg); background: var(--surface); border: 0; border-radius: var(--radius-md); min-height: 3rem; font: inherit; font-weight: 650; cursor: pointer; box-shadow: var(--elev-raised); }
+label { display: flex; align-items: center; gap: .65rem; padding: .6rem .8rem; position: relative; }
+input { margin: 0; width: 1.1rem; height: 1.1rem; accent-color: var(--pine); }
+label:has(:checked) { box-shadow: inset 0 0 0 .15rem var(--pine); }
+.brick { --clay: var(--brick); --ink: var(--milk); }
+.milk { --clay: var(--milk); --ink: var(--fg); }
+.pine { --clay: var(--pine); --ink: var(--milk); }
+.honey { --clay: var(--honey); --ink: var(--fg); }
+.plum { --clay: var(--plum); --ink: var(--milk); }
+label span, .ring button { background: var(--glaze), var(--clay); border-radius: 50%; box-shadow: inset -.25rem -.35rem .6rem var(--shade), inset .15rem .1rem .35rem var(--glint), .1rem .35rem .45rem var(--shade); }
+label span { width: 1.6rem; height: 1.6rem; }
+.tray { position: relative; width: 100%; aspect-ratio: 1; background: var(--surface-warm); box-shadow: var(--well); border-radius: 50%; }
+.ring { position: absolute; inset: 0; }
+.ring::before { content: ''; position: absolute; inset: 12%; border: .18rem solid var(--fg-2); border-radius: 50%; }
+.ring button {
+  position: absolute; left: 50%; top: 50%; width: 17.5%; aspect-ratio: 1; min-height: 0; padding: 0;
+  transform: translate(-50%,-50%) rotate(var(--angle)) translateY(-217%) rotate(calc(-1 * var(--angle)));
+  color: var(--ink); font-size: clamp(.85rem,1.6vw,1.2rem); font-variant-numeric: tabular-nums;
+}
+.hub { position: absolute; inset: 30%; display: grid; align-content: center; text-align: center; color: var(--fg-2); font-size: .9rem; }
+.hub strong { font-size: clamp(1.3rem,3vw,2.6rem); color: var(--fg); line-height: 1.2; letter-spacing: -.04em; }
+.tools { display: grid; gap: .85rem; }
+.tools button { padding: .6rem 1rem; }
+#undo { background: var(--bg); box-shadow: inset 0 0 0 .08rem var(--fg-2); }
+button:disabled { cursor: default; opacity: .5; }
+#export { background: var(--pine); color: var(--milk); }
+button:enabled:hover, label:hover { outline: .15rem solid var(--fg); outline-offset: .12rem; }
+button:enabled:active { box-shadow: var(--well); }
+#feedback { min-height: 4.5em; margin: 0; font-size: .9rem; color: var(--fg-2); }
+#recipe, #guide { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,2fr); gap: 2rem; padding-block: clamp(2rem,5vw,4rem); border-top: .1rem solid var(--border); }
+#recipe { margin-top: 4rem; }
+h2 { font-size: clamp(1.75rem,3vw,2.4rem); }
+ol { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: .65rem 2rem; margin: 0; padding-left: 1.8rem; }
+#counts { background: var(--surface); border-radius: var(--radius-sm); padding: 1rem; }
+details { padding-block: .8rem; border-bottom: .08rem solid var(--border); }
+summary { font-weight: 700; cursor: pointer; }
+details p { max-width: 55ch; }
+footer { border-top: .1rem solid var(--border); font-weight: 650; }
+@media (max-width: 54rem) {
+  #studio:not([hidden]) { grid-template-columns: minmax(0,1fr); gap: 1.5rem; }
+  fieldset { display: flex; gap: .65rem; flex-wrap: wrap; }
+  label { flex: 1 1 6rem; padding: .5rem; justify-content: center; gap: .45rem; font-size: .9rem; }
+  label span { width: 1.25rem; height: 1.25rem; }
+  .tray { max-width: 30rem; margin: auto; }
+  .tools { grid-template-columns: repeat(auto-fit,minmax(min(100%,8rem),1fr)); }
+  .tools h2, #feedback, #export { grid-column: 1 / -1; }
+  #feedback { min-height: 0; }
+  #recipe, #guide { grid-template-columns: minmax(0,1fr); gap: 1rem; }
+}
+@media (max-width: 32rem) {
+  ol { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  nav { font-size: .95rem; }
+}

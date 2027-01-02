@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-octolane-footer",
+  "title": "Artulo Continuum · The Closing Hour",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "The Closing Hour",
+    "audience": "Residents planning a free evening in a fictional town",
+    "purpose": "Find a shared space open for a full evening visit in Westmere.",
+    "primaryAction": "Choose a day, arrival and stay length, then read the venue notes."
+  },
+  "design": {
+    "summary": "A sunset clock opens a civic directory of five public spaces. Each matching row unfolds to show where to go and what to bring.",
+    "composition": [
+      "Collect the three time choices in a single tinted band above a continuously numbered list.",
+      "Keep the weekly timetable within reach below the list. End with a sliver of orange light behind an ink skyline.",
+      "A narrow side index lines up with a wide directory of numbered theme records. The masthead and navigation form two separate rows. A broad footer holds the final links over a diagonal stripe."
+    ],
+    "typography": {
+      "body": "Inter,system-ui,sans-serif",
+      "display": "Inter,system-ui,sans-serif"
+    },
+    "palette": {
+      "background": "#fffaeb",
+      "ink": "#1f1f1f",
+      "surface": "#fff0c2",
+      "muted": "#3d3d3d",
+      "rule": "#b4a77d",
+      "action": "#fa520f",
+      "actionInk": "#17130c"
+    },
+    "materials": [
+      "Cream timetable",
+      "Orange setting sun",
+      "Ink skyline"
+    ],
+    "useCases": [
+      "Evening directories",
+      "Community venues",
+      "Opening hours guides"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "The Closing Hour | Evening spaces in Westmere"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "LICENSE.txt",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "artulo.css",
+    "fonts.css",
+    "index.html",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "script.js",
+    "styles.css",
+    "tokens.css"
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original writing, diagrams and code",
+    "license": "MIT for authored work, OFL-1.1 for fonts",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/draft-octolane-footer",
+        "license": "MIT for the draft with original terms retained in licenses/original",
+        "files": [
+          "fonts.css",
+          "tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/original/LICENSE",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt"
+        ],
+        "note": "Continuum Decision Archive supplies the cream palette, linked records and Inter fonts. The sunset and waterfront are original drawings."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-octolane-footer/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-octolane-footer/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-octolane-footer/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt"
+    ],
+    "redistributionNotes": "Preserve the listed notices with The Closing Hour. The illustrations and interaction code are original to this edition."
+  }
+}

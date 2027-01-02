@@ -1,0 +1,42 @@
+.site-theme-frame[data-site-theme='recent-qbx3yl2'] {
+  --site-background:#1949d8; --site-surface:#123aac; --site-ink:#f5f5f3; --site-muted:#d3e2ff; --site-rule:#a8c1ff; --site-action:#ffea75; --site-action-ink:#102c96;
+  --site-font:Arial,Helvetica,sans-serif; --site-display:Georgia,serif; --number-face:'Courier New',monospace; --site-section-gap:clamp(2rem,4vw,4rem); --chalk:#2459ff;
+  &[data-appearance='dark'] { --site-background:#0d2271; --site-surface:#112d90; --chalk:#1539a1 }
+  @media(prefers-color-scheme:dark) { &[data-appearance='system'] { --site-background:#0d2271; --site-surface:#112d90; --chalk:#1539a1 } }
+  & .site-theme-header { border-inline-end:.08rem solid var(--site-rule); background:var(--site-surface) }
+  & .site-theme-header > header { background:var(--site-surface); border:none }
+  & .desktop-navigation a[aria-current='page'] { text-decoration:underline; text-underline-offset:.3em }
+  & .site-theme-controls { padding:1.2rem; display:flex; gap:.8rem; flex-wrap:wrap; justify-content:space-between; border-bottom:.08rem solid var(--site-rule) }
+  & .site-theme-main { max-width:82rem; display:grid; grid-template-columns:minmax(0,1fr) }
+  & .site-theme-hero { max-width:none; padding:0; border:0 }
+  & h1 { font:400 clamp(2.8rem,6vw,6rem)/1 var(--site-display); letter-spacing:-.06em; overflow-wrap:anywhere }
+  & :is(.home-hero,.migration-heading,.migration-playground,.docs-layout,.footer-top) { display:grid; grid-template-columns:minmax(0,1fr); gap:1.8rem; align-items:center; padding:0; min-height:0 }
+  & .home-hero-copy { text-align:left; margin:0 }
+  & .theme-wall { width:100%; background:var(--chalk); border-radius:1rem; border:.08rem dashed var(--site-rule); padding:1.5rem }
+  & :is(.resource-list,[aria-label='Theme catalog']>ul) { display:grid; grid-template-columns:minmax(0,1fr); gap:0; counter-reset:exercise }
+  & :is(.resource-list,[aria-label='Theme catalog']>ul)>* { counter-increment:exercise; padding:2rem 0; min-width:0; border:0; border-radius:0; border-top:.08rem solid var(--site-rule); background:none }
+  & :is(.resource-list,[aria-label='Theme catalog']>ul)>*::before { content:counter(exercise,decimal-leading-zero); display:block; font:1.2rem var(--number-face); color:var(--site-action); margin-bottom:1rem }
+  & :is(.docs-navigation,.migration-playground-chooser) { display:flex; flex-wrap:wrap; position:static; align-items:center; gap:1rem; padding-block:1rem; border-block:.08rem dashed var(--site-rule) }
+  & :is(.docs-section,.migration-setup) { max-width:48rem; margin:auto; padding-block:2rem }
+  & .site-theme-secondary { padding-block:1.7rem; border-block:.08rem dashed var(--site-rule) }
+  & .site-theme-footer { border-top:.08rem dashed var(--site-rule); padding:2rem var(--site-gutter); background:var(--site-surface) }
+  @media(min-width:72rem) {
+    & .home-hero { grid-template-columns:minmax(0,4fr) minmax(0,7fr) }
+    & :is(.migration-heading,.footer-top) { grid-template-columns:repeat(2,minmax(0,1fr)) }
+    & .migration-playground { grid-template-columns:minmax(0,1fr) minmax(0,2fr); align-items:start }
+    & .migration-playground-chooser { flex-direction:column; align-items:stretch }
+  }
+}
+
+/* Multiplication ring: give the selected artwork its own broad row above worked examples. */
+.site-theme-frame[data-site-theme='recent-qbx3yl2'] .site-theme-main { grid-template-columns:minmax(0,1fr); }
+.site-theme-frame[data-site-theme='recent-qbx3yl2'] .site-theme-hero { max-width:74rem; margin-inline:auto; }
+.site-theme-frame[data-site-theme='recent-qbx3yl2'] .site-theme-primary :is(.lustre-editions,.resource-list,[aria-label='Theme catalog'] > ul) { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.site-theme-frame[data-site-theme='recent-qbx3yl2'] .site-theme-primary :is(.lustre-edition,.resource-list > li,[aria-label='Theme catalog'] > ul > li) { border-block:.0625rem solid var(--site-rule); padding:1rem; }
+.site-theme-frame[data-site-theme='recent-qbx3yl2'] .site-theme-secondary { grid-column:1/-1; border-top:.0625rem solid var(--site-rule); padding-top:1.5rem; }
+.site-theme-frame[data-site-theme='recent-qbx3yl2'] .docs-layout { display:grid; align-items:start; grid-template-columns:minmax(0,1fr) 14rem; }
+.site-theme-frame[data-site-theme='recent-qbx3yl2'] .docs-navigation { grid-column:2; grid-row:1; }
+.site-theme-frame[data-site-theme='recent-qbx3yl2'] .docs-content { grid-column:1; grid-row:1; }
+@media(max-width:54rem){.site-theme-frame[data-site-theme='recent-qbx3yl2'] .site-theme-primary :is(.lustre-editions,.resource-list,[aria-label='Theme catalog'] > ul){grid-template-columns:minmax(0,1fr)}.site-theme-frame[data-site-theme='recent-qbx3yl2'] .docs-layout{grid-template-columns:minmax(0,1fr)}.site-theme-frame[data-site-theme='recent-qbx3yl2'] .docs-navigation,.site-theme-frame[data-site-theme='recent-qbx3yl2'] .docs-content{grid-column:1;grid-row:auto}}
+.site-theme-frame[data-site-theme='recent-qbx3yl2'] .site-theme-primary :is(.lustre-edition,.resource-list > li) { grid-template-columns:minmax(0,1fr); gap:1rem; min-width:0; }
+.site-theme-frame[data-site-theme='recent-qbx3yl2'] .lustre-edition:nth-child(even) > .lsp-work-open { order:0; }

@@ -130,7 +130,7 @@ test('home recovery preserves explicit appearance without carrying route queries
     ['', '/'],
     ['?theme=paper-archive&mode=dark&q=private&file-page=4', '/?theme=paper-archive&mode=dark'],
     ['?mode=system', '/?mode=system'],
-    ['?theme=eidova-default', '/?theme=eidova-default'],
+    ['?theme=artulo-default', '/?theme=artulo-default'],
     ['?theme=https%3A%2F%2Fevil.test%2F&mode=dark', '/?mode=dark'],
     ['?theme=paper-archive&mode=invalid', '/?theme=paper-archive'],
     ['?theme=&mode=', '/'],
@@ -139,7 +139,7 @@ test('home recovery preserves explicit appearance without carrying route queries
     const view = errorView(search);
     const home = nodes(view.tree).find(node => node.type === 'a');
     assert.equal(home.props.href, expected);
-    assert.equal(new URL(home.props.href, 'https://eidova.test').origin, 'https://eidova.test');
+    assert.equal(new URL(home.props.href, 'https://artulo.test').origin, 'https://artulo.test');
     assert.equal(nodes(view.initial).find(node => node.type === 'a').props.href, '/', 'initial render is deterministic');
   }
 });

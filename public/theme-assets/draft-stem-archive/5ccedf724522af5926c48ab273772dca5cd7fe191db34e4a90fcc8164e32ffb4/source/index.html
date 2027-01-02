@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Reel Mark | Cassette cue practice</title>
+  <meta name="description" content="Practise locating a cassette cue by winding a model tape and comparing elapsed time with the selected field note.">
+  <link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head><body id="top">
+<header><strong>Reel Mark</strong><a href="#method">How it works</a></header>
+<main><h1>Find the cue</h1><p>Wind the cassette to within two seconds of a field note.</p>
+<div class="bench"><section aria-label="Cassette"><svg viewBox="0 0 440 270" aria-hidden="true">
+  <rect x="2" y="2" width="436" height="266" rx="21" fill="var(--primary)"/>
+  <rect x="20" y="19" width="400" height="182" rx="12" fill="var(--card)"/>
+  <g fill="var(--foreground)" font-family="var(--body)"><text x="39" y="53" font-size="23" font-weight="600">Harbour sounds</text><text x="400" y="53" text-anchor="end" font-size="18">30 min</text></g>
+  <path d="M20 118H420M20 150H420" stroke="var(--secondary)" stroke-width="25"/>
+  <rect x="61" y="68" width="318" height="102" rx="49" fill="var(--primary)"/>
+  <rect x="171" y="94" width="98" height="50" rx="5" fill="var(--background)"/>
+  <path d="M179 132V108M190 119V108M201 119V108M212 119V108M223 132V108M234 119V108M245 119V108M256 119V108" stroke="var(--foreground)" stroke-width="2"/>
+  <g transform="translate(118 119)"><circle r="46" fill="var(--background)"/><circle id="supply" r="20" fill="var(--foreground)"/><g transform="scale(.66)"><circle r="26" fill="var(--background)"/><circle r="19" fill="var(--primary)"/><rect transform="rotate(0)" x="-3" y="-21" width="6" height="9" rx="1" fill="var(--background)"/><rect transform="rotate(60)" x="-3" y="-21" width="6" height="9" rx="1" fill="var(--background)"/><rect transform="rotate(120)" x="-3" y="-21" width="6" height="9" rx="1" fill="var(--background)"/><rect transform="rotate(180)" x="-3" y="-21" width="6" height="9" rx="1" fill="var(--background)"/><rect transform="rotate(240)" x="-3" y="-21" width="6" height="9" rx="1" fill="var(--background)"/><rect transform="rotate(300)" x="-3" y="-21" width="6" height="9" rx="1" fill="var(--background)"/></g></g><g transform="translate(322 119)"><circle r="46" fill="var(--background)"/><circle id="takeup" r="20" fill="var(--foreground)"/><g transform="scale(.66)"><circle r="26" fill="var(--background)"/><circle r="19" fill="var(--primary)"/><rect transform="rotate(0)" x="-3" y="-21" width="6" height="9" rx="1" fill="var(--background)"/><rect transform="rotate(60)" x="-3" y="-21" width="6" height="9" rx="1" fill="var(--background)"/><rect transform="rotate(120)" x="-3" y="-21" width="6" height="9" rx="1" fill="var(--background)"/><rect transform="rotate(180)" x="-3" y="-21" width="6" height="9" rx="1" fill="var(--background)"/><rect transform="rotate(240)" x="-3" y="-21" width="6" height="9" rx="1" fill="var(--background)"/><rect transform="rotate(300)" x="-3" y="-21" width="6" height="9" rx="1" fill="var(--background)"/></g></g>
+  <path d="M69 265L83 217H357L371 265" fill="none" stroke="var(--primary-foreground)" stroke-width="2"/>
+  <g fill="var(--primary-foreground)"><circle cx="120" cy="246" r="9"/><circle cx="320" cy="246" r="9"/><circle cx="158" cy="239" r="6"/><circle cx="282" cy="239" r="6"/></g>
+</svg>
+<div class="meters"><div>Elapsed<span id="elapsed"></span></div><div>Remaining<span id="remaining"></span></div></div></section>
+<section aria-label="Tape controls"><label for="cue">Field note</label><select id="cue"><option value="450">07:30 · Gulls on the pier</option><option value="900" selected>15:00 · Market opens</option><option value="1350">22:30 · Last ferry</option></select>
+<div class="readout"><label for="turns">Reel turns</label><span id="counter"></span></div>
+<input type="range" min="0" max="1000" step="1" value="500" id="turns" aria-describedby="feedback">
+<div class="buttons"><button id="back">Back one turn</button><button id="forward">Add one turn</button></div>
+<p role="status" id="feedback"></p><button id="rewind">Rewind</button></section></div>
+<details id="method"><summary>How it works</summary><p>Each turn adds one layer to the receiving reel on the right. The larger that reel grows, the more tape each turn collects. Half the turns take you only about twelve minutes into this thirty-minute recording.</p><p>The clock follows the area of tape around the hub. This silent model uses a thousand turns and shows time to the nearest second. The harbour recording and field notes are fictional.</p></details></main>
+<noscript>Enable JavaScript to use Reel Mark.</noscript>
+<footer><a href="#top">Back to top</a><a href="NOTICE.txt">Credits</a></footer>
+</body></html>

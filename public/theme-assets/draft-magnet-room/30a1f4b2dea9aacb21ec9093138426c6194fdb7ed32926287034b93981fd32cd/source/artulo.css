@@ -1,0 +1,29 @@
+/* Hallmark · theme: Artulo Pranav · Magnet Room · shape: interactive site */
+/* Critique: preserve the reading order and all controls on small screens. */
+@font-face{font-family:Inter32;font-style:normal;font-display:swap;font-weight:400;src:url('./assets/inter-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:Inter32;font-style:normal;font-display:swap;font-weight:500;src:url('./assets/inter-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:Inter32;font-style:normal;font-display:swap;font-weight:600;src:url('./assets/inter-latin-600-normal.woff2') format('woff2')}
+
+.site-theme-frame[data-site-theme='draft-magnet-room']{
+  --site-background:#eaece6;--site-surface:#f4f6ef;--site-ink:#1c2821;--site-muted:#4d5f51;--site-rule:#849783;--site-action:#294e3e;--site-action-ink:#fffef2;color-scheme:light;
+  --site-font:Inter32,system-ui,sans-serif;--site-display:var(--site-font);--font-sans:var(--site-font);--font-display:var(--site-display);
+  --background:var(--site-background);--foreground:var(--site-ink);--card:var(--site-surface);--card-foreground:var(--site-ink);--primary:var(--site-action);--primary-foreground:var(--site-action-ink);--muted:var(--site-background);--muted-foreground:var(--site-muted);--border:var(--site-rule);--input:var(--site-surface);--ring:var(--site-ink);
+  font:1rem/1.55 var(--site-font);color:var(--site-ink);background:var(--site-background);overflow-wrap:anywhere
+}
+.site-theme-frame[data-site-theme='draft-magnet-room'][data-appearance='dark']{--site-background:#141a16;--site-surface:#253028;--site-ink:#eff3e8;--site-muted:#bac9b4;--site-rule:#81967e;--site-action:#d8e4bd;--site-action-ink:#202b1e;color-scheme:dark}
+@media(prefers-color-scheme:dark){.site-theme-frame[data-site-theme='draft-magnet-room'][data-appearance='system']{--site-background:#141a16;--site-surface:#253028;--site-ink:#eff3e8;--site-muted:#bac9b4;--site-rule:#81967e;--site-action:#d8e4bd;--site-action-ink:#202b1e;color-scheme:dark}}
+.site-theme-frame[data-site-theme='draft-magnet-room']{
+  & :focus-visible{outline:.2rem solid var(--site-ink);outline-offset:.22rem}
+  & .site-theme-main :is(h1,h2,h3){min-width:0;overflow-wrap:break-word}
+  @media(prefers-reduced-motion:reduce){& .theme-wall-track{animation:none}}
+  --site-gutter:clamp(.9rem,2.5vw,3rem);--site-section-gap:2rem;
+  & .desktop-navigation{display:flex;flex-direction:column;gap:.7rem} & .desktop-navigation a{padding:.65rem 1rem;border-radius:2rem;border:.0625rem solid var(--site-rule)}
+  & .site-theme-main{display:grid;grid-template-columns:minmax(0,1fr);max-width:82rem} & .site-theme-main>*{grid-column:1/-1;min-width:0}
+  & .home-hero{display:flex;flex-direction:column;align-items:stretch;min-height:auto;gap:1.4rem;padding:0} & .home-hero-copy{width:100%;max-width:none}
+  & .site-theme-main h1{font:500 clamp(2.5rem,5vw,5.2rem)/1 var(--site-font);letter-spacing:-.06em}
+  & .theme-wall{position:relative;inset:auto;width:100%;height:clamp(15rem,28vw,26rem);margin:0;padding:1.4rem;background:color-mix(in srgb,var(--site-action) 12%,var(--site-background));border:.1rem solid var(--site-rule);border-radius:1.7rem}
+  & [aria-label='Theme catalog']>ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.6rem;padding:.8rem;background:var(--site-surface);border-radius:1.5rem} & [aria-label='Theme catalog']>ul>li{background:var(--site-background);border-radius:1rem;padding:.8rem}
+  & :is(.docs-navigation,.site-theme-secondary){display:flex;flex-wrap:wrap;gap:.9rem;align-items:start;padding:1rem;border:.08rem solid var(--site-rule);border-radius:1.3rem} & .site-theme-secondary>*{min-width:0;flex:1 1 17rem}
+  & .footer-top{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));gap:1.4rem} & .footer-statement{grid-column:1/-1;text-align:right;justify-self:end;max-width:28ch}
+  @media(min-width:72rem){& .home-hero-copy{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:1rem;align-items:center} & .home-hero-copy h1{grid-row:span 3} & [aria-label='Theme catalog']>ul{grid-template-columns:repeat(2,minmax(0,1fr))} & [aria-label='Theme catalog']>ul>li:nth-child(5n){grid-column:1/-1}}
+}

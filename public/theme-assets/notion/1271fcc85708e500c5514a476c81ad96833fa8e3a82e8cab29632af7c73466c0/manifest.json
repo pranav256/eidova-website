@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "notion",
+  "title": "Notion",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Half Fold",
+    "audience": "Students practising short definitions",
+    "purpose": "Write a small deck of questions and review the ones you miss until you remember them.",
+    "primaryAction": "Reveal an answer and decide whether to see it again"
+  },
+  "design": {
+    "summary": "A warm white notebook shows one prompt at a time. A little folded-paper bird marks the start of the deck and a blue underline marks progress.",
+    "composition": [
+      "Notebook margin",
+      "Question page",
+      "Confidence controls",
+      "Card editor"
+    ],
+    "typography": {
+      "body": "\"NotionInter\",Inter,system-ui,sans-serif",
+      "display": "\"NotionInter\",Inter,system-ui,sans-serif"
+    },
+    "palette": {
+      "paper": "#ffffff",
+      "ink": "#171614",
+      "surface": "#f6f5f4",
+      "rule": "#d8d5d2",
+      "muted": "#615d59",
+      "action": "#005bab",
+      "on": "#ffffff"
+    },
+    "materials": [
+      "Warm grey paper",
+      "Blue pencil",
+      "Faint rules"
+    ],
+    "useCases": [
+      "Flashcard practice",
+      "Vocabulary revision",
+      "Peer tutoring"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Half Fold | Flashcard practice"
+    }
+  ],
+  "files": [
+    {
+      "path": "CATALOG.txt",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "DESIGN.md",
+      "bytes": 567,
+      "sha256": "fe976ba5d8f5ec1116f13353059734cf11a41467ca575464b91bc3053da490d3",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 574,
+      "sha256": "7f09cb19415a61890f2d66b3abe8f0b9bbde509e9cdbefe80ff17585a00f956f",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 3127,
+      "sha256": "3588b7db835776522a8fbd8127f586ada55cf65fca2895dfcd4779be71e04431",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 1922,
+      "sha256": "1b629aa9e9e5db6817f1b02238620e2c4d66747a621dcd570c7801ab4e316255",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2509,
+      "sha256": "5463fb63fc0192225f88c143b0e9323290e8b0c9f24e78172d99a50710e5ca02",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 3385,
+      "sha256": "83f6e80f9efadcc5f10e5fe5d7e1d194de4ea7f0a540c47c3e339c465422a020",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 2539,
+      "sha256": "805fdd37a0c5905c45c854a53e6b6c8bbc6c25f359503283ad8c1a8f1de2a1d6",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Open Design contributors, bundled Notion design system. Adapted colours, materials and font stacks.",
+        "license": "Apache-2.0 per bundled catalog, supplied terms retained",
+        "files": [],
+        "notices": [
+          "CATALOG.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "CATALOG.txt",
+      "LICENSE.txt"
+    ],
+    "redistributionNotes": "Retain CATALOG.txt, LICENSE.txt. The Half Fold interface, illustration and interactions are original."
+  },
+  "revision": "1271fcc85708e500c5514a476c81ad96833fa8e3a82e8cab29632af7c73466c0",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 9858,
+    "sha256": "cb81ed6b60b4575b5a1196df3168251af55c18b62dfc61670764a1f444954c5d",
+    "mimeType": "application/gzip"
+  }
+}

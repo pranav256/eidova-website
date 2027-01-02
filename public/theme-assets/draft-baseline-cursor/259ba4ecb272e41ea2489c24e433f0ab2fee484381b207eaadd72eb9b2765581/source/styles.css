@@ -1,0 +1,46 @@
+/* Hallmark · Artulo Cursor · Slate Room */
+/* The picture and sound marks have written frame numbers. Both tracks are schematic. */
+:root { --background:#f2f1ed; --surface:#fafafa; --ink:#26251e; --muted:#57564e; --rule:#797970; --action:#26251e; --action-ink:#ffffff; --face:Inter,sans-serif; --orange:#f54e00; --metal:#26251e; --stock:#ebeae5; }
+@media(prefers-color-scheme:dark) { :root { --background:#191916; --surface:#26251e; --ink:#f2f1ed; --muted:#c5c4bd; --rule:#8e8c82; --action:#f2f1ed; --action-ink:#26251e; color-scheme:dark;  } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0; background:var(--background); color:var(--ink); font:1rem/1.5 var(--face) }
+h1,h2,p,figure { margin:0 }
+h1,h2 { line-height:1.08; text-wrap:balance; overflow-wrap:break-word; font-weight:600 }
+button,input,select { color:inherit; min-height:2.85rem; font:inherit }
+button,summary,select { cursor:pointer }
+button,select { background:var(--surface); border:.08rem solid var(--rule); padding:.55rem .9rem }
+button:disabled { background:var(--background); color:var(--muted); border-style:dashed; cursor:default }
+button:enabled:active { transform:translateY(.08rem) }
+button:enabled:hover,summary:hover { text-decoration:underline; text-underline-offset:.2em }
+a { color:inherit; text-underline-offset:.22em; display:inline-flex; align-items:center; min-height:2.85rem }
+:focus-visible { outline:.18rem solid var(--action); outline-offset:.18rem }
+svg { display:block; max-width:100% }
+[hidden] { display:none }
+body { padding:0 5%; max-width:83rem; margin:auto }
+header,figcaption,label,.keys { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.7rem }
+header { padding:.6rem 0; border-bottom:.08rem solid var(--rule) }
+header b { font-size:1.55rem; letter-spacing:-.065em }
+main { display:grid; grid-template-columns:minmax(17rem,1fr) minmax(0,1.55fr); align-items:center; gap:2rem 6%; margin:3rem 0 }
+h1 { font-size:clamp(3rem,5vw,5.4rem); line-height:1; letter-spacing:-.08em }
+#intro { font-size:1.15rem; margin:1rem 0 1.5rem; max-width:33ch }
+#frames,label,li { font-variant-numeric:tabular-nums }
+#frames { padding-block:.8rem; border-block:.08rem solid var(--rule) }
+label { margin-top:1.2rem }
+input { display:block; margin:0; width:100%; accent-color:var(--action) }
+.keys { justify-content:flex-start; margin:.6rem 0 1rem }
+button { border-radius:.4rem }
+#check { background:var(--action); color:var(--action-ink) }
+[role=status] { min-height:3rem }
+figure { background:var(--stock); color:var(--metal); border:.45rem solid var(--metal); border-radius:1rem; padding:1rem }
+figcaption { border-bottom:.12rem solid var(--metal); padding-bottom:.7rem }
+svg { width:100%; fill:var(--metal) }
+text { text-anchor:middle; font:500 1.45rem Inter,sans-serif }
+#stripe path,#frame { fill:var(--stock) }
+.line { stroke:var(--metal); stroke-width:5 }
+.ruler path,.base,#cue { stroke:var(--metal); stroke-width:2 }
+#cue { stroke-dasharray:6 4; stroke-width:3 }
+#wave { fill:none; stroke:var(--orange); stroke-width:3 }
+aside { grid-column:1/-1; display:grid; grid-template-columns:1fr 3fr; gap:1rem; padding:1.35rem 0; border-block:.1rem solid var(--rule) }
+ol { list-style:none; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; padding:0; margin:0 }
+@media(max-width:53rem) { main,aside { grid-template-columns:minmax(0,1fr) } main { margin:1.25rem 0; gap:1.35rem } figure { grid-row:1; padding:.7rem; width:min(100%,30rem); margin:auto } figcaption { font-size:.94rem } #intro { margin:.8rem 0 } label { margin-top:.75rem } ol { grid-template-columns:1fr } }

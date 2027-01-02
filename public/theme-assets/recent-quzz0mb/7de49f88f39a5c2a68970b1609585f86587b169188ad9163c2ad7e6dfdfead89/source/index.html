@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Penny Lock | A canal puzzle</title>
+  <meta name="description" content="A little red narrowboat crosses a blue cutaway of a canal. Moving gates, water and a trip counter show how a lock carries the boat between levels.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+<header><strong>Penny Lock</strong><a href="#how">How to play</a></header>
+<main><div class="sign"><div><h1>Lift the boat</h1><p id="goal">Take Penny from the low canal to the high canal.</p></div><strong id="count">0 moves</strong></div>
+<section id="trip" aria-label="Canal crossing"><svg viewBox="0 0 1000 394" role="img" aria-labelledby="view"><title id="view">Canal cross section</title>
+<defs><g id="house" stroke="var(--night)" stroke-width="4"><path d="M0 0V-65L44-92L88-65V0Z" fill="#fff"/><path d="M-8-60L44-99L96-60" stroke-width="10" fill="none"/><path d="M16-55H37V-32H16ZM52 0V-40H72V0" fill="#ffc561"/></g>
+<g id="reed" stroke="var(--night)" stroke-width="4" fill="none"><path d="M0 0L-8-25M2 0L7-42M8 0L23-24"/></g>
+<pattern id="ripples" width="85" height="38" patternUnits="userSpaceOnUse"><path d="M5 10H33M50 28H71" stroke="white" opacity=".48" stroke-width="4" stroke-linecap="round"/></pattern></defs>
+<rect width="1000" height="394" fill="var(--sky)"/><circle cx="203" cy="75" r="38" fill="#ffbf55"/>
+<path d="M0 184Q175 50 382 165Q550 74 703 108Q846 31 1000 91V349H0Z" fill="#c5c9ef"/><path d="M0 222Q219 160 452 196Q830 91 1000 135V349H0Z" fill="#9ca9e8"/>
+<g opacity=".9"><use href="#house" x="841" y="145"/><use href="#house" x="729" y="145"/><use href="#reed" x="957" y="151"/><use href="#reed" x="28" y="268"/><use href="#reed" x="269" y="268"/></g>
+<path d="M0 268H308V394H0ZM692 151H1000V394H692Z" fill="var(--river)"/><path d="M0 268H308V394H0ZM692 151H1000V394H692Z" fill="url(#ripples)"/>
+<g id="water"><rect x="308" width="384" height="245" fill="var(--pool)"/><rect x="308" width="384" height="245" fill="url(#ripples)"/></g>
+<g fill="var(--night)"><rect id="lowGate" x="294" width="28" height="280" rx="5"/><rect id="highGate" x="678" width="28" height="280" rx="5"/></g>
+<g id="boat" stroke="var(--night)" stroke-width="5" stroke-linejoin="round"><path d="M-84-22V-68H61L79-22" fill="#fff"/><path d="M-91-68H64M-57-68V-95H-45V-68" fill="var(--night)"/><path d="M-108-27H108L83 9H-82Z" fill="#ff5b38"/><path d="M-58-44H-37M-20-44H1M18-44H39" stroke-width="12"/></g></svg>
+<div class="switches"><button id="low">Open low gate</button><button id="waterKey">Fill lock</button><button id="high">Open high gate</button><button id="move">Move boat</button></div>
+<div class="log"><div aria-live="polite"><strong id="position"></strong><p id="hint"></p></div><button id="restart">Restart</button></div></section>
+<article id="how"><h2>How the lock works</h2><p>Open a gate when the water is level on both sides. Move the boat through that gate, then close it.</p><p>With both gates closed, fill or drain the lock to match the other canal. Open the next gate and sail out.</p></article></main><footer><a href="#top">Back to Penny</a></footer>
+</body>
+</html>

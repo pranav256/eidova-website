@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="prism-meadow">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meadow Ledger · Native seed index</title>
+  <meta name="description" content="Compare flowering times and soil preferences for five Upper Midwest wildflowers and make a planting list for your garden.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="theme-lab/kit/prism-meadow.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a href="#index" class="skip">Skip to seed index</a>
+  <header>
+    <a class="brand" href="#top">
+      <svg width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+        <path d="M20 37V19M20 34C9 33 4 27 3 18q15 1 17 16ZM20 34c11-1 16-7 17-16q-15 1-17 16ZM20 21Q9 12 20 2q11 10 0 19Z"/>
+      </svg>Meadow Ledger
+    </a>
+    <nav aria-label="Main"><a href="#index">Seed index</a><a href="#notes">Growing notes</a><a href="#list" class="list-link" hidden>My list <span id="count">0</span></a></nav>
+  </header>
+  <main>
+    <section id="index" aria-labelledby="title">
+      <h1 id="title">Seeds for a small meadow</h1>
+      <p>Explore five native flowers for sunny Upper Midwest gardens.</p>
+      <div id="filter" hidden>
+        <label for="soil">Soil moisture</label>
+        <select id="soil" autocomplete="off"><option value="all">Any soil</option><option>Dry</option><option>Average</option><option>Wet</option></select>
+        <span id="matches" role="status"></span>
+      </div>
+      <noscript>Read all five entries below. Enable JavaScript to filter flowers and keep a planting list.</noscript>
+      <div id="flowers" role="group" aria-label="Choose a flower" hidden>
+        <button type="button" aria-controls="smoke">
+          <span class="aperture">
+            <svg viewBox="0 0 240 240" aria-hidden="true">
+              <defs>
+                <linearGradient id="rose" x2=".3" y2="1"><stop stop-color="#efcfd6"/><stop offset="1" stop-color="#f7e5c4"/></linearGradient>
+                <g id="bell">
+                  <path d="M0 1C-22 11-20 39-6 51L0 46 7 51C20 36 21 10 0 1" fill="#cf5f6e"/>
+                  <path d="M-5 48Q-16 19 0 0Q7 20 4 48L0 55Z" fill="#f0a6a1"/>
+                  <path d="M0 0Q-17 4-28 29L-12 19-12 39 0 14 13 38 12 20 27 28Q18 3 0 0" fill="#913648"/>
+                  <path d="M0 7V-18M-6 38L-4 17M8 41 5 23" stroke="#912c45" stroke-width="2"/>
+                </g>
+              </defs>
+              <rect width="240" height="240" fill="url(#rose)"/>
+              <g fill="none" stroke="#6f4f45" stroke-width="4"><path d="M111 260Q104 79 135 48Q173 13 186 67M109 203Q123 44 70 64Q45 70 45 88M111 187Q104 111 140 114Q165 114 163 136"/></g>
+              <path fill="#708770" d="M111 210Q67 198 63 153Q106 164 111 210M107 240Q169 194 214 202Q154 249 107 240M107 249Q36 247 26 195Q70 196 107 249"/>
+              <use href="#bell" transform="translate(187 66) rotate(-22)"/><use href="#bell" transform="translate(45 89) rotate(14) scale(.87)"/><use href="#bell" transform="translate(163 135) rotate(-10)"/>
+            </svg>
+          </span>Prairie smoke
+        </button>
+        <button type="button" aria-controls="susan">
+          <span class="aperture">
+            <svg viewBox="0 0 240 240" aria-hidden="true">
+              <defs>
+                <linearGradient id="warm" x2="1" y2="1"><stop stop-color="#fff0b9"/><stop offset="1" stop-color="#e9ba72"/></linearGradient>
+                <g id="ray"><path d="M0 0C-22-19-14-73-5-77L0-74 6-79C25-62 14-12 0 0" fill="#ffbd15" stroke="#cc6914" stroke-width="1.2"/><path d="M0-9Q-7-30 2-68M5-12 9-50" stroke="#e18917" fill="none"/></g>
+                <pattern id="pollen" width="7" height="6" patternUnits="userSpaceOnUse"><rect width="7" height="6" fill="#502724"/><circle cx="2" cy="3" r="1.25" fill="#b5692d"/></pattern>
+              </defs>
+              <rect width="240" height="240" fill="url(#warm)"/>
+              <path d="M139 260Q124 162 110 75M133 218Q163 192 177 126" stroke="#4b6846" fill="none" stroke-width="5"/>
+              <path d="M127 211Q103 171 43 165Q60 217 127 211M139 235Q157 175 228 164Q207 213 139 235" fill="#50774c"/>
+              <g transform="translate(117 103) rotate(10)">
+                <g id="three"><use href="#ray"/><use href="#ray" transform="rotate(24) scale(.98)"/><use href="#ray" transform="rotate(48) scale(1.07)"/></g>
+                <use href="#three" transform="rotate(72)"/><use href="#three" transform="rotate(144)"/><use href="#three" transform="rotate(216)"/><use href="#three" transform="rotate(288)"/>
+                <circle r="34" fill="#ca5d16"/><circle r="29" fill="url(#pollen)"/><circle r="19" fill="#352422"/>
+              </g>
+            </svg>
+          </span>Black-eyed Susan
+        </button>
+        <button type="button" aria-controls="cone" aria-pressed="true">
+          <span class="aperture">
+            <svg viewBox="0 0 240 240" aria-hidden="true">
+              <defs>
+                <linearGradient id="sage" x2=".7" y2="1"><stop stop-color="#daede4"/><stop offset="1" stop-color="#89b5a6"/></linearGradient>
+                <linearGradient id="petal" x2="0" y2="1"><stop stop-color="#8e355e"/><stop offset=".4" stop-color="#de78a3"/><stop offset="1" stop-color="#f7b6cc"/></linearGradient>
+                <pattern id="cones" width="6" height="7" patternTransform="rotate(18)" patternUnits="userSpaceOnUse"><rect width="6" height="7" fill="#8a3b24"/><path d="M1 6 3 0 5 6" fill="#ffaf48"/></pattern>
+                <g id="pink"><path d="M0 0C-11 6-19 43-9 74L-1 70 6 76Q19 49 0 0" fill="url(#petal)" stroke="#9c4568" stroke-width=".7"/><path d="M0 6Q-4 31-1 66M4 21 5 59" fill="none" stroke="#af476d" stroke-width=".85"/></g>
+              </defs>
+              <rect width="240" height="240" fill="url(#sage)"/>
+              <circle cx="181" cy="32" r="92" fill="#fff7ce" opacity=".37"/>
+              <path d="M132 262Q113 171 118 90" fill="none" stroke="#315f46" stroke-width="6"/>
+              <path d="M121 207Q69 144 14 157Q49 207 121 207M132 238Q144 171 217 146Q207 212 132 238" fill="#346e5d"/>
+              <path d="M136 232 201 164M153 215 156 188M169 198 196 190M120 205 44 168M86 188 76 171" stroke="#adc196" fill="none" stroke-width="1.4"/>
+              <g transform="translate(118 86)">
+                <use href="#pink" transform="translate(-18 -2) rotate(76) scale(1.1)"/><use href="#pink" transform="translate(18 -3) rotate(-75) scale(1.1)"/>
+                <use href="#pink" transform="translate(-16 1) rotate(60)"/><use href="#pink" transform="translate(17 2) rotate(-60)"/>
+                <use href="#pink" transform="translate(-14 4) rotate(45) scale(1.07)"/><use href="#pink" transform="translate(15 4) rotate(-44) scale(1.09)"/>
+                <use href="#pink" transform="translate(-9 5) rotate(30)"/><use href="#pink" transform="translate(12 7) rotate(-27)"/>
+                <use href="#pink" transform="translate(-5 5) rotate(13) scale(1.04)"/><use href="#pink" transform="translate(6 6) rotate(-11)"/><use href="#pink" transform="translate(1 7) scale(.85)"/>
+                <path d="M-39 0Q-12-82 26-33Q39-13 39 0Q7 23-39 0" fill="url(#cones)" stroke="#963622" stroke-width="2"/>
+                <path d="M-36-3Q-5 12 37-3Q23 10 1 10Q-16 10-36-3" fill="#773629"/>
+              </g>
+            </svg>
+          </span>Purple coneflower
+        </button>
+        <button type="button" aria-controls="balm">
+          <span class="aperture">
+            <svg viewBox="0 0 240 240" aria-hidden="true">
+              <defs>
+                <linearGradient id="violet" x2="1" y2=".6"><stop stop-color="#e8dcf6"/><stop offset="1" stop-color="#c8b3d7"/></linearGradient>
+                <g id="tube"><path d="M0 0Q-14-30-4-53Q-1-64-18-71Q2-74 5-56L14-63Q14-49 7-46L4-6" fill="#ac609e" stroke="#813d83"/><path d="M0-3Q-7-44 2-51Q7-65-7-84" stroke="#863d73" fill="none" stroke-width="1.4"/><circle cx="-7" cy="-84" r="2.5" fill="#633461"/></g>
+              </defs>
+              <rect width="240" height="240" fill="url(#violet)"/>
+              <path d="M108 253 126 102" stroke="#305946" stroke-width="5"/>
+              <path fill="#406c55" d="M115 192Q91 145 20 150Q60 196 115 192M115 192Q145 141 206 149Q168 201 115 192M110 222Q87 196 47 209Q73 227 110 222M111 220Q150 181 196 211Q154 232 111 220"/>
+              <path d="M50 159 115 192 186 156M75 171 57 174M140 180 153 159" fill="none" stroke="#b0c399" stroke-width="2"/>
+              <g transform="translate(123 115)">
+                <path d="M-43-6Q-13 49 40-5" fill="#544366"/>
+                <g id="fan"><use href="#tube"/><use href="#tube" transform="rotate(15) scale(.83)"/><use href="#tube" transform="rotate(29) scale(.95)"/><use href="#tube" transform="rotate(42) scale(.88)"/></g>
+                <use href="#fan" transform="rotate(-57)"/><use href="#fan" transform="rotate(53)"/><use href="#fan" transform="scale(-1 1) rotate(82) scale(.85)"/><use href="#fan" transform="translate(-6 7) rotate(-22) scale(.65)"/>
+                <path d="M-47 1Q-4 40 50 1L20 6 26-9 1 2-12-14-13 5Z" fill="#713763"/>
+              </g>
+            </svg>
+          </span>Wild bergamot
+        </button>
+        <button type="button" aria-controls="iris">
+          <span class="aperture">
+            <svg viewBox="0 0 240 240" aria-hidden="true">
+              <defs>
+                <linearGradient id="blue" x2=".5" y2="1"><stop stop-color="#c2d4ef"/><stop offset="1" stop-color="#9ec8bf"/></linearGradient>
+                <g id="fall"><path d="M-3 0Q-52 12-45 49Q-39 66-10 66Q27 85 37 54Q60 36 21 19Z" fill="#6053a1" stroke="#45387a" stroke-width="2"/><path d="M0 1Q-22 13-26 47Q-8 30 0 36Q13 26 29 48Q26 25 0 1" fill="#ece8fb"/><path d="M-5 8Q-13 28-7 37L1 31 6 36Q8 19-5 8" fill="#ffcb59"/><path d="M-10 16-26 54M-16 16-39 38M15 20 24 45M-2 38-1 61M21 23 36 40" stroke="#8870c3" stroke-width="2"/></g>
+              </defs>
+              <rect width="240" height="240" fill="url(#blue)"/>
+              <path d="M99 251Q127 154 119 84M110 241Q104 149 49 120Q81 199 100 257M120 250Q149 145 211 121Q143 239 129 250" fill="#346855" stroke="#346855" stroke-width="5"/>
+              <g transform="translate(120 95)">
+                <path d="M-6 9Q-113-60-41-48Q-48-87-13-59Q12-102 31-58Q62-70 40-26L68-38Q50-3 6 6" fill="#7764b5" stroke="#45387a" stroke-width="2"/>
+                <path d="M-3 5Q-39-50-12-53Q15-89 19-50L33-44Q16-33 1 5" fill="#b1a9e6"/>
+                <use href="#fall" transform="rotate(67) scale(.92)"/><use href="#fall" transform="rotate(-70) scale(.9)"/><use href="#fall" transform="rotate(10)"/>
+              </g>
+            </svg>
+          </span>Blue flag iris
+        </button>
+      </div>
+      <div id="entries" aria-live="polite">
+        <article id="smoke" data-soil="Dry">
+          <div><h2>Prairie smoke</h2><i>Geum triflorum</i></div>
+          <p>April to June · Dry soil</p><p>On a gravelly slope, the nodding pink bells give way to fine, feathery seed heads.</p>
+        </article>
+        <article id="susan" data-soil="Dry Average">
+          <div><h2>Black-eyed Susan</h2><i>Rudbeckia hirta</i></div>
+          <p>June to September · Dry to average soil</p><p>Leave a few dark seed heads standing. This short-lived plant can fill open ground the following year.</p>
+        </article>
+        <article id="cone" data-soil="Dry Average">
+          <div><h2>Purple coneflower</h2><i>Echinacea purpurea</i></div>
+          <p>June to August · Dry to average soil</p><p>Give the tall stems room at the back of a sunny bed. Goldfinches pick seeds from the rusty cones in autumn.</p>
+        </article>
+        <article id="balm" data-soil="Average Dry">
+          <div><h2>Wild bergamot</h2><i>Monarda fistulosa</i></div>
+          <p>July to September · Dry to average soil</p><p>Bees visit the narrow lilac tubes. Space the plants well apart to keep air moving through the leaves.</p>
+        </article>
+        <article id="iris" data-soil="Wet">
+          <div><h2>Blue flag iris</h2><i>Iris versicolor</i></div>
+          <p>May to July · Wet soil</p><p>Save the damp end of a rain garden for this iris. Yellow marks lead bees into the folds of the blue flowers.</p>
+        </article>
+      </div>
+      <button class="tk-button" type="button" id="save" hidden>Add to list</button>
+      <p id="feedback" role="status"></p>
+    </section>
+    <section id="list" hidden>
+      <div><h2>My planting list</h2><p id="storage"></p></div>
+      <div><p id="empty">Choose a flower above to start your list.</p><ul id="saved"></ul><a href="#index">Return to seed index ↑</a></div>
+    </section>
+    <section id="notes">
+      <h2>Growing notes</h2>
+      <div>
+        <details><summary>How do I judge soil moisture?</summary><p>Check the bed a day after rain. Sand that already feels loose and dry belongs in the dry group. Soil that stays damp without puddles fits the average group. Choose wet for places that regularly hold water.</p></details>
+        <details><summary>How do I plan for a longer bloom?</summary><p>Start with a spring flower and add one that flowers in late summer. Bloom dates shift with weather and latitude. Use your list to compare the months before you buy seed.</p></details>
+        <details><summary>Where should I look for seed?</summary><p>Bring the Latin names to a local native plant nursery or seed exchange. Ask which plants are native to your county and follow the sowing directions on each packet.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer><span>Meadow Ledger · Upper Midwest</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

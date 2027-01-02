@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "id": "supabase",
+  "title": "Artulo Supabase",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Single Pass",
+    "audience": "Researchers cleaning one-item-per-line lists before import",
+    "purpose": "Remove duplicate lines, surrounding spaces and empty rows while preserving the first spelling and order.",
+    "primaryAction": "Paste a list and select its cleaned version for copying."
+  },
+  "design": {
+    "summary": "Adjacent dark editor panes show the raw list and the cleaned text. Three fine paths converge into an emerald mark.",
+    "composition": [
+      "A narrow toolbar places the comparison rule just above the inputs. The two editors have a shared baseline and equal type size.",
+      "Changing the original recalculates the result. The footer gives separate counts for empty and repeated lines.",
+      "The host reads like a split editor with introduction and preview at the top, gallery on the left and a setup inspector on the right. Docs uses a left directory."
+    ],
+    "typography": {
+      "body": "Circular with local Inter fallback",
+      "display": "Circular medium"
+    },
+    "palette": {
+      "background": "#171717",
+      "surface": "#1c1c1c",
+      "ink": "#fafafa",
+      "muted": "#b4b4b4",
+      "rule": "#2e2e2e",
+      "action": "#3ecf8e",
+      "action-ink": "#0f0f0f"
+    },
+    "materials": [
+      "Graphite panels",
+      "Fine grey divisions",
+      "Emerald signal"
+    ],
+    "useCases": [
+      "Research notes",
+      "Inventory lists",
+      "Text processing"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Single Pass | List cleaner",
+      "description": "Clean duplicate lines in your browser while preserving the first spelling and original order."
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original work",
+    "license": "MIT for original work. Inter is OFL-1.1. Upstream licenses retained.",
+    "authored": [
+      "index.html",
+      "script.js",
+      "styles.css",
+      "artulo.css",
+      "NOTICE.txt",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/draft-baseline-supabase",
+        "license": "Apache-2.0 catalog, MIT baseline",
+        "files": [
+          "original/tokens.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE.txt",
+          "NOTICE.txt",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/Template-MIT.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/original/LICENSE",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt"
+        ],
+        "note": "The Supabase design system contributes the token file preserved under original/. The source catalog is covered by licenses/original/LICENSE (Apache-2.0). The baseline supplies the local Inter files. No affiliation with the named brand is implied."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "@fontsource/inter/files/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "@fontsource/inter/files/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "@fontsource/inter/files/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/Template-MIT.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt"
+    ],
+    "redistributionNotes": "Redistribute with all recorded licenses, notices and original credits."
+  },
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 662,
+      "sha256": "bb3166ba0de900bd96fb83f92a6c8261d0a92ca9c593a73dd9e98b4253bc87b2",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 665,
+      "sha256": "a455307fd8f0db0fe7fe1ff7536bcc8b448495dbb0ac7098a1a63a863ec93b58",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 632,
+      "sha256": "09f40f6a7cf1fb99996ecc8dea65e7dbd1d172761f17a5ce0ec9ba8c18868a0d",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 786,
+      "sha256": "8aa2535b39bc588f2f68f67ddfa8cc14c2611d880eef3b474dae08dc546160cd",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 4824,
+      "sha256": "b3f7ee07b4f1e929f691afffec7deceda988ec25bfc1f45bcc05e0f96fed18f3",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "assets/inter-latin-400-normal.woff2",
+      "bytes": 23664,
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-500-normal.woff2",
+      "bytes": 24272,
+      "sha256": "f3779f1efccc4bdcdf9c0a02ab95bf6bd092ed09c48c08cedc725889edd1d19f",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-600-normal.woff2",
+      "bytes": 24452,
+      "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "fonts.css",
+      "bytes": 578,
+      "sha256": "2291d6113784959a00f858197dd0ee1b8de147e7396f8507f59385c746576a18",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 1847,
+      "sha256": "361c2bfb420a810981bd2b94ad9382e3ce5547a92762bad1f15d5b1a9a5baac6",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/Inter-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/Template-MIT.txt",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/lucide-react-LICENSE.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-dom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 5184,
+      "sha256": "36ed7ef316bd35eb11d8defefadce7afa05e3eccebb62fbce9c6f6504efa1eb7",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 18034,
+      "sha256": "ed6a84d3578600fb58343bc631180ca6d06299fc2fa06a6917f1a681058bc069",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 1011,
+      "sha256": "e8c37187af29a102da5d5607ada77f2196795ec52c1bd2b8db8a01dfdcca4106",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 3037,
+      "sha256": "1e17cde6adf178813f741f6d751e4d3d893abd6a14bf37527add209f9a6e9309",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "revision": "9c663ea847e588f5e2540df1a52a46877a58b92213430605e0d225ee6b240138",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 94354,
+    "sha256": "90d52ab9ca111161a0efdc39f047677f533296c104d9d612b44cb0f26157a194",
+    "mimeType": "application/gzip"
+  }
+}

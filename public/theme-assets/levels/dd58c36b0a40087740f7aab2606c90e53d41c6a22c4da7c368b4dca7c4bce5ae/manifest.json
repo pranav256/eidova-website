@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "levels",
+  "title": "Levels",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Sortwell",
+    "audience": "Community educators and households practising waste sorting",
+    "purpose": "Learn one fictional town’s collection rules by inspecting six objects and their materials.",
+    "primaryAction": "Pick the correct bin for each object, review the explanation and retry missed items."
+  },
+  "design": {
+    "summary": "Friendly outlined objects occupy a raised white tray. Green progress marks and rounded choices keep the lesson legible on a warm cream canvas.",
+    "composition": [
+      "An object tray shares the opening with a question and three bin choices.",
+      "A three-part rulebook leads to an answer history.",
+      "Artulo uses a capsule header, a two-part introduction and a three-column catalog."
+    ],
+    "typography": {
+      "body": "Inter with native system fallback",
+      "display": "Tight, semibold conversational questions"
+    },
+    "palette": {
+      "cream": "#fbf7ef",
+      "forest": "#1f2a24",
+      "leaf": "#2f8f46",
+      "mint": "#eef7ed"
+    },
+    "materials": [
+      "Raised white tray",
+      "Leaf-green progress marks",
+      "Round bin buttons"
+    ],
+    "useCases": [
+      "Sorting lessons",
+      "Museum quizzes",
+      "Community workshops"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Sortwell | Bin practice"
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 1068,
+      "sha256": "2cc18d92e0ce20f8fb722f84167f2218703ea874e2395a206e4a5d9abc7ce681",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 563,
+      "sha256": "23e000934d5f4417a99b1293823cd62dd3354fc62f671389387f5869aabbaa2a",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 487,
+      "sha256": "e1767ab26ecf509484cffeb2088ec98ee0f426c4576bbe09f8b1f09f4428001e",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 5388,
+      "sha256": "6d1e4dc325adf182d8237a0c390b68bd5be1a457ec35c88a34e98a9ba0e92045",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "collection.css",
+      "bytes": 3396,
+      "sha256": "c92a01f347d7fc34fea684e4bb5b3b8b6b93625d5a206d098a04cc67c323b235",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 4827,
+      "sha256": "4f90dd2c17e4f63d7218cc7bd1d3721e7e310a7c7eb2b1df9026106ae283b031",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3233,
+      "sha256": "d3d7b2f904ae99a47d202c1ba5618fd13d45ec36dd232884d91e41fb144bddfb",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "sort.js",
+      "bytes": 3054,
+      "sha256": "3322eb41d65af896daa22655dbf80995a46030fb51605bffb484fa044e207b77",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "tokens.css",
+      "bytes": 1793,
+      "sha256": "5f9a9069f68d3749560abc455cfd167bbb399984192732413adb77fa9dcc1848",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted original site, vector illustrations and structural composition)",
+    "license": "MIT for original work. Retained sources use Apache-2.0-labelled bundled terms with modified sections 6 and 9.",
+    "authored": [
+      "DESIGN.md",
+      "LICENSE",
+      "README.md",
+      "THIRD_PARTY_NOTICES.txt",
+      "collection.css",
+      "artulo.css",
+      "index.html",
+      "sort.js"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-systems/levels",
+        "license": "Apache-2.0-labelled bundled terms with modified sections 6 and 9",
+        "files": [
+          "tokens.css"
+        ],
+        "notices": [
+          "THIRD_PARTY_NOTICES.txt",
+          "original/LICENSE"
+        ],
+        "note": "OpenDesign Levels tokens and the bundled license are retained byte for byte. The bundled Apache-2.0-labelled license has modified sections 6 and 9."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt",
+      "original/LICENSE"
+    ],
+    "redistributionNotes": "Distribute all notices with the source. All illustrations are original inline SVG. OpenDesign Levels tokens and the bundled license are retained byte for byte. The bundled Apache-2.0-labelled license has modified sections 6 and 9."
+  },
+  "revision": "dd58c36b0a40087740f7aab2606c90e53d41c6a22c4da7c368b4dca7c4bce5ae",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 13284,
+    "sha256": "036764a137e81c35b568e67c98c60a174c803fe461935d2482c8e3a07d9425cc",
+    "mimeType": "application/gzip"
+  }
+}

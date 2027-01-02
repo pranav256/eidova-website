@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Drift Notes · How seeds travel</title>
+  <meta name="description" content="Read four illustrated field notes and test your eye for the shapes that help seeds travel.">
+  <link rel="stylesheet" href="original/attention-index.css">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body class="theme-kit" data-design="attention-index">
+  <header><a href="#study" class="brand">Drift Notes</a><a href="#fieldbook">Field book ↓</a></header>
+  <main>
+    <section id="study" aria-labelledby="question">
+      <p class="label">Natural history · Seed dispersal</p>
+      <h1 id="question">How does it travel?</h1>
+      <p>Look closely at the shape. Choose the most likely way it carries a seed.</p>
+      <div id="desk" hidden>
+        <div class="plate">
+          <div class="meter"><span id="number"></span><progress aria-label="Specimens studied" max="4" value="0"></progress></div>
+          <figure></figure>
+        </div>
+        <div class="exam">
+          <h2 id="clue" tabindex="-1"></h2>
+          <form>
+            <fieldset>
+              <legend>Choose one explanation</legend>
+              <label><input type="radio" name="answer" value="current" required> It floats on water</label>
+              <label><input type="radio" name="answer" value="wind"> It spins in the wind</label>
+              <label><input type="radio" name="answer" value="fur"> It catches on fur</label>
+              <label><input type="radio" name="answer" value="spring"> It springs from a pod</label>
+            </fieldset>
+            <button>Check answer</button>
+          </form>
+          <div id="answer" hidden>
+            <h3 id="finding" tabindex="-1"></h3><p id="reason"></p>
+            <button id="advance" type="button">Next specimen</button>
+          </div>
+        </div>
+      </div>
+      <div id="finish" hidden>
+        <h2 tabindex="-1"></h2><p>Compare your choices with the field notes.</p>
+        <ol></ol><button type="button" id="restart">Try again</button>
+      </div>
+      <noscript>Read all four illustrated explanations in the field book below.</noscript>
+    </section>
+    <section id="fieldbook" aria-labelledby="book-title">
+      <p class="label">Collected observations / 01–04</p>
+      <h2 id="book-title">Four ways to leave home</h2>
+      <p>Some seeds travel inside a fruit. Others leave the fruit behind. The drawings show the parts that help them move, at different scales.</p>
+      <div class="folios">
+        <article id="maple" data-answer="wind">
+          <p class="label">01 / Wind</p>
+          <img src="assets/maple.svg" width="440" height="300" alt="A thin, veined wing extends from one heavy end.">
+          <h3>Maple</h3>
+          <p>A maple fruit spins as it falls. The long wing slows the descent, giving a breeze more time to carry it sideways.</p>
+          <details><summary>Look closer</summary><p>The rounded end holds the seed. The flat wing is part of the fruit wall. Botanists call this winged fruit a samara.</p></details>
+        </article>
+        <article id="burdock" data-answer="fur">
+          <p class="label">02 / Animal</p>
+          <img src="assets/burdock.svg" width="440" height="300" alt="A round head is covered in tiny curved hooks.">
+          <h3>Burdock</h3>
+          <p>A burdock burr catches on a passing animal. Each hook can slip between hairs and hold the whole cluster in place until it works loose.</p>
+          <details><summary>Look closer</summary><p>The hooks are the tips of modified leaves called bracts. The small fruits sit inside the burr, away from the hooks.</p></details>
+        </article>
+        <article id="coconut" data-answer="current">
+          <p class="label">03 / Water</p>
+          <img src="assets/coconut.svg" width="440" height="300" alt="A thick, airy layer of fibers surrounds a hard inner shell.">
+          <h3>Coconut</h3>
+          <p>A coconut can float on a current. The fibrous husk around the shell traps air and helps the fruit stay buoyant.</p>
+          <details><summary>Look closer</summary><p>The brown shell often seen in a shop is only part of the fruit. The broad band in the drawing is the outer husk that usually comes off before sale.</p></details>
+        </article>
+        <article id="balsam" data-answer="spring">
+          <p class="label">04 / Tension</p>
+          <img src="assets/balsam.svg" width="440" height="300" alt="A slender case splits into strips that curl tightly back.">
+          <h3>Balsam</h3>
+          <p>A ripe balsam capsule stores tension in its walls. As the seams split, the strips curl back rapidly and fling the seeds away.</p>
+          <details><summary>Look closer</summary><p>The coils belong to the emptied capsule. Unlike the maple wing, the curled parts stay on the plant after the seeds leave.</p></details>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer><p>Drift Notes · An illustrated field book</p><a href="#study">Return to the study ↑</a></footer>
+</body>
+</html>

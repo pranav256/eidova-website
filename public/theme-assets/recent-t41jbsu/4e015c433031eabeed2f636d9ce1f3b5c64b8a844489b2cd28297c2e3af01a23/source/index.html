@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Span Five | Cable map puzzle</title>
+  <meta name="description" content="A dotted engineering map gives five imaginary stations their own paths and costs. A changing line weight and station fill show what can be reached from the start.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+<header><b>Span Five</b><a href="#rules">Puzzle rules</a></header>
+<main><section><div class="problem"><h1>Join five stations</h1><p>Start at A. Reach every station with ten units of cable.</p></div>
+<figure><svg viewBox="0 0 600 440" aria-labelledby="network" role="img"><title id="network">Five stations on the hill</title><g id="links"></g><g id="nodes"></g></svg><figcaption role="status" id="score"></figcaption></figure>
+<div class="choices"><h2 id="map">Hill circuit</h2><div id="routes" role="group" aria-label="Choose a link"></div><div class="swap"><button id="clear">Clear links</button><button id="change">Next map</button></div></div></section>
+<article id="rules"><h2>Puzzle rules</h2><p>Each link runs both ways. A filled blue station has a path to A. A dashed link is available. Select a solid link to lift it and recover the cable.</p><details><summary>Give me a hint</summary><p>Start with the cheapest link. Look for a route that reaches a new station. A triangle can waste cable when two sides already reach the same places.</p></details></article></main><footer><a href="#top">Return to the map</a></footer>
+</body>
+</html>

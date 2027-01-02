@@ -1,0 +1,42 @@
+/* Hallmark · theme: Arc Cabinet · genre: editorial · shape: exhibition · nav: ticket desk · footer: index · signature: arched mounted work */
+/* Critique: angle only the artwork so reading and focus order stay predictable. */
+@font-face{font-family:CabinetInter;src:url('./assets/inter-latin-400-normal.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:CabinetInter;src:url('./assets/inter-latin-500-normal.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:CabinetInter;src:url('./assets/inter-latin-600-normal.woff2') format('woff2');font-weight:600;font-display:swap}
+.site-theme-frame[data-site-theme='draft-arc-cabinet']{
+  --site-background:#111312;--site-ink:#f2f1e9;--site-surface:#202320;--site-muted:#b9c3b5;--site-rule:#73816e;--site-action:#e0c57c;--site-action-ink:#171a17;--mount:#e8e7dc;
+  --site-font:CabinetInter,system-ui,sans-serif;--site-display:var(--site-font);--site-gutter:clamp(1rem,4vw,4rem);--site-section-gap:clamp(2rem,5vw,5rem);
+  --background:var(--site-background);--foreground:var(--site-ink);--card:var(--site-surface);--card-foreground:var(--site-ink);--muted:var(--site-surface);--muted-foreground:var(--site-muted);--primary:var(--site-action);--primary-foreground:var(--site-action-ink);--border:var(--site-rule);--input:var(--site-surface);--ring:var(--site-action);--accent:var(--site-surface);--accent-foreground:var(--site-ink);--font-sans:var(--site-font);--font-display:var(--site-display);
+  display:block;min-height:100svh;background:var(--site-background);color:var(--site-ink);font:400 1rem/1.6 var(--site-font);color-scheme:dark;overflow-wrap:anywhere;
+}
+.site-theme-frame[data-site-theme='draft-arc-cabinet'][data-appearance='light']{--site-background:#e8e8df;--site-ink:#20281f;--site-surface:#f7f7ef;--site-muted:#46553f;--site-rule:#77806d;--site-action:#5b461a;--site-action-ink:#f8f8ef;--mount:#263324;color-scheme:light}
+.site-theme-frame[data-site-theme='draft-arc-cabinet'] :focus-visible{outline:.2rem solid var(--site-action);outline-offset:.25rem}
+.site-theme-frame[data-site-theme='draft-arc-cabinet'] :is(.site-theme-header,.site-theme-main,.site-theme-footer){max-width:94rem;margin-inline:auto}
+.site-theme-frame[data-site-theme='draft-arc-cabinet'] .site-theme-controls{border-top:.0625rem solid var(--site-rule);padding-block:.75rem}
+.site-theme-frame[data-site-theme='draft-arc-cabinet'] :is(.site-theme-button,.migration-link,select,input){border-radius:0}
+.site-theme-frame[data-site-theme='draft-arc-cabinet'] .site-theme-main{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--site-section-gap)}
+.site-theme-frame[data-site-theme='draft-arc-cabinet'] :is(.home-hero,.site-theme-hero>div){display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;gap:1.5rem;max-width:none;width:100%}
+.site-theme-frame[data-site-theme='draft-arc-cabinet'] .site-theme-main h1{font:500 clamp(2.5rem,6.5vw,7rem)/1.04 var(--site-display);letter-spacing:-.065em;color:var(--site-muted);max-width:20ch;overflow-wrap:anywhere;margin-inline:auto}
+.site-theme-frame[data-site-theme='draft-arc-cabinet'] .theme-wall{width:100%;margin:1rem auto;min-height:14rem;height:clamp(16rem,30vw,30rem)}
+.site-theme-frame[data-site-theme='draft-arc-cabinet'] .theme-wall-track img{padding:.5rem .5rem 1.25rem;border-radius:0;background:var(--mount)}
+.site-theme-frame[data-site-theme='draft-arc-cabinet'] [aria-label='Theme catalog']>ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:3rem 2rem}
+.site-theme-frame[data-site-theme='draft-arc-cabinet'] [aria-label='Theme catalog']>ul>li{background:var(--site-surface);padding:1.25rem;border-radius:0;min-width:0}
+.site-theme-frame[data-site-theme='draft-arc-cabinet'] [aria-label='Theme catalog'] img{border:.625rem solid var(--mount);border-bottom-width:1.75rem;border-radius:0}
+.site-theme-frame[data-site-theme='draft-arc-cabinet'] .docs-layout{grid-template-columns:minmax(0,1fr);max-width:66rem;margin:auto}
+.site-theme-frame[data-site-theme='draft-arc-cabinet'] .docs-navigation{position:static;display:flex;flex-wrap:wrap;gap:1rem;max-height:none;border-block:.0625rem solid var(--site-rule);padding:1rem 0}
+.site-theme-frame[data-site-theme='draft-arc-cabinet'] :is(.site-theme-secondary,.lustre-connect){padding:var(--site-gutter);background:var(--site-surface)}
+.site-theme-frame[data-site-theme='draft-arc-cabinet'] .footer-top{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:2rem}
+.site-theme-frame[data-site-theme='draft-arc-cabinet'] .footer-statement{grid-column:1/-1;max-width:none;font-size:clamp(1.5rem,3vw,3rem);letter-spacing:-.04em}
+@media(min-width:64rem){
+  .site-theme-frame[data-site-theme='draft-arc-cabinet'] .header-inner{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:1rem}
+  .site-theme-frame[data-site-theme='draft-arc-cabinet'] .desktop-navigation{margin:0;justify-content:center}
+  .site-theme-frame[data-site-theme='draft-arc-cabinet'] .theme-wall-column:first-child>.theme-wall-track{rotate:-7deg;translate:0 12%}
+  .site-theme-frame[data-site-theme='draft-arc-cabinet'] .theme-wall-column:last-child>.theme-wall-track{rotate:7deg;translate:0 12%}
+  .site-theme-frame[data-site-theme='draft-arc-cabinet']:is([data-page='detail'],[data-page='setup']) .site-theme-main{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);align-items:start}
+  .site-theme-frame[data-site-theme='draft-arc-cabinet']:is([data-page='detail'],[data-page='setup']) .site-theme-hero{grid-column:1/-1}
+  .site-theme-frame[data-site-theme='draft-arc-cabinet']:is([data-page='detail'],[data-page='setup']) .site-theme-primary{grid-column:2;grid-row:2}
+  .site-theme-frame[data-site-theme='draft-arc-cabinet']:is([data-page='detail'],[data-page='setup']) .site-theme-secondary{grid-column:1;grid-row:2}
+}
+@media(prefers-reduced-motion:reduce){.site-theme-frame[data-site-theme='draft-arc-cabinet'] .theme-wall-track{animation:none}}
+
+@media(prefers-color-scheme:light){.site-theme-frame[data-site-theme='draft-arc-cabinet'][data-appearance='system']{--site-background:#e8e8df;--site-ink:#20281f;--site-surface:#f7f7ef;--site-muted:#46553f;--site-rule:#77806d;--site-action:#5b461a;--site-action-ink:#f8f8ef;--mount:#263324;color-scheme:light}}

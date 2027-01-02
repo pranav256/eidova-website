@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Wick Paper | Ink studies</title>
+  <meta name="description" content="Follow three inks up wet paper. Compare the bands that appear as a simulated water line rises through two sets of colours.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><strong>Wick Paper</strong><a href="#experiment">Ink study</a><a href="#reading">Reading the strips</a></header>
+  <main>
+    <section id="experiment">
+      <div class="story">
+        <h1>What’s in the ink?</h1><p class="intro">Raise the water line to separate each ink into colours.</p>
+        <label>Ink set <select data-action="Choose inks"><option>Garden</option><option>Evening</option></select></label>
+        <label for="water">Water line <output for="water"></output></label>
+        <input id="water" type="range" min="0" max="100" value="70" data-action="Raise water line">
+        <button data-action id="dry">Start dry</button>
+      </div>
+      <figure>
+        <svg viewBox="0 0 570 433" role="img" aria-labelledby="description">
+          <title id="description">Simulated ink on three paper strips</title>
+          <defs>
+            <path id="strip" d="M-72 13L-47 17L-28 10L-8 15L16 9L44 16L72 12V394L51 399L39 395L21 401L-2 397L-30 400L-47 394L-72 398Z"/>
+            <path id="wash" d="M-48 4Q-55-7-36-12Q-28-23-12-17Q12-24 19-17Q36-20 42-11Q56-12 49 3Q57 14 36 13Q22 20 8 16Q-4 23-19 17Q-42 25-48 4Z"/>
+            <pattern id="grain" width="13" height="21" patternUnits="userSpaceOnUse"><path d="M5 2L7 4M2 14L4 18M11 11V15" stroke="var(--ink)" opacity=".09"/></pattern>
+          </defs>
+          <g fill="var(--paper)"><use href="#strip" x="100"/><use href="#strip" x="285"/><use href="#strip" x="470"/></g>
+          <g id="samples"></g>
+          <g fill="url(#grain)"><use href="#strip" x="100"/><use href="#strip" x="285"/><use href="#strip" x="470"/></g>
+          <path d="M28 353H172M213 353H357M398 353H542" stroke="var(--ink)" stroke-dasharray="4 6" stroke-width="2"/>
+          <path id="front" d="M13 0H557" stroke="var(--sea)" stroke-width="2"/>
+          <g text-anchor="middle" font-size="24" fill="currentColor"><text x="100" y="427"></text><text x="285" y="427"></text><text x="470" y="427"></text></g>
+        </svg>
+        <figcaption>Solid line for water. Dashes for the starting dots. Simulated colours and distances.</figcaption>
+      </figure>
+    </section>
+    <section id="reading"><h2>Reading the strips</h2><p>Water climbs through tiny spaces in the paper. Some dyes travel with it more easily than others. Look for the highest band on each strip, then compare the distances below.</p>
+      <dl aria-live="polite"></dl><a href="#experiment">Compare another set</a>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-ant",
+  "classification": "website",
+  "status": "implemented",
+  "title": "Artulo Ant",
+  "concept": {
+    "name": "Interval Hall",
+    "audience": "Chamber music listeners planning a small group visit",
+    "purpose": "Compare available places at two performances and check the group cost.",
+    "primaryAction": "Select up to four places and save a seating plan for a chosen show."
+  },
+  "design": {
+    "summary": "An aisle divides sixteen places facing a shallow stage. Beside the map an itemised receipt reflects the selected performance and price band.",
+    "composition": [
+      "An illustration of four instruments heads the programme.",
+      "A continuous enclosure joins the room plan and the tally.",
+      "The product catalog separates filters from a two-column register of results."
+    ],
+    "typography": {
+      "body": "Ant Sans and Alibaba PuHuiTi with bundled Inter fallback",
+      "display": "Ant display stack at 600"
+    },
+    "palette": {
+      "paper": "#ffffff",
+      "surface": "#f7f8fa",
+      "ink": "#1f1f1f",
+      "red": "#d32029",
+      "tint": "#fff1f0"
+    },
+    "materials": [
+      "Thin internal rules",
+      "Contrasting ticket stock",
+      "Warm stage tint"
+    ],
+    "useCases": [
+      "Ticket offices",
+      "Room plans",
+      "Group price estimators"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Interval Hall · Sunday quartet"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "artulo.css",
+    "fonts.css",
+    "index.html",
+    "LICENSE",
+    "NOTICE.txt",
+    "README.md",
+    "script.js",
+    "styles.css",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "licenses/react-LICENSE.txt",
+    "original/tokens.css",
+    "licenses/original/LICENSE"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted original work)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/draft-baseline-ant",
+        "license": "MIT",
+        "files": [
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "NOTICE.txt",
+          "THIRD_PARTY_NOTICES.txt"
+        ]
+      },
+      {
+        "source": "Open Design catalog lineage",
+        "license": "Apache-2.0 label with supplied wording in sections 6 and 9",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "licenses/original/LICENSE"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "https://github.com/rsms/inter",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "https://github.com/rsms/inter",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "https://github.com/rsms/inter",
+        "notice": "licenses/Inter-LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "NOTICE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "licenses/original/LICENSE"
+    ],
+    "redistributionNotes": "Preserve the included license files and NOTICE.txt with the original illustrations, interactive code and product layout."
+  }
+}

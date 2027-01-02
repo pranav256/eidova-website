@@ -1,0 +1,62 @@
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+html { background: var(--background); color: var(--foreground); font: 1rem/1.55 var(--font-sans) }
+body { width: min(90%,82rem); margin: auto; overflow-wrap: anywhere }
+h1,h2,h3,p,figure,ol { margin: 0 }
+header,nav,.brand,.actions,footer,#guide { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.5rem }
+header,footer { justify-content: space-between; padding-block: 1.15rem; font-size: .94rem }
+.brand { font-size: 1.25rem; font-weight: 600; letter-spacing: -.04em; gap: .6rem; text-decoration: none }
+a,button,#guide { color: inherit; cursor: pointer; min-height: 2.75rem; font-weight: 500 }
+a { display: inline-flex; align-items: center; text-underline-offset: .32em }
+a:hover,#exit:hover { color: var(--ring) }
+:focus-visible { outline: .18rem solid var(--ring); outline-offset: .22rem }
+.skip { position: absolute; left: 1rem; top: -12rem; padding: .7rem; background: var(--eg-shade) }
+.skip:focus { top: 1rem }
+#viewer { display: grid; grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); align-items: center; gap: clamp(1.5rem,6vw,6rem); padding-block: clamp(1rem,3vw,3rem) clamp(3rem,6vw,6rem) }
+figure { text-align: center }
+.lens { width: 100%; max-width: 41rem; display: block; margin: auto; filter: drop-shadow(0 1rem 1.2rem var(--eg-art-shadow)) }
+.pattern > path { stroke: var(--foreground); stroke-width: 2; fill: none }
+.bare .pattern > path { visibility: hidden }
+figcaption { position: relative; font-size: .88rem; color: var(--muted-foreground); margin-top: .6rem }
+h1,h2 { font-weight: 500; line-height: 1.04; letter-spacing: -.06em; text-wrap: balance }
+h1 { font-size: clamp(3rem,6.2vw,6.2rem); margin-block: .85rem 1.15rem }
+#count { font-variant-numeric: tabular-nums; color: var(--ring); font-weight: 600 }
+#hint,#outside > p { font-size: clamp(1rem,1.4vw,1.18rem); line-height: 1.6; max-width: 39ch }
+#study,#choices { display: flex; align-items: center; gap: .55rem 1rem; max-width: 23rem; margin-block: 1.6rem 1rem; flex-wrap: wrap }
+#plate,#choices button { border-radius: 2rem; color: var(--foreground); background: var(--secondary); border: .0625rem solid var(--eg-rim); box-shadow: inset 0 .12rem var(--eg-gleam),0 .2rem .36rem var(--eg-shade) }
+#plate { font: inherit; flex: 1 1 10rem; min-width: 0; min-height: 2.9rem; padding: .5rem 1rem; cursor: pointer }
+button { font: inherit; border: 0; background: transparent; padding: .58rem 1rem; font-weight: 500 }
+#choices button { flex: 1 1 5rem; padding-inline: .65rem }
+#choices button:hover:enabled,#plate:hover { background: var(--eg-plate) }
+#choices button:disabled { color: var(--muted-foreground); cursor: default }
+#guide { gap: .6rem; width: fit-content }
+#guide input { margin: 0; width: 1.3rem; height: 1.3rem; accent-color: var(--primary); cursor: pointer }
+#answer:not(:empty) { margin-block: 1rem; color: var(--ring); font-weight: 600 }
+#quiz { padding: .9rem 1.7rem; color: var(--primary-foreground); background: var(--primary); font-weight: 600 }
+#quiz:hover { background: var(--ring) }
+#exit { padding-inline: 0; text-decoration: underline; text-underline-offset: .25em }
+#outside { border-block: .0625rem solid var(--border); display: grid; grid-template-columns: 1fr 1.2fr; align-items: start; gap: 1.6rem 3rem; padding-block: clamp(2rem,5vw,5rem) }
+h2 { font-size: clamp(2.5rem,5vw,4.6rem) }
+#outside > p { max-width: 55ch }
+ol { grid-column: 1/-1; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 2rem; list-style: decimal-leading-zero inside; padding: 0 }
+li { border-top: .0625rem solid var(--border); padding-top: 1.25rem }
+li::marker { color: var(--ring); font-size: .95rem }
+h3 { display: inline; font-size: 1.22rem; letter-spacing: -.025em; font-weight: 600 }
+li p { color: var(--muted-foreground); margin-top: .7rem }
+@media (max-width: 48rem) {
+  #viewer,#outside,ol { grid-template-columns: minmax(0,1fr) }
+  #viewer { padding-top: .5rem; gap: 1.35rem }
+  .lens { width: min(85%,23rem) }
+  .lesson { text-align: center }
+  #study,#choices,#guide,#hint { margin-inline: auto }
+  #study,#choices { margin-top: 1rem; justify-content: center }
+  .actions { justify-content: center }
+  header,footer { padding-block: .8rem }
+  h1 { margin-block: .35rem .8rem }
+  nav { gap: 1rem }
+  #outside,ol { gap: 1.35rem }
+}
+@media (prefers-color-scheme: dark) {
+  html.theme-kit[data-design="evening-glass"] { --background: #101d77; --primary: #e7edff; --primary-foreground: #101d77; --secondary: #1d3194; --eg-plate: #20368f; --eg-shade: #080e43; --eg-art-shadow: #080f41; --eg-rim: #93a8e4; --border: #8399dc; --muted-foreground: #d0d9ff }
+}
+@media (prefers-reduced-motion: reduce) { #quiz { transition: none } }

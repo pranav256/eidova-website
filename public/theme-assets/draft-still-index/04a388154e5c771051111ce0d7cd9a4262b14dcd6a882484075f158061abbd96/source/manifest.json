@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-still-index",
+  "title": "Artulo Still Index",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Basalt Desk",
+    "audience": "Geology students studying mineral properties",
+    "purpose": "Compare six mineral observations against a teaching collection.",
+    "primaryAction": "Choose a test and inspect its sample."
+  },
+  "design": {
+    "summary": "Six round keys open a mineral inspector beside an inventory of hand samples. Compare six observations with the teaching collection.",
+    "composition": [
+      "Circular selectors mark the active test.",
+      "A ruled table records six samples.",
+      "Artulo pairs a compact specimen index with a broad reading area."
+    ],
+    "typography": {
+      "body": "Local Inter 400",
+      "display": "Local Inter 500 and 600"
+    },
+    "palette": {
+      "paper": "#f5f5f0",
+      "ink": "#20241f",
+      "moss": "#303a30"
+    },
+    "materials": [
+      "Pale paper",
+      "Fine grey rules",
+      "Circular keys"
+    ],
+    "useCases": [
+      "Mineralogy lessons",
+      "Museum teaching tables"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Basalt Desk · Mineral key"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "NOTICE.txt",
+    "SETUP.md",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "artulo.css",
+    "fonts.css",
+    "index.html",
+    "licenses/Catalog.txt",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/Template-MIT.txt",
+    "script.js",
+    "styles.css"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "LICENSE",
+      "NOTICE.txt",
+      "SETUP.md",
+      "artulo.css",
+      "fonts.css",
+      "index.html",
+      "script.js",
+      "styles.css"
+    ],
+    "upstream": [
+      {
+        "source": "Artulo Still Index design guidance by Pranav",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "licenses/Template-MIT.txt",
+          "NOTICE.txt"
+        ],
+        "note": "The Interactive Image Explorer informed the circular selector and sage palette.",
+        "url": "https://recent.design/i/hdsvc27-webgl-interactive-explorer"
+      },
+      {
+        "source": "Open Design catalog lineage",
+        "license": "Apache-2.0 as supplied in licenses/Catalog.txt",
+        "files": [],
+        "notices": [
+          "licenses/Catalog.txt"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "NOTICE.txt",
+      "licenses/Catalog.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/Template-MIT.txt",
+      "LICENSE"
+    ],
+    "redistributionNotes": "Keep the MIT notices, catalog terms and Inter license with the source and fonts."
+  }
+}

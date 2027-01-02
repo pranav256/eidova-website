@@ -22,7 +22,7 @@ export default function ResourceReader({ entry, onClose, initialPreview = false 
   const file = manifest.state === 'ready' ? manifest.files.find(item => item.path === filePath) : undefined;
   const previewPath = file?.mimeType === 'text/html' ? file.path : entry.preview?.type === 'html' ? entry.preview.path : undefined;
   const previewUrl = previewPath ? endpoint + '/preview?path=' + encodeURIComponent(previewPath) : entry.preview?.url;
-  const prompt = `Use ${brand.name}'s read-resource tool with uri "design://eidova/${entry.kind}/${entry.id}". Read its entrypoint, original components, assets and companion files, following nextOffset until each file is complete. Use the included build instructions. Preserve supplied licenses and attribution. Inspect scripts before running them and respect the user's permissions. Render the result, review source, copy and spacing, then repair and verify it.`;
+  const prompt = `Use ${brand.name}'s read-resource tool with uri "design://artulo/${entry.kind}/${entry.id}". Read its entrypoint, original components, assets and companion files, following nextOffset until each file is complete. Use the included build instructions. Preserve supplied licenses and attribution. Inspect scripts before running them and respect the user's permissions. Render the result, review source, copy and spacing, then repair and verify it.`;
   useEffect(() => {
     const trigger = document.activeElement instanceof HTMLElement ? document.activeElement : null;
     dialog.current?.showModal();

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="clearcase">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Relay Desk | Medley lineup</title>
+  <meta name="description" content="Build a medley relay lineup, save its split total and compare a second team without assigning a swimmer twice.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+<header><strong>Relay Desk</strong><a href="#timing">About the times</a></header>
+<main><div class="entry"><section><h1>Medley lineup</h1><p>Choose four different swimmers for the 4 × 50 m relay.</p><div id="roster"></div></section>
+<aside><figure><svg viewBox="0 0 460 166" role="img" aria-label="A swimmer reaching forward between two lane ropes"><defs><pattern id="floats" width="36" height="14" patternUnits="userSpaceOnUse"><path stroke="#f3fbfc" stroke-width="9" d="M0 7H36"/><path stroke="#135679" stroke-width="9" d="M0 7H18"/></pattern></defs><rect width="460" height="166" fill="#91cddd"/><path d="M0 27Q122 37 212 22T460 25V148Q298 132 0 149Z" fill="#72b4cb"/><path fill="url(#floats)" d="M0 7H460V24H0ZM0 144H460V160H0Z"/><path d="M0 80H460" stroke="#396989" stroke-width="7" opacity=".5"/><g fill="none" stroke-linecap="round"><path d="M13 61Q109 37 227 70M17 119Q130 137 246 91M53 86 175 90" stroke="#ddf6fe" stroke-width="5"/><path d="M196 79 127 69 79 73M196 89 130 96 94 109M256 64 321 57 381 71M250 98 209 121 166 115" stroke="#995635" stroke-width="13"/></g><path d="M167 75 253 56Q288 82 251 110L167 95Z" fill="#16334b"/><ellipse cx="284" cy="80" rx="22" ry="19" fill="#fff6d4"/><path d="M269 67Q281 78 269 93" stroke="#d07749" stroke-width="5" fill="none"/></svg></figure>
+<div class="slip"><h2>Team time</h2><output id="total"></output><p id="comparison"></p><button id="save">Save lineup</button><p id="saved"></p></div></aside></div>
+<article id="timing"><h2>About the times</h2><p>Each time comes from a practice swim. The total adds four 50 m times without adjusting for starts. This fictional squad is here for practice. The saved lineup lasts until you reload.</p></article></main>
+</body>
+</html>

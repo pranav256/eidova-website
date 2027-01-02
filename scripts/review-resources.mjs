@@ -253,7 +253,7 @@ if (process.argv.includes('--catalog-only')) {
           assert.equal(await dialog.getByText('Select the text and copy it manually.', { exact: true }).count(), 2);
           await dialog.getByText('Agent instructions', { exact: true }).click();
           const prompt = dialog.getByRole('textbox', { name: 'Resource agent prompt', exact: true });
-          assert.ok((await prompt.inputValue()).includes(`design://eidova/${key(selected)}`));
+          assert.ok((await prompt.inputValue()).includes(`design://artulo/${key(selected)}`));
           await prompt.focus();
           assert.ok(await prompt.evaluate(element => element.selectionStart === 0 && element.selectionEnd === element.value.length), 'Offline agent prompt is fully selected for manual copy.');
           assert.equal(await dialog.getByRole('link', { name: 'Open resource link', exact: true }).getAttribute('href'), sharedLink);
@@ -353,13 +353,13 @@ if (process.argv.includes('--catalog-only')) {
         await page.route('**' + endpoint + '/preview?*', route => route.fulfill({
           status: route.request().method() === 'HEAD' || previewResponse !== 'http-error' ? 200 : 503,
           headers: { 'content-type': 'text/html', 'content-security-policy': "sandbox allow-scripts allow-forms; connect-src 'none'" },
-          body: route.request().method() === 'HEAD' ? '' : '<!doctype html><html><body><p>Intentional preview fixture</p>' + (previewResponse === 'ready' ? '<script>addEventListener("DOMContentLoaded",()=>parent.postMessage({type:"eidova-preview-ready"},"*"))</script>' : '') + '</body></html>',
+          body: route.request().method() === 'HEAD' ? '' : '<!doctype html><html><body><p>Intentional preview fixture</p>' + (previewResponse === 'ready' ? '<script>addEventListener("DOMContentLoaded",()=>parent.postMessage({type:"artulo-preview-ready"},"*"))</script>' : '') + '</body></html>',
         }));
         const failedGet = page.waitForResponse(response => response.url().includes(endpoint + '/preview?') && response.request().method() === 'GET');
         await page.goto(deepLink + '&view=preview', { waitUntil: 'networkidle' });
         assert.equal((await failedGet).status(), 503, 'Successful preview HEAD cannot hide failed GET.');
         await page.frameLocator('.resource-file-preview').locator('body').waitFor();
-        await page.evaluate(() => window.postMessage({ type: 'eidova-preview-ready' }, '*'));
+        await page.evaluate(() => window.postMessage({ type: 'artulo-preview-ready' }, '*'));
         await page.clock.runFor(1);
         assert.equal(await page.locator('.resource-file-preview').getAttribute('data-preview-loaded'), null, 'Unrelated source cannot acknowledge preview readiness.');
         for (const failure of ['http-error', 'silent']) {

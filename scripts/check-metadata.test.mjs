@@ -38,13 +38,13 @@ test('metadata URL comparison accepts equivalent roots and reports route-specifi
 });
 
 test('metadata parser reads real tags while ignoring serialized scripts', () => {
-  const html = '<html><head><title>Artulo &amp; source</title><meta content="Artulo &amp; source" property="og:title"><meta content="Artulo &amp; source" name="twitter:title"><meta content="A useful &amp; clear description" name="description"><link href="https://eidova.test/docs" rel="canonical"></head><body><script>const fake = \'<meta name="description" content="fake"><link rel="canonical" href="https://fake.test">\';</script></body></html>';
+  const html = '<html><head><title>Artulo &amp; source</title><meta content="Artulo &amp; source" property="og:title"><meta content="Artulo &amp; source" name="twitter:title"><meta content="A useful &amp; clear description" name="description"><link href="https://artulo.test/docs" rel="canonical"></head><body><script>const fake = \'<meta name="description" content="fake"><link rel="canonical" href="https://fake.test">\';</script></body></html>';
   const metadata = readMetadata(html);
   assert.equal(metadata.title, 'Artulo & source');
   assert.equal(metadata.openGraphTitle, 'Artulo & source');
   assert.equal(metadata.twitterTitle, 'Artulo & source');
   assert.equal(metadata.description, 'A useful & clear description');
-  assert.deepEqual(metadata.canonicals.map(link => link.href), ['https://eidova.test/docs']);
+  assert.deepEqual(metadata.canonicals.map(link => link.href), ['https://artulo.test/docs']);
 });
 
 test('metadata parser identifies serialized Next build frames without executing scripts', () => {
@@ -56,7 +56,7 @@ test('metadata parser identifies serialized Next build frames without executing 
 });
 
 test('bounded JSON reader enforces byte limits and rejects missing or oversized files', () => {
-  const dir = mkdtempSync(join(tmpdir(), 'eidova-metadata-bound-'));
+  const dir = mkdtempSync(join(tmpdir(), 'artulo-metadata-bound-'));
   try {
     const validFile = join(dir, 'small.json');
     writeFileSync(validFile, JSON.stringify({ ok: true }), 'utf8');
@@ -69,7 +69,7 @@ test('bounded JSON reader enforces byte limits and rejects missing or oversized 
 });
 
 test('catalog metadata index enforces strict inherited contracts and retained screenshots', () => {
-  const dir = mkdtempSync(join(tmpdir(), 'eidova-metadata-index-'));
+  const dir = mkdtempSync(join(tmpdir(), 'artulo-metadata-index-'));
   try {
     mkdirSync(join(dir, 'theme-assets'), { recursive: true });
     mkdirSync(join(dir, 'themes'), { recursive: true });
@@ -261,7 +261,7 @@ test('sitemap retains native content routes, all listing pages and all identitie
 });
 
 test('native missing and retired routes return 404 instead of rendering the home page', async () => {
-  for (const route of ['/missing-eidova-page', '/studio', '/showcase']) {
+  for (const route of ['/missing-artulo-page', '/studio', '/showcase']) {
     const { text } = await requestWebsite(route, { status: 404 });
     assert.match(visibleText(text), /This page is not here\./);
   }

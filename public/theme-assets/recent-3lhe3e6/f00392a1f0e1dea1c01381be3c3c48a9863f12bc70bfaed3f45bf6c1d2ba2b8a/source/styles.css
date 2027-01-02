@@ -1,0 +1,50 @@
+/* Hallmark · Artulo Halo Studio · Still Hour */
+/* Keep the face finish independent from the colour of the surrounding workbench. */
+:root { --background:#f3f3f3; --surface:#ffffff; --ink:#232320; --muted:#585854; --rule:#797975; --action:#232320; --action-ink:#f3f3f3; --face:Inter,sans-serif; --steel:#969692; --white:#f9f9f6; --black:#181917; --chrome:#d5d5d3; --edge:#747470; }
+@media(prefers-color-scheme:dark) { :root { --background:#111111; --surface:#232320; --ink:#f3f3f3; --muted:#c3c3bf; --rule:#898985; --action:#f3f3f3; --action-ink:#232320; color-scheme:dark;  } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0; background:var(--background); color:var(--ink); font:1rem/1.5 var(--face) }
+h1,h2,p,figure { margin:0 }
+h1,h2 { line-height:1.06; overflow-wrap:break-word; min-width:0; text-wrap:balance; font-weight:600 }
+a { color:inherit; text-underline-offset:.24em; min-height:2.85rem; display:inline-flex; align-items:center }
+button,input,select,textarea { font:inherit; color:inherit; min-height:2.85rem }
+button,summary,select { cursor:pointer }
+button { background:var(--surface); border:.1rem solid var(--rule); padding:.5rem .9rem }
+button:disabled { cursor:default; color:var(--muted) }
+button:enabled:active { transform:translateY(.1rem) }
+button:enabled:hover,a:hover,summary:hover { text-decoration:underline; text-underline-offset:.18em }
+:focus-visible { outline:.2rem solid var(--action); outline-offset:.25rem }
+svg { display:block; max-width:100% }
+[hidden] { display:none }
+body { max-width:100rem; margin:auto; padding:0 4% }
+header,footer,label { display:flex; justify-content:space-between; flex-wrap:wrap; align-items:center; gap:1rem }
+header,footer { padding:1.4rem 0; border-bottom:.07rem solid var(--rule) }
+header b { font-size:1.6rem; letter-spacing:-.07em }
+footer { border-block:.07rem solid var(--rule); margin-bottom:2rem }
+main { display:grid; grid-template-columns:1fr 1.8fr minmax(18rem,1fr); align-items:center; gap:4%; padding:3.5rem 0 }
+h1 { font-size:clamp(4rem,7.4vw,8rem); font-weight:390; line-height:.96; letter-spacing:-.082em; margin-bottom:1rem }
+#intro { max-width:24ch }
+svg { width:100%; max-height:62vh }
+#face { --dial:var(--white); color:var(--black); fill:currentColor }
+#face.ink { --dial:var(--black); color:var(--white) }
+text { text-anchor:middle; dominant-baseline:central; font-size:1.1rem }
+#marks text { font-size:1.6rem }
+section { min-width:0 }
+h2,label { font-size:1rem; font-weight:500; margin-bottom:.85rem }
+[role=group] { display:flex; flex-wrap:wrap; gap:.4rem; margin-bottom:2rem }
+button { border-radius:2rem; padding-inline:1rem }
+button[aria-pressed=true] { background:var(--action); color:var(--action-ink); border-color:var(--action) }
+input { width:100%; margin:0; accent-color:var(--action) }
+#reset { border:0; background:none; padding:0; text-decoration:underline; margin-top:1rem }
+#clock { font-variant-numeric:tabular-nums }
+@media(max-width:61rem) { main { grid-template-columns:minmax(0,1fr) minmax(18rem,1fr); padding:1.5rem 0; gap:2rem } .lead { grid-column:1/-1 } h1 { font-size:3.2rem } #intro { max-width:none } }
+@media(max-width:41rem) { main { grid-template-columns:1fr; gap:1rem } header { padding:.5rem 0 } svg { height:17rem } [role=group] { margin-bottom:1rem } }
+
+#spec { border-top:1px solid var(--rule); padding:2rem 0; }
+#spec h2 { font-size:1.5rem; }
+.specification { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; margin:1.5rem 0; }
+.specification div { border-top:1px solid var(--rule); padding-top:.75rem; }
+.specification dt { color:var(--muted); font-size:.875rem; }
+.specification dd { margin:.25rem 0 0; font-variant-numeric:tabular-nums; }
+@media(max-width:41rem){.specification{grid-template-columns:1fr}}

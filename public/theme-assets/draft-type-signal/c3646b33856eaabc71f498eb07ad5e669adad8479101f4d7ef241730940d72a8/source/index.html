@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="type-signal" data-mode="light">
+<head>
+  <title>After the Bell | A poem in lines</title>
+  <meta name="description" content="Make a new reading of an original poem by deciding where its lines end. Compare it to the first draft and keep a text copy.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><a href="#poem">After the Bell</a><a href="#ear">Reading notes</a><button id="night" aria-pressed="false">Night reading</button></header>
+  <main>
+    <section id="poem">
+      <div><h1>Where to pause</h1><p class="intro">Select a word to add or remove a line ending.</p></div>
+      <svg viewBox="0 0 310 102" role="img" aria-label="A brass school bell sounding across ruled paper"><path d="M0 26H310M0 50H310M0 74H310" stroke="var(--rule)"/><g fill="var(--ts-marker)" transform="rotate(-17 154 48)"><circle cx="154" cy="15" r="11"/><path d="M107 74Q125 69 124 45C124 4 184 4 184 45Q183 68 201 74Z"/><circle cx="154" cy="77" r="10"/></g><path d="M76 40Q60 52 76 64M62 30Q37 52 62 74M219 31Q241 46 220 61M235 20Q266 46 235 71" stroke="var(--ts-marker)" stroke-width="4" fill="none"/></svg>
+    </section>
+    <article aria-label="Edit the poem">
+      <div id="words">At four the empty yard remembers our feet. A single glove waves from the fence long after we leave.</div>
+      <div class="bar"><output id="count"></output><button data-action id="compare" aria-expanded="false" aria-controls="first">Compare drafts</button><button data-action id="reset">Reset</button><a data-action id="save" download="after-the-bell.txt">Save poem</a></div>
+      <section id="first" hidden><h2>First draft</h2><p></p></section>
+    </article>
+    <section id="ear"><h2>Read it aloud</h2><p>Select “yard” to end the line there. Let the playground sit empty for a moment. Select “yard” again to remove the break, then select “remembers”. Which ending makes you listen for what follows?</p><a href="#poem">Try another reading</a></section>
+  </main>
+  <footer>After the Bell is an original poem for this workshop.</footer>
+</body>
+</html>

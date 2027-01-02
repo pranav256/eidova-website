@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-airbnb",
+  "title": "Artulo Airbnb",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Turnpiece Studio",
+    "audience": "Pottery learners planning a cup, vase or dish before working the clay",
+    "purpose": "Use a measured test bar to work backwards from fired dimensions to a wet-clay making guide.",
+    "primaryAction": "Calculate wet dimensions and keep an independent making card while editing the next draft."
+  },
+  "design": {
+    "summary": "Three illustrated pottery forms lead into a measurement workbench and a rounded making card. Coral actions, open white surfaces and clay artwork preserve Turnpiece's character. The retained Artulo appearance puts search above a gallery and gives setup and theme details a separate action panel.",
+    "composition": [
+      "Three original pottery illustrations introduce the body dimensions for a cup, vase or dish.",
+      "A two-column workbench pairs desired fired dimensions and test-bar measurements with a making card.",
+      "Validation preserves the last calculated card; changing form or resetting edits only the draft.",
+      "Clay notes explain inverse shrinkage, test bars and the estimate's limits.",
+      "Artulo uses a centered masthead, a panoramic home gallery, a horizontal search area, grouped resources and a split detail layout."
+    ],
+    "typography": {
+      "body": "Airbnb Cereal VF, Circular, -apple-system, system-ui, Roboto, Helvetica Neue, Arial, sans-serif at 1rem with 1.5 line height",
+      "display": "Same local stack, bold compact workshop headings with generous surrounding space",
+      "mono": "JetBrains Mono Variable, monospace for Artulo code when available"
+    },
+    "palette": {"canvas":"#ffffff", "ink":"#222222", "coral":"#ff385c", "quiet ink":"#6a6a6a", "hairline":"#dddddd", "wash":"#f7f7f7"},
+    "materials": ["Rounded image corners on open form cards", "Clay, cobalt and leaf-green ceramic illustrations", "Dark text over a coral action with a neutral making-card surface"],
+    "useCases": ["Studio clay preparation desks", "Pottery classes teaching linear shrinkage", "Making guides that compare a draft with its calculated record"]
+  },
+  "entrypoint": "index.html",
+  "pages": [{"path":"index.html","title":"Turnpiece Studio · Clay size planner"}],
+  "files": [
+    "index.html", "styles.css", "script.js", "artulo.css", "assets/cups.svg", "assets/vases.svg", "assets/dishes.svg",
+    "DESIGN.md", "SETUP.md", "LICENSE.txt", "THIRD_PARTY_NOTICES.txt", "licenses/retained-MIT.txt", "licenses/original/LICENSE",
+    "licenses/Inter-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/react-dom-LICENSE.txt", "licenses/lucide-react-LICENSE.txt"
+  ],
+  "siteTheme": {"layout":"atlas", "css":"artulo.css", "fonts":[]},
+  "documentation": {"setup":"SETUP.md", "design":"DESIGN.md"},
+  "provenance": {
+    "author": "Artulo contributors",
+    "license": "MIT",
+    "authored": ["index.html", "styles.css", "script.js", "artulo.css", "assets/cups.svg", "assets/vases.svg", "assets/dishes.svg", "DESIGN.md", "SETUP.md", "LICENSE.txt"],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/draft-baseline-airbnb",
+        "license": "MIT",
+        "files": [],
+        "notices": ["licenses/retained-MIT.txt", "THIRD_PARTY_NOTICES.txt", "licenses/Inter-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/react-dom-LICENSE.txt", "licenses/lucide-react-LICENSE.txt"],
+        "note": "The retained design handoff supplies the palette, control scale and local font stack. Its dependency notices remain for attribution. The clay planner uses native HTML controls."
+      },
+      {
+        "source": "design://artulo/design-systems/airbnb",
+        "license": "Apache-2.0",
+        "files": [],
+        "notices": ["licenses/original/LICENSE"],
+        "note": "The original Open Design system describes the rounded marketplace geometry, white surfaces and coral accent. The factual catalog identity is retained. No Airbnb logo, property imagery or proprietary typeface is distributed."
+      }
+    ],
+    "assets": [
+      {"path":"assets/cups.svg", "author":"Artulo contributors", "license":"MIT", "source":"Original drawing of speckled cups with cobalt handles", "notice":"LICENSE.txt"},
+      {"path":"assets/vases.svg", "author":"Artulo contributors", "license":"MIT", "source":"Original illustration of coiled ceramic vases", "notice":"LICENSE.txt"},
+      {"path":"assets/dishes.svg", "author":"Artulo contributors", "license":"MIT", "source":"Original serving dishes on patterned linen", "notice":"LICENSE.txt"}
+    ],
+    "retainedNotices": ["LICENSE.txt", "THIRD_PARTY_NOTICES.txt", "licenses/retained-MIT.txt", "licenses/original/LICENSE", "licenses/Inter-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/react-dom-LICENSE.txt", "licenses/lucide-react-LICENSE.txt"],
+    "redistributionNotes": "Keep the MIT license and retained upstream notices with this source. The clay-size planner, pottery art and retained adapter are original Artulo work; this planner revision was AI-assisted. No font files, external services or third-party JavaScript are required."
+  }
+}

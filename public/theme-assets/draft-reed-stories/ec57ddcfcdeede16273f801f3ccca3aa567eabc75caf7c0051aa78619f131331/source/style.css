@@ -1,0 +1,25 @@
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+body { margin:0; overflow-wrap:anywhere }
+h1,h2,h3,p,figure,dl,dd { margin:0 }
+button,a,input,select,summary { font:inherit; color:inherit; min-height:2.75rem; cursor:pointer; text-underline-offset:.24em }
+a { display:inline-flex; align-items:center }
+button:disabled { cursor:default }
+input,select { min-width:0; max-width:100% }
+:focus-visible { outline:.18rem solid currentColor; outline-offset:.18rem }
+svg { display:block; max-width:100% }
+body { font:1rem/1.6 Inter,sans-serif; background:var(--background); color:var(--foreground); width:min(92%,71rem); margin:auto }
+header,form { display:flex; justify-content:space-between; align-items:center; gap:1rem; border-block-end:0.0625rem solid var(--border); padding:1rem 0 }
+h1 { font-size:clamp(2.4rem,7vw,6.4rem); line-height:1.05; letter-spacing:-.075em; font-weight:500; color:var(--primary); margin:2rem auto .6rem; text-align:center }
+h1+p { text-align:center; margin-bottom:1.7rem }
+section { display:grid; align-items:center; grid-template-columns:1fr 1.6fr 1fr; background:repeating-linear-gradient(90deg,var(--rs-flute) 0 0.125rem,transparent 0.125rem 0.5rem), var(--rs-forest); color:var(--rs-forest-ink); padding:1.6rem; outline:0.0625rem dashed #eeeae075; outline-offset:-.55rem }
+section div { text-align:center } small,span { display:block; font-size:.95rem }
+strong { font-weight:500; font-size:clamp(2.4rem,5.5vw,5.4rem); line-height:1.4; letter-spacing:-.06em; font-variant-numeric:tabular-nums }
+svg { width:100%; max-height:22rem }
+form { flex-wrap:wrap; padding:1.2rem; background:var(--card) }
+label { min-width:11rem } output { font-weight:600 }
+input { flex:1; accent-color:var(--primary); margin:0 }
+[role=status] { color:var(--primary); min-width:10rem; text-align:center; font-weight:500 }
+button { border:0; background:var(--primary); color:var(--primary-foreground); padding:.6rem 1.4rem; border-radius:var(--radius) }
+article { max-width:62ch; margin:3.5rem auto } article p { margin:1rem 0 }
+@media(max-width:48rem){ section { grid-template-columns:1fr 1fr; padding:1rem } svg { grid-column:1/-1; grid-row:1; max-height:14rem } form { display:grid; grid-template-columns:1fr; gap:.55rem; text-align:center } input { width:100% } }

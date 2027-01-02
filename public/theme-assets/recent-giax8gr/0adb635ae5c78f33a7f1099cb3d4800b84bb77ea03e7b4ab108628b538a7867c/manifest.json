@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-giax8gr",
+  "title": "Artulo Switchyard",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Minute Relay",
+    "audience": "Developers planning repeated jobs across UTC day boundaries",
+    "purpose": "Calculate a finite run list from a first time and an interval in minutes.",
+    "primaryAction": "Calculate times and check which runs fall on the following day."
+  },
+  "design": {
+    "summary": "Minute Relay places three inputs beside a numbered terminal-style schedule. Day labels expose midnight crossings, while the summary shows the elapsed minutes between the first and last runs.",
+    "composition": [
+      "An oversized heading and one short serif sentence frame the timing problem.",
+      "A ruled form faces a monospace output panel. The preview follows the form on phones.",
+      "Artulo carries the paired arrangement through catalog entries and source panels."
+    ],
+    "typography": {
+      "body": "System UI sans with Georgia for introductions",
+      "display": "System UI at medium weight with tight tracking",
+      "mono": "UI monospace, SFMono-Regular or Consolas for aligned schedule times"
+    },
+    "palette": {
+      "night": "#10100f",
+      "raised": "#191918",
+      "ivory": "#f2eee6",
+      "accent": "#d4aa69",
+      "muted": "#9b9991"
+    },
+    "materials": [
+      "Fine rules separate minute values without boxing in each result.",
+      "An ochre edge distinguishes the preview against a raised neutral surface."
+    ],
+    "useCases": [
+      "Developer scheduling tools",
+      "Batch window calculators",
+      "Time-based classroom exercises"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Run sheet | Minute Relay"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 833,
+      "sha256": "69ee85f2ea3177b7cf7811051189c4f6d0e20ecc8d47a2e9bea999dab90593d6",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 278,
+      "sha256": "ac0568293b6a1f28ba835d0e1988ce5e46a5581eeb8a8f5d0e5681c318cd7a16",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "SETUP.md",
+      "bytes": 601,
+      "sha256": "6d2717dbabe107e5f5326aacc542ab8abb43e897b7b7c1eb89fecfc67acc7d15",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 4753,
+      "sha256": "a2a0b6b3c67b2bb210f030ca0d89f492a720ae4416374bc9f000e3602a372a5a",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 3019,
+      "sha256": "b3ee152c2a753502ebf9dc1ee2e2a1db4c5f7574bab56a923c593d16d2daf02b",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2453,
+      "sha256": "ded283c9cdde9691467557bbbbafe8bdbeaab720fabc6df42e04182ea005a4cd",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "relay.css",
+      "bytes": 2783,
+      "sha256": "8146d577c97e6ef9c6a71f9aa3b4b47e26151f705800014b52a80bbee545bf31",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original schedule calculator and adapter",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "relay.css",
+      "artulo.css",
+      "DESIGN.md",
+      "SETUP.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/recent-giax8gr",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "LICENSE",
+          "NOTICE.txt"
+        ],
+        "note": "Switchyard palette and system typography retained. The calculator, content and layout are original."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "NOTICE.txt",
+      "LICENSE"
+    ],
+    "redistributionNotes": "Retain the MIT notice and attribution with all copies. Typography comes from installed system faces."
+  },
+  "revision": "0adb635ae5c78f33a7f1099cb3d4800b84bb77ea03e7b4ab108628b538a7867c",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 6227,
+    "sha256": "72fedfff4403200ed00c95d0d0c7768a04a4bb5eb28c422dae9bc8ad1f2ce18a",
+    "mimeType": "application/gzip"
+  }
+}

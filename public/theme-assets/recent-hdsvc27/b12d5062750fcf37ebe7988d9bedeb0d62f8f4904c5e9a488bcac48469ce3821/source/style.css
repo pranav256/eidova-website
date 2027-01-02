@@ -1,0 +1,13 @@
+:root{--bg:#f3f3f1;--surface:#ffffff;--ink:#111111;--muted:#494f54;--accent:#111111;--on:#ffffff;--line:#a8adaf;--text:Inter,Arial,sans-serif;--heading:Inter,Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 var(--text)}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+button,select,input{font:inherit;min-height:2.75rem;max-width:100%;accent-color:var(--accent)}
+button,select{background:var(--surface);color:var(--ink);border:.08rem solid var(--line);padding:.6rem 1rem;cursor:pointer}
+button:disabled{cursor:default}
+a{display:inline-flex;align-items:center;min-height:2.75rem;color:inherit;text-underline-offset:.25em}
+:focus-visible{outline:.19rem solid var(--ink);outline-offset:.21rem}
+svg{display:block;max-width:100%}
+[hidden]{display:none!important}
+@media(hover:hover) and (pointer:fine){button:enabled:hover,a:hover{text-decoration:underline;text-underline-offset:.25em}}
+header,main{width:min(92%,82rem);margin:auto}header,section,.controls{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}header{padding:1rem 0;border-bottom:.07rem solid var(--line)}section{padding:2rem 0}section p{max-width:23rem;color:var(--muted)}h1{font-size:clamp(2.4rem,5.4vw,5rem);line-height:1.03;font-weight:500;letter-spacing:-.065em}figure{overflow:hidden;border-radius:1.2rem}svg{width:100%}.controls{padding:1.3rem 0;align-items:start}.controls fieldset{min-width:0;margin:0;padding:0;border:0}.controls fieldset:last-child{margin-left:auto}legend{padding-bottom:.45rem;font-size:.83rem;font-weight:600;color:var(--muted)}.controls fieldset>div{display:flex;gap:.4rem}button{border-radius:2rem;padding:.65rem 1.4rem}button[aria-pressed=true]{background:var(--ink);color:var(--surface)}#result{padding-bottom:1.5rem;color:var(--muted)}details{border-block:.08rem solid var(--line);padding:1.2rem 0;margin-bottom:2rem}summary{cursor:pointer;padding:.65rem 0}details p{max-width:62ch}@media(max-width:42rem){.controls fieldset,.controls fieldset>div{width:100%}.controls fieldset:last-child{margin-left:0}.controls button{flex:1;padding:.5rem}section{padding:1.5rem 0}}

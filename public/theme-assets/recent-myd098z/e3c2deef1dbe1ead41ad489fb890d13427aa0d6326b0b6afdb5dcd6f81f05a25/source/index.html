@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Play the three-door problem and compare the results of sticking with a first guess and switching.">
+  <title>Second Choice | The three-door problem</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header><b>Second Choice</b><a href="#odds">Why switch?</a></header>
+<main>
+  <h1>Where is the star?</h1><p id="intro">Pick one door. Then decide whether to keep it.</p>
+  <div class="stage">
+    <svg width="0" height="0" class="library" aria-hidden="true"><defs>
+      <g id="arch"><path d="M21 206V96A74 74 0 0 1 169 96V206ZM9 206H181"/><path d="M28 206V97A67 67 0 0 1 162 97V206"/></g>
+      <path id="prize" d="M95 114L106 143L137 144L112 163L121 194L95 176L69 194L78 163L53 144L84 143Z"/>
+    </defs></svg>
+    <div id="doors" role="group" aria-label="Choose a door">
+      <button type="button" class="door" data-primary><svg viewBox="0 0 190 222" aria-hidden="true">
+        <use href="#arch"/><text x="95" y="94">1</text>
+        <g class="panel"><path d="M36 206V98A59 59 0 0 1 154 98V206Z"/><circle cx="133" cy="139" r="6"/></g>
+        <use class="star" href="#prize"/>
+      </svg><span>Door 1</span></button>
+    <button type="button" class="door"><svg viewBox="0 0 190 222" aria-hidden="true">
+        <use href="#arch"/><text x="95" y="94">2</text>
+        <g class="panel"><path d="M36 206V98A59 59 0 0 1 154 98V206Z"/><circle cx="133" cy="139" r="6"/></g>
+        <use class="star" href="#prize"/>
+      </svg><span>Door 2</span></button>
+    <button type="button" class="door"><svg viewBox="0 0 190 222" aria-hidden="true">
+        <use href="#arch"/><text x="95" y="94">3</text>
+        <g class="panel"><path d="M36 206V98A59 59 0 0 1 154 98V206Z"/><circle cx="133" cy="139" r="6"/></g>
+        <use class="star" href="#prize"/>
+      </svg><span>Door 3</span></button>
+    </div>
+    <p role="status" id="result">The host knows which door hides the star.</p>
+    <div id="decide" hidden><button type="button" id="stay">Stay</button><button type="button" id="switch">Switch</button></div>
+    <button type="button" id="again" hidden>Play again</button>
+  </div>
+  <section class="score"><h2>Wins by choice</h2><p>Stay <b id="kept">0 of 0</b></p><p>Switch <b id="moved">0 of 0</b></p></section>
+  <aside id="odds"><h2>Why switch?</h2><p>Your first pick wins one time in three on average. The host always opens a different door with no star. If your first pick was wrong, switching wins. That happens two times in three on average.</p></aside>
+</main>
+</body>
+</html>

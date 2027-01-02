@@ -1,0 +1,85 @@
+/* Independently authored curved-image-mount materials; host owns typography. */
+.theme-kit[data-design="matcha"] {
+  color-scheme: light;
+  --background: #f5f7f2;
+  --foreground: #1b2b22;
+  --card: #ffffff;
+  --card-foreground: #1b2b22;
+  --popover: #fbfcf8;
+  --popover-foreground: #1b2b22;
+  --primary: #28553b;
+  --primary-foreground: #f4f8e9;
+  --secondary: #e8eee4;
+  --secondary-foreground: #243c2c;
+  --muted: #e9eee7;
+  --muted-foreground: #4d6253;
+  --accent: #dcebc8;
+  --accent-foreground: #203d2b;
+  --border: #aab9a9;
+  --input: #fdfefb;
+  --ring: #315d40;
+  --destructive: #a0324c;
+  --destructive-foreground: #fff7f2;
+  --radius: 0.75rem;
+  --mt-surface: #f1f4eb;
+  --mt-mount: #dce5d5;
+  --mt-edge: #83977e;
+  --mt-dark: #244b35;
+  --mt-ink: #183426;
+  --mt-orbit: #a7c98c;
+  --mt-light: #d4ed9d;
+  --mt-petal: #efd8df;
+  --mt-shadow: #2d483022;
+  --mt-focus: #315d40;
+  --mt-error-surface: #f5e6e8;
+  --mt-orbit-track: #d0dccb;
+  --mt-rail: #244b35;
+  --mt-rail-text: #f4f8e9;
+  --mt-backdrop: #244b358c;
+  color: var(--foreground);
+  background:
+    radial-gradient(ellipse at 88% 6%, #dcebc845 0 8rem, transparent 8.0625rem),
+    radial-gradient(ellipse at 88% 6%, transparent 0 11.25rem, #b4c7aa30 11.3125rem 11.375rem, transparent 11.4375rem),
+    var(--background);
+}
+.theme-kit[data-design="matcha"][data-mode="dark"] {
+  color-scheme: dark;
+  --background: #18221c;
+  --foreground: #e9f0e7;
+  --card: #222f26;
+  --card-foreground: #e9f0e7;
+  --popover: #27372b;
+  --popover-foreground: #edf3e8;
+  --primary: #d5ed9d;
+  --primary-foreground: #1c3022;
+  --secondary: #334438;
+  --secondary-foreground: #eaf2e6;
+  --muted: #2b3b30;
+  --muted-foreground: #c1d0bd;
+  --accent: #405743;
+  --accent-foreground: #f1f5e9;
+  --border: #758974;
+  --input: #1c2a20;
+  --ring: #d9efa8;
+  --destructive: #ffb4c0;
+  --destructive-foreground: #401d28;
+  --mt-surface: #1d2b22;
+  --mt-mount: #354a37;
+  --mt-edge: #90a786;
+  --mt-dark: #d5ed9d;
+  --mt-ink: #203224;
+  --mt-orbit: #789870;
+  --mt-light: #d5ed9d;
+  --mt-petal: #59414b;
+  --mt-shadow: #030c0780;
+  --mt-focus: #e9f4bc;
+  --mt-error-surface: #492f37;
+  --mt-orbit-track: #536951;
+  --mt-rail: #24382a;
+  --mt-rail-text: #e9f0e7;
+  --mt-backdrop: #070d09c9;
+  background:
+    radial-gradient(ellipse at 88% 6%, #49644733 0 8rem, transparent 8.0625rem),
+    radial-gradient(ellipse at 88% 6%, transparent 0 11.25rem, #93a98a1c 11.3125rem 11.375rem, transparent 11.4375rem),
+    var(--background);
+}

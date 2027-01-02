@@ -1,0 +1,35 @@
+@font-face { font-family:X31Inter; src:url('assets/inter-latin-400-normal.woff2') format('woff2'); font-weight:400; font-display:swap }
+@font-face { font-family:X31Inter; src:url('assets/inter-latin-500-normal.woff2') format('woff2'); font-weight:500; font-display:swap }
+@font-face { font-family:X31Inter; src:url('assets/inter-latin-600-normal.woff2') format('woff2'); font-weight:600; font-display:swap }
+.site-theme-frame[data-site-theme='draft-clearcase'] {
+  --site-background:#f8fafb; --site-surface:#ffffff; --site-ink:#182733; --site-muted:#526574; --site-rule:#a1b6c3; --site-action:#225879; --site-action-ink:#ffffff;
+  --site-font:X31Inter,system-ui,sans-serif; --site-display:var(--site-font);
+  --background:var(--site-background); --foreground:var(--site-ink); --card:var(--site-surface); --card-foreground:var(--site-ink);
+  --border:var(--site-rule); --muted-foreground:var(--site-muted); --primary:var(--site-action); --primary-foreground:var(--site-action-ink); --ring:var(--site-action);
+  --font-sans:var(--site-font); --font-display:var(--site-display);
+}
+.site-theme-frame[data-site-theme='draft-clearcase'][data-appearance='dark'] { --site-background:#111b22; --site-surface:#1c2b35; --site-ink:#e4edf2; --site-muted:#b3c5d0; --site-rule:#6b8798; --site-action:#a9d6ee; --site-action-ink:#102f41; }
+@media(prefers-color-scheme:dark) {
+  .site-theme-frame[data-site-theme='draft-clearcase'][data-appearance='system'] { --site-background:#111b22; --site-surface:#1c2b35; --site-ink:#e4edf2; --site-muted:#b3c5d0; --site-rule:#6b8798; --site-action:#a9d6ee; --site-action-ink:#102f41; }
+}
+.site-theme-frame[data-site-theme='draft-clearcase'] { --site-section-gap:2.25rem; --film:color-mix(in srgb,var(--site-action) 7%,var(--site-surface)) }
+.site-theme-frame[data-site-theme='draft-clearcase'] .header-inner { display:grid; grid-template-columns:1fr auto; gap:1rem; align-items:center }
+.site-theme-frame[data-site-theme='draft-clearcase'] .site-theme-main { grid-template-columns:100%; gap:2rem; max-width:90rem }
+.site-theme-frame[data-site-theme='draft-clearcase'] .site-theme-hero { padding:0; border:0 }
+.site-theme-frame[data-site-theme='draft-clearcase'] .home-hero { display:grid; grid-template-columns:100%; min-height:0; gap:1rem; padding:0 }
+.site-theme-frame[data-site-theme='draft-clearcase'] .home-hero-copy { max-width:none; display:grid; gap:1rem; align-items:end }
+.site-theme-frame[data-site-theme='draft-clearcase'] .home-hero h1 { font:600 clamp(2.5rem,5.5vw,6rem)/1.02 var(--site-display); letter-spacing:-.065em }
+.site-theme-frame[data-site-theme='draft-clearcase'] .theme-wall { margin:0; height:clamp(14rem,22vw,21rem); min-height:0; overflow:clip; border-radius:.375rem }
+.site-theme-frame[data-site-theme='draft-clearcase'] .site-theme-secondary { grid-column:1; border:0; background:var(--film); border-radius:.375rem; padding:1.5rem }
+.site-theme-frame[data-site-theme='draft-clearcase'] :is(.lustre-editions,[aria-label='Theme catalog']>ul,.footer-top) { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(19rem,100%),1fr)); gap:1.125rem }
+.site-theme-frame[data-site-theme='draft-clearcase'] .docs-layout { display:grid; grid-template-columns:100%; gap:2rem }
+.site-theme-frame[data-site-theme='draft-clearcase'] .docs-navigation { background:var(--film); padding:1.5rem; border-radius:.375rem }
+.site-theme-frame[data-site-theme='draft-clearcase'] .site-theme-footer { padding:2.5rem var(--site-gutter); border-top:.0625rem solid var(--site-rule) }
+@media(min-width:65rem) {
+ .site-theme-frame[data-site-theme='draft-clearcase'] .header-inner .desktop-navigation { grid-column:1/-1; grid-row:2; display:flex; justify-content:start; gap:2rem }
+ .site-theme-frame[data-site-theme='draft-clearcase'] .home-hero-copy { grid-template-columns:1.5fr 1fr auto }
+ .site-theme-frame[data-site-theme='draft-clearcase'] .site-theme-secondary { grid-row:1 }
+ .site-theme-frame[data-site-theme='draft-clearcase'] .site-theme-hero~.site-theme-secondary { grid-row:2 }
+ .site-theme-frame[data-site-theme='draft-clearcase'] .site-theme-secondary .lustre-connect { display:grid; grid-template-columns:.8fr 1fr 1fr; gap:1rem; align-items:center }
+ .site-theme-frame[data-site-theme='draft-clearcase'] .docs-layout { grid-template-columns:16rem minmax(0,1fr); max-width:72rem; margin:auto }
+}

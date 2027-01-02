@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-template-html-ppt-editorial-serif",
+  "title": "Artulo Editorial Serif",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Folded Apron",
+    "audience": "Home cooks preparing an autumn dessert for a small gathering",
+    "purpose": "Present a complete illustrated recipe for tea-poached pears with a kitchen checklist that adjusts to the number of guests.",
+    "primaryAction": "Choose a serving count and check off the ingredients before following the poaching instructions."
+  },
+  "design": {
+    "summary": "A copper-colored pear study separates an oversized italic title from a narrow column of cooking times. The working spread pairs a scalable ingredient list with three numbered instructions.",
+    "composition": ["Season and recipe link on either side of a centered masthead", "A pear engraving between title and timing notes", "Ingredients and method on opposite sides of an open spread", "A centered ripeness note", "A single lead story ahead of paired catalog entries on Artulo"],
+    "typography": {"display": "Playfair Display italic and roman", "body": "Playfair Display with Georgia fallback", "mono": "Playfair Display with tabular lining figures"},
+    "palette": {"background": "#faf7f2", "surface": "#f7f2e8", "foreground": "#1b1410", "secondaryText": "#5c4a3e", "accent": "#8a2a1c", "accentText": "#faf7f2", "border": "#b9a89a", "focus": "#8a2a1c"},
+    "materials": ["Warm ivory paper", "Wine-colored double rules", "Fine hatching and copper stipple", "Roman step numerals"],
+    "useCases": ["Seasonal food magazines", "Illustrated recipe archives", "Independent cookbooks"]
+  },
+  "entrypoint": "index.html",
+  "pages": [{"path": "index.html", "title": "Folded Apron | Pears in black tea"}],
+  "files": [
+    "index.html", "issue.css", "kitchen.js", "pear-study.svg", "artulo.css", "README.md", "DESIGN.md", "LICENSE.txt", "NOTICE.txt",
+    "original/tokens.css", "component-sources.json", "catalog-themes.json", "THIRD_PARTY_NOTICES.txt", "licenses/Template-MIT.txt",
+    "licenses/original/LICENSE", "licenses/original/design-templates/html-ppt/LICENSE", "licenses/Inter-LICENSE.txt", "licenses/lucide-react-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/react-dom-LICENSE.txt",
+    "theme-lab/baseline/fonts/playfair-display-OFL.txt", "theme-lab/baseline/fonts/playfair-display-wght-normal.ttf", "theme-lab/baseline/fonts/playfair-display-wght-italic.ttf"
+  ],
+  "siteTheme": {"layout": "editorial", "css": "artulo.css", "fonts": ["theme-lab/baseline/fonts/playfair-display-wght-normal.ttf", "theme-lab/baseline/fonts/playfair-display-wght-italic.ttf"]},
+  "documentation": {"setup": "README.md", "design": "DESIGN.md"},
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)", "license": "MIT",
+    "authored": ["index.html", "issue.css", "kitchen.js", "pear-study.svg", "artulo.css", "README.md", "DESIGN.md", "NOTICE.txt"],
+    "upstream": [
+      {"source": "design://artulo/design-templates/html-ppt/files/assets/themes/editorial-serif.css", "license": "MIT", "files": ["original/tokens.css"], "notices": ["licenses/original/design-templates/html-ppt/LICENSE"]},
+      {"source": "design://artulo/design-templates/draft-baseline-template-html-ppt-editorial-serif", "license": "MIT", "files": ["catalog-themes.json", "component-sources.json"], "notices": ["licenses/Template-MIT.txt", "THIRD_PARTY_NOTICES.txt"]},
+      {"source": "Open Design catalog", "license": "Supplied Apache-2.0 terms with modified sections 6 and 9", "files": [], "notices": ["licenses/original/LICENSE"]}
+    ],
+    "assets": [
+      {"path": "pear-study.svg", "author": "Artulo contributors (AI-assisted)", "license": "MIT", "notice": "LICENSE.txt"},
+      {"path": "theme-lab/baseline/fonts/playfair-display-wght-normal.ttf", "author": "The Playfair Display Project Authors", "license": "OFL-1.1", "notice": "theme-lab/baseline/fonts/playfair-display-OFL.txt", "source": "https://github.com/clauseggers/Playfair-Display"},
+      {"path": "theme-lab/baseline/fonts/playfair-display-wght-italic.ttf", "author": "The Playfair Display Project Authors", "license": "OFL-1.1", "notice": "theme-lab/baseline/fonts/playfair-display-OFL.txt", "source": "https://github.com/clauseggers/Playfair-Display"}
+    ],
+    "retainedNotices": ["LICENSE.txt", "NOTICE.txt", "THIRD_PARTY_NOTICES.txt", "licenses/Template-MIT.txt", "licenses/original/LICENSE", "licenses/original/design-templates/html-ppt/LICENSE", "licenses/Inter-LICENSE.txt", "licenses/lucide-react-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/react-dom-LICENSE.txt", "theme-lab/baseline/fonts/playfair-display-OFL.txt"],
+    "redistributionNotes": "Keep the original Editorial Serif records and notices with the issue, including the SIL OFL for both unmodified Playfair Display faces. The pear illustration is original MIT artwork."
+  }
+}

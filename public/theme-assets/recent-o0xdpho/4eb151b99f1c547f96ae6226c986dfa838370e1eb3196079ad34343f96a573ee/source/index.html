@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moire Bureau | Two screens make a third picture</title>
+  <meta name="description" content="Rotate a coral halftone plate and inspect how two dot screens form moiré bands.">
+<link rel="stylesheet" href="style.css">
+<script defer src="main.js"></script>
+</head>
+<body>
+<header><b>Moire Bureau</b><a href="#notes">Screen notes</a></header><main><h1>Print the space between lines.</h1><p>Rotate the coral ink plate. Watch for broad bands that neither screen contains alone.</p>
+<section><figure aria-label="Two halftone screens overlap to form a moiré pattern"><svg viewBox="0 0 520 380" role="img" aria-labelledby="title"><title id="title">Overlapping cobalt and coral dot screens form dark diagonal bands on lavender</title><defs><pattern id="blue" width="12" height="12" patternUnits="userSpaceOnUse"><circle r="3.2" cx="6" cy="6" fill="#17113e"/></pattern><pattern id="rose" width="12" height="12" patternUnits="userSpaceOnUse"><circle r="3" cx="6" cy="6" fill="#fd5b5b"/></pattern></defs><rect width="520" height="380" rx="16" fill="#c6c3ff"/><rect x="22" y="24" width="476" height="332" rx="10" fill="url(#blue)"/><rect id="plate" x="22" y="24" width="476" height="332" rx="10" fill="url(#rose)" transform-origin="260px 190px" opacity=".74"/></svg><figcaption>Fixed sheet · Rotating ink plate</figcaption></figure>
+<div class="controls"><label for="angle">Ink plate angle</label><input id="angle" type="range" min="-8" max="8" step="1" value="3"><output></output><p role="status"></p><button id="reset">Return to register</button></div></section>
+<details id="notes"><summary>Why do broad shapes appear?</summary><p>The dot patterns are almost alike. At a few angles, rows fall near each other and seem to grow into broader light and dark waves. These circles illustrate interference; they are not production halftone dots.</p></details></main>
+</body>
+</html>

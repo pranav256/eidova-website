@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "id": "arc",
+  "title": "Arc Browser",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Lowline Radio",
+    "audience": "Curious evening readers who collect short stories about places, music and working lives",
+    "purpose": "Pair six fictional radio program notes with three quiet, locally synthesized listening environments",
+    "primaryAction": "Choose a room and start its locally generated tone"
+  },
+  "design": {
+    "summary": "A translucent station rail sits beside a sunset tuning dial. Large serif titles and a warm listening desk lead into an alternating shelf of sound essays and field diaries.",
+    "composition": [
+      "Persistent station navigation beside a wide canvas",
+      "Split invitation and horizon dial above the player",
+      "Alternating broad and narrow program entries that expand for reading",
+      "Artulo studio rail with an anchored appearance panel, full-width preview and paired catalog shelves"
+    ],
+    "typography": {
+      "body": "Inter or system sans-serif",
+      "display": "Argent CF, Source Serif Pro or Georgia"
+    },
+    "palette": {
+      "background": "#17131e",
+      "surface": "#2a2331",
+      "foreground": "#fff4ea",
+      "secondaryText": "#d4c6d6",
+      "accent": "#ffa18a",
+      "accentText": "#17131e",
+      "border": "#61546b",
+      "coral": "#ff5f5f",
+      "peach": "#fdf3ec"
+    },
+    "materials": [
+      "Smoked plum glass",
+      "Coral light over a lined horizon",
+      "Rounded tuning controls"
+    ],
+    "useCases": [
+      "Community radio archives",
+      "Oral history collections",
+      "Sound art publications",
+      "Editorial reading rooms"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Lowline Radio | Independent radio after hours"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 1853,
+      "sha256": "e8fc47a7b46c5ba1261195b2386721e08885a6626f166e52d4f70ec8d53e03b7",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 967,
+      "sha256": "a60d4c16ad0a40afe6c4286416eec93ece57119f3a4e6e794202d7ce6ec6d664",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "OpenDesign-LICENSE.txt",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "SETUP.md",
+      "bytes": 1096,
+      "sha256": "717a176fd819be64a366a0058dc3b751fa71d24d63a86ef9178685359411766f",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "arc-tokens.css",
+      "bytes": 8812,
+      "sha256": "36f4db637aa841883e6e2b9f1da22c2ad043baa16660f0e7ea79ac66acb4ab4f",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 9829,
+      "sha256": "a0f225acf956a57c12f7ff996f96eb69af723640f590328c8d4bed6acd94742c",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 8836,
+      "sha256": "d1c85f9bd8940c31305b6c44c33acc9914b170e9b8b5740106289870ce574053",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2935,
+      "sha256": "db85496aa819140645b1c6a59dbca705a818715f5cc69914db2503dde608ada9",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "room.css",
+      "bytes": 6385,
+      "sha256": "33fc5bd4df3af7dadb0998bc1401a2238c7d93fb589c1cd7e4ad8564cd1d352f",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "room.js",
+      "bytes": 6322,
+      "sha256": "ddfe3bfbff544fe76c45429d37148e7f322e30336bfe5ad1f13360ac438f361d",
+      "mimeType": "text/javascript",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted original showcase)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "room.css",
+      "room.js",
+      "artulo.css",
+      "DESIGN.md",
+      "SETUP.md",
+      "NOTICE.txt",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Curated OpenDesign/Artulo Arc Browser design-system fixture",
+        "license": "Apache-2.0-labelled bundled terms with modified sections 6 and 9",
+        "files": [
+          "arc-tokens.css"
+        ],
+        "notices": [
+          "OpenDesign-LICENSE.txt",
+          "NOTICE.txt"
+        ],
+        "note": "Retained token file supplied by the bundled fixture. Lowline Radio uses original copy, CSS artwork, audio synthesis and controls."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "OpenDesign-LICENSE.txt",
+      "NOTICE.txt",
+      "LICENSE.txt"
+    ],
+    "redistributionNotes": "The original site and adapter are MIT licensed. Keep the supplied OpenDesign license and attribution with the retained token sheet. No font files, recordings or upstream logos are distributed."
+  },
+  "revision": "607c76678bf75f498bc37c980771090f1eba79b710a173084ab61005da1bb927",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 19240,
+    "sha256": "a7946240df8b3d29437952ba1f710edb040d76e3318a86e240f12560d43a832d",
+    "mimeType": "application/gzip"
+  }
+}

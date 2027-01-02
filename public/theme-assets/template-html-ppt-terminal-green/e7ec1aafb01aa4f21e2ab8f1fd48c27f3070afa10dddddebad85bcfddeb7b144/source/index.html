@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Repair a corrupted image scan by reading its row and column parity checks.">
+  <title>Scanline Clinic · Repair the signal</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+  <header><a class="wordmark" href="#top">SCANLINE CLINIC <span>/// diagnostics desk</span></a><a href="#method">How checksums work ↓</a></header>
+  <main>
+    <section class="workbench" aria-labelledby="title">
+      <div class="intake">
+        <p class="eyebrow">Incoming signal · Case 008</p>
+        <h1 id="title">One pixel went dark.</h1>
+        <p class="lede">Find one damaged pixel using row and column checks. Flip it to restore the signal.</p>
+        <div class="readout"><span class="lamp" aria-hidden="true"></span><span>Scan active</span><span class="readout-id">Receiver 2048</span></div>
+        <div class="actions"><button class="primary" data-check>Run checks</button><button data-reset>Load new scan</button></div>
+        <p class="hint">Faulty checks cross at the damaged pixel.</p>
+      </div>
+      <div class="scope" role="group" aria-label="Scanline and parity readings">
+        <div class="scope-head"><h2>Signal raster</h2><span>07 × 08 · Even parity</span></div>
+        <div class="raster-wrap"><div class="row-labels" aria-hidden="true"><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span><span>07</span></div><div class="raster" data-board role="group" aria-label="Editable image scan"></div></div>
+        <div class="column-labels" aria-hidden="true"><span>C</span><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span><span>07</span><span>08</span></div>
+        <div class="checks"><section><h3>Row checksum</h3><div data-row-checks class="check-list"></div></section><section><h3>Column checksum</h3><div data-column-checks class="check-list"></div></section></div>
+        <p class="result" role="status" aria-live="polite">One corrupted pixel detected. Run the checks to locate it.</p>
+      </div>
+    </section>
+    <section id="method" class="method"><p class="eyebrow">Field note 01 / Error correction</p><h2>A crossing pinpoints the fault.</h2><div class="method-grid"><p>Each row and column carries an even-parity checksum, a number used to detect changes. Count the lit pixels: an even count reads <b>0</b>; an odd count reads <b>1</b>.</p><p>When exactly one pixel changes, its row and column both fail. Their intersection identifies the damaged bit through a pair of independent checks.</p></div><a href="#top">Return to the scan ↑</a></section>
+  </main>
+  <footer><span>SCANLINE CLINIC <span class="footer-muted">· a small signal-repair lab</span></span><a href="#method">Parity field guide</a></footer>
+</body>
+</html>

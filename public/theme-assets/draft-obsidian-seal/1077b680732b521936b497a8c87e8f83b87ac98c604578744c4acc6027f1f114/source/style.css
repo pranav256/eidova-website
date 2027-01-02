@@ -1,0 +1,25 @@
+/* Hallmark · theme: Artulo Obsidian Seal - Bookplate Studio · shape: interactive site */
+/* Critique: keep controls in reading order and adapt the illustration to the available measure. */
+:root{--face:Inter,system-ui,sans-serif;--gap:clamp(1rem,4vw,4rem);--clear:transparent;--bg:var(--background);--ink:var(--foreground);--paper:var(--card);--sub:var(--muted-foreground);--action:var(--primary);--on:var(--primary-foreground);--rule:var(--border);--focus:var(--ring)}
+*{box-sizing:border-box}html,body{overflow-x:clip}
+body{margin:0 auto;background:var(--bg);color:var(--ink);font:400 1rem/1.55 var(--face)}
+h1,h2,h3,p,figure,dl,dd,ol,ul{margin:0;min-width:0;overflow-wrap:break-word}
+h1,h2,h3{line-height:1.07;letter-spacing:-.04em;font-weight:500;text-wrap:balance}
+button,input,select,textarea{font:inherit;color:inherit;min-width:0;max-width:100%}
+a,button,select,summary{cursor:pointer;color:inherit;text-underline-offset:.26rem}
+a,button,select,input{min-height:2.8rem}a,button{display:inline-flex;align-items:center;justify-content:center}
+button,select{border:.0625rem solid var(--sub);background:var(--paper);padding:.6rem 1rem}
+button:enabled:hover,button[aria-pressed=true]{background:var(--action);color:var(--on);border-color:var(--action)}
+button:active:enabled{box-shadow:inset 0 0 0 .16rem var(--rule)}button:disabled{cursor:default;color:var(--sub);border-color:var(--rule)}
+:focus-visible{outline:.2rem solid var(--focus);outline-offset:.23rem}
+svg{display:block;max-width:100%}[hidden]{display:none!important}
+:root{--display:Georgia,serif}
+body{width:min(92%,84rem)}header,.actions{display:flex;align-items:center;flex-wrap:wrap;gap:.7rem 1.4rem}header{padding-block:1rem;border-bottom:.22rem double var(--action)}header strong{font:italic 1.6rem var(--display);margin-right:auto}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr) minmax(0,.55fr);align-items:start;gap:var(--gap);padding-block:var(--gap)}
+h1,h2{font-family:var(--display)}h1{font-size:clamp(3.2rem,6.5vw,6rem);line-height:.98}h2{font-size:2rem}p{margin-block:1.3rem;max-width:51ch}label,select{display:block}select{margin-top:.4rem}#result{font-weight:500;color:var(--action)}
+#board{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border:.32rem double var(--action);padding:.4rem;background:var(--paper)}
+#board button{padding:0;aspect-ratio:1;min-height:0;border:0;width:100%;color:var(--action);background:var(--paper);font-size:1rem}
+#board button:nth-child(even){background:var(--secondary)}#board button:enabled{box-shadow:inset 0 0 0 .13rem var(--action)}#board button:enabled:empty:after{content:'';width:24%;aspect-ratio:1;background:currentColor;border-radius:50%}#board button:enabled:hover{background:var(--action);color:var(--on)}#board button:focus-visible{outline-offset:-.42rem}#board svg{width:85%}
+figcaption{padding-top:.7rem;color:var(--sub)}ol{margin-top:1rem;padding-left:1.65rem;columns:2}li{padding:.25rem}#rules{grid-column:1/-1;border-top:.22rem double var(--action);padding-block:2rem}
+@media(max-width:65rem){main{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}aside{grid-column:1/-1}ol{display:flex;flex-wrap:wrap;gap:.6rem 2.3rem}}
+@media(max-width:43rem){main{grid-template-columns:minmax(0,1fr)}p{margin-block:.8rem}#board{padding:.2rem}header{gap:.5rem 1rem}#board button{min-height:2.75rem}}

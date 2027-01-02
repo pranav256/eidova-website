@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-mi01tni",
+  "title": "Artulo Glyphdesk",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Ink Reader",
+    "audience": "Print trainees learning to read retail labels",
+    "purpose": "Identify a digit from the width of the bars and spaces in a printed barcode.",
+    "primaryAction": "Match a magnified group of seven units to the digit key."
+  },
+  "design": {
+    "summary": "Black ink and a blue reading window fill a paper label. A row of enlarged marks separates the specimen from the reference key.",
+    "composition": [
+      "The print sample sits beside ten numbered keys. Each key shows the exact rhythm of bars and spaces for one right-hand digit. A new label follows a correct match.",
+      "Artulo uses monospaced headings, a left-aligned title and a full-width strip of controls. The preview sits beside a wide text column. A ruled pair of catalog rows alternates between three equal panels and two panels. A slim guide index moves to the right of the reading column. Setup puts its chooser below the preview."
+    ],
+    "typography": {
+      "body": "Inter sets the instructions and feedback.",
+      "display": "Paper Mono sets the label, digit keys and heading."
+    },
+    "palette": {
+      "background": "#f6f6f3",
+      "surface": "#ffffff",
+      "ink": "#222222",
+      "muted": "#545761",
+      "rule": "#737b87",
+      "action": "#235ba4",
+      "action-ink": "#ffffff"
+    },
+    "materials": [
+      "Paper Mono",
+      "Black press ink",
+      "Blue registration marks"
+    ],
+    "useCases": [
+      "Print education",
+      "Label reading",
+      "Retail training"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Ink Reader | Barcode workshop"
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/Inter.woff2",
+      "assets/PaperMono.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original Ink Reader graphics, interaction, writing and website adapter",
+    "license": "MIT for the new work. Bundled fonts use OFL-1.1.",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "app.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/recent-mi01tni",
+        "license": "MIT",
+        "files": [
+          "original/tokens.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Reference declarations from styles.css preserved separately. The active sheet names accessible companion colours."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/Inter.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "assets/LICENSE.Inter.txt",
+        "source": "https://github.com/rsms/inter"
+      },
+      {
+        "path": "assets/PaperMono.woff2",
+        "author": "The Paper-Mono.Git Project Authors",
+        "license": "OFL-1.1",
+        "notice": "assets/LICENSE.PaperMono.txt",
+        "source": "https://github.com/paper-design/paper-mono.git"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "assets/LICENSE.Inter.txt",
+      "assets/LICENSE.PaperMono.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep all licenses, font notices and attribution. The original drawings are embedded locally."
+  },
+  "files": [
+    "original/tokens.css",
+    "assets/Inter.woff2",
+    "assets/PaperMono.woff2",
+    "LICENSE",
+    "assets/LICENSE.Inter.txt",
+    "assets/LICENSE.PaperMono.txt",
+    "fonts.css",
+    "THIRD_PARTY_NOTICES.txt",
+    "index.html",
+    "styles.css",
+    "app.js",
+    "artulo.css",
+    "README.md",
+    "DESIGN.md"
+  ]
+}

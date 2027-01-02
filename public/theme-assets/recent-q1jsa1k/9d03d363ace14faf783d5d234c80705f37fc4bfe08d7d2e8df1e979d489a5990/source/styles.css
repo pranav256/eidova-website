@@ -1,0 +1,29 @@
+/* Hallmark | The Spare Loaf | Four endings before breakfast */
+/* A large story title sits above a midnight illustration and a white reading column. */
+:root {
+  color-scheme:light; --paper:#f7f7f5; --ink:#17191d; --panel:#ffffff; --sub:#505460; --rule:#acb0bb; --action:#222d99; --on:#ffffff;
+  --type:Arial,sans-serif; --display:var(--type); --mono:ui-monospace,monospace;
+  --night:#151821;--lamp:#ffd595;--roof:#717ebb;--snow:#f7f7f5;
+}
+@media(prefers-color-scheme:dark) { :root { color-scheme:dark; --paper:#12131d; --ink:#f7f7f5; --panel:#191d29; --sub:#c0c3cd; --rule:#707587; --action:#b4befe; --on:#151821; } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0 auto; background:var(--paper); color:var(--ink); font:1rem/1.55 var(--type); overflow-wrap:anywhere }
+[hidden] { display:none !important }
+svg { display:block; max-width:100% }
+h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset { margin:0 }
+h1,h2,h3 { font-family:var(--display); font-weight:500; line-height:1.09; text-wrap:balance; min-width:0; overflow-wrap:break-word }
+fieldset { padding:0; border:0; min-width:0 }
+legend { padding:0 }
+button,input,select,textarea { color:inherit; font:inherit; max-width:100%; min-width:0; accent-color:var(--action) }
+a,button,input,select,summary { min-height:2.8rem; cursor:pointer }
+a { display:inline-flex; align-items:center; color:inherit; text-underline-offset:.24em }
+button,select { background:var(--panel); border:.075rem solid var(--sub); padding:.55rem .95rem }
+button:enabled:hover,select:hover { outline:.08rem solid var(--ink); outline-offset:.1rem }
+button:enabled:active { transform:translateY(.06rem) }
+button:disabled { cursor:default; color:var(--sub); background:var(--paper); border-style:dashed }
+:focus-visible { outline:.18rem solid var(--ink); outline-offset:.23rem }
+body {max-width:84rem;padding:0 5%}header,.nav {display:flex;gap:.75rem;flex-wrap:wrap;align-items:center;justify-content:space-between}header,footer {padding:1rem 0;border-bottom:.08rem solid var(--rule)}h1 {font-size:clamp(2.8rem,8vw,7rem);letter-spacing:-.075em;margin:1.7rem 0 .65rem}main>p {font-size:1.18rem;color:var(--sub)}
+#book {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);background:var(--panel);margin:2rem 0 3rem}svg {background:var(--night);width:100%;height:100%}.page {padding:clamp(1.35rem,4vw,4rem);display:grid;gap:1.5rem;align-content:center}h2 {font-size:clamp(1.55rem,3vw,3.25rem);letter-spacing:-.05em}#story {line-height:1.7;font-size:1.18rem;margin-top:1rem;max-width:38ch}#choices {display:grid;gap:.75rem}button {border-radius:.55rem}#choices button {background:var(--action);color:var(--on);border-color:var(--action);text-align:left;padding:.9rem 1rem}.nav button {background:transparent;border:none;text-decoration:underline;text-underline-offset:.22em;padding:.2rem 0}.nav button:disabled {text-decoration:none}
+#found {padding:1.5rem 0;border-block:.08rem solid var(--rule)}#found p {margin:1rem 0;color:var(--sub)}ol {padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;list-style-position:inside}li {padding:.9rem;background:var(--panel)}
+@media(max-width:48rem){#book {grid-template-columns:1fr;margin:1.3rem 0}svg {height:15rem}#story {font-size:1.06rem}.page {gap:1rem;padding:1rem}ol {grid-template-columns:repeat(2,minmax(0,1fr))}.nav button {font-size:.94rem}}

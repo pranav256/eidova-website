@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "discord",
+  "title": "Discord",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Second Count Club",
+    "audience": "Volunteer musicians balancing rehearsal times and essential instruments",
+    "purpose": "Compare five sample replies with the trombonist’s availability and plan a playable rehearsal.",
+    "primaryAction": "Choose a rehearsal and download a local practice plan as text"
+  },
+  "design": {
+    "summary": "A brass club’s rehearsal poll puts six musicians on a charcoal timetable. Check the lineup, choose a time and take home a practice plan.",
+    "composition": ["Trumpet illustration beside the weekly poll question", "Aligned player replies with a separate plan and download area", "Timed rehearsal notes and room directions", "Artulo navigation rail with horizontal previews, catalog rows and a compact reading index"],
+    "typography": { "body": "Helvetica Neue, Helvetica, Arial, sans-serif", "display": "Bold system sans with tight tracking", "mono": "Consolas, Courier New, monospace" },
+    "palette": { "background": "#313338", "surface": "#2b2d31", "rail": "#1e1f22", "foreground": "#dbdee1", "accent": "#5865f2", "accentText": "#ffffff", "beat": "#f0b232" },
+    "materials": ["Three charcoal depths", "Small rounded controls", "Amber instrument artwork", "Blue selected rows with white labels"],
+    "useCases": ["Ensemble rehearsals", "Theatre crew rotas", "Shared workshop schedules"]
+  },
+  "entrypoint": "index.html",
+  "pages": [{ "path": "index.html", "title": "Rehearsal poll · Second Count Club" }],
+  "files": ["index.html", "styles.css", "script.js", "artulo.css", "discord-tokens.css", "assets/count-in.svg", "SETUP.md", "DESIGN.md", "LICENSE.txt", "NOTICE.txt", "licenses/Discord-Apache-2.0.txt"],
+  "siteTheme": { "layout": "atlas", "css": "artulo.css", "fonts": [] },
+  "documentation": { "setup": "SETUP.md", "design": "DESIGN.md" },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted original showcase)",
+    "license": "MIT",
+    "authored": ["index.html", "styles.css", "script.js", "artulo.css", "assets/count-in.svg", "SETUP.md", "DESIGN.md", "LICENSE.txt", "NOTICE.txt"],
+    "upstream": [{ "source": "OpenDesign curated Discord design-system tokens", "license": "Apache-2.0-labelled upstream terms with modified sections 6 and 9", "files": ["discord-tokens.css"], "notices": ["licenses/Discord-Apache-2.0.txt", "NOTICE.txt"], "note": "Retained token and supplied license bytes match the local OpenDesign fixture. Original club and layout. No upstream demo assets or font binaries are bundled." }],
+    "assets": [{ "path": "assets/count-in.svg", "author": "Artulo contributors", "license": "MIT", "source": "Original AI-assisted vector illustration for Second Count Club", "notice": "LICENSE.txt" }],
+    "retainedNotices": ["licenses/Discord-Apache-2.0.txt", "NOTICE.txt"],
+    "redistributionNotes": "Keep the supplied modified Apache terms and notices with the unaltered token file. Original club content, illustration and adapter use the MIT license. System font fallbacks require no redistributed font binaries."
+  }
+}

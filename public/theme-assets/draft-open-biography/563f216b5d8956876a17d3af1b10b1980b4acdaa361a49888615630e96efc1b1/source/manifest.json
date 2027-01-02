@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-open-biography",
+  "title": "Artulo Open Biography",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "The house on Larch Lane",
+    "audience": "Local history readers and visitors to small heritage exhibitions",
+    "purpose": "Trace a fictional cottage through the changes made by four generations of residents.",
+    "primaryAction": "Choose a year, follow the alterations in the elevation and inspect surviving objects."
+  },
+  "design": {
+    "summary": "A broad landscape surrounds a narrow paper biography. The changing south elevation shows the additions described in each chapter.",
+    "composition": [
+      "The chapter selector sits above an illustration that extends beyond the reading measure.",
+      "A continuous story ends with four expandable object labels.",
+      "Artulo frames a centered paper volume with horizontal entries and a chapter directory."
+    ],
+    "typography": {
+      "body": "Inter regular with generous leading",
+      "display": "Inter medium with close letter spacing"
+    },
+    "palette": {
+      "paper": "#fbfbf8",
+      "ink": "#292e2a",
+      "tile": "#c55f3c",
+      "meadow": "#a5b28a"
+    },
+    "materials": [
+      "Flat landscape layers",
+      "Terracotta roof tiles",
+      "White book paper"
+    ],
+    "useCases": [
+      "Architectural histories",
+      "Family memoirs",
+      "Local museum exhibits"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "The house on Larch Lane"
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "chapters.js",
+    "artulo.css",
+    "fonts.css",
+    "index.html",
+    "lane.css",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "tokens.css"
+  ],
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted original site, vector illustrations and structural composition)",
+    "license": "MIT for original work. Retained sources use MIT and OFL-1.1.",
+    "authored": [
+      "DESIGN.md",
+      "README.md",
+      "chapters.js",
+      "artulo.css",
+      "index.html",
+      "lane.css"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/draft-open-biography",
+        "license": "MIT and OFL-1.1",
+        "files": [
+          "assets/inter-latin-400-normal.woff2",
+          "assets/inter-latin-500-normal.woff2",
+          "assets/inter-latin-600-normal.woff2",
+          "fonts.css",
+          "tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/original/LICENSE",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt"
+        ],
+        "note": "Retains the two opening theme rules from theme-lab/kit/open-biography.css, Inter files and the historical notices. The earlier reference is Open Biography (wvg08yx)."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "@fontsource/inter 5.3.0",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "@fontsource/inter 5.3.0",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "source": "@fontsource/inter 5.3.0",
+        "notice": "licenses/Inter-LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt"
+    ],
+    "redistributionNotes": "Distribute all notices with the source. All illustrations are original inline SVG. Retains the two opening theme rules from theme-lab/kit/open-biography.css, Inter files and the historical notices. The earlier reference is Open Biography (wvg08yx)."
+  }
+}

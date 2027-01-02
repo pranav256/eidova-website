@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Crux Index | Boulders from the old room</title>
+  <meta name="description" content="Replay three retired boulders from the Old Room. Follow the numbered holds and read a setter’s note for each move.">
+  <link rel="stylesheet" href="styles.css"><script defer src="script.js"></script>
+</head>
+<body>
+  <header><a href="#routes" class="brand">Crux Index</a><span>Old Room / Set 03</span><a href="#key">Reading the wall</a></header>
+  <main>
+    <section id="routes" aria-labelledby="title">
+      <h1 id="title">Retired <br>boulders</h1>
+      <nav aria-label="Route index">
+        <a href="#fold">Fold <span>V2</span></a>
+        <a href="#hook">Hook <span>V4</span></a>
+        <a href="#drift">Drift <span>V5</span></a>
+      </nav>
+      <p>Choose a route and replay the moves.</p>
+    </section>
+    <figure>
+      <svg viewBox="0 0 460 480" role="img" aria-labelledby="map-title map-description">
+        <title id="map-title">Fold hold map</title><desc id="map-description">Read the numbered holds from the bottom of the wall to the finish.</desc>
+        <defs>
+          <pattern id="bolts" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.45" fill="#94938f"/></pattern>
+          <g id="scoop"><path d="M-45 5C-58 -20 -17 -35 9 -27S59 -10 40 19Q4 47 -45 5Z"/><path class="facet" d="M-36 -8Q7 12 41 -8Q25 38 -36 -8Z"/></g>
+          <g id="wedge"><path d="M-48 2L-16 -31L41 -15L36 22L-27 28Z"/><path class="facet" d="M-48 2L12 -3L41 -15L36 22L-27 28Z"/></g>
+          <g id="pinch"><path d="M-28 24Q-54 -6 -13 -24C25 -41 42 -18 27 -3S6 39 -28 24Z"/><path class="facet" d="M-28 24Q-5 8 27 -3Q6 39 -28 24Z"/></g>
+        </defs>
+        <rect width="460" height="480" fill="url(#bolts)"/>
+        <path d="M0 304L121 212L33 0M121 212L460 288M388 480L336 259" stroke="#abaeaa" fill="none"/>
+        <polyline id="path" fill="none" stroke="#121212" stroke-width="2" stroke-dasharray="7 6"/>
+        <g id="holds"></g>
+      </svg>
+      <figcaption><strong id="name">Fold</strong><span id="wall">Slab</span></figcaption>
+    </figure>
+    <section class="notes" aria-label="Setter’s sequence">
+      <div aria-live="polite" aria-atomic="true"><p id="count">Hold 1 of 5</p><h2 id="move">Start together</h2><p id="detail">Both hands share the low scoop on the left.</p></div>
+       <div class="controls"><button type="button" id="back" disabled>Previous</button><button type="button" id="next">Next hold</button></div>
+    </section>
+    <noscript>Enable JavaScript to see the route diagrams.</noscript>
+  </main>
+  <section id="key" aria-labelledby="key-title"><h2 id="key-title">Reading the wall</h2><div><p>Each drawing records one way through a fictional indoor boulder. The dashed line follows hand positions. The ring marks the current hold. Foot placements are omitted.</p><p>V grades describe relative difficulty. On these walls, Fold offers the easiest sequence. Hook and Drift ask for longer reaches and smaller holds.</p></div></section>
+  <footer>Old Room bouldering archive<a href="#routes">Route index ↑</a></footer>
+</body>
+</html>

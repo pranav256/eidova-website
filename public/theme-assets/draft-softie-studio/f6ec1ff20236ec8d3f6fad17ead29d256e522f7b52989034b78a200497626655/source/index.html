@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lip Trills | Diction practice</title>
+  <meta name="description" content="Practise diction one breath group at a time with three sound choices, progressive tongue twisters and a microphone-free reading guide.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body class="theme-kit sp-workspace" data-design="softie-studio">
+  <header><b>Lip Trills</b><a href="#practice">How to practise</a></header>
+  <main>
+    <h1>Loosen up your lips.</h1>
+    <p>Choose a sound. Read aloud.</p>
+    <div class="sounds" role="group" aria-label="Choose a sound">
+      <button aria-pressed="true">
+        <svg viewBox="0 0 200 120" aria-hidden="true">
+          <path d="M9 58Q21 53 57 26Q78 10 100 23Q122 10 142 25Q173 50 191 58Q155 102 101 105Q41 104 9 58Z"/>
+          <path class="crease" d="M12 58Q61 50 88 56Q100 61 112 56Q135 50 188 58Q138 66 100 71Q68 65 12 58Z"/>
+          <path class="glint" d="M55 38Q69 26 81 30M78 88Q102 93 120 86"/>
+        </svg>Pops of P
+      </button>
+      <button aria-pressed="false">
+        <svg viewBox="0 0 200 120" aria-hidden="true">
+          <path d="M7 30Q49 32 75 25Q88 23 100 30Q116 22 132 26Q165 32 193 30Q164 108 100 105Q37 106 7 30Z"/>
+          <path class="crease" d="M22 42Q100 58 178 42Q150 87 100 86Q51 88 22 42Z"/>
+          <path class="teeth" d="M29 45Q100 58 172 45L159 59Q97 71 42 59ZM52 70Q100 78 148 70Q100 99 52 70Z"/>
+          <path class="glint" d="M67 90Q92 99 107 96"/>
+        </svg>Slippery S
+      </button>
+      <button aria-pressed="false">
+        <svg viewBox="0 0 200 120" aria-hidden="true">
+          <path d="M41 54Q49 11 84 11Q94 10 100 18Q113 4 134 15Q169 37 154 75Q139 114 100 111Q54 113 41 54Z"/>
+          <ellipse class="crease" cx="100" cy="57" rx="28" ry="24"/>
+          <path class="glint" d="M62 39Q68 23 83 23M94 98Q121 100 132 83"/>
+        </svg>Winding W
+      </button>
+    </div>
+    <section aria-label="Tongue twister">
+      <div aria-live="polite" aria-atomic="true">
+        <p id="tip">Close your lips. Puff gently.</p>
+        <p id="phrase">Pip packs</p>
+        <p id="step">Part 1 of 3</p>
+      </div>
+      <div class="actions"><button id="again" disabled>Start over</button><button id="more">Add a part</button></div>
+      <noscript>Read the full line aloud. Pip packs pink pears in a purple pot.</noscript>
+    </section>
+    <aside id="practice"><h2>One breath at a time</h2><p>Read the first part slowly. Add the next part and repeat from the beginning. When the whole line feels easy, try it at speaking speed.</p></aside>
+  </main>
+  <footer>Practise at your own pace. This page never uses your microphone.</footer>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tandem Glass | Pendant pairs</title>
+  <link rel="stylesheet" href="glass.css"><script defer src="glass.js"></script>
+</head>
+<body id="top">
+  <header><a href="#top">Tandem Glass</a><a href="#collection">Glass index</a></header>
+  <main>
+    <section id="pair" aria-labelledby="title">
+      <div class="intro">
+        <h1 id="title">Light<br> in pairs</h1>
+        <p>Hang two glass shades together and compare their glow.</p>
+        <div class="tools" hidden>
+          <button id="lights" aria-pressed="false">Light both lamps</button>
+          <button id="swap">Swap sides</button>
+        </div>
+        <p id="pairing" role="status">Copper bell and Bay globe</p>
+      </div>
+      <div class="windows">
+        <figure data-glass="copper">
+          <div class="case" aria-hidden="true"><div class="cord"></div><div class="shade"><i></i></div></div>
+          <figcaption><label for="left">Left shade</label><select id="left" disabled><option value="copper">Copper bell</option><option value="bay">Bay globe</option><option value="plum">Plum drop</option><option value="mist">Mist drum</option></select></figcaption>
+        </figure>
+        <figure data-glass="bay">
+          <div class="case" aria-hidden="true"><div class="cord"></div><div class="shade"><i></i></div></div>
+          <figcaption><label for="right">Right shade</label><select id="right" disabled><option value="copper">Copper bell</option><option value="bay" selected>Bay globe</option><option value="plum">Plum drop</option><option value="mist">Mist drum</option></select></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="collection" aria-labelledby="index">
+      <h2 id="index">Glass index</h2>
+      <dl>
+        <dt data-glass="copper">Copper bell</dt><dd>The wide lip leaves the table visible through a shallow amber skirt. A small pool of colour collects at its edge.</dd>
+        <dt data-glass="bay">Bay globe</dt><dd>A full green sphere with a clear centre. Use a second globe for symmetry or set it beside a narrow shade.</dd>
+        <dt data-glass="plum">Plum drop</dt><dd>Deep wine glass runs down to a heavy rounded base. Its slender neck leaves more space between neighbouring lamps.</dd>
+        <dt data-glass="mist">Mist drum</dt><dd>Fine vertical ribs interrupt the reflection. This smoke-grey cylinder gives the other colours a quiet neighbour.</dd>
+      </dl>
+      <p>The drawings suggest colour and shape. Actual light output depends on the bulb and the room.</p>
+    </section>
+  </main>
+  <footer><a href="#pair">Compare shades</a><a href="NOTICE.txt">Credits</a></footer>
+</body>
+</html>

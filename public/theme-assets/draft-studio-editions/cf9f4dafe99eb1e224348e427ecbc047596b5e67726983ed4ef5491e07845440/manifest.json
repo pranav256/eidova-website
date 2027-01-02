@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-studio-editions",
+  "title": "Studio Editions",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Ink Turn Press · Night service",
+    "audience": "Print collectors and design students interested in two-colour screenprinting",
+    "purpose": "Follow the last train through three prints and compare the contribution of each ink.",
+    "primaryAction": "Isolate an ink across the series and open a caption to read the edition record."
+  },
+  "design": {
+    "summary": "A dark proof display holds a staircase, a tunnel and a signal yard. One ink selector changes all three sheets. The horizontal index below discloses sizes, paper choices and observations from the press.",
+    "composition": [
+      "A narrow masthead leads to the full-width proof rack and its ink selector.",
+      "Clock times order the sheets. Each title links to its own expandable print record.",
+      "On phones a single column preserves the journey. Artulo pairs the dark image strip with numbered entries and inset reading panels."
+    ],
+    "typography": {
+      "body": "Inter 400 at 1rem with 1.5 line height",
+      "display": "Inter 500 for the title and 600 for the press name",
+      "mono": "Tabular Inter figures for the train times"
+    },
+    "palette": {
+      "ground": "#efefeb",
+      "paper": "#fbfbf7",
+      "proof rack": "#171915",
+      "green": "#36513b",
+      "poppy": "#f74d31",
+      "indigo": "#34389e"
+    },
+    "materials": [
+      "Each SVG keeps the ink layers on its own sheet so the overprint changes with the paper colour.",
+      "Fine rules divide the print index from the solid green process section."
+    ],
+    "useCases": [
+      "Small press edition archives",
+      "Screenprint workshops",
+      "Graphic design collections with linked object records"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Night service | Ink Turn Press"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 1141,
+      "sha256": "92a0e2cd8447aeb7c919c3ae037a3d88b04451c0ab1fab66f7a6577552998d4b",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 572,
+      "sha256": "baea676fedcc0ed5953460dd83037402c96be601b6ea0c8a00ddb3e56807fe25",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "SETUP.md",
+      "bytes": 873,
+      "sha256": "895bf0a872be8e0d721ee2e45ffad28f9e64aafe0a4345aa100cb9d4bfa451a4",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 568,
+      "sha256": "5eb205d7fca0488e31dd0707f4f8d7425057fb90d4bada6c4dc4a44d07a5b0d5",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 6776,
+      "sha256": "fe07ab303fce3301ea84da546dffc4e8e49568362b572ffc4611da4ada9b1785",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "assets/inter-latin-400-normal.woff2",
+      "bytes": 23664,
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-500-normal.woff2",
+      "bytes": 24272,
+      "sha256": "f3779f1efccc4bdcdf9c0a02ab95bf6bd092ed09c48c08cedc725889edd1d19f",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-600-normal.woff2",
+      "bytes": 24452,
+      "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "fonts.css",
+      "bytes": 578,
+      "sha256": "2291d6113784959a00f858197dd0ee1b8de147e7396f8507f59385c746576a18",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 6252,
+      "sha256": "6d06e293edb7990e3fe592a28f86f2dbda7b5495bf12129b9624a5c598984a18",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/Inter-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/lucide-react-LICENSE.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-dom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 4129,
+      "sha256": "c2b9d6e8b46a4f05bd8b45e1cd2e98e8ed0c3dff0fd00f3b1e4a1e9ccc2cbc9b",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "press.css",
+      "bytes": 4267,
+      "sha256": "cbc9317cb20b245aa4121433deb6b10834bebe341840f0335e6ae1f2d48ff41d",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original prints, archive and adapter",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "press.css",
+      "artulo.css",
+      "DESIGN.md",
+      "SETUP.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/draft-studio-editions",
+        "license": "MIT for the kit, Apache-2.0 for the original catalog source",
+        "files": [
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/original/LICENSE"
+        ],
+        "note": "The Studio Editions neutrals, accent and typography surround original SVG screenprints and edition records."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-studio-editions/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-studio-editions/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-studio-editions/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "NOTICE.txt",
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/original/LICENSE",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt"
+    ],
+    "redistributionNotes": "Keep all supplied notices and Inter licensing alongside the illustrated collection. The dependency notices describe the upstream preview."
+  },
+  "revision": "cf9f4dafe99eb1e224348e427ecbc047596b5e67726983ed4ef5491e07845440",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 91110,
+    "sha256": "e3d996006f32c9a330590baa6f677862ea4987b0bcf2e9b452f883190538d1b5",
+    "mimeType": "application/gzip"
+  }
+}

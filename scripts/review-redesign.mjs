@@ -48,7 +48,7 @@ async function checkRoute(page, route) {
   await expect(page.locator('a[href*="/showcase"], a[href="/studio"], button button')).toHaveCount(0);
 }
 
-async function checkTheme(page, mode, id = 'eidova-default') {
+async function checkTheme(page, mode, id = 'artulo-default') {
   await expect(frame(page)).toHaveAttribute('data-site-theme', id);
   await expect(frame(page)).toHaveAttribute('data-theme-readiness', 'ready');
   await expect(frame(page)).toHaveAttribute('data-appearance', mode);
@@ -83,7 +83,7 @@ async function reviewViews() {
   for (const width of [390, 1440, 1728]) for (const mode of ['light', 'dark']) {
     const page = await newPage({ viewport: viewport(width), colorScheme: mode === 'dark' ? 'light' : 'dark' });
     for (const route of Object.keys(headings)) {
-      const response = await page.goto(`${route}?theme=eidova-default&mode=${mode}`);
+      const response = await page.goto(`${route}?theme=artulo-default&mode=${mode}`);
       assert.equal(response.status(), 200, route);
       await checkRoute(page, route);
       await checkTheme(page, mode);
@@ -265,7 +265,7 @@ async function checkInteractions() {
   await link(nav, 'Resources').click();
   await checkRoute(page, '/resources');
   await checkResources(page);
-  await page.goto('/?theme=eidova-default&mode=light');
+  await page.goto('/?theme=artulo-default&mode=light');
   await link(page, `Browse ${entries.length} themes`).click();
   await checkRoute(page, '/themes');
   await checkTheme(page, 'light');

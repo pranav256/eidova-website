@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pleat Party | Dumpling planner</title>
+  <meta name="description" content="Plan dumpling portions, filling and steamer rounds for a table of friends.">
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header><b>Pleat Party</b><a href="#fold">Folding guide</a></header>
+  <main>
+    <h1>Dumplings for everyone</h1>
+    <p id="intro">Set your portions to plan each basket.</p>
+    <div class="table">
+      <fieldset>
+        <legend>At the table</legend>
+        <label for="people">Guests</label>
+        <select id="people"><option>1</option><option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select>
+        <label for="serving">Dumplings each</label>
+        <select id="serving"><option>4</option><option selected>6</option><option>8</option><option>10</option></select>
+        <label for="capacity">Basket capacity</label>
+        <select id="capacity"><option value="6">6 dumplings</option><option value="8">8 dumplings</option><option value="10" selected>10 dumplings</option></select>
+      </fieldset>
+      <figure>
+        <svg viewBox="0 0 420 420" role="img" aria-labelledby="basket-title">
+          <title id="basket-title">A bamboo steamer</title>
+          <defs>
+            <linearGradient id="reed" x2=".6" y2="1"><stop stop-color="var(--light)"/><stop offset=".5" stop-color="var(--reed)"/><stop offset="1" stop-color="var(--bark)"/></linearGradient>
+            <pattern id="slats" width="22" height="120" patternUnits="userSpaceOnUse" patternTransform="rotate(18)"><rect width="22" height="120" fill="var(--slit)"/><rect width="18" height="120" fill="var(--reed)"/><path d="M2 0v120M13 32v55" stroke="var(--light)"/></pattern>
+            <radialGradient id="dough" cx=".36" cy=".18" r=".85"><stop stop-color="var(--flour)"/><stop offset=".7" stop-color="var(--cream)"/><stop offset="1" stop-color="var(--crimp)"/></radialGradient>
+            <g id="dumpling">
+              <path fill="var(--crimp)" d="M-42 18Q-27 -39 4 -29Q30 -28 43 17Q10 40 -42 18Z"/>
+              <path fill="url(#dough)" d="M-44 13Q-34 5 -31 -7Q-27 -19 -19 -19Q-12 -29 -2 -26Q6 -31 15 -23Q26 -24 29 -12Q36 -8 43 13Q21 26 0 24Q-24 24 -44 13Z"/>
+              <path class="pleats" d="M-31 -7Q-29 -1 -23 2M-19 -18Q-22 -10 -13 -4M-3 -25Q-10 -13 -6 -7M15 -22Q4 -17 4 -8M29 -11Q19 -11 17 -3"/>
+              <path class="shine" d="M-31 12Q-14 -10 17 -2"/>
+            </g>
+          </defs>
+          <circle cx="210" cy="210" r="201" fill="url(#reed)"/>
+          <circle cx="210" cy="210" r="189" class="rim"/>
+          <circle cx="210" cy="210" r="173" fill="url(#slats)" class="base"/>
+          <g id="batch"></g>
+        </svg>
+        <figcaption role="status" id="batch-label"></figcaption>
+        <div class="steps"><button id="back" disabled>Previous</button><button id="next">Next basket</button></div>
+      </figure>
+      <section class="pantry" aria-label="Shopping list">
+        <h2>Set aside</h2>
+        <dl aria-live="polite" aria-atomic="true">
+          <dt>Wrappers</dt><dd id="wrappers">24</dd>
+          <dt>Filling</dt><dd id="filling">360 g</dd>
+          <dt>Steamer rounds</dt><dd id="rounds">3</dd>
+        </dl>
+        <p>Allow 15 g of filling per dumpling.</p>
+      </section>
+    </div>
+    <noscript>The example serves four. Turn on JavaScript to change the portions.</noscript>
+    <section id="fold"><h2>Fold a crescent</h2>
+      <ol>
+        <li><svg viewBox="0 0 140 90" aria-hidden="true"><circle cx="70" cy="45" r="40"/><ellipse cx="70" cy="45" rx="22" ry="13" class="centre"/></svg>Place the filling in the middle of a round wrapper. Keep the rim clear.</li>
+        <li><svg viewBox="0 0 140 90" aria-hidden="true"><path d="M14 69Q70 -33 126 69Z"/><path class="pinch" d="M57 26Q70 10 83 26"/></svg>Wet the rim lightly. Bring the edges together and pinch the top.</li>
+        <li><svg viewBox="0 0 140 90" aria-hidden="true"><use href="#dumpling" transform="translate(70 45) scale(1.4)" stroke="none"/></svg>Pleat the front edge towards the middle. Press both ends closed.</li>
+      </ol>
+    </section>
+  </main>
+  <footer><a href="#intro">Plan another batch</a></footer>
+</body>
+</html>

@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-levels",
+  "title": "Levels · Chill Ledger",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Chill Ledger",
+    "audience": "Orchard students reviewing winter weather",
+    "purpose": "Count the hours in a winter day that meet a simple orchard chilling rule.",
+    "primaryAction": "Inspect an hourly reading, correct the temperature and see the day’s chill total change."
+  },
+  "design": {
+    "summary": "A green trace crosses a shaded temperature band on a cream sheet. A narrow editor shares the selected hour with the graph and an expandable readings table.",
+    "composition": [
+      "One-day summary",
+      "Temperature trace",
+      "Editable hourly reading",
+      "Wide leading catalog entry"
+    ],
+    "typography": {
+      "body": "Inter,Arial,sans-serif",
+      "display": "Inter,Arial,sans-serif",
+      "mono": "Consolas, Courier New and monospace"
+    },
+    "palette": {
+      "background": "#fbf7ef",
+      "foreground": "#1f2a24",
+      "card": "#ffffff",
+      "primary": "#246b38",
+      "primary-foreground": "#ffffff",
+      "muted-foreground": "#435147",
+      "border": "#dbe3d7"
+    },
+    "materials": [
+      "Cream ground",
+      "Green signal",
+      "Raised paper"
+    ],
+    "useCases": [
+      "Orchard classes",
+      "Temperature logs",
+      "Threshold exercises"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Chill Ledger | Orchard temperature log"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "LICENSE.txt",
+    "NOTICE.txt",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "app.js",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "component-sources.json",
+    "artulo.css",
+    "index.html",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "licenses/retained-MIT.txt",
+    "style.css",
+    "tokens.css"
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "README.md",
+      "app.js",
+      "artulo.css",
+      "index.html",
+      "style.css"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/draft-baseline-levels",
+        "license": "MIT",
+        "files": [
+          "component-sources.json"
+        ],
+        "notices": [
+          "licenses/retained-MIT.txt",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt",
+          "licenses/lucide-react-LICENSE.txt"
+        ]
+      },
+      {
+        "source": "design://artulo/design-systems/levels/files/tokens.css",
+        "license": "Apache-2.0-labelled supplied terms with modified sections 6 and 9",
+        "files": [
+          "tokens.css"
+        ],
+        "notices": [
+          "licenses/original/LICENSE"
+        ]
+      },
+      {
+        "source": "Inter Latin from @fontsource/inter 5.3.0",
+        "license": "OFL-1.1",
+        "files": [
+          "assets/inter-latin-400-normal.woff2",
+          "assets/inter-latin-600-normal.woff2"
+        ],
+        "notices": [
+          "licenses/Inter-LICENSE.txt"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-baseline-levels/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-baseline-levels/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/retained-MIT.txt"
+    ],
+    "redistributionNotes": "Keep the supplied MIT and third-party notices together with the Inter OFL and original license. The supplied token source retains the Apache-2.0-labelled Open Design terms with modified sections 6 and 9."
+  }
+}

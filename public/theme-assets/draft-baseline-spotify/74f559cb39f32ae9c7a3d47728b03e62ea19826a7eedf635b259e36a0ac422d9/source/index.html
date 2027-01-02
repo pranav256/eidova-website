@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="baseline-spotify" data-mode="dark">
+<head>
+  <title>Last Pass | Offside practice</title>
+  <meta name="description" content="Read four football diagrams at the instant the pass is made. Compare the attacker, the ball and the second-last opponent.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><strong>Last Pass</strong><a href="#training">Practice</a><a href="#rule">Position rule</a><button id="mode" aria-pressed="false">Light pitch</button></header>
+  <main>
+    <section id="training">
+      <div class="heading"><h1>Offside position?</h1><p id="score"></p></div>
+      <p class="intro">Judge the green runner as the pass leaves the boot.</p>
+      <div id="drill">
+        <figure>
+          <svg viewBox="0 0 700 478" role="img" aria-labelledby="description">
+            <title id="description">Attack towards the goal on the right</title>
+            <defs><pattern id="mow" width="128" height="478" patternUnits="userSpaceOnUse"><rect width="64" height="478" fill="var(--turf)"/></pattern></defs>
+            <rect width="700" height="478" fill="url(#mow)"/>
+            <g stroke="var(--chalk)" fill="none" stroke-width="3"><path d="M25 16H655V462H25ZM655 71H485V407H655M655 164H597V314H655M655 200H678V278H655M485 164A95 95 0 0 0 485 314M25 138A101 101 0 0 1 25 340"/><circle cx="544" cy="239" r="3"/></g>
+            <path id="line" d="M0 18V460" stroke="var(--action)" stroke-width="5" stroke-dasharray="11 8" hidden/>
+            <g stroke="var(--pitch)" stroke-width="4" fill="var(--rival)"><circle cx="620" cy="239" r="21"/><circle id="rival" cy="302" r="21"/></g>
+            <g id="runner" fill="var(--action)" stroke="var(--pitch)" stroke-width="4"><circle cy="123" r="24"/><path d="M-8 112L8 123L-8 134" fill="none" stroke-width="6"/></g>
+            <g id="ball"><circle cy="368" r="15" fill="var(--chalk)" stroke="var(--pitch)" stroke-width="3"/><path d="M0 360L8 366L5 375H-5L-8 366Z" fill="var(--pitch)"/></g>
+            <path d="M68 62H184L164 42M184 62L164 82" fill="none" stroke="var(--chalk)" stroke-width="5"/>
+          </svg>
+          <figcaption><span>Green runner</span><span>Pink opponents</span><span>White ball</span></figcaption>
+        </figure>
+        <div id="call"><h2></h2><p id="reading"></p><div class="choices"><button data-action>Offside</button><button data-action>Onside</button></div><p role="status"></p><button class="primary" id="advance" hidden>Next pass</button></div>
+      </div>
+    </section>
+    <section id="rule"><h2>Position rule</h2><p>The attack goes right in the opponents’ half. Use each dot’s centre as its position. The runner must be closer to the goal line than both the ball and the second-last opponent to be in an offside position. Level is onside. Position alone doesn’t decide whether an offence occurred.</p><a href="#training">Back to practice</a></section>
+  </main>
+</body>
+</html>

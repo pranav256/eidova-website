@@ -1,0 +1,42 @@
+:root { --paper:var(--background); --panel:var(--card); --ink:var(--foreground); --quiet:var(--muted-foreground); --line:var(--border); --key:var(--primary); --on:var(--primary-foreground);  }
+* { box-sizing:border-box }
+html { font:100%/1.55 Inter,system-ui,sans-serif; color:var(--ink); background:var(--paper); color-scheme:light }
+html[data-mode=light] { color-scheme:light }
+html[data-mode=dark] { color-scheme:dark }
+body { margin:0; font-family:Inter,system-ui,sans-serif }
+h1,h2,h3,p,figure,fieldset,dl,dd { margin:0 }
+button,a,input,select,textarea,summary { color:inherit; font:inherit; min-height:2.875rem }
+button,a,label,summary { display:inline-flex; align-items:center; cursor:pointer; min-height:2.875rem }
+button { justify-content:center }
+a { text-underline-offset:.25rem }
+button:enabled:hover,a:hover { text-decoration:underline; text-underline-offset:.25rem }
+button:disabled { opacity:.55; cursor:default }
+:focus-visible { outline:.1875rem solid var(--key); outline-offset:.25rem }
+body { width:min(92%,70rem); margin:auto; font-variant-numeric:tabular-nums }
+header,#history>div,.totals,.actions,li { display:flex; align-items:center; gap:1rem; justify-content:space-between; flex-wrap:wrap }
+header { padding-block:1.5rem }
+header strong { font-size:1.5rem; letter-spacing:-.05em }
+.board { display:grid; grid-template-columns:1.3fr 1fr; gap:1.5rem }
+section { padding:clamp(1.5rem,3vw,3rem); border-radius:var(--radius); background:var(--panel); box-shadow:0 .75rem 2rem var(--cl-shadow) }
+.yard { color:var(--cl-panel-text); background:var(--cl-panel) }
+h1 { font-size:clamp(2rem,4vw,3.875rem); font-weight:600; letter-spacing:-.06em; line-height:1.1; margin-bottom:.625rem }
+.yard p { color:var(--cl-panel-muted) }
+svg { display:block; width:100%; max-height:17rem; margin:1rem 0 }
+.totals { border-top:.0625rem solid var(--cl-panel-line); padding-top:1rem }
+.totals b { font-size:2rem; font-weight:500; margin-right:.625rem; vertical-align:middle }
+.register { display:flex; flex-direction:column; justify-content:center }
+h2 { font-size:1.375rem; font-weight:600; letter-spacing:-.035em }
+output { font-size:clamp(4rem,7vw,6rem); line-height:1.25; color:var(--key); letter-spacing:-.055em }
+label { margin-top:1rem }
+button,select { padding:.75rem 1.25rem; border-radius:.875rem; border:.0625rem solid var(--key); background:var(--panel); cursor:pointer }
+select { width:100%; border-color:var(--quiet) }
+button { color:var(--key); font-weight:600 }
+.actions { margin-top:1.25rem }
+.actions button { flex:1 }
+#lend { background:var(--key); color:var(--on) }
+#feedback,#empty { margin-top:1rem; color:var(--quiet) }
+#history { margin:1.5rem 0 3rem }
+ol { padding:0; margin:0 }
+li { border-top:.0625rem solid var(--line); padding:1rem 0; margin-top:1rem }
+li b { color:var(--cl-safe); background:var(--cl-safe-bg); padding:.375rem .75rem; border-radius:.75rem }
+@media(max-width:49rem) { .board { grid-template-columns:100%; gap:1rem } header { padding-block:.75rem } .totals b { font-size:1.5rem } svg { max-height:9rem } section { padding:1.25rem } output { font-size:3rem } label { margin-top:.5rem } }

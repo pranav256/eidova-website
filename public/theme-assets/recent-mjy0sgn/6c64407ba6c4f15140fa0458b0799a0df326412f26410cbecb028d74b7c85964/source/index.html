@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daymark | A perpetual desk calendar</title>
+  <meta name="description" content="Read the weekday and calendar date for any day from 1900 through 2099.">
+  <link rel="stylesheet" href="desk.css"><script defer src="calendar.js"></script>
+</head>
+<body>
+  <header id="top"><a href="#top" class="brand"><span aria-hidden="true"></span>Daymark</a><nav><a href="#calendar">Calendar</a><a href="#mechanism">How it works</a></nav></header>
+  <main>
+    <section id="calendar" aria-labelledby="title">
+      <h1 id="title">What day was it?</h1>
+      <p>Dial in a date to find its day of the week.</p>
+      <div class="controls" hidden>
+        <label for="date">Choose a date</label>
+        <input id="date" type="date" required min="1900-01-01" max="2099-12-31" value="1969-07-20" aria-describedby="result">
+        <button type="button" id="today">Today</button>
+      </div>
+      <figure aria-label="Desk calendar">
+        <div class="machine" aria-hidden="true">
+          <div class="spine"></div>
+          <div class="housing">
+            <span class="pin"></span><span class="pin"></span><span class="pin"></span><span class="pin"></span>
+            <div class="roller" id="weekday">Sunday</div>
+            <div class="leaves"><span id="tens">2</span><span id="units">0</span></div>
+            <div class="side"><div class="roller" id="month">July</div><div class="roller" id="year">1969</div></div>
+            <span class="etch">Daymark</span>
+          </div>
+          <div class="foot"></div>
+        </div>
+        <figcaption>
+          <button type="button" id="previous" hidden>Previous day</button>
+          <output id="result" aria-live="polite">Sunday, 20 July 1969</output>
+          <button type="button" id="next" hidden>Next day</button>
+        </figcaption>
+      </figure>
+    </section>
+    <section id="mechanism" aria-labelledby="guide">
+      <h2 id="guide">Inside the calendar</h2>
+      <div><h3>A turn of the drum</h3><p>The left window carries the day of the week. Two centre leaves show the date. Month and year share the right window. Advance one day at a time to watch the numbers turn over.</p>
+      <h3>February’s extra day</h3><p>Try 28 February 2000. The next day was Tuesday the 29th. Try the same date in 1900 and the next day falls in March. A century year needs to divide evenly by 400 to be a leap year.</p>
+      <p>The calendar covers 1 January 1900 through 31 December 2099 using the Gregorian calendar.</p></div>
+    </section>
+  </main>
+  <footer><a href="#calendar">Back to the calendar</a><a href="NOTICE.txt">Credits</a></footer>
+</body>
+</html>

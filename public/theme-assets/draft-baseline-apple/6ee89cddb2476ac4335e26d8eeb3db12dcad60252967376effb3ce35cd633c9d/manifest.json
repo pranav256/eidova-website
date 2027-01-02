@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-apple",
+  "title": "Artulo Apple",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Paceglass",
+    "audience": "Runners, swimmers and coaches timing repeated practice intervals",
+    "purpose": "Time an exercise session, compare marked laps and keep a local record of the results",
+    "primaryAction": "Start the stopwatch, mark laps and export a CSV of the split times"
+  },
+  "design": {
+    "summary": "A centered stopwatch gives the largest type to elapsed time. A blue minute track surrounds the digits, with lap controls below and a pale session log for review.",
+    "composition": [
+      "A centered timing instrument and three physical control positions",
+      "Latest lap first in a separate numerical log",
+      "A narrow expandable practice guide",
+      "Artulo uses centered introductions, a separate appearance band and wide horizontal catalog records"
+    ],
+    "typography": {
+      "body": "SF Pro Text with Helvetica and Arial fallbacks",
+      "display": "SF Pro Display with tabular numerals and local sans fallbacks"
+    },
+    "palette": {
+      "background": "#ffffff",
+      "surface": "#f5f5f7",
+      "foreground": "#1d1d1f",
+      "secondaryText": "#424245",
+      "accent": "#0071e3",
+      "accentText": "#ffffff",
+      "border": "#d2d2d7",
+      "action": "#0066cc"
+    },
+    "materials": [
+      "White dial",
+      "Thin minute ticks",
+      "Blue controls",
+      "Pale gray split sheet"
+    ],
+    "useCases": [
+      "Training timers",
+      "Small browser utilities",
+      "Practice logs",
+      "Performance review tools"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Paceglass | A stopwatch for practice"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 1205,
+      "sha256": "adb81af2afbbb57a2044c5c5243d836df03ba25a5e9bcb5ee61e6271a88b2043",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 804,
+      "sha256": "65652399541b59c144ccef4c91d23b43c9468e95538d575e44c8a866767c60e2",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "SETUP.md",
+      "bytes": 818,
+      "sha256": "a5935ed4e113a69c54a7810a80021da6735a25533da5c3f479891a8cb76c892c",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 786,
+      "sha256": "8aa2535b39bc588f2f68f67ddfa8cc14c2611d880eef3b474dae08dc546160cd",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 10292,
+      "sha256": "def1fca23b15c1ff700633f57e72e8cfc2ff369f2f27777bf40e03f94ee5362d",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "clock.css",
+      "bytes": 3886,
+      "sha256": "7a7fcda89aab3045939292277797c02875278ad186185caa85596458dfe34013",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "clock.js",
+      "bytes": 3189,
+      "sha256": "9abf30f05f04013ee46f94aa8de3cad7c743d25b4e2caf3596e4e3558417e93d",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "component-sources.json",
+      "bytes": 11839,
+      "sha256": "13875147f9900d9e4a1e181919d496bf30a6f39d03907d5c62dbdae65458702e",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 2941,
+      "sha256": "b82d1b776cf4f82c54aadf2c5defbb3b72b0ecaddfcd5f39b55266488d4e6099",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/Inter-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/lucide-react-LICENSE.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-dom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/retained-MIT.txt",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3525,
+      "sha256": "e1113f1383a04032abf0113267f12dc1cfe33e7667554f4c1af76e02b519dc95",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "tokens.css",
+      "bytes": 16824,
+      "sha256": "f1a79c8f41cda1e4b4ddb94cfd64ee58f939fd29acdffd3e86fd1bc2a9dd1c01",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted original showcase)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "clock.css",
+      "clock.js",
+      "artulo.css",
+      "SETUP.md",
+      "DESIGN.md",
+      "NOTICE.txt",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/draft-baseline-apple",
+        "license": "MIT",
+        "files": [
+          "component-sources.json"
+        ],
+        "notices": [
+          "licenses/retained-MIT.txt",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Historical component provenance supplied by the prior adaptation."
+      },
+      {
+        "source": "design://artulo/design-systems/apple/files/tokens.css",
+        "license": "Apache-2.0-labelled bundled terms with modified sections 6 and 9",
+        "files": [
+          "tokens.css"
+        ],
+        "notices": [
+          "licenses/original/LICENSE",
+          "NOTICE.txt"
+        ],
+        "note": "The retained original/tokens.css is distributed byte for byte with its supplied license."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/retained-MIT.txt",
+      "licenses/original/LICENSE",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt"
+    ],
+    "redistributionNotes": "Keep the MIT notice for the original stopwatch, the historical adaptation records and the supplied license for the retained token sheet. No third-party media or font binaries are included."
+  },
+  "revision": "6ee89cddb2476ac4335e26d8eeb3db12dcad60252967376effb3ce35cd633c9d",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 25255,
+    "sha256": "20d4d728626dec5f4a9de9e51f00bf896b12f18cb17d824955e7bc3db981f4a2",
+    "mimeType": "application/gzip"
+  }
+}

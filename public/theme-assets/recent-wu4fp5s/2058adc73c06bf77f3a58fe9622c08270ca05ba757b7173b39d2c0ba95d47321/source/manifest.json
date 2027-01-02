@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-wu4fp5s",
+  "title": "Artulo Information Weave",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Shelf Route",
+    "audience": "Library patrons comparing pickup locations",
+    "purpose": "Explain how a book travels between branches in a fictional lending network.",
+    "primaryAction": "Choose a book and a pickup branch to trace the stops on its transfer route."
+  },
+  "design": {
+    "summary": "A mint line joins branches on a dark map beside three book spines. Choose a book and pickup branch to trace each stop on the transfer route.",
+    "composition": [
+      "Branch map",
+      "Vertical book index",
+      "Transfer summary",
+      "Courier notes"
+    ],
+    "typography": {
+      "body": "Inter,system-ui,sans-serif",
+      "display": "Inter,system-ui,sans-serif",
+      "mono": "System monospace"
+    },
+    "palette": {
+      "background": "#0b0d0c",
+      "surface": "#101412",
+      "foreground": "#eeefea",
+      "secondaryText": "#b0bbb2",
+      "accent": "#86c99b",
+      "accentText": "#0b0d0c",
+      "border": "#46574c"
+    },
+    "materials": [
+      "Blackened green stock",
+      "Mint route lines",
+      "Bookcloth spines"
+    ],
+    "useCases": [
+      "Library orientation",
+      "Courier diagrams",
+      "Branch directories"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Shelf Route | Trace a library transfer"
+    }
+  ],
+  "files": [
+    "LICENSE",
+    "original/tokens.css",
+    "NOTICE.txt",
+    "index.html",
+    "style.css",
+    "app.js",
+    "artulo.css",
+    "README.md",
+    "DESIGN.md"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "NOTICE.txt",
+      "index.html",
+      "style.css",
+      "app.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/recent-wu4fp5s",
+        "license": "MIT",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "NOTICE.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Retain NOTICE.txt, the original license files and source credits."
+  }
+}

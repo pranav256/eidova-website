@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Compare five simulated enlarger exposures of a mountain scene before committing to a print.">
+  <title>Black Fir | Print test</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header><b>Black Fir</b><a href="#strip">Test strip</a></header>
+<main>
+  <div class="table">
+    <figure>
+      <svg viewBox="0 0 600 380" role="img" aria-label="Pines on a ridge below pale snow peaks and a round sun">
+        <defs>
+          <path id="tree" d="M0 0L-10 28L-5 26L-18 55L-11 52L-24 82L-15 79L-31 110L-4 105V130H4V105L31 110L15 79L24 82L11 52L18 55L5 26L10 28Z"/>
+          <g id="negative">
+            <path fill="var(--sky)" d="M0 0H600V380H0Z"/><circle cx="432" cy="99" r="60" fill="var(--paper)"/>
+            <path fill="var(--mist)" d="M0 164L70 120L105 148L194 47L236 114L254 108L309 169L338 161L354 171L420 121L461 153L556 89L600 120V380H0Z"/>
+            <path fill="var(--paper)" d="M105 148L194 47L236 114L204 95L210 128L177 91L160 126L158 104ZM461 153L556 89L600 120L557 105L544 126L538 113Z"/>
+            <path fill="var(--rock)" d="M0 159L90 170L214 233L283 193L383 230L459 187L600 142V380H0Z"/>
+            <g fill="var(--wood)"><use href="#tree" transform="translate(434 212) scale(.55)"/><use href="#tree" transform="translate(474 148) scale(1.2)"/><use href="#tree" transform="translate(514 183)"/><use href="#tree" transform="translate(579 112) scale(1.5)"/><path d="M0 320Q420 290 600 205V380H0Z"/></g>
+            <g fill="var(--table)"><use href="#tree" transform="translate(31 152)"/><use href="#tree" transform="translate(94 75) scale(1.65)"/><use href="#tree" transform="translate(168 166) scale(1.25)"/><use href="#tree" transform="translate(219 218) scale(.8)"/><path d="M0 241Q226 276 400 380H0Z"/></g>
+          </g>
+        </defs>
+        <use id="proof" href="#negative"/>
+      </svg>
+      <figcaption>North saddle <b id="seconds"></b></figcaption>
+    </figure>
+    <div class="notes"><h1>Print test</h1><p id="intro">Choose an exposure and compare the trees against the snow.</p>
+      <p id="detail" role="status"></p><button type="button" id="keep">Keep this print</button><p id="saved" role="status">No print marked yet.</p>
+    </div>
+  </div>
+  <section id="strip" aria-label="Test strip in seconds">
+    <button type="button" data-primary data-seconds="2"><svg aria-hidden="true" viewBox="0 0 600 380"><use href="#negative"/></svg>2 s</button>
+    <button type="button" data-seconds="4"><svg aria-hidden="true" viewBox="0 0 600 380"><use href="#negative"/></svg>4 s</button>
+    <button type="button" data-seconds="6"><svg aria-hidden="true" viewBox="0 0 600 380"><use href="#negative"/></svg>6 s</button>
+    <button type="button" data-seconds="8"><svg aria-hidden="true" viewBox="0 0 600 380"><use href="#negative"/></svg>8 s</button>
+    <button type="button" data-seconds="10"><svg aria-hidden="true" viewBox="0 0 600 380"><use href="#negative"/></svg>10 s</button>
+  </section>
+</main>
+<footer>Simulated exposure study. More time under the enlarger makes the paper darker.</footer>
+</body>
+</html>

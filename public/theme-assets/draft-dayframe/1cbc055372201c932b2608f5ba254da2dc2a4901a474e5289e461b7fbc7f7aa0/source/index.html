@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Window Weather · Read the barometer</title>
+  <meta name="description" content="Use a marker hand to compare two pressure readings taken three hours apart.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="theme-lab/kit/dayframe.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="top" class="theme-kit" data-design="dayframe">
+<header><b>Window Weather</b><a href="#notes">Field notes ↓</a></header>
+<main><section><div><h1>Read the barometer</h1><p>Set the short brass hand at the current pressure. Then take a second reading three hours later.</p></div>
+<figure><svg viewBox="0 0 430 460" role="img" aria-label="A round barometer with a pressure needle and an adjustable brass marker">
+<defs><linearGradient id="rim" x2=".8" y2="1"><stop stop-color="#fffae9"/><stop offset=".46" stop-color="#989183"/><stop offset=".58" stop-color="#625948"/><stop offset="1" stop-color="#e4e0d2"/></linearGradient><linearGradient id="face" x2="0" y2="1"><stop stop-color="#f8f2dc"/><stop offset="1" stop-color="#fffdf6"/></linearGradient></defs>
+<path d="M0 330Q90 250 215 333T430 298V460H0Z" fill="#6b8c7888"/><path d="M0 376Q250 430 430 319V460H0Z" fill="#43584a88"/>
+<path d="M215 0V62M0 230H430M215 404V460" stroke="var(--df-bezel)" stroke-width="15"/>
+<circle cx="215" cy="53" r="18" fill="none" stroke="#826130" stroke-width="7"/>
+<g transform="translate(215 236)"><circle cy="10" r="180" fill="#12272233"/><circle r="182" fill="url(#rim)"/><circle r="167" fill="url(#face)" stroke="#4c4638" stroke-width="4"/>
+<g id="ticks" fill="#35454a" font-size="16" text-anchor="middle"></g>
+<text y="86" fill="#35454a" font-size="20" text-anchor="middle">hPa</text><path id="needle" d="M-5 32L0 -138L5 32Z" fill="#243942"/>
+<path id="marker" d="M0 18V-88M-7 -83L0 -95L7 -83" stroke="#a4752e" fill="none" stroke-width="5"/><circle r="11" fill="#906627"/><circle r="5" fill="#e7cc8c"/></g></svg></figure>
+<div><h2>Observation log</h2><p id="reading"></p><p id="saved"></p><p role="status"></p><div class="controls"><button type="button">Set marker</button><button type="button">Next reading</button></div></div></section>
+<article id="notes"><h2>Two hands, two times</h2><p>The long needle follows the air pressure. The marker stays where you put it. Read both hands against the same scale. Each small division is one hectopascal, written hPa.</p><p>Weather observers record the change as well as the value. A falling reading means less pressure than before. It takes other observations to predict whether rain will follow.</p><p>This dial uses a sample day with six readings.</p><a href="#top">Back to the dial ↑</a></article></main>
+</body>
+</html>

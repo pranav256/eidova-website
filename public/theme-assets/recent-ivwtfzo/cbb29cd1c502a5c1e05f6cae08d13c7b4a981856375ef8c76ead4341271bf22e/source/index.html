@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Solve three short word ladders by changing one letter at a time, with clues and undo.">
+  <title>Rung | The four-letter column</title><link rel="stylesheet" href="styles.css"><script defer src="script.js"></script></head>
+<body><header>Rung / The four-letter column <a href="#rules">How to play</a></header>
+<main><h1>A word at a time</h1>
+ <div class="paper"><aside><h2>Choose a ladder</h2><div id="puzzles"></div><svg viewBox="0 0 200 175" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3"><path d="M23 155H185M48 154l74-141m-8 141 44-141M59 133h61M71 110h56M83 87h51M95 64h46M107 41h42M158 13l22 141M121 13h37"/><path d="M23 53h30M38 38v30m-7-23 15 16m-15 0 15-16" stroke-width="2"/></svg></aside>
+ <section class="ladder"><h2 id="goal"></h2><ol id="steps"></ol><p id="clue"></p><div id="choices"></div><p id="feedback" role="status"></p><button id="undo">Undo word</button> <button id="restart">Start over</button></section></div>
+ <article id="rules"><h2>How to play</h2><p>Move from the first word to the last by changing one letter at a time. Each clue points to the next word. Pick from three answers. A wrong guess leaves your ladder in place.</p><p>Choose another ladder to switch puzzles. Your place in each one lasts until you reload the page.</p></article>
+</main><footer>Three small puzzles / Edition one</footer></body></html>

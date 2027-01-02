@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>A Place at Six | Dinner puzzles</title>
+  <meta name="description" content="Read three supper invitations and seat four friends using clues from the host. A quiet logic puzzle for one or two readers.">
+  <link rel="stylesheet" href="styles.css"><script defer src="script.js"></script>
+</head>
+<body>
+  <header><a href="#invitation" class="brand">A Place at Six</a><a href="#help">Table manners</a></header>
+  <main>
+    <h1>Where shall we sit?</h1>
+    <p class="intro">Read the invitation, then choose a guest for each seat.</p>
+    <section class="supper" aria-label="Seating puzzle">
+      <article id="invitation">
+        <svg viewBox="0 0 100 120" role="img" aria-label="Red postage stamp with a covered serving dish">
+          <path d="M6 6H94V114H6Z" fill="currentColor" stroke="currentColor" stroke-width="10" stroke-dasharray="5 5"/>
+          <g stroke="#fffdf8" fill="none" stroke-width="2"><rect x="12" y="12" width="76" height="96"/><path d="M20 75H80L72 82H28ZM24 75A26 26 0 0 1 76 75M31 67Q32 58 43 56M22 90H78M50 19V32M27 25L35 35M73 25L65 35"/><circle cx="50" cy="44" r="5"/></g>
+        </svg>
+        <p id="number">Invitation 1 of 3</p><h2 id="host">Sunday supper</h2>
+        <ol id="clues"></ol><p class="sign">See you at six, Jules</p>
+      </article>
+      <div class="plan">
+        <div class="ends"><span>Window</span><span>Door</span></div>
+        <div class="table" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <form><fieldset><legend>Guests from left to right</legend><div id="seats"></div></fieldset>
+          <div class="actions"><button type="submit" id="check">Check seats</button><button type="button" id="clear">Clear seats</button></div>
+          <p id="answer" role="status">Each friend needs one seat.</p>
+        </form>
+      </div>
+    </section>
+    <noscript>Turn on JavaScript to arrange the guests.</noscript>
+    <details id="help"><summary>Table manners</summary><p>The window is by seat 1. The door is by seat 4. Read left and right as you see them on the screen. “Beside” means the next seat on either side.</p><p>If you get stuck, check your arrangement. Jules points out the first clue to revisit. A solved table opens the next invitation.</p></details>
+  </main>
+  <footer>Three suppers by Jules<a href="#invitation">Read the invitation</a></footer>
+</body>
+</html>

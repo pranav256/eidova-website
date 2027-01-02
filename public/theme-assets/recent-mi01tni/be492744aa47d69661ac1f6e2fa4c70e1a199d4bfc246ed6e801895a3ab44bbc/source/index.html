@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Identify a digit from the width of the bars and spaces in a printed barcode.">
+  <title>Ink Reader | Barcode workshop</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header><b>Ink Reader</b><a href="#guide">Reading guide</a></header>
+<main><div class="head"><h1>Read the bars</h1><p id="intro">Match the enlarged pattern to a digit on the key.</p></div>
+  <figure><figcaption id="counter"></figcaption>
+    <svg id="label" viewBox="0 0 119 39" aria-labelledby="sample" role="img"><title id="sample"></title><rect id="window" y="1" width="7" height="36"/><g></g></svg>
+    <p id="value"></p><div id="zoom" role="img"></div>
+  </figure>
+  <section><h2>Digit key</h2><div class="keys" role="group" aria-label="Match a digit"></div>
+    <p role="status"></p><button type="button" id="next" hidden>Next label</button>
+  </section>
+  <aside id="guide"><h2>Reading guide</h2><p>The European Article Number (EAN) system uses a 13-digit barcode. Each digit on its right takes up seven equal spaces. A dark unit means ink. A pale one means paper. Read the highlighted group from left to right and compare the widths of the dark bars. The left half uses a different key.</p></aside>
+</main>
+</body>
+</html>

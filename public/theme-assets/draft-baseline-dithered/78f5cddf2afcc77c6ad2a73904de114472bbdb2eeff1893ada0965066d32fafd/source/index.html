@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Endleaf Press | Make a bookplate</title>
+  <meta name="description" content="Design and save an original SVG bookplate with a reader name, woodcut and ink choice.">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="press.css">
+  <script src="press.js" defer></script>
+</head>
+<body>
+  <header id="top">
+    <a class="brand" href="#top"><svg viewBox="0 0 36 30" aria-hidden="true"><path fill="currentColor" d="M0 5h4V1h10v3h8V1h10v4h4v22H22v3h-8v-3H0Zm4 1v17h10v2h2V8h-4V6Zm28 0h-8v2h-4v17h2v-2h10Z"/></svg>Endleaf Press</a>
+    <nav aria-label="Workshop"><a href="#bench">Make a plate</a><a href="#fit">Printing guide</a></nav>
+  </header>
+  <main>
+    <section id="bench" aria-labelledby="title">
+      <div class="typecase">
+        <h1 id="title">Mark your<br>books.</h1>
+        <p>Give a favourite book a little sign of ownership.</p>
+        <form hidden>
+          <label for="reader">Reader’s name</label>
+          <input id="reader" name="reader" maxlength="32" value="Nora Vale" autocomplete="off" aria-describedby="hint">
+          <small id="hint">Leave it blank to sign by hand.</small>
+          <fieldset><legend>Woodcut</legend>
+            <label><input type="radio" name="animal" value="owl" checked>Night owl</label>
+            <label><input type="radio" name="animal" value="moth">Atlas moth</label>
+          </fieldset>
+          <fieldset><legend>Second ink</legend>
+            <label><input type="radio" name="ink" value="#d24b1f" checked>Vermilion</label>
+            <label><input type="radio" name="ink" value="#3d8f4f">Fern green</label>
+          </fieldset>
+           <div class="tools"><a id="save" download="endleaf-bookplate.svg">Save vector artwork</a><button type="reset">Reset</button></div>
+           <p id="save-status" role="status" aria-live="polite">Artwork is ready to save.</p>
+        </form>
+        <noscript>Print this sample as it is, or turn on JavaScript to set your own name and save a plate.</noscript>
+      </div>
+      <figure>
+        <figcaption><span>Print proof</span><span>90 × 105 mm</span></figcaption>
+        <div class="board">
+          <svg id="proof" xmlns="http://www.w3.org/2000/svg" width="90mm" height="105mm" viewBox="0 0 360 420" role="img" aria-labelledby="caption" color="#d24b1f" fill="#2a1810">
+            <title id="caption">Night owl bookplate for Nora Vale</title>
+            <defs>
+              <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><path fill="currentColor" d="M0 0h4v4H0zm4 4h4v4H4z"/></pattern>
+              <path id="spark" d="M-3-12H3v8h5v2h4v4H8v2H3v8h-6V4h-5V2h-4v-4h4v-2h5Z"/>
+              <g id="wing">
+                <path d="M180 164 121 104 63 90 51 103l28 76 27 11-17 22 7 42 22 17 41-25 21-46Z"/>
+                <path fill="currentColor" d="m168 172-54-55-49-14 23 63 53 22-31 10-9 17 7 32 11 9 36-26Z"/>
+                <path fill="#fffaf0" d="m159 177-53-23-13-31 19 5Zm-6 21-36 33 5-19Z"/>
+                <circle cx="106" cy="145" r="14"/><circle cx="106" cy="145" r="6" fill="#fffaf0"/>
+                <path fill="url(#dots)" d="m124 236 32-26-2 16-29 22Z"/>
+              </g>
+              <g id="eye"><circle r="32" fill="#fffaf0"/><circle r="21" fill="currentColor"/><circle r="14"/><path fill="#fffaf0" d="M-9-9h8v8h-8Z"/></g>
+            </defs>
+            <rect width="360" height="420" fill="#fffaf0"/>
+            <path fill="none" stroke="#2a1810" stroke-width="4" d="M12 12h336v396H12z"/>
+            <path fill="none" stroke="currentColor" stroke-dasharray="2 4" stroke-width="4" d="M22 22h316v376H22z"/>
+            <g fill="currentColor"><use href="#spark" x="64" y="58"/><use href="#spark" x="296" y="58"/><use href="#spark" x="62" y="222"/><use href="#spark" x="298" y="222"/></g>
+            <text x="180" y="66" font-family="Courier New, monospace" font-size="24" font-weight="bold" text-anchor="middle" letter-spacing="4">Ex libris</text>
+            <g id="owl">
+              <circle cx="180" cy="177" r="96" fill="url(#dots)"/>
+              <path d="M96 91h16v8h18v8h100v-8h18v-8h16v76h-8v24h-8v45h-12v22H124v-22h-12v-45h-8v-24h-8Z"/>
+              <path fill="#fffaf0" d="M144 194h72v15h12v39h-96v-39h12Z"/>
+              <path fill="url(#dots)" d="M136 210h88v38h-88Z"/>
+              <use href="#eye" x="143" y="156"/><use href="#eye" x="217" y="156"/>
+              <path fill="currentColor" d="M167 186h26l-13 21Z M116 214h8v15h-8zm120 0h8v15h-8Z"/>
+              <path d="M79 260h202v9H79Z"/><path fill="currentColor" d="M139 250h8v22h-8zm12 0h8v22h-8zm50 0h8v22h-8zm12 0h8v22h-8Z"/>
+            </g>
+            <g id="moth" display="none">
+              <circle cx="180" cy="177" r="90" fill="url(#dots)"/>
+              <use href="#wing"/><use href="#wing" transform="translate(360 0) scale(-1 1)"/>
+              <path fill="none" stroke="#2a1810" stroke-width="5" d="M181 158q0-44-33-53m32 53q0-44 33-53"/>
+              <path d="M167 147h26v48l-13 40-13-40Z"/><path fill="#fffaf0" d="M172 159h16v5h-16zm0 12h16v5h-16zm0 12h16v5h-16z"/>
+            </g>
+            <g text-anchor="middle" font-family="Courier New, monospace"><text x="180" y="308" font-size="15">From the library of</text><text id="name" x="180" y="356" font-size="32" font-weight="bold">Nora Vale</text></g>
+            <path fill="currentColor" d="M52 370h256v3H52Z"/>
+          </svg>
+        </div>
+      </figure>
+    </section>
+    <section id="fit" aria-labelledby="guide">
+      <h2 id="guide">Inside the cover</h2>
+      <ol>
+        <li><h3>Check the fit</h3><p>Cut a 90 × 105 mm paper rectangle. Rest it inside the front cover and check that the hinge folds freely.</p></li>
+        <li><h3>Print at full size</h3><p>Open the saved Scalable Vector Graphics (SVG) artwork in a browser. Print at 100% on thin uncoated stock. Trim along the outside of the paper border.</p></li>
+        <li><h3>Tip it in</h3><p>Run a narrow strip of archival paste along the top edge. Press gently and let it dry with the cover open.</p></li>
+      </ol>
+    </section>
+  </main>
+  <footer><span>Your name stays in this tab and the file you save.</span><a href="NOTICE.txt">Credits</a><a href="#top">Back to top</a></footer>
+</body>
+</html>

@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-cosmic",
+  "title": "Artulo Cosmic",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Watchfloor",
+    "audience": "Visitors learning how radio observatories work",
+    "purpose": "Estimate the pulses of a fictional neutron star in a chosen observation window.",
+    "primaryAction": "Set the length of the telescope observation."
+  },
+  "design": {
+    "summary": "A luminous trace sweeps across an ink-blue receiver panel. Each clean violet spike is one predicted pulse.",
+    "composition": [
+      "A wide oscilloscope takes the central panel",
+      "Timing and pulse counts share one instrument rail",
+      "Artulo stacks the headline below the gridded preview on small screens and moves navigation to a rail on wide screens"
+    ],
+    "typography": {
+      "body": "Inter, Arial, sans-serif",
+      "display": "Monospace instrument labels below a blunt astronomical headline"
+    },
+    "palette": {
+      "paper": "#070711",
+      "ink": "#f5f0ff",
+      "violet": "#c084fc",
+      "midnight": "#111126",
+      "muted": "#8e8aa1"
+    },
+    "materials": [
+      "Violet phosphor",
+      "Deep ink"
+    ],
+    "useCases": [
+      "Astronomy lessons",
+      "Radio observatory tours"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Watchfloor | A pulsar’s quiet clock"
+    }
+  ],
+  "files": [
+    "index.html",
+    "style.css",
+    "main.js",
+    "artulo.css",
+    "DESIGN.md",
+    "SETUP.md",
+    "LICENSE.txt",
+    "fonts.css",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "retained/LICENSE",
+    "retained/THIRD_PARTY_NOTICES.txt",
+    "retained/licenses/Inter-LICENSE.txt",
+    "retained/licenses/lucide-react-LICENSE.txt",
+    "retained/licenses/original/LICENSE",
+    "retained/licenses/react-LICENSE.txt",
+    "retained/licenses/react-dom-LICENSE.txt"
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "style.css",
+      "main.js",
+      "artulo.css",
+      "DESIGN.md",
+      "SETUP.md",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/draft-baseline-cosmic",
+        "license": "MIT",
+        "files": [
+          "fonts.css"
+        ],
+        "notices": [
+          "retained/LICENSE",
+          "retained/THIRD_PARTY_NOTICES.txt",
+          "retained/licenses/Inter-LICENSE.txt",
+          "retained/licenses/lucide-react-LICENSE.txt",
+          "retained/licenses/original/LICENSE",
+          "retained/licenses/react-LICENSE.txt",
+          "retained/licenses/react-dom-LICENSE.txt"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "retained/licenses/Inter-LICENSE.txt", "source": "draft-baseline-cosmic/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "retained/licenses/Inter-LICENSE.txt", "source": "draft-baseline-cosmic/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "retained/licenses/Inter-LICENSE.txt", "source": "draft-baseline-cosmic/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "retained/LICENSE",
+      "retained/THIRD_PARTY_NOTICES.txt",
+      "retained/licenses/Inter-LICENSE.txt",
+      "retained/licenses/lucide-react-LICENSE.txt",
+      "retained/licenses/original/LICENSE",
+      "retained/licenses/react-LICENSE.txt",
+      "retained/licenses/react-dom-LICENSE.txt"
+    ],
+    "redistributionNotes": "Keep the license and all accompanying notices with Watchfloor. Original illustrations are part of the page source."
+  }
+}

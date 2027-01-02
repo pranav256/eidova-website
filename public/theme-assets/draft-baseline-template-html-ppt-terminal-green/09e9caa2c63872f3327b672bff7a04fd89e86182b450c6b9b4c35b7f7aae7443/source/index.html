@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reedbank | Pond call laboratory</title>
+<style>
+@font-face{font-family:ReedMono;src:url('mono.woff2') format('woff2');font-weight:100 800;font-display:swap}
+:root{color-scheme:dark;--bg:#030a04;--panel:#0a1b10;--lit:#0d2614;--line:#2f8a4d;--text:#8cff9a;--quiet:#4bd17a;--accent:#00ff88;--mark:#ffe066;--light:#67ffd0}
+*{box-sizing:border-box}body{margin:auto;padding:0 clamp(1rem,4vw,4rem);max-width:90rem;background:var(--bg);font:1rem/1.55 ReedMono,monospace;color:var(--text);overflow-wrap:anywhere}header,footer,nav,.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem 1.5rem}header,footer{padding:1rem 0}header strong{color:var(--accent);font-size:1.45rem}a{display:inline-block;color:inherit;min-height:2.8rem;padding:.6rem 0;text-underline-offset:.3rem}a:hover{color:var(--mark)}:focus-visible{outline:.2rem solid var(--mark);outline-offset:.2rem}
+.intro{border-top:.0625rem solid var(--line);padding:2rem 0}h1,h2,p,figure{margin:0}h1{font-size:clamp(2.3rem,5.4vw,5rem);letter-spacing:-.06em;line-height:1.05}h2{font-size:1.3rem;letter-spacing:-.03em}p{max-width:60ch;color:var(--quiet)}.intro p{max-width:38ch}
+.console{display:grid;grid-template-columns:minmax(12rem,1fr) minmax(0,3fr);border:.0625rem solid var(--line);background:var(--panel);box-shadow:0 0 2rem #00ff881a}
+aside{display:grid;align-content:start;padding:1rem;gap:.75rem;border-right:.0625rem solid var(--line)}button{font:inherit;background:var(--bg);border:.0625rem solid var(--line);border-radius:.25rem;padding:.75rem 1rem;cursor:pointer;color:var(--accent);min-height:2.9rem}button:hover{border-color:var(--accent);background:var(--lit)}button[aria-pressed=true],#play{background:var(--accent);color:var(--bg)}#play:hover{background:var(--light)}aside button{text-align:left}aside span{display:block;font-size:.9rem}aside h2{margin-bottom:.6rem}
+figure{padding:clamp(.9rem,2vw,2rem);min-width:0}figcaption{color:var(--light);margin-bottom:1rem}svg{display:block;width:100%;background:var(--bg);border:.0625rem solid var(--line)}#score{stroke:var(--accent);stroke-width:2.4;fill:none}#timing{stroke:var(--mark);stroke-width:4}.scale{font-size:.85rem;color:var(--quiet);display:flex;justify-content:space-between;margin:.4rem 0 1.3rem}#description{min-height:3.2rem;margin-bottom:1rem}#feedback{color:var(--mark);padding-top:1rem}
+section{padding:2rem 0;border-bottom:.0625rem solid var(--line)}#sheet>p{margin-top:.6rem}ol{padding-left:1.9rem}li{margin:.75rem 0}li div{padding:.5rem;background:var(--panel)}#guide{display:grid;grid-template-columns:1fr 2fr;gap:1rem}#guide p+p{margin-top:1rem}
+@media(max-width:48rem){.console,#guide{grid-template-columns:minmax(0,1fr)}aside{grid-template-columns:repeat(3,minmax(0,1fr));padding:.75rem;gap:.35rem;border-right:0;border-bottom:.0625rem solid var(--line)}aside h2{grid-column:1/-1}aside button{padding:.5rem .3rem;text-align:center}aside span{font-size:.8rem}.row{gap:.7rem}.intro{padding:1.3rem 0}.scale{font-size:.76rem}}
+</style></head><body id="top">
+<header><strong>~ Reedbank</strong><nav><a href="#sheet">Cue sheet</a><a href="#guide">Reading the score</a></nav></header>
+<main><div class="row intro"><h1>Pond calls</h1><p>Compare three synthetic frog calls. Listen for the gaps and build a cue sheet for your class.</p></div>
+<div class="console"><aside aria-label="Call library"><h2>Select a call</h2><button aria-pressed="true">Reed<span>3 notes</span></button><button aria-pressed="false">Bank<span>2 notes</span></button><button aria-pressed="false">Pool<span>6 notes</span></button></aside>
+<figure><figcaption class="row"><b id="call">Reed</b><span id="pitch">420–690 Hz</span></figcaption>
+<svg viewBox="0 0 840 266" role="img" aria-labelledby="call description">
+<defs><pattern id="grid" width="42" height="27" patternUnits="userSpaceOnUse"><path d="M0 27V0H42" fill="none" stroke="var(--line)" stroke-opacity=".6"/></pattern></defs>
+<rect width="840" height="266" fill="url(#grid)"/><path d="M0 133H840M210 0V266M420 0V266M630 0V266" stroke="var(--line)" fill="none"/>
+<path id="score"/><path id="timing"/></svg>
+<div class="scale"><span>0 s</span><span>0.5</span><span>1.0</span><span>1.5</span><span>2.0 s</span></div>
+<p id="description">Three rising whistles. Each starts a little higher than the last.</p>
+<div class="row"><button id="play">Play call</button><button id="add">Add to cues</button></div><p id="feedback" role="status">Sound starts when you press Play.</p></figure></div>
+<section id="sheet"><div class="row"><h2>Cue sheet</h2><button id="save" hidden>Save cue sheet</button></div><p id="total">Add up to eight calls in listening order.</p><ol id="list"></ol><p>Save a text copy before reloading. Each cue lasts two seconds.</p></section>
+<section id="guide"><h2>Reading the score</h2><div><p>The horizontal scale covers two seconds. Gold marks show when each note begins. Taller green strokes show louder parts. Flat stretches give you time to hear the silence.</p><p>Compare Bank with Pool. Tap once for each burst, then listen again with your eyes closed. Which call leaves the longest gap?</p><p>These teaching sounds are invented patterns. The names describe places around a pond and carry no species identification.</p></div></section></main>
+<footer>Reedbank / Listening class<a href="#top">Back to calls</a></footer>
+<script>
+const el=id=>document.getElementById(id),choices=[...document.querySelectorAll('aside button')];
+const calls=[
+ {name:'Reed',notes:[[.1,.36,420,540],[.74,.34,490,620],[1.32,.48,530,690]],text:el('description').textContent},
+ {name:'Bank',notes:[[.08,.5,240,135],[1.31,.52,210,125]],text:'Two low croaks fall in pitch. A long silence separates them.'},
+ {name:'Pool',notes:Array.from({length:6},(_,i)=>[.12+i*.29,.15,830,720]),text:'Six short clicks at the same pitch. The pulse stays even from start to finish.'}
+];
+let selected=0,audio,playing=[];
+const cues=[];
+function stop(){for(const tone of playing){tone.onended=null;tone.stop()}playing=[];el('play').textContent='Play call'}
+function select(i){
+ stop();selected=i;choices.forEach((button,j)=>button.setAttribute('aria-pressed',String(j===i)));
+ const {notes,name,text}=calls[i],frequencies=notes.flatMap(note=>note.slice(2));
+ el('call').textContent=name;el('description').textContent=text;el('pitch').textContent=`${Math.min(...frequencies)}–${Math.max(...frequencies)} Hz`;
+ let path='';
+ for(let x=0;x<840;x+=3){
+  const t=x/420,note=notes.find(([start,duration])=>t>=start&&t<=start+duration);
+  let h=1;
+  if(note){const [start,duration,from,to]=note,u=(t-start)/duration;
+   h+=Math.round(Math.min(1,u*8)*(1-u)*116*(.55+.45*Math.abs(Math.cos(u*from/14+u*u*(to-from)/28))));}
+  path+=`M${x} ${133-h}v${2*h}`;
+ }
+ el('score').setAttribute('d',path);el('timing').setAttribute('d',notes.map(([start])=>`M${start*420} 0v16`).join(''));
+ el('feedback').textContent=`${name} selected. ${notes.length} notes in two seconds.`;
+}
+choices.forEach((b,i)=>b.onclick=()=>select(i));select(0);
+el('play').onclick=async()=>{
+ if(playing.length){stop();el('feedback').textContent='Stopped.';return}
+ try{
+  audio??=new AudioContext();await audio.resume();if(playing.length)return;
+  const start=audio.currentTime+.03;
+  for(const [delay,length,from,to] of calls[selected].notes){
+   const t=start+delay,osc=audio.createOscillator(),volume=audio.createGain();
+   osc.frequency.setValueAtTime(from,t);osc.frequency.linearRampToValueAtTime(to,t+length);
+   volume.gain.setValueAtTime(0,t);volume.gain.linearRampToValueAtTime(.14,t+length/8);volume.gain.linearRampToValueAtTime(0,t+length);
+   osc.connect(volume).connect(audio.destination);osc.start(t);osc.stop(start+2);playing.push(osc);
+  }
+  el('play').textContent='Stop call';el('feedback').textContent=`Playing ${calls[selected].name}.`;
+  playing.at(-1).onended=()=>{playing=[];el('play').textContent='Play call';el('feedback').textContent='Call finished.'};
+ }catch{stop();el('feedback').textContent='Audio unavailable. Follow the gold marks to count each note.'}
+};
+function cueLine(name,index){return `00:${String(index*2).padStart(2,'0')}  ${name}`}
+function refresh(){
+ const list=el('list');list.replaceChildren();el('save').hidden=!cues.length;
+ el('total').textContent=cues.length?`${cues.length} of 8 cues / ${cues.length*2} seconds`:'Add up to eight calls in listening order.';
+ cues.forEach((name,index)=>{
+  const li=document.createElement('li'),row=document.createElement('div'),button=document.createElement('button');row.className='row';button.textContent='Remove';button.setAttribute('aria-label',`Remove ${name} cue ${index+1}`);
+  button.onclick=()=>{cues.splice(index,1);refresh();(list.children[Math.min(index,cues.length-1)]?.querySelector('button')||el('add')).focus();el('feedback').textContent=`Removed ${name}.`};
+  row.append(cueLine(name,index),button);li.append(row);list.append(li);
+ });
+}
+el('add').onclick=()=>{if(cues.length===8){el('feedback').textContent='Cue sheet full. Remove a cue before adding another.';return}cues.push(calls[selected].name);refresh();el('feedback').textContent=`Added ${calls[selected].name} as cue ${cues.length}.`};
+el('save').onclick=()=>{const link=document.createElement('a');link.download='reedbank-cues.txt';link.href='data:text/plain;charset=utf-8,'+encodeURIComponent(cues.map(cueLine).join('\n'));link.click()};
+</script></body></html>

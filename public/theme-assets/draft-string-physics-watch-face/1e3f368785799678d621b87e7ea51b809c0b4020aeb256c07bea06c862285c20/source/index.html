@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cruxline | The twelve-hold traverse</title>
+  <meta name="description" content="Trace a climbing route across twelve holds, visit both required checkpoints and recover from a dead end with undo.">
+  <link rel="stylesheet" href="wall.css">
+  <script defer src="rope.js"></script>
+</head>
+<body>
+  <header id="top"><strong>Cruxline</strong><a href="#rules">Route rules ↓</a></header>
+  <main>
+    <section class="board" aria-labelledby="title">
+      <div class="brief">
+        <p>Wall 03 / Traverse</p>
+        <h1 id="title">Link the holds</h1>
+        <p>Climb from A to L. Visit both blue holds on the way.</p>
+      </div>
+      <div class="wall" role="group" aria-label="Route wall">
+        <svg viewBox="0 0 400 400" role="img" aria-label="A coral rope traces your route across twelve holds">
+          <defs>
+            <pattern id="bolt" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="12.5" cy="12.5" r="1.6" fill="#151817"/><path d="M11 14h3" stroke="#535b54"/></pattern>
+            <linearGradient id="ridge" x2="1" y2="1"><stop stop-color="#424b44"/><stop offset="1" stop-color="#232725"/></linearGradient>
+          </defs>
+          <circle cx="200" cy="200" r="194" fill="none" stroke="#818e80" stroke-width="5" stroke-dasharray="1 9.158"/>
+          <path fill="url(#ridge)" d="M48 62L320 24l70 170-68 171-246 11L9 239Z"/>
+          <path fill="#212824" d="m48 62 158 128L9 239Zm158 128 116 175 68-171Z"/>
+          <path fill="#454f47" d="m76 376 130-186-197 49Z"/>
+          <path fill="url(#bolt)" d="M48 62L320 24l70 170-68 171-246 11L9 239Z"/>
+          <path class="cord" fill="none" stroke="#ff967c" stroke-width="6" stroke-linecap="round"/>
+        </svg>
+        <div class="holds">
+          <button>A</button><button>B</button><button>C</button>
+          <button>D</button><button>E</button><button>F</button>
+          <button>G</button><button>H</button><button>I</button>
+          <button>J</button><button>K</button><button>L</button>
+        </div>
+      </div>
+      <div class="readout">
+        <h2>Your route</h2>
+        <p id="route"></p>
+        <output></output>
+        <div class="actions"><button id="undo">Undo move</button><button id="restart">Restart</button></div>
+      </div>
+    </section>
+    <section id="rules" aria-labelledby="notes">
+      <h2 id="notes">Route rules</h2>
+      <p>Reach one position sideways, up or diagonally up. Start at the lower left. Each row reads left to right, from A–C at the base to J–L at the top.</p>
+      <p>Pass through D and I before finishing at L. Use each hold once. If you climb past a checkpoint, undo a move and try another line.</p>
+      <p>Try to finish in four moves. The cord bows between holds. Look for the coral ring around your current position.</p>
+    </section>
+  </main>
+  <footer>Cruxline · Route puzzles <a href="#top">Back to wall ↑</a></footer>
+</body>
+</html>

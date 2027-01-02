@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "id": "plugin-examples-html-ppt-hermes-cyber-terminal",
+  "title": "Hermes Cyber Terminal",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Cutline",
+    "purpose": "Trim original synthesized drum breaks and save the selected sound as a WAV file.",
+    "audience": "Beat makers and students learning to edit samples",
+    "primaryAction": "Set first and last steps, audition a loop and save the audio"
+  },
+  "design": {
+    "summary": "A full-width mint waveform doubles as a cutting guide. Amber markers show the selected interval while two native sliders keep every edit on a sixteenth note.",
+    "composition": [
+      "Source selector at the end of the title row",
+      "Full-width signal and beat ruler",
+      "Paired trim sliders",
+      "Playback and export strip",
+      "Sound notes and a Studio navigation rail on Artulo"
+    ],
+    "typography": {
+      "body": "Geist, Helvetica and system sans-serif",
+      "display": "JetBrains Mono, SFMono-Regular and Menlo for timing and controls"
+    },
+    "palette": {
+      "ground": "#0a0c10",
+      "surface": "#12141a",
+      "ink": "#e4e2d8",
+      "active": "#7ed3a4",
+      "save": "#64dfdf",
+      "marker": "#e9c58a"
+    },
+    "materials": [
+      "Matte black console",
+      "Fine divisions",
+      "Mint signal trace and amber trim marks"
+    ],
+    "useCases": [
+      "Music education",
+      "Sample editors",
+      "Linear signal inspection"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Cutline | Drum loop cutter"
+    }
+  ],
+  "files": [
+    {
+      "path": "CATALOG.txt",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "DESIGN.md",
+      "bytes": 1405,
+      "sha256": "beddb38e3beda0f9df33fa6340af59edd50f0a913341f03c56e04affb11a0186",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 795,
+      "sha256": "10d1da9c4fb52718604b7ce89ed8fd590adf2a2287a11166e6047817bec89fc5",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 4631,
+      "sha256": "ce2e09f1c3607fce673bb46f4052d217f1067b7673fb74399b5134265e0299bc",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 3559,
+      "sha256": "f84d3f06e7e0f6d704f087965bfd4078c6584f330c2029d366de3abf5583a64e",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2596,
+      "sha256": "90e90e8999a2a5ff86c8fd58ffe8b01c9882c2c45d57c5302801a5a231d2256c",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "open-design.json",
+      "bytes": 4297,
+      "sha256": "a9ddf1618c7893477d1a5fd68428fa53b653738b3e9341ad6a0226887661885e",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 4461,
+      "sha256": "388ac277c8339096ae723798a208a1f65c4cc90110f29ad9e9cfe0a250815937",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 4080,
+      "sha256": "239e7ad89ed94f91f65da9f53016cdaae4d1894ef7847884f340dca32d433411",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "OpenDesign Hermes Cyber Terminal plugin, retained system palette, typography and geometry",
+        "url": "https://github.com/nexu-io/open-design/tree/b4ec310921f49ae512de1f0a1f3a4e7ce3d05f2f/plugins/_official/examples/html-ppt-hermes-cyber-terminal",
+        "license": "MIT per plugin descriptor",
+        "files": [
+          "open-design.json"
+        ],
+        "notices": [
+          "open-design.json",
+          "CATALOG.txt"
+        ],
+        "note": "The catalog license is preserved separately with its supplied terms. The original presentation and components are excluded."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "open-design.json",
+      "CATALOG.txt",
+      "LICENSE.txt"
+    ],
+    "redistributionNotes": "Keep the plugin descriptor, catalog terms and MIT license. All percussion, waveform drawing and editing code are original."
+  },
+  "revision": "e2ff8034994bfcc0a14c9cdf48c0854fc9acc27ee1970850967fbef081197cef",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 13679,
+    "sha256": "4e99574a6e8673abeef2259b59d8902c3a5fcf81ea4df4d328eeef5bfca3c294",
+    "mimeType": "application/gzip"
+  }
+}

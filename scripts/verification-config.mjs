@@ -29,7 +29,7 @@ export function browserLaunchOptions(env = process.env, platform = process.platf
 
 export function mcpFile(relative, env = process.env) {
   const root = env.MCP_ROOT === undefined
-    ? fileURLToPath(new URL('../../eidova-mcp/', import.meta.url))
+    ? fileURLToPath(new URL('../../artulo-mcp/', import.meta.url))
     : localPath(env.MCP_ROOT, 'MCP_ROOT', true);
   return pathToFileURL(resolve(root, relative));
 }

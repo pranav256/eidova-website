@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-meter-lane",
+  "title": "Artulo Meter Lane",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Room Sum",
+    "audience": "Students exploring the logarithmic scale of sound",
+    "purpose": "Demonstrate how the levels of independent sound sources combine at a fixed point.",
+    "primaryAction": "Change the number of equal fans and read the increase in decibels."
+  },
+  "design": {
+    "summary": "A row of square ventilation fans fills a gridded machine room beneath a large violet meter.",
+    "composition": [
+      "A large violet meter sits above eight numbered fan bays; source-level and count controls accompany the total and its change from one fan.",
+      "Artulo aligns title and toolbar on wide screens, places a full-width preview above a four-track catalog and gives Docs a narrow ruled index."
+    ],
+    "typography": {
+      "body": "Inter,system-ui,sans-serif",
+      "display": "Inter,system-ui,sans-serif",
+      "mono": "System monospace"
+    },
+    "palette": {
+      "background": "#eeedf4",
+      "surface": "#faf9fd",
+      "foreground": "#252237",
+      "secondaryText": "#5f566c",
+      "accent": "#6440c9",
+      "accentText": "#ffffff",
+      "border": "#a098b1"
+    },
+    "materials": [
+      "Lilac housing",
+      "Dark fan blades",
+      "Square meter bars"
+    ],
+    "useCases": [
+      "Physics lessons",
+      "Sound exhibits",
+      "Acoustic comparisons"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Room Sum | How do decibels add up?"
+    }
+  ],
+  "files": [
+    "LICENSE",
+    "original/tokens.css",
+    "licenses/Template-MIT.txt",
+    "THIRD_PARTY_NOTICES.txt",
+    "fonts.css",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "licenses/react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "NOTICE.txt",
+    "index.html",
+    "style.css",
+    "app.js",
+    "artulo.css",
+    "README.md",
+    "DESIGN.md"
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "NOTICE.txt",
+      "index.html",
+      "style.css",
+      "app.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "Open Design original catalog",
+        "license": "Apache-2.0-labelled terms with modified sections 6 and 9",
+        "files": [],
+        "notices": [
+          "licenses/original/LICENSE"
+        ]
+      },
+      {
+        "source": "design://artulo/design-templates/draft-meter-lane",
+        "license": "MIT",
+        "files": [
+          "original/tokens.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "licenses/Template-MIT.txt",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt",
+          "licenses/react-LICENSE.txt",
+          "NOTICE.txt"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "licenses/Template-MIT.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Retain NOTICE.txt, the original license files and source credits."
+  }
+}

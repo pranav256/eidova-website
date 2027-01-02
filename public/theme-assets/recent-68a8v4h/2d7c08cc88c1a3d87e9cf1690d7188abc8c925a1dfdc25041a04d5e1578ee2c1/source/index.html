@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Second Swing | Pendulum study</title>
+  <link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head><body id="top">
+<header><strong>Second Swing</strong><a href="#principle">The principle</a></header><main><h1>Two pendulums</h1><p>Change the silver string and compare the swings.</p>
+<div class="apparatus"><figure><svg viewBox="0 0 560 360" role="img" aria-label="A brass reference and an adjustable silver pendulum">
+<defs><radialGradient id="g0" cx=".32" cy=".28" r=".74"><stop stop-color="#fff"/><stop offset=".35" stop-color="#e4d784"/><stop offset=".85" stop-color="#694814"/><stop offset="1" stop-color="#e4d784"/></radialGradient><radialGradient id="g1" cx=".32" cy=".28" r=".74"><stop stop-color="#fff"/><stop offset=".35" stop-color="#dddddd"/><stop offset=".85" stop-color="#343435"/><stop offset="1" stop-color="#dddddd"/></radialGradient></defs>
+<path d="M20 20H540M150 20V340M410 20V340" stroke="#777" stroke-dasharray="2 6"/>
+<g transform="translate(150 20)"><path d="M-105 0h210" stroke="#aaa" stroke-width="3"/><circle r="7" fill="url(#g0)"/><g class="bob"><line stroke="#e4d784" stroke-width="2" y2="200"/><circle cy="200" r="26" fill="url(#g0)"/></g></g><g transform="translate(410 20)"><path d="M-105 0h210" stroke="#aaa" stroke-width="3"/><circle r="7" fill="url(#g1)"/><g class="bob"><line stroke="#ddd" stroke-width="2" y2="200"/><circle cy="200" r="26" fill="url(#g1)"/></g></g></svg><figcaption><span>Brass · 2.01 s</span><output id="period" for="length"></output></figcaption></figure>
+<section><h2>Compare</h2><div><label for="length">Silver length</label> <output id="cm" for="length"></output><input type="range" id="length" min="25" max="150" step="5" value="65"></div><div><label for="phase">Elapsed time</label> <output id="time" for="phase"></output><input type="range" id="phase" min="0" max="100" value="40"></div><button>Match lengths</button></section></div>
+<article id="principle"><h2>The principle</h2><p>A pendulum’s period is the time to return to its starting point after a full swing. The brass string is 100 cm long. A silver string one quarter as long takes half the time.</p><p>This model uses small swings with no friction. Period in seconds equals 2π times the square root of length in metres divided by 9.81.</p></article></main>
+<noscript>Enable JavaScript for the interactive pendulum study.</noscript>
+<footer><a href="#top">Back to top</a><a href="NOTICE.txt">Credits</a></footer>
+</body></html>

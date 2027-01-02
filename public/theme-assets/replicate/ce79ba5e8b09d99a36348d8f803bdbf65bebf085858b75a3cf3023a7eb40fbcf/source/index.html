@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Run Room | Compression lessons</title>
+<meta name="description" content="Edit a row of sixteen bits and discover how consecutive values become count and value pairs.">
+<link rel="stylesheet" href="styles.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<header><strong>Run Room</strong><a href="#decoder">Decoder ↓</a><a href="#lesson">Why it works ↓</a></header><main>
+<section class="title"><h1>Count the runs.</h1><p>Tap a bit to flip it. Matching neighbours form a run.</p></section>
+<section aria-label="Bit editor"><div id="bits"></div><div class="samples"><button>Stripes</button><button>Alternating</button><button>All zeros</button></div>
+<div class="result"><h2 id="count" aria-live="polite"></h2><div id="diagram" aria-hidden="true"></div></div></section>
+<form id="decoder"><label for="code">Run list</label><p id="format">Write count × value. Use an x between them and a space between pairs. For example, 6x0 10x1.</p><div class="decode"><input id="code" maxlength="100" aria-describedby="format" spellcheck="false"><button>Decode</button></div><p role="status"></p></form>
+<section id="lesson"><h2>Why it works</h2><p>Sixteen zeros need one pair, 16x0. Alternating zeros and ones need sixteen pairs. The cost of storing each count can make a short run longer to store than its original bits. Try merging two runs by flipping the bit between them.</p></section></main>
+<noscript>Enable JavaScript for the interactive controls.</noscript>
+</body>
+</html>

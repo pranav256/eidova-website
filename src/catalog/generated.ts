@@ -23,11 +23,11 @@ type GeneratedThemeEntry = {
   downloadUrl: string | null;
   siteTheme: { id: string; title: string; revision: string; layout: string; css: string; fonts: string[]; status: 'original' } | null;
   screenshots: {
-    sourceRevision: string; view: 'standalone' | 'eidova'; mode: 'light' | 'dark';
+    sourceRevision: string; view: 'standalone' | 'artulo'; mode: 'light' | 'dark';
     viewport: { width: number; height: number; deviceScaleFactor: number }; url: string;
     bytes: number; sha256: string;
   }[];
-  verification: { integrity: 'pending' | 'passed'; standalone: 'unreviewed' | 'passed'; eidova: 'unreviewed' | 'passed'; humanApproved: false };
+  verification: { integrity: 'pending' | 'passed'; standalone: 'unreviewed' | 'passed'; artulo: 'unreviewed' | 'passed'; humanApproved: false };
 };
 
 export type GeneratedThemeIndex = { schemaVersion: 1; revision: string; entries: GeneratedThemeEntry[] };
@@ -57,25 +57,25 @@ export function mergeGeneratedThemes(retained: readonly ThemeRecord[], value: un
     if (entry.siteTheme && (entry.siteTheme.id !== theme.id || entry.siteTheme.revision !== revision)) throw new Error(`Mixed site-theme revision for ${theme.id}.`);
     const siteTheme = entry.siteTheme ? parseSiteTheme(entry.siteTheme, theme.id) : null;
     if (entry.siteTheme && !siteTheme) throw new Error(`Unsupported site-theme descriptor for ${theme.id}.`);
-    if (!siteTheme && entry.verification.eidova === 'passed') throw new Error(`Missing reviewed site-theme for ${theme.id}.`);
+    if (!siteTheme && entry.verification.artulo === 'passed') throw new Error(`Missing reviewed site-theme for ${theme.id}.`);
     const strict = screenshotsPolicy === 'strict';
     const screenshots = Array.isArray(entry.screenshots) ? entry.screenshots.filter(shot => shot && shot.sourceRevision === revision && isRevisionAsset(shot.url, theme.id, revision)
-      && ['standalone', 'eidova'].includes(shot.view) && ['light', 'dark'].includes(shot.mode)
+      && ['standalone', 'artulo'].includes(shot.view) && ['light', 'dark'].includes(shot.mode)
       && typeof shot.sha256 === 'string' && /^[a-f0-9]{64}$/.test(shot.sha256) && Number.isSafeInteger(shot.bytes) && shot.bytes >= 1 && shot.bytes <= 10 * 1024 * 1024
       && new RegExp(`/screenshots/${shot.sha256}\\.(?:png|jpe?g|webp|avif)$`).test(shot.url)
       && shot.viewport && [shot.viewport.width, shot.viewport.height, shot.viewport.deviceScaleFactor].every(value => Number.isFinite(value) && value > 0)) : [];
     if (strict && (!Array.isArray(entry.screenshots) || screenshots.length !== entry.screenshots.length)) throw new Error(`Invalid or stale screenshots for ${theme.id}.`);
     if (entry.verification.humanApproved !== false || !['unreviewed', 'passed'].includes(entry.verification.standalone)
-      || !['unreviewed', 'passed'].includes(entry.verification.eidova)) throw new Error(`Invalid review metadata for ${theme.id}.`);
-    const reviews = { standalone: entry.verification.standalone, eidova: entry.verification.eidova, humanApproved: false as const };
-    for (const view of ['standalone', 'eidova'] as const) {
+      || !['unreviewed', 'passed'].includes(entry.verification.artulo)) throw new Error(`Invalid review metadata for ${theme.id}.`);
+    const reviews = { standalone: entry.verification.standalone, artulo: entry.verification.artulo, humanApproved: false as const };
+    for (const view of ['standalone', 'artulo'] as const) {
       if (reviews[view] === 'passed' && !screenshots.some(shot => shot.view === view)) {
         if (strict) throw new Error(`Missing rendered evidence for ${theme.id}.`);
         reviews[view] = 'unreviewed';
       }
     }
     const { typography } = entry.design;
-    const rendered = reviews.standalone === 'passed' && reviews.eidova === 'passed';
+    const rendered = reviews.standalone === 'passed' && reviews.artulo === 'passed';
     if (strict && entry.status === 'verified' && !rendered) throw new Error(`Missing rendered evidence for ${theme.id}.`);
     return {
       ...theme,

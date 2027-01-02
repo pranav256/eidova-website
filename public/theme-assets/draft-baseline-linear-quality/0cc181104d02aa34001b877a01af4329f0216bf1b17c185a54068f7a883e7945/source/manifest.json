@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-linear-quality",
+  "title": "Artulo Linear Quality",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Margin Delta",
+    "audience": "Editors reviewing short revisions privately",
+    "purpose": "Identify added and removed lines and restore a prior wording",
+    "primaryAction": "Edit the two drafts and inspect a line-by-line comparison"
+  },
+  "design": {
+    "summary": "Two writing surfaces share a compact comparison toolbar. A single reading column underneath marks insertions and removals with words and line numbers.",
+    "composition": [
+      "A pair of ruled editors sits above the unified change list.",
+      "A compact toolbar switches unchanged context on or off.",
+      "Artulo uses a horizontal command bar and a divided workspace. A stationary reading index precedes the Docs text, paired catalog rows share fine rules, and a slim second column holds setup controls."
+    ],
+    "typography": {
+      "body": "Inter,Arial,sans-serif",
+      "display": "Inter,Arial,sans-serif",
+      "mono": "System monospace for values"
+    },
+    "palette": {
+      "paper": "#09090b",
+      "ink": "#f2f2f3",
+      "panel": "#111114",
+      "sub": "#b8b8c1",
+      "rule": "#35353c",
+      "action": "#b6adff",
+      "on": "#181427"
+    },
+    "materials": [
+      "Fine graphite rules",
+      "Violet selection",
+      "Compact neutral controls"
+    ],
+    "useCases": [
+      "Copy review",
+      "Change logs",
+      "Writing lessons"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Margin Delta | Compare two drafts"
+    }
+  ],
+  "files": [
+    "index.html",
+    "styles.css",
+    "script.js",
+    "artulo.css",
+    "README.md",
+    "DESIGN.md",
+    "NOTICE.txt",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.txt",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/class-variance-authority-LICENSE.txt",
+    "licenses/clsx-LICENSE.txt",
+    "licenses/fontsource-geist-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/registry-MIT.txt",
+    "licenses/radix-ui-react-dialog-LICENSE.txt",
+    "licenses/radix-ui-react-slot-LICENSE.txt",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "licenses/registry/NOTICE-react-remove-scroll-bar-2.3.8-README-md.txt",
+    "licenses/registry/NOTICE-react-remove-scroll-bar-2.3.8-package-json.txt",
+    "licenses/registry/aria-hidden-1.2.6-LICENSE-LICENSE.txt",
+    "licenses/registry/class-variance-authority-0.7.1-LICENSE-LICENSE.txt",
+    "licenses/registry/clsx-2.1.1-license-LICENSE.txt",
+    "licenses/registry/fontsource-geist-5.3.0-LICENSE-LICENSE.txt",
+    "licenses/registry/fontsource-inter-5.3.0-LICENSE-LICENSE.txt",
+    "licenses/registry/get-nonce-1.0.1-LICENSE-LICENSE.txt",
+    "licenses/registry/lucide-react-1.71.0-LICENSE-LICENSE.txt",
+    "licenses/registry/radix-ui-primitive-1.2.0-LICENSE-LICENSE.txt",
+    "licenses/registry/radix-ui-react-compose-refs-1.1.5-LICENSE-LICENSE.txt",
+    "licenses/registry/radix-ui-react-context-1.3.0-LICENSE-LICENSE.txt",
+    "licenses/registry/radix-ui-react-dialog-1.3.1-LICENSE-LICENSE.txt",
+    "licenses/registry/radix-ui-react-dismissable-layer-1.2.1-LICENSE-LICENSE.txt",
+    "licenses/registry/radix-ui-react-focus-guards-1.2.0-LICENSE-LICENSE.txt",
+    "licenses/registry/radix-ui-react-focus-scope-1.3.1-LICENSE-LICENSE.txt",
+    "licenses/registry/radix-ui-react-id-1.1.4-LICENSE-LICENSE.txt",
+    "licenses/registry/radix-ui-react-portal-1.2.0-LICENSE-LICENSE.txt",
+    "licenses/registry/radix-ui-react-presence-1.1.11-LICENSE-LICENSE.txt",
+    "licenses/registry/radix-ui-react-primitive-2.2.0-LICENSE-LICENSE.txt",
+    "licenses/registry/radix-ui-react-slot-1.5.0-LICENSE-LICENSE.txt",
+    "licenses/registry/radix-ui-react-use-callback-ref-1.1.5-LICENSE-LICENSE.txt",
+    "licenses/registry/radix-ui-react-use-controllable-state-1.3.0-LICENSE-LICENSE.txt",
+    "licenses/registry/radix-ui-react-use-effect-event-0.0.5-LICENSE-LICENSE.txt",
+    "licenses/registry/radix-ui-react-use-layout-effect-1.1.4-LICENSE-LICENSE.txt",
+    "licenses/registry/react-19.2.0-LICENSE-LICENSE.txt",
+    "licenses/registry/react-dom-19.2.0-LICENSE-LICENSE.txt",
+    "licenses/registry/react-remove-scroll-2.7.2-LICENSE-LICENSE.txt",
+    "licenses/registry/react-style-singleton-2.2.3-LICENSE-LICENSE.txt",
+    "licenses/registry/scheduler-0.27.0-LICENSE-LICENSE.txt",
+    "licenses/registry/tailwind-merge-3.7.0-LICENSE-md-LICENSE.txt",
+    "licenses/registry/tslib-2.9.1-LICENSE-txt-LICENSE.txt",
+    "licenses/registry/use-callback-ref-1.3.3-LICENSE-LICENSE.txt",
+    "licenses/registry/use-sidecar-1.1.3-LICENSE-LICENSE.txt",
+    "licenses/runtime/react-remove-scroll-bar-upstream-MIT.source.json",
+    "licenses/runtime/react-remove-scroll-bar-upstream-MIT.txt",
+    "licenses/tailwind-merge-LICENSE.txt",
+    "licenses/tailwindcss-LICENSE.txt",
+    "licenses/tailwindcss-vite-LICENSE.txt",
+    "licenses/tw-animate-css-LICENSE.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "original/registry/theme-lab/native-kits/linear-quality/globals.css.txt",
+    "fonts.css"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original Margin Delta site and artwork",
+    "license": "MIT for the original registry skin and new work, OFL-1.1 for Inter",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/draft-baseline-linear-quality",
+        "license": "MIT, retained registry skin and font declarations",
+        "files": [
+          "original/registry/theme-lab/native-kits/linear-quality/globals.css.txt",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/original/registry-MIT.txt",
+          "NOTICE.txt"
+        ],
+        "note": "The retained original/registry/theme-lab/native-kits/linear-quality/globals.css.txt, fonts.css, Inter Latin font files, LICENSE, THIRD_PARTY_NOTICES.txt and licenses directory come from content/artulo/design-templates/draft-baseline-linear-quality. Keep the original MIT text in licenses/original/registry-MIT.txt and the OFL in licenses/Inter-LICENSE.txt. Historical runtime notices describe the source preview. The original original/registry/theme-lab/native-kits/linear-quality/globals.css is preserved byte for byte with a .txt suffix for reference. The local instrument uses styles.css."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/class-variance-authority-LICENSE.txt",
+      "licenses/clsx-LICENSE.txt",
+      "licenses/fontsource-geist-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/registry-MIT.txt",
+      "licenses/radix-ui-react-dialog-LICENSE.txt",
+      "licenses/radix-ui-react-slot-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/registry/NOTICE-react-remove-scroll-bar-2.3.8-README-md.txt",
+      "licenses/registry/NOTICE-react-remove-scroll-bar-2.3.8-package-json.txt",
+      "licenses/registry/aria-hidden-1.2.6-LICENSE-LICENSE.txt",
+      "licenses/registry/class-variance-authority-0.7.1-LICENSE-LICENSE.txt",
+      "licenses/registry/clsx-2.1.1-license-LICENSE.txt",
+      "licenses/registry/fontsource-geist-5.3.0-LICENSE-LICENSE.txt",
+      "licenses/registry/fontsource-inter-5.3.0-LICENSE-LICENSE.txt",
+      "licenses/registry/get-nonce-1.0.1-LICENSE-LICENSE.txt",
+      "licenses/registry/lucide-react-1.71.0-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-primitive-1.2.0-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-compose-refs-1.1.5-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-context-1.3.0-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-dialog-1.3.1-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-dismissable-layer-1.2.1-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-focus-guards-1.2.0-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-focus-scope-1.3.1-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-id-1.1.4-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-portal-1.2.0-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-presence-1.1.11-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-primitive-2.2.0-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-slot-1.5.0-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-use-callback-ref-1.1.5-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-use-controllable-state-1.3.0-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-use-effect-event-0.0.5-LICENSE-LICENSE.txt",
+      "licenses/registry/radix-ui-react-use-layout-effect-1.1.4-LICENSE-LICENSE.txt",
+      "licenses/registry/react-19.2.0-LICENSE-LICENSE.txt",
+      "licenses/registry/react-dom-19.2.0-LICENSE-LICENSE.txt",
+      "licenses/registry/react-remove-scroll-2.7.2-LICENSE-LICENSE.txt",
+      "licenses/registry/react-style-singleton-2.2.3-LICENSE-LICENSE.txt",
+      "licenses/registry/scheduler-0.27.0-LICENSE-LICENSE.txt",
+      "licenses/registry/tailwind-merge-3.7.0-LICENSE-md-LICENSE.txt",
+      "licenses/registry/tslib-2.9.1-LICENSE-txt-LICENSE.txt",
+      "licenses/registry/use-callback-ref-1.3.3-LICENSE-LICENSE.txt",
+      "licenses/registry/use-sidecar-1.1.3-LICENSE-LICENSE.txt",
+      "licenses/runtime/react-remove-scroll-bar-upstream-MIT.source.json",
+      "licenses/runtime/react-remove-scroll-bar-upstream-MIT.txt",
+      "licenses/tailwind-merge-LICENSE.txt",
+      "licenses/tailwindcss-LICENSE.txt",
+      "licenses/tailwindcss-vite-LICENSE.txt",
+      "licenses/tw-animate-css-LICENSE.txt",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Preserve the bundled notices. The comparison markers and revision example is original to Margin Delta."
+  }
+}

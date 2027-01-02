@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "recent-40ga8dy",
+  "title": "Artulo Letterplay",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "All Twenty-Six",
+    "audience": "Writers and type designers testing an alphabet",
+    "purpose": "Write a sentence containing every English letter and see which letters are missing as you type.",
+    "primaryAction": "Edit the draft until the alphabet is complete."
+  },
+  "design": {
+    "summary": "A cobalt alphabet fills a sheet of warm paper above a broad writing line. Edit the draft until it contains every letter.",
+    "composition": [
+      "Individual letters change from empty outlines into solid blue type. The editor sits beside a running tally and a list of letters still needed.",
+      "The host stacks a large left-aligned masthead over an inset preview and a single-line tools area. The catalog has alternating wide and narrow entries in four-item groups. The guide uses an indented chapter index."
+    ],
+    "typography": {
+      "body": "Allo sets the editor with gently rounded strokes.",
+      "display": "Large Allo capitals fill a two-line alphabet specimen."
+    },
+    "palette": {
+      "background": "#fbfaf5",
+      "surface": "#ffffff",
+      "ink": "#20241f",
+      "muted": "#51574e",
+      "rule": "#787b72",
+      "action": "#3158d7",
+      "action-ink": "#ffffff"
+    },
+    "materials": [
+      "Cream paper",
+      "Cobalt ink",
+      "Orange correction marks"
+    ],
+    "useCases": [
+      "Type specimens",
+      "Creative writing",
+      "Alphabet practice"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "All Twenty-Six | Pangram workshop"
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/AlloVariable.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original All Twenty-Six graphics, interaction, writing and website adapter",
+    "license": "MIT for the new work. Bundled fonts use OFL-1.1.",
+    "authored": [
+      "index.html",
+      "app.js",
+      "styles.css",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/recent-40ga8dy",
+        "license": "MIT",
+        "files": [
+          "original/tokens.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Reference declarations from styles.css preserved separately. The active sheet names the retained colours and accessible companion values."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/AlloVariable.woff2",
+        "author": "Josh Puckett and The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "assets/LICENSE.Allo.txt", "source": "recent-40ga8dy/assets/AlloVariable.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "assets/LICENSE.Allo.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Keep the included license and notices. All illustrations are original and embedded locally."
+  },
+  "files": [
+    "original/tokens.css",
+    "LICENSE",
+    "assets/LICENSE.Allo.txt",
+    "assets/AlloVariable.woff2",
+    "fonts.css",
+    "THIRD_PARTY_NOTICES.txt",
+    "index.html",
+    "styles.css",
+    "app.js",
+    "artulo.css",
+    "README.md",
+    "DESIGN.md"
+  ]
+}

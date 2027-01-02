@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-pacman",
+  "title": "Artulo Pacman",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Blackout Nine",
+    "audience": "Curious beginners learning to reason from circuit observations",
+    "purpose": "Infer a hidden binary circuit rule from recorded probes and test an unseen input",
+    "primaryAction": "Identify the rule and predict an unseen probe to record a supported diagnosis"
+  },
+  "design": {
+    "summary": "A black field bench separates a case selector, blue-framed evidence table and yellow diagnosis controls. Read recorded signals, infer a rule and predict an unseen output.",
+    "composition": [
+      "A three-column bench separates the case brief, recorded probes and native diagnosis form.",
+      "Circuit notes explain the three rules below the cabinet; narrow screens stack evidence before choices.",
+      "Artulo uses a short dark masthead with yellow navigation and a blue framed wall above its centered headline. The catalog is a grid of three equal bays. Docs places its index to the right, while the Playground holds controls on the left."
+    ],
+    "typography": {
+      "body": "Inter,Arial,sans-serif",
+      "display": "\"Press Start 2P\",\"Arial Black\",system-ui,sans-serif",
+      "mono": "\"Press Start 2P\",ui-monospace,monospace"
+    },
+    "palette": {
+      "paper": "#fff7d6",
+      "ink": "#050505",
+      "panel": "#ffffff",
+      "sub": "#50482d",
+      "rule": "#968543",
+      "action": "#17218a",
+      "on": "#ffffff"
+    },
+    "materials": [
+      "Black cabinet",
+      "Yellow signal lamps",
+      "Blue tracks"
+    ],
+    "useCases": [
+      "Introductory circuit reasoning",
+      "Evidence-based learning",
+      "Untimed logic exercises"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Blackout Nine | Circuit notebook"
+    }
+  ],
+  "files": [
+    "index.html",
+    "styles.css",
+    "script.js",
+    "artulo.css",
+    "README.md",
+    "DESIGN.md",
+    "NOTICE.txt",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.txt",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "original/tokens.css",
+    "fonts.css",
+    "task.test.cjs"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original Blackout Nine site and artwork",
+    "license": "MIT for new work, OFL-1.1 for Inter and original token terms in licenses/original/LICENSE",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt",
+      "task.test.cjs"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/draft-baseline-pacman",
+        "license": "Retained Open Design token terms in licenses/original/LICENSE. MIT for font declarations.",
+        "files": [
+          "original/tokens.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/original/LICENSE",
+          "NOTICE.txt"
+        ],
+        "note": "The retained original/tokens.css, fonts.css, Inter Latin font files, LICENSE, THIRD_PARTY_NOTICES.txt and licenses directory come from content/artulo/design-templates/draft-baseline-pacman. Keep the original catalog terms including sections 6 and 9 of licenses/original/LICENSE and the OFL in licenses/Inter-LICENSE.txt. Historical runtime notices describe the source preview."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Preserve the bundled notices. The circuit notebook, observations, inference task and feedback are original Blackout Nine work by Artulo contributors. Historical retained notices describe upstream source previews."
+  }
+}

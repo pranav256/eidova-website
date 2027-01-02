@@ -1,0 +1,47 @@
+/* Hallmark · Artulo Northline · Whorl Index */
+/* The ruler is part of the drawing, so the reading stays valid as the page scales. */
+:root { --background:#f5f5f2; --surface:#ffffff; --ink:#151719; --muted:#56606b; --rule:#728293; --action:#354f70; --action-ink:#ffffff; --face:Inter,Arial,sans-serif; --field:#d9e4ef; --shell:#c5bed6; --pencil:#25303a; --marker:#233f6e; --core:#eee8e1; }
+@media(prefers-color-scheme:dark) { :root { --background:#15191f; --surface:#212933; --ink:#e4ebf2; --muted:#b9c6d2; --rule:#8497ac; --action:#bbd5f0; --action-ink:#182c45; color-scheme:dark;  } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0; background:var(--background); color:var(--ink); font:1rem/1.5 var(--face) }
+h1,h2,p,figure { margin:0 }
+h1,h2 { line-height:1.08; text-wrap:balance; overflow-wrap:break-word; font-weight:600 }
+button,input,select { color:inherit; min-height:2.85rem; font:inherit }
+button,summary,select { cursor:pointer }
+button,select { background:var(--surface); border:.08rem solid var(--rule); padding:.55rem .9rem }
+button:disabled { background:var(--background); color:var(--muted); border-style:dashed; cursor:default }
+button:enabled:active { transform:translateY(.08rem) }
+button:enabled:hover,summary:hover { text-decoration:underline; text-underline-offset:.2em }
+a { color:inherit; text-underline-offset:.22em; display:inline-flex; align-items:center; min-height:2.85rem }
+:focus-visible { outline:.18rem solid var(--action); outline-offset:.18rem }
+svg { display:block; max-width:100% }
+[hidden] { display:none }
+body { padding:0 4%; max-width:93rem; margin:auto }
+header,figcaption { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:.75rem }
+header { border-bottom:.08rem solid var(--rule); padding:.75rem 0 }
+header b { font-size:1.85rem; letter-spacing:-.08em }
+main { display:grid; grid-template-columns:minmax(0,1.4fr) minmax(0,1fr); align-items:center; gap:2.4rem 7%; padding-block:2rem }
+figure { background:var(--field); color:var(--pencil); padding:.75rem 1rem; border-radius:.6rem }
+svg { width:100%; max-height:61vh; fill:var(--shell); stroke:var(--pencil); stroke-width:2 }
+.ribs,.core { fill:none; stroke-width:1.15 }
+.whorl { fill:var(--core); stroke-width:1.5 }
+.core { stroke-width:2 }
+.guide,.ends { stroke:var(--marker); stroke-width:3 }
+.guide { stroke-dasharray:6 6 }
+.ends { stroke-width:5 }
+.scale text { fill:var(--pencil); stroke:none; font-weight:600; font-size:1.4rem; text-anchor:middle }
+.away { display:none }
+figcaption { padding:.65rem .8rem .2rem; font-weight:600 }
+h1 { font:400 clamp(3rem,6vw,6.8rem)/.96 Georgia,serif; letter-spacing:-.068em }
+#intro { margin-top:1.3rem; font-size:1.24rem; max-width:30ch }
+.tip { margin:1rem 0 1.75rem; color:var(--muted); max-width:40ch }
+label { display:block; font-weight:600; margin-bottom:.55rem }
+.entry { display:grid; grid-template-columns:minmax(5rem,9rem) auto; gap:.75rem; justify-content:start }
+input { min-width:0; width:100%; padding:.5rem .8rem; font-size:1.3rem; background:var(--surface); border:.08rem solid var(--rule); border-radius:.4rem }
+button { background:var(--action); color:var(--action-ink); border-radius:.4rem }
+[role=status] { margin-top:1rem; min-height:3rem; max-width:36ch }
+aside { grid-column:1/-1; display:grid; grid-template-columns:1fr 3fr; gap:1rem; padding:1.3rem 0; border-block:.08rem solid var(--rule) }
+ol { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; padding:0; margin:0; list-style:none }
+li { font-variant-numeric:tabular-nums; padding-left:1rem; border-left:.08rem solid var(--rule) }
+@media(max-width:50rem) { main,aside,ol { grid-template-columns:minmax(0,1fr) } main { gap:1.5rem; padding-top:1rem } figure { padding:.15rem .1rem .6rem } svg { max-height:21rem } header { padding:.45rem 0 } #intro { margin-top:1rem } .tip { margin:.75rem 0 1rem } [role=status] { min-height:1.5rem } figcaption { padding-top:0 } }

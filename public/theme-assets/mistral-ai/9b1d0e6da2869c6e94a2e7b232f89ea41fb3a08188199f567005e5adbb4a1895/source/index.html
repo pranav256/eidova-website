@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sun Yard | Balcony planter planner</title>
+  <meta name="description" content="Plan balcony planter boxes, estimate soil and materials, and keep a practical shopping list for a sunny garden.">
+  <link rel="stylesheet" href="styles.css"><script defer src="script.js"></script>
+</head>
+<body id="top">
+  <header>
+    <a href="#top" class="logo"><svg viewBox="0 0 50 34" aria-hidden="true"><path d="M1 29H49M5 23A20 20 0 0 1 45 23Z" fill="currentColor" stroke="currentColor" stroke-width="3"/></svg>Sun Yard</a>
+    <nav aria-label="Garden"><a href="#planner">Plan a box</a><a href="#garden">Planting notes</a></nav>
+  </header>
+  <main>
+    <section class="billboard">
+      <h1>A garden by the metre</h1>
+      <p>For a balcony with an hour of morning sun or a whole afternoon of it. Choose a box and estimate your materials.</p>
+    </section>
+    <section id="planner" aria-label="Plan a box">
+      <figure>
+        <svg viewBox="0 0 720 460" role="img" aria-label="An orange slatted planter with herbs in the morning light">
+          <defs>
+            <g id="sprig" fill="#345134" stroke="#345134" stroke-width="4">
+              <path d="M0 0V-136M0 -83L-34 -112M0 -42L39 -80M0 -28L-56 -66" fill="none"/>
+              <path d="M0 -136Q-40 -177 0 -204Q35 -169 0 -136M-27 -106Q-84 -91 -87 -151Q-32 -153 -27 -106M28 -70Q19 -122 81 -118Q81 -68 28 -70M-37 -49Q-99 -33 -100 -97Q-43 -101 -37 -49"/>
+              <path d="M-5 -143L-2 -187M-36 -111L-76 -144M34 -77L70 -111M-49 -56L-90 -90" stroke="#ffc568" stroke-width="2"/>
+            </g>
+            <g id="flower"><path d="M0 0V-135" stroke="#345134" stroke-width="5"/><path d="M0 -132C-61 -100 -63 -167 -21 -159C-64 -202 17 -218 7 -169C36 -217 82 -150 30 -149C87 -114 23 -86 0 -132" fill="#fa520f"/><circle cy="-148" r="15" fill="#4e2c20"/></g>
+          </defs>
+          <rect width="720" height="460" fill="#ffdc87"/>
+          <circle cx="550" cy="120" r="94" fill="#fffaeb"/>
+          <path d="M0 230H720V460H0Z" fill="#ffc153"/>
+          <path d="M0 282H720M0 349H720M0 427H720M158 230L0 400M374 230L325 460M549 230L680 460" stroke="#efa243" fill="none" stroke-width="3"/>
+          <g id="box">
+            <path d="M158 354L540 345 707 389 350 446Z" fill="#db842b"/>
+            <path d="M107 233L239 191 616 229 484 288Z" fill="#6a391d" stroke="#fa520f" stroke-width="13"/>
+            <use href="#sprig" transform="translate(257 237) rotate(-20) scale(.83)"/>
+            <use href="#flower" transform="translate(300 232) rotate(6)"/>
+            <use href="#sprig" transform="translate(411 259) rotate(-8)"/>
+            <use href="#flower" transform="translate(476 253) rotate(22) scale(.68)"/>
+            <use href="#sprig" transform="translate(516 249) rotate(26) scale(.56)"/>
+            <path d="M102 229L484 274V407L102 355Z" fill="#fa520f"/>
+            <path d="M484 274L621 225V354L484 407Z" fill="#b63812"/>
+            <path d="M102 292L484 341 620 290" stroke="#6a391d" stroke-width="3" fill="none"/>
+            <path d="M120 248L120 343M465 294V390M605 249V341" stroke="#682719" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 43"/>
+          </g>
+        </svg>
+        <figcaption>Inside dimensions &nbsp; / &nbsp; <span id="size">60 × 25 × 20 cm</span></figcaption>
+      </figure>
+      <form aria-labelledby="planner-heading">
+        <h2 id="planner-heading">Plan a box</h2>
+        <fieldset><legend>Inside length</legend><div class="lengths">
+          <label><input type="radio" name="length" value="40">40 cm</label>
+          <label><input type="radio" name="length" value="60" checked>60 cm</label>
+          <label><input type="radio" name="length" value="80">80 cm</label>
+        </div></fieldset>
+        <div class="quantity"><label for="boxes">Number of boxes</label><select id="boxes"><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
+        <div class="estimate"><span>Estimated total</span><output id="cost" aria-live="polite">€45</output></div>
+        <p>Sample prices for boards, base kits and soil. Plants are extra.</p>
+        <div class="actions"><a href="#materials">View shopping list ↓</a><button type="button" id="reset-plan">Reset plan</button></div>
+      </form>
+    </section>
+    <section id="materials" aria-labelledby="list-heading">
+      <div><h2 id="list-heading">Shopping list</h2><p id="volume" role="status" aria-live="polite"></p></div>
+      <div>
+        <dl>
+          <div><dt id="sides"></dt><dd></dd></div>
+          <div><dt id="ends"></dt><dd></dd></div>
+          <div><dt id="bases"></dt><dd></dd></div>
+          <div><dt id="bags"></dt><dd></dd></div>
+        </dl>
+        <details><summary>How the estimate works</summary><p>Each box uses two rows of 10 cm boards around a base kit with corner posts. The four long boards cost €3, €4 or €5 each for 40, 60 or 80 cm. Each end board is €2 and a base kit is €9.</p><p>We calculate the full inside volume and combine all the boxes before rounding up to whole 20 litre bags at €6 each. The roots of your plants will take up some of that space.</p></details>
+      </div>
+    </section>
+    <section id="garden">
+      <h2>Planting notes</h2>
+      <article><h3>Morning shade</h3><p>Try parsley and chervil in the cooler part of the balcony. Pick the outer stems first so the centre can keep growing.</p></article>
+      <article><h3>Afternoon sun</h3><p>Give thyme the exposed end of a box. Check the soil below the surface before watering, especially after a windy day.</p></article>
+    </section>
+  </main>
+  <footer>Sun Yard &nbsp; / &nbsp; Balcony series <a href="#top">Back to the garden ↑</a></footer>
+</body>
+</html>

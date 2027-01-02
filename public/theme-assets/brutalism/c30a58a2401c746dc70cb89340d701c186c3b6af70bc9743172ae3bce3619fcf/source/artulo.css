@@ -1,0 +1,135 @@
+.site-theme-frame[data-site-theme='brutalism'] {
+  --site-background: #f5f1e8;
+  --site-surface: #fff;
+  --site-ink: #000;
+  --site-muted: #494640;
+  --site-rule: #000;
+  --site-action: #ffef5a;
+  --site-action-ink: #000;
+  --site-font: Arial, Helvetica, sans-serif;
+  --site-display: 'Arial Black', Impact, Arial, sans-serif;
+  --site-gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --site-section-gap: 3.5rem;
+  background: var(--site-background);
+  color: var(--site-ink);
+  border: 0;
+  color-scheme: light;
+}
+.site-theme-frame[data-site-theme='brutalism'][data-appearance='dark'] {
+  --site-background: #141414;
+  --site-surface: #242424;
+  --site-ink: #f5f1e8;
+  --site-muted: #d1ccc2;
+  --site-rule: #f5f1e8;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  .site-theme-frame[data-site-theme='brutalism'][data-appearance='system'] { --site-background: #141414; --site-surface: #242424; --site-ink: #f5f1e8; --site-muted: #d1ccc2; --site-rule: #f5f1e8; color-scheme: dark; }
+}
+.site-theme-frame[data-site-theme='brutalism'] ::selection { color: #000; background: #ffef5a; }
+.site-theme-frame[data-site-theme='brutalism'] :where(h1,h2,h3) { letter-spacing: -.025em; font-weight: 900; }
+.site-theme-frame[data-site-theme='brutalism'] :where(h1) { font-size: clamp(2.8rem, 5.5vw, 5.5rem); line-height: .98; max-width: 18ch; }
+.site-theme-frame[data-site-theme='brutalism'] :where(h2) { font-size: clamp(1.9rem, 3vw, 3rem); line-height: 1.03; }
+.site-theme-frame[data-site-theme='brutalism'] :where(button,input,select,textarea,.migration-link,.site-theme-button,.resource-card) { border-radius: 0; box-shadow: none; }
+.site-theme-frame[data-site-theme='brutalism'] :where(button,input,select,textarea) { border-color: var(--site-rule); }
+.site-theme-frame[data-site-theme='brutalism'] :where(input,select,textarea) { color: var(--site-ink); background: var(--site-surface); caret-color: var(--site-ink); }
+.site-theme-frame[data-site-theme='brutalism'] :where(input,textarea)::placeholder { color: var(--site-muted); }
+.site-theme-frame[data-site-theme='brutalism'] :where(a,button,input,select,textarea,summary):focus-visible { outline: .1875rem solid var(--site-ink); outline-offset: .25rem; box-shadow: 0 0 0 .4375rem #ffef5a; }
+.site-theme-frame[data-site-theme='brutalism'] .site-theme-header { background: #000; color: #fff; border-bottom: .1875rem solid var(--site-rule); padding-inline: var(--site-gutter); }
+.site-theme-frame[data-site-theme='brutalism'] .site-theme-header .site-theme-controls { color: #fff; }
+.site-theme-frame[data-site-theme='brutalism'] .site-theme-header :where(.site-theme-current,.site-theme-status) { color: #ddd; }
+.site-theme-frame[data-site-theme='brutalism'] .site-theme-header :where(.site-theme-current strong,.site-theme-appearance,.site-theme-share,.site-theme-catalog-link,.site-theme-error) { color: #fff; }
+.site-theme-frame[data-site-theme='brutalism'] .site-theme-header .site-theme-catalog-link:hover { color: var(--site-action); }
+.site-theme-frame[data-site-theme='brutalism'] .site-theme-header .site-theme-button:hover { color: var(--site-action-ink); background: var(--site-action); border-color: var(--site-action); }
+.site-theme-frame[data-site-theme='brutalism'] .site-theme-header :where(a,button,input,select,textarea,summary):focus-visible { outline-color: var(--site-action); box-shadow: none; }
+.site-theme-frame[data-site-theme='brutalism'] .site-theme-header > header { display: block; position: relative; padding: 0; background: transparent; border: 0; min-height: 0; max-width: none; }
+.site-theme-frame[data-site-theme='brutalism'] .header-inner { display: grid; grid-template-columns: minmax(9rem, 1fr) auto auto; align-items: center; gap: 2rem; min-height: 6.5rem; max-width: none; width: 100%; margin: 0; padding: 0; }
+.site-theme-frame[data-site-theme='brutalism'] .wordmark { font-family: var(--site-display); font-size: 2rem; font-weight: 900; text-transform: uppercase; letter-spacing: -.025em; color: #ffef5a; }
+.site-theme-frame[data-site-theme='brutalism'] .brand-emblem { display: none; }
+.site-theme-frame[data-site-theme='brutalism'] .site-theme-header nav { gap: 1.5rem; margin: 0; border: 0; padding: 0; justify-content: end; }
+.site-theme-frame[data-site-theme='brutalism'] .site-theme-header nav a { color: #fff; font-weight: 700; font-size: .875rem; }
+.site-theme-frame[data-site-theme='brutalism'] .site-theme-header nav a:hover { color: #ffef5a; }
+.site-theme-frame[data-site-theme='brutalism'] .site-theme-header nav a[aria-current='page'],.site-theme-frame[data-site-theme='brutalism'] .site-theme-header nav a[aria-current='page']:hover { color: var(--site-action-ink); background: var(--site-action); }
+.site-theme-frame[data-site-theme='brutalism']:not([data-appearance='dark']) .site-theme-header .mobile-menu nav a:not([aria-current='page']) { color: var(--site-ink); }
+.site-theme-frame[data-site-theme='brutalism'] .connect-link { display: inline-flex; min-height: 2.75rem; align-items: center; padding: .65rem 1rem; background: #ffef5a; color: #000; border: .125rem solid #ffef5a; font-weight: 700; }
+.site-theme-frame[data-site-theme='brutalism'] .site-theme-main { display: grid; grid-template-columns: repeat(12,minmax(0,1fr)); gap: 3rem; max-width: 100%; width: 100%; padding: 3rem var(--site-gutter) 4.5rem; }
+.site-theme-frame[data-site-theme='brutalism'] .site-theme-hero { grid-column: 1 / -1; padding: 0 0 3rem; border-bottom: .1875rem solid var(--site-rule); }
+.site-theme-frame[data-site-theme='brutalism'] .site-theme-primary { grid-column: 1 / 10; }
+.site-theme-frame[data-site-theme='brutalism'] .site-theme-secondary { grid-column: 10 / -1; border-top: .75rem solid var(--site-rule); padding-top: 1.5rem; }
+.site-theme-frame[data-site-theme='brutalism'] :where(.migration-link-primary,.site-theme-button[aria-pressed='true']) { background: #ffef5a; color: #000; border: .125rem solid #000; font-weight: 700; }
+.site-theme-frame[data-site-theme='brutalism'] .home-hero { min-height: 33rem; grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); gap: 3rem; padding: 0; background: transparent; overflow: visible; }
+.site-theme-frame[data-site-theme='brutalism'] .home-hero-copy { padding: 2rem 0; }
+.site-theme-frame[data-site-theme='brutalism'] .home-hero-copy > h1::after { content: ''; display: block; width: min(5.25em,100%); height: .13em; margin-top: .24em; background: #ffef5a; }
+.site-theme-frame[data-site-theme='brutalism'] .home-lead { color: var(--site-ink); max-width: 42ch; line-height: 1.5; }
+.site-theme-frame[data-site-theme='brutalism'] .theme-wall { position: relative; min-height: 31rem; margin: 0; border: .1875rem solid var(--site-rule); background: #ffef5a; overflow: hidden; }
+.site-theme-frame[data-site-theme='brutalism'] .theme-wall-mask { mask-image: none; -webkit-mask-image: none; }
+.site-theme-frame[data-site-theme='brutalism'] .theme-wall-stage { transform: rotate(-9deg); inset: -5% -20%; gap: 1rem; }
+.site-theme-frame[data-site-theme='brutalism'] .theme-wall-track { animation: none; gap: 1rem; }
+.site-theme-frame[data-site-theme='brutalism'] .theme-wall img { border: .125rem solid #000; border-radius: 0; box-shadow: none; }
+.site-theme-frame[data-site-theme='brutalism'] .home-stats { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,9rem),1fr)); gap: 0; border: .125rem solid var(--site-rule); padding: 0; margin: 0 0 3rem; }
+.site-theme-frame[data-site-theme='brutalism'] .home-stats > div { padding: 1rem; border-right: .125rem solid var(--site-rule); }
+.site-theme-frame[data-site-theme='brutalism'] .home-stats > div:last-child { border: 0; }
+.site-theme-frame[data-site-theme='brutalism'] .home-stats dd { font-family: var(--site-display); color: var(--site-ink); font-variant-numeric: tabular-nums; }
+.site-theme-frame[data-site-theme='brutalism'] .lsp-section-intro { display: block; margin-bottom: 2rem; }
+.site-theme-frame[data-site-theme='brutalism'] .lsp-section-intro > p { max-width: 45ch; margin-top: 1rem; }
+.site-theme-frame[data-site-theme='brutalism'] .lustre-editions { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 2rem; }
+.site-theme-frame[data-site-theme='brutalism'] .lustre-edition { display: flex; flex-direction: column; gap: 1rem; margin: 0; padding: 0 0 1.5rem; border-bottom: .125rem solid var(--site-rule); }
+.site-theme-frame[data-site-theme='brutalism'] .lsp-work-art { border-radius: 0; background: var(--site-surface); border: .125rem solid var(--site-rule); }
+.site-theme-frame[data-site-theme='brutalism'] .lustre-edition-copy { padding: 0; max-width: none; }
+.site-theme-frame[data-site-theme='brutalism'] .lustre-edition-copy h3 { color: var(--site-ink); }
+.site-theme-frame[data-site-theme='brutalism'] .lustre-index { display: block; padding: 0 0 2rem; background: none; }
+.site-theme-frame[data-site-theme='brutalism'] .lustre-index h2 { font-size: 2rem; }
+.site-theme-frame[data-site-theme='brutalism'] .lustre-index-links { margin-top: 1.5rem; }
+.site-theme-frame[data-site-theme='brutalism'] .lustre-index-links a { display: flex; align-items: start; padding-block: 1rem; border-bottom: .125rem solid var(--site-rule); }
+.site-theme-frame[data-site-theme='brutalism'] .lustre-connect { display: block; background: var(--site-surface); color: var(--site-ink); padding: 1.25rem; border: .125rem solid var(--site-rule); }
+.site-theme-frame[data-site-theme='brutalism'] .lustre-connect h2 { font-size: 1.75rem; }
+.site-theme-frame[data-site-theme='brutalism'] .lustre-connect > div { padding: 0; }
+.site-theme-frame[data-site-theme='brutalism'] .migration-setup { margin-top: 1.5rem; background: var(--site-background); padding: 1rem; border: .0625rem solid var(--site-rule); }
+.site-theme-frame[data-site-theme='brutalism'] .quick-start-clients > div { flex-wrap: wrap; }
+.site-theme-frame[data-site-theme='brutalism'] :where(.docs-heading,.docs-section-heading) { display: grid; grid-template-columns: 1.4fr 1fr; gap: 2rem; border: 0; }
+.site-theme-frame[data-site-theme='brutalism'][data-page='docs'] .site-theme-primary { grid-column: 1 / -1; }
+.site-theme-frame[data-site-theme='brutalism'] .docs-layout { display: grid; grid-template-columns: minmax(13rem,1fr) minmax(0,3fr); gap: 3rem; }
+.site-theme-frame[data-site-theme='brutalism'] .docs-navigation { background: #ffef5a; color: #000; border: .125rem solid #000; padding: 1rem; align-self: start; }
+.site-theme-frame[data-site-theme='brutalism'] .docs-navigation a { min-height: 2.75rem; border-color: #000; color: #000; }
+.site-theme-frame[data-site-theme='brutalism'] .docs-navigation :where(.site-eyebrow, a span) { color: #000; }
+.site-theme-frame[data-site-theme='brutalism'] :where(.docs-section,.docs-tool-list > li) { border-top: .125rem solid var(--site-rule); padding-top: 2rem; }
+.site-theme-frame[data-site-theme='brutalism'] .docs-content { max-width: 76ch; }
+.site-theme-frame[data-site-theme='brutalism'] :where(.docs-command,pre) { border-radius: 0; color: var(--site-ink); background: var(--site-surface); border: .0625rem solid var(--site-rule); }
+.site-theme-frame[data-site-theme='brutalism'] :where(.migration-filters,section[aria-label='Theme catalog'] > form) { padding: 1.5rem; border: .125rem solid var(--site-rule); background: var(--site-surface); border-radius: 0; }
+.site-theme-frame[data-site-theme='brutalism'] section[aria-label='Theme catalog'] > ul { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.25rem; }
+.site-theme-frame[data-site-theme='brutalism'] :where(section[aria-label='Theme catalog'] > ul > li,.resource-list > li) { border: .125rem solid var(--site-rule); border-radius: 0; background: var(--site-surface); color: var(--site-ink); box-shadow: none; }
+.site-theme-frame[data-site-theme='brutalism'] .site-theme-footer { grid-column: 1 / -1; color: #fff; background: #000; border-top: .1875rem solid var(--site-rule); padding-block: 3rem 1.5rem; }
+.site-theme-frame[data-site-theme='brutalism'] .site-theme-footer nav :where(h2, a) { color: #fff; }
+.site-theme-frame[data-site-theme='brutalism'] .site-theme-footer nav a:hover { color: var(--site-action); }
+.site-theme-frame[data-site-theme='brutalism'] .site-theme-footer > footer { max-width: none; padding: 0; margin: 0; background: transparent; color: inherit; }
+.site-theme-frame[data-site-theme='brutalism'] .footer-top { display: grid; grid-template-columns: minmax(0,2fr) repeat(3,minmax(0,1fr)); gap: 2rem; }
+.site-theme-frame[data-site-theme='brutalism'] .footer-statement { font-family: var(--site-display); color: #ffef5a; font-weight: 900; font-size: 2.25rem; line-height: 1.05; max-width: 18ch; }
+.site-theme-frame[data-site-theme='brutalism'] .footer-meta { border-top: .0625rem solid #777; margin-top: 2rem; padding-top: 1rem; color: #ddd; }
+.site-theme-frame[data-site-theme='brutalism'] .footer-meta a,
+.site-theme-frame[data-site-theme='brutalism'] .footer-meta a:visited { color: #fff; }
+.site-theme-frame[data-site-theme='brutalism'] .footer-meta a:hover { color: #ffef5a; }
+.site-theme-frame[data-site-theme='brutalism'] .site-theme-footer a:focus-visible { outline-color: #ffef5a; box-shadow: none; }
+@media (max-width: 68.75rem) { .site-theme-frame[data-site-theme='brutalism'] .header-inner { grid-template-columns: auto 1fr; gap: 1rem; }.site-theme-frame[data-site-theme='brutalism'] .header-actions { grid-column: 2; justify-self: end; }.site-theme-frame[data-site-theme='brutalism'] .site-theme-main { gap: 2rem; }.site-theme-frame[data-site-theme='brutalism'] .site-theme-primary { grid-column: 1 / -1; }.site-theme-frame[data-site-theme='brutalism'] .site-theme-secondary { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }.site-theme-frame[data-site-theme='brutalism'] .docs-layout { grid-template-columns: 13rem minmax(0,1fr); gap: 2rem; } }
+@media (max-width: 47.5rem) { .site-theme-frame[data-site-theme='brutalism'] .header-inner { display: flex; flex-wrap: wrap; min-height: 5rem; padding-block: 1rem; }@media (max-width: 42.5rem) { .site-theme-frame[data-site-theme='brutalism'] .desktop-navigation { display: none; } }.site-theme-frame[data-site-theme='brutalism'] .header-actions { margin-left: auto; }.site-theme-frame[data-site-theme='brutalism'] .mobile-menu { color: #fff; width: 100%; }.site-theme-frame[data-site-theme='brutalism'] .site-theme-main { display: block; padding-top: 1.5rem; }.site-theme-frame[data-site-theme='brutalism'] .site-theme-primary { margin-top: 2rem; }.site-theme-frame[data-site-theme='brutalism'] .site-theme-secondary { display: block; margin-top: 3rem; }.site-theme-frame[data-site-theme='brutalism'] .home-hero { display: grid; grid-template-columns: 1fr; gap: 1rem; min-height: 0; }.site-theme-frame[data-site-theme='brutalism'] .theme-wall { min-height: 20rem; }.site-theme-frame[data-site-theme='brutalism'] .lustre-editions { grid-template-columns: 1fr; }.site-theme-frame[data-site-theme='brutalism'] .lustre-connect { margin-top: 2rem; }.site-theme-frame[data-site-theme='brutalism'] :where(.docs-heading,.docs-section-heading) { display: block; }.site-theme-frame[data-site-theme='brutalism'] .docs-layout,.site-theme-frame[data-site-theme='brutalism'] .footer-top { grid-template-columns: minmax(0,1fr); gap: 0; }.site-theme-frame[data-site-theme='brutalism'] .docs-navigation { position: static; margin-bottom: 2rem; }.site-theme-frame[data-site-theme='brutalism'] section[aria-label='Theme catalog'] > ul { grid-template-columns: minmax(0,1fr); }.site-theme-frame[data-site-theme='brutalism'] .footer-top > * { margin-bottom: 2rem; } }
+@media (prefers-reduced-motion: reduce) { .site-theme-frame[data-site-theme='brutalism'] *, .site-theme-frame[data-site-theme='brutalism'] *::before, .site-theme-frame[data-site-theme='brutalism'] *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+
+/* Keep the setup rail readable when the document font grows independently of the viewport. */
+.site-theme-frame[data-site-theme='brutalism'] { container: brutalism-layout / inline-size; }
+.site-theme-frame[data-site-theme='brutalism'] .site-theme-main { grid-template-columns: minmax(0, 2fr) minmax(22rem, 1fr); }
+.site-theme-frame[data-site-theme='brutalism'] .site-theme-primary { grid-column: 1; }
+.site-theme-frame[data-site-theme='brutalism'] .site-theme-secondary { grid-column: 2; }
+@container brutalism-layout (max-width: 70em) {
+  .site-theme-frame[data-site-theme='brutalism'] .site-theme-main { grid-template-columns: minmax(0, 1fr); }
+  .site-theme-frame[data-site-theme='brutalism'] .site-theme-primary,
+  .site-theme-frame[data-site-theme='brutalism'] .site-theme-secondary { grid-column: 1 / -1; }
+  .site-theme-frame[data-site-theme='brutalism'] .site-theme-secondary { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 2rem; }
+}
+@container brutalism-layout (max-width: 20rem) {
+  .site-theme-frame[data-site-theme='brutalism'] .lustre-connect,
+  .site-theme-frame[data-site-theme='brutalism'] .migration-setup { padding-inline: .375rem; }
+}
+
+@media (max-width: 36rem) {
+  .site-theme-frame[data-site-theme='brutalism'][data-page='home'] .home-hero-copy { container-type: inline-size; }
+  .site-theme-frame[data-site-theme='brutalism'][data-page='home'] .home-hero-copy > h1 { font-size: clamp(1.4rem, 20cqi, 2.8rem); line-height: 1.24; }
+}

@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-letter-pavilion",
+  "title": "Artulo Letter Pavilion",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Frontage",
+    "audience": "Teachers and families assembling a paper high street",
+    "purpose": "Personalise and print the facade of a neighbourhood shop",
+    "primaryAction": "Fit a name to a painted fascia and print the proof"
+  },
+  "design": {
+    "summary": "A hand-drawn shop fills the width of the workshop. Cream tiles, striped canvas and a changeable sign introduce letter spacing through a physical paper project.",
+    "composition": [
+      "The roof, fascia, fruit and pavement belong to one continuous vector drawing. Three controls below set its name, paint and tracking.",
+      "A three-step hanging guide turns individual printouts into a paper street. The print stylesheet isolates the whole building.",
+      "Artulo uses an arched heading, divided navigation, an amber count band and a pair of lower directories. Documentation reads as a centred column."
+    ],
+    "typography": {
+      "body": "Local Inter Latin regular with a sans-serif fallback",
+      "display": "Inter semibold fitted to the sign using its measured text width"
+    },
+    "palette": {
+      "Parchment": "#f2efe5",
+      "Lagoon": "#007e91",
+      "Apricot": "#f4a72f",
+      "Glass": "#b9e8e7",
+      "Charcoal": "#20241f"
+    },
+    "materials": [
+      "Outlined tiles and glass use the same geometry at every print size.",
+      "A paper edge underlines the host masthead."
+    ],
+    "useCases": [
+      "Classroom print activities",
+      "Community design workshops",
+      "Small shop sign proofs"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Frontage | Neighbourhood sign workshop"
+    }
+  ],
+  "files": [
+    "index.html",
+    "artulo.css",
+    "SETUP.md",
+    "DESIGN.md",
+    "LICENSE.txt",
+    "inter-400.woff2",
+    "inter-600.woff2",
+    "REFERENCE.txt",
+    "APACHE.txt",
+    "FONT.txt"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": [
+      "inter-400.woff2",
+      "inter-600.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted shop illustration, workshop and adapter",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "artulo.css",
+      "SETUP.md",
+      "DESIGN.md",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/draft-letter-pavilion/licenses/original/LICENSE",
+        "license": "Apache-2.0",
+        "files": [
+          "APACHE.txt"
+        ],
+        "notices": [
+          "APACHE.txt"
+        ],
+        "note": "Reference license retained separately. No original component implementation is shipped."
+      },
+      {
+        "source": "design://artulo/design-templates/draft-letter-pavilion",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "REFERENCE.txt"
+        ],
+        "note": "Letter Pavilion authored preview palette and Inter reading face. Only design characteristics inform this original site. The catalog identifies the reference as MIT."
+      },
+      {
+        "source": "Inter",
+        "license": "OFL-1.1",
+        "files": [
+          "inter-400.woff2",
+          "inter-600.woff2"
+        ],
+        "notices": [
+          "FONT.txt"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "inter-400.woff2",
+        "author": "Inter project authors",
+        "license": "OFL-1.1",
+        "source": "Bundled Inter Latin subset from draft-letter-pavilion",
+        "notice": "FONT.txt"
+      },
+      {
+        "path": "inter-600.woff2",
+        "author": "Inter project authors",
+        "license": "OFL-1.1",
+        "source": "Bundled Inter Latin subset from draft-letter-pavilion",
+        "notice": "FONT.txt"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "REFERENCE.txt",
+      "APACHE.txt",
+      "FONT.txt"
+    ],
+    "redistributionNotes": "Original Frontage website and Artulo presentation released under MIT. Preserve LICENSE.txt, REFERENCE.txt, APACHE.txt, FONT.txt when redistributing. No upstream demo code or imagery is included."
+  }
+}

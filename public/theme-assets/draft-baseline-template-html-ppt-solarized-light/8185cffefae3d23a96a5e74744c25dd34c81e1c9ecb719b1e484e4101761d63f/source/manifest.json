@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-template-html-ppt-solarized-light",
+  "title": "Artulo Solarized Light",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Leaflight",
+    "audience": "Printmaking students and botanical stationery collectors",
+    "purpose": "Arrange fern fronds and wild carrot heads on a digital cyanotype and sign the finished sheet.",
+    "primaryAction": "Choose a specimen and wash, then download a signed SVG print."
+  },
+  "design": {
+    "summary": "A cream work surface surrounds a white mount. Pale botanical silhouettes and fine grain show through a tilted sheet of indigo, lagoon or berry ink.",
+    "composition": ["A small solar mark and two section links", "An upright inscription form beside a tilted botanical print", "Two field notes under a ruled edge", "A five-item catalog sequence with a double-width leading image on Artulo"],
+    "typography": {"body": "Inter, Noto Sans SC, sans-serif", "display": "Inter Medium for headings and Georgia italic for plate labels"},
+    "palette": {"background": "#fdf6e3", "surface": "#ffffff", "foreground": "#073642", "secondaryText": "#586e75", "accent": "#268bd2", "accentText": "#000000", "lagoon": "#2aa198", "berry": "#d33682", "border": "rgba(88,110,117,.4)"},
+    "materials": ["Cream stock", "Grained ink wash", "White photo mount", "Rounded specimen labels"],
+    "useCases": ["Botanical archives", "Print customization", "Artist editions", "Workshop teaching materials"]
+  },
+  "entrypoint": "index.html",
+  "pages": [{"path": "index.html", "title": "Leaflight | Make a botanical sun print"}],
+  "files": [
+    "index.html", "studio.css", "print.js", "original/tokens.css", "fonts.css", "artulo.css", "README.md", "DESIGN.md", "NOTICE.txt", "LICENSE.txt",
+    "component-sources.json", "catalog-themes.json", "THIRD_PARTY_NOTICES.txt", "licenses/Template-MIT.txt", "licenses/original/LICENSE", "licenses/original/design-templates/html-ppt/LICENSE",
+    "licenses/Inter-LICENSE.txt", "licenses/lucide-react-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/react-dom-LICENSE.txt",
+    "assets/inter-latin-400-normal.woff2", "assets/inter-latin-500-normal.woff2", "assets/inter-latin-600-normal.woff2"
+  ],
+  "siteTheme": {"layout": "editorial", "css": "artulo.css", "fonts": ["assets/inter-latin-400-normal.woff2", "assets/inter-latin-500-normal.woff2", "assets/inter-latin-600-normal.woff2"]},
+  "documentation": {"setup": "README.md", "design": "DESIGN.md"},
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)", "license": "MIT",
+    "authored": ["index.html", "studio.css", "print.js", "artulo.css", "README.md", "DESIGN.md", "NOTICE.txt", "LICENSE.txt"],
+    "upstream": [
+      {"source": "design://artulo/design-templates/html-ppt/files/assets/themes/solarized-light.css", "license": "MIT", "files": ["original/tokens.css"], "notices": ["licenses/original/design-templates/html-ppt/LICENSE"]},
+      {"source": "design://artulo/design-templates/draft-baseline-template-html-ppt-solarized-light", "license": "MIT", "files": ["component-sources.json", "catalog-themes.json", "fonts.css"], "notices": ["licenses/Template-MIT.txt", "THIRD_PARTY_NOTICES.txt"]},
+      {"source": "Open Design catalog", "license": "Supplied Apache-2.0 terms with modified sections 6 and 9", "files": [], "notices": ["licenses/original/LICENSE"]}
+    ],
+    "assets": [
+      {"path": "assets/inter-latin-400-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "notice": "licenses/Inter-LICENSE.txt", "source": "https://github.com/rsms/inter"},
+      {"path": "assets/inter-latin-500-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "notice": "licenses/Inter-LICENSE.txt", "source": "https://github.com/rsms/inter"},
+      {"path": "assets/inter-latin-600-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "notice": "licenses/Inter-LICENSE.txt", "source": "https://github.com/rsms/inter"}
+    ],
+    "retainedNotices": ["LICENSE.txt", "NOTICE.txt", "THIRD_PARTY_NOTICES.txt", "licenses/Template-MIT.txt", "licenses/original/LICENSE", "licenses/original/design-templates/html-ppt/LICENSE", "licenses/Inter-LICENSE.txt", "licenses/lucide-react-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/react-dom-LICENSE.txt"],
+    "redistributionNotes": "Keep the supplied Solarized Light, catalog and Inter terms with the studio. The original botanical drawings are included in the MIT work."
+  }
+}

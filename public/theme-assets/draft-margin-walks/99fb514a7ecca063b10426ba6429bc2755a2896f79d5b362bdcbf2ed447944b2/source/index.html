@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Footfall Fieldbook · Measure your step</title>
+  <meta name="description" content="Calibrate step length on a measured course, then estimate the distance of a longer walk.">
+  <link rel="stylesheet" href="pace.css">
+  <script defer src="pace.js"></script>
+</head>
+<body>
+<main><header><p>Outdoor maths / 05</p><h1>Footfall Fieldbook</h1><p>Measure a walk with your own steps.</p>
+<svg viewBox="0 0 390 430" role="img" aria-label="A winding twenty metre path between two marker posts">
+<rect width="390" height="430" fill="#d5e2cd"/>
+<g fill="none" stroke="#98b093" stroke-width="1.4"><path transform="translate(0 0)" d="M-25 32Q76 -35 166 19T421 -14"/><path transform="translate(0 29)" d="M-25 32Q76 -35 166 19T421 -14"/><path transform="translate(0 58)" d="M-25 32Q76 -35 166 19T421 -14"/><path transform="translate(0 87)" d="M-25 32Q76 -35 166 19T421 -14"/><path transform="translate(0 116)" d="M-25 32Q76 -35 166 19T421 -14"/><path transform="translate(0 145)" d="M-25 32Q76 -35 166 19T421 -14"/><path transform="translate(0 174)" d="M-25 32Q76 -35 166 19T421 -14"/><path transform="translate(0 203)" d="M-25 32Q76 -35 166 19T421 -14"/><path transform="translate(0 232)" d="M-25 32Q76 -35 166 19T421 -14"/><path transform="translate(0 261)" d="M-25 32Q76 -35 166 19T421 -14"/><path transform="translate(0 290)" d="M-25 32Q76 -35 166 19T421 -14"/><path transform="translate(0 319)" d="M-25 32Q76 -35 166 19T421 -14"/></g>
+<path id="walk" d="M69 361C83 220 320 362 271 225S76 149 158 62" fill="none" stroke="#faf7ed" stroke-width="29"/>
+<path d="M69 361C83 220 320 362 271 225S76 149 158 62" fill="none" stroke="#375b4b" stroke-width="5" stroke-dasharray="5 12"/>
+<g fill="#25362f"><circle cx="69" cy="361" r="12"/><circle cx="158" cy="62" r="12"/><text x="98" y="373" font-size="27">0 m</text><text x="188" y="72" font-size="27">20 m</text></g>
+<g fill="#375b4b"><path transform="translate(55 103)" d="M0 -29L-14 4L-7 3L-18 21H18L7 3L14 4Z"/><path transform="translate(87 120)" d="M0 -29L-14 4L-7 3L-18 21H18L7 3L14 4Z"/><path transform="translate(51 165)" d="M0 -29L-14 4L-7 3L-18 21H18L7 3L14 4Z"/><path transform="translate(333 333)" d="M0 -29L-14 4L-7 3L-18 21H18L7 3L14 4Z"/><path transform="translate(314 379)" d="M0 -29L-14 4L-7 3L-18 21H18L7 3L14 4Z"/><path transform="translate(335 120)" d="M0 -29L-14 4L-7 3L-18 21H18L7 3L14 4Z"/></g></svg></header>
+<div><section><h2>1. Walk 20 metres</h2><p>Count every step, left and right. Repeat up to five times.</p>
+<form><label for="trial">Steps on this crossing</label><div class="row"><input id="trial" type="number" required min="1" max="500" value="25"><button>Add crossing</button></div></form>
+<ol aria-label="Measured crossings"></ol><p id="length" role="status">Add a crossing to get your step length.</p></section>
+<section><h2>2. Estimate a walk</h2><label for="count">Steps on the longer walk</label><input type="number" id="count" min="0" max="1000000" required value="1200"><output></output></section></div></main>
+</body>
+</html>

@@ -1,0 +1,49 @@
+.site-theme-frame[data-site-theme='tv-style'] {
+  --site-background:oklch(.14 0 0); --site-surface:oklch(.2 0 0); --site-ink:oklch(.985 0 0); --site-muted:oklch(.74 0 0); --site-rule:oklch(.39 0 0);
+  --site-action:oklch(.87 .17 95); --site-action-ink:oklch(.14 0 0); --site-font:"Helvetica Neue",Helvetica,Arial,sans-serif; --site-display:var(--site-font);
+  --site-section-gap:1rem; --cue-mark:oklch(.78 .16 220); --cue-track:oklch(.24 0 0); --cue-gap:.3rem;
+}
+.site-theme-frame[data-site-theme='tv-style'][data-appearance='light'] {
+  --site-background:#edece5; --site-surface:#fffef8; --site-ink:#121212; --site-muted:#474741; --site-rule:#89877d; --site-action:#614507; --site-action-ink:#fffef8; --cue-mark:#00607e; --cue-track:#d8d7cc;
+}
+@media(prefers-color-scheme:light) {
+  .site-theme-frame[data-site-theme='tv-style'][data-appearance='system'] {
+    --site-background:#edece5; --site-surface:#fffef8; --site-ink:#121212; --site-muted:#474741; --site-rule:#89877d; --site-action:#614507; --site-action-ink:#fffef8; --cue-mark:#00607e; --cue-track:#d8d7cc;
+  }
+}
+.site-theme-frame[data-site-theme='tv-style'] .site-theme-header { position:relative; z-index:3; background:var(--site-surface); border-bottom:var(--cue-gap) solid var(--site-background) }
+.site-theme-frame[data-site-theme='tv-style'] .site-theme-header > header { position:relative; top:auto; border:0; background:var(--site-surface) }
+.site-theme-frame[data-site-theme='tv-style'] .header-inner { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem }
+.site-theme-frame[data-site-theme='tv-style'] .desktop-navigation { gap:var(--cue-gap) }
+.site-theme-frame[data-site-theme='tv-style'] .desktop-navigation a { padding:.8rem 1rem; background:var(--cue-track); border-radius:.1875rem }
+.site-theme-frame[data-site-theme='tv-style'] .desktop-navigation a[aria-current='page'] { background:var(--site-action); color:var(--site-action-ink) }
+.site-theme-frame[data-site-theme='tv-style'] .site-theme-controls { display:flex; flex-wrap:wrap; gap:1rem; align-items:center; padding:.9rem 1.25rem; background:var(--cue-track) }
+.site-theme-frame[data-site-theme='tv-style'] .site-theme-main { display:grid; grid-template-columns:minmax(0,1fr); align-items:start; gap:var(--cue-gap); max-width:100rem; font-variant-numeric:tabular-nums }
+.site-theme-frame[data-site-theme='tv-style'] .site-theme-main > :is(.site-theme-primary,.site-theme-hero,.site-theme-secondary) { grid-area:auto/1/auto/-1; min-width:0; border-radius:.1875rem; border:0; padding:clamp(1rem,2.4vw,2.25rem); background:var(--site-surface) }
+.site-theme-frame[data-site-theme='tv-style'] .site-theme-main > .site-theme-secondary { box-shadow:inset .25rem 0 var(--cue-mark); background:var(--cue-track) }
+.site-theme-frame[data-site-theme='tv-style'] h1 { max-width:19ch; font-size:clamp(2.4rem,6vw,6rem); color:var(--site-action); font-weight:700; letter-spacing:-.055em; line-height:1; overflow-wrap:anywhere }
+.site-theme-frame[data-site-theme='tv-style'] :is(.home-hero,.docs-layout,.migration-playground,.footer-top) { display:grid; grid-template-columns:minmax(0,1fr); gap:1.5rem; align-items:start }
+.site-theme-frame[data-site-theme='tv-style'] .home-hero { min-height:0; padding:0; align-items:center }
+.site-theme-frame[data-site-theme='tv-style'] .home-hero-copy { text-align:left; margin:0 }
+.site-theme-frame[data-site-theme='tv-style'] :is(.theme-wall,.docs-navigation,.migration-setup,.migration-playground-chooser) { padding:1rem; border-radius:.1875rem; min-width:0; background:var(--cue-track) }
+.site-theme-frame[data-site-theme='tv-style'] :is(.resource-list,[aria-label='Theme catalog']>ul) { display:grid; grid-template-columns:minmax(0,1fr); gap:var(--cue-gap); counter-reset:cue }
+.site-theme-frame[data-site-theme='tv-style'] .resource-list > li { grid-template-columns:minmax(0,1fr); align-content:start; min-width:0 }
+.site-theme-frame[data-site-theme='tv-style'] .resource-list > li > .resource-links { justify-content:flex-start; max-width:none }
+.site-theme-frame[data-site-theme='tv-style'] [aria-label='Theme catalog']>ul>li { display:grid; grid-template-columns:minmax(0,1fr); align-content:start; gap:1rem; counter-increment:cue; min-width:0; background:var(--cue-track); padding:1rem; border:0; border-radius:.1875rem }
+.site-theme-frame[data-site-theme='tv-style'] [aria-label='Theme catalog']>ul>li::before { content:counter(cue,decimal-leading-zero); color:var(--cue-mark); font-size:1.25rem; font-weight:bold }
+.site-theme-frame[data-site-theme='tv-style'] .docs-section { padding-block:1.5rem; border-top:.125rem solid var(--site-rule) }
+.site-theme-frame[data-site-theme='tv-style'] .site-theme-footer { margin-top:2rem; background:var(--site-surface); border-top:.22rem solid var(--site-action); padding-block:2rem }
+.site-theme-frame[data-site-theme='tv-style'] .footer-meta { background:var(--cue-track); padding:1rem }
+@media(min-width:58rem) {
+  .site-theme-frame[data-site-theme='tv-style'] :is(.home-hero,.migration-playground) { grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) }
+  .site-theme-frame[data-site-theme='tv-style'] .docs-layout { grid-template-columns:minmax(13rem,1fr) minmax(0,3fr) }
+  .site-theme-frame[data-site-theme='tv-style'] :is(.resource-list,[aria-label='Theme catalog']>ul) { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .site-theme-frame[data-site-theme='tv-style'] [aria-label='Theme catalog']>ul>li { grid-template-columns:2.5rem minmax(0,1fr) }
+  .site-theme-frame[data-site-theme='tv-style'] [aria-label='Theme catalog']>ul>li > * { grid-column:2 }
+  .site-theme-frame[data-site-theme='tv-style'] .footer-top { grid-template-columns:repeat(auto-fit,minmax(12rem,1fr)) }
+}
+@media(min-width:74rem) {
+  .site-theme-frame[data-site-theme='tv-style'] .site-theme-main:has(.site-theme-secondary) { grid-template-columns:minmax(0,1fr) minmax(17rem,24%) }
+  .site-theme-frame[data-site-theme='tv-style'] .site-theme-main:has(.site-theme-secondary) > :is(.site-theme-hero,.site-theme-primary) { grid-column:1 }
+  .site-theme-frame[data-site-theme='tv-style'] .site-theme-main > .site-theme-secondary { grid-column:2; grid-row:1/span 2; align-self:stretch }
+}

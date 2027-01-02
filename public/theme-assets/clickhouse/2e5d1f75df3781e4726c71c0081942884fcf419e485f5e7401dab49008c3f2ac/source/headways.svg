@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 0 620 214" role="img" aria-labelledby="title desc">
+  <title id="title">Departure spacing on two fictional schedules</title>
+  <desc id="desc">From 08:00 to 09:00, each dot marks a bus. The first schedule has an 18-minute gap from 08:16 to 08:34. The second has a bus every ten minutes.</desc>
+  <defs>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(36)">
+      <path d="M0 0V6" stroke="#faff69" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="214" fill="#141414"/>
+  <path d="M0 14V185M100 14V185M200 14V185M300 14V185M400 14V185M500 14V185M600 14V185" stroke="#606060" stroke-dasharray="3 5"/>
+  <style>
+    @media (max-width: 470px) {
+      text { font-size: 31px }
+      .minor { display: none }
+    }
+  </style>
+  <g font-family="Consolas,monospace" font-size="23" fill="#fff">
+    <text x="1" y="30">Uneven</text><text x="1" y="122">Even</text>
+    <text x="250" y="30" fill="#faff69" text-anchor="middle">18 min</text>
+    <g text-anchor="middle" fill="#d8d8d8">
+      <text x="0" y="206" text-anchor="start">08:00</text><text class="minor" x="100" y="206">:10</text><text x="200" y="206">:20</text><text class="minor" x="300" y="206">:30</text><text x="400" y="206">:40</text><text class="minor" x="500" y="206">:50</text><text x="600" y="206" text-anchor="end">09:00</text>
+    </g>
+  </g>
+  <path d="M0 64H600M0 156H600" stroke="#a0a0a0" stroke-width="3"/>
+  <rect x="160" y="44" width="180" height="40" fill="url(#hatch)"/>
+  <path d="M160 64H340" stroke="#faff69" stroke-width="4"/>
+  <g fill="#fff" stroke="#141414" stroke-width="3">
+    <circle cx="0" cy="64" r="9"/><circle cx="80" cy="64" r="9"/><circle cx="160" cy="64" r="9" fill="#faff69"/><circle cx="340" cy="64" r="9" fill="#faff69"/><circle cx="420" cy="64" r="9"/><circle cx="500" cy="64" r="9"/><circle cx="600" cy="64" r="9"/>
+    <circle cx="0" cy="156" r="9"/><circle cx="100" cy="156" r="9"/><circle cx="200" cy="156" r="9"/><circle cx="300" cy="156" r="9"/><circle cx="400" cy="156" r="9"/><circle cx="500" cy="156" r="9"/><circle cx="600" cy="156" r="9"/>
+  </g>
+</svg>

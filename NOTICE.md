@@ -1,6 +1,6 @@
 # Notices and Licenses
 
-Eidova Website is licensed under the MIT License. Copyright (c) 2026 Eidova contributors.
+Artulo Website is licensed under the MIT License. Copyright (c) 2026 Eidova contributors.
 
 The website theme/components and three representative specimen kits derive from the MIT-licensed component registry, Copyright (c) 2026 Marvin Kaunda. The full notice is retained in [licenses/registry-MIT.txt](public/licenses/registry-MIT.txt).
 

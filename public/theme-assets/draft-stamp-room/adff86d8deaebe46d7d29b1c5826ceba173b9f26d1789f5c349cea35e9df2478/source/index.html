@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="stamp-room">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cape Finch Post | A card from the cape</title>
+  <meta name="description" content="Choose a coastal stamp, write a note and turn over an illustrated postcard from the fictional island of Cape Finch.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="theme-lab/kit/stamp-room.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+  <header><a href="#top" class="wordmark"><svg width="47" height="38" aria-hidden="true" viewBox="0 0 47 38" stroke="currentColor" stroke-width="2.6" fill="none"><circle cx="18" cy="19" r="16"/><path d="M9 12h18v14H9zM9 12l9 8 9-8M29 12q6 3 17 0M29 19q6 3 17 0M29 26q6 3 17 0"/></svg>Cape Finch Post</a>
+    <nav aria-label="Island post office"><a href="#desk">Write a card</a><a href="#stories">Stamp stories</a></nav></header>
+  <main>
+    <section id="desk" aria-labelledby="card-title">
+      <div class="intro"><p>Island post office</p><h1 id="card-title">A card from the cape</h1></div>
+      <div class="counter">
+        <article id="front" aria-label="Picture side">
+          <svg viewBox="0 0 720 448" role="img" aria-labelledby="picture"><title id="picture">Striped lighthouse on a grassy cliff above two sailboats at sunset</title>
+            <defs>
+              <pattern id="sea" width="124" height="23" patternUnits="userSpaceOnUse" stroke="#f8f5ec" stroke-width="2"><path d="M0 5h25m14 0h54M18 16h54m34 0h18"/></pattern>
+              <path id="gull" d="M0 0Q14-3 25 8Q39-6 53-4Q39 2 25 17Q11 3 0 0"/>
+              <g id="sail"><path d="M0 0h72l-13 13H14Z" fill="#233e4b"/><path d="M39-86V-6H3ZM45-69 67-6H45Z" fill="#fff5d8"/></g>
+            </defs>
+            <path fill="#b5d1d8" d="M0 0h720v448H0z"/><circle cx="510" cy="199" r="114" fill="#df7850"/>
+            <path fill="#f8f5ec" d="M0 122h163q-20-25-49-20-46-62-99 0H0Zm720-67H487q29-18 61-14 58-45 108-3l64-6ZM360 188h190l-52-5-14-10-43 5-39-1Z"/>
+            <g fill="#233e4b"><use href="#gull" x="340" y="94"/><use href="#gull" transform="translate(399 58) scale(.7)"/><use href="#gull" transform="translate(453 87) scale(.42)"/></g>
+            <path d="M0 265h720v183H0z" fill="#385d76"/><path d="M0 278h720v170H0z" fill="url(#sea)" opacity=".48"/>
+            <path fill="#e7d08d" d="M430 272h160l-17 6H448Zm30 18h118l-35 5h-67Zm9 18h68l-16 5h-45Zm23 19h45l-28 4Z"/>
+            <use href="#sail" transform="translate(548 362) scale(1.05)"/><use href="#sail" transform="translate(657 308) scale(.45)"/>
+            <path d="M0 191 118 231 291 236 372 268 412 339 330 334 257 377 141 414 0 448Z" fill="#293f45"/>
+            <path fill="#536c58" d="M0 168 92 201 187 215 280 214 376 260 302 272 161 243 94 283 0 270Z"/>
+            <path fill="#aec3a6" d="M0 194 93 216 226 219 340 251 140 239 0 250Z"/>
+            <path d="M46 369 106 294 178 277 107 350ZM231 298 330 281 347 303 283 316 224 353Z" fill="#4c6867"/>
+            <path d="M156 224 177 83H231L249 229Z" fill="#fff5d8"/>
+            <path d="M170 129h67l4 34h-76Zm-11 73h87l3 27-93-5Z" fill="#a34332"/>
+            <path fill="#233e4b" d="M165 79h78v10h-78ZM177 73V39l27-18 27 18v34ZM195 108h13v14h-13Zm0 64h13v14h-13Zm-2 57v-17a10 10 0 0 1 20 0v17Z"/>
+            <path d="M183 44h10v23h-10Zm16 0h10v23h-10Zm16 0h10v23h-10Z" fill="#f5c866"/>
+            <path d="M0 377Q88 306 233 401L327 448H0Z" fill="#779769"/><path d="M0 410 103 367 273 448H0Z" fill="#35574b"/>
+            <g fill="#e7d08d"><circle cx="47" cy="376" r="9"/><circle cx="79" cy="363" r="6"/><circle cx="134" cy="379" r="11"/><circle cx="173" cy="397" r="6"/></g>
+          </svg>
+          <p>Greetings from <em>Cape Finch</em></p>
+        </article>
+        <article id="back" aria-label="Message side" hidden>
+          <div><h2>Postcard</h2><p id="written" tabindex="0"></p></div>
+          <div class="postage"><svg viewBox="0 0 90 104" role="img" aria-label="Selected stamp"><use id="chosen" href="#beacon"/></svg><p id="caption"></p><p>North Atlantic<br>Island post</p></div>
+        </article>
+        <button type="button" id="turn" aria-controls="front back">See message side ↻</button>
+      </div>
+      <div class="writer">
+        <fieldset><legend>Pick a stamp</legend>
+          <div class="tray">
+            <label><input type="radio" name="stamp" value="beacon" checked>
+              <svg aria-hidden="true" viewBox="0 0 90 104"><g id="beacon"><rect width="90" height="104" fill="#b5d1d8"/><circle cx="58" cy="34" r="21" fill="#df7850"/><path d="M0 78h90v26H0zM0 71l33-14 48 25H0Z" fill="#385d76"/><path d="M19 71 26 29h15l6 42Z" fill="#fff5d8"/><path d="M24 40h19l2 11H22ZM21 23l12-11 13 11v7H21Z" fill="#a34332"/><path d="M0 0h90v104H0z" class="edge"/></g></svg>Beacon
+            </label>
+            <label><input type="radio" name="stamp" value="shell">
+              <svg aria-hidden="true" viewBox="0 0 90 104"><g id="shell"><rect width="90" height="104" fill="#e7d08d"/><path d="M45 88 14 48Q10 38 20 34q0-12 12-10 12-15 26 0 12-1 12 10 11 3 6 15Z" fill="#a34332"/><path d="M20 35 45 83 32 24M45 22v59l13-57M70 35 45 83" fill="none" stroke="#f8f5ec" stroke-width="2"/><path d="M0 0h90v104H0z" class="edge"/></g></svg>Shell
+            </label>
+            <label><input type="radio" name="stamp" value="boat">
+              <svg aria-hidden="true" viewBox="0 0 90 104"><g id="boat"><rect width="90" height="104" fill="#aec3a6"/><path d="M0 76h90v28H0z" fill="#385d76"/><path d="M14 66h62L64 79H27Z" fill="#a34332"/><path d="M46 13v48H17ZM51 25l21 36H51Z" fill="#fff5d8"/><path d="M0 0h90v104H0z" class="edge"/></g></svg>Boat
+            </label>
+          </div>
+        </fieldset>
+        <label for="message">Write a note</label>
+        <textarea id="message" rows="3" maxlength="108">The last boat just rounded the point. I saved you a seat on the sea wall.</textarea>
+        <small>This card stays in your browser. Nothing is mailed.</small>
+      </div>
+    </section>
+    <section id="stories" aria-labelledby="story-title"><h2 id="story-title">Stamp stories</h2>
+      <dl>
+        <div><dt>Beacon</dt><dd>The keeper painted the tower in red bands so fishers could pick it out against the chalk cliffs.</dd></div>
+        <div><dt>Shell</dt><dd>In spring the schoolchildren comb the west beach for scallops. They chose this one for its crooked ribs.</dd></div>
+        <div><dt>Boat</dt><dd>Before the jetty opened, a little red cutter carried mailbags from the packet ship to shore.</dd></div>
+      </dl>
+    </section>
+  </main>
+  <footer><span>Cape Finch is an imaginary island.</span><a href="#top">Back to the desk ↑</a></footer>
+</body>
+</html>

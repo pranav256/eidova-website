@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Stagehand | Blocking board</title>
+  <meta name="description" content="Untangle a scene before the next rehearsal. Sketch two performers' crossings, check their spacing and write a blocking note.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#board">Skip to blocking board</a>
+  <header><a href="#board" class="brand">Stagehand<span>The rehearsal desk</span></a><nav aria-label="Workspace"><a href="#board">Blocking</a><a href="#notes">Scene notes</a><a href="#method">Method</a></nav></header>
+  <main>
+    <section class="intro"><p class="eyebrow">The Glass Room / Act I, Scene 2</p><h1>Give the scene<br>room to move.</h1><p>Mara carries the letter to the window. Ivo crosses to the desk. Two intentions, one crowded centre. Find a crossing they can rehearse.</p></section>
+    <section class="workspace" id="board" aria-labelledby="board-title">
+      <div class="stage-panel"><div class="panel-heading"><h2 id="board-title">Blocking board</h2><span>Plan view / 8 × 4 m</span></div>
+        <svg viewBox="0 0 800 430" role="img" aria-labelledby="map-title map-desc">
+          <title id="map-title">Two performers crossing a stage</title><desc id="map-desc">Mara travels from downstage left to upstage right. Ivo travels from upstage left to downstage right. Use the route and entrance controls to separate their paths. The beat slider moves their labelled markers.</desc>
+          <defs><pattern id="floor" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M50 0H0V50" fill="none" stroke="#37323f" stroke-width="1"/></pattern></defs>
+          <rect x="30" y="20" width="740" height="350" rx="4" fill="#17141e" stroke="#8a8197"/><rect x="30" y="20" width="740" height="350" fill="url(#floor)"/>
+          <text x="400" y="43" class="stage-label" text-anchor="middle">Upstage · Window</text><rect x="480" y="140" width="88" height="58" rx="4" fill="#2e2838" stroke="#8a8197"/>
+          <path id="route-a" d="M100 300L700 100" fill="none" stroke="#ff90ca" stroke-width="5"/><path id="route-b" d="M100 100L700 300" fill="none" stroke="#83d9ed" stroke-width="5" stroke-dasharray="10 7"/>
+          <rect x="480" y="140" width="88" height="58" rx="4" fill="#2e2838"/><text x="524" y="175" class="stage-label" text-anchor="middle">Desk</text>
+          <g id="actor-a"><circle r="20" fill="#ff90ca" stroke="#17141e" stroke-width="3"/><text text-anchor="middle" dy="6" class="actor-label">M</text></g><g id="actor-b"><circle r="20" fill="#83d9ed" stroke="#17141e" stroke-width="3"/><text text-anchor="middle" dy="6" class="actor-label">I</text></g>
+           <path d="M180 395Q400 418 620 395" fill="none" stroke="#8a8197"/><text x="400" y="385" class="stage-label" text-anchor="middle">AUDIENCE / DOWNSTAGE</text>
+        </svg>
+        <div class="legend"><span><b class="mara">M</b> Mara · letter → window</span><span><b class="ivo">I</b> Ivo · door → desk side</span></div>
+        <label class="scrubber" for="beat">Walk the scene <output id="beat-label" for="beat">Beat 0</output><input id="beat" type="range" min="0" max="10" step="0.25" value="0" aria-describedby="beat-help"></label><p id="beat-help" class="muted">Scrub with the arrow keys. Each crossing takes four beats; nothing plays automatically.</p>
+      </div>
+      <form id="blocking" class="controls"><p class="eyebrow">01 / Resolve the crossing</p><h2>One scene.<br>Two clear paths.</h2><p>Start with the collision, then try taking Mara upstage or holding Ivo at the door.</p>
+        <label for="route">Mara's route</label><select id="route"><option value="direct">Direct diagonal</option><option value="upstage">Via the upstage lane</option><option value="downstage">Via the downstage lane</option></select>
+        <label for="entrance">Ivo enters on</label><select id="entrance"><option value="0">Beat 0 · together</option><option value="2">Beat 2</option><option value="4">Beat 4 · after Mara</option><option value="6">Beat 6</option></select>
+        <button type="submit">Check blocking</button><div class="result" id="result" role="status" aria-live="polite"></div><button id="reset" class="secondary" type="button">Reset scene</button>
+        <noscript>The interactive board needs JavaScript. The two direct diagonal routes cross at centre stage; separate their entrance beats or use an outer lane.</noscript>
+      </form>
+    </section>
+    <section class="notes" id="notes"><div><p class="eyebrow">02 / Take it to the floor</p><h2>A note the cast<br>can work from.</h2><p>Generate a plain-text note from the current plan. Select it to copy into your own rehearsal book. This workspace lasts until you reload.</p><button id="write-note" type="button">Write rehearsal note</button></div><div><label for="note">Rehearsal note</label><textarea id="note" rows="8" readonly placeholder="Your current routes, entrance and spacing check will appear here."></textarea><p id="note-status" role="status" class="muted">No note written yet.</p></div></section>
+    <section id="method" class="method"><p class="eyebrow">03 / Before the next run</p><h2>The map starts the conversation.</h2><div><article><span>01</span><h3>Read from the house</h3><p>Upstage is the far edge, downstage faces the audience. Left and right in this plan describe the drawing, not the actor's stage directions.</p></article><article><span>02</span><h3>Check the shared space</h3><p>The board flags performers within 0.45 m of each other. It also flags routes crossing the marked desk. Paths move at a constant pace. Entrance delays can resolve a crossing, but not a path through furniture.</p></article><article><span>03</span><h3>Rehearse in the room</h3><p>This is a two-person sketch, not a safety certification. Check sightlines, costumes, props, access needs and the real set together before setting the blocking.</p></article></div></section>
+  </main>
+  <footer><p>Stagehand / An original rehearsal exercise by Artulo.</p><nav aria-label="Source"><a href="SETUP.md">Setup</a><a href="LICENSE">License</a><a href="THIRD_PARTY_NOTICES.txt">Notices</a></nav></footer>
+</body>
+</html>

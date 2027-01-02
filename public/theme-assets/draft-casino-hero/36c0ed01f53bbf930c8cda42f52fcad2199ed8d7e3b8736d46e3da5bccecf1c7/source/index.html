@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Velvet Odds | Two dice</title><meta name="description" content="Explore the odds of rolling a chosen total with two dice, then test the model with repeated rolls."><link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="styles.css"><script defer src="script.js"></script></head>
+<body class="theme-kit" data-design="casino-hero" data-mode="dark" id="top">
+<header><b>Velvet Odds</b><a href="#math">How to read the board</a></header>
+<main>
+  <section class="table">
+    <div class="dice" aria-hidden="true"><i></i><i></i></div>
+    <div class="intro"><p>Probability parlour · Table 01</p><h1>What makes a seven?</h1><p>Pick a total and find every way to roll it with two fair dice.</p></div>
+  </section>
+  <section class="board" aria-label="Dice combinations">
+    <div><label for="sum">Target total</label><output id="value" for="sum">7</output><input id="sum" type="range" min="2" max="12" value="7"><p id="chance" role="status"></p><button id="roll">Roll both dice</button><p id="result" role="status">No rolls yet.</p><button id="reset" disabled>Clear rolls</button></div>
+    <div><div id="grid" aria-hidden="true"></div><p id="pairs"></p></div>
+  </section>
+  <article id="math"><h2>Counting the pairs</h2><p>Read the first die down the left edge and the second across the top. Each square gives their sum. A three and a four count separately from a four and a three.</p><p>Seven has six matching pairs. Two has only one. Try ten rolls, then switch totals. Each new target starts a fresh tally.</p></article>
+</main><footer>Experiments in chance <a href="#top">Return to the dice</a></footer></body></html>

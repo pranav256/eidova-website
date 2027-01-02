@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="plans-hero">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Try three blown-glass silhouettes in three finishes and compare dimensions before choosing a shade.">
+  <title>Luma Kiln | Pendant studio</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip" href="#studio">Skip to studio</a>
+  <header>
+    <a class="mark" href="#studio">
+      <svg width="36" height="40" viewBox="0 0 36 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5">
+        <path d="M18 1v7M4 28C5 14 12 8 18 8s13 6 14 20M11 26c0-10 3-18 7-18s7 8 7 18"/>
+        <ellipse cx="18" cy="29" rx="14" ry="5"/>
+      </svg>Luma Kiln
+    </a>
+    <nav aria-label="Studio"><a href="#sheet">Design sheet</a><a href="#glass">Glass notes</a></nav>
+  </header>
+  <main>
+    <section id="studio" aria-labelledby="title">
+      <h1 id="title">Shape your pendant</h1>
+      <p>Pin a design to compare it with another.</p>
+      <form id="workbench" aria-label="Pendant options">
+        <fieldset>
+          <legend>Form</legend>
+          <label><input type="radio" name="profile" value="Dome" checked>
+            <svg viewBox="0 0 48 36" aria-hidden="true"><path d="M4 27q1-20 20-20t20 20z"/></svg>Dome
+          </label>
+          <label><input type="radio" name="profile" value="Drum">
+            <svg viewBox="0 0 48 36" aria-hidden="true"><rect x="10" y="5" width="28" height="26" rx="5"/></svg>Drum
+          </label>
+          <label><input type="radio" name="profile" value="Pear">
+            <svg viewBox="0 0 48 36" aria-hidden="true"><path d="M19 3h10c0 7 9 9 9 18s-7 12-14 12S10 30 10 21s9-11 9-18Z"/></svg>Pear
+          </label>
+        </fieldset>
+        <figure data-glass="Lagoon" id="fixture">
+          <svg viewBox="0 0 620 450" role="img" aria-labelledby="lamp-title">
+            <title id="lamp-title">Dome in Lagoon glass</title>
+            <defs>
+              <linearGradient id="metal">
+                <stop stop-color="#14252e"/><stop offset=".14" stop-color="#81959e"/>
+                <stop offset=".25" stop-color="#e9fcff"/><stop offset=".36" stop-color="#5a7985"/>
+                <stop offset=".52" stop-color="#314a54"/><stop offset=".82" stop-color="#071a20"/>
+                <stop offset=".96" stop-color="#8da7af"/><stop offset="1" stop-color="#24404f"/>
+              </linearGradient>
+              <linearGradient id="window">
+                <stop stop-color="#001e37" stop-opacity=".8"/>
+                <stop offset=".025" stop-color="#ffffff" stop-opacity=".72"/>
+                <stop offset=".045" stop-color="#003439" stop-opacity=".34"/>
+                <stop offset=".12" stop-color="#ffffff" stop-opacity=".06"/>
+                <stop offset=".16" stop-color="#ffffff" stop-opacity=".56"/>
+                <stop offset=".22" stop-color="#ffffff" stop-opacity=".09"/>
+                <stop offset=".34" stop-color="#082a37" stop-opacity=".16"/>
+                <stop offset=".63" stop-color="#ffffff" stop-opacity=".03"/>
+                <stop offset=".85" stop-color="#07171f" stop-opacity=".55"/>
+                <stop offset=".94" stop-color="#cdffff" stop-opacity=".22"/>
+                <stop offset=".98" stop-color="#032b3c" stop-opacity=".53"/>
+                <stop offset="1" stop-color="#ffffff" stop-opacity=".87"/>
+              </linearGradient>
+              <radialGradient id="bulb" cx=".5" cy=".45" r=".56">
+                <stop stop-color="#fff"/><stop offset=".63" stop-color="#fffff6"/>
+                <stop offset=".84" stop-color="#fcf8da"/><stop offset="1" stop-color="#ffd19b"/>
+              </radialGradient>
+              <radialGradient id="spill"><stop stop-color="#fff"/><stop offset=".32" stop-color="#f9fcff" stop-opacity=".75"/><stop offset="1" stop-color="#f9fcff" stop-opacity="0"/></radialGradient>
+              <radialGradient id="pool"><stop stop-color="var(--tone)" stop-opacity=".62"/><stop offset="1" stop-color="var(--tone)" stop-opacity="0"/></radialGradient>
+              <path id="Dome" d="M109 294C115 162 206 94 310 94s195 68 201 200c0 50-402 50-402 0Z"/>
+              <path id="Drum" d="M172 133q0-39 138-39t138 39v180q0 34-138 34t-138-34Z"/>
+              <path id="Pear" d="M263 98q47-10 94 0c0 75 100 74 100 174 0 83-73 115-147 115s-147-32-147-115c0-100 100-99 100-174Z"/>
+              <g id="Dome-lines">
+                <ellipse cx="310" cy="294" rx="200" ry="36"/>
+                <path d="M120 258q36-142 175-159M500 270q-5-82-89-140M140 288q83-42 302-15"/>
+              </g>
+              <g id="Drum-lines">
+                <ellipse cx="310" cy="313" rx="137" ry="33"/><ellipse cx="310" cy="132" rx="136" ry="35"/>
+                <path d="M186 150v136m250-142v149M196 143l1 105"/>
+              </g>
+              <g id="Pear-lines">
+                <ellipse cx="310" cy="371" rx="74" ry="12"/>
+                <path d="M180 291c-12-77 69-103 85-147M359 135c28 52 91 73 81 154M196 327q41 48 109 46"/>
+              </g>
+            </defs>
+            <ellipse cx="310" cy="246" rx="294" ry="199" fill="url(#pool)" opacity=".57"/>
+            <g class="orbit" fill="none" stroke="currentColor">
+              <ellipse cx="310" cy="234" rx="305" ry="126" transform="rotate(-17 310 234)"/>
+              <ellipse cx="310" cy="234" rx="283" ry="116" transform="rotate(-17 310 234)"/>
+            </g>
+            <rect x="308" y="0" width="4" height="82" fill="url(#metal)"/>
+            <ellipse cx="310" cy="415" rx="190" ry="18" fill="url(#pool)"/>
+            <rect x="282" y="84" width="56" height="94" rx="10" fill="url(#metal)"/>
+            <rect x="287" y="162" width="46" height="28" rx="4" fill="url(#metal)"/>
+            <use class="body" href="#Dome" fill="var(--tone)" fill-opacity=".81" stroke="var(--edge)" stroke-width="3"/>
+            <use class="window" href="#Dome" fill="url(#window)"/>
+            <ellipse cx="310" cy="232" rx="156" ry="145" fill="url(#spill)"/>
+            <circle cx="310" cy="232" r="61" fill="url(#bulb)"/>
+            <use class="lines" href="#Dome-lines" fill="none" stroke="var(--ph-edge-bright)" stroke-width="3" opacity=".75"/>
+            <path d="M282 79q28-6 56 0v20q-28 8-56 0Z" fill="url(#metal)"/>
+            <ellipse cx="310" cy="79" rx="28" ry="4" fill="#21373d"/>
+            <rect x="300" y="61" width="20" height="18" rx="3" fill="url(#metal)"/>
+          </svg>
+        </figure>
+        <fieldset>
+          <legend>Glass</legend>
+          <label data-glass="Lagoon"><input type="radio" name="finish" value="Lagoon" checked><span></span>Lagoon</label>
+          <label data-glass="Amber"><input type="radio" name="finish" value="Amber"><span></span>Amber</label>
+          <label data-glass="Rose"><input type="radio" name="finish" value="Rose"><span></span>Rose</label>
+        </fieldset>
+      </form>
+      <div class="selection">
+        <div aria-live="polite" aria-atomic="true"><h2 id="chosen">Dome in Lagoon</h2><p id="measure">42 cm wide, 25 cm tall</p></div>
+        <button type="button" id="pin" hidden>Pin this design</button>
+        <a href="#sheet" id="compare" hidden>Compare designs</a>
+      </div>
+      <p role="status" id="status"></p>
+      <noscript>Enable JavaScript to change the pendant and compare finishes.</noscript>
+    </section>
+    <section id="sheet" aria-labelledby="sheet-title">
+      <h2 id="sheet-title">Design sheet</h2>
+      <div class="pair">
+        <article id="current" data-glass="Lagoon">
+          <svg viewBox="80 72 460 330" aria-hidden="true"><use href="#Dome"/></svg>
+          <div><h3>In the studio</h3><strong>Dome in Lagoon</strong><p>42 cm wide, 25 cm tall</p></div>
+        </article>
+        <article id="pinned" data-glass="Lagoon" hidden>
+          <svg viewBox="80 72 460 330" aria-hidden="true"><use href="#Dome"/></svg>
+          <div><h3>Pinned design</h3><strong></strong><p></p></div>
+        </article>
+      </div>
+      <div class="tools">
+        <a href="#studio">Back to studio</a>
+        <button type="button" id="restore" hidden>Restore pinned design</button>
+        <button type="button" id="clear" hidden>Unpin</button>
+      </div>
+    </section>
+    <section id="glass" aria-labelledby="notes-title">
+      <h2 id="notes-title">Glass notes</h2>
+      <dl>
+        <div><dt>Lagoon</dt><dd>A blue-green rim picks up the cool tones of steel and pale stone. Try it over a breakfast table.</dd></div>
+        <div><dt>Amber</dt><dd>Honey at the edge, straw at the centre. A broad dome brings the warmer edge into view against oak.</dd></div>
+        <div><dt>Rose</dt><dd>A faint pink cast deepens where the glass curves. The round base of the Pear shows it best.</dd></div>
+      </dl>
+    </section>
+  </main>
+  <footer><span>Luma Kiln</span><p>Concept studio. Colours are illustrative. Reloading clears your pin.</p></footer>
+</body>
+</html>

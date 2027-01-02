@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "id": "openai",
+  "title": "OpenAI",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Word Passage",
+    "audience": "Readers curious about the history of ordinary English words",
+    "purpose": "Explore how six words came into English from German, Italian and Japanese.",
+    "primaryAction": "Identify the source language of each loanword to build a reading index."
+  },
+  "design": {
+    "summary": "An engraved teal ribbon separates a large serif title from a single italic word and three language choices.",
+    "composition": [
+      "Centered reading column",
+      "One illustrated language question at a time",
+      "Growing index of stories",
+      "Narrow two-part catalog rows on Artulo"
+    ],
+    "typography": {
+      "body": "Söhne, Inter, system UI",
+      "display": "Signifier, Source Serif Pro, Georgia",
+      "mono": "System monospace"
+    },
+    "palette": {
+      "background": "#ffffff",
+      "surface": "#f5f5f5",
+      "foreground": "#0d0d0d",
+      "secondaryText": "#656565",
+      "accent": "#08654f",
+      "accentText": "#ffffff",
+      "border": "#e5e5e5"
+    },
+    "materials": [
+      "Teal engraving",
+      "Uncoated white sheet",
+      "Pale rounded controls"
+    ],
+    "useCases": [
+      "Language exercises",
+      "Literary journals",
+      "Reading lists"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Word Passage | Borrowed words"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 561,
+      "sha256": "2b11a61a144ae3c85a9ab1e1f12eb44462e897dcba92908d1bc7b488b564de23",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 490,
+      "sha256": "37ddc4229747daaedd1fcc1da7bfbadcedf3224588c913f4218bd5772d8a2102",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 482,
+      "sha256": "9a3f32175ab5196c483a0db26974c14ecdf6991bf1df587b83e6a551ec9e5f12",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 9362,
+      "sha256": "f49f29842bfcbb54acff1871f045c5a592c5633709389c963ea698e33694f96b",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 2858,
+      "sha256": "415f17c587b744691a7f179de3570f43deed7d40b9d30aa73cc62b37a23254d5",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2726,
+      "sha256": "3ad5f654d0f365760fa1a006b3c9d640a484a1b166a0ff52a9ddc54eabdc0006",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 8078,
+      "sha256": "e9a7a05bcc5bd698f43b62d9c9a3eacc135f20cee8ec9b6e433f0a8766131fec",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "origins.js",
+      "bytes": 3420,
+      "sha256": "e65a966ff98c09a7a290d33415cc068bbdfc75532c740b966d5f7bef683942b7",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "reading.css",
+      "bytes": 2490,
+      "sha256": "eeb881fda4495bec1667c44c829eee9d12bb039a4c76a16e8a4fb8bbbde38581",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "editorial",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "reading.css",
+      "origins.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Open Design curated OpenAI fixture at design://artulo/design-systems/openai",
+        "license": "Apache-2.0-labelled terms with modified sections 6 and 9",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "original/LICENSE",
+          "NOTICE.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "NOTICE.txt",
+      "original/LICENSE"
+    ],
+    "redistributionNotes": "Keep all license files and NOTICE.txt with the design source and artwork."
+  },
+  "revision": "ab1e7cd21b28bb6c83824361227d5b403ad038a9eb78070cfa23fa0986156bf8",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 14080,
+    "sha256": "d66c18f86b387a0521bf78d6867c6850ed6b45f202e4b15eab0cea8a4efc7c72",
+    "mimeType": "application/gzip"
+  }
+}

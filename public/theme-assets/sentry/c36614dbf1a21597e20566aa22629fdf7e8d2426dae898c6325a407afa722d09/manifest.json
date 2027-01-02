@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "sentry",
+  "title": "Sentry",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Roomtone",
+    "audience": "Short film editors and sound design students",
+    "purpose": "Plan a shorter picture edit by reviewing six sound cues from a fictional tram journey.",
+    "primaryAction": "Cut or restore cues and inspect the revised timecodes."
+  },
+  "design": {
+    "summary": "A purple editing desk links a proportional waveform to a cue list, scene notes and a running edit decision list. Lime marks the active selection and revised duration.",
+    "composition": [
+      "Source and edited time sit opposite the film name.",
+      "Six waveform segments share a continuous track above the cue list and inspector.",
+      "Artulo moves navigation into a side rail and turns catalog entries into horizontal records."
+    ],
+    "typography": {
+      "body": "Rubik and system sans with Monaco-style timecodes",
+      "display": "Dammit Sans and Rubik with a bold system fallback"
+    },
+    "palette": {
+      "background": "#1f1633",
+      "surface": "#150f23",
+      "violet": "#6a5fc1",
+      "lime": "#c2ef4e",
+      "rule": "#362d59"
+    },
+    "materials": [
+      "Recessed violet track",
+      "Striped cut segments",
+      "Fine waveform bars"
+    ],
+    "useCases": [
+      "Editing tools",
+      "Audio production teaching",
+      "Film cue planning"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Roomtone | Picture edit"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 842,
+      "sha256": "ef5e620918b1ce4f4302eaf69e92cb1d0a8aea0019a9b0f18847dc7866e33c46",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1131,
+      "sha256": "a933d1b43dcf8231562e6053c3a662aad8bc476eb538cf2611b36f62719b56a9",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 652,
+      "sha256": "ca6d989b3a61a560d308594f2f1bc32ae76860257c6999cfe489903dda2a1dec",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 662,
+      "sha256": "d9da995498bd2d19d561159994f0f7a39f211d482e4f8771ab68e3cac32a519e",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 4866,
+      "sha256": "ef4154fc1488cf7a626ea502a07f24fbcadf5e68fd33265001fa41473cbd8e1b",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 2588,
+      "sha256": "cb1838635d1c5b5ee0b6a5c04f311a63869d1b72a6d27d010c608e224ecda6be",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2431,
+      "sha256": "52e3ce5e031cc5587322811b0bad024499de1bdf54b9d34c46cd50f309820698",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 13206,
+      "sha256": "efeb667d4111acf699e9177a3349e1cd62a4f5cbe15ed5bd85ec0418ddfa525d",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 3516,
+      "sha256": "36766194a5bb3585e3fed8bf493dd23d15735b5ff5caf66d4681bb77d87e9593",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 4569,
+      "sha256": "cb0e897639b86b080b636b20c842503fd031d70ae812ac39093a475b70c2192f",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original project and graphics",
+    "license": "MIT for original work, retained terms in original/LICENSE for tokens",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "upstream": [
+      {
+        "source": "OpenDesign bundled Sentry design system",
+        "license": "Apache-2.0-labelled bundled terms with modified sections 6 and 9",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "original/LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "The token sheet and its license are byte-identical to the bundled sources."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "original/LICENSE",
+      "LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Preserve original/LICENSE and the supplied notices. The tram cues and waveform illustrations are original to Roomtone."
+  },
+  "revision": "c36614dbf1a21597e20566aa22629fdf7e8d2426dae898c6325a407afa722d09",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 16061,
+    "sha256": "588a59419fe91bf7db31c48ac28a40be2ba741c259477a671e4a7c2f6bcfdfac",
+    "mimeType": "application/gzip"
+  }
+}

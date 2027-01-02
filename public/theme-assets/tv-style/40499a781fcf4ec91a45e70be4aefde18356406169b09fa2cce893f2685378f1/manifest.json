@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "id": "tv-style",
+  "title": "Tv Style",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Call Time",
+    "audience": "Stage managers and small theatre companies timing a rehearsal",
+    "purpose": "Run a sequence of three timed cues from a clock visible across the room.",
+    "primaryAction": "Set cue names and durations, then start the rehearsal clock."
+  },
+  "design": {
+    "summary": "A mechanical display sets amber minutes and seconds across four dark tiles. A cyan stage light drawing sits beside the current cue, with the editable running order below.",
+    "composition": [
+      "Place the timer and playback controls beside the cue monitor.",
+      "Align cue names with a narrow column of editable durations.",
+      "Artulo pairs numbered entries beside a tall supporting rail."
+    ],
+    "typography": {
+      "body": "Helvetica Neue, Helvetica or Arial for the cue sheet",
+      "display": "Bold tabular numerals with a split across the middle of each tile"
+    },
+    "palette": {
+      "canvas": "oklch(0.14 0 0)",
+      "tile": "oklch(0.2 0 0)",
+      "amber": "oklch(0.87 0.17 95)",
+      "cyan": "oklch(0.78 0.16 220)"
+    },
+    "materials": [
+      "Split-flap tiles",
+      "Recessed controls",
+      "Amber and cyan indicators"
+    ],
+    "useCases": [
+      "Rehearsal clocks",
+      "Timed performance schedules",
+      "Venue information displays"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Call Time | Rehearsal clock"
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css"
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original clock, stage illustration and adapter",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "clock.css",
+      "clock.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "upstream": [
+      {
+        "source": "assets/registry/tv-style/globals.json",
+        "url": "https://github.com/marvkr/better-design/tree/175e7ba49bcf83857abc32933686b5aa3abb197e",
+        "license": "MIT, copyright 2026 Marvin Kaunda",
+        "files": [
+          "original/tokens.css",
+          "tokens.css"
+        ],
+        "notices": [
+          "original/LICENSE",
+          "THIRD_PARTY_NOTICES.txt"
+        ],
+        "note": "Retained the registry root tokens and license. The live subset uses rem units for shadows."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "original/LICENSE",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "Distribute the project and registry notices together with the inline original illustration. No font software is included."
+  },
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 1147,
+      "sha256": "0f1f3106e2942995593f0f16ebff9186157268cb9990bf1dba19f430db7afad6",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1131,
+      "sha256": "a933d1b43dcf8231562e6053c3a662aad8bc476eb538cf2611b36f62719b56a9",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 853,
+      "sha256": "322f68fee455fe37dd4ec1dd0ddffdea772b2ce50e2ec6c4519855c9a88faf39",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 590,
+      "sha256": "8449ea8a96dc1db1b596ba43c038f06449fe082b02e6a40051141e7ca4232dd8",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 6207,
+      "sha256": "ca1c4e6171479b76d638b978470a4695a1845caca902e53017c61056f2231b29",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "clock.css",
+      "bytes": 4644,
+      "sha256": "fc8caeca06f07e9a6e8a7e4f5b5284726c372a13365120a68dc9277709cd62e8",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "clock.js",
+      "bytes": 3202,
+      "sha256": "794d9ae37910f912558457dcfb28a35fb2c2711d2f92e56d10d844d2d750e835",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 4062,
+      "sha256": "341343dd364dda2d8c50274228515ffdb2d541512caeeb0aac8814eddf92ff80",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2608,
+      "sha256": "4caffc78b6d67e4d44b439487b8265dcf7f4488e87986016071d809f90903ab6",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/LICENSE",
+      "bytes": 1091,
+      "sha256": "2c7aeed5efcc1f37fc22c0f21d2c820669142ca743f52c68aec291fd32a84c81",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 3246,
+      "sha256": "b463b53e6fd998209e2ff9dd17abd8c19197ccb6f0cfc3924c3f0c83dd1135c6",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "tokens.css",
+      "bytes": 897,
+      "sha256": "4b098f0e9c77b2cb4a4d6c17b9a8986f30bf140b3d8a892ac0be62f4dfd82a5d",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "revision": "40499a781fcf4ec91a45e70be4aefde18356406169b09fa2cce893f2685378f1",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 9630,
+    "sha256": "1f4e3a9708f449127af50c1e0e1824a8163c4f10c50fe058066151422a1c2f1c",
+    "mimeType": "application/gzip"
+  }
+}

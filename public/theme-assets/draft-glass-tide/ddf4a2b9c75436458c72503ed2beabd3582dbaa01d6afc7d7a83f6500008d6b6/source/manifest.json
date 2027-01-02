@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-glass-tide",
+  "title": "Artulo Glass Tide - Light, Held",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Cold Glass",
+    "audience": "Museum visitors and science classes",
+    "purpose": "Investigate the temperature at which drops appear on a glass",
+    "primaryAction": "Adjust the air and glass to cross the dew point"
+  },
+  "design": {
+    "summary": "A clear tumbler sits under an arched window of coloured glass. A dial below the window compares the surface temperature with the dew point and the droplets respond to the difference.",
+    "composition": [
+      "The instrument fills a rounded field, with the glass on the left and three sliders on the right.",
+      "Room presets sit below the sliders and a teaching note explains the reading.",
+      "Artulo uses a curved studio side panel beside a reflective preview. The introduction sits on a separate raised surface. The catalog flows in uneven paired rows, Docs has a wider navigation column, and the Playground places the selection controls on the right."
+    ],
+    "typography": {
+      "body": "Inter,Arial,sans-serif",
+      "display": "Inter,Arial,sans-serif",
+      "mono": "System monospace for values"
+    },
+    "palette": {
+      "paper": "#e8edef",
+      "ink": "#172b37",
+      "panel": "#f4f8f9",
+      "sub": "#4b626e",
+      "rule": "#8b9fa9",
+      "action": "#234b60",
+      "on": "#f7fbfc"
+    },
+    "materials": [
+      "Frosted mineral glass",
+      "Prismatic rims",
+      "Inset controls"
+    ],
+    "useCases": [
+      "Interactive exhibits",
+      "Weather education",
+      "Science lessons"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Cold Glass | A condensation experiment"
+    }
+  ],
+  "files": [
+    "index.html",
+    "styles.css",
+    "script.js",
+    "artulo.css",
+    "README.md",
+    "DESIGN.md",
+    "NOTICE.txt",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.txt",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "theme-lab/kit/glass-tide.css",
+    "fonts.css"
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original Cold Glass site and artwork",
+    "license": "MIT for new work and kit, OFL-1.1 for Inter, retained catalog terms in licenses/original/LICENSE",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/draft-glass-tide",
+        "license": "MIT for the supplied theme kit and font declarations with original catalog terms retained",
+        "files": [
+          "theme-lab/kit/glass-tide.css",
+          "fonts.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/original/LICENSE",
+          "NOTICE.txt"
+        ],
+        "note": "The retained theme-lab/kit/glass-tide.css, fonts.css, Inter Latin font files, LICENSE, THIRD_PARTY_NOTICES.txt and licenses directory come from content/artulo/design-templates/draft-glass-tide. Keep the original catalog terms including sections 6 and 9 of licenses/original/LICENSE and the OFL in licenses/Inter-LICENSE.txt. Historical runtime notices describe the source preview."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "source": "https://github.com/rsms/inter",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Preserve the bundled notices. The glass, droplets, reflected window and comparison scale is original to Cold Glass."
+  }
+}

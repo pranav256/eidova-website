@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "resend",
+  "title": "Resend",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Before Open",
+    "audience": "Newsletter editors checking subject and preview text",
+    "purpose": "Preview the same email subject and opening line at three inbox widths before sending a newsletter.",
+    "primaryAction": "Edit the subject and compare how much of the preview fits"
+  },
+  "design": {
+    "summary": "A frosted editing desk pairs a narrow composition form with a live inbox. An orange folded envelope and thin rules frame each simulated message.",
+    "composition": [
+      "Envelope masthead",
+      "Message fields",
+      "Width selector",
+      "Inbox sample",
+      "Truncation report"
+    ],
+    "typography": {
+      "body": "Inter,-apple-system,system-ui,\"Segoe UI\",Arial,sans-serif",
+      "display": "\"ABC Favorit\",Inter,system-ui,sans-serif"
+    },
+    "palette": {
+      "paper": "#ffffff",
+      "ink": "#111111",
+      "surface": "#f6f6f6",
+      "rule": "#c8cdd1",
+      "muted": "#55595c",
+      "action": "#151515",
+      "on": "#ffffff"
+    },
+    "materials": [
+      "Frosted outlines",
+      "Dark glass",
+      "Orange fold"
+    ],
+    "useCases": [
+      "Newsletter editing",
+      "Subject line testing",
+      "Inbox previews"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Before Open | Newsletter editing"
+    }
+  ],
+  "files": [
+    {
+      "path": "CATALOG.txt",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "DESIGN.md",
+      "bytes": 616,
+      "sha256": "607c3d4992b22eff2fb35f60eadbea509d7039ad91dc39592d313cd3a0bab761",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 565,
+      "sha256": "0d4787840ce2233e420ef0415c8bbb8202068cd220633f8939177a265c9a486e",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 3504,
+      "sha256": "9ebc9b3a4da559a37debc02430ba9545a985d3d73288751259ea29666a0333f2",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 2159,
+      "sha256": "a8f88fbc4eebfc5b6a7199f4dd5d88c86081f45d91139d27c927c08dd2e4d5d7",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2597,
+      "sha256": "04851791566ae22b597afbeb6db74d691f3e60bdd70d41723f0dbe2365460be3",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 2211,
+      "sha256": "817a1f0f706434623ea62743bfc83dbae29bd5531c47ed0dd27828e71283c392",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 3206,
+      "sha256": "d324d59ba6001176a5f503da1d78a13d9765791a0526f1e405aaeba982e62615",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Open Design contributors, bundled Resend design system. Adapted colours, materials and font stacks.",
+        "license": "Apache-2.0 per bundled catalog, supplied terms retained",
+        "files": [],
+        "notices": [
+          "CATALOG.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "CATALOG.txt",
+      "LICENSE.txt"
+    ],
+    "redistributionNotes": "Retain CATALOG.txt, LICENSE.txt. The Before Open interface, illustration and interactions are original."
+  },
+  "revision": "7659b5d1337ee215779fb34fc193fd03174e6440ad38729daec21fa6ce928bf2",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 9910,
+    "sha256": "0941b92fdbaa5d8a2a6fb9beb7244d925edfe9f6a9c78664bb607c0e7b505876",
+    "mimeType": "application/gzip"
+  }
+}

@@ -1,0 +1,188 @@
+.theme-kit[data-design="koi-field"] {
+  --kf-bg: #071b36;
+  --kf-surface: rgba(15, 45, 79, 0.82);
+  --kf-foreground: #f3f9ff;
+  --kf-muted: #bbd1e2;
+  --kf-line: rgba(185, 225, 246, 0.24);
+  --kf-action: #77e3f4;
+  --kf-action-ink: #052844;
+  --kf-coral: #f26a5b;
+  --kf-focus: #ffbd73;
+  --kf-glass: rgba(12, 46, 85, 0.64);
+  --kf-glass-solid: #0b2c51;
+  --background: var(--kf-bg);
+  --foreground: var(--kf-foreground);
+  --card: var(--kf-surface);
+  --card-foreground: var(--kf-foreground);
+  --popover: var(--kf-glass-solid);
+  --popover-foreground: var(--kf-foreground);
+  --primary: var(--kf-action);
+  --primary-foreground: var(--kf-action-ink);
+  --secondary: rgba(167, 225, 245, 0.12);
+  --secondary-foreground: var(--kf-foreground);
+  --muted: rgba(170, 207, 229, 0.1);
+  --muted-foreground: var(--kf-muted);
+  --accent: rgba(119, 227, 244, 0.16);
+  --accent-foreground: var(--kf-foreground);
+  --destructive: #b34444;
+  --destructive-foreground: #fff;
+  --border: var(--kf-line);
+  --input: rgba(5, 31, 59, 0.62);
+  --ring: var(--kf-focus);
+  --radius: 1.125rem;
+  --radius-sm: 0.55rem;
+  --radius-md: 0.9rem;
+  --radius-lg: 1.15rem;
+  --kf-shadow: 0 1.125rem 2.875rem rgba(0, 17, 43, 0.24), inset 0 0.0625rem 0 rgba(235, 251, 255, 0.12);
+  --kf-inset: inset 0 0.0625rem 0 rgba(236, 251, 255, 0.09), inset 0 -0.0625rem 0 rgba(1, 18, 38, 0.42);
+  color: var(--kf-foreground);
+  background: var(--kf-bg);
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+.theme-kit[data-design="koi-field"][data-mode="light"] {
+  --kf-bg: #edf8fb;
+  --kf-surface: rgba(249, 254, 255, 0.88);
+  --kf-foreground: #092c4f;
+  --kf-muted: #375d78;
+  --kf-line: rgba(15, 73, 116, 0.2);
+  --kf-action: #0c5792;
+  --kf-action-ink: #fff;
+  --kf-coral: #b84236;
+  --kf-focus: #8b3d15;
+  --kf-glass: rgba(246, 253, 255, 0.78);
+  --kf-glass-solid: #f2fbfd;
+  --background: var(--kf-bg);
+  --foreground: var(--kf-foreground);
+  --card: var(--kf-surface);
+  --card-foreground: var(--kf-foreground);
+  --popover: var(--kf-glass-solid);
+  --popover-foreground: var(--kf-foreground);
+  --primary: var(--kf-action);
+  --primary-foreground: var(--kf-action-ink);
+  --secondary: rgba(31, 112, 157, 0.08);
+  --secondary-foreground: var(--kf-foreground);
+  --muted: rgba(23, 93, 137, 0.08);
+  --muted-foreground: var(--kf-muted);
+  --accent: rgba(11, 105, 154, 0.11);
+  --accent-foreground: var(--kf-foreground);
+  --destructive: #a5352d;
+  --destructive-foreground: #fff;
+  --border: var(--kf-line);
+  --input: rgba(255, 255, 255, 0.86);
+  --ring: var(--kf-focus);
+  --kf-shadow: 0 0.9375rem 2.125rem rgba(35, 94, 122, 0.12), inset 0 0.0625rem 0 rgba(255, 255, 255, 0.82);
+  --kf-inset: inset 0 0.0625rem 0 rgba(255, 255, 255, 0.9), inset 0 -0.0625rem 0 rgba(28, 86, 119, 0.11);
+}
+
+.theme-kit[data-design="koi-field"][data-mode="dark"] {
+  --destructive: #b34444;
+  --destructive-foreground: #fff;
+}
+
+.theme-kit[data-design="koi-field"] .tk-button {
+  min-height: 2.75rem;
+  padding: 0.68rem 1.05rem;
+  border: 0.0625rem solid transparent;
+  border-radius: 62.4375rem;
+  color: var(--kf-foreground);
+  background: transparent;
+  box-shadow: none;
+  font: 600 0.875rem/1.2 Inter, ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: -0.01em;
+  transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.theme-kit[data-design="koi-field"] .tk-button[data-variant="primary"] {
+  color: var(--kf-action-ink);
+  background: var(--kf-action);
+  border-color: var(--kf-action);
+  box-shadow: 0 0.4375rem 1.1875rem rgba(3, 34, 62, 0.24), inset 0 0.0625rem 0 rgba(255, 255, 255, 0.3);
+}
+
+.theme-kit[data-design="koi-field"] .tk-button[data-variant="secondary"] {
+  color: var(--kf-foreground);
+  background: var(--kf-glass);
+  border-color: var(--kf-line);
+  box-shadow: var(--kf-inset);
+  backdrop-filter: blur(0.875rem) saturate(145%);
+}
+
+.theme-kit[data-design="koi-field"] .tk-button[data-variant="quiet"] {
+  color: var(--kf-muted);
+  border-color: transparent;
+}
+
+.theme-kit[data-design="koi-field"] .tk-button[data-variant="danger"] {
+  color: var(--destructive-foreground);
+  background: var(--destructive);
+  border-color: var(--destructive);
+}
+
+.theme-kit[data-design="koi-field"] .tk-button:hover:not(:disabled) {
+  transform: translateY(-0.0625rem);
+  border-color: var(--kf-line);
+}
+
+.theme-kit[data-design="koi-field"] .tk-button[data-variant="primary"]:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--kf-action) 87%, white);
+  border-color: color-mix(in srgb, var(--kf-action) 75%, white);
+  box-shadow: 0 0.625rem 1.5625rem rgba(1, 29, 58, 0.3), inset 0 0.0625rem 0 rgba(255, 255, 255, 0.42);
+}
+
+.theme-kit[data-design="koi-field"] .tk-button[data-variant="secondary"]:hover:not(:disabled),
+.theme-kit[data-design="koi-field"] .tk-button[data-variant="quiet"]:hover:not(:disabled) {
+  color: var(--kf-foreground);
+  background: var(--accent);
+}
+
+.theme-kit[data-design="koi-field"] .tk-button:active:not(:disabled) { transform: translateY(0); }
+.theme-kit[data-design="koi-field"] .tk-button:disabled { opacity: 0.54; cursor: not-allowed; }
+.theme-kit[data-design="koi-field"] :is(button, a, input, textarea, select, summary, [tabindex]):focus-visible {
+  outline: 0.1875rem solid var(--kf-focus);
+  outline-offset: 0.1875rem;
+}
+
+.theme-kit[data-design="koi-field"] .tk-card {
+  color: var(--kf-foreground);
+  background: var(--kf-surface);
+  border: 0.0625rem solid var(--kf-line);
+  border-radius: 1.2rem;
+  box-shadow: var(--kf-shadow);
+  backdrop-filter: blur(1rem) saturate(135%);
+}
+
+.theme-kit[data-design="koi-field"] .tk-card-header,
+.theme-kit[data-design="koi-field"] .tk-card-content,
+.theme-kit[data-design="koi-field"] .tk-card-footer { color: inherit; }
+.theme-kit[data-design="koi-field"] .tk-rule { border-color: var(--kf-line); }
+
+.theme-kit[data-design="koi-field"] :is(.tk-input, .tk-textarea, .tk-select) {
+  min-height: 2.8rem;
+  color: var(--kf-foreground);
+  background: var(--input);
+  border: 0.0625rem solid var(--kf-line);
+  border-radius: 0.8rem;
+  box-shadow: inset 0 0.125rem 0.3125rem rgba(0, 17, 38, 0.16), inset 0 0.0625rem 0 rgba(255, 255, 255, 0.06);
+}
+
+.theme-kit[data-design="koi-field"][data-mode="light"] :is(.tk-input, .tk-textarea, .tk-select) {
+  box-shadow: inset 0 0.125rem 0.25rem rgba(17, 70, 98, 0.08), inset 0 0.0625rem 0 rgba(255, 255, 255, 0.92);
+}
+
+.theme-kit[data-design="koi-field"] :is(.tk-input, .tk-textarea, .tk-select)::placeholder { color: var(--kf-muted); opacity: 0.82; }
+.theme-kit[data-design="koi-field"] .tk-input[aria-invalid="true"],
+.theme-kit[data-design="koi-field"] .tk-textarea[aria-invalid="true"] { border-color: var(--destructive); }
+.theme-kit[data-design="koi-field"] .tk-badge { color: var(--kf-foreground); background: var(--accent); border: 0.0625rem solid var(--kf-line); border-radius: 62.4375rem; }
+.theme-kit[data-design="koi-field"] .tk-alert { color: var(--kf-foreground); background: var(--kf-surface); border-color: var(--kf-line); border-radius: 1rem; box-shadow: var(--kf-inset); }
+.theme-kit[data-design="koi-field"] .tk-tabs { gap: 0.35rem; padding: 0.28rem; background: var(--muted); border: 0.0625rem solid var(--kf-line); border-radius: 62.4375rem; }
+.theme-kit[data-design="koi-field"] .tk-tabs [role="tab"] { min-height: 2.6rem; color: var(--kf-muted); border-radius: 62.4375rem; }
+.theme-kit[data-design="koi-field"] .tk-tabs [role="tab"][aria-selected="true"] { color: var(--kf-foreground); background: var(--kf-glass-solid); box-shadow: var(--kf-shadow); }
+.theme-kit[data-design="koi-field"] .tk-tab-panel { border-radius: 0.85rem; }
+.theme-kit[data-design="koi-field"] .tk-dialog { color: var(--kf-foreground); background: var(--kf-glass-solid); border: 0.0625rem solid var(--kf-line); border-radius: 1.25rem; box-shadow: 0 1.5625rem 5.3125rem rgba(0, 13, 33, 0.5), inset 0 0.0625rem 0 rgba(255, 255, 255, 0.11); }
+.theme-kit[data-design="koi-field"] .tk-dialog::backdrop { background: rgba(2, 16, 35, 0.72); backdrop-filter: blur(0.5rem); }
+.theme-kit[data-design="koi-field"] .tk-dialog-header { border-bottom-color: var(--kf-line); }
+
+@media (prefers-reduced-motion: reduce) {
+  .theme-kit[data-design="koi-field"], .theme-kit[data-design="koi-field"] *, .theme-kit[data-design="koi-field"] *::before, .theme-kit[data-design="koi-field"] *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}

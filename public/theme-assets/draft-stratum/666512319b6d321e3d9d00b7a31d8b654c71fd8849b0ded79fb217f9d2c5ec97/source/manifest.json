@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-stratum",
+  "title": "Artulo Pranav · Stratum",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Rift Ledger",
+    "audience": "Geography students reading their first geological cross section",
+    "purpose": "Work out when four events happened from the features they left in an illustrated quarry.",
+    "primaryAction": "Place the layers and the dark intrusion in order from oldest to youngest."
+  },
+  "design": {
+    "summary": "A quarry section stretches across the page. Patterned rock layers reveal the relative ages of four deposits and cuts, with a timeline below to reconstruct their order.",
+    "composition": [
+      "A panoramic quarry section places patterned layers above an oldest-to-youngest sequence control; written observations repeat the geological evidence shown in the rock cut.",
+      "Artulo leads with a full-width masthead and broad horizontal layers of alternating density, placing a narrow first record beside two wider catalog entries."
+    ],
+    "typography": {
+      "display": "Inter semibold",
+      "body": "Inter regular",
+      "mono": "Tabular section numbers"
+    },
+    "palette": {
+      "background": "#e8e5d9",
+      "surface": "#f5f1e6",
+      "foreground": "#202820",
+      "secondaryText": "#4c574d",
+      "accent": "#36584c",
+      "accentText": "#ffffff",
+      "border": "#8d9281",
+      "focus": "#17271e"
+    },
+    "materials": [
+      "Sandstone stipple",
+      "Dark green rock",
+      "Clay crosshatching"
+    ],
+    "useCases": [
+      "Earth science teaching",
+      "Visitor trails",
+      "Field notebooks"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Rift Ledger · Read a rock face"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "LICENSE",
+    "NOTICE.txt",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "catalog-themes.json",
+    "artulo.css",
+    "index.html",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/Template-MIT.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "original/tokens.css",
+    "outcrop.css",
+    "outcrop.js"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "NOTICE.txt",
+      "README.md",
+      "artulo.css",
+      "index.html",
+      "outcrop.css",
+      "outcrop.js"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/draft-stratum",
+        "license": "MIT for the supplied adaptation",
+        "files": [
+          "catalog-themes.json",
+          "original/tokens.css"
+        ],
+        "notices": [
+          "licenses/Template-MIT.txt",
+          "THIRD_PARTY_NOTICES.txt"
+        ]
+      },
+      {
+        "source": "Open Design catalog",
+        "license": "Supplied Open Design terms including modified Apache-2.0 sections 6 and 9",
+        "files": [],
+        "notices": [
+          "licenses/original/LICENSE"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "https://github.com/rsms/inter"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE",
+      "NOTICE.txt",
+      "licenses/Template-MIT.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/react-LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt"
+    ],
+    "redistributionNotes": "The quarry cross section and event descriptions are original work, illustrated using the Stratum palette. Retain the original notices with the website."
+  }
+}

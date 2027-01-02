@@ -1,0 +1,9 @@
+# Bearing Book
+
+A field notebook teaches apparent solar time through successive bearings instead of duplicating South Wall's shadow-length calculator. The large plaster compass disc sits beside an observation sheet; the time control runs along their shared lower edge. Below, a real three-row log and a three-part outdoor method complete the learning journey.
+
+Keep Rayroom's pale plaster, clay ray, alloy hand, soft shadow, rounded instrument tray and local Inter. The compass is original SVG, with real polar hour positions rather than evenly spaced decorative ticks. At latitude φ = 45° and solar declination zero, bearing = 180° + atan2(sin H, cos H sin φ), where H = 15° × (solar hour − 12). The examples are deliberately calibrated teaching readings, not live measurements. North is up, bearings turn clockwise, and noon points south. Never imply civil clock accuracy.
+
+A native radio group chooses the observation; a five-minute-step range input moves the dial and exposes a human-readable accessible value. The form gives an earlier/later correction until the exact match. Each successful match updates a table; revisiting a reading preserves prior matches. Reset clears only this page's in-memory log. Live feedback is polite. All navigation, radio selection, matching and reset work by keyboard. There is no backend or false persistence claim. Reduced-motion visitors get no smooth scrolling.
+
+The Artulo adapter keeps genuine product content and actions. At desktop width its narrow left navigation rail precedes a wide image-first hero; copy sits below the image in a reading/summary split. Collections form a measured three-column grid and docs use a horizontal index. On narrow screens the rail returns above the content and every section stacks. This product composition is not the standalone notebook's markup and does not copy its fictional data.

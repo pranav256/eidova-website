@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Wattcase | Camera battery planner</title>
+  <link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="power.css"><script defer src="power.js"></script>
+</head><body id="top">
+<header><a class="logo" href="#top">Wattcase</a><a href="#calculation">How to estimate runtime</a></header>
+<main>
+  <div class="intro"><h1>Camera battery planner</h1><p>Choose a battery. Enter the power each device draws in watts. Use zero for anything switched off.</p></div>
+  <section class="case" aria-label="Camera load calculator">
+    <div class="lid" aria-hidden="true"><i></i><div></div><i></i></div>
+    <div class="screen">
+      <div class="time"><h2>Estimated runtime</h2><output id="runtime" for="battery reserve camera monitor radio">3h 00m</output></div>
+      <div class="charge">
+        <div class="battery" aria-hidden="true"><div id="usable"></div></div>
+        <p id="capacity">90 Wh usable</p>
+      </div>
+      <div class="load"><h2>Total load</h2><output id="draw" for="camera monitor radio">30 W</output></div>
+    </div>
+    <div class="settings">
+      <div class="source">
+        <label for="battery">Battery capacity</label>
+        <select id="battery"><option value="50">50 Wh</option><option value="100" selected>100 Wh</option><option value="150">150 Wh</option><option value="200">200 Wh</option></select>
+        <label for="reserve">Keep in reserve</label>
+        <select id="reserve"><option value="0">0%</option><option value="10" selected>10%</option><option value="20">20%</option><option value="30">30%</option></select>
+      </div>
+      <div class="devices">
+        <label>
+          <svg viewBox="0 0 150 100" aria-hidden="true"><path d="M16 39h75v48H16zM91 48h14v32H91zm14 4 30-11v45l-30-11ZM32 38V19h57v9H42v10M22 38V25H9v20h7M56 28h19v11"/><path d="M24 67h21m-21 6h21m-21 6h21m37-31v30m29-26v23m7-25v27"/><circle cx="63" cy="62" r="9"/><circle class="lamp" cx="29" cy="51" r="4"/></svg>
+          Camera (W)<input type="number" id="camera" min="0" max="200" value="18" required inputmode="numeric">
+        </label>
+        <label>
+          <svg viewBox="0 0 150 100" aria-hidden="true"><rect x="20" y="13" width="110" height="67" rx="4"/><path d="M29 22h92v43H29zM47 35v-5h9m37 0h9v5M47 53v5h9m37 0h9v-5M65 80v10h20V80M50 90h50m-35-46h20m-10-8v16M29 72h11m8 0h11"/><circle class="lamp" cx="117" cy="72" r="3"/></svg>
+          Monitor (W)<input type="number" id="monitor" min="0" max="200" value="8" required inputmode="numeric">
+        </label>
+        <label>
+          <svg viewBox="0 0 150 100" aria-hidden="true"><rect x="43" y="37" width="64" height="55" rx="5"/><path d="M52 37V12h6v25m33 0V12h6v25M51 48h48v18H51zM62 52v10m8-7v7m8-11v11m8-5v5M52 77h17m-17 6h17M40 16q-9 7 0 14m-9-20q-15 13 0 26m79-20q9 7 0 14m9-20q15 13 0 26"/><circle class="lamp" cx="93" cy="80" r="5"/></svg>
+          Transmitter (W)<input type="number" id="radio" min="0" max="200" value="4" required inputmode="numeric">
+        </label>
+      </div>
+    </div>
+    <div class="bottom"><p id="note" role="status">With the monitor off, the kit lasts 4h 05m.</p><button id="reset">Reset settings</button></div>
+    <noscript>Enable JavaScript to update the estimate.</noscript>
+  </section>
+  <section id="calculation"><h2>How to estimate runtime</h2><div>
+    <p>Subtract the reserve from a full battery’s watt-hours. Divide the usable watt-hours by the combined watts to get hours. The display rounds down to whole minutes.</p>
+    <p>For example, a 100 Wh battery with 10% held back gives 90 Wh. A 30 W load runs for about three hours. This assumes steady power draw. Battery age, temperature and conversion losses can shorten the run.</p>
+  </div></section>
+</main><footer><a href="#top">Back to planner</a><a href="NOTICE.txt">Credits</a></footer>
+</body></html>

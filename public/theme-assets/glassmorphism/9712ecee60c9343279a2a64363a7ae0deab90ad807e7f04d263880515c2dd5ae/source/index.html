@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Thin Film | Bubble experiment</title>
+  <meta name="description" content="Split one soap bubble into smaller ones and compare their surface areas while keeping the amount of air constant.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><strong>Thin Film</strong><nav><a href="#compare">Experiment</a><a href="#math">The maths</a></nav></header>
+  <main>
+    <h1>One breath, many bubbles</h1>
+    <p class="intro">Divide the same air between smaller bubbles. How much more soap film will you need?</p>
+    <section id="compare" aria-label="Bubble comparison">
+      <figure>
+        <svg viewBox="0 -6 760 257" role="img" aria-labelledby="description">
+          <title id="description">One large bubble and eight smaller bubbles</title>
+          <defs>
+            <radialGradient id="film" cx=".45" cy=".43" r=".58">
+              <stop stop-color="var(--white)" stop-opacity=".04"/><stop offset=".6" stop-color="var(--cyan)" stop-opacity=".28"/>
+              <stop offset=".8" stop-color="var(--violet)" stop-opacity=".32"/><stop offset=".94" stop-color="var(--pink)" stop-opacity=".6"/><stop offset="1" stop-color="var(--white)"/>
+            </radialGradient>
+            <linearGradient id="rim" x2=".5" y2="1"><stop stop-color="var(--violet)"/><stop offset=".4" stop-color="var(--white)"/><stop offset=".68" stop-color="var(--cyan)"/><stop offset="1" stop-color="var(--action)"/></linearGradient>
+            <g id="sphere"><circle r="100" fill="url(#film)" stroke="url(#rim)" stroke-width="3"/><path d="M-85-28A90 90 0 0 1 12-89Q-46-69-85-28" fill="var(--white)"/><path d="M77 38Q60 83 4 89" stroke="var(--white)" stroke-width="6" fill="none"/><ellipse cx="43" cy="-67" rx="14" ry="7" fill="var(--white)" transform="rotate(24 43 -67)"/></g>
+          </defs>
+          <use id="single" href="#sphere"/><g id="split"></g>
+        </svg>
+        <figcaption><span>One bubble <b id="area"></b></span><span><span id="many"></span> <b id="total"></b></span></figcaption>
+      </figure>
+      <div class="controls">
+        <div class="radius"><label for="radius">Starting radius</label><output id="size" for="radius"></output><input id="radius" type="range" min="2" max="5" step=".5" value="4" data-action="Change radius"></div>
+        <fieldset><legend>Split into</legend><div><button>2</button><button>4</button><button aria-pressed="true">8</button></div></fieldset>
+        <button id="reset" data-action>Reset experiment</button>
+      </div>
+      <p id="result" role="status"></p>
+    </section>
+    <section id="math"><h2>Why does the area grow?</h2><p>The air inside a sphere fills a volume of 4πr³/3. Its outer surface covers 4πr². Splitting the air eight ways halves each radius. Each new sphere has a quarter of the original area, so eight together need twice the film.</p><p>These bubbles stay separate and spherical. We count one surface per bubble and assume a constant film thickness.</p><a href="#compare">Compare another split</a></section>
+  </main>
+</body>
+</html>

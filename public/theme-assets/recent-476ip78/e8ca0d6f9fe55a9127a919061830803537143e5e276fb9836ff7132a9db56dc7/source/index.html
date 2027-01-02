@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Whirligig | Ride pass</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header><b>Whirligig</b><a href="#rides">Ride prices</a></header>
+<main>
+  <h1>One afternoon at the fair</h1>
+  <p id="intro">Each circle buys one credit towards a ride.</p>
+  <section class="pass" aria-label="Ride pass">
+    <svg viewBox="0 0 300 224" aria-hidden="true">
+      <defs><g id="seat"><path d="M-13 0H13V10Q0 20 -13 10Z"/><path d="M-11 0L-6 -12H6L11 0M0 -12V-17" fill="none"/></g></defs>
+      <path d="M92 211L148 96L206 211M18 212H281M148 16V176M68 96H228M92 40L205 153M92 153L205 40" fill="none"/>
+      <circle cx="148" cy="96" r="80" fill="none"/><circle cx="148" cy="96" r="69" fill="none"/><circle cx="148" cy="96" r="11"/>
+      <use href="#seat" x="148" y="22"/><use href="#seat" x="228" y="102"/><use href="#seat" x="68" y="102"/><use href="#seat" x="148" y="182"/>
+      <use href="#seat" x="92" y="46"/><use href="#seat" x="204" y="46"/><use href="#seat" x="92" y="158"/><use href="#seat" x="204" y="158"/>
+      <path d="M252 34l5 12 12 5-12 4-5 13-5-13-12-4 12-5ZM37 139l4 9 9 4-9 4-4 9-4-9-9-4 9-4Z"/>
+    </svg>
+    <div class="holes" aria-hidden="true"></div>
+    <p role="status"><strong id="balance">12</strong> <span>credits left</span></p>
+  </section>
+  <div id="rides" role="group" aria-label="Punch for a ride">
+    <button data-cost="2" data-primary>Teacups <b>2 credits</b></button>
+    <button data-cost="3">Carousel <b>3 credits</b></button>
+    <button data-cost="4">Big wheel <b>4 credits</b></button>
+  </div>
+  <section class="plan"><h2>Your afternoon</h2><button id="undo" disabled>Undo last ride</button><p id="route">No rides yet.</p></section>
+</main>
+<footer>This practice pass is for planning only.</footer>
+</body>
+</html>

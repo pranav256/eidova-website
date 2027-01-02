@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-relay-runtime",
+  "title": "Artulo Relay Runtime",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Roof Current",
+    "audience": "Households exploring rooftop electricity",
+    "purpose": "Compare home demand with solar output at different sunlight levels.",
+    "primaryAction": "Set the sunlight and choose which appliances are on."
+  },
+  "design": {
+    "summary": "A raised panel, a house and a pylon share a dotted wiring diagram. Adjust the sunlight and switch appliances on or off to compare power flows.",
+    "composition": [
+      "An adjustable sunlight strip spans the workbench. The meter labels sit beneath the circuit beside a bank of appliance switches.",
+      "Each direction has a text label and a matching arrow. The diagram fits above the switches on a phone.",
+      "The atlas adapter lays the Artulo wall beside a raised introduction on dotted paper, places setup to the left of the catalog and moves Docs navigation into a horizontal strip."
+    ],
+    "typography": {
+      "body": "Local Inter, tabular numbers",
+      "display": "Inter semibold with short lines"
+    },
+    "palette": {
+      "background": "#f7f8fc",
+      "surface": "#ffffff",
+      "ink": "#1d2332",
+      "muted": "#555e71",
+      "rule": "#a7afc0",
+      "action": "#6035b4",
+      "action-ink": "#ffffff"
+    },
+    "materials": [
+      "Bevelled keys",
+      "Dotted wiring paper",
+      "Cyan and pink lines"
+    ],
+    "useCases": [
+      "Solar education",
+      "Energy demonstrations",
+      "Household budgeting workshops"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Roof Current | Solar power simulator"
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-500-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original work",
+    "license": "MIT for original work. Inter is OFL-1.1. Retained files keep their supplied notices.",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "NOTICE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "content/artulo/design-templates/draft-relay-runtime",
+        "license": "MIT",
+        "files": [
+          "fonts.css",
+          "tokens.css"
+        ],
+        "notices": [
+          "LICENSE.txt",
+          "NOTICE.txt",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/Template-MIT.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/original/LICENSE",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt"
+        ],
+        "note": "Relay Runtime by Pranav supplies the two palette rules and local font declarations. Its reference was Cloudflare Workers Animation by ty, t41jbsu. The wiring artwork and solar example are original."
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-relay-runtime/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-500-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-relay-runtime/assets/inter-latin-500-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt", "source": "draft-relay-runtime/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/Template-MIT.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt"
+    ],
+    "redistributionNotes": "Keep all supplied credits and notices with the source."
+  },
+  "files": [
+    "DESIGN.md",
+    "LICENSE.txt",
+    "NOTICE.txt",
+    "README.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "assets/inter-latin-400-normal.woff2",
+    "assets/inter-latin-500-normal.woff2",
+    "assets/inter-latin-600-normal.woff2",
+    "artulo.css",
+    "fonts.css",
+    "index.html",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/Template-MIT.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "script.js",
+    "styles.css",
+    "tokens.css"
+  ]
+}

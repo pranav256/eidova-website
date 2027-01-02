@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-prism-meadow",
+  "title": "Artulo Prism Meadow · Meadow Ledger",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Meadow Ledger",
+    "audience": "Upper Midwest gardeners planning a sunny wildflower bed",
+    "purpose": "Compare five native flowers by soil moisture and flowering season.",
+    "primaryAction": "Filter the illustrated seed index and save plants to a personal planting list."
+  },
+  "design": {
+    "summary": "Five illustrated wildflowers sit in circular, pearlescent frames above a ruled botanical entry. The selection opens into a planting list with flowering months and soil preferences.",
+    "composition": ["A centred introduction and moisture filter lead to a curved row of botanical lenses.", "A three-column botanical record holds the common and Latin names, season and growing advice.", "A pale green list preserves selections across filters, followed by expandable gardening notes.", "Artulo places a ribbon of previews below the introduction, arranges the catalog in specimen rows and moves the documentation index to the right."],
+    "typography": {"body":"Inter 400 for advice and profile text", "display":"Inter 500 with compact tracking", "selection":"Inter 600 with an underline"},
+    "palette": {"background":"#f7f8f5", "ink":"#202727", "muted":"#596360", "soft":"#e9eee9", "deep":"#162b28", "lilac":"#afa0c2", "mint":"#87b79c", "wheat":"#d7ba7b"},
+    "materials": ["Multicolour optical rims", "Warm uncoated paper", "Ruled specimen records", "Layered botanical illustrations"],
+    "useCases": ["Native plant guides", "Seed library collections", "Museum specimen indexes", "Personal garden planning"]
+  },
+  "entrypoint": "index.html",
+  "pages": [{"path":"index.html", "title":"Meadow Ledger · Native seed index"}],
+  "files": ["index.html", "styles.css", "script.js", "artulo.css", "README.md", "DESIGN.md", "NOTICE.txt", "fonts.css", "theme-lab/kit/prism-meadow.css", "assets/inter-latin-400-normal.woff2", "assets/inter-latin-500-normal.woff2", "assets/inter-latin-600-normal.woff2", "LICENSE", "THIRD_PARTY_NOTICES.txt", "licenses/Inter-LICENSE.txt", "licenses/original/LICENSE", "licenses/lucide-react-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/react-dom-LICENSE.txt"],
+  "siteTheme": {"layout":"atlas", "css":"artulo.css", "fonts":["assets/inter-latin-400-normal.woff2", "assets/inter-latin-500-normal.woff2", "assets/inter-latin-600-normal.woff2"]},
+  "documentation": {"setup":"README.md", "design":"DESIGN.md"},
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted original work)",
+    "license": "MIT",
+    "authored": ["index.html", "styles.css", "script.js", "artulo.css", "README.md", "DESIGN.md", "NOTICE.txt"],
+    "upstream": [
+      {"source":"content/artulo/design-templates/draft-prism-meadow", "license":"MIT", "files":["theme-lab/kit/prism-meadow.css", "fonts.css"], "notices":["LICENSE", "NOTICE.txt", "THIRD_PARTY_NOTICES.txt"]},
+      {"source":"Open Design catalog lineage", "license":"Apache-2.0 label with supplied wording in sections 6 and 9", "files":[], "notices":["licenses/original/LICENSE", "THIRD_PARTY_NOTICES.txt"]}
+    ],
+    "assets": [
+      {"path":"assets/inter-latin-400-normal.woff2", "author":"The Inter Project Authors", "license":"OFL-1.1", "source":"https://github.com/rsms/inter", "notice":"licenses/Inter-LICENSE.txt"},
+      {"path":"assets/inter-latin-500-normal.woff2", "author":"The Inter Project Authors", "license":"OFL-1.1", "source":"https://github.com/rsms/inter", "notice":"licenses/Inter-LICENSE.txt"},
+      {"path":"assets/inter-latin-600-normal.woff2", "author":"The Inter Project Authors", "license":"OFL-1.1", "source":"https://github.com/rsms/inter", "notice":"licenses/Inter-LICENSE.txt"}
+    ],
+    "retainedNotices": ["LICENSE", "NOTICE.txt", "THIRD_PARTY_NOTICES.txt", "licenses/Inter-LICENSE.txt", "licenses/original/LICENSE", "licenses/lucide-react-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/react-dom-LICENSE.txt"],
+    "redistributionNotes": "Preserve the MIT, Open Design and Inter notices. All five flowers and the plant mark are original inline SVGs. Historical runtime licenses document the retained kit."
+  }
+}

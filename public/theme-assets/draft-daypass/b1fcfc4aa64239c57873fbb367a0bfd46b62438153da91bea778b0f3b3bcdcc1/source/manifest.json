@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-daypass",
+  "title": "Artulo Daypass - Event Wallet",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Ink Ferry",
+    "audience": "Visitors choosing island workshops at a harbour print fair",
+    "purpose": "Compare return sailings to three print studios and keep the boarding details together.",
+    "primaryAction": "Choose a crossing and add it to the wallet."
+  },
+  "design": {
+    "summary": "An illustrated ferry ticket changes ink and paper with the selected studio. A chronological wallet keeps boarding deadlines separate from departure times.",
+    "composition": [
+      "Read the timetable on the left and the ferry ticket on the right, with the illustrated harbour above a perforated stub.",
+      "Compare saved crossings in a compact list and open the pier guide for directions and step-free access.",
+      "Artulo uses a striped masthead and tinted sheets, with a side introduction for reading pages and a detachable reference column on setup and detail pages."
+    ],
+    "typography": {"body": "Local Inter 400 and 500 with tabular timings", "display": "Inter 600 with tightly spaced two-line departures heading"},
+    "palette": {"background": "#f4f6f9", "ink": "#1a283b", "action": "#2859c1", "sky": "#c8def8", "apricot": "#f3d2b7", "lilac": "#d9d2f1"},
+    "materials": ["Pastel ticket stock", "Hatched letterpress harbour", "Perforated paper stubs"],
+    "useCases": ["Open studio trails", "Island ferry schedules", "Festival ticket wallets"]
+  },
+  "entrypoint": "index.html",
+  "pages": [{"path": "index.html", "title": "Ink Ferry | Print fair crossings"}],
+  "siteTheme": {
+    "layout": "atlas", "css": "artulo.css",
+    "fonts": ["assets/inter-latin-400-normal.woff2", "assets/inter-latin-500-normal.woff2", "assets/inter-latin-600-normal.woff2"]
+  },
+  "documentation": {"setup": "README.md", "design": "DESIGN.md"},
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original harbour illustration, wallet and adapter",
+    "license": "MIT for authored work. Inter is OFL-1.1. Retained sources keep their original licenses.",
+    "authored": ["index.html", "styles.css", "script.js", "artulo.css", "README.md", "DESIGN.md", "NOTICE.txt"],
+    "upstream": [{
+      "source": "content/artulo/design-templates/draft-daypass",
+      "license": "MIT for the Daypass kit by Pranav. Apache-2.0 catalog notice retained.",
+      "files": ["tokens.css", "fonts.css"],
+      "notices": ["licenses/Template-MIT.txt", "THIRD_PARTY_NOTICES.txt", "licenses/original/LICENSE"],
+      "note": "The light and dark rules open theme-lab/kit/daypass.css. The template recorded Mobile Wallet by James McDonald as a visual reference."
+    }],
+    "assets": [
+      {"path": "assets/inter-latin-400-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "notice": "licenses/Inter-LICENSE.txt", "source": "draft-daypass/assets/inter-latin-400-normal.woff2"},
+      {"path": "assets/inter-latin-500-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "notice": "licenses/Inter-LICENSE.txt", "source": "draft-daypass/assets/inter-latin-500-normal.woff2"},
+      {"path": "assets/inter-latin-600-normal.woff2", "author": "The Inter Project Authors", "license": "OFL-1.1", "notice": "licenses/Inter-LICENSE.txt", "source": "draft-daypass/assets/inter-latin-600-normal.woff2"}
+    ],
+    "retainedNotices": ["LICENSE.txt", "NOTICE.txt", "THIRD_PARTY_NOTICES.txt", "licenses/Template-MIT.txt", "licenses/Inter-LICENSE.txt", "licenses/lucide-react-LICENSE.txt", "licenses/react-dom-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/original/LICENSE"],
+    "redistributionNotes": "Keep the Inter license, original catalog notice and template attribution with the artwork and source. React and Lucide notices cover upstream preview dependencies."
+  },
+  "files": [
+    "index.html", "styles.css", "script.js", "artulo.css", "tokens.css", "fonts.css", "README.md", "DESIGN.md", "NOTICE.txt",
+    "assets/inter-latin-400-normal.woff2", "assets/inter-latin-500-normal.woff2", "assets/inter-latin-600-normal.woff2",
+    "LICENSE.txt", "THIRD_PARTY_NOTICES.txt", "licenses/Template-MIT.txt", "licenses/Inter-LICENSE.txt", "licenses/lucide-react-LICENSE.txt", "licenses/react-dom-LICENSE.txt", "licenses/react-LICENSE.txt", "licenses/original/LICENSE"
+  ]
+}

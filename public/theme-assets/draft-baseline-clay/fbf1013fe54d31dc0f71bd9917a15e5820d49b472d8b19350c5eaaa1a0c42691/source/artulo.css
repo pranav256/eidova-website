@@ -1,0 +1,33 @@
+@font-face { font-family:PleatInter; font-weight:400; font-display:swap; src:url('assets/inter-latin-400-normal.woff2') }
+@font-face { font-family:PleatInter; font-weight:500; font-display:swap; src:url('assets/inter-latin-500-normal.woff2') }
+@font-face { font-family:PleatInter; font-weight:600; font-display:swap; src:url('assets/inter-latin-600-normal.woff2') }
+.site-theme-frame[data-site-theme='draft-baseline-clay'] {
+  --site-font:PleatInter,system-ui,sans-serif; --site-display:var(--site-font); --site-background:#f7eee6; --site-surface:#fff8f1; --site-ink:#2b211c; --site-muted:#5a4b43; --site-rule:#dac8b9; --site-action:#843f23; --site-action-ink:#fff8f1; --site-section-gap:clamp(1.5rem,3vw,3.2rem); --glaze:#ead6c7; --clay-shadow:.4rem .55rem 1.2rem #805c462a,-.36rem -.36rem 1rem #ffffffaa;
+  &[data-appearance='dark'] { --site-background:#2b211c; --site-surface:#392b24; --site-ink:#fff8f1; --site-muted:#ead6c7; --site-rule:#735949; --site-action:#ffc394; --site-action-ink:#2b211c; --glaze:#48382f; --clay-shadow:.4rem .55rem 1.2rem #0006,-.3rem -.3rem 1rem #ffffff05 }
+  @media(prefers-color-scheme:dark) { &[data-appearance='system'] { --site-background:#2b211c; --site-surface:#392b24; --site-ink:#fff8f1; --site-muted:#ead6c7; --site-rule:#735949; --site-action:#ffc394; --site-action-ink:#2b211c; --glaze:#48382f; --clay-shadow:.4rem .55rem 1.2rem #0006,-.3rem -.3rem 1rem #ffffff05 } }
+  & .site-theme-header > header { position:relative; top:auto; background:var(--site-background); border:none }
+  & .header-inner { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem; padding-block:1rem }
+  & .desktop-navigation { padding:.6rem; background:var(--glaze); border-radius:1.5rem }
+  & .desktop-navigation a[aria-current='page'] { background:var(--site-surface); border-radius:1rem; box-shadow:var(--clay-shadow) }
+  & .site-theme-controls { display:flex; gap:1rem; flex-wrap:wrap; padding:1rem var(--site-gutter); background:var(--site-surface); justify-content:space-around }
+  & .site-theme-main { display:grid; grid-template-columns:minmax(0,1fr); max-width:96rem; gap:var(--site-section-gap) }
+  & .site-theme-main>.site-theme-secondary { padding:1.3rem; background:var(--glaze); border-radius:1.5rem; display:flex; gap:1.5rem; align-items:center; flex-wrap:wrap }
+  & .site-theme-main>.site-theme-secondary>* { min-width:0; flex:1 1 20rem }
+  & h1 { font-size:clamp(2.55rem,5.4vw,5rem); line-height:1.08; font-weight:600; letter-spacing:-.055em; overflow-wrap:anywhere }
+  & :is(.home-hero,.migration-heading,.migration-playground,.docs-layout,.resource-list,[aria-label='Theme catalog']>:where(ul),.footer-top) { display:grid; grid-template-columns:minmax(0,1fr); gap:var(--site-section-gap); align-items:start }
+  & .home-hero { padding:0; min-height:0; align-items:center }
+  & .home-hero-copy { text-align:left; margin:0 }
+  & .theme-wall { padding:1.25rem; border-radius:2rem; width:100%; background:var(--glaze) }
+  & :is(.resource-list>li,[aria-label='Theme catalog']>ul>li) { min-width:0; padding:1.45rem; border:0; background:var(--site-surface); border-radius:1.75rem; box-shadow:var(--clay-shadow) }
+  & :is(.docs-navigation,.migration-playground-chooser) { display:grid; gap:1rem; padding:1.3rem; border-radius:1.6rem; background:var(--glaze); position:static }
+  & :is(.docs-section,.migration-setup) { padding:1.45rem; margin-bottom:2rem; border-radius:1.6rem; background:var(--site-surface) }
+  & .site-theme-footer { padding:2rem var(--site-gutter); background:var(--glaze) }
+  @media(min-width:62rem) {
+    & .site-theme-main:has(>.site-theme-hero)>.site-theme-secondary { grid-area:2/1 }
+    & :is(.home-hero,.migration-heading) { grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) }
+    & .theme-wall { grid-area:1/1 }
+    & :is(.docs-layout,.migration-playground) { grid-template-columns:minmax(14rem,1fr) minmax(0,3fr) }
+    & :is(.resource-list,[aria-label='Theme catalog']>ul,.footer-top) { grid-template-columns:repeat(3,minmax(0,1fr)); align-items:stretch }
+    & :is(.resource-list,[aria-label='Theme catalog']>ul)>:first-child { grid-column:span 2; grid-row:span 2; align-self:start }
+  }
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Soft Ground | Track atlas</title>
+  <meta name="description" content="Study four animal tracks, switch between a single impression and a trail, and use the key to narrow a mystery print.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><strong>Soft Ground</strong><a href="#key">Identification key</a><a href="#field">Field notes</a></header>
+  <main>
+    <section id="atlas">
+      <nav aria-label="Specimens"><h1>Tracks in mud</h1><p class="intro">Choose an animal to inspect its footprints.</p>
+        <button aria-pressed="true">Fox</button><button>Deer</button><button>Duck</button><button>Badger</button>
+      </nav>
+      <figure>
+        <svg viewBox="0 0 640 410" role="img" aria-labelledby="print-title">
+          <title id="print-title">Fox track</title>
+          <defs>
+            <g id="Fox"><path d="M-30 24Q0-28 30 24Q48 56 0 44Q-49 56-30 24"/><ellipse cx="-38" cy="-8" rx="9" ry="16"/><ellipse cx="38" cy="-8" rx="9" ry="16"/><ellipse cx="-13" cy="-29" rx="10" ry="19"/><ellipse cx="13" cy="-29" rx="10" ry="19"/><path d="M-15-50L-10-61V-50M11-50L15-61V-50"/></g>
+            <g id="Deer"><path d="M-7 35Q-65 56-27-31L-8-57Q-1-42-7 35M7 35Q65 56 27-31L8-57Q1-42 7 35"/></g>
+            <g id="Duck"><path d="M0 48L-54-22Q-10 3 0-60Q10 3 54-22Z"/><path d="M0 38V-35M0 38L-41-13M0 38L41-13" stroke="var(--paper)" stroke-width="2"/></g>
+            <g id="toe"><ellipse rx="8" ry="12"/><path d="M-2-16L1-41L3-16Z"/></g>
+            <g id="Badger"><use href="#toe" x="-40" y="-7"/><use href="#toe" x="-20" y="-19"/><use href="#toe" y="-23"/><use href="#toe" x="20" y="-19"/><use href="#toe" x="40" y="-7"/><path d="M-45 20Q0-16 45 20Q50 53 0 48Q-48 53-45 20"/></g>
+          </defs>
+          <path d="M32 205H608M320 20V390" stroke="var(--rule)" stroke-dasharray="3 8"/><circle cx="320" cy="205" r="170" fill="none" stroke="var(--rule)"/>
+          <g id="imprints" fill="currentColor"><use href="#Fox" transform="translate(320 205) scale(2.6)"/></g>
+        </svg>
+        <figcaption><span id="caption">Fox</span><button data-action id="trail" aria-pressed="false">Show trail</button></figcaption>
+      </figure>
+      <aside><h2>Look for</h2><p id="clue" aria-live="polite"></p><p>Illustrations show shape. Sizes vary in the field.</p></aside>
+    </section>
+      <section id="key"><h2>What did you find?</h2><div><label>Visible feature <select data-action="Match a feature"><option value="">Select a feature</option><option value="Duck">Webbed toes</option><option value="Badger">Five claw marks</option><option value="Fox">Four toe pads</option><option value="Deer">Split hoof</option></select></label><p id="match" role="status"></p><a href="#atlas">Inspect the print</a></div></section>
+    <section id="field"><h2>On soft ground</h2><p>Look for a sequence of prints. Rain can fill a single mark and make two toes appear joined. Compare several impressions before naming the animal.</p></section>
+  </main>
+  <footer>Soft Ground field atlas</footer>
+</body>
+</html>

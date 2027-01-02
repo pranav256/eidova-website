@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-ghost-core",
+  "title": "Ghost Core · Wattcase",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Wattcase",
+    "audience": "Camera crews planning battery use on location",
+    "purpose": "Estimate how long a camera battery can run a chosen set of devices with a reserve.",
+    "primaryAction": "Choose watt-hours and reserve, then compare runtime as device loads change."
+  },
+  "design": {
+    "summary": "A field meter presents usable energy, load and estimated hours. Illustrated channels for camera, monitor and transmitter sit beneath a segmented battery.",
+    "composition": [
+      "Recessed power display",
+      "Battery capacity and reserve selectors",
+      "Three illustrated input channels",
+      "Host control bank with inset catalog and chapter grid"
+    ],
+    "typography": {
+      "body": "Inter 400 with Arial fallback",
+      "display": "Inter 600",
+      "mono": "Consolas and Courier New"
+    },
+    "palette": {
+      "background": "#ddddd5",
+      "ink": "#191d21",
+      "surface": "#e9e9e2",
+      "stage": "#131a20",
+      "action": "#075fc4",
+      "indicator": "#a8300a"
+    },
+    "materials": [
+      "Machined seams",
+      "Recessed meter",
+      "Vented silver enclosure"
+    ],
+    "useCases": [
+      "Camera crew planning",
+      "Equipment runtime estimation",
+      "Energy education"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Wattcase | Camera battery planner"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 813,
+      "sha256": "fd9863dd4ad5829352616559c01622e131e13f3bc96a97351e8c11b0a633473e",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "fca5434e7a4959764e807b3e927d96845f27aa8bd74584b8e83543f91a6df22a",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "NOTICE.txt",
+      "bytes": 437,
+      "sha256": "3136afd68c4887b4a705c6f680d1ec997ccbc8f0de80a48722aae9a752570ded",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 795,
+      "sha256": "f249d00712638d4f92c46e10dcd52732a02e0df62c364c5e2fbb42c87e1163e2",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 568,
+      "sha256": "5eb205d7fca0488e31dd0707f4f8d7425057fb90d4bada6c4dc4a44d07a5b0d5",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 5505,
+      "sha256": "fd78cc74c467714ed68a4a73fba08f1b1c1a35097b036460da5533bc2b9a9bf3",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "assets/inter-latin-400-normal.woff2",
+      "bytes": 23664,
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "assets/inter-latin-600-normal.woff2",
+      "bytes": 24452,
+      "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+      "mimeType": "font/woff2",
+      "binary": true
+    },
+    {
+      "path": "index.html",
+      "bytes": 3934,
+      "sha256": "47c49da981427119b733e5b339666bc06531e728e81e0167647fa1df149a1e7c",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "licenses/Inter-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/lucide-react-LICENSE.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/react-dom-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "licenses/retained-MIT.txt",
+      "bytes": 1063,
+      "sha256": "8b229500bd66286f84b0f1ba50b898a0bbd1bec4cf44fcff1189c851fe3ae3e6",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 4649,
+      "sha256": "7ac27876a0e2c6d34042db48479940e9f601033297befd8e01cedbc433ff5b05",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "power.css",
+      "bytes": 5661,
+      "sha256": "afa5a50d08326c1099aab71b4f397fea695ce3d3a31b13f292f9538639c42a0e",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "power.js",
+      "bytes": 1992,
+      "sha256": "b74c70e4450b9340574d506d80424d55fcf6fc048df30fc527434fcc71ac5247",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "tokens.css",
+      "bytes": 1515,
+      "sha256": "855f5bf419e82dce5abfa48aac8d6f0a8b1d89be9136e502e7012980ed8d0af9",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": [
+      "assets/inter-latin-400-normal.woff2",
+      "assets/inter-latin-600-normal.woff2"
+    ]
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "README.md",
+      "artulo.css",
+      "index.html",
+      "power.css",
+      "power.js"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/draft-ghost-core",
+        "license": "MIT",
+        "files": [
+          "tokens.css"
+        ],
+        "notices": [
+          "licenses/retained-MIT.txt",
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt",
+          "licenses/lucide-react-LICENSE.txt"
+        ]
+      },
+      {
+        "source": "Original catalog notice retained with Ghost Core · Wattcase",
+        "license": "Apache-2.0-labelled supplied terms with modified sections 6 and 9",
+        "files": [],
+        "notices": [
+          "licenses/original/LICENSE"
+        ]
+      },
+      {
+        "source": "Inter Latin from @fontsource/inter 5.3.0",
+        "license": "OFL-1.1",
+        "files": [
+          "assets/inter-latin-400-normal.woff2",
+          "assets/inter-latin-600-normal.woff2"
+        ],
+        "notices": [
+          "licenses/Inter-LICENSE.txt"
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "path": "assets/inter-latin-400-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-ghost-core/assets/inter-latin-400-normal.woff2"
+      },
+      {
+        "path": "assets/inter-latin-600-normal.woff2",
+        "author": "The Inter Project Authors",
+        "license": "OFL-1.1",
+        "notice": "licenses/Inter-LICENSE.txt",
+        "source": "draft-ghost-core/assets/inter-latin-600-normal.woff2"
+      }
+    ],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/retained-MIT.txt"
+    ],
+    "redistributionNotes": "Retain Ghost Core material notices, supplied license terms, MIT and Inter OFL. The planner and camera kit drawings are original MIT work."
+  },
+  "revision": "a4a1390697cb2ced628412a61b638c7e5c1bc9b782dc7d05cd875f3c70073f0a",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 66621,
+    "sha256": "014c245fa54a24e08866b0b600a7106eca5bfb33e36df672604ad7306e23a6a4",
+    "mimeType": "application/gzip"
+  }
+}

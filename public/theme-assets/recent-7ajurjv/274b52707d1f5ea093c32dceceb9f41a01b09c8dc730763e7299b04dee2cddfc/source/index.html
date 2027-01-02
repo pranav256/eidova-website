@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Walls in June | A courtyard sketchbook</title>
+  <link rel="stylesheet" href="sketchbook.css">
+  <script src="album.js" defer></script>
+</head>
+<body id="top">
+  <header>
+    <h1><svg viewBox="0 0 40 46" aria-hidden="true"><path d="M2 44V20a18 18 0 0 1 36 0v24H2Z" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="23" cy="15" r="6" fill="#b77c52"/><path d="M2 44V25h9v6h9v6h9v7Z"/></svg>Walls in June</h1>
+    <span>Drawings by Inés Vale</span>
+    <a href="#process">Print process ↓</a>
+  </header>
+  <main>
+    <div class="album">
+      <section aria-label="Courtyard drawings" aria-live="polite">
+        <article id="steps">
+          <figure>
+            <img src="fig-steps.svg" width="900" height="690" alt="Sunlit stone steps rise through a coral arch. A fig branch hangs over a distant white village.">
+            <figcaption>01 / 03 <span>Ochre, madder and pine</span></figcaption>
+          </figure>
+          <div class="memory">
+            <time datetime="2025-06-03">3 June 2025</time>
+            <h2>Fig Steps</h2>
+            <p>Eleven steps up, ten down. The last disappeared into shade.</p>
+          </div>
+        </article>
+        <article id="court">
+          <figure>
+            <img src="blue-court.svg" width="900" height="690" alt="A blue tiled pool reflects a cypress between pink walls. Two swallows skim the courtyard.">
+            <figcaption>02 / 03 <span>Indigo, rose and chalk</span></figcaption>
+          </figure>
+          <div class="memory">
+            <time datetime="2025-06-12">12 June 2025</time>
+            <h2>Blue Court</h2>
+            <p>Two swallows crossed the pool every few minutes. I waited until their shadows touched in the water and drew that little knot first.</p>
+          </div>
+        </article>
+        <article id="walk">
+          <figure>
+            <img src="glass-walk.svg" width="900" height="690" alt="A glass garden roof casts a lattice of shadows over broad banana leaves and an empty wooden chair.">
+            <figcaption>03 / 03 <span>Celadon, olive and rust</span></figcaption>
+          </figure>
+          <div class="memory">
+            <time datetime="2025-06-26">26 June 2025</time>
+            <h2>Glass Walk</h2>
+            <p>Someone had dragged a kitchen chair into the conservatory. I drew standing up, then sat in the chair to listen to the rain.</p>
+          </div>
+        </article>
+      </section>
+      <div class="picker" hidden>
+        <button id="enlarge" type="button">Enlarge print <span aria-hidden="true">↗</span></button>
+        <fieldset aria-label="Choose a drawing">
+          <label><input type="radio" name="place" aria-controls="steps" checked><img src="fig-steps.svg" alt="">Fig Steps</label>
+          <label><input type="radio" name="place" aria-controls="court"><img src="blue-court.svg" alt="">Blue Court</label>
+          <label><input type="radio" name="place" aria-controls="walk"><img src="glass-walk.svg" alt="">Glass Walk</label>
+        </fieldset>
+      </div>
+    </div>
+    <section id="process" aria-labelledby="method">
+      <h2 id="method">From pencil to print</h2>
+      <p>I carried three folded sheets through the courtyards of my imaginary hometown, Valdoro. Each drawing started with the brightest patch of wall. I left that part of the paper bare.</p>
+      <p>Back at the table I cut a stencil for each color. A little daylight between the layers gives the steps and the panes of glass their white edges. These digital prints follow the same order, from light to dark.</p>
+    </section>
+  </main>
+  <footer>Valdoro sketchbook · No. 3 <a href="#top">Back to the drawings ↑</a></footer>
+  <dialog aria-labelledby="print-name">
+    <form method="dialog"><strong id="print-name"></strong><button>Close print ×</button></form>
+    <img alt="">
+  </dialog>
+</body>
+</html>

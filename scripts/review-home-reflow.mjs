@@ -10,7 +10,7 @@ const browser = await chromium.launch(browserLaunchOptions());
 const failures = [];
 let cases = 0;
 try {
-  for (const theme of ['ant', 'arc', 'beam-custom', 'draft-deepsec-lab', 'eidova-default']) for (const mode of ['light', 'dark']) {
+  for (const theme of ['ant', 'arc', 'beam-custom', 'draft-deepsec-lab', 'artulo-default']) for (const mode of ['light', 'dark']) {
     const context = await browser.newContext({ baseURL: origin, reducedMotion: 'reduce', colorScheme: mode });
     try {
       const page = await context.newPage();
@@ -40,7 +40,7 @@ try {
           return { count: values.length, split, cover, cropped, repeated, overflow: document.documentElement.scrollWidth > innerWidth };
         });
         cases++;
-        if (result.count !== 3 || result.split.length || result.overflow || result.cropped || result.repeated || (theme !== 'eidova-default' && !result.cover)) {
+        if (result.count !== 3 || result.split.length || result.overflow || result.cropped || result.repeated || (theme !== 'artulo-default' && !result.cover)) {
           failures.push({ theme, mode, width, root, ...result });
         }
       }

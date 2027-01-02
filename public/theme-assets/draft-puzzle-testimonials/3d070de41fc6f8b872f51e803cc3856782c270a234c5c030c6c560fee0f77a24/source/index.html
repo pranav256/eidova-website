@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wordmates | Compound word puzzles</title>
+  <meta name="description" content="Join two everyday words into one new word. Play three rounds and collect nine definitions.">
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="styles.css"><script defer src="script.js"></script>
+</head>
+<body id="top">
+  <header><a href="#top" class="brand"><svg viewBox="0 0 64 40" aria-hidden="true"><path d="M1 3H31V13A9 9 0 1 1 31 27V37H1Z"/><path d="M36 3H63V37H36V31A12 12 0 0 0 36 9Z"/></svg>Wordmates</a><a href="#book">My dictionary <span id="total">0</span></a></header>
+  <main>
+    <section class="play" aria-labelledby="title">
+      <div class="lesson">
+        <p id="round">Round 1 of 3</p>
+        <h1 id="title">Two little words.<br>One big idea.</h1>
+        <p>Choose a top piece, then its partner below.</p>
+        <div class="answer"><p role="status" id="message">Find three pairs to fill your dictionary.</p><button id="hint">Give me a clue</button><button id="next" hidden>Next round</button></div>
+      </div>
+      <div class="pieces" role="group" aria-label="Word pieces"></div>
+      <noscript>Turn on JavaScript to play the word puzzles.</noscript>
+    </section>
+    <section id="book"><h2>My dictionary</h2><div><p id="empty">Each match adds a definition here. The collection lasts until you start over or reload.</p><dl></dl></div></section>
+    <details><summary>What is a compound word?</summary><p>Two complete words can join to name something new. A box for lunch becomes a lunchbox. Read each half aloud and listen for a word you know.</p></details>
+  </main>
+  <footer><button id="restart">Start over</button><a href="#top">Back to the puzzle</a></footer>
+</body>
+</html>

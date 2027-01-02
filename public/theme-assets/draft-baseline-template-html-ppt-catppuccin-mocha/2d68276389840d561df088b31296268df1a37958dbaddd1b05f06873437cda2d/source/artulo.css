@@ -1,0 +1,39 @@
+@font-face{font-family:'Midnight Berth Inter';font-weight:400;font-display:swap;src:url('./assets/inter-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Midnight Berth Inter';font-weight:500;font-display:swap;src:url('./assets/inter-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Midnight Berth Inter';font-weight:600;font-display:swap;src:url('./assets/inter-latin-600-normal.woff2') format('woff2')}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha']{--site-background:#eff1f5;--site-surface:#fff;--site-ink:#34354c;--site-muted:#575b71;--site-action:#69409c;--site-action-ink:#fff;--site-rule:#777d97;--site-font:'Midnight Berth Inter',system-ui,sans-serif;--site-display:'Midnight Berth Inter',system-ui,sans-serif;--site-gutter:clamp(1rem,5vw,5rem);overflow-wrap:anywhere;color-scheme:light}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'][data-appearance=dark]{--site-background:#1e1e2e;--site-surface:#313244;--site-ink:#cdd6f4;--site-muted:#bac2de;--site-action:#cba6f7;--site-action-ink:#181825;--site-rule:#7f849c;color-scheme:dark}
+@media(prefers-color-scheme:dark){.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'][data-appearance=system]{--site-background:#1e1e2e;--site-surface:#313244;--site-ink:#cdd6f4;--site-muted:#bac2de;--site-action:#cba6f7;--site-action-ink:#181825;--site-rule:#7f849c;color-scheme:dark}}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] :is(button,select,.connect-link,.migration-link){min-height:2.75rem;height:auto;max-width:100%;white-space:normal;border-radius:.9rem}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] :is(.header-inner,.site-theme-controls,.footer-meta){display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;width:100%;gap:.9rem}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] .theme-wall{position:relative;width:100%;height:clamp(17rem,35vw,32rem);overflow:hidden;box-sizing:border-box}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] .site-theme-header{display:grid;gap:1rem;padding-block:1rem}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] .site-theme-controls{padding:1rem;background:var(--site-surface);border-radius:.9rem;justify-content:center}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] .home-hero{min-height:auto;display:flex;flex-direction:column;align-items:center;text-align:center;gap:2rem}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] .home-hero h1{font-size:clamp(2.5rem,5.5vw,5.7rem);letter-spacing:-.06em;line-height:1.04;font-weight:500}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] :is(.theme-wall,[aria-labelledby='theme-preview-heading'] figure){border-radius:1.4rem;background:var(--site-surface);border:.75rem solid var(--site-surface)}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] .home-stats{display:flex;justify-content:space-evenly;flex-wrap:wrap;gap:1.5rem;padding:1.2rem;border-block:.08rem solid var(--site-rule)}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] :is([aria-label='Theme catalog']>ul,.docs-layout,.migration-playground,.footer-top){display:grid;grid-template-columns:minmax(0,1fr);gap:1.4rem;align-items:start}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] [aria-label='Theme catalog']>ul>li{border-radius:1.2rem;background:var(--site-surface);border:0;padding:1.25rem;box-shadow:none}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] .docs-navigation{position:static;background:var(--site-surface);padding:1.4rem;border-radius:.9rem}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] .site-theme-footer{border-top:.08rem solid var(--site-rule);padding-block:2.4rem}
+@media(min-width:65rem){.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] [aria-label='Theme catalog']>ul{grid-template-columns:repeat(3,minmax(0,1fr))}.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] .docs-layout{grid-template-columns:16rem minmax(0,1fr)}.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] :is(.footer-top,.migration-playground){grid-template-columns:minmax(0,1fr) minmax(0,2fr)}}
+
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] .docs-layout {display:grid;grid-template-columns:12rem minmax(0,1fr);gap:2rem}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] .docs-layout > .docs-navigation {position:static;align-content:start;min-width:0;overflow-wrap:anywhere;grid-area:auto}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] .docs-layout > .docs-content {min-width:0;grid-area:auto}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] .migration-playground {display:grid;grid-template-columns:minmax(0,1fr);gap:1.25rem;align-items:start}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] .migration-playground > .migration-playground-chooser {grid-area:auto;grid-template-columns:minmax(0,1fr);overflow-wrap:anywhere}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] .migration-playground > .migration-playground-detail {grid-area:auto;grid-template-columns:minmax(0,1fr)}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] .migration-playground-list {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,max(10rem,calc((100% - 2rem) / 3))),1fr));gap:.4rem}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] .migration-playground-chooser :is(.migration-filters,label,input,button,li,a) {min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] .migration-filters label {grid-template-columns:minmax(0,1fr)}
+@media (max-width:60rem) {
+  .site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] :is(.docs-layout,.migration-playground) {grid-template-columns:minmax(0,1fr)}
+  .site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] .docs-layout > :is(.docs-navigation,.docs-content),
+  .site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] .migration-playground > :is(.migration-playground-chooser,.migration-playground-detail) {grid-area:auto}
+}
+@media (max-width:32rem) {
+  .site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] .docs-layout > .docs-navigation,
+  .site-theme-frame[data-site-theme='draft-baseline-template-html-ppt-catppuccin-mocha'] .migration-playground-list {grid-template-columns:minmax(0,1fr)}
+}

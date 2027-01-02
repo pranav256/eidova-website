@@ -1,0 +1,60 @@
+/* Hallmark · Tv Style · a rehearsal cue board */
+/* The timer carries the only oversized numerals. */
+:root { --font:"Helvetica Neue",Helvetica,Arial,sans-serif; --edge:.0625rem solid var(--border); --seam:#090909; color-scheme:dark }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { background:var(--background); color:var(--foreground); margin:auto; max-width:90rem; padding-inline:clamp(1rem,5vw,5rem); font:1rem/1.5 var(--font) }
+header,footer,nav { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem }
+header,footer { padding:1.05rem 0 }
+header { border-bottom:var(--edge) }
+a,button,summary { color:inherit; text-underline-offset:.24rem; min-height:2.75rem; cursor:pointer }
+a { display:inline-flex; align-items:center }
+.brand { gap:.6rem; font-size:1.35rem; font-weight:bold; text-decoration:none; letter-spacing:-.03em }
+.brand svg,#status { color:var(--primary) }
+button,input { font:inherit; color:inherit; border:var(--edge); border-radius:var(--radius); min-height:3rem; padding:.55rem .8rem }
+button { background:var(--secondary); font-weight:600; box-shadow:var(--shadow-button) }
+button:hover { background:var(--accent) }
+button:disabled { color:var(--muted-foreground); cursor:default }
+#run { background:var(--primary); color:var(--primary-foreground); box-shadow:var(--shadow-primary) }
+#run:hover { background:var(--foreground) }
+:focus-visible { outline:.18rem solid var(--ring); outline-offset:.24rem }
+h1,h2,p { margin:0; overflow-wrap:anywhere; min-width:0 }
+h1,h2 { line-height:1.08; letter-spacing:-.045em }
+h1 { font-size:clamp(2.15rem,4.5vw,4.2rem); margin:clamp(2rem,3vw,3.4rem) 0 1.6rem }
+h2 { font-size:clamp(1.6rem,2.6vw,2.5rem) }
+p { color:var(--muted-foreground); max-width:39ch; margin-top:.75rem }
+.desk { display:grid; grid-template-columns:minmax(0,2.6fr) minmax(0,1fr); align-items:center; gap:clamp(1.2rem,4vw,4rem); padding-bottom:clamp(2rem,4vw,4rem) }
+.board { container-type:inline-size }
+.readout { display:grid; grid-template-columns:1fr 1fr .28fr 1fr 1fr; align-items:center; gap:1cqw; font-size:30cqw; font-variant-numeric:tabular-nums; line-height:1.18; font-weight:700; text-align:center }
+.readout span { position:relative; background:var(--card); border-radius:var(--radius); box-shadow:var(--shadow-inset); color:var(--tv-amber) }
+.readout span::after { content:''; position:absolute; inset:49% 0 auto; height:1.5%; background:var(--seam); box-shadow:0 .06rem var(--border) }
+strong { font-size:.58em; color:var(--foreground); line-height:1; padding-bottom:.18em }
+.keys { display:grid; grid-template-columns:1.6fr 1fr 1fr; gap:.55rem; margin-top:1rem }
+.monitor { align-self:stretch; display:flex; flex-direction:column; justify-content:center; min-width:0; padding-left:clamp(1rem,3vw,3rem); border-left:var(--edge) }
+.monitor svg { width:100%; max-width:18rem; color:var(--tv-cyan) }
+#status { margin:1.2rem 0 .5rem; font-weight:600 }
+#sheet,#help { display:grid; align-items:start; grid-template-columns:minmax(0,1fr) minmax(0,1.8fr); gap:2rem; border-top:var(--edge); padding:clamp(2rem,3vw,3.5rem) 0 }
+fieldset { margin:0; padding:0; border:0; min-width:0 }
+legend { padding:0 0 .75rem; color:var(--muted-foreground) }
+.row { display:grid; grid-template-columns:2rem minmax(0,1fr) 6rem 2rem; gap:.55rem; align-items:center; padding:.55rem .75rem; border-top:var(--edge); color:var(--muted-foreground) }
+.row[aria-current=step] { background:var(--card); box-shadow:inset .2rem 0 var(--primary); color:var(--primary) }
+input { min-width:0; width:100%; background:var(--input); color:var(--foreground); box-shadow:var(--shadow-inset) }
+input:disabled { opacity:1; background:none; box-shadow:none; border-color:transparent }
+details { border-bottom:var(--edge) }
+summary { padding:.8rem 0; font-size:1.1rem }
+summary:hover,a:hover { color:var(--tv-cyan) }
+details p { max-width:60ch; margin:0 0 1.25rem }
+footer { border-top:var(--edge); color:var(--muted-foreground) }
+@media(max-width:50rem) {
+  .desk,#sheet,#help { grid-template-columns:minmax(0,1fr); gap:1.4rem }
+  .monitor { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2fr); column-gap:1.3rem; border:0; padding:0 }
+  .monitor svg { grid-row:span 3; align-self:center }
+  #status,#upcoming { margin:.25rem 0 }
+  .keys { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  #run { grid-column:1/-1 }
+  .row { grid-template-columns:1.4rem minmax(0,1fr) 4.9rem 1.5rem; gap:.32rem; padding:.45rem .55rem; font-size:.94rem }
+  input { padding-inline:.45rem }
+  header,nav { font-size:.875rem; gap:.6rem }
+  .brand { font-size:1.12rem }
+  .brand svg { width:2rem }
+}

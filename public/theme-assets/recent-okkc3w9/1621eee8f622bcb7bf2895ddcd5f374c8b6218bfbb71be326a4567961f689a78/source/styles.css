@@ -1,0 +1,38 @@
+:root{--paper:#f2f0e8;--ink:#393831;--surface:#fcfbf8;--rule:#c2bfb2;--muted:#66645c;--action:#9a3525;--on:#fcfbf8;--display:Georgia,serif}
+:root[data-mode=dark]{color-scheme:dark;--paper:#24231f;--ink:#f2f0e8;--surface:#302e29;--rule:#706e60;--muted:#ccc8b7;--action:#e9d5a2;--on:#393831}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.5 Georgia,serif}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{font-family:var(--display);line-height:1.05}
+a{color:inherit;text-underline-offset:.22em}
+button,input,select,textarea{font:inherit;max-width:100%;min-height:2.8rem;color:inherit;accent-color:var(--action)}
+button,select,summary{cursor:pointer}
+button:disabled{cursor:default;opacity:.55}
+:focus-visible{outline:.2rem solid var(--ink);outline-offset:.2rem}
+[hidden]{display:none!important}
+body{background-image:linear-gradient(90deg,var(--rule) .035rem,transparent .035rem),linear-gradient(var(--rule) .035rem,transparent .035rem);background-size:2rem 2rem}
+header,main{width:min(90%,69rem);margin:auto}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:1.8rem 0}
+header b{font-size:1.55rem}
+header a{display:grid;align-items:center;min-height:2.8rem}
+article{background:var(--paper);border:.065rem solid var(--rule);box-shadow:.45rem .5rem var(--rule);display:grid;grid-template-columns:1fr 1fr;padding:clamp(1.1rem,4vw,4rem);gap:3rem}
+svg{width:10rem;display:block;margin:0 0 2rem auto}
+h1{font:normal clamp(2.4rem,5vw,4rem)/1 Georgia,serif;letter-spacing:-.055em}
+p{max-width:38ch;margin-top:1rem}
+article section{border-inline-start:.065rem solid var(--rule);padding-left:2.5rem;align-self:center}
+textarea{width:100%;padding:.65rem;display:block;margin:.6rem 0;background:var(--surface);border:.065rem solid var(--rule);resize:vertical;line-height:1.6}
+button{display:block;margin-top:1.2rem;border:0;background:var(--action);color:var(--on);padding:.7rem 1.4rem}
+small{font:1rem/1.5 'Courier New',monospace}
+.tape,#key{background:var(--surface);padding:1.4rem clamp(1rem,4vw,3rem);margin:2.1rem 0;border-block:.2rem dashed var(--rule)}
+.tape h2,label{font:600 1rem 'Courier New',monospace}
+output{display:block;font:600 clamp(1.2rem,2.6vw,2rem)/1.4 monospace;overflow-wrap:anywhere;margin-top:.65rem;color:var(--action)}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(7rem,1fr));gap:.8rem}
+dt,dd{display:inline;font:1.05rem monospace}
+dd{margin-left:1rem}
+dt{font-weight:bold}
+#key p{max-width:none}
+@media(max-width:46rem){header{padding:.8rem 0}
+article{grid-template-columns:minmax(0,1fr);gap:1.4rem}
+article section{border-left:0;padding:0}
+svg{width:7rem;margin-bottom:.85rem}
+.tape{margin:1.5rem 0}}

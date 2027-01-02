@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tapedeck Eight | The missing take sheet</title>
+  <meta name="description" content="A close-listening exercise. Audition four short synthesized takes, trace the added sounds, and reconstruct a lost recording order.">
+  <link rel="stylesheet" href="styles.css"><script defer src="script.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#desk">Skip to listening desk</a>
+  <header><a class="brand" href="#top">Tapedeck <span>Eight</span></a><nav aria-label="Workshop"><a href="#field-notes">Field notes</a><button id="mode" aria-pressed="false">Light surface</button></nav></header>
+  <main>
+    <section class="opening" aria-labelledby="title">
+      <div><p class="eyebrow">Listening room / Exercise 01</p><h1 id="title">The missing<br>take sheet.</h1></div>
+      <div class="brief"><p>Four takes. One lost running order.</p><p>Each pass keeps the sounds from the last and adds one new cue. Listen for what arrives, then put the reels in recording order.</p><a href="#desk">Open the listening desk <span aria-hidden="true">↓</span></a></div>
+    </section>
+    <section id="desk" aria-labelledby="desk-title">
+      <div class="desk-head"><div><p class="eyebrow">Session 08 / Room tone</p><h2 id="desk-title">Follow the additions.</h2></div><div class="session-label">4 reels <span>3.6 seconds each</span></div></div>
+      <div class="workbench">
+        <aside class="tape-window" aria-label="Tape illustration">
+          <div class="reels" aria-hidden="true"><span class="reel"></span><span class="reel"></span></div>
+          <div class="tape-path" aria-hidden="true"></div><p class="tape-caption">Mono / Generated on this device</p>
+          <p id="now-playing">Transport stopped.</p><button id="stop" disabled>Stop audio</button>
+          <label for="volume">Listening level <output id="level">35%</output></label><input id="volume" type="range" min="0" max="60" value="35">
+          <p class="safety">Start quietly. Nothing plays until you press a play button.</p>
+        </aside>
+        <div class="sequence"><div class="sequence-heading"><h3>Your running order</h3><span>EARLIEST → LATEST</span></div>
+          <ol id="takes" aria-label="Takes in your proposed recording order"></ol>
+          <noscript><p>JavaScript is needed to play and reorder the takes. Recording order: B, D, A, C. Read the field notes below for the listening method.</p></noscript>
+          <div class="transport"><button id="audition">Play your order</button><button id="check">Check order</button><button id="reset">Reset order</button></div>
+          <p id="status" role="status">Listen to a reel, then use Earlier or Later to place it.</p>
+          <details id="transcripts"><summary>Use written sound cues instead</summary><p>These descriptions reveal each take’s sound layers. They work as an alternative to listening, not as a separate scoring mode.</p><dl><dt>Reel A</dt><dd>Low hum, two wooden knocks, then a bright bell.</dd><dt>Reel B</dt><dd>Low hum only.</dd><dt>Reel C</dt><dd>Low hum, two wooden knocks, a bright bell, then three high clicks.</dd><dt>Reel D</dt><dd>Low hum followed by two wooden knocks.</dd></dl></details>
+        </div>
+      </div>
+    </section>
+    <section id="field-notes" aria-labelledby="notes-title"><div class="notes-heading"><p class="eyebrow">THE LISTENING METHOD</p><h2 id="notes-title">Find the first<br>new sound.</h2><p>This is an invented studio puzzle, not an archive of historical recordings. All four sketches are generated in your browser.</p></div><div class="notes"><article><span>01 / ISOLATE</span><h3>Keep one cue in mind.</h3><p>The low continuous hum is the floor. Listen beyond it: does the take contain a knock, a bell, or a short run of clicks?</p></article><article><span>02 / COMPARE</span><h3>Follow what stays.</h3><p>A later take never removes a layer. Compare two reels and ask which contains everything in the other, plus one addition.</p></article><article><span>03 / RECONSTRUCT</span><h3>Read the session back.</h3><p>Move reels with the labelled buttons. Play your whole order to hear the accumulation, then check it. Your work stays on this page until reset or reload.</p></article></div></section>
+    <section class="closing"><p class="eyebrow">A small practice in attention</p><p>Listen once for the sound.<br>Again for the difference.</p><a href="#desk">Return to the reels ↑</a></section>
+  </main>
+  <footer><span>Tapedeck Eight / Listening exercises</span><a href="#top">Back to top</a></footer>
+</body>
+</html>

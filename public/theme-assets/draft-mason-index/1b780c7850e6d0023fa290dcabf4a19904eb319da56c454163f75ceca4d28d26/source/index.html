@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Garden watch | Hazel Fold</title>
+  <meta name="description" content="A ten-minute garden bird watch for identifying five common species and filtering the birds still unseen.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="garden.css">
+</head>
+<body>
+  <main>
+    <header><strong>Hazel Fold</strong><a href="#guide">Watching tips ↓</a></header>
+    <div class="spread">
+      <aside>
+        <svg viewBox="0 0 300 280" role="img" aria-label="A round robin perched on a hazel twig beside three leaves">
+          <circle cx="145" cy="135" r="124" fill="#c7d1bd"/>
+          <path d="M6 258Q93 194 289 188M215 194Q237 173 252 120M78 222L48 177" fill="none" stroke="#53654e" stroke-width="5"/>
+          <path fill="#53654e" d="M236 164Q191 153 209 92Q244 110 236 164M238 163Q264 111 297 117Q286 160 238 163M64 202Q20 202 8 160Q52 157 64 202"/>
+          <path fill="none" stroke="#242b25" stroke-width="3" d="M126 180l7 29 15 2M151 173l13 29 14 3"/>
+          <path fill="#675b43" d="M23 200L79 134Q93 113 108 73C127 26 194 39 196 96L189 139 124 166Z"/>
+          <path fill="#fcfcf7" d="M82 146Q84 199 149 193Q218 184 194 92L124 112Z"/>
+          <path fill="#bf5125" d="M114 90Q129 46 183 63Q221 103 185 161Q132 181 114 90"/>
+          <path fill="#403e31" d="M52 167Q99 80 131 103Q162 151 52 167M194 84L217 90 195 96Z"/>
+          <path d="M81 145L117 125M93 149L126 131M109 149L133 137" stroke="#a1977c" stroke-width="3"/>
+          <circle cx="169" cy="82" r="7" fill="#242b25"/><circle cx="171" cy="80" r="2" fill="#fff"/>
+        </svg>
+        <h1>Garden watch</h1>
+        <p>Pick a quiet spot. Tick each bird you see in ten minutes.</p>
+      </aside>
+      <form>
+        <div class="toolbar"><output aria-live="polite">0 of 5 seen</output><label><input id="remaining" type="checkbox">Unseen only</label></div>
+        <ul>
+          <li><label><input id="robin" type="checkbox"><span>Robin<small>Orange face and breast</small></span><em>On the path</em></label></li>
+          <li><label><input type="checkbox"><span>Blue tit<small>Blue cap and white cheeks</small></span><em>At the feeder</em></label></li>
+          <li><label><input type="checkbox"><span>Wren<small>Small brown body, tail held high</small></span><em>Under ivy</em></label></li>
+          <li><label><input type="checkbox"><span>Goldfinch<small>Red face and yellow wing stripe</small></span><em>On seed heads</em></label></li>
+          <li><label><input type="checkbox"><span>Magpie<small>Long tail and white shoulders</small></span><em>In the crown</em></label></li>
+        </ul>
+        <div class="end"><small>This visit only</small><button type="reset">Clear sightings</button></div>
+      </form>
+    </div>
+    <details id="guide"><summary>Watching tips</summary><p>Start with movement in the hedge. Follow the bird until you can see its head or tail. Leave the box empty if you only hear it. Several visits from one bird still count as one species.</p></details>
+  </main>
+  <script>
+    const form = document.querySelector('form');
+    const filter = document.querySelector('#remaining');
+    const birds = [...form.querySelectorAll('li input')];
+    function count() {
+      const seen = birds.filter(bird => bird.checked).length;
+      form.querySelector('output').value = `${seen} of ${birds.length} seen`;
+      birds.forEach(bird => bird.closest('li').hidden = filter.checked && bird.checked);
+    }
+    form.addEventListener('change', event => {
+      count();
+      if (event.target.closest('[hidden]')) (birds.find(bird => !bird.checked) || filter).focus();
+    });
+    form.addEventListener('reset', () => requestAnimationFrame(count));
+    document.querySelector('a').addEventListener('click', () => document.querySelector('details').open = true);
+    window.addEventListener('pageshow', count);
+  </script>
+</body>
+</html>

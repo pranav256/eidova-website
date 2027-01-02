@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Lot Theory | Sealed bids in practice</title>
+  <meta name="description" content="A stage prop auction pairs an illustrated lot with a sealed bidding desk. Revealing the offers draws a ranked ledger and shows both settlement prices for the same bids.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+<header><b>Lot Theory</b><a href="#rules">Auction rules</a></header>
+<main><h1>Bid on a stage prop</h1><p>Offer play coins and compare two prices.</p>
+<section id="board" aria-label="Practice auction"><div id="lot">
+<svg viewBox="0 0 320 240" role="img" aria-labelledby="art"><title id="art">Stage crown</title>
+<g fill="none" stroke="var(--shine)" stroke-width="1" opacity=".45"><circle cx="160" cy="120" r="108"/><circle cx="160" cy="120" r="96"/><path d="M0 120H320M160 0V240M65 25L255 215M255 25L65 215"/></g>
+<g stroke="var(--shine)" stroke-width="4" stroke-linejoin="round" fill="var(--violet)">
+<g class="prop"><path d="M66 83L108 129L160 54L212 129L254 83L225 179H95Z"/><path fill="var(--board)" d="M92 158H228L222 188H98Z"/><g fill="var(--glow)"><circle cx="65" cy="80" r="11"/><circle cx="160" cy="51" r="11"/><circle cx="255" cy="80" r="11"/><path d="M160 99L177 125L160 147L143 125Z"/></g></g>
+<g class="prop" hidden><path d="M57 83Q108 60 160 98Q215 58 263 83Q255 164 188 154L160 184L133 154Q65 170 57 83Z"/><path d="M90 102Q126 97 143 127Q107 136 90 102ZM230 102Q194 97 177 127Q213 136 230 102Z" fill="var(--board)"/><path d="M160 115L171 140L160 156L149 140Z" fill="var(--glow)"/></g>
+<g class="prop" hidden><rect x="106" y="59" width="108" height="133" rx="17"/><path d="M116 75H204V162H116Z" fill="var(--glow)"/><path d="M91 69L133 33H187L229 69ZM101 178H219V203H101Z"/><path d="M142 73V160M178 73V160"/></g></g></svg>
+<div><label for="prop">Choose a prop</label><select id="prop"><option>Stage crown</option><option>Masquerade mask</option><option>Carriage lamp</option></select><p>Worth <strong id="worth"></strong> coins to you.</p></div></div>
+<div id="offer"><label for="amount">Your bid</label><output id="price" for="amount"></output><input id="amount" type="range" min="1" max="100" value="50"><button id="reveal">Reveal bids</button></div>
+<div id="ledger"><h2>Bid order</h2><ol></ol></div>
+<div id="result"><h2 id="winner" role="status">Bids are sealed</h2><table><caption>Results in coins</caption><thead><tr><th>Rule</th><th>Price</th><th>Your gain</th></tr></thead><tbody><tr><th>First price</th><td></td><td></td></tr><tr><th>Second price</th><td></td><td></td></tr></tbody></table></div></section>
+<article id="rules"><h2>Auction rules</h2><p>The highest bid wins. Three rivals bid before you. Earlier bids win ties. Each prop has its own fixed set of rival offers.</p><p>First price means the winner pays their bid. Second price means they pay the next highest bid. Your gain is your value minus the price if you win, or zero if you lose.</p></article></main><footer><a href="#top">Bid again</a></footer>
+</body>
+</html>

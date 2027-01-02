@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "duolingo",
+  "title": "Duolingo",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Peel Peek",
+    "audience": "Children and families learning to recognise fruit",
+    "purpose": "Identify four fruits by the shapes inside a cut slice.",
+    "primaryAction": "Match each slice to its whole fruit, using a clue to try again if needed."
+  },
+  "design": {
+    "summary": "A sliced fruit on a blue plate faces a tray of four illustrated fruit buttons. A green strip tracks the number matched.",
+    "composition": [
+      "Progress strip",
+      "Sliced fruit plate",
+      "Four whole fruit choices",
+      "Feedback and next slice",
+      "Fruit facts"
+    ],
+    "typography": {
+      "body": "\"Mona Sans\",\"Helvetica Neue\",system-ui,sans-serif",
+      "display": "\"Feather Bold\",\"DIN Round Pro\",\"Helvetica Neue\",sans-serif",
+      "mono": "\"JetBrains Mono\",ui-monospace,monospace"
+    },
+    "palette": {
+      "background": "#ffffff",
+      "surface": "#f7f7f7",
+      "foreground": "#3c3c3c",
+      "secondaryText": "#595959",
+      "accent": "#58cc02",
+      "accentText": "#16260b",
+      "border": "#e5e5e5"
+    },
+    "materials": [
+      "Bright green press edges",
+      "Glossy fruit skins",
+      "Raised white tiles"
+    ],
+    "useCases": [
+      "Early science",
+      "Family activities",
+      "Food vocabulary"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Peel Peek | Which fruit is this?"
+    }
+  ],
+  "files": [
+    "LICENSE",
+    "original/tokens.css",
+    "original/LICENSE",
+    "NOTICE.txt",
+    "index.html",
+    "style.css",
+    "app.js",
+    "artulo.css",
+    "README.md",
+    "DESIGN.md"
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "NOTICE.txt",
+      "index.html",
+      "style.css",
+      "app.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-systems/duolingo",
+        "license": "Apache-2.0-labelled terms with modified sections 6 and 9",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "LICENSE",
+          "original/LICENSE",
+          "NOTICE.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE",
+      "original/LICENSE",
+      "NOTICE.txt"
+    ],
+    "redistributionNotes": "Retain NOTICE.txt, the original license files and source credits."
+  }
+}

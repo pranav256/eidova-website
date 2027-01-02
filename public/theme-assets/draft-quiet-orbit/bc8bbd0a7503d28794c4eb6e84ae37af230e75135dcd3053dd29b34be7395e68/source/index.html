@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="quiet-orbit">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Balance a crescent and a coloured disc on a suspended sculpture by shifting the disc along its arm.">
+  <title>Hanging Still | Sculpture workshop</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+<header><strong>Hanging Still</strong><a href="#study">How it works</a></header>
+<main><section><div class="intro"><h1>Find the balance</h1><p>Slide the disc along the wire until the sculpture hangs level.</p></div>
+<figure><svg viewBox="0 0 660 420" role="img" aria-labelledby="caption"><defs><radialGradient id="wash"><stop stop-color="var(--qo-lavender)" stop-opacity=".16"/><stop offset="1" stop-color="var(--qo-lavender)" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="330" cy="220" rx="330" ry="200" fill="url(#wash)"/><g stroke="var(--quiet)" fill="none"><circle cx="330" cy="135" r="112" stroke-dasharray="1 10"/><path d="M330 0V135M28 135H632" stroke-dasharray="5 7"/><path d="M330 0V135"/><path id="beam" d="M83 135H600" stroke-width="4" stroke="var(--ink)" stroke-linecap="round"/></g><circle cx="330" cy="135" r="9" fill="var(--paper)" stroke="var(--ink)" stroke-width="3"/>
+<g id="moon"><path d="M0 0V87" stroke="var(--ink)" stroke-width="2"/><circle r="6" fill="var(--ink)"/><path fill="var(--qo-lavender)" d="M0 86A74 74 0 1 0 73 172Q-24 200 0 86"/><circle cx="-7" cy="158" r="21" fill="var(--qo-sand)"/></g>
+<g id="disc"><path d="M0 0V140" stroke="var(--ink)" stroke-width="2"/><circle r="6" fill="var(--ink)"/><circle id="weight" cy="140" r="50" fill="var(--qo-peach)"/><path d="M-72 141Q-64 179 68 122 92 107 58 108" stroke="var(--ink)" fill="none" stroke-width="2"/></g></svg><figcaption><output id="caption"></output></figcaption></figure>
+<div class="strip"><label for="mass">Disc weight<select id="mass"><option value="2">2 g</option><option value="3" selected>3 g</option><option value="4">4 g</option></select></label><label for="reach">Distance from centre <b id="cm"></b><input id="reach" type="range" min="20" max="65" value="56"></label></div></section>
+<article id="study"><h2>How it works</h2><p>The crescent weighs 3 g and hangs 40 cm to the left. Multiply those two numbers to get 120. A heavier disc can balance it closer to the centre. Try 4 g at 30 cm.</p><p>The tilt shows which way the bar would turn. The drawing leaves out the weight of the wire.</p><a href="#top">Try another weight</a></article></main>
+</body>
+</html>

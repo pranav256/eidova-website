@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Zip Study | Inside a zipper</title>
+  <meta name="description" content="Move a zipper through twenty pairs of teeth and examine how the slider brings the two tapes together.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+<a class="skip" href="#parts">Skip to the construction notes</a><header><a class="brand" href="#top">Zip Study <span>Textile construction, made visible</span></a><nav aria-label="Page navigation"><a href="#model">Interactive specimen</a><a href="#parts">Parts of a zip</a></nav></header>
+<main id="top"><div class="caption"><div><p class="eyebrow">Material lesson · Specimen 04</p><h1>Inside a zipper</h1></div><p>Move the brass slider to join the teeth. Lift its cover to see the guide inside. The model is schematic: a real slider brings two interlocking rows together.</p></div>
+<figure><svg viewBox="0 0 940 360" role="img" aria-label="Two stitched tapes and a brass zipper"><defs>
+<pattern id="weave" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#1f493f"/><path d="M0 7L7 0M-3 3L3 -3M4 10L10 4" stroke="#44635b" stroke-width="2"/></pattern>
+<linearGradient id="brass" x2="0" y2="1"><stop stop-color="#725633"/><stop offset=".18" stop-color="#e6d295"/><stop offset=".55" stop-color="#b59658"/><stop offset=".8" stop-color="#f9e6b1"/><stop offset="1" stop-color="#735a38"/></linearGradient>
+<path id="tooth" d="M-8 0V13Q-8 17 -4 17H-3V24Q-7 24 -7 29V34Q-7 38 -3 38H3Q7 38 7 34V29Q7 24 3 24V17H4Q8 17 8 13V0Z" fill="url(#brass)" stroke="#664e33" stroke-width="1.2"/></defs>
+<rect width="940" height="360" fill="#e4e0cd"/><g id="tapes"></g><g id="teeth"></g><g id="pull"><path id="guide" fill="#71502c" d="M-22 180L33 160V200Z"/>
+<g id="cover" fill="url(#brass)" stroke="#664e33" stroke-width="3"><path d="M-38 140H-17L25 116Q43 108 43 132V228Q43 252 25 244L-17 220H-38Q-50 220 -50 206V154Q-50 140 -38 140Z"/><rect x="-31" y="160" width="51" height="40" rx="12"/><path fill-rule="evenodd" d="M-8 168L-152 162Q-165 162 -165 182Q-165 202 -152 202L-8 192ZM-143 175H-90V189H-143Z"/></g></g></svg>
+ <figcaption id="model"><span>Brass on woven cotton · schematic cutaway</span><output for="position" id="joined" aria-live="polite"></output></figcaption></figure>
+ <section class="controls" aria-label="Specimen controls"><label for="position">Joined tooth pairs</label><input id="position" type="range" min="0" max="20" value="10"><button id="open" type="button">Open all</button><button id="close" type="button">Close all</button><button id="lift" type="button" aria-pressed="false">Lift cover</button></section>
+ <section id="parts"><div><h2>The tape</h2><p><b>Woven tape</b> holds each row of teeth in place. Stitching secures it to the fabric and keeps the tooth line straight.</p></div><div><h2>The slider</h2><p><b>A forked channel</b> guides the offset teeth into neighbouring gaps as the slider moves. Its narrow end separates the rows on the return journey.</p></div><div><h2>The pull</h2><p><b>The pull tab</b> gives a finger a secure grip on the slider body. Lift the cover in this model to reveal the wedge that guides both rows.</p></div></section></main>
+</body>
+</html>

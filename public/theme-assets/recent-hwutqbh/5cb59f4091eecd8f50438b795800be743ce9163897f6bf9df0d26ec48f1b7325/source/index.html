@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glow Rehearsal | Mirror puzzles</title>
+<meta name="description" content="Turn mirrors to guide a pink stage light into a glass globe in three theatre puzzles.">
+<link rel="stylesheet" href="styles.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<header><strong>Glow Rehearsal</strong><a href="#notes">Reflection guide</a></header><main><h1>Light the globe.</h1><p>Turn the mirrors to steer the pink light into the glass sphere.</p>
+<div class="stage"><svg viewBox="0 0 700 500" aria-hidden="true"><defs><radialGradient id="glass" cx="36%" cy="22%" r="78%"><stop stop-color="#fff"/><stop offset=".17" stop-color="#9290ab"/><stop offset=".52" stop-color="#252533"/><stop offset=".85" stop-color="#15151d"/><stop offset="1" stop-color="#dad8ec"/></radialGradient></defs><circle id="lamp" r="38" fill="url(#glass)"/><polyline id="beam" fill="none" stroke="#ff79b2" stroke-width="6"/><circle id="origin" cx="12" r="11" fill="#ffe9fa"/></svg><div id="mirrors"></div></div>
+<div class="console"><label>Cue <select><option>1 · Balcony</option><option>2 · Footlights</option><option>3 · Finale</option></select></label><button id="reset">Reset cue</button><button id="next" hidden>Next cue</button></div><p id="status" role="status"></p>
+<section id="notes"><h2>Reflection guide</h2><p>The light starts at the left edge. A rising mirror sends a rightward ray up. A falling mirror sends it down. Press a mirror again to reverse it. Follow the numbered mirrors with Tab and turn them with Enter.</p></section></main>
+<noscript>Enable JavaScript for the interactive controls.</noscript>
+</body>
+</html>

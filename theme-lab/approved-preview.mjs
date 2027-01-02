@@ -3,7 +3,7 @@ import { readFile, realpath } from 'node:fs/promises';
 import { isAbsolute, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const contentDirectory = fileURLToPath(new URL('../../eidova-mcp/content/eidova/', import.meta.url));
+const contentDirectory = fileURLToPath(new URL('../../artulo-mcp/content/artulo/', import.meta.url));
 export const approvedSystems = JSON.parse(await readFile(new URL('../src/catalog-themes.json', import.meta.url), 'utf8'));
 export const approvedThemeIds = new Set(Object.keys(approvedSystems));
 const index = JSON.parse(await readFile(join(contentDirectory, 'index.json'), 'utf8'));
@@ -16,7 +16,7 @@ function source(themeId) {
   const system = approvedSystems[themeId];
   if (!system) throw missing();
   if (!system.sourceUri) return { system, registry: true, template: false };
-  const key = system.sourceUri.replace('design://eidova/', '');
+  const key = system.sourceUri.replace('design://artulo/', '');
   const entry = packages.get(key);
   if (!entry) throw missing();
   const skin = key === 'design-templates/html-ppt';
@@ -52,10 +52,10 @@ function appearanceStyle(system, mode, registry = false) {
   const pillLabel = registry && system.componentSource === 'inset-dark' && mode === 'light'
     ? ':root[data-review-mode="light"][data-review-theme="inset-dark"] [class~="[background:var(--pill-gradient)]"][class~="text-foreground"]{color:oklch(1 0 0)}'
     : '';
-  const kamiText = system.sourceUri === 'design://eidova/design-systems/kami' && mode === 'dark'
+  const kamiText = system.sourceUri === 'design://artulo/design-systems/kami' && mode === 'dark'
     ? `:root[data-review-theme="kami"][data-review-mode="dark"]{--muted:${tokens['--muted-foreground']}!important;--fg-2:${tokens['--secondary-foreground']}!important;--meta:${tokens['--muted-foreground']}!important;--review-accent-foreground:${tokens['--foreground']};--focus-ring:0 0 0 .125rem ${tokens['--ring']}}:root[data-review-theme="kami"][data-review-mode="dark"] .btn:focus-visible{box-shadow:var(--focus-ring)}:root[data-review-theme="kami"][data-review-mode="dark"] :is(.section-num,.metric-value,.btn-ghost,.code .k,a:not(.btn)){color:var(--review-accent-foreground)}:root[data-review-theme="kami"][data-review-mode="dark"] ul.dash li::before{color:var(--review-accent-foreground)}`
     : '';
-  const spotifyLight = system.sourceUri === 'design://eidova/design-systems/spotify' && mode === 'light'
+  const spotifyLight = system.sourceUri === 'design://artulo/design-systems/spotify' && mode === 'light'
     ? `:root[data-review-theme="spotify"][data-review-mode="light"]{--muted:${tokens['--muted-foreground']}!important}:root[data-review-theme="spotify"][data-review-mode="light"] .card:hover{background-color:var(--surface-2)}`
     : '';
   return `<style data-review-adaptation>:root[data-review-mode]{${declarations};color-scheme:${mode}}html[data-review-mode] body{background-color:var(${registry ? '--background' : '--bg'});color:var(${registry ? '--foreground' : '--text-1,var(--fg,var(--text))'})}${pillLabel}${kamiText}${spotifyLight}</style>`;

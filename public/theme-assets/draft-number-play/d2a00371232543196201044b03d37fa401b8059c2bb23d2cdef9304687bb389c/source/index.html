@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Factor Grove | Grow a factor tree</title>
+  <meta name="description" content="Build a prime-factor tree by choosing factor pairs and compare the resulting prime leaves.">
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="grove.css"><script defer src="branches.js"></script>
+</head>
+<body id="top">
+  <header><a href="#top" class="brand"><svg width="40" viewBox="0 0 46 44" aria-hidden="true"><path d="M23 44V20M23 36 6 23M23 36 40 23" stroke="currentColor" stroke-width="3"/><path d="M23 26Q6 14 23 0 40 14 23 26M17 35Q0 37 0 18 18 18 17 35M29 35Q46 37 46 18 28 18 29 35"/></svg>Factor Grove</a><a href="#rule">What is a prime?</a></header>
+  <main>
+    <div class="opening"><h1>Grow a factor tree</h1><p>Split the current number into a pair of factors. Keep going until every leaf is prime.</p></div>
+    <section aria-label="Factor tree exercise">
+      <div class="seeds" role="group" aria-label="Starting number"><span>Start with</span><button>36</button><button>60</button><button>72</button><button>84</button><button>90</button><button>97</button></div>
+      <figure>
+        <div id="tree" aria-hidden="true"></div>
+        <figcaption id="equation"></figcaption>
+      </figure>
+      <div class="controls">
+        <h2 id="step" role="status"></h2><div id="pairs" role="group" aria-labelledby="step"></div>
+        <div class="history"><button id="undo">Undo split</button><button id="reset">Start over</button></div>
+      </div>
+      <noscript>Enable JavaScript to split the numbers.</noscript>
+    </section>
+    <aside id="rule"><h2>What is a prime?</h2><p>A prime has exactly two positive factors, 1 and itself. For example, 7 is prime. The number 9 has a third factor, 3, so we can split it into 3&nbsp;×&nbsp;3.</p><p>Try 36 twice. Start with 4&nbsp;×&nbsp;9, then try 6&nbsp;×&nbsp;6. The branches change, but the same four prime leaves appear in the end.</p></aside>
+  </main>
+  <footer>Factor Grove · Number lessons<a href="#top">Back to the tree ↑</a></footer>
+</body>
+</html>

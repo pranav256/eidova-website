@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" class="theme-kit" data-design="veil-reveal" data-mode="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Reedwatch | Birds of Saltwick Sound</title>
+  <meta name="description" content="Watch the tide reveal feeding grounds at Saltwick Sound and keep a local tally of three shorebirds.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="sound.css">
+  <script defer src="watch.js"></script>
+</head>
+<body id="top">
+  <header>
+    <a href="#top" class="mark"><svg width="42" height="30" viewBox="0 0 42 30" aria-hidden="true"><path d="M2 5Q15 2 22 16Q30 1 40 3M6 23H34M16 28H27"/></svg>Reedwatch</a>
+    <nav aria-label="Field guide"><a href="#birds">Bird index</a><a href="#log">My tally</a></nav>
+     <button id="dusk" type="button" aria-pressed="false">Dusk view</button>
+  </header>
+  <main>
+    <section id="hide" aria-labelledby="title">
+      <h1 id="title">Birds of Saltwick Sound</h1>
+      <p class="lead">Move the tide to see where the birds feed.</p>
+      <div class="stage">
+        <svg class="scene" viewBox="0 0 1200 550" role="img" aria-label="An illustrated estuary with reed beds, a lighthouse and feeding shorebirds" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="mist" x2="0" y2="1"><stop stop-color="#8b9fa1"/><stop offset=".47" stop-color="#f7e9c9"/><stop offset="1" stop-color="#d6d9b8"/></linearGradient>
+            <pattern id="foam" width="144" height="36" patternUnits="userSpaceOnUse"><path d="M5 8h37m22 13h68m-44 5h17" stroke="#e5e6ce" stroke-width="2" opacity=".68"/></pattern>
+            <pattern id="sand" width="63" height="36" patternUnits="userSpaceOnUse"><path d="M2 8h6m23 6h3M17 30h15m24-18h3" stroke="#907b54" stroke-width="2"/></pattern>
+            <g id="reed" stroke="#304e42" fill="none" stroke-width="4"><path d="M0 0q4-140-17-200M8 0q2-90 34-156M-9 0q-4-82-39-112M0-40q-15-101-69-130M4-58q23-88 68-100"/><path d="m-17-201-7-27M45-159l10-23" stroke-width="12" stroke-linecap="round"/></g>
+            <g id="catcher"><path d="M-5 0v-38m22 38-6-34" stroke="#cc5534" stroke-width="5"/><path d="M-73-55Q-35-40 3-72L33-56Q23-1-48-37Z" fill="#f9f4db"/><path d="M-74-55Q-39-50 4-74Q32-108 49-68L34-41 11-56Q1-24-74-55" fill="#192e2c"/><path d="M44-77l61 7-62 5Z" fill="#eb632d"/><circle cx="33" cy="-76" r="4" fill="#f29533"/></g>
+            <g id="curlew"><path d="M-9 0v-57M9 0v-57" stroke="#674c31" stroke-width="5"/><path d="M-64-64Q-20-100 14-93Q23-152 62-124L48-107Q35-88 38-72T12-41Q-28-32-64-64" fill="#875d39"/><path d="M-56-64Q-4-99 18-71Q6-39-56-64" fill="#cb9966"/><path d="M52-122q79 6 88 55" stroke="#362a25" fill="none" stroke-width="6"/><circle cx="44" cy="-122" r="4" fill="#1d2922"/><path d="m-26-66 15 4m-8-13 14 3m2 9 14-4" stroke="#664430" stroke-width="4"/></g>
+            <g id="egret"><path d="M-16 0v-77M6 0l5-86" stroke="#223b34" stroke-width="5"/><path d="M-72-87q27-25 76-19C69-119-5-190 60-180Q84-157 53-147C102-90 29-32-72-87Z" fill="#fffdf0"/><path d="M-72-87q67-22 83 2-22 24-83-2" fill="#d6dcd3"/><path d="m65-173 67 10-66 2Z" fill="#c27b35"/><circle cx="55" cy="-172" r="3" fill="#263b34"/></g>
+          </defs>
+          <path fill="url(#mist)" d="M0 0h1200v550H0z"/><circle cx="778" cy="155" r="89" fill="#fff6cd"/>
+          <path d="M0 205Q160 131 338 196T643 170T915 204T1200 130V340H0Z" fill="#8ca59c"/>
+          <path d="M0 256Q320 198 561 234T935 194L1200 164V331H0Z" fill="#5c7c70"/>
+          <path fill="#fff2cc" d="M902 222l10-99h19l12 99z"/><path d="M908 156h27l4 35h-35zm-5-35 18-20 20 20Z" fill="#af593e"/><path d="M911 136h22m-12-27V92" stroke="#394d41" stroke-width="4"/>
+          <path d="M0 272h1200v278H0z" fill="#cbb78b"/><path d="M0 272h1200v278H0z" fill="url(#sand)"/>
+          <g id="water"><path d="M0 259h1200v155Q910 468 748 400T427 437T0 388Z" fill="#6e9f99"/><path d="M0 259h1200v155Q910 468 748 400T427 437T0 388Z" fill="url(#foam)"/></g>
+          <g id="flock"><use href="#catcher" transform="translate(641 466) scale(.85)"/><use href="#curlew" transform="translate(794 440) scale(.86)"/><use href="#egret" transform="translate(930 377) scale(.84)"/></g>
+          <path d="M0 498q210-88 465 15t735-60v97H0Z" fill="#41624e"/>
+          <use href="#reed" transform="translate(1150 540) scale(1.4)"/><use href="#reed" transform="translate(1035 570) scale(.65)"/><use href="#reed" transform="translate(467 614) scale(.6)"/><use href="#reed" transform="translate(50 540) scale(1.8)"/>
+          <path d="M488 114q17-5 28 10 9-19 28-16m18-30q10-4 18 8 6-12 19-14m26 60q10-4 18 8 6-12 19-14" fill="none" stroke="#385147" stroke-width="5"/>
+        </svg>
+        <div class="lens">
+          <h2 id="level">Low tide</h2>
+          <p id="view" aria-live="polite">The mud is open. Look for oystercatchers along the shell bank.</p>
+          <label for="tide">Water level</label><input type="range" min="0" max="2" value="0" id="tide" aria-valuetext="Low tide">
+          <div class="ends"><span>Low tide</span><span>High tide</span></div>
+          <a class="primary" href="#birds">Identify the birds</a>
+        </div>
+      </div>
+      <p class="caption">A fictional estuary at three water levels. Check local tide times before visiting the coast.</p>
+    </section>
+    <section id="birds" aria-labelledby="index">
+      <h2 id="index">Bird index</h2>
+      <div class="species">
+         <article><svg viewBox="-80 -200 235 222" aria-hidden="true"><use href="#catcher"/></svg><h3>Oystercatcher</h3><p>Look for a straight orange bill, black head and white belly.</p><button type="button">Show low tide</button></article>
+         <article><svg viewBox="-80 -200 235 222" aria-hidden="true"><use href="#curlew"/></svg><h3>Curlew</h3><p>Follow the long downward curve of its bill as it probes the mud.</p><button type="button">Show rising tide</button></article>
+         <article><svg viewBox="-80 -200 235 222" aria-hidden="true"><use href="#egret"/></svg><h3>Great egret</h3><p>Find a long white neck and a yellow bill above dark legs.</p><button type="button">Show high tide</button></article>
+      </div>
+    </section>
+    <section id="log" aria-labelledby="tally"><div><h2 id="tally">My tally</h2><p>Count each bird once. Your marks last until you reload.</p></div>
+      <div><div id="counts"></div><output id="total" aria-live="polite">0 birds</output></div>
+    </section>
+  </main>
+  <footer><span>Saltwick field guides</span><a href="#top">Back to the hide</a></footer>
+</body>
+</html>

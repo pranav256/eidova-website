@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interval Hall · Sunday quartet</title>
+  <meta name="description" content="Explore two Sunday quartet performances in a sixteen-seat room. Plan where to sit and compare ticket totals.">
+  <link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="original/tokens.css"><link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header><strong>Interval Hall</strong><nav aria-label="Main"><a href="#tickets">Tickets</a><a href="#programme">Programme</a></nav></header>
+  <main>
+    <section class="concert">
+      <div><p>Chamber series / Concert 04</p><h1>Sunday quartet</h1><p>16 May 2027 · Cedar Room · 55 minutes</p></div>
+      <svg viewBox="0 0 420 158" role="img" aria-label="Four abstract string instruments in red and black">
+        <defs><g id="violin"><path d="M0 0V47Q-40 36-28 79Q-14 86-29 95Q-50 143 0 145Q50 143 29 95Q14 86 28 79Q40 36 0 47Z"/><path d="M-4 0V139M4 0V139M-20 104H20" stroke="#fff" stroke-width="2"/></g></defs>
+        <g fill="var(--accent)"><use href="#violin" transform="translate(79 5) rotate(12)"/><use href="#violin" transform="translate(281 5) rotate(12)"/></g>
+        <g fill="var(--fg)"><use href="#violin" transform="translate(145 5) rotate(-12)"/><use href="#violin" transform="translate(345 5) rotate(-12)"/></g>
+      </svg>
+    </section>
+    <section id="tickets">
+      <div class="map">
+        <h2>Choose up to four tickets</h2><p>Select places on the map.</p>
+        <div class="stage">Quartet</div>
+        <div class="rows" role="group" aria-label="Cedar Room seating"></div>
+        <p class="key">Front rows A and B cost $32 each. Back rows C and D cost $24. Crossed seats are taken.</p>
+        <noscript>Enable JavaScript to compare seating plans.</noscript>
+      </div>
+      <div class="receipt" hidden>
+        <label for="show">Show time</label><select id="show"><option>2 pm</option><option>7 pm</option></select>
+        <h2>Your selection</h2>
+        <p id="status" role="status"></p>
+        <ul id="items"></ul>
+        <p class="total">Total <output id="total">$0</output></p>
+        <div class="actions"><button id="review">Review tickets</button><button id="clear">Clear selection</button></div>
+        <div id="summary" hidden><h3 tabindex="-1">Ticket summary</h3><p id="detail"></p><a download="interval-hall.txt" id="download">Save seating plan</a></div>
+        <p class="key">Sample performance. This planner does not reserve places or take payment.</p>
+      </div>
+    </section>
+    <section id="programme"><h2>Programme</h2><div><h3>Strings around a table</h3><p>Four musicians face the audience in a shallow arc. Hear the first violin pass a four-note phrase to the viola, then follow the cello as it brings the phrase back at half speed.</p><p>Both performances include a short introduction, three movements and a conversation with the players. Doors open 15 minutes before the music starts.</p></div></section>
+  </main>
+  <footer>Interval Hall · Cedar Room <a href="#top">Return to concert</a></footer>
+</body>
+</html>

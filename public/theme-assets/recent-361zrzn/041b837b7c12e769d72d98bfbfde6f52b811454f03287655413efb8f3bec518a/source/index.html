@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Foyer Eight · Check a coat</title>
+  <meta name="description" content="Run a four-hook cloakroom and return each coat to the right ticket holder.">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+<header><b>Foyer Eight</b><a href="#desk">Desk notes ↓</a></header>
+<main><section><div><h1>Check a coat</h1><p>Choose a coat to issue a ticket. Select a used hook to return a coat.</p>
+<label for="coat">Coat at the counter</label><select id="coat"><option>Wool overcoat</option><option>Rain jacket</option><option>Denim coat</option></select>
+<button id="add">Check in</button></div>
+<figure><figcaption>Foyer Eight / Claim ticket</figcaption><strong>008</strong><div id="stub"></div><span></span><button id="take">Return coat</button></figure></section>
+<article><h2>Coat rail</h2><p role="status"></p><div id="hooks"></div></article>
+<footer id="desk"><h2>At the desk</h2><p>Match the guest’s number to the ticket on the hook. When all four hooks are full, return a coat before checking in the next one. This practice shift resets when you reload the page.</p><a href="#top">Back to the counter ↑</a></footer></main>
+</body>
+</html>

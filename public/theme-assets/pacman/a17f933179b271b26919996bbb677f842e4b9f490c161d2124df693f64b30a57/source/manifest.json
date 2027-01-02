@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "id": "pacman",
+  "title": "Pacman",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Parcel Plunge",
+    "audience": "Arcade players who like short, replayable rounds",
+    "purpose": "Catch twelve falling deliveries by moving a cart between five loading bays in timed or step play.",
+    "primaryAction": "Steer the trolley under a falling parcel"
+  },
+  "design": {
+    "summary": "A yellow trolley rolls under five numbered chutes in a blue-edged sorting hall. A pink parcel drops one floor at a time. Score and direction controls sit on a separate console.",
+    "composition": [
+      "Arcade marquee",
+      "Five-lane sorting hall",
+      "Trolley keys",
+      "Round console"
+    ],
+    "typography": {
+      "body": "Inter,system-ui,sans-serif",
+      "display": "\"Press Start 2P\",\"Arial Black\",system-ui,sans-serif"
+    },
+    "palette": {
+      "paper": "#fff7d6",
+      "ink": "#101014",
+      "surface": "#ffffff",
+      "rule": "#2338ff",
+      "muted": "#464023",
+      "action": "#101014",
+      "on": "#ffcc00"
+    },
+    "materials": [
+      "Blue illuminated rails",
+      "Yellow pixel cart",
+      "Pink wrapping"
+    ],
+    "useCases": [
+      "Parcel catching game",
+      "Keyboard practice",
+      "Turn-based arcade games"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Parcel Plunge | Parcel catching game"
+    }
+  ],
+  "files": [
+    "index.html",
+    "styles.css",
+    "script.js",
+    "artulo.css",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE.txt",
+    "CATALOG.txt"
+  ],
+  "siteTheme": {
+    "layout": "atlas",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors (AI-assisted)",
+    "license": "MIT",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md",
+      "LICENSE.txt"
+    ],
+    "upstream": [
+      {
+        "source": "Open Design contributors, bundled Pacman design system. Adapted colours, materials and font stacks.",
+        "license": "Apache-2.0 per bundled catalog, supplied terms retained",
+        "files": [],
+        "notices": [
+          "CATALOG.txt"
+        ]
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "CATALOG.txt",
+      "LICENSE.txt"
+    ],
+    "redistributionNotes": "Retain CATALOG.txt, LICENSE.txt. The Parcel Plunge interface, illustration and interactions are original."
+  }
+}

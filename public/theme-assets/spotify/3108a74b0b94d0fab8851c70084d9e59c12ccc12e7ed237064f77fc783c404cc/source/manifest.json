@@ -1,0 +1,19 @@
+{
+  "schemaVersion":1,"id":"spotify","title":"Spotify","classification":"system","status":"implemented",
+  "concept":{"name":"Beat Orchard","audience":"Musicians sketching a percussion loop in the browser","purpose":"Build short beats, hear edits in real time and compare rhythmic patterns.","primaryAction":"Edit a step and play the loop."},
+  "design":{
+    "summary":"The record sleeve doubles as a circular score. Green steps on charcoal keep the music controls distinct from the bright artwork.",
+    "composition":["A generative cover faces an eight-step instrument, tempo slider and playback controls.","The pattern rack keeps three tracks within reach above a compact playing guide.","Artulo uses a side navigation rail, a square theme wall, compact edition shelves and a separate action column on wide detail pages."],
+    "typography":{"body":"System sans-serif fallbacks from the supplied music kit","display":"Bold compact pattern titles with tight tracking"},
+    "palette":{"ground":"#121212","panel":"#181818","control":"#1f1f1f","active":"#1ed760","secondary":"#b3b3b3"},
+    "materials":["Charcoal control surface","Printed record sleeves","Green sequencer pads"],"useCases":["Music workshops","Interactive record catalogs","Loop creation tools"]
+  },
+  "entrypoint":"index.html","pages":[{"path":"index.html","title":"Beat Orchard | Percussion loops"}],"siteTheme":{"layout":"studio","css":"artulo.css"},"documentation":{"setup":"README.md","design":"DESIGN.md"},
+  "provenance":{
+    "author":"Artulo contributors, AI-assisted instrument, cover artwork and adapter","license":"MIT for authored work. Retained token source carries the supplied OpenDesign terms.",
+    "authored":["index.html","script.js","styles.css","artulo.css","README.md","DESIGN.md","NOTICE.txt"],
+    "upstream":[{"source":"OpenDesign curated Spotify design-system tokens","license":"Apache-2.0-labelled catalog terms with modified sections 6 and 9","files":["original/spotify-tokens.css"],"notices":["licenses/Catalog-Apache.txt","NOTICE.txt"],"note":"Exact source tokens retained. Live sizes use relative units. Font family names use local fallbacks. No commercial recordings or proprietary font files are included."}],
+    "assets":[],"retainedNotices":["LICENSE.txt","NOTICE.txt","licenses/Catalog-Apache.txt"],"redistributionNotes":"Preserve the supplied catalog license and token attribution alongside the original instrument license."
+  },
+  "files":["index.html","script.js","styles.css","artulo.css","original/spotify-tokens.css","README.md","DESIGN.md","LICENSE.txt","NOTICE.txt","licenses/Catalog-Apache.txt"]
+}

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "draft-baseline-hashicorp",
+  "title": "Artulo HashiCorp",
+  "classification": "website",
+  "status": "implemented",
+  "concept": {
+    "name": "Framevault",
+    "audience": "Editors planning storage for a video production",
+    "purpose": "Check how much footage fits before booking archive storage.",
+    "primaryAction": "Enter the recording plan and compare retention across one, two and three copies."
+  },
+  "design": {
+    "summary": "A video archive calculator pairs recording inputs with a segmented capacity meter and copy comparison. The Artulo adapter arranges navigation and controls in a rail beside compact catalog rows.",
+    "composition": [
+      "The recording schedule sits beside a report that leads with required storage.",
+      "A segmented bar shows available capacity and text identifies the full shortfall.",
+      "A table compares the same footage with one, two or three copies.",
+      "Artulo places navigation in a desktop rail, previews in horizontal rows and the Docs directory in a compact grid."
+    ],
+    "typography": {
+      "body": "System UI, Segoe UI, Helvetica or Arial for input labels and explanatory text",
+      "display": "Locally available HashiCorp Sans or Inter, then the platform sans-serif stack",
+      "mono": "System monospace, SF Mono, JetBrains Mono, Menlo, Monaco or Consolas for quantities"
+    },
+    "palette": {
+      "charcoal": "#15181e",
+      "panel": "#0d0e12",
+      "ink": "#efeff1",
+      "blue": "#1060ff",
+      "secondary": "#b2b6bd"
+    },
+    "materials": [
+      "Dark neutral equipment panels with thin separators",
+      "Blue calculation control and segmented capacity scale",
+      "Half-rem corners and aligned monospaced figures"
+    ],
+    "useCases": [
+      "Post-production storage planning",
+      "Technical capacity estimators",
+      "Archive management tools"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Framevault · Video archive capacity"
+    }
+  ],
+  "files": [
+    "DESIGN.md",
+    "LICENSE.txt",
+    "SETUP.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "artulo.css",
+    "index.html",
+    "licenses/Inter-LICENSE.txt",
+    "licenses/lucide-react-LICENSE.txt",
+    "licenses/original/LICENSE",
+    "licenses/react-LICENSE.txt",
+    "licenses/react-dom-LICENSE.txt",
+    "licenses/retained-MIT.txt",
+    "script.js",
+    "styles.css"
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "SETUP.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors",
+    "license": "MIT",
+    "authored": [
+      "DESIGN.md",
+      "LICENSE.txt",
+      "SETUP.md",
+      "artulo.css",
+      "index.html",
+      "script.js",
+      "styles.css"
+    ],
+    "upstream": [
+      {
+        "source": "design://artulo/design-templates/draft-baseline-hashicorp",
+        "license": "MIT",
+        "files": [],
+        "notices": [
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/Inter-LICENSE.txt",
+          "licenses/lucide-react-LICENSE.txt",
+          "licenses/react-LICENSE.txt",
+          "licenses/react-dom-LICENSE.txt",
+          "licenses/retained-MIT.txt"
+        ],
+        "note": "Retained baseline theme direction, appearance tokens and typography. Dependency notices describe that upstream package. The new standalone uses native browser controls and no third-party JavaScript."
+      },
+      {
+        "source": "design://artulo/design-systems/hashicorp",
+        "license": "Apache-2.0",
+        "files": [],
+        "notices": [
+          "licenses/original/LICENSE"
+        ],
+        "note": "Open Design contributors supplied the palette, spacing and type direction. The original notice is preserved."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "licenses/Inter-LICENSE.txt",
+      "licenses/lucide-react-LICENSE.txt",
+      "licenses/original/LICENSE",
+      "licenses/react-LICENSE.txt",
+      "licenses/react-dom-LICENSE.txt",
+      "licenses/retained-MIT.txt"
+    ],
+    "redistributionNotes": "Keep the MIT license for this original implementation and the separate upstream notices. The type stacks use locally installed fonts and system fallbacks. No proprietary font files or reference images are included."
+  }
+}

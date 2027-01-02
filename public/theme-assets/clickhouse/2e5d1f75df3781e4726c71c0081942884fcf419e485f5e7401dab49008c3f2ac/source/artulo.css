@@ -1,0 +1,121 @@
+.site-theme-frame[data-site-theme='clickhouse'] {
+  --site-background: #000;
+  --site-surface: #141414;
+  --site-ink: #fff;
+  --site-muted: #bcbcbc;
+  --site-rule: #545454;
+  --site-action: #faff69;
+  --site-action-ink: #151515;
+  --site-font: Inter, system-ui, sans-serif;
+  --site-display: Inter, Basier, Arial, sans-serif;
+  --site-gutter: clamp(1rem, 3vw, 3rem);
+  --site-section-gap: clamp(1.75rem, 3vw, 3.25rem);
+  --font-mono: Inconsolata, Consolas, monospace;
+  --font-sans: var(--site-font);
+  --font-display: var(--site-display);
+  --background: var(--site-background);
+  --foreground: var(--site-ink);
+  --card: var(--site-surface);
+  --card-foreground: var(--site-ink);
+  --secondary: var(--site-surface);
+  --secondary-foreground: var(--site-ink);
+  --muted: var(--site-surface);
+  --muted-foreground: var(--site-muted);
+  --border: var(--site-rule);
+  --input: var(--site-rule);
+  --primary: var(--site-action);
+  --primary-foreground: var(--site-action-ink);
+  --accent: var(--site-action);
+  --accent-foreground: var(--site-action-ink);
+  --ring: var(--site-ink);
+  --ch-rule: .0625rem solid var(--site-rule);
+  color-scheme: dark;
+}
+.site-theme-frame[data-site-theme='clickhouse'][data-appearance='light'] {
+  --site-background: #fafafa;
+  --site-surface: #eee;
+  --site-ink: #141414;
+  --site-muted: #494949;
+  --site-rule: #8c8c8c;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: light) {
+  .site-theme-frame[data-site-theme='clickhouse'][data-appearance='system'] {
+    --site-background: #fafafa;
+    --site-surface: #eee;
+    --site-ink: #141414;
+    --site-muted: #494949;
+    --site-rule: #8c8c8c;
+    color-scheme: light;
+  }
+}
+.site-theme-frame[data-site-theme='clickhouse'] :is(h1,h2,h3) { font-family: var(--site-display); font-weight: 850; letter-spacing: -.04em; color: var(--site-ink); }
+.site-theme-frame[data-site-theme='clickhouse'] h1 { max-width: 24ch; font-size: clamp(2.4rem, 5vw, 5rem); line-height: 1.03; }
+.site-theme-frame[data-site-theme='clickhouse'] :is(.site-eyebrow,.docs-eyebrow,.site-theme-current,.home-stats,.footer-meta,.docs-navigation) { font-family: var(--font-mono); font-variant-numeric: tabular-nums; color: var(--site-muted); }
+.site-theme-frame[data-site-theme='clickhouse'] :is(a,button,input,select,summary):focus-visible { outline: .15rem solid var(--site-ink); outline-offset: .2rem; }
+.site-theme-frame[data-site-theme='clickhouse'] a:hover { color: var(--site-ink); text-decoration: underline; text-decoration-thickness: .125rem; }
+.site-theme-frame[data-site-theme='clickhouse'] :is(.connect-link,.migration-link-primary,.site-theme-button[aria-pressed='true'],.quick-start-clients button[aria-pressed='true']) {
+  background: var(--site-action); color: var(--site-action-ink); border: .0625rem solid var(--site-action-ink); border-radius: .25rem;
+}
+.site-theme-frame[data-site-theme='clickhouse'] .site-theme-main { grid-template-columns: minmax(0,1fr); align-items: start; }
+.site-theme-frame[data-site-theme='clickhouse'] .site-theme-hero { max-width: none; padding-block: 0 var(--site-gutter); border-bottom: var(--ch-rule); }
+.site-theme-frame[data-site-theme='clickhouse'] .site-theme-header > .site-header { position: static; min-width: 0; }
+.site-theme-frame[data-site-theme='clickhouse'] .header-inner { min-height: 4rem; gap: 1rem; }
+.site-theme-frame[data-site-theme='clickhouse'] .site-theme-controls { padding-block: 1rem; border-top: var(--ch-rule); }
+.site-theme-frame[data-site-theme='clickhouse'] .site-theme-control-actions { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,10rem),1fr)); gap: .625rem; }
+.site-theme-frame[data-site-theme='clickhouse'] :is(.site-theme-button,.site-theme-appearance select,.site-theme-catalog-link) { min-height: 2.75rem; height: auto; white-space: normal; border-radius: .25rem; }
+.site-theme-frame[data-site-theme='clickhouse'] .site-theme-button:not([aria-pressed='true']) { background: var(--site-background); color: var(--site-ink); border: var(--ch-rule); }
+.site-theme-frame[data-site-theme='clickhouse'] .site-theme-button:not(:disabled):hover { box-shadow: inset 0 0 0 .125rem currentColor; }
+.site-theme-frame[data-site-theme='clickhouse'] .home-hero { display: grid; grid-template-columns: minmax(0, 1fr); padding: 0; gap: 1.5rem; min-height: 0; }
+.site-theme-frame[data-site-theme='clickhouse'] .home-hero-copy { padding: 0; max-width: none; min-width: 0; text-align: start; }
+.site-theme-frame[data-site-theme='clickhouse'] .home-title-mark { color: var(--site-ink); background: linear-gradient(transparent 91%, var(--site-action) 91%); }
+.site-theme-frame[data-site-theme='clickhouse'] .home-actions { justify-content: flex-start; flex-wrap: wrap; }
+.site-theme-frame[data-site-theme='clickhouse'] .theme-wall { position: relative; inset: auto; width: 100%; height: 13rem; min-height: 0; overflow: hidden; border-block: var(--ch-rule); }
+.site-theme-frame[data-site-theme='clickhouse'] .theme-wall-track { animation: none; }
+.site-theme-frame[data-site-theme='clickhouse'] .home-stats { display: flex; flex-wrap: wrap; margin: 0 0 2rem; border-block: var(--ch-rule); }
+.site-theme-frame[data-site-theme='clickhouse'] .home-stats > div { flex: 1 1 8rem; padding: .75rem; border-inline-start: var(--ch-rule); }
+.site-theme-frame[data-site-theme='clickhouse'] .home-stats dd { margin: 0; color: var(--site-ink); font: 700 1.75rem/1.3 var(--font-mono); }
+.site-theme-frame[data-site-theme='clickhouse'] :is(.lustre-editions,.docs-layout,.docs-start,.quick-start,.lustre-index,.lustre-connect,.lsp-section-intro) { display: grid; grid-template-columns: minmax(0,1fr); gap: 1.25rem; padding-block: 1rem; min-width: 0; }
+.site-theme-frame[data-site-theme='clickhouse'] :is(.lustre-edition,.lsp-work-open,.lustre-edition-copy,.quick-start-instructions,.docs-content) { min-width: 0; grid-column: auto; grid-row: auto; }
+.site-theme-frame[data-site-theme='clickhouse'] .lsp-work-open { display: grid; grid-template-columns: minmax(0,1fr); gap: 1rem; align-items: center; padding-block: 1rem; border-top: var(--ch-rule); }
+.site-theme-frame[data-site-theme='clickhouse'] .docs-navigation { position: static; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; padding: .75rem; background: var(--site-surface); }
+.site-theme-frame[data-site-theme='clickhouse'] :is(.docs-navigation,.footer-top) a { display: inline-flex; min-height: 2.75rem; align-items: center; }
+.site-theme-frame[data-site-theme='clickhouse'] :is(.quick-start-clients,.migration-filters) { display: flex; flex-wrap: wrap; gap: .625rem; }
+.site-theme-frame[data-site-theme='clickhouse'] :is(.quick-start-clients button, .copy-action) { white-space: normal; min-height: 2.75rem; height: auto; }
+.site-theme-frame[data-site-theme='clickhouse'] pre { max-width: 100%; overflow: auto; font-family: var(--font-mono); }
+.site-theme-frame[data-site-theme='clickhouse'] .site-theme-secondary { border: var(--ch-rule); padding: 1rem; background: var(--site-surface); }
+.site-theme-frame[data-site-theme='clickhouse'] .migration-playground { display: grid; grid-template-columns: minmax(0,1fr); align-items: start; gap: 1.5rem; }
+.site-theme-frame[data-site-theme='clickhouse'] .migration-playground-list { display: grid; grid-template-columns: minmax(0,1fr); gap: 0; padding: 0; list-style: none; }
+.site-theme-frame[data-site-theme='clickhouse'] .migration-playground-list a { display: grid; align-content: center; min-height: 2.75rem; border-block-start: var(--ch-rule); padding: .5rem; overflow-wrap: anywhere; }
+.site-theme-frame[data-site-theme='clickhouse'] .migration-playground-list [aria-current]:not([aria-current='false']) { background: var(--site-action); color: var(--site-action-ink); font-weight: 700; }
+.site-theme-frame[data-site-theme='clickhouse'][data-page='catalog'] .site-theme-primary section > ul { display: grid; grid-template-columns: minmax(0,1fr); gap: 0; }
+.site-theme-frame[data-site-theme='clickhouse'][data-page='catalog'] .site-theme-primary section > ul > li { border: 0; border-radius: 0; border-block-start: var(--ch-rule); padding: 1rem; display: grid; gap: .5rem 1.5rem; }
+.site-theme-frame[data-site-theme='clickhouse'][data-page='catalog'] .site-theme-primary li:focus-within { background: var(--site-surface); }
+.site-theme-frame[data-site-theme='clickhouse'] .footer-top { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,12rem),1fr)); gap: 1.5rem; }
+.site-theme-frame[data-site-theme='clickhouse'] .footer-top nav { display: block; border-block-start: var(--ch-rule); padding-block-start: .75rem; }
+.site-theme-frame[data-site-theme='clickhouse'] .footer-statement { grid-column: 1/-1; max-width: none; font-size: 1.25rem; }
+.site-theme-frame[data-site-theme='clickhouse'] .footer-meta { display: flex; flex-wrap: wrap; gap: .75rem; }
+@media (min-width: 45rem) {
+  .site-theme-frame[data-site-theme='clickhouse'] .lsp-work-open { grid-template-columns: 11rem minmax(0,1fr); }
+  .site-theme-frame[data-site-theme='clickhouse'][data-page='catalog'] .site-theme-primary section > ul > li { grid-template-columns: 12rem minmax(0,1fr); }
+  .site-theme-frame[data-site-theme='clickhouse'][data-page='catalog'] .site-theme-primary section > ul > li > :first-child { grid-row: 1 / span 5; }
+}
+@media (min-width: 68rem) {
+  .site-theme-frame[data-site-theme='clickhouse'] .migration-playground { grid-template-columns: minmax(14rem,1fr) minmax(0,3fr); }
+  .site-theme-frame[data-site-theme='clickhouse'][data-layout='studio'] { grid-template-columns: 15rem minmax(0,1fr); }
+  .site-theme-frame[data-site-theme='clickhouse'] .site-theme-header { border-right: var(--ch-rule); padding: 1.5rem 1rem; }
+  .site-theme-frame[data-site-theme='clickhouse'] .site-theme-header .header-inner { display: flex; flex-direction: column; align-items: stretch; height: auto; }
+  .site-theme-frame[data-site-theme='clickhouse'] .site-theme-header .desktop-navigation { display: flex; flex-direction: column; align-items: stretch; margin: 0; width: 100%; }
+  .site-theme-frame[data-site-theme='clickhouse'] .site-theme-header .desktop-navigation a { justify-content: start; border-radius: .25rem; }
+  .site-theme-frame[data-site-theme='clickhouse'] .site-theme-controls { margin-top: 2rem; }
+  .site-theme-frame[data-site-theme='clickhouse'] .home-hero { grid-template-columns: minmax(0,3fr) minmax(0,2fr); align-items: center; }
+  .site-theme-frame[data-site-theme='clickhouse'] .theme-wall { height: 22rem; }
+  .site-theme-frame[data-site-theme='clickhouse'][data-page='docs'] .docs-layout { grid-template-columns: minmax(0,1fr) 13rem; }
+  .site-theme-frame[data-site-theme='clickhouse'] .docs-navigation { grid-column: 2; grid-row: 1; display: grid; align-self: start; }
+  .site-theme-frame[data-site-theme='clickhouse'] .docs-content { grid-column: 1; grid-row: 1; }
+}
+@media (min-width: 80rem) {
+  .site-theme-frame[data-site-theme='clickhouse']:is([data-page='detail'],[data-page='setup']) .site-theme-main { grid-template-columns: minmax(0,2fr) minmax(18rem,1fr); }
+  .site-theme-frame[data-site-theme='clickhouse'] .site-theme-hero { grid-column: 1/-1; }
+  .site-theme-frame[data-site-theme='clickhouse'][data-page='home'] .site-theme-secondary { display: grid; grid-template-columns: minmax(0,2fr) minmax(0,3fr); gap: 2rem; }
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Night Ferry · A story atlas</title>
+  <meta name="description" content="Choose a constellation, trace its path above the islands and read an illustrated night ferry story.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header><a class="brand" href="#top"><span aria-hidden="true">✧</span> The Night Ferry</a><a href="#tales">Read all stories</a></header>
+  <main>
+    <section class="chart" aria-labelledby="heading">
+      <h1 id="heading">Stories in the stars</h1>
+      <p>Pick a constellation and trace its path above the islands.</p>
+      <div class="observatory">
+        <div class="sky">
+          <svg viewBox="0 0 600 390" role="img" aria-labelledby="map-title">
+            <title id="map-title">A folded paper bird flying above the sea</title>
+            <defs><radialGradient id="halo"><stop stop-color="white"/><stop offset=".2" stop-color="#a7deff"/><stop offset="1" stop-color="#8fbcff" stop-opacity="0"/></radialGradient></defs>
+            <polyline id="path" fill="none" stroke="#d5eeff" stroke-width="2.5" points="78,182 203,164 236,73 320,159 458,60 409,198 510,168 375,262 203,164"/>
+            <g id="lights"></g>
+          </svg>
+          <div class="map-controls" hidden><button id="trace" type="button">Trace one star at a time</button><button id="reveal" type="button" hidden>Show whole path</button></div>
+        </div>
+        <div class="pane">
+          <fieldset hidden>
+            <legend>Constellation</legend>
+            <label><input type="radio" name="figure" value="bird" checked><span>Bird</span></label>
+            <label><input type="radio" name="figure" value="bell"><span>Bell</span></label>
+            <label><input type="radio" name="figure" value="key"><span>Key</span></label>
+          </fieldset>
+          <div aria-live="polite" aria-atomic="true"><h2 id="name">The paper bird</h2><p id="story">At low tide, Ora folded the timetable into a gull. It flew ahead of the ferry, carrying the names of every island that had lost its stop.</p><p id="progress">8 stars · Full path</p></div>
+          <a id="read" href="#bird">Read the ending ↓</a>
+        </div>
+      </div>
+    </section>
+    <section id="tales" aria-labelledby="chapter">
+      <h2 id="chapter">The crossing</h2>
+      <p>Three tales from an imaginary stretch of sea. These stars belong to the stories.</p>
+      <article id="bird"><h3>The paper bird</h3><p>At low tide, Ora folded the timetable into a gull. It flew ahead of the ferry, carrying the names of every island that had lost its stop.</p><p>The captain saw it circle a bare rock and cut the engine. A woman stepped out of the fog with a suitcase, a birthday cake and a ticket punched thirty summers ago.</p><a href="#top">Back to the sky ↑</a></article>
+      <article id="bell"><h3>The bell below</h3><p>A bell rang beneath the keel whenever the youngest passenger fell asleep. Only the cook knew that the bell was a soup pot, dropped through the galley hatch in a storm.</p><p>On the last voyage he sent a ladle after it. From then on the children heard two notes and woke just in time for supper.</p><a href="#top">Back to the sky ↑</a></article>
+      <article id="key"><h3>The brass key</h3><p>Each evening the lighthouse keeper turned a brass key in the air. A stripe of light ran across the water and the night ferry slipped through.</p><p>When she retired, she gave the key to the tide. Now the opening moves a little farther down the beach each night. The captain brings binoculars.</p><a href="#top">Back to the sky ↑</a></article>
+    </section>
+  </main>
+</body>
+</html>

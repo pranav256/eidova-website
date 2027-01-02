@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Seed Lending Library | Briar Lane Gardens</title><meta name="description" content="Explore a seasonal community seed cupboard and plan six seed packets across three garden beds without making reservations.">
+<style>
+@font-face{font-family:Inter;src:url('inter-400.woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url('inter-600.woff2');font-weight:600;font-display:swap}
+:root{--shadow:#20262012;--paper:#eae9e2;--card:#f4f3ed;--ink:#202620;--forest:#293b30;--pale:#d9dfd2;--muted:#55614f;--rule:#9ca694;--sun:#c6aa64;--clay:#a84e32}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:1rem/1.5 Inter,sans-serif;overflow-wrap:anywhere}header,footer,.intro,.row,nav{display:flex;justify-content:space-between;align-items:center;gap:.7rem 1.5rem;flex-wrap:wrap}header,footer{background:var(--forest);color:var(--card);padding:1rem 5vw}strong{font-weight:600}a{display:inline-block;color:inherit;padding:.65rem 0;min-height:2.8rem;text-underline-offset:.3rem}a:hover{color:var(--pale)}:focus-visible{outline:.2rem solid var(--clay);outline-offset:.21rem}header a:focus-visible,footer a:focus-visible{outline-color:var(--sun)}main{max-width:92rem;margin:auto;padding:1rem 5vw 3rem}.intro{padding:1.5rem 0 2rem;border-bottom:.1rem solid var(--forest)}h1,h2,h3,p{margin:0}h1,h2,h3{font:normal clamp(3rem,5.8vw,6rem)/1.03 Georgia,serif;letter-spacing:-.05em}h2{font-size:clamp(2rem,3vw,3.3rem)}h3{font-size:1.8rem}p{max-width:43ch;color:var(--muted)}.intro p{max-width:32ch}
+.library{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(17rem,1fr);gap:clamp(1.4rem,4vw,4rem);padding:2rem 0}label{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}select,button{font:inherit;min-height:2.9rem;background:var(--card);color:var(--forest);cursor:pointer;border:.08rem solid var(--forest);padding:.6rem .85rem;max-width:100%}button:hover,button[aria-pressed=true]{background:var(--forest);color:var(--card)}button[aria-pressed=true]:before{content:'✓ '}
+#packets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;padding-top:1.6rem}article{background:var(--card);padding:1rem;display:grid;gap:.85rem;align-content:start;border-top:.4rem double var(--rule);box-shadow:0 .4rem .6rem var(--shadow)}article svg{display:block;width:100%;max-height:11rem;background:var(--pale)}article p{font-size:.95rem;min-height:4.5em}small{color:var(--muted);font-size:.9rem}
+#beds{background:var(--pale);padding:clamp(1rem,2vw,2rem);align-self:start;border-radius:5rem 5rem 0 0}#beds h2{text-align:center;padding:.5rem 0 1rem}#beds p{margin:.65rem 0}#plots{display:grid;gap:.75rem;padding:0;list-style:none}li{padding:.85rem;background:var(--card);border-block:.1rem solid var(--rule)}li span{display:block;margin-bottom:.65rem}li button{width:100%}output{display:block;font-weight:600;min-height:3rem}summary{cursor:pointer;padding:1rem 0;font:2rem Georgia,serif}#guide{border-top:.1rem solid var(--forest);padding-top:1rem}#guide strong{display:block;margin-block:1rem .5rem}
+@media(max-width:55rem){.library{grid-template-columns:minmax(0,1fr)}#guide{grid-template-columns:minmax(0,1fr)}#plots{grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr))}}
+@media(max-width:32rem){#packets{gap:.8rem}article{padding:.65rem}article h3{font-size:1.55rem}article p{min-height:7.5em}article button{padding:.5rem .3rem}header,footer{gap:.25rem}.intro{padding-block:1rem}}
+@media(max-width:22rem){#packets{grid-template-columns:1fr}article p{min-height:0}}
+</style></head><body id="top">
+<header><strong>Briar Lane Gardens</strong><nav><a href="#cupboard">Packets</a><a href="#beds">My beds</a><a href="#guide">Seed returns</a></nav></header>
+<main><div class="intro"><h1>Seed Lending Library</h1><p>Choose a packet, then a bed.</p></div>
+<div class="library"><section id="cupboard"><div class="row"><h2>The cupboard</h2><label>Season<select id="season" aria-label="Filter packets by sowing season"><option>Spring</option><option>Summer</option><option>Autumn</option><option>All seasons</option></select></label></div><div id="packets"></div><noscript><p>Enable JavaScript to filter packets and build a bed plan. The cupboard offers radish, pea, carrot, dill, spinach and broad bean packets across spring, summer and autumn.</p></noscript></section>
+<section id="beds"><h2>Garden plan</h2><output id="status" tabindex="-1" aria-live="polite">Choose a packet.</output><ol id="plots"></ol><p id="count"></p><p>Reloading clears your plan. No reservations.</p></section></div>
+<details id="guide"><summary>Returning seeds</summary><div><strong>Keep the label</strong><p>Write the variety, harvest month and garden name on a fresh paper envelope. Include any notes about the plot.</p></div><div><strong>At the cupboard</strong><p>Bring dry seeds to the garden exchange. The steward will check the label and help you file the envelope by sowing season.</p></div></details></main>
+<footer>Briar Lane / Temperate garden calendar<a href="#top">Back to the library</a></footer>
+<script>
+const el=id=>document.getElementById(id);
+const crops=[
+ ['Radish','Spring','Thin seedlings so roots have room.',`<path fill="var(--clay)" d="M104 69C33 65 47 140 102 163C94 141 175 82 104 69"/><path d="M100 74Q24 61 42 22Q91 15 100 74M102 74Q103 10 166 14Q183 58 102 74" fill="var(--forest)"/><path d="M74 85Q58 94 76 116" stroke="white" fill="none" stroke-width="5"/>`],
+ ['Pea','Spring','Give climbing peas a low trellis.',`<path d="M43 16Q87 63 175 129Q65 182 43 16" fill="var(--forest)"/><g fill="var(--sun)"><circle cx="71" cy="66" r="13"/><circle cx="94" cy="94" r="14"/><circle cx="122" cy="116" r="13"/></g><path d="M43 17Q89 3 103 36T147 20" stroke="var(--forest)" stroke-width="4" fill="none"/>`],
+ ['Carrot','Summer','Choose deep, loose soil. Keep the surface damp as seedlings emerge.',`<path fill="var(--clay)" d="M70 58Q99 37 132 58L97 166Z"/><path d="M99 56 67 12M100 54 105 6M102 55 151 16" stroke="var(--forest)" stroke-width="11"/><path d="M81 77h21M96 95h20M89 118h12" stroke="var(--sun)" stroke-width="4"/>`],
+ ['Dill','Summer','Sow in a bright spot. Leave a few flowers for visiting insects.',`<path d="M99 163V75L39 46M99 75l63-33M99 75V21M99 125 53 94M99 116l54-24" stroke="var(--forest)" stroke-width="5" fill="none"/><g fill="var(--sun)"><circle cx="38" cy="42" r="19"/><circle cx="99" cy="25" r="21"/><circle cx="162" cy="41" r="19"/></g>`],
+ ['Spinach','Autumn','Try a sheltered bed. Pick the outer leaves as the centre grows.',`<path d="M99 143Q-12 105 39 41Q89 31 99 143M98 122Q59 11 109 9Q163 27 98 122M102 136Q122 18 175 56Q205 124 102 136" fill="var(--forest)"/><path d="M102 164 105 42M103 137 57 74M104 130l54-48" stroke="var(--sun)" stroke-width="4" fill="none"/>`],
+ ['Broad bean','Autumn','Use a winter variety in mild areas. Protect the young plants from wind.',`<g fill="var(--forest)"><ellipse cx="67" cy="66" rx="36" ry="55" transform="rotate(32 67 66)"/><ellipse cx="136" cy="102" rx="36" ry="55" transform="rotate(32 136 102)"/></g><path d="M88 48Q93 72 62 97M157 85Q160 110 126 134" fill="none" stroke="var(--sun)" stroke-width="9"/>`]
+];
+const plan=[null,null,null];let selected=null;
+function showPackets(){
+ const shelf=el('packets');shelf.replaceChildren();
+ for(const crop of crops){const [name,season,note,art]=crop;if(el('season').value!=='All seasons'&&el('season').value!==season)continue;
+  const card=document.createElement('article');card.innerHTML=`<small>${season}</small><svg viewBox="0 0 200 175" aria-hidden="true">${art}</svg><h3>${name}</h3><p>${note}</p><button aria-pressed="false">Choose ${name}</button>`;
+  const button=card.querySelector('button');button.onclick=()=>{
+   selected=crop;
+   for(const other of shelf.querySelectorAll('button'))other.setAttribute('aria-pressed',String(other===button));
+   const empty=plan.indexOf(null);
+   el('status').textContent=empty<0?'All beds are full. Remove a crop to make space for '+name+'.':name+' selected. Choose an empty bed below.';
+   if(empty<0)el('status').focus();
+   else el('plots').children[empty].querySelector('button').focus();
+  };shelf.append(card);
+ }
+}
+function showPlan(){
+ const plots=el('plots');plots.replaceChildren();
+ plan.forEach((crop,index)=>{
+  const bed=index+1,li=document.createElement('li'),label=document.createElement('span'),button=document.createElement('button');
+  label.textContent=crop?`Bed ${bed} · ${crop[0]} / ${crop[1]}`:`Bed ${bed} · Empty`;
+  button.textContent=crop?`Remove ${crop[0]} from bed ${bed}`:`Plant in bed ${bed}`;
+  button.onclick=()=>{
+   if(!crop&&!selected){el('status').textContent='Choose a packet from the cupboard first.';return}
+   plan[index]=crop?null:selected;
+   el('status').textContent=crop?`Bed ${bed} cleared. ${selected?selected[0]+' selected.':'Choose another packet.'}`:`${selected[0]} planned for bed ${bed}.`;
+   showPlan();plots.children[index].querySelector('button').focus();
+  };li.append(label,button);plots.append(li);
+ });el('count').textContent=`${plan.filter(Boolean).length} of 3 beds planted.`;
+}
+el('season').onchange=()=>{selected=null;showPackets();el('status').textContent='Choose a packet for the new season.'};
+document.querySelector('a[href="#guide"]').onclick=()=>{el('guide').open=true};
+function revealGuide(){if(location.hash==='#guide')el('guide').open=true}
+window.addEventListener('hashchange',revealGuide);
+showPackets();showPlan();revealGuide();
+</script></body></html>

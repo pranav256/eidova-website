@@ -1,0 +1,25 @@
+/* Hallmark · theme: Artulo Blueprint · shape: interactive site */
+/* Critique: keep controls in reading order and adapt the illustration to the available measure. */
+:root{--face:var(--font-sans);--gap:clamp(1rem,4vw,4rem);--clear:transparent;--bg:var(--background);--ink:var(--foreground);--paper:var(--card);--sub:var(--muted-foreground);--action:var(--primary);--on:var(--primary-foreground);--rule:var(--border);--focus:var(--ring)}
+*{box-sizing:border-box}html,body{overflow-x:clip}
+body{margin:0 auto;background:var(--bg);color:var(--ink);font:400 1rem/1.55 var(--face)}
+h1,h2,h3,p,figure,dl,dd,ol,ul{margin:0;min-width:0;overflow-wrap:break-word}
+h1,h2,h3{line-height:1.07;letter-spacing:-.04em;font-weight:500;text-wrap:balance}
+button,input,select,textarea{font:inherit;color:inherit;min-width:0;max-width:100%}
+a,button,select,summary{cursor:pointer;color:inherit;text-underline-offset:.26rem}
+a,button,select,input{min-height:2.8rem}a,button{display:inline-flex;align-items:center;justify-content:center}
+button,select{border:.0625rem solid var(--sub);background:var(--paper);padding:.6rem 1rem}
+button:enabled:hover,button[aria-pressed=true],.primary{background:var(--action);color:var(--on);border-color:var(--action)}
+button:active:enabled{box-shadow:inset 0 0 0 .16rem var(--rule)}button:disabled{cursor:default;color:var(--sub);border-color:var(--rule)}
+:focus-visible{outline:.2rem solid var(--focus);outline-offset:.23rem}
+svg{display:block;max-width:100%}[hidden]{display:none!important}
+:root{--water:#77daff;--grid:color-mix(in srgb,var(--ink) 9%,var(--clear));--sub:var(--ink)}:root[data-mode=light]{--water:#1e729b}
+body{width:min(92%,80rem)}header{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;border-bottom:.09rem solid var(--ink);padding-block:1rem}header strong{font-size:1.45rem;margin-right:auto}
+h1{font:500 clamp(2.25rem,5vw,4.8rem)/1.15 var(--font-display);margin-top:2rem}.intro{margin:.8rem 0 1.5rem}
+#drawing{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.5fr);border:.12rem solid var(--ink)}form{display:grid;gap:1rem;padding:1.4rem;border-right:.0625rem solid var(--ink)}input{display:block;margin-top:.3rem;width:100%;padding:.5rem;border:.08rem solid var(--ink);background:var(--paper);font-size:1.15rem}
+figure{display:grid;align-content:center;background:linear-gradient(var(--grid) .06rem,transparent .06rem),linear-gradient(90deg,var(--grid) .06rem,transparent .06rem);background-size:1.4rem 1.4rem;padding:1rem}figure svg{width:100%}figcaption{justify-self:end;background:var(--bg);padding:.5rem}
+dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;padding-block:1.5rem}dd{font-size:clamp(1.6rem,3vw,3.25rem);overflow-wrap:anywhere}
+#formula{border-top:.09rem solid var(--ink);padding-block:var(--gap)}#formula p{max-width:63ch;margin-block:1rem}
+@media(max-width:48rem){#drawing,dl{grid-template-columns:minmax(0,1fr)}form{border:0;border-bottom:.0625rem solid var(--ink);grid-template-columns:repeat(auto-fit,minmax(min(100%,8rem),1fr));padding:1rem;gap:.75rem;align-items:end}dl div{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center}header{gap:.5rem 1rem}}
+
+:root, :root[data-mode] {--font-sans:Inter,system-ui,sans-serif;--font-display:ui-monospace,SFMono-Regular,Menlo,monospace}

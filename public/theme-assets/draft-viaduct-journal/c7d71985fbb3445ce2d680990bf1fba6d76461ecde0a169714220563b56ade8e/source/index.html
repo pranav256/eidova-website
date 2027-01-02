@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>The lime road | Crossing Notes</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="walk.css">
+  <meta name="description" content="Explore the stone trade along an illustrated fictional valley route. Choose a starting point and follow the stops in walking order.">
+</head>
+<body>
+  <header><strong>Crossing Notes</strong><span>Walk 07</span><a href="#route">Plan the walk</a></header>
+  <main>
+    <div class="title"><h1>The lime road</h1><p>Read the history of a valley in the stone beneath an old railway.</p></div>
+    <svg role="img" viewBox="0 0 1200 296" preserveAspectRatio="xMidYMid slice" aria-label="A passenger train passes over stone arches between the mill and a hillside quarry">
+      <defs>
+        <pattern id="blocks" width="30" height="12" patternUnits="userSpaceOnUse"><path stroke="currentColor" stroke-width=".9" fill="none" d="M0 0H30M0 6H30M1 0V6M16 6V12"/></pattern>
+        <pattern id="spans" width="160" height="300" patternUnits="userSpaceOnUse">
+          <path id="span" d="M0 139H160V300H144V233a64 64 0 0 0-128 0V300H0Z" fill="var(--paper)"/>
+          <path d="M0 139H160V300H144V233a64 64 0 0 0-128 0V300H0Z" fill="url(#blocks)"/>
+          <path d="M11 300V233a69 69 0 0 1 138 0V300M3 233a77 77 0 0 1 154 0" stroke="currentColor" fill="none" stroke-width="3"/>
+        </pattern>
+        <g id="car"><path d="M0 0H91V27H0Z"/><path stroke="var(--paper)" stroke-dasharray="10 5" stroke-width="11" d="M6 12H86"/><circle cx="15" cy="29" r="5"/><circle cx="77" cy="29" r="5"/></g>
+      </defs>
+      <circle cx="893" cy="96" r="82" fill="var(--sun)"/>
+      <path fill="var(--hill)" d="M0 44Q154 2 302 107T622 138Q812 58 936 121L1200 37V296H0Z"/>
+      <path fill="var(--near)" d="M0 190Q183 120 364 214T706 218L1200 82V296H0Z"/>
+      <path stroke="currentColor" stroke-width="2" fill="none" d="M0 247Q345 222 592 278T1200 182M0 258Q345 233 592 289T1200 193M0 270Q345 245 592 301T1200 205"/>
+      <path fill="url(#spans)" d="M0 139H1200V296H0Z"/>
+      <path stroke="currentColor" stroke-width="5" d="M0 137H1200M0 147H1200"/>
+      <g fill="currentColor" transform="translate(345 101)"><use href="#car"/><use href="#car" x="100"/><use href="#car" x="200"/><path d="M300 0H345L368 24H300Z"/><circle cx="324" cy="29" r="5"/></g>
+    </svg>
+    <section id="route">
+      <div><h2>Across the valley</h2><p>3.6 km · 55 minutes on foot</p>
+        <fieldset><legend>Start at</legend><label><input type="radio" id="west" name="start" checked>Mill</label><label><input type="radio" id="east" name="start">Quarry</label></fieldset>
+      </div>
+      <ol aria-label="Walking order" aria-live="polite">
+        <li data-distance="0"><a href="#mill">Mill pond</a><span>0 km</span></li>
+        <li data-distance="12"><a href="#arch">River arch</a><span>1.2 km</span></li>
+        <li data-distance="28"><a href="#kiln">Lime kiln</a><span>2.8 km</span></li>
+        <li data-distance="36"><a href="#quarry">Quarry gate</a><span>3.6 km</span></li>
+      </ol>
+    </section>
+    <div class="notes">
+      <article id="mill"><h2>Mill pond</h2><p>Look for a second channel below the spillway. It once carried water away from the wheel so the mill could grind limestone even after heavy rain.</p></article>
+      <article id="arch"><h2>River arch</h2><p>The rough courses at water level are original. A pale wedge at the crown marks a repair made after the old timber deck gave way to iron.</p></article>
+      <article id="kiln"><h2>Lime kiln</h2><p>The slope hides half the kiln. Carts tipped stone and coal into the top. Workers drew quicklime through the small opening facing the river.</p></article>
+      <article id="quarry"><h2>Quarry gate</h2><p>The last length of track bends into a wall of fern. Stone from the lowest shelf formed the blue-grey blocks of the bridge piers.</p></article>
+    </div>
+  </main>
+  <footer><a href="#route">Return to the route ↑</a><span>A fictional walk from Crossing Notes</span></footer>
+  <script>
+    const route = document.querySelector('ol');
+    const stops = [...route.children];
+    const lengthInTenths = Number(stops.at(-1).dataset.distance);
+    function arrange() {
+      const reverse = document.getElementById('east').checked;
+      for (const stop of reverse ? [...stops].reverse() : stops) {
+        const distance = Number(stop.dataset.distance);
+        stop.querySelector('span').textContent = (reverse ? lengthInTenths - distance : distance) / 10 + ' km';
+        route.append(stop);
+        document.querySelector('.notes').append(document.querySelector(stop.querySelector('a').hash));
+      }
+    }
+    document.querySelector('fieldset').addEventListener('change', arrange);
+    window.addEventListener('pageshow', arrange);
+  </script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+@font-face { font-family:'Between Greys Inter'; font-weight:400; font-display:swap; src:url('assets/inter-latin-400-normal.woff2') format('woff2') }
+@font-face { font-family:'Between Greys Inter'; font-weight:500; font-display:swap; src:url('assets/inter-latin-500-normal.woff2') format('woff2') }
+@font-face { font-family:'Between Greys Inter'; font-weight:600; font-display:swap; src:url('assets/inter-latin-600-normal.woff2') format('woff2') }
+:root {
+  --background:#eeeee5;
+  --surface:#faf9f0;
+  --foreground:#303a31;
+  --secondaryText:#54604e;
+  --accent:#365842;
+  --accentText:#ffffff;
+  --border:#899386;
+  --focus:#22392c;
+  --paper:#d5deca;
+}
+* { box-sizing:border-box }
+body { margin:0; background:var(--background); color:var(--foreground); font-family:'Between Greys Inter',Arial, sans-serif; line-height:1.5 }
+button, select, input, textarea { color:inherit; font:inherit; max-width:100% }
+button, select, summary, input[type=range], input[type=checkbox] { cursor:pointer }
+button, select { min-height:2.75rem }
+:focus-visible { outline:.1875rem solid var(--focus); outline-offset:.25rem }
+a { display:inline-flex; align-items:center; min-height:2.75rem; color:inherit; text-underline-offset:.22em }
+svg { display:block; max-width:100%; height:auto }
+main { width:min(91%,68rem);margin:auto;padding:2rem 0 4rem }
+header,.controls,figcaption { display:flex;align-items:center;gap:.85rem;flex-wrap:wrap;justify-content:space-between }
+header { border-bottom:.07rem solid var(--border);padding-bottom:1rem }
+h1 { font-size:clamp(2.25rem,5vw,4rem);font-weight:500;line-height:1.1;letter-spacing:-.045em;margin:2.5rem 0 .75rem }
+p { color:var(--secondaryText);max-width:52ch }
+figure { background:var(--surface);padding:clamp(.75rem,2.5vw,2rem);margin:2rem 0 }
+svg { width:100% }
+figcaption { margin-top:.8rem;gap:0 }
+figcaption span { width:50%;text-align:center;font-size:.9rem }
+input { flex:1;min-width:8rem;height:2.75rem;accent-color:var(--accent) }
+button { border:.07rem solid var(--accent);padding:.8rem 1.4rem;border-radius:.45rem;background:none }
+#lift { background:var(--accent);color:var(--accentText) }
+output { display:block;margin:1.5rem 0;background:var(--paper);padding:1.1rem;font-variant-numeric:tabular-nums }
+summary { min-height:2.75rem;padding:.75rem 0 }
+@media(max-width:42rem){input{flex-basis:100%}.controls{justify-content:start}button{padding-inline:.9rem}}

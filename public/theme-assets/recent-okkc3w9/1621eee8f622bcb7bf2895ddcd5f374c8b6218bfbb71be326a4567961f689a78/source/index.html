@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Paper Relay | Morse postcards</title>
+  <meta name="description" content="Translate a short postcard into Morse code and read a reply using the printed alphabet.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+<header><b>Paper Relay</b><a href="#key">Alphabet key ↓</a></header>
+<main><article><div class="letter"><svg viewBox="0 0 210 122" aria-hidden="true"><path d="M104 7H200V114H104Z" fill="#e9d5a2" stroke="#393831" stroke-dasharray="3 4" stroke-width="3"/><path fill="#393831" d="M112 87L143 27L166 68L177 49L193 87Z"/><path fill="#fcfbf8" d="M135 43L143 27L154 47L142 41Z"/><circle cx="171" cy="30" r="10" fill="#d5523c"/><g fill="none" stroke="#bd442e" stroke-width="2"><circle cx="85" cy="66" r="40"/><circle cx="85" cy="66" r="34"/><path d="M5 50q28-10 52 0t60 0t54 0M5 65q28-10 52 0t60 0t54 0M5 80q28-10 52 0t60 0t54 0"/></g></svg>
+<h1>Morse postcards</h1><p>Write a note and read the signals below. Reverse the translation to decode a reply. The sample uses meet (MEET) and dawn (DAWN) to arrange an early rendezvous.</p></div>
+<section><label for="message">Your message</label><textarea id="message" rows="3" maxlength="480" spellcheck="false" aria-describedby="hint">MEET AT DAWN</textarea><small id="hint">Use A to Z, numbers and spaces.</small><button id="swap">Reverse translation</button></section></article>
+<section class="tape"><h2>Morse code</h2><output for="message"></output></section>
+<section id="key"><h2>Alphabet key</h2><p>Leave a space between letters and a slash between words.</p><dl></dl></section></main>
+</body>
+</html>

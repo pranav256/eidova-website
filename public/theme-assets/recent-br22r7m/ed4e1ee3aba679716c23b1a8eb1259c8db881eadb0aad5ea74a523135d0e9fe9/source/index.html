@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Divide Line · Follow a drop across a ridge</title>
+  <meta name="description" content="Trace rain down a mountain profile to one of three streams.">
+  <link rel="stylesheet" href="drain.css">
+  <script defer src="drain.js"></script>
+</head>
+<body>
+<main><header><h1>Divide Line</h1><p>Slide the cloud. Which stream will catch the rain?</p></header>
+<figure><svg viewBox="0 0 860 370" role="img" aria-label="A mountain profile with three streams and a rain cloud above the slope">
+<rect width="860" height="370" fill="#f2ded0"/><circle cx="697" cy="103" r="67" fill="#da9b6e"/>
+<path d="M0 226L119 132L185 192L341 108L423 195L509 101L655 215L796 148L860 179V370H0Z" fill="#c7af99"/>
+<path d="M0 229L113 179L200 250L398 163L510 236L629 116L762 254L860 182V370H0Z" fill="#97af91"/>
+<path d="M0,119L110,312L288,85L432,303L586,143L730,316L860,171V370H0Z" fill="#6ba17b"/>
+<path d="M0 119L110 312L0 346ZM288 85L432 303L280 356L225 271ZM586 143L730 316L574 345L546 235Z" fill="#427252"/>
+<path d="M227 163L288 85L337 159L295 141L281 164L263 142Z" fill="#fbfbf8"/>
+<ellipse cx="110" cy="315" rx="46" ry="7" fill="#164762"/><ellipse cx="432" cy="306" rx="46" ry="7" fill="#164762"/><ellipse cx="730" cy="319" rx="46" ry="7" fill="#164762"/>
+<path d="M4 370l12 -13 12 13Z" fill="#538361"/><path d="M21 370l12 -26 12 26Z" fill="#365d47"/><path d="M38 370l12 -39 12 39Z" fill="#538361"/><path d="M55 370l12 -52 12 52Z" fill="#365d47"/><path d="M72 370l12 -13 12 13Z" fill="#538361"/><path d="M89 370l12 -26 12 26Z" fill="#365d47"/><path d="M106 370l12 -39 12 39Z" fill="#538361"/><path d="M123 370l12 -52 12 52Z" fill="#365d47"/><path d="M140 370l12 -13 12 13Z" fill="#538361"/><path d="M157 370l12 -26 12 26Z" fill="#365d47"/><path d="M174 370l12 -39 12 39Z" fill="#538361"/><path d="M191 370l12 -52 12 52Z" fill="#365d47"/><path d="M208 370l12 -13 12 13Z" fill="#538361"/><path d="M225 370l12 -26 12 26Z" fill="#365d47"/><path d="M242 370l12 -39 12 39Z" fill="#538361"/><path d="M259 370l12 -52 12 52Z" fill="#365d47"/><path d="M276 370l12 -13 12 13Z" fill="#538361"/><path d="M293 370l12 -26 12 26Z" fill="#365d47"/><path d="M310 370l12 -39 12 39Z" fill="#538361"/><path d="M327 370l12 -52 12 52Z" fill="#365d47"/><path d="M344 370l12 -13 12 13Z" fill="#538361"/><path d="M361 370l12 -26 12 26Z" fill="#365d47"/><path d="M378 370l12 -39 12 39Z" fill="#538361"/><path d="M395 370l12 -52 12 52Z" fill="#365d47"/><path d="M412 370l12 -13 12 13Z" fill="#538361"/><path d="M429 370l12 -26 12 26Z" fill="#365d47"/><path d="M446 370l12 -39 12 39Z" fill="#538361"/><path d="M463 370l12 -52 12 52Z" fill="#365d47"/><path d="M480 370l12 -13 12 13Z" fill="#538361"/><path d="M497 370l12 -26 12 26Z" fill="#365d47"/><path d="M514 370l12 -39 12 39Z" fill="#538361"/><path d="M531 370l12 -52 12 52Z" fill="#365d47"/><path d="M548 370l12 -13 12 13Z" fill="#538361"/><path d="M565 370l12 -26 12 26Z" fill="#365d47"/><path d="M582 370l12 -39 12 39Z" fill="#538361"/><path d="M599 370l12 -52 12 52Z" fill="#365d47"/><path d="M616 370l12 -13 12 13Z" fill="#538361"/><path d="M633 370l12 -26 12 26Z" fill="#365d47"/><path d="M650 370l12 -39 12 39Z" fill="#538361"/><path d="M667 370l12 -52 12 52Z" fill="#365d47"/><path d="M684 370l12 -13 12 13Z" fill="#538361"/><path d="M701 370l12 -26 12 26Z" fill="#365d47"/><path d="M718 370l12 -39 12 39Z" fill="#538361"/><path d="M735 370l12 -52 12 52Z" fill="#365d47"/><path d="M752 370l12 -13 12 13Z" fill="#538361"/><path d="M769 370l12 -26 12 26Z" fill="#365d47"/><path d="M786 370l12 -39 12 39Z" fill="#538361"/><path d="M803 370l12 -52 12 52Z" fill="#365d47"/><path d="M820 370l12 -13 12 13Z" fill="#538361"/><path id="run" stroke="#143757" fill="none" stroke-linecap="round" stroke-width="9"/>
+<path id="fall" stroke="#143757" fill="none" stroke-dasharray="8 8" stroke-width="5"/>
+<path id="cloud" d="M-30 55A18 18 0 1 1 -23 21A26 26 0 0 1 25 24A16 16 0 1 1 30 55Z" fill="#fbfbf8" stroke="#433832" stroke-width="2"/></svg>
+<figcaption><span>Alder</span><span>Stone</span><span>Fern</span></figcaption></figure>
+<section aria-label="Rain position"><label for="position">Cloud position</label><input id="position" type="range" min="50" max="810" value="203"><output aria-live="polite"></output></section>
+<div><button type="button" value="287">West of the ridge</button><button type="button" value="289">East of the ridge</button></div>
+<footer><h2>Where water parts</h2><p>A ridge separates two areas of land that drain into different streams. In this side view, rain runs straight downhill. In the field, soil can soak it up before it reaches the stream.</p></footer></main>
+</body>
+</html>

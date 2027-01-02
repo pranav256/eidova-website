@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "id": "mongodb",
+  "title": "MongoDB",
+  "classification": "system",
+  "status": "implemented",
+  "concept": {
+    "name": "Burrow Survey",
+    "audience": "Natural history visitors reading a section drawing",
+    "purpose": "Explore three paths through a fictional rabbit warren and compare underground depths.",
+    "primaryAction": "Select a numbered route and compare the depth readings."
+  },
+  "design": {
+    "summary": "A wide geological section traces three passages below a line of turf. Bright green identifies the chosen route beside the selected depth.",
+    "composition": [
+      "Open with the survey title and a short reading instruction.",
+      "Follow the diagram with measurements and an optional depth comparison.",
+      "The host places a narrow navigation rail beside a broad horizontal preview, a vertical catalog of records and an inspector for related details."
+    ],
+    "typography": {
+      "body": "\"Euclid Circular A\",\"Segoe UI\",Helvetica,Arial,sans-serif",
+      "display": "\"MongoDB Value Serif\",\"Times New Roman\",Georgia,serif"
+    },
+    "palette": {
+      "background": "#e8edeb",
+      "ink": "#001e2b",
+      "surface": "#fff",
+      "muted": "#3d4f58",
+      "rule": "#b8c4c2",
+      "action": "#00684a",
+      "actionInk": "#fff"
+    },
+    "materials": [
+      "Cut earth",
+      "Survey contours",
+      "Green selected route"
+    ],
+    "useCases": [
+      "Natural history exhibits",
+      "Geology teaching",
+      "Interactive section drawings"
+    ]
+  },
+  "entrypoint": "index.html",
+  "pages": [
+    {
+      "path": "index.html",
+      "title": "Burrow Survey | Under Clover Bank"
+    }
+  ],
+  "files": [
+    {
+      "path": "DESIGN.md",
+      "bytes": 626,
+      "sha256": "eef38dbf535a1fc7a08466f5e0d6521e653a87b695e14d75d1e9e35ec6fcf3c8",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 1131,
+      "sha256": "a933d1b43dcf8231562e6053c3a662aad8bc476eb538cf2611b36f62719b56a9",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 440,
+      "sha256": "b442a10b4056be6905715a2d1932f144f27f0de181a4892c4899f4c140bdd862",
+      "mimeType": "text/markdown",
+      "binary": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 488,
+      "sha256": "61b02a3c3612c9d2bc42e32f7b74f6f5411a343d607d0773b4b8834c18a43bd4",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "artulo.css",
+      "bytes": 3587,
+      "sha256": "344500078eeda417a4d2afb97fa95e5091b29526dfe4b3c1c1c169ff49d8c28c",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 3452,
+      "sha256": "18c4138125d0179c4996b3119208cd4a58afc1cc35fdc5dbc3d21474a70ed27f",
+      "mimeType": "text/html",
+      "binary": false
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3175,
+      "sha256": "81d8c0b5154e9556aaca356809f5adbaca3a11ce5bfc0b45ce092e179b2e1981",
+      "mimeType": "application/json",
+      "binary": false
+    },
+    {
+      "path": "original/LICENSE",
+      "bytes": 11296,
+      "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+      "mimeType": "text/plain",
+      "binary": false
+    },
+    {
+      "path": "original/tokens.css",
+      "bytes": 10880,
+      "sha256": "79bd2afd44e33d35ac13bc4ee44298c0408569693fe5b45d39e519f6409ed3d5",
+      "mimeType": "text/css",
+      "binary": false
+    },
+    {
+      "path": "script.js",
+      "bytes": 1626,
+      "sha256": "90a896e9d7a2320c5ad1a4feeebe36b78ca5497c63112fe35224facf1d20edfe",
+      "mimeType": "text/javascript",
+      "binary": false
+    },
+    {
+      "path": "styles.css",
+      "bytes": 2226,
+      "sha256": "e21a716c14a46397bea071b3b7b8fa988d5ca523d050e0fb61115dd304e95735",
+      "mimeType": "text/css",
+      "binary": false
+    }
+  ],
+  "siteTheme": {
+    "layout": "studio",
+    "css": "artulo.css",
+    "fonts": []
+  },
+  "documentation": {
+    "setup": "README.md",
+    "design": "DESIGN.md"
+  },
+  "provenance": {
+    "author": "Artulo contributors, AI-assisted original writing, diagrams and code",
+    "license": "MIT for authored work, bundled terms for original/tokens.css",
+    "authored": [
+      "index.html",
+      "styles.css",
+      "script.js",
+      "artulo.css",
+      "README.md",
+      "DESIGN.md"
+    ],
+    "upstream": [
+      {
+        "source": "OpenDesign bundled MongoDB system in content/artulo/design-systems/mongodb",
+        "license": "Apache-2.0-labelled bundled terms with modified sections 6 and 9",
+        "files": [
+          "original/tokens.css"
+        ],
+        "notices": [
+          "THIRD_PARTY_NOTICES.txt",
+          "original/LICENSE"
+        ],
+        "note": "Bundled MongoDB tokens preserved byte-for-byte. Active styles adapt the type stacks and dark palette."
+      }
+    ],
+    "assets": [],
+    "retainedNotices": [
+      "LICENSE.txt",
+      "THIRD_PARTY_NOTICES.txt",
+      "original/LICENSE"
+    ],
+    "redistributionNotes": "Preserve the listed notices with Burrow Survey. The illustrations and interaction code are original to this edition."
+  },
+  "revision": "e777ae6c3258e5eedd612cf2da66f92c04fbfe5abb15fa330073adb2c3d9ed4d",
+  "download": {
+    "path": "source.tar.gz",
+    "bytes": 13839,
+    "sha256": "6ea0f7b960713539ee3b50c205c42f5f5e479df4879faa218f582875f72dc714",
+    "mimeType": "application/gzip"
+  }
+}

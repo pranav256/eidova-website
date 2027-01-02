@@ -38,7 +38,7 @@ function load(relative) {
       if (name.endsWith('/migration/PageFrame')) return { PageFrame: props => element('frame', props) };
       if (name.endsWith('/migration/NativeFilterForm.client')) return { NativeFilterForm: props => element('form', props) };
       if (name === './metadata' || name.endsWith('/migration/metadata')) return {
-        firstParam, mcpEndpoint: 'https://eidova.test/mcp', mcpRepository: 'https://github.com/example/eidova-mcp',
+        firstParam, mcpEndpoint: 'https://artulo.test/mcp', mcpRepository: 'https://github.com/example/artulo-mcp',
         contentMetadata: (_title, _description, canonical) => ({ alternates: { canonical } }),
       };
       if (name.endsWith('/lib/theme-catalog')) return {
@@ -71,7 +71,7 @@ const product = href => /^\/(?:$|themes(?:\/|\?|$)|docs(?:\?|#|$)|setup(?:\?|#|$
 const choices = [
   { theme: { id: 'artistic' }, appearance: 'dark' },
   { theme: { id: 'cosmic' }, appearance: 'light' },
-  { theme: { id: 'eidova-default' }, appearance: 'system' },
+  { theme: { id: 'artulo-default' }, appearance: 'system' },
 ];
 
 for (const path of routes) {
@@ -83,7 +83,7 @@ for (const path of routes) {
       const links = nodes(tree).filter(node => node.type === 'a' && product(node.props.href));
       assert.ok(links.length > 0, path + ': exercise actual page links');
       for (const link of links) {
-        const url = new URL(link.props.href, 'https://eidova.test');
+        const url = new URL(link.props.href, 'https://artulo.test');
         assert.equal(url.searchParams.get('theme'), choice.theme.id, link.props.href);
         assert.equal(url.searchParams.get('mode'), choice.appearance, link.props.href);
       }
@@ -117,27 +117,27 @@ test('content navigation retains resource filters, preview pagination, fragments
   assert.ok(links.some(node => node.props.href === '#connect'));
   assert.ok(links.some(node => node.props.href === '#tool-directory'));
   assert.ok(links.some(node => node.props.href === '/llms.txt'));
-  assert.ok(links.some(node => node.props.href === 'https://github.com/example/eidova-mcp/blob/main/docs/CLIENTS.md'));
+  assert.ok(links.some(node => node.props.href === 'https://github.com/example/artulo-mcp/blob/main/docs/CLIENTS.md'));
   const downloads = links.filter(node => node.props.download);
   assert.ok(downloads.length > 0);
   for (const link of downloads) {
     assert.match(link.props.href, /^\/api\/resources\//);
-    assert.equal(new URL(link.props.href, 'https://eidova.test').searchParams.has('theme'), false);
+    assert.equal(new URL(link.props.href, 'https://artulo.test').searchParams.has('theme'), false);
   }
   const more = links.find(node => node.props.children === 'Show more resources');
   assert.ok(more, 'fixture must expose bounded resource pagination');
-  const moreUrl = new URL(more.props.href, 'https://eidova.test');
+  const moreUrl = new URL(more.props.href, 'https://artulo.test');
   assert.equal(moreUrl.searchParams.get('q'), 'design');
   assert.equal(moreUrl.searchParams.get('kind'), 'design-systems');
   assert.equal(moreUrl.searchParams.get('limit'), '32');
   const next = nodes(trees[3]).find(node => node.type === 'a' && node.props.children === 'Next');
-  const nextUrl = new URL(next.props.href, 'https://eidova.test');
+  const nextUrl = new URL(next.props.href, 'https://artulo.test');
   assert.equal(nextUrl.searchParams.get('q'), 'design');
   assert.equal(nextUrl.searchParams.get('page'), '3');
   assert.equal(nextUrl.searchParams.get('preview'), 'example');
   assert.equal(nextUrl.hash, '#playground');
-  const setupGuide = links.find(node => node.props.href.startsWith('/docs') && new URL(node.props.href, 'https://eidova.test').hash === '#workflow');
-  assert.equal(new URL(setupGuide.props.href, 'https://eidova.test').pathname, '/docs');
+  const setupGuide = links.find(node => node.props.href.startsWith('/docs') && new URL(node.props.href, 'https://artulo.test').hash === '#workflow');
+  assert.equal(new URL(setupGuide.props.href, 'https://artulo.test').pathname, '/docs');
   for (const path of routes.filter(path => path !== 'resources/page.tsx')) {
     const metadata = load('app/' + path).metadata;
     assert.equal(metadata.alternates.canonical, path === 'page.tsx' ? '/' : '/' + path.split('/')[0]);

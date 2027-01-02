@@ -1,0 +1,35 @@
+.site-theme-frame[data-site-theme='recent-o0xdpho']{
+ --site-background:#f8f8f7;--site-ink:#111316;--site-action:#fd5b5b;--site-action-ink:#ffffff;--site-surface:#c6c3ff;--site-muted:#5d5b70;--site-rule:#858296;
+ --site-font:Arial, Helvetica, sans-serif;--site-display:var(--site-font);--lsp-gutter:0rem;
+ --background:var(--site-background);--foreground:var(--site-ink);--primary:var(--site-action);--primary-foreground:var(--site-action-ink);--card:var(--site-surface);--card-foreground:var(--foreground);--muted-foreground:var(--site-muted);--border:var(--site-rule);--font-sans:var(--site-font);--font-display:var(--site-display);
+ &[data-appearance=dark]{--site-background:#111316;--site-ink:#f8f8f7;--site-action:#c6c3ff;--site-action-ink:#111316;--site-surface:#17113e;--site-muted:#c9c7db;--site-rule:#736c91;}
+ @media(prefers-color-scheme:dark){&[data-appearance=system]{--site-background:#111316;--site-ink:#f8f8f7;--site-action:#c6c3ff;--site-action-ink:#111316;--site-surface:#17113e;--site-muted:#c9c7db;--site-rule:#736c91;}}
+ & .site-theme-main{width:100%;grid-template-columns:minmax(0,1fr)}
+ & :is(.site-theme-primary,.site-theme-secondary){grid-column:auto}
+ & .home-hero{display:grid;grid-template-columns:minmax(0,1fr);min-height:0}
+ & .home-hero .theme-wall{min-height:0;width:100%;height:clamp(14rem,32vw,30rem);overflow:clip;margin:0}
+ & .site-theme-control-actions,& .header-inner{flex-wrap:wrap}
+ & :is(.site-theme-button,.migration-link,.od-button){white-space:normal;height:auto;min-height:2.75rem}
+ & :focus-visible{outline:.2rem solid var(--foreground);outline-offset:.2rem}
+ --site-section-gap:2.2rem;
+ &[data-appearance=light]{--site-action:#aa292d}
+ @media(prefers-color-scheme:light){&[data-appearance=system]{--site-action:#aa292d}}
+  & .site-theme-header{background:var(--card);box-shadow:0 .35rem 1rem #11131612}& .header-inner{justify-content:space-between}
+  & .site-theme-header { color:var(--site-ink); --muted-foreground:var(--site-ink) }
+  & :is(.desktop-navigation,.mobile-menu nav) a { color:var(--site-ink); background:var(--site-surface) }
+  & :is(.desktop-navigation,.mobile-menu nav) a[aria-current='page'] { background:var(--site-ink); color:var(--site-background) }
+  & .site-theme-controls { color:var(--site-ink) }
+  & .site-theme-current { color:var(--site-ink) }
+  & :is(.site-theme-controls,.mobile-menu) :is(button,select,summary) { background:var(--site-background); color:var(--site-ink); border-color:var(--site-rule) }
+  & .site-theme-controls a { color:var(--site-ink) }
+ & .site-theme-hero{border-bottom:.125rem solid;padding-bottom:2rem}
+ & .site-theme-hero h1{font:500 clamp(2.3rem,5.5vw,5.2rem)/1.02 var(--site-font);letter-spacing:-.06em}
+ & .home-hero{grid-template-columns:1fr;gap:1.5rem;padding:0}
+ & .home-hero-copy{max-width:64rem;padding:1.5rem;background:var(--card);border-radius:1.5rem}
+ & .home-hero .theme-wall{height:clamp(16rem,30vw,29rem);background-color:#c6c3ff;background-image:radial-gradient(circle,#17113e .18rem,transparent .22rem);background-size:.75rem .75rem;transform:rotate(-1deg);border:1rem solid var(--card);border-radius:1rem}
+ & .home-stats{padding:1.3rem;background:var(--card);border-radius:1rem}
+ & :is(.docs-navigation,.site-theme-secondary){padding:1rem;border-bottom:.15rem solid var(--site-action)}
+ & .footer-top{display:grid;grid-template-columns:2fr 1fr;gap:1.5rem}& .footer-statement{grid-column:1/-1}
+ @media(min-width:70rem){&[data-page=detail] .site-theme-main{grid-template-columns:2fr 1fr}& .site-theme-hero{grid-column:1/-1}& [aria-label='Theme catalog']>ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem}}
+ @media(max-width:48rem){& .header-inner{display:flex;justify-content:space-between;gap:.75rem}& .header-inner :is(.desktop-navigation,.header-actions){display:none}& .header-inner .mobile-menu{display:block;margin-left:auto}& .mobile-menu summary{display:flex;align-items:center;min-height:2.75rem;cursor:pointer}& .mobile-menu[open]{flex-basis:100%}& .mobile-menu[open] nav{position:static;display:grid;width:100%}}
+}

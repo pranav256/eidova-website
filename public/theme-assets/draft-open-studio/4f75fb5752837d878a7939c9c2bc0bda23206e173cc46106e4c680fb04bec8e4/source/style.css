@@ -1,0 +1,14 @@
+:root[data-mode=dark]{--bg:#192221;--surface:#263331;--ink:#fafcf7;--muted:#c1cfcb;--accent:#aec3ff;--on:#172125;--line:#7c918b;color-scheme:dark}
+:root{--bg:#f4f5f1;--surface:#fafcf7;--ink:#202827;--muted:#515f5f;--accent:#244de3;--on:#ffffff;--line:#82908d;--text:Inter,system-ui,sans-serif;--heading:Inter,system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 var(--text)}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+button,select,input{font:inherit;min-height:2.75rem;max-width:100%;accent-color:var(--accent)}
+button,select{background:var(--surface);color:var(--ink);border:.08rem solid var(--line);padding:.6rem 1rem;cursor:pointer}
+button:disabled{cursor:default}
+a{display:inline-flex;align-items:center;min-height:2.75rem;color:inherit;text-underline-offset:.25em}
+:focus-visible{outline:.19rem solid var(--ink);outline-offset:.21rem}
+svg{display:block;max-width:100%}
+[hidden]{display:none!important}
+@media(hover:hover) and (pointer:fine){button:enabled:hover,a:hover{text-decoration:underline;text-underline-offset:.25em}}
+body{width:min(91%,75rem);margin:auto}header,footer,label{display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between;align-items:center}header,footer{padding:1.5rem 0}header b{font-size:1.4rem;letter-spacing:-.05em}span,output,#hint{color:var(--accent)}h1{font:500 clamp(2.5rem,5vw,5rem)/1.06 var(--text);letter-spacing:-.065em;margin:1.5rem 0 .8rem}section{display:grid;grid-template-columns:2.1fr 1fr;gap:2rem;margin:2.5rem 0;align-items:center}figure,.tools{border:.08rem solid var(--line);padding:1rem;background:var(--surface);border-radius:1rem}figure svg{width:100%}.tools{padding:1.6rem}h2{font-size:1.3rem;margin-bottom:1.6rem}input,button{width:100%}button{border-radius:.65rem}#save{background:var(--accent);color:var(--on);margin:.7rem 0}footer{border-top:.08rem solid var(--line)}footer p{max-width:44ch}ol{padding-left:1.4rem}#reset{border:none;text-decoration:underline}@media(max-width:48rem){section{grid-template-columns:1fr;gap:1rem;margin:1.5rem 0}figure{padding:.4rem}.tools{padding:1.2rem}}

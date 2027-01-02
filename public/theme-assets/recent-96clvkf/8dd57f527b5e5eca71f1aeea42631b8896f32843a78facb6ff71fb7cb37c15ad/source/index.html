@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Frame End | Bowling practice log</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header><strong>Frame End / Bowling practice</strong><a href="#guide">Pin numbers ↓</a></header>
+<main>
+ <section>
+  <h1>Which pins stood?</h1><p>Select the pins left after your first ball. Leave the deck empty for a strike.</p>
+  <div id="deck" role="group" aria-label="Pins still standing">
+   <button aria-pressed="false">7</button><button aria-pressed="false">8</button><button aria-pressed="false">9</button><button aria-pressed="false">10</button>
+   <button aria-pressed="false">4</button><button aria-pressed="false">5</button><button aria-pressed="false">6</button>
+   <button aria-pressed="false">2</button><button aria-pressed="false">3</button><button aria-pressed="false">1</button>
+  </div>
+  <div class="actions"><button id="save">Log first ball</button><output>Strike</output></div>
+ </section>
+ <section class="book">
+  <div class="actions"><h2>Session</h2><button id="undo" disabled>Undo last</button></div>
+  <p id="status" role="status">Your first ball will appear here.</p><ol reversed></ol>
+  <details id="guide"><summary>How to read the deck</summary><p>Look down the lane from the approach. Pin 1 is closest. The back row runs from 7 on your left to 10 on your right. Bowlers call the pins still standing a leave.</p><p>Undo restores the previous leave for editing. This page tracks first balls until you reload.</p></details>
+ </section>
+</main>
+<footer><span>Frame End</span><a href="#deck">Next ball ↑</a></footer>
+<script src="app.js"></script></body></html>

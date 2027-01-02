@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Halftone Manual | Dots and ink</title><meta name="description" content="Adjust dot spacing and ink coverage to see how a halftone screen forms a sphere, then download the proof."><link rel="stylesheet" href="styles.css"><script defer src="script.js"></script></head>
+<body id="top"><header><b>Halftone Manual</b><nav><a href="#proof">Live proof</a><a href="#recipe">Print settings</a></nav></header>
+<main>
+ <section class="bench" aria-label="Halftone workbench">
+  <div class="panel"><p class="chapter">Plate 01 / Still life</p><h1>Make grey with black ink</h1><p>Pull the dots apart to see how their size gives a flat circle the shape of a ball.</p>
+   <label for="pitch">Dot spacing <output id="spacing" for="pitch">12</output></label><input id="pitch" type="range" min="6" max="30" value="12" step="2">
+   <label for="amount">Ink coverage <output id="coverage" for="amount">100%</output></label><input id="amount" type="range" min="30" max="140" value="100" step="5">
+   <div class="buttons"><button id="invert" aria-pressed="false">Reverse ink</button><button id="defaults">Reset proof</button></div>
+  </div>
+  <figure id="proof"><canvas width="900" height="720" role="img" aria-label="Ball with a bright spot above a soft oval shadow, made entirely of dots"></canvas><figcaption><span>900 × 720</span><span id="count"></span></figcaption></figure>
+ </section>
+ <section id="recipe"><h2>Print settings</h2><div><p id="settings" role="status"></p><p>Each number describes the drawing above. Spacing is measured in pixels on the original sheet.</p></div><a id="export" href="#proof" download="halftone-proof.png">Download proof</a></section>
+ <article><h2>How the screen works</h2><p>Imagine a sheet divided into tiny squares. Place one dot in each square. A highlight gets a pinprick of ink. In the shadow the dots nearly touch.</p><p>For a coarse newspaper texture, set spacing to 24 and coverage to 115%. Reverse the ink to see the same plate printed in white.</p></article>
+</main><footer>Graphic methods / 01 <a href="#top">Back to the workbench</a></footer></body></html>

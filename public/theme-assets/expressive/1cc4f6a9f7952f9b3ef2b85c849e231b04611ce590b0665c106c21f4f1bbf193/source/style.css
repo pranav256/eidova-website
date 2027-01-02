@@ -1,0 +1,22 @@
+/* Hallmark · theme: Expressive · shape: interactive site */
+/* Critique: preserve the reading order and all controls on small screens. */
+:root{--face:Inter,system-ui,sans-serif;--gap:clamp(1rem,4vw,4rem);--clear:transparent;--bg:#fbf8ff;--paper:#ffffff;--ink:#1f1730;--sub:#4d425f;--rule:#b5a0d3;--action:#7c3aed;--on:#ffffff;--focus:var(--ink)}
+*{box-sizing:border-box}html,body{overflow-x:clip}
+body{margin:0 auto;background:var(--bg);color:var(--ink);font:400 1rem/1.55 var(--face)}
+h1,h2,h3,p,figure,dl,dd,ol,ul{margin:0;min-width:0;overflow-wrap:break-word}
+h1,h2,h3{line-height:1.07;letter-spacing:-.04em;font-weight:500;text-wrap:balance}
+button,input,select,textarea{font:inherit;color:inherit;min-width:0;max-width:100%}
+a,button,select,summary{cursor:pointer;color:inherit;text-underline-offset:.26rem}
+a,button,select,input{min-height:2.8rem}a,button{display:inline-flex;align-items:center;justify-content:center}
+button,select{border:.0625rem solid var(--sub);background:var(--paper);padding:.6rem 1rem}
+button:enabled:hover,button[aria-pressed=true],.primary{background:var(--action);color:var(--on);border-color:var(--action)}
+button:active:enabled{box-shadow:inset 0 0 0 .16rem var(--rule)}button:disabled{cursor:default;color:var(--sub);border-color:var(--rule)}
+:focus-visible{outline:.2rem solid var(--focus);outline-offset:.23rem}
+svg{display:block;max-width:100%}[hidden]{display:none!important}
+:root{--violet:#9a70f6;--mint:#52d0ad;--peach:#ff9d81;--yellow:#ffdf6c;--white:#fff;--wash:#efe8ff;--curve:1.5rem}
+body{width:min(92%,73rem)}header,form div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.65rem;align-items:center}header{padding-block:1rem}header strong{font-size:1.65rem;letter-spacing:-.06em;color:var(--action)}
+h1{text-align:center;font-size:clamp(3.3rem,8vw,7.8rem);font-weight:800;letter-spacing:-.035em;line-height:.98}.intro{text-align:center;margin:1.2rem auto 1.8rem;color:var(--sub)}h2{font-size:2rem;font-weight:700}
+#workshop{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);background:var(--wash);border-radius:2.5rem;gap:1rem;align-items:center;padding:clamp(1rem,3vw,2rem)}figure{padding:1rem;text-align:center}svg{width:100%}figcaption{font-weight:600}
+form{border-radius:var(--curve);background:var(--paper);padding:1.4rem;display:grid;gap:1.2rem}select{display:block;width:100%;margin-top:.35rem;border-radius:.8rem}button{border-radius:var(--curve);font-weight:600}form button{flex:auto}#cut{padding-block:var(--gap);max-width:57ch}#cut p{margin:1rem 0}
+@media(max-width:50rem){#workshop{grid-template-columns:minmax(0,1fr)}figure{padding:0}form{gap:.7rem;padding:1rem}}
+@media print{header,h1,.intro,form,#cut{display:none}body,#workshop{width:100%;background:var(--white);display:block;padding:0}figure{padding:0;break-inside:avoid}svg{print-color-adjust:exact}}

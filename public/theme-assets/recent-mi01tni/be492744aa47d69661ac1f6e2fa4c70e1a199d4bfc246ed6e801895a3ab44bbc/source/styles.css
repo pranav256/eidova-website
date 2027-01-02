@@ -1,0 +1,46 @@
+/* Hallmark · Artulo Glyphdesk · Ink Reader */
+/* A blue bracket and dotted dividers identify the seven spaces. The enlarged pattern and the key have text equivalents in reading order. */
+:root { --background:#f6f6f3; --surface:#ffffff; --ink:#222222; --muted:#545761; --rule:#737b87; --action:#235ba4; --action-ink:#ffffff; --face:Inter,sans-serif; --type:PaperMono,monospace; --paper:#fff; --ink-bar:#14171c; --reader:#bcd5f2; --pointer:#1f3c5e; }
+@media(prefers-color-scheme:dark) { :root { --background:#181b22; --surface:#232932; --ink:#f3f5f8; --muted:#b6c2d5; --rule:#8596ae; --action:#99c1ff; --action-ink:#182338; color-scheme:dark;  } }
+* { box-sizing:border-box }
+html,body { overflow-x:clip }
+body { margin:0; background:var(--background); color:var(--ink); font:1rem/1.5 var(--face) }
+h1,h2,p,figure { margin:0 }
+h1,h2 { line-height:1.08; text-wrap:balance; overflow-wrap:break-word; font-weight:600 }
+button,input,select { color:inherit; min-height:2.85rem; font:inherit }
+button,summary,select { cursor:pointer }
+button,select { background:var(--surface); border:.08rem solid var(--rule); padding:.55rem .9rem }
+button:disabled { background:var(--background); color:var(--muted); border-style:dashed; cursor:default }
+button:enabled:active { transform:translateY(.08rem) }
+button:enabled:hover,summary:hover { text-decoration:underline; text-underline-offset:.2em }
+a { color:inherit; text-underline-offset:.22em; display:inline-flex; align-items:center; min-height:2.85rem }
+:focus-visible { outline:.18rem solid var(--action); outline-offset:.18rem }
+svg { display:block; max-width:100% }
+[hidden] { display:none }
+body { margin:auto; max-width:85rem; padding:0 4% }
+header,.head,aside { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:1rem }
+header { padding-block:.7rem; border-bottom:.08rem solid var(--rule) }
+header b { font:600 1.45rem var(--type); letter-spacing:-.07em }
+main { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); align-items:center; gap:2.5rem 6%; margin:2.2rem 0 }
+.head,aside { grid-column:1/-1 }
+h1,h2 { font-family:var(--type); font-weight:500; letter-spacing:-.075em }
+h1 { font-size:clamp(2.5rem,6vw,6rem); line-height:1 }
+#intro { font-size:1.15rem; max-width:29ch }
+figure { background:var(--paper); color:var(--ink-bar); border:.08rem solid var(--rule); padding:1.25rem; border-radius:.4rem }
+figcaption { font:500 1rem var(--type); color:var(--pointer) }
+#label { width:100%; fill:var(--ink-bar); margin-top:.75rem }
+#window { fill:var(--reader); stroke:var(--pointer); stroke-width:.32 }
+#value { font:500 clamp(1.15rem,2.1vw,2.4rem) var(--type); text-align:center; letter-spacing:.13em }
+#zoom,.pattern { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); background:var(--paper); color:var(--ink-bar) }
+#zoom { max-width:17.5rem; height:4.6rem; margin:1.4rem auto 0; padding:.5rem; background:var(--reader); border:.12rem solid var(--pointer) }
+#zoom span+span { border-left:.06rem dotted var(--paper) }
+.ink { background:var(--ink-bar) }
+.keys { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:.6rem; margin:1.1rem 0 }
+.keys button { display:grid; gap:.35rem; justify-items:stretch; font:500 1.2rem var(--type); padding:.5rem; border-radius:.25rem; color:var(--ink-bar); background:var(--paper) }
+.keys button:enabled:hover,.keys button[aria-pressed=true] { background:var(--reader); border-color:var(--pointer) }
+.pattern { height:2.3rem; padding-inline:.15rem }
+[role=status] { min-height:3.4rem; max-width:39ch }
+#next { color:var(--action-ink); background:var(--action); margin-top:.5rem; border-radius:.25rem }
+aside { border-top:.08rem solid var(--rule); padding-top:1.4rem }
+aside p { max-width:60ch }
+@media(max-width:58rem) { main { grid-template-columns:minmax(0,1fr); gap:1.35rem; margin-top:1.4rem } .head { gap:.55rem } #intro { max-width:100%; font-size:1rem } figure { padding:.8rem } #label { max-height:11rem } #zoom { height:3.6rem; margin-top:.75rem; width:min(100%,14rem) } .keys { gap:.45rem; margin:.75rem 0 } .keys button { padding:.4rem .28rem } .pattern { height:1.85rem } }
